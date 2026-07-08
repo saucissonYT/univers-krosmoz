@@ -1,5 +1,15 @@
 petit changelog pour expliquer les modifications du site et les corrections :
 
+
+08/07/2026
+
+- Ajout massif de nouveaux boss dans la page Bestiaire / Boss.
+- Ajout de nouvelles fiches boss : Barberyl Clochecuivre, Batofu, Blop Multicolore Royal, Blanc, Boostache, Bworker, Bworkette, Chafer Ronin, Chêne Mou, Corailleur Magistral, Corbeau Noir, Craqueleur Légendaire, Crocabulia, Dantinea, Dazak, Darkli Moon, Dragon Cochon, El Piko, Founoroshi, Glourséleste, Gourlo le Terrible, Grolloum, Grunob, Maître Pandore, Mallefisk, Mantiscore, Meulou, Minotoror, Minotot, Mob l’Éponge, Moon, Nagate, Nelween, Noir, Obsidiantre, Ougah, Peki-Peki, Phossile, Protozorreur, Rakoopeur, Reine Nyee, Roi Nidas, Royalmouth, Scarabosse Doré, Shin Larve, Shogun Tofugawa.
+- Ajout des visuels associés aux nouveaux boss dans assets/bestiaire/boss/.
+- Remplacement du background du bestiaire par une nouvelle image.
+- Correction de nombreux accents et fautes d’encodage dans les textes des boss.
+
+
 12/06/2026
 
 - Refonte de la page Bestiaire avec un livre interactif et une navigation par familles.

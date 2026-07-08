@@ -22,7 +22,7 @@ body.bestiary-index-page {
   overflow: hidden;
   background:
     linear-gradient(180deg, rgba(8, 7, 5, 0.12), rgba(8, 7, 5, 0.38)),
-    url("../../assets/bestiaire/bestiaire-background.webp?v=20260612-background") center center / cover fixed no-repeat,
+    url("../../assets/bestiaire/bestiaire-background.webp?v=20260612-background-2") center center / cover fixed no-repeat,
     #090807;
   color: #2a190d;
 }
