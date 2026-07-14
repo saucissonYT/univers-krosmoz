@@ -261,7 +261,7 @@
     { href: 'pages/personnages/balthazar', image: 'assets/personnages/cartes/balthazar.webp', alt: 'Baltazar', name: 'Baltazar', role: 'DRAGON ELIATROPE' },
     { href: 'pages/personnages/belladone', image: 'assets/personnages/BELLADONE.webp', alt: 'Belladone', name: 'Belladone', role: 'Eniripsa' },
     { href: 'pages/personnages/bethel-akarna', image: 'assets/personnages/cartes/bethel-akarna.webp', alt: 'Bethel Akarna', name: 'Bethel Akarna', role: 'Osamodas' },
-    { href: 'pages/personnages/bellaphone', image: 'assets/personnages/BELLAPHONE.webp', alt: 'Bellaphone', name: 'Bellaphone', role: 'Monstre' },
+    { href: 'pages/groupes/bellaphones', image: 'assets/groupes/bellaphones/bellaphones.webp', alt: 'Les Bellaphones', name: 'Les Bellaphones', role: 'Groupe' },
     { href: 'pages/personnages/biste', image: 'assets/personnages/BISTE.webp', alt: 'Biste', name: 'Biste', role: 'Iop' },
     { href: 'pages/personnages/bolgrot', image: 'assets/personnages/BOLGROT.webp', alt: 'Bolgrot', name: 'Bolgrot', role: 'Dragon' },
     { href: 'pages/personnages/bordegann', image: 'assets/personnages/BORDEGANN.webp', alt: 'Bordegann', name: 'Bordegann', role: 'Forgelance' },
@@ -546,13 +546,18 @@
   }
 
   const mobileRailQuery = window.matchMedia('(max-width: 1024px)');
-  const randomizedRailCharacters = shuffleCharacters(railCharacters);
+  const featuredRailCharacter = railCharacters.find((character) => character.href === 'pages/groupes/bellaphones');
+  const randomizedRailCharacters = shuffleCharacters(railCharacters.filter((character) => character !== featuredRailCharacter));
   const getRailCharacterLimit = () => mobileRailQuery.matches ? 1 : 5;
   const renderCharacterRail = () => {
     if (!characterRail) return;
     const fragment = document.createDocumentFragment();
-    const visibleCharacters = randomizedRailCharacters.slice(0, getRailCharacterLimit());
+    const visibleCharacters = randomizedRailCharacters.slice(0, Math.max(getRailCharacterLimit() - 1, 0));
     const featuredIndex = Math.floor(visibleCharacters.length / 2);
+
+    if (featuredRailCharacter) {
+      visibleCharacters.splice(featuredIndex, 0, featuredRailCharacter);
+    }
 
     visibleCharacters.forEach((character, index) => {
       const card = createRailCharacter(character);
@@ -1283,4 +1288,3 @@
 <script src="scripts/legal-notice.js"></script>
 </body>
 </html>
-
