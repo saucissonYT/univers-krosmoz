@@ -4,12 +4,19 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "check:assets": "node tools/check-assets.mjs",
+    "version:assets": "node tools/version-assets.mjs",
+    "test:krosmoz-fighting": "node tools/test-krosmoz-fighting.mjs",
+    "simulate:krosmoz-fighting": "node tools/simulate-krosmoz-fighting.js"
   },
   "engines": {
     "node": ">=18"
   },
   "dependencies": {
     "better-sqlite3": "^12.10.0"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.3"
   }
 }

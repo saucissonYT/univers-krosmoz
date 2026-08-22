@@ -3,6 +3,9 @@ output/
 
 # Donnees locales du compteur de j'aime
 .data/
+
+# Extraction intermediaire du generateur Krosmoz Fighting
+data/krosmoz-fighting/_extracted.json
 data/reactions/page-likes.json
 data/reactions/page-likes.sqlite
 data/reactions/page-likes.sqlite-*
