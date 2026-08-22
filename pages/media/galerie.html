@@ -20,29 +20,29 @@
 <link rel="icon" href="../../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=Crimson+Text:wght@400;600&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../styles/common.css">
-<link rel="stylesheet" href="../../styles/personnages/personnages.css">
-<link rel="stylesheet" href="../../styles/media/galerie.css">
-<script src="../../scripts/site-common.js" defer></script>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css?v=5dd475fbfa">
+<link rel="stylesheet" href="../../styles/common.css?v=8fb96787a3">
+<link rel="stylesheet" href="../../styles/legal-notice.css?v=f8b829299c">
+<link rel="stylesheet" href="../../styles/personnages/personnages.css?v=7adec1f31c">
+<link rel="stylesheet" href="../../styles/media/galerie.css?v=e795ac8583">
+<script src="../../scripts/site-common.js?v=040d987118" defer></script>
 </head>
 <body class="gallery-page">
 <header data-site-header></header>
 
+<div class="gallery-filter-band" aria-label="Recherche dans la galerie">
+  <div class="gallery-tools" role="search">
+    <label class="gallery-search-wrap" for="gallery-search">
+      <span>Rechercher une image</span>
+      <input id="gallery-search" class="gallery-search" type="search" placeholder="RECHERCHE" autocomplete="off">
+    </label>
+    <p class="gallery-count" aria-live="polite"><span data-gallery-count>0</span> images</p>
+  </div>
+</div>
+
 <main class="gallery-main">
-  <section class="gallery-hero" aria-labelledby="gallery-title">
-    <div class="gallery-hero-copy">
-      <p class="gallery-kicker">Autres</p>
-      <h1 id="gallery-title">Galerie</h1>
-      <p>Les images de personnages, régions et groupes utilisées sur le site, réunies au même endroit et disponibles au téléchargement.</p>
-    </div>
-    <div class="gallery-tools" role="search">
-      <label class="gallery-search-label" for="gallery-search">Rechercher une image</label>
-      <input id="gallery-search" class="gallery-search" type="search" placeholder="Nom, région ou groupe" autocomplete="off">
-      <p class="gallery-count" aria-live="polite"><span data-gallery-count>0</span> images</p>
-    </div>
+  <section class="gallery-heading" aria-labelledby="gallery-title">
+    <h1 id="gallery-title">Galerie</h1>
   </section>
 
   <section class="gallery-section" aria-label="Images de personnages, regions et groupes">
@@ -58,7 +58,7 @@
       <span aria-hidden="true">×</span>
     </button>
     <div class="gallery-modal-media">
-      <img data-gallery-modal-image alt="" decoding="async">
+      <img data-gallery-modal-image alt="" decoding="async" width="1200" height="800">
     </div>
     <div class="gallery-modal-content">
       <a id="gallery-modal-title" class="gallery-modal-title" data-gallery-modal-title data-gallery-modal-profile href="#">Image</a>
@@ -70,9 +70,9 @@
   <span aria-hidden="true">↑</span>
 </button>
 
-<script src="../../scripts/legal-notice.js"></script>
-<script src="../../data/gallery/bannieres.js"></script>
-<script src="../../scripts/galerie.js"></script>
+<script src="../../scripts/legal-notice.js?v=905dfcb26a"></script>
+<script src="../../data/gallery/bannieres.js?v=2028c13f16"></script>
+<script src="../../scripts/galerie.js?v=10f71e684a"></script>
 <!-- Site développé par phomsay pour zaki. Contact Discord : @phomsay671. Dev web : phomsay. Admin : sauci. Recherche et édition : Zaki & B. -->
 </body>
 </html>

@@ -25,6 +25,7 @@
   }
 
   const sourceUrl = "../../scripts/character-page-links.js";
+  const charactersIndexUrl = "../personnages/personnages";
   const affinitySourceUrl = "arbre-affinites";
   const characterBase = "../personnages/";
   const categoryBase = {
@@ -39,13 +40,39 @@
     groupes: "groupe",
     affinites: "affinité"
   };
+  const extraCharacterImages = [
+    {
+      name: "Bellaphone",
+      href: "../personnages/bellaphone",
+      image: "../../assets/personnages/cartes/bellaphone.webp",
+      download: "bellaphone.webp",
+      search: "bellaphone personnage groupe bellaphones wakfu"
+    },
+    {
+      name: "Jiva",
+      href: "../personnages/jiva",
+      image: "../../assets/personnages/cartes/jiva.webp",
+      download: "jiva.webp",
+      search: "jiva personnage ancienne carte gardien des mois bontarien"
+    },
+    {
+      name: "Lance Originelle",
+      href: "../personnages/lance-originelle",
+      image: "../../assets/personnages/cartes/lance-originelle.webp",
+      download: "lance-originelle.webp",
+      search: "lance originelle personnage forgelance"
+    }
+  ];
+  const duplicateImageAliases = {
+    "jiva-banniere": "jiva",
+    "jiva-carte-v2": "jiva",
+    mica: "lotie",
+    razeriane: "bellodana"
+  };
   const unique = new Map();
   const renderedItems = new Set();
 
-  const normalize = (value) => String(value || "")
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase();
+  const normalize = (value) => window.KROSMOZ?.helpers?.normalizeSearch?.(value) ?? String(value || "");
 
   const fileNameToTitle = (value) => String(value || "")
     .replace(/\.(webp|png|jpe?g|svg)$/i, "")
@@ -170,6 +197,19 @@
     return value.replace(/^(?:\.\.\/)+/, "").replace(/^\/+/, "");
   };
 
+  const getImageIdentity = (item) => {
+    const imagePath = normalizeGalleryPath(item.image || item.path || "")
+      .split("?")[0]
+      .toLocaleLowerCase("fr-FR");
+    const fileName = imagePath.split("/").pop() || "";
+    const slug = fileName
+      .replace(/\.(webp|png|jpe?g|svg)$/i, "")
+      .replace(/-carte-v\d+$/i, "")
+      .replace(/-banniere$/i, "");
+
+    return duplicateImageAliases[slug] || slug || normalize(item.name);
+  };
+
   const loadAffinityImages = async () => {
     try {
       const response = await fetch(affinitySourceUrl, { cache: "no-store" });
@@ -214,6 +254,73 @@
       });
 
       return items.sort((a, b) => a.name.localeCompare(b.name, "fr", { sensitivity: "base" }));
+    } catch {
+      return [];
+    }
+  };
+
+  const normalizeCharacterHref = (href) => {
+    if (!href) {
+      return characterBase;
+    }
+
+    if (href.startsWith("/pages/personnages/")) {
+      return characterBase + href.split("/").filter(Boolean).pop();
+    }
+
+    if (href.startsWith("../personnages/")) {
+      return href;
+    }
+
+    if (href.startsWith("pages/personnages/")) {
+      return "../" + href.replace(/^pages\//, "");
+    }
+
+    return href.includes("/") ? href : characterBase + href;
+  };
+
+  const loadCharacterIndexImages = async () => {
+    try {
+      const response = await fetch(charactersIndexUrl, { cache: "no-store" });
+      if (!response.ok) {
+        return [];
+      }
+
+      const html = await response.text();
+      const doc = new DOMParser().parseFromString(html, "text/html");
+      const cards = Array.from(doc.querySelectorAll('[data-p2-grid="personnages"] .character-card'));
+
+      return cards.map((card) => {
+        const image = card.querySelector("img");
+        const source = normalizeGalleryPath(image?.getAttribute("src") || "");
+
+        if (!source.startsWith("assets/personnages/cartes/")) {
+          return null;
+        }
+
+        const fileName = source.split("/").pop();
+        const slug = fileName.replace(/\.(webp|png|jpe?g)$/i, "");
+        const name = card.querySelector("strong")?.textContent?.trim()
+          || image.getAttribute("alt")?.trim()
+          || fileNameToTitle(fileName);
+        const meta = [
+          card.getAttribute("data-character"),
+          card.getAttribute("data-class-label"),
+          card.getAttribute("data-group-label"),
+          card.getAttribute("data-universe-label")
+        ].filter(Boolean).join(" ");
+
+        return {
+          name,
+          category: "personnages",
+          href: normalizeCharacterHref(card.getAttribute("href") || slug),
+          image: `../../${source}`,
+          download: fileName,
+          search: normalize(`${name} ${slug} ${categoryLabels.personnages} ${meta}`)
+        };
+      })
+        .filter(Boolean)
+        .sort((a, b) => a.name.localeCompare(b.name, "fr", { sensitivity: "base" }));
     } catch {
       return [];
     }
@@ -314,9 +421,13 @@
   };
 
   const render = (items, replace = true) => {
+    if (replace) {
+      renderedItems.clear();
+    }
+
     const fragment = document.createDocumentFragment();
     items.forEach((item) => {
-      const key = `${item.image}|${item.href}`;
+      const key = getImageIdentity(item);
       if (renderedItems.has(key)) {
         return;
       }
@@ -332,10 +443,13 @@
     syncVisibility();
   };
 
+  let baseGalleryReady;
+
   if (Array.isArray(window.KROSMOZ_GALLERY_IMAGES)) {
     render(mapManifest(window.KROSMOZ_GALLERY_IMAGES));
+    baseGalleryReady = Promise.resolve();
   } else {
-    fetch(sourceUrl)
+    baseGalleryReady = fetch(sourceUrl)
       .then((response) => {
       if (!response.ok) {
         throw new Error("Liste introuvable");
@@ -351,10 +465,23 @@
       });
   }
 
-  loadAffinityImages().then((items) => {
-    if (items.length) {
-      render(items, false);
-    }
+  baseGalleryReady.then(() => {
+    render(extraCharacterImages.map((item) => ({
+      ...item,
+      search: normalize(item.search)
+    })), false);
+
+    loadCharacterIndexImages().then((items) => {
+      if (items.length) {
+        render(items, false);
+      }
+    });
+
+    loadAffinityImages().then((items) => {
+      if (items.length) {
+        render(items, false);
+      }
+    });
   });
 
   if (search) {

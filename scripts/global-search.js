@@ -22,9 +22,9 @@
     {
       title: "Personnages",
       type: "Page",
-      href: "pages/personnages/personnages",
-      summary: "Index des personnages majeurs du Krosmoz avec filtres par classe, groupe et univers.",
-      keywords: "yugo adamai tristepin evangelyne ruel nox qilby oropo personnages"
+      href: "personnages",
+      summary: "Index des personnages et des groupes du Krosmoz avec recherche, filtres et bascule par tuiles.",
+      keywords: "yugo adamai tristepin evangelyne ruel nox qilby oropo personnages groupes"
     },
     {
       title: "Histoire du Krosmoz",
@@ -37,8 +37,8 @@
       title: "Origines",
       type: "Histoire",
       href: "pages/histoire/histoire-origines",
-      summary: "Naissance du Krosmoz, forces primordiales et premiers fondements du monde.",
-      keywords: "origines krosmoz grand dragon grande déesse éliatrope stasis wakfu"
+      summary: "Naissance du Krosmoz, pacte des Dieux, exil de la Grande Déesse et chute de l’ancienne civilisation éliatrope.",
+      keywords: "origines krosmoz grand dragon grande déesse éliatrope stasis wakfu méchasmes qilby orgonax"
     },
     {
       title: "Âge des Dofus",
@@ -85,14 +85,14 @@
     {
       title: "Lexique",
       type: "Lexique",
-      href: "pages/lexique/lexique",
+      href: "pages/lexique",
       summary: "Definitions des lieux, peuples, energies, objets, entites et monstres du Krosmoz.",
       keywords: "lexique definitions wakfu stasis dofus shushu"
     },
     {
       title: "Régions",
       type: "Région",
-      href: "pages/regions/regions",
+      href: "pages/regions",
       summary: "Index des régions majeures du Krosmoz, des plans divins aux terres du Monde des Douze.",
       keywords: "régions lieux monde des douze mont zinit plan materiel ether arbre vagabonds pyramide ocre incarnam externam nécromonde amakna domaine sauvage kolizeum kolizéum royaume sadida montagnes koalaks kelba astrub cania bibliotemple mer d'asse ile brumes ile rok ile wabbits vulkania ile nowel crocuzko corcuzko ile minotoror bonta foire trool brakmar katrepat frigost royaume chuchoku sufokia abysses bilbyza pandala pandalousie shukrute srambad osavora enutrosor dimension obscure nimotopia valonia ereboria"
     },
@@ -247,7 +247,7 @@
       title: "Enutrosor",
       type: "Région",
       href: "pages/regions/enutrosor",
-      summary: "Royaume du Dieu Enutrof, coffre-fort céleste rempli d'or, de kamas, de mines et de confréries vouées à la richesse.",
+      summary: "Royaume du Dieu Énutrof, coffre-fort céleste rempli d'or, de kamas, de mines et de confréries vouées à la richesse.",
       keywords: "enutrosor enutrof kamas or trésor quatrieme dimension koffrefors phorreurs phossile roi nidas reine des voleurs"
     },
     {
@@ -351,16 +351,16 @@
     {
       title: "Jeux",
       type: "Page",
-      href: "pages/jeux/jeux",
+      href: "jeux",
       summary: "Index des jeux du site : test de personnage et grand quiz aleatoire du Krosmoz.",
       keywords: "jeux quiz jeu personnage krosmoz questions score"
     },
     {
-      title: "Grand quiz du Krosmoz",
+      title: "Quizdle",
       type: "Jeu",
-      href: "pages/jeux/quiz-krosmoz",
-      summary: "Quiz aleatoire avec questions sur les personnages, l'histoire, les lieux, les objets, les peuples et le lexique.",
-      keywords: "quiz krosmoz questions aleatoire personnages histoire lieux dofus wakfu waven"
+      href: "quiz-dle",
+      summary: "Quiz quotidien avec une question sur les personnages, l'histoire, les lieux, les objets, les peuples et le lexique.",
+      keywords: "quizdle quiz quotidien question personnages histoire lieux dofus wakfu waven"
     },
     {
       title: "Jeu personnage",
@@ -379,18 +379,13 @@
     {
       title: "Contactez-nous",
       type: "Page",
-      href: "pages/contact/contact",
+      href: "contact",
       summary: "Formulaire de contact pour signaler une erreur, proposer une correction ou envoyer un message.",
       keywords: "contact message formulaire correction suggestion univers krosmoz"
     }
   ];
 
-  const normalize = (value) => (value || "")
-    .toString()
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .replace(/['\u2019]/g, "")
-    .toLowerCase();
+  const normalize = (value) => window.KROSMOZ?.helpers?.normalizeSearch?.(value) ?? String(value || "");
 
   const absoluteHref = (href) => new URL(href, siteRoot).href;
   const compactText = (text, maxLength = 170) => {
@@ -501,7 +496,7 @@
       }
 
       const script = document.createElement("script");
-      script.src = new URL("data/search/search-data.js", siteRoot).href;
+      script.src = new URL("data/search/search-data.js?v=110d1ba2bb", siteRoot).href;
       script.dataset.krosmozSearchData = "true";
       script.addEventListener("load", waitForData, { once: true });
       script.addEventListener("error", resolve, { once: true });
@@ -510,19 +505,23 @@
   };
 
   const buildCharacterEntries = async () => {
-    const doc = await readDocument("pages/personnages/personnages");
-    return Array.from(doc.querySelectorAll(".character-card")).map((card) => {
+    const doc = await readDocument("personnages");
+    return Array.from(doc.querySelectorAll(".character-card[data-character]")).map((card) => {
       const title = card.querySelector("strong")?.textContent || card.querySelector("img")?.alt || "Personnage";
       const rôle = card.querySelector(".character-card-copy span")?.textContent || card.dataset.classLabel || "";
       const groups = (card.dataset.groupLabel || "").replace(/\|\|/g, ", ");
       const universes = (card.dataset.universeLabel || "").replace(/\|\|/g, ", ");
       const summaryParts = [rôle, groups, universes].filter(Boolean);
       const summary = summaryParts.length ? `Fiche biographique - ${summaryParts.join(" - ")}` : "Fiche biographique du Krosmoz.";
+      const href = String(card.getAttribute("href") || "");
+      const characterHref = href.startsWith("/")
+        ? href.replace(/^\/+/, "")
+        : `pages/personnages/${href}`;
 
       return {
         title,
         type: "Personnage",
-        href: absoluteHref(`pages/personnages/${card.getAttribute("href")}`),
+        href: absoluteHref(characterHref),
         summary,
         searchText: normalize(`${title} ${rôle} ${groups} ${universes} ${card.dataset.character || ""}`)
       };
@@ -530,7 +529,7 @@
   };
 
   const buildLexiconEntries = async () => {
-    const doc = await readDocument("pages/lexique/lexique");
+    const doc = await readDocument("pages/lexique");
     return Array.from(doc.querySelectorAll(".lexicon-entry")).map((entry) => {
       const title = entry.querySelector("h2")?.textContent || "Entree du lexique";
       const category = entry.querySelector(".lexicon-entry-type")?.textContent || "Lexique";
@@ -539,7 +538,7 @@
       return {
         title,
         type: `Lexique - ${category}`,
-        href: absoluteHref(`pages/lexique/lexique?q=${encodeURIComponent(title)}#${slugify(title)}`),
+        href: absoluteHref(`pages/lexique?q=${encodeURIComponent(title)}#${slugify(title)}`),
         summary,
         searchText: normalize(`${title} ${category} ${entry.dataset.search || ""} ${summary}`)
       };
@@ -747,7 +746,7 @@
 
         .krosmoz-global-search {
           margin-left: 0 !important;
-          order: 2 !important;
+          order: 3 !important;
           justify-self: end;
         }
 
@@ -769,6 +768,9 @@
       Personnage: 24,
       Lexique: 22,
       Région: 18,
+      Monstre: 16,
+      Artefact: 15,
+      Groupe: 14,
       Page: 4,
       Histoire: 3,
       Carte: 2,
@@ -791,7 +793,7 @@
   const renderResults = (resultsContainer, entries, query) => {
     const terms = getSearchTerms(query);
     if (!terms.length) {
-      setSearchMessage(resultsContainer, "krosmoz-search-empty", "Tapez un personnage ou un mot du lexique.");
+      setSearchMessage(resultsContainer, "krosmoz-search-empty", "Tapez un personnage, un monstre, un artefact ou un mot du lexique.");
       return;
     }
 
@@ -884,7 +886,7 @@
     layer.innerHTML = `
       <div class="krosmoz-search-panel">
         <div class="krosmoz-search-head">
-          <input class="krosmoz-search-field" type="search" autocomplete="off" placeholder="Personnage ou mot du lexique">
+          <input class="krosmoz-search-field" type="search" autocomplete="off" placeholder="Personnage, monstre, artefact…">
           <button class="krosmoz-search-close" type="button" aria-label="Fermer la recherche">×</button>
         </div>
         <div class="krosmoz-search-results" aria-live="polite">

@@ -1,0 +1,1460 @@
+[
+  {
+    "id": "adamai",
+    "image": "/assets/personnages/ADAMAI.webp",
+    "characterSlug": "adamai",
+    "status": "actif",
+    "focusX": 34.46,
+    "focusY": 56.04,
+    "focusDone": true
+  },
+  {
+    "id": "aerafal",
+    "image": "/assets/personnages/AERAFAL.webp",
+    "characterSlug": "aerafal",
+    "status": "actif",
+    "focusX": 22.52,
+    "focusY": 69.61,
+    "focusDone": true
+  },
+  {
+    "id": "agard",
+    "image": "/assets/personnages/AGARD.webp",
+    "characterSlug": "agard",
+    "status": "actif",
+    "focusX": 49.91,
+    "focusY": 50.22,
+    "focusDone": true
+  },
+  {
+    "id": "aguabrial",
+    "image": "/assets/personnages/AGUABRIAL.webp",
+    "characterSlug": "aguabrial",
+    "status": "actif",
+    "focusX": 64.95,
+    "focusY": 32,
+    "focusDone": true
+  },
+  {
+    "id": "alibert",
+    "image": "/assets/personnages/ALIBERT.webp",
+    "characterSlug": "alibert",
+    "status": "actif",
+    "focusX": 56.5,
+    "focusY": 12.61,
+    "focusDone": true
+  },
+  {
+    "id": "allister",
+    "image": "/assets/personnages/cartes/allister.webp",
+    "characterSlug": "allister",
+    "status": "actif",
+    "focusX": 49.5,
+    "focusY": 42.08,
+    "focusDone": true
+  },
+  {
+    "id": "amalia",
+    "image": "/assets/personnages/AMALIA.webp",
+    "characterSlug": "amalia-sheran-sharm",
+    "status": "actif",
+    "focusX": 49.29,
+    "focusY": 40.14,
+    "focusDone": true
+  },
+  {
+    "id": "anathar",
+    "image": "/assets/personnages/ANATHAR.webp",
+    "characterSlug": "anathar",
+    "status": "actif",
+    "focusX": 43.73,
+    "focusY": 36.65,
+    "focusDone": true
+  },
+  {
+    "id": "armant",
+    "image": "/assets/personnages/ARMANT.webp",
+    "characterSlug": "armant-sheran-sharm",
+    "status": "actif",
+    "focusX": 50,
+    "focusY": 50,
+    "focusDone": true
+  },
+  {
+    "id": "arpagone",
+    "image": "/assets/personnages/ARPAGONE.webp",
+    "characterSlug": "arpagone",
+    "status": "actif",
+    "focusX": 43.11,
+    "focusY": 34.32,
+    "focusDone": true
+  },
+  {
+    "id": "arty",
+    "image": "/assets/personnages/ARTY.webp",
+    "characterSlug": "arty",
+    "status": "actif",
+    "focusX": 48.88,
+    "focusY": 52.55,
+    "focusDone": true
+  },
+  {
+    "id": "atcham",
+    "image": "/assets/personnages/ATCHAM.webp",
+    "characterSlug": "atcham-crepin",
+    "status": "actif",
+    "focusX": 28.28,
+    "focusY": 28.12,
+    "focusDone": true
+  },
+  {
+    "id": "atone",
+    "image": "/assets/personnages/ATONE.webp",
+    "characterSlug": "atone",
+    "status": "actif",
+    "focusX": 49.29,
+    "focusY": 30.06,
+    "focusDone": true
+  },
+  {
+    "id": "aurora",
+    "image": "/assets/personnages/AURORA.webp",
+    "characterSlug": "aurora",
+    "status": "actif",
+    "focusX": 52.18,
+    "focusY": 49.06,
+    "focusDone": true
+  },
+  {
+    "id": "az",
+    "image": "/assets/personnages/cartes/az.webp",
+    "characterSlug": "az",
+    "status": "actif",
+    "focusX": 62.68,
+    "focusY": 47.89,
+    "focusDone": true
+  },
+  {
+    "id": "bakara-jurgen",
+    "image": "/assets/personnages/bakara-jurgen.webp",
+    "characterSlug": "bakara-jurgen",
+    "status": "actif",
+    "focusX": 58.35,
+    "focusY": 18.04,
+    "focusDone": true
+  },
+  {
+    "id": "balthazar",
+    "image": "/assets/personnages/cartes/balthazar.webp",
+    "characterSlug": "balthazar",
+    "status": "actif",
+    "focusX": 91.52,
+    "focusY": 69.99,
+    "focusDone": true
+  },
+  {
+    "id": "belladone",
+    "image": "/assets/personnages/BELLADONE.webp",
+    "characterSlug": "belladone",
+    "status": "actif",
+    "focusX": 50.12,
+    "focusY": 29.67,
+    "focusDone": true
+  },
+  {
+    "id": "biste",
+    "image": "/assets/personnages/BISTE.webp",
+    "characterSlug": "biste",
+    "status": "actif",
+    "focusX": 50.53,
+    "focusY": 36.26,
+    "focusDone": true
+  },
+  {
+    "id": "bolgrot",
+    "image": "/assets/personnages/BOLGROT.webp",
+    "characterSlug": "bolgrot",
+    "status": "actif",
+    "focusX": 36.32,
+    "focusY": 49.06,
+    "focusDone": true
+  },
+  {
+    "id": "bordegann",
+    "image": "/assets/personnages/BORDEGANN.webp",
+    "characterSlug": "bordegann",
+    "status": "actif",
+    "focusX": 51.35,
+    "focusY": 37.04,
+    "focusDone": true
+  },
+  {
+    "id": "bouillon",
+    "image": "/assets/personnages/BOUILLON.webp",
+    "characterSlug": "bouillon",
+    "status": "actif",
+    "focusX": 56.71,
+    "focusY": 34.71,
+    "focusDone": true
+  },
+  {
+    "id": "brumaire",
+    "image": "/assets/personnages/cartes/brumaire.webp",
+    "characterSlug": "brumaire",
+    "status": "actif",
+    "focusX": 82.87,
+    "focusY": 31.61,
+    "focusDone": true
+  },
+  {
+    "id": "bump",
+    "image": "/assets/personnages/BUMP.webp",
+    "characterSlug": "bump",
+    "status": "actif",
+    "focusX": 56.5,
+    "focusY": 17.65,
+    "focusDone": true
+  },
+  {
+    "id": "cadence",
+    "image": "/assets/personnages/CADENCE.webp",
+    "characterSlug": "cadence",
+    "status": "actif",
+    "focusX": 53.62,
+    "focusY": 44.41,
+    "focusDone": true
+  },
+  {
+    "id": "chaille",
+    "image": "/assets/personnages/CHAILLE.webp",
+    "characterSlug": "chaille",
+    "status": "actif",
+    "focusX": 44.14,
+    "focusY": 27.35,
+    "focusDone": true
+  },
+  {
+    "id": "chene-mou",
+    "image": "/assets/personnages/chene-mou.webp",
+    "characterSlug": "chene-mou",
+    "status": "actif",
+    "focusX": 48.67,
+    "focusY": 33.16,
+    "focusDone": true
+  },
+  {
+    "id": "chevalier-justice",
+    "image": "/assets/personnages/chevalier-justice.webp",
+    "characterSlug": "chevalier-justice",
+    "status": "actif",
+    "focusX": 37.76,
+    "focusY": 35.88,
+    "focusDone": true
+  },
+  {
+    "id": "chibi",
+    "image": "/assets/personnages/CHIBI.webp",
+    "characterSlug": "chibi",
+    "status": "actif",
+    "focusX": 54.85,
+    "focusY": 42.08,
+    "focusDone": true
+  },
+  {
+    "id": "cire-momore",
+    "image": "/assets/personnages/cire-momore.webp",
+    "characterSlug": "cire-momore",
+    "status": "actif",
+    "focusX": 50.53,
+    "focusY": 7.96,
+    "focusDone": true
+  },
+  {
+    "id": "cleophee",
+    "image": "/assets/personnages/CLEOPHEE.webp",
+    "characterSlug": "cleophee",
+    "status": "actif",
+    "focusX": 31.58,
+    "focusY": 41.3,
+    "focusDone": true
+  },
+  {
+    "id": "comte-harebourg",
+    "image": "/assets/personnages/comte-harebourg.webp",
+    "characterSlug": "comte-harebourg",
+    "status": "actif",
+    "focusX": 47.85,
+    "focusY": 37.81,
+    "focusDone": true
+  },
+  {
+    "id": "coqueline",
+    "image": "/assets/personnages/COQUELINE.webp",
+    "characterSlug": "coqueline",
+    "status": "actif",
+    "focusX": 59.59,
+    "focusY": 43.63,
+    "focusDone": true
+  },
+  {
+    "id": "corbeau-noir",
+    "image": "/assets/personnages/corbeau-noir.webp",
+    "characterSlug": "corbeau-noir",
+    "status": "actif",
+    "focusX": 58.77,
+    "focusY": 19.59,
+    "focusDone": true
+  },
+  {
+    "id": "cornu-mollu",
+    "image": "/assets/personnages/cornu-mollu.webp",
+    "characterSlug": "cornu-mollu",
+    "status": "actif",
+    "focusX": 77.1,
+    "focusY": 52.94,
+    "focusDone": true
+  },
+  {
+    "id": "dardondakal",
+    "image": "/assets/personnages/DARDONDAKAL.webp",
+    "characterSlug": "dardondakal",
+    "status": "actif",
+    "focusX": 61.86,
+    "focusY": 60.69,
+    "focusDone": true
+  },
+  {
+    "id": "dark-vlad",
+    "image": "/assets/personnages/dark-vlad.webp",
+    "characterSlug": "dark-vlad",
+    "status": "actif",
+    "focusX": 38.17,
+    "focusY": 47.12,
+    "focusDone": true
+  },
+  {
+    "id": "dathura",
+    "image": "/assets/personnages/DATHURA.webp",
+    "characterSlug": "dathura",
+    "status": "actif",
+    "focusX": 85.75,
+    "focusY": 9.9,
+    "focusDone": true
+  },
+  {
+    "id": "deesse-cra-banniere",
+    "image": "/assets/personnages/deesse-cra-banniere.webp",
+    "characterSlug": "deesse-cra",
+    "status": "actif",
+    "focusX": 36.52,
+    "focusY": 26.18,
+    "focusDone": true
+  },
+  {
+    "id": "deesse-cra",
+    "image": "/assets/personnages/deesse-cra.webp",
+    "characterSlug": "deesse-cra",
+    "status": "inactif",
+    "focusX": 33.84,
+    "focusY": 27.35,
+    "focusDone": false
+  },
+  {
+    "id": "deesse-eniripsa",
+    "image": "/assets/personnages/deesse-eniripsa.webp",
+    "characterSlug": "deesse-eniripsa",
+    "status": "actif",
+    "focusX": 43.11,
+    "focusY": 37.04,
+    "focusDone": true
+  },
+  {
+    "id": "deesse-feca",
+    "image": "/assets/personnages/deesse-feca.webp",
+    "characterSlug": "deesse-feca",
+    "status": "actif",
+    "focusX": 70.92,
+    "focusY": 20.75,
+    "focusDone": true
+  },
+  {
+    "id": "deesse-panda",
+    "image": "/assets/personnages/deesse-panda.webp",
+    "characterSlug": "deesse-panda",
+    "status": "actif",
+    "focusX": 49.91,
+    "focusY": 13,
+    "focusDone": true
+  },
+  {
+    "id": "deesse-sacrieur",
+    "image": "/assets/personnages/deesse-sacrieur.webp",
+    "characterSlug": "deesse-sacrieur",
+    "status": "actif",
+    "focusX": 53.82,
+    "focusY": 15.33,
+    "focusDone": true
+  },
+  {
+    "id": "desperia",
+    "image": "/assets/personnages/DESPERIA.webp",
+    "characterSlug": "desperia",
+    "status": "actif",
+    "focusX": 53.21,
+    "focusY": 41.3,
+    "focusDone": true
+  },
+  {
+    "id": "dieu-ecaflip",
+    "image": "/assets/personnages/dieu-ecaflip.webp",
+    "characterSlug": "dieu-ecaflip",
+    "status": "actif",
+    "focusX": 46.2,
+    "focusY": 21.14,
+    "focusDone": true
+  },
+  {
+    "id": "dieu-enutrof",
+    "image": "/assets/personnages/dieu-enutrof.webp",
+    "characterSlug": "dieu-enutrof",
+    "status": "actif",
+    "focusX": 53.21,
+    "focusY": 29.67,
+    "focusDone": true
+  },
+  {
+    "id": "dieu-iop-banniere",
+    "image": "/assets/personnages/dieu-iop-banniere.webp",
+    "characterSlug": "dieu-iop",
+    "status": "actif",
+    "focusX": 38.58,
+    "focusY": 39.75,
+    "focusDone": true
+  },
+  {
+    "id": "dieu-iop",
+    "image": "/assets/personnages/dieu-iop.webp",
+    "characterSlug": "dieu-iop",
+    "status": "inactif",
+    "focusX": 50,
+    "focusY": 50,
+    "focusDone": false
+  },
+  {
+    "id": "dieu-osamodas",
+    "image": "/assets/personnages/dieu-osamodas.webp",
+    "characterSlug": "dieu-osamodas",
+    "status": "actif",
+    "focusX": 56.5,
+    "focusY": 13.39,
+    "focusDone": true
+  },
+  {
+    "id": "dieu-ouginak",
+    "image": "/assets/personnages/dieu-ouginak.webp",
+    "characterSlug": "dieu-ouginak",
+    "status": "actif",
+    "focusX": 54.85,
+    "focusY": 21.92,
+    "focusDone": true
+  },
+  {
+    "id": "dieu-sadida",
+    "image": "/assets/personnages/dieu-sadida.webp",
+    "characterSlug": "dieu-sadida",
+    "status": "actif",
+    "focusX": 43.73,
+    "focusY": 44.79,
+    "focusDone": true
+  },
+  {
+    "id": "dieu-sram",
+    "image": "/assets/personnages/dieu-sram.webp",
+    "characterSlug": "dieu-sram",
+    "status": "actif",
+    "focusX": 44.55,
+    "focusY": 35.49,
+    "focusDone": true
+  },
+  {
+    "id": "dieu-xelor",
+    "image": "/assets/personnages/dieu-xelor.webp",
+    "characterSlug": "dieu-xelor",
+    "status": "actif",
+    "focusX": 53.21,
+    "focusY": 41.69,
+    "focusDone": true
+  },
+  {
+    "id": "djaul-2026",
+    "image": "/assets/personnages/DJAUL-2026.webp",
+    "characterSlug": "djaul",
+    "status": "actif",
+    "focusX": 44.35,
+    "focusY": 52.55,
+    "focusDone": true
+  },
+  {
+    "id": "djaul",
+    "image": "/assets/personnages/DJAUL-2026.webp",
+    "characterSlug": "djaul",
+    "status": "actif",
+    "focusX": 44.35,
+    "focusY": 51.38,
+    "focusDone": true
+  },
+  {
+    "id": "dragon-cochon",
+    "image": "/assets/personnages/dragon-cochon.webp",
+    "characterSlug": "dragon-cochon",
+    "status": "actif",
+    "focusX": 32.61,
+    "focusY": 5.63,
+    "focusDone": true
+  },
+  {
+    "id": "echo",
+    "image": "/assets/personnages/ECHO.webp",
+    "characterSlug": "echo",
+    "status": "actif",
+    "focusX": 51.35,
+    "focusY": 52.55,
+    "focusDone": true
+  },
+  {
+    "id": "elaine-encre-noir",
+    "image": "/assets/personnages/elaine-encre-noir.webp",
+    "characterSlug": "elaine-encre-noir",
+    "status": "actif",
+    "focusX": 74.42,
+    "focusY": 34.32,
+    "focusDone": true
+  },
+  {
+    "id": "elante",
+    "image": "/assets/personnages/ELANTE.webp",
+    "characterSlug": "elante",
+    "status": "actif",
+    "focusX": 75.86,
+    "focusY": 19.2,
+    "focusDone": true
+  },
+  {
+    "id": "elely",
+    "image": "/assets/personnages/ELELY.webp",
+    "characterSlug": "elely-de-percedal",
+    "status": "actif",
+    "focusX": 56.09,
+    "focusY": 57.2,
+    "focusDone": true
+  },
+  {
+    "id": "eliacube",
+    "image": "/assets/personnages/ELIACUBE.webp",
+    "characterSlug": null,
+    "status": "inactif",
+    "focusX": 50,
+    "focusY": 50,
+    "focusDone": false
+  },
+  {
+    "id": "eva",
+    "image": "/assets/personnages/EVA.webp",
+    "characterSlug": "evangelyne",
+    "status": "actif",
+    "focusX": 4.39,
+    "focusY": 42.08,
+    "focusDone": true
+  },
+  {
+    "id": "flopin",
+    "image": "/assets/personnages/FLOPIN.webp",
+    "characterSlug": "flopin-de-percedal",
+    "status": "actif",
+    "focusX": 44.35,
+    "focusY": 67.67,
+    "focusDone": true
+  },
+  {
+    "id": "frida-mofette",
+    "image": "/assets/personnages/frida-mofette.webp",
+    "characterSlug": "frida-mofette",
+    "status": "actif",
+    "focusX": 57.12,
+    "focusY": 56.81,
+    "focusDone": true
+  },
+  {
+    "id": "glip",
+    "image": "/assets/personnages/GLIP.webp",
+    "characterSlug": "glip",
+    "status": "actif",
+    "focusX": 62.47,
+    "focusY": 40.53,
+    "focusDone": true
+  },
+  {
+    "id": "goultard",
+    "image": "/assets/personnages/GOULTARD.webp",
+    "characterSlug": "goultard",
+    "status": "actif",
+    "focusX": 45.17,
+    "focusY": 27.73,
+    "focusDone": true
+  },
+  {
+    "id": "grand-dragon",
+    "image": "/assets/personnages/grand-dragon.webp",
+    "characterSlug": "grand-dragon",
+    "status": "actif",
+    "focusX": 67.42,
+    "focusY": 17.65,
+    "focusDone": true
+  },
+  {
+    "id": "grande-deesse",
+    "image": "/assets/personnages/grande-deesse.webp",
+    "characterSlug": "grande-deesse-eliatrope",
+    "status": "actif",
+    "focusX": 49.7,
+    "focusY": 42.47,
+    "focusDone": true
+  },
+  {
+    "id": "grougaloragran",
+    "image": "/assets/personnages/GROUGALORAGRAN.webp",
+    "characterSlug": "grougaloragran",
+    "status": "actif",
+    "focusX": 43.52,
+    "focusY": 40.14,
+    "focusDone": true
+  },
+  {
+    "id": "grougalorasalar",
+    "image": "/assets/personnages/GROUGALORASALAR.webp",
+    "characterSlug": "grougalorasalar",
+    "status": "actif",
+    "focusX": 16.54,
+    "focusY": 37.81,
+    "focusDone": true
+  },
+  {
+    "id": "gruffon",
+    "image": "/assets/personnages/GRUFFON.webp",
+    "characterSlug": "gruffon",
+    "status": "actif",
+    "focusX": 32.4,
+    "focusY": 52.94,
+    "focusDone": true
+  },
+  {
+    "id": "hecate",
+    "image": "/assets/personnages/cartes/hecate.webp",
+    "characterSlug": "hecate",
+    "status": "actif",
+    "focusX": 42.49,
+    "focusY": 51,
+    "focusDone": true
+  },
+  {
+    "id": "hyrkul",
+    "image": "/assets/personnages/HYRKUL.webp",
+    "characterSlug": "hyrkul",
+    "status": "actif",
+    "focusX": 51.97,
+    "focusY": 47.51,
+    "focusDone": true
+  },
+  {
+    "id": "ignemikhal",
+    "image": "/assets/personnages/IGNEMIKHAL.webp",
+    "characterSlug": "ignemikhal",
+    "status": "actif",
+    "focusX": 29.11,
+    "focusY": 61.85,
+    "focusDone": true
+  },
+  {
+    "id": "igole",
+    "image": "/assets/personnages/IGOLE.webp",
+    "characterSlug": "igole",
+    "status": "actif",
+    "focusX": 39.82,
+    "focusY": 69.99,
+    "focusDone": true
+  },
+  {
+    "id": "ilyzaelle",
+    "image": "/assets/personnages/cartes/ilyzaelle.webp",
+    "characterSlug": "ilyzaelle",
+    "status": "actif",
+    "focusX": 37.35,
+    "focusY": 32.39,
+    "focusDone": true
+  },
+  {
+    "id": "indie-delagrandaventure",
+    "image": "/assets/personnages/indie-delagrandaventure.webp",
+    "characterSlug": "indie-delagrandaventure",
+    "status": "actif",
+    "focusX": 83.28,
+    "focusY": 22.31,
+    "focusDone": true
+  },
+  {
+    "id": "jahash-jurgen",
+    "image": "/assets/personnages/jahash-jurgen.webp",
+    "characterSlug": "jahash-jurgen",
+    "status": "actif",
+    "focusX": 56.91,
+    "focusY": 57.98,
+    "focusDone": true
+  },
+  {
+    "id": "jiva-banniere",
+    "image": "/assets/personnages/jiva-banniere.webp",
+    "characterSlug": "jiva",
+    "status": "actif",
+    "focusX": 53.21,
+    "focusY": 71.16,
+    "focusDone": true
+  },
+  {
+    "id": "jiva",
+    "image": "/assets/personnages/jiva-banniere.webp",
+    "characterSlug": "jiva",
+    "status": "actif",
+    "focusX": 61.44,
+    "focusY": 57.2,
+    "focusDone": true
+  },
+  {
+    "id": "joris",
+    "image": "/assets/personnages/JORIS.webp",
+    "characterSlug": "joris-jurgen",
+    "status": "actif",
+    "focusX": 57.53,
+    "focusY": 87.44,
+    "focusDone": true
+  },
+  {
+    "id": "julith-abigor",
+    "image": "/assets/personnages/cartes/julith-abigor.webp",
+    "characterSlug": "julith-abigor",
+    "status": "actif",
+    "focusX": 38.58,
+    "focusY": 56.81,
+    "focusDone": true
+  },
+  {
+    "id": "kabrok",
+    "image": "/assets/personnages/KABROK.webp",
+    "characterSlug": "kabrok",
+    "status": "actif",
+    "focusX": 47.85,
+    "focusY": 33.55,
+    "focusDone": true
+  },
+  {
+    "id": "kali",
+    "image": "/assets/personnages/KALI.webp",
+    "characterSlug": "kali",
+    "status": "actif",
+    "focusX": 42.29,
+    "focusY": 42.47,
+    "focusDone": true
+  },
+  {
+    "id": "karn",
+    "image": "/assets/personnages/KARN.webp",
+    "characterSlug": "karn",
+    "status": "actif",
+    "focusX": 50.12,
+    "focusY": 56.81,
+    "focusDone": true
+  },
+  {
+    "id": "katar",
+    "image": "/assets/personnages/KATAR.webp",
+    "characterSlug": "katar",
+    "status": "actif",
+    "focusX": 51.97,
+    "focusY": 26.18,
+    "focusDone": true
+  },
+  {
+    "id": "kerubim",
+    "image": "/assets/personnages/KERUBIM.webp",
+    "characterSlug": "kerubim-crepin",
+    "status": "actif",
+    "focusX": 70.3,
+    "focusY": 11.45,
+    "focusDone": true
+  },
+  {
+    "id": "khan-karkass",
+    "image": "/assets/personnages/khan-karkass.webp",
+    "characterSlug": "khan-karkass",
+    "status": "actif",
+    "focusX": 33.43,
+    "focusY": 46.34,
+    "focusDone": true
+  },
+  {
+    "id": "kriss-la-krass",
+    "image": "/assets/personnages/kriss-la-krass.webp",
+    "characterSlug": "kriss-la-krass",
+    "status": "actif",
+    "focusX": 51.76,
+    "focusY": 41.3,
+    "focusDone": true
+  },
+  {
+    "id": "lancedur",
+    "image": "/assets/personnages/LANCEDUR.webp",
+    "characterSlug": "lancedur",
+    "status": "actif",
+    "focusX": 64.95,
+    "focusY": 21.53,
+    "focusDone": true
+  },
+  {
+    "id": "le-mmmmmmmmporg",
+    "image": "/assets/personnages/le-mmmmmmmmporg.webp",
+    "characterSlug": "monsieur-m",
+    "status": "actif",
+    "focusX": 48.67,
+    "focusY": 53.71,
+    "focusDone": true
+  },
+  {
+    "id": "lilotte",
+    "image": "/assets/personnages/LILOTTE.webp",
+    "characterSlug": "lilotte",
+    "status": "actif",
+    "focusX": 39.41,
+    "focusY": 41.3,
+    "focusDone": true
+  },
+  {
+    "id": "lokus",
+    "image": "/assets/personnages/LOKUS.webp",
+    "characterSlug": "lokus",
+    "status": "actif",
+    "focusX": 54.44,
+    "focusY": 47.89,
+    "focusDone": true
+  },
+  {
+    "id": "lou",
+    "image": "/assets/personnages/LOU.webp",
+    "characterSlug": "lou",
+    "status": "actif",
+    "focusX": 50.32,
+    "focusY": 61.08,
+    "focusDone": true
+  },
+  {
+    "id": "luis",
+    "image": "/assets/personnages/LUIS.webp",
+    "characterSlug": "luis",
+    "status": "actif",
+    "focusX": 49.29,
+    "focusY": 28.9,
+    "focusDone": true
+  },
+  {
+    "id": "madagaskan",
+    "image": "/assets/personnages/MADAGASKAN.webp",
+    "characterSlug": "madagaskan",
+    "status": "actif",
+    "focusX": 35.49,
+    "focusY": 51,
+    "focusDone": true
+  },
+  {
+    "id": "maimane",
+    "image": "/assets/personnages/cartes/maimane.webp",
+    "characterSlug": "maimane",
+    "status": "actif",
+    "focusX": 40.02,
+    "focusY": 36.26,
+    "focusDone": true
+  },
+  {
+    "id": "maskemane",
+    "image": "/assets/personnages/MASKEMANE.webp",
+    "characterSlug": "maskemane",
+    "status": "actif",
+    "focusX": 77.72,
+    "focusY": 49.83,
+    "focusDone": true
+  },
+  {
+    "id": "maude",
+    "image": "/assets/personnages/MAUDE.webp",
+    "characterSlug": "maude",
+    "status": "actif",
+    "focusX": 49.5,
+    "focusY": 63.79,
+    "focusDone": true
+  },
+  {
+    "id": "medoroziam",
+    "image": "/assets/personnages/MEDOROZIAM.webp",
+    "characterSlug": "medoroziam",
+    "status": "actif",
+    "focusX": 32.61,
+    "focusY": 62.24,
+    "focusDone": true
+  },
+  {
+    "id": "menalt",
+    "image": "/assets/personnages/cartes/menalt.webp",
+    "characterSlug": "menalt",
+    "status": "actif",
+    "focusX": 49.29,
+    "focusY": 54.49,
+    "focusDone": true
+  },
+  {
+    "id": "mina",
+    "image": "/assets/personnages/cartes/mina.webp",
+    "characterSlug": "mina",
+    "status": "actif",
+    "focusX": 52.59,
+    "focusY": 21.92,
+    "focusDone": true
+  },
+  {
+    "id": "miranda",
+    "image": "/assets/personnages/MIRANDA.webp",
+    "characterSlug": "miranda",
+    "status": "actif",
+    "focusX": 49.09,
+    "focusY": 46.34,
+    "focusDone": true
+  },
+  {
+    "id": "miss-moche",
+    "image": "/assets/personnages/miss-moche.webp",
+    "characterSlug": "les-miss-moches",
+    "status": "actif",
+    "focusX": 78.13,
+    "focusY": 84.34,
+    "focusDone": true
+  },
+  {
+    "id": "moon",
+    "image": "/assets/personnages/MOON.webp",
+    "characterSlug": "moon",
+    "status": "actif",
+    "focusX": 50,
+    "focusY": 50,
+    "focusDone": true
+  },
+  {
+    "id": "mouche",
+    "image": "/assets/personnages/MOUCHE.webp",
+    "characterSlug": "mouche",
+    "status": "actif",
+    "focusX": 69.48,
+    "focusY": 44.02,
+    "focusDone": true
+  },
+  {
+    "id": "moumoune",
+    "image": "/assets/personnages/MOUMOUNE.webp",
+    "characterSlug": "moumoune-stroud",
+    "status": "actif",
+    "focusX": 50.94,
+    "focusY": 50.61,
+    "focusDone": true
+  },
+  {
+    "id": "nimoda",
+    "image": "/assets/personnages/NIMODA.webp",
+    "characterSlug": "nimoda",
+    "status": "actif",
+    "focusX": 50,
+    "focusY": 50,
+    "focusDone": true
+  },
+  {
+    "id": "nox",
+    "image": "/assets/personnages/NOX.webp",
+    "characterSlug": "nox",
+    "status": "actif",
+    "focusX": 58.35,
+    "focusY": 46.73,
+    "focusDone": true
+  },
+  {
+    "id": "ogrest",
+    "image": "/assets/personnages/OGREST.webp",
+    "characterSlug": "ogrest",
+    "status": "actif",
+    "focusX": 49.09,
+    "focusY": 43.63,
+    "focusDone": true
+  },
+  {
+    "id": "ombrage",
+    "image": "/assets/personnages/OMBRAGE.webp",
+    "characterSlug": "ombrage",
+    "status": "actif",
+    "focusX": 49.91,
+    "focusY": 41.3,
+    "focusDone": true
+  },
+  {
+    "id": "ombre",
+    "image": "/assets/personnages/cartes/ombre.webp",
+    "characterSlug": "ombre",
+    "status": "actif",
+    "focusX": 49.29,
+    "focusY": 53.32,
+    "focusDone": true
+  },
+  {
+    "id": "orgonax",
+    "image": "/assets/personnages/ORGONAX.webp",
+    "characterSlug": "orgonax",
+    "status": "actif",
+    "focusX": 59.18,
+    "focusY": 29.28,
+    "focusDone": true
+  },
+  {
+    "id": "oropo",
+    "image": "/assets/personnages/OROPO.webp",
+    "characterSlug": "oropo",
+    "status": "actif",
+    "focusX": 29.52,
+    "focusY": 28.51,
+    "focusDone": true
+  },
+  {
+    "id": "otomai",
+    "image": "/assets/personnages/OTOMAI.webp",
+    "characterSlug": "otomai",
+    "status": "actif",
+    "focusX": 68.45,
+    "focusY": 35.49,
+    "focusDone": true
+  },
+  {
+    "id": "pandiego-de-la-vega",
+    "image": "/assets/personnages/pandiego-de-la-vega.webp",
+    "characterSlug": "pandiego-de-la-vega",
+    "status": "actif",
+    "focusX": 46.61,
+    "focusY": 27.73,
+    "focusDone": true
+  },
+  {
+    "id": "pandora",
+    "image": "/assets/personnages/PANDORA.webp",
+    "characterSlug": "pandora",
+    "status": "actif",
+    "focusX": 68.45,
+    "focusY": 47.89,
+    "focusDone": true
+  },
+  {
+    "id": "percimole",
+    "image": "/assets/personnages/PERCIMOLE.webp",
+    "characterSlug": "percimol",
+    "status": "actif",
+    "focusX": 40.23,
+    "focusY": 55.26,
+    "focusDone": true
+  },
+  {
+    "id": "phaeris",
+    "image": "/assets/personnages/PHAERIS.webp",
+    "characterSlug": "phaeris",
+    "status": "actif",
+    "focusX": 54.85,
+    "focusY": 35.1,
+    "focusDone": true
+  },
+  {
+    "id": "pin",
+    "image": "/assets/personnages/PIN.webp",
+    "characterSlug": "pin-de-percedal",
+    "status": "actif",
+    "focusX": 20.87,
+    "focusY": 63.4,
+    "focusDone": true
+  },
+  {
+    "id": "poo",
+    "image": "/assets/personnages/POO.webp",
+    "characterSlug": "poo",
+    "status": "actif",
+    "focusX": 45.58,
+    "focusY": 30.45,
+    "focusDone": true
+  },
+  {
+    "id": "pouchecot",
+    "image": "/assets/personnages/cartes/pouchecot.webp",
+    "characterSlug": "pouchecot",
+    "status": "actif",
+    "focusX": 45.58,
+    "focusY": 46.73,
+    "focusDone": true
+  },
+  {
+    "id": "prince-adale",
+    "image": "/assets/personnages/prince-adale.webp",
+    "characterSlug": "prince-adale",
+    "status": "actif",
+    "focusX": 60.41,
+    "focusY": 30.45,
+    "focusDone": true
+  },
+  {
+    "id": "prince-de-brakmar",
+    "image": "/assets/personnages/prince-de-brakmar.webp",
+    "characterSlug": "prince-de-brakmar",
+    "status": "actif",
+    "focusX": 63.3,
+    "focusY": 61.46,
+    "focusDone": true
+  },
+  {
+    "id": "prysmaradoth",
+    "image": "/assets/regions/incarnam/incarnam.webp",
+    "characterSlug": "prysmaradoth",
+    "status": "actif",
+    "focusX": 35.08,
+    "focusY": 69.99,
+    "focusDone": true
+  },
+  {
+    "id": "qilby",
+    "image": "/assets/personnages/QILBY.webp",
+    "characterSlug": "qilby",
+    "status": "actif",
+    "focusX": 51.35,
+    "focusY": 56.42,
+    "focusDone": true
+  },
+  {
+    "id": "rasha",
+    "image": "/assets/personnages/RASHA.webp",
+    "characterSlug": "rasha",
+    "status": "actif",
+    "focusX": 59.18,
+    "focusY": 23.08,
+    "focusDone": true
+  },
+  {
+    "id": "rathrosk",
+    "image": "/assets/personnages/cartes/rathrosk.webp",
+    "characterSlug": "rathrosk",
+    "status": "actif",
+    "focusX": 63.5,
+    "focusY": 47.51,
+    "focusDone": true
+  },
+  {
+    "id": "raval",
+    "image": "/assets/personnages/cartes/raval.webp",
+    "characterSlug": "raval",
+    "status": "actif",
+    "focusX": 47.64,
+    "focusY": 54.49,
+    "focusDone": true
+  },
+  {
+    "id": "razortemps",
+    "image": "/assets/personnages/RAZORTEMPS.webp",
+    "characterSlug": "razortemps",
+    "status": "actif",
+    "focusX": 57.94,
+    "focusY": 48.67,
+    "focusDone": true
+  },
+  {
+    "id": "reines-de-bonta",
+    "image": "/assets/personnages/reines-de-bonta.webp",
+    "characterSlug": "reines-de-bonta",
+    "status": "actif",
+    "focusX": 44.35,
+    "focusY": 77.36,
+    "focusDone": true
+  },
+  {
+    "id": "remington-grany-smisse",
+    "image": "/assets/personnages/remington-grany-smisse.webp",
+    "characterSlug": "remington-smisse",
+    "status": "actif",
+    "focusX": 35.29,
+    "focusY": 56.04,
+    "focusDone": true
+  },
+  {
+    "id": "ripulse",
+    "image": "/assets/personnages/RIPULSE.webp",
+    "characterSlug": "ripulse",
+    "status": "actif",
+    "focusX": 45.17,
+    "focusY": 36.65,
+    "focusDone": true
+  },
+  {
+    "id": "roi-osamodas",
+    "image": "/assets/personnages/roi-osamodas.webp",
+    "characterSlug": "roi-osamodas",
+    "status": "actif",
+    "focusX": 39.82,
+    "focusY": 39.75,
+    "focusDone": true
+  },
+  {
+    "id": "roi-sheran-sharm",
+    "image": "/assets/personnages/roi-sheran-sharm.webp",
+    "characterSlug": "roi-sheran-sharm",
+    "status": "actif",
+    "focusX": 53.82,
+    "focusY": 47.89,
+    "focusDone": true
+  },
+  {
+    "id": "rosal",
+    "image": "/assets/personnages/cartes/rosal.webp",
+    "characterSlug": "rosal",
+    "status": "actif",
+    "focusX": 44.14,
+    "focusY": 41.3,
+    "focusDone": true
+  },
+  {
+    "id": "rotalstrom",
+    "image": "/assets/personnages/ROTALSTROM.webp",
+    "characterSlug": "rotalstrom",
+    "status": "actif",
+    "focusX": 52.59,
+    "focusY": 38.98,
+    "focusDone": true
+  },
+  {
+    "id": "rubilax",
+    "image": "/assets/personnages/RUBILAX.webp",
+    "characterSlug": "rubilax",
+    "status": "actif",
+    "focusX": 63.3,
+    "focusY": 28.12,
+    "focusDone": true
+  },
+  {
+    "id": "ruel",
+    "image": "/assets/personnages/RUEL.webp",
+    "characterSlug": "ruel-stroud",
+    "status": "actif",
+    "focusX": 42.08,
+    "focusY": 55.26,
+    "focusDone": true
+  },
+  {
+    "id": "rushu",
+    "image": "/assets/personnages/RUSHU.webp",
+    "characterSlug": "rushu",
+    "status": "actif",
+    "focusX": 53,
+    "focusY": 41.69,
+    "focusDone": true
+  },
+  {
+    "id": "shinonome",
+    "image": "/assets/personnages/SHINONOME.webp",
+    "characterSlug": "shinonome",
+    "status": "actif",
+    "focusX": 52.59,
+    "focusY": 47.12,
+    "focusDone": true
+  },
+  {
+    "id": "sidaire",
+    "image": "/assets/personnages/SIDAIRE.webp",
+    "characterSlug": "sidaire",
+    "status": "actif",
+    "focusX": 79.16,
+    "focusY": 49.06,
+    "focusDone": true
+  },
+  {
+    "id": "silouate",
+    "image": "/assets/personnages/cartes/silouate.webp",
+    "characterSlug": "silouate",
+    "status": "actif",
+    "focusX": 52.59,
+    "focusY": 52.94,
+    "focusDone": true
+  },
+  {
+    "id": "silvosse",
+    "image": "/assets/personnages/cartes/silvosse.webp",
+    "characterSlug": "silvosse",
+    "status": "actif",
+    "focusX": 49.09,
+    "focusY": 39.75,
+    "focusDone": true
+  },
+  {
+    "id": "simone",
+    "image": "/assets/personnages/SIMONE.webp",
+    "characterSlug": "simone",
+    "status": "actif",
+    "focusX": 69.89,
+    "focusY": 51.38,
+    "focusDone": true
+  },
+  {
+    "id": "sipho",
+    "image": "/assets/personnages/SIPHO.webp",
+    "characterSlug": "sipho",
+    "status": "actif",
+    "focusX": 53.41,
+    "focusY": 59.53,
+    "focusDone": true
+  },
+  {
+    "id": "solar",
+    "image": "/assets/personnages/cartes/solar.webp",
+    "characterSlug": "solar",
+    "status": "actif",
+    "focusX": 45.38,
+    "focusY": 23.86,
+    "focusDone": true
+  },
+  {
+    "id": "sumens",
+    "image": "/assets/personnages/cartes/sumens.webp",
+    "characterSlug": "sumens",
+    "status": "actif",
+    "focusX": 59.38,
+    "focusY": 52.55,
+    "focusDone": true
+  },
+  {
+    "id": "terrakourial",
+    "image": "/assets/personnages/TERRAKOURIAL.webp",
+    "characterSlug": "terrakourial",
+    "status": "actif",
+    "focusX": 63.71,
+    "focusY": 46.34,
+    "focusDone": true
+  },
+  {
+    "id": "thanatena",
+    "image": "/assets/personnages/cartes/thanatena.webp",
+    "characterSlug": "thanatena",
+    "status": "actif",
+    "focusX": 48.67,
+    "focusY": 49.83,
+    "focusDone": true
+  },
+  {
+    "id": "toross",
+    "image": "/assets/personnages/TOROSS.webp",
+    "characterSlug": "toross-mordal",
+    "status": "actif",
+    "focusX": 66.39,
+    "focusY": 26.18,
+    "focusDone": true
+  },
+  {
+    "id": "toxine",
+    "image": "/assets/personnages/TOXINE.webp",
+    "characterSlug": "toxine",
+    "status": "actif",
+    "focusX": 45.38,
+    "focusY": 51,
+    "focusDone": true
+  },
+  {
+    "id": "tristepin",
+    "image": "/assets/personnages/TRISTEPIN.webp",
+    "characterSlug": "tristepin",
+    "status": "actif",
+    "focusX": 61.86,
+    "focusY": 30.84,
+    "focusDone": true
+  },
+  {
+    "id": "uk-not-allag",
+    "image": "/assets/personnages/uk-not-allag.webp",
+    "characterSlug": "uk-not-allag",
+    "status": "actif",
+    "focusX": 78.95,
+    "focusY": 14.94,
+    "focusDone": true
+  },
+  {
+    "id": "ulgrude",
+    "image": "/assets/personnages/cartes/ulgrude.webp",
+    "characterSlug": "ulgrude",
+    "status": "actif",
+    "focusX": 47.64,
+    "focusY": 47.51,
+    "focusDone": true
+  },
+  {
+    "id": "ush-galesh",
+    "image": "/assets/personnages/ush-galesh.webp",
+    "characterSlug": "ush-galesh",
+    "status": "actif",
+    "focusX": 47.64,
+    "focusY": 38.2,
+    "focusDone": true
+  },
+  {
+    "id": "vampyro",
+    "image": "/assets/personnages/VAMPYRO.webp",
+    "characterSlug": "vampyro",
+    "status": "actif",
+    "focusX": 58.15,
+    "focusY": 54.1,
+    "focusDone": true
+  },
+  {
+    "id": "wa-wabbit",
+    "image": "/assets/personnages/wa-wabbit.webp",
+    "characterSlug": "wa-wabbit",
+    "status": "actif",
+    "focusX": 70.71,
+    "focusY": 45.57,
+    "focusDone": true
+  },
+  {
+    "id": "xav-le-boulanger",
+    "image": "/assets/personnages/xav-le-boulanger.webp",
+    "characterSlug": "xav-le-boulanger",
+    "status": "actif",
+    "focusX": 57.32,
+    "focusY": 50.61,
+    "focusDone": true
+  },
+  {
+    "id": "yrehn",
+    "image": "/assets/personnages/YREHN.webp",
+    "characterSlug": "yrehn",
+    "status": "actif",
+    "focusX": 56.09,
+    "focusY": 49.83,
+    "focusDone": true
+  },
+  {
+    "id": "yugo",
+    "image": "/assets/personnages/YUGO.webp",
+    "characterSlug": "yugo",
+    "status": "actif",
+    "focusX": 48.88,
+    "focusY": 19.98,
+    "focusDone": true
+  }
+]

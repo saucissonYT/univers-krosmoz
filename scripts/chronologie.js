@@ -8,7 +8,10 @@
 /*
   Chronologie principale du Krosmoz.
   Les événements vivent ici: le HTML garde seulement les conteneurs et les filtres.
+  La frise (sections d'ère, filtres, fond au scroll) est construite par
+  scripts/timeline-engine.js, chargé avant ce fichier.
 */
+
 // Base de données locale de la chronologie.
 // Chaque entrée décrit une carte/événement affiché dans la timeline.
 // Données principales utilisées pour construire la frise.
@@ -142,7 +145,7 @@ const events = [
     date: "An 790 – 832",
     title: "Reconstruction du Monde",
     preview: "Sadida et Osamodas relancent vie végétale et animale. Reformation des 4 Nations.",
-    details: ["Sadida et Osamodas relancent la vie végétale et animale.", "Don des Havre-Sacs par Enutrof.", "Reformation des 4 Nations + Astrub.", "Les Dieux se retirent partiellement.", "Apparition des Membres de Clan (protection des écosystèmes).", "Guerre des Steamers.", "Sram verrouille Srambad."],
+    details: ["Sadida et Osamodas relancent la vie végétale et animale.", "Don des Havre-Sacs par Énutrof.", "Reformation des 4 Nations + Astrub.", "Les Dieux se retirent partiellement.", "Apparition des Membres de Clan (protection des écosystèmes).", "Guerre des Steamers.", "Sram verrouille Srambad."],
     major: false
   },
   {
@@ -307,45 +310,7 @@ const events = [
   }
 ];
 
-// Libellés affichés pour les différentes ères.
-const eraLabels = {
-  primitif: { label: "Ère Primitive", cls: "primitif" },
-  dofus: { label: "Âge des Dofus", cls: "dofus" },
-  wakfu: { label: "Ère du Wakfu", cls: "wakfu" },
-  waven: { label: "Ère du Waven", cls: "waven" }
-};
-
-// Classes ajoutées aux conteneurs d'ère. Elles permettent au CSS de garder une ligne verticale par section.
-const eraBgClass = {
-  primitif: 'era-bg-primitif',
-  dofus: 'era-bg-dofus',
-  wakfu: 'era-bg-wakfu',
-  waven: 'era-bg-waven'
-};
-
-// Etat de rendu partage par les handlers: filtre actif, titres visibles et throttle requestAnimationFrame.
-
-let currentFilter = 'all';
-let allEraTitleAnchors = [];
-let scrollFramePending = false;
-
-function escapeHtml(value) {
-  return String(value ?? '').replace(/[&<>"']/g, char => ({
-    '&': '&amp;',
-    '<': '&lt;',
-    '>': '&gt;',
-    '"': '&quot;',
-    "'": '&#39;'
-  }[char]));
-}
-
-function normalizeText(value) {
-  return String(value ?? '')
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase();
-}
-
+// Cartes « fiche Histoire » liées à certains événements de la frise.
 const historyCards = [
   {
     match: title => title.includes('krosmoz'),
@@ -356,7 +321,7 @@ const historyCards = [
   {
     match: title => title.includes('nécromonde'),
     href: '../histoire/histoire-necromonde',
-    image: '../../assets/histoire/illustrations/necromonde.webp',
+    image: '../../assets/regions/necromonde/necromonde.webp',
     alt: 'Paysage du Nécromonde'
   },
   {
@@ -374,7 +339,7 @@ const historyCards = [
   {
     match: title => title.includes("chaos d'ogrest"),
     href: '../histoire/histoire-chaos-ogrest',
-    image: '../../assets/histoire/illustrations/mont-zinit.webp',
+    image: '../../assets/personnages/OGREST.webp',
     alt: "Le Mont Zinit, lieu du Chaos d'Ogrest"
   },
   {
@@ -408,104 +373,124 @@ function getHistoryCard(event) {
   return historyCards.find(card => card.match(title)) || null;
 }
 
-// Active le bon fond visuel selon l'ère sélectionnée.
-
-function setActiveBackground(filter) {
-  const bgMap = {
-    primitif: document.getElementById('bg-primitif'),
-    dofus: document.getElementById('bg-dofus'),
-    wakfu: document.getElementById('bg-wakfu'),
-    waven: document.getElementById('bg-waven')
-  };
-
-  Object.values(bgMap).forEach(bg => bg.classList.remove('active'));
-
-  if (filter === 'all') {
-    bgMap.primitif.classList.add('active');
-    return;
-  }
-
-  if (bgMap[filter]) {
-    bgMap[filter].classList.add('active');
-  }
+function normalizeText(value) {
+  return window.KROSMOZ?.helpers?.normalize?.(value) ?? String(value ?? '');
 }
 
-// En vue "Toutes les ères", le fond change en fonction de la position réelle dans la page.
-function syncBackgroundWithScroll() {
-  if (currentFilter !== 'all' || allEraTitleAnchors.length === 0) {
-    return;
-  }
-
-  const bottomThreshold = 24;
-  const reachedBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - bottomThreshold;
-
-  if (reachedBottom) {
-    setActiveBackground(allEraTitleAnchors[allEraTitleAnchors.length - 1].dataset.era);
-    return;
-  }
-
-  const activationLine = window.innerHeight * 0.35;
-  let activeEra = allEraTitleAnchors[0].dataset.era;
-
-  allEraTitleAnchors.forEach(anchor => {
-    if (anchor.getBoundingClientRect().top <= activationLine) {
-      activeEra = anchor.dataset.era;
-    }
-  });
-
-  setActiveBackground(activeEra);
+// Ouvre ou ferme les détails d'un événement dans la vue multi-cartes.
+function toggleExp(id) {
+  const el = document.getElementById(id);
+  el.classList.toggle('open');
 }
 
-function requestScrollBackgroundSync() {
-  // Évite de recalculer le fond à chaque événement scroll natif; un calcul par frame suffit.
-  if (scrollFramePending) {
-    return;
+/*
+  Mapping titre → image pour la frise horizontale.
+  Les images proviennent des fiches Histoire (historyCards) ou des fonds d'ère.
+*/
+const EVENT_IMAGES = {
+  'Naissance du Krosmoz': '../../assets/histoire/illustrations/age-primitif-illu.webp',
+  'Naissance des Éliatropes & Déclin': '../../assets/histoire/illustrations/age-primitif-illu.webp',
+  'Naissance du Nécromonde': '../../assets/regions/necromonde/necromonde.webp',
+  'Renaissance du Monde': '../../assets/histoire/illustrations/age-primitif-illu.webp',
+  'Ère Mythique — Peuplement & Légendes': '../../assets/histoire/illustrations/age-primitif-illu.webp',
+  "Création du Temps — L'Horloge Divine": '../../assets/histoire/illustrations/dofus-illu.webp',
+  'Manigances de Djaul': '../../assets/histoire/illustrations/aurore-pourpre.webp',
+  'Grandes Guerres & Âge des Héros': '../../assets/histoire/illustrations/dofus-illu.webp',
+  'Royaumes & Désastres': '../../assets/histoire/illustrations/dofus-illu.webp',
+  "Naissance d'Ogrest": '../../assets/personnages/OGREST.webp',
+  'Portails vers Enutrosor': '../../assets/histoire/illustrations/dofus-illu.webp',
+  'Frigost & Fratrie des Oubliés': '../../assets/histoire/illustrations/dofus-illu.webp',
+  "Chaos d'Ogrest": '../../assets/personnages/OGREST.webp',
+  "Début de l'Ère du Wakfu": '../../assets/histoire/illustrations/wakfu-illu.webp',
+  'Reconstruction du Monde': '../../assets/histoire/illustrations/wakfu-illu.webp',
+  'Retour des Éliatropes & Confrérie du Tofu': '../../assets/histoire/illustrations/wakfu-illu.webp',
+  'Mont Zinit & Dimensions': '../../assets/histoire/illustrations/wakfu-illu.webp',
+  'Un Jour Sans Fin': '../../assets/histoire/illustrations/wakfu-illu.webp',
+  'Saisons 1 & 2 de Wakfu': '../../assets/histoire/illustrations/wakfu-illu.webp',
+  'OAV Wakfu — Yugo Dieu': '../../assets/histoire/illustrations/wakfu-illu.webp',
+  'Saison 3 — Guerre contre la Fratrie': '../../assets/histoire/illustrations/wakfu-illu.webp',
+  'Retour de la Grande Déesse Éliatrope': '../../assets/histoire/illustrations/wakfu-illu.webp',
+  "Saison 4 — L'Invasion des Nécromes": '../../assets/histoire/illustrations/wakfu-illu.webp',
+  "Saison 5 — La Revanche du Comte Harebourg": '../../assets/histoire/illustrations/wakfu-illu.webp',
+  'Wakfu — La Grande Vague': '../../assets/histoire/illustrations/la-source.webp',
+  'Évènements du MMO Waven': '../../assets/histoire/illustrations/waven-illu.webp',
+  'Lancedur — Fin de la Malédiction': '../../assets/histoire/illustrations/waven-illu.webp',
+  "Bestiale : Yrehn et l'élante": '../../assets/histoire/illustrations/waven-illu.webp',
+  "L'Ère de la Piraterie": '../../assets/histoire/illustrations/ere-piraterie.webp',
+  'Coming Soon…': '../../assets/histoire/illustrations/waven-illu.webp'
+};
+
+const ERA_FALLBACK_IMAGES = {
+  primitif: '../../assets/chronologie/bg-primitive.webp',
+  dofus: '../../assets/chronologie/bg-dofus.webp',
+  wakfu: '../../assets/chronologie/bg-wakfu.webp',
+  waven: '../../assets/chronologie/bg-waven.webp'
+};
+
+// Attribue une image à chaque événement qui n'en a pas encore.
+events.forEach((ev) => {
+  if (!ev.image) {
+    ev.image = EVENT_IMAGES[ev.title] || ERA_FALLBACK_IMAGES[ev.era] || '../../assets/chronologie/bg-wakfu.webp';
   }
+});
 
-  scrollFramePending = true;
-  window.requestAnimationFrame(() => {
-    scrollFramePending = false;
-    syncBackgroundWithScroll();
-  });
-}
-
-// Reconstruit entièrement la timeline selon le filtre courant.
-// On repart de zéro à chaque changement pour garder un DOM propre et prévisible.
-
-function buildTimeline(filter) {
-  currentFilter = filter;
-  const tl = document.getElementById('timeline');
-  tl.innerHTML = '';
-  setActiveBackground(filter);
-  const shouldAutoExpand = filter !== 'all';
-  let currentEra = null;
-  let eraWrap = null;
-  let idx = 0;
-
-  events.forEach(ev => {
-    if (filter !== 'all' && ev.era !== filter) return;
-
-    if (ev.era !== currentEra) {
-      // À chaque changement d'ère, on ajoute un titre puis un wrapper pour regrouper ses événements.
-      currentEra = ev.era;
-
-      const titleWrap = document.createElement('div');
-      titleWrap.className = 'era-title-wrap';
-      titleWrap.dataset.era = ev.era;
-      titleWrap.innerHTML = `<span class="era-title ${escapeHtml(eraLabels[ev.era].cls)}">${escapeHtml(eraLabels[ev.era].label)}</span>`;
-      tl.appendChild(titleWrap);
-
-      eraWrap = document.createElement('div');
-      eraWrap.className = `era-bg ${eraBgClass[ev.era]}`;
-      tl.appendChild(eraWrap);
-    }
-
-    const eventIndex = idx;
-    const isOdd = eventIndex % 2 === 0;
-    const div = document.createElement('div');
-    div.className = `event ${ev.era}`;
-    div.style.animationDelay = (eventIndex * 0.06) + 's';
+window.KROSMOZ.timelineEngine({
+  containerId: 'timeline',
+  layout: 'horizontal-scroll',
+  // Fond FIXE de la transition cascade (l'image sera fournie par l'utilisateur).
+  cascadeBg: '../../assets/chronologie/cascade-bg.webp',
+  horizontalHeader: {
+    kicker: '',
+    title: 'Chronologies',
+    description: '',
+    tiles: [
+      {
+        href: '/pages/chronologies/chronologie-historique',
+        aria: 'Ouvrir la chronologie historique',
+        label: 'Univers Krosmoz',
+        title: 'Histoire',
+        image: '../../assets/histoire/illustrations/age-primitif-illu.webp'
+      },
+      {
+        href: '/pages/chronologies/chronologie-oeuvres',
+        aria: 'Ouvrir la chronologie des œuvres',
+        label: 'Animation · Jeux · Webtoon',
+        title: 'Œuvres',
+        image: '../../assets/oeuvres/oeuvres-hero-banner.webp'
+      }
+    ]
+  },
+  data: events,
+  animationDelayMs: 60,
+  readUrlParam: true,
+  renderCard: (ev, eventIndex, { shouldAutoExpand, escapeHtml, layout }) => {
     const historyCard = getHistoryCard(ev);
+    const ERA_LABELS = {
+      primitif: 'Ère Primitive',
+      dofus: 'Âge des Dofus',
+      wakfu: 'Ère du Wakfu',
+      waven: 'Ère du Waven'
+    };
+    const eraLabel = ERA_LABELS[ev.era] || ev.era;
+
+    // Mode frise horizontale/verticale à cartes images (.krosmoz-timeline).
+    if (layout === 'horizontal-scroll') {
+      const innerHtml = `
+        <span class="timeline-era">${escapeHtml(eraLabel)}</span>
+        <h3>${escapeHtml(ev.title)}</h3>
+        <p>${escapeHtml(ev.preview)}</p>`;
+
+      if (historyCard) {
+        return {
+          html: `<a class="timeline-content" href="${escapeHtml(historyCard.href)}" aria-label="Ouvrir la fiche Histoire : ${escapeHtml(ev.title)}">${innerHtml}</a>`
+        };
+      }
+
+      return { html: `<div class="timeline-content">${innerHtml}</div>` };
+    }
+
+    // Mode vertical classique (frise gauche/droite).
+    const isOdd = eventIndex % 2 === 0;
     const historyMediaHtml = historyCard ? `
       <div class="event-history-media" aria-hidden="true">
         <img src="${escapeHtml(historyCard.image)}" alt="" loading="lazy" decoding="async">
@@ -522,79 +507,22 @@ function buildTimeline(filter) {
       </div>`;
 
     const contentClass = `event-content${shouldAutoExpand ? ' static-open' : ''}${historyCard ? ' has-history-link' : ''}`;
-    const contentOpen = historyCard
-      ? `<a class="${contentClass}" href="${escapeHtml(historyCard.href)}" aria-label="Ouvrir la fiche Histoire : ${escapeHtml(ev.title)}">`
-      : `<div class="${contentClass}">`;
-    const contentClose = historyCard ? '</a>' : '</div>';
 
-    if (isOdd) {
-      div.innerHTML = `
-        ${contentOpen}${contentHtml}${contentClose}
-        <div class="event-dot-col"><div class="event-dot ${ev.era}${ev.major ? ' major' : ''}"></div></div>
-        <div class="event-empty"></div>`;
-    } else {
-      div.innerHTML = `
-        <div class="event-empty"></div>
-        <div class="event-dot-col"><div class="event-dot ${ev.era}${ev.major ? ' major' : ''}"></div></div>
-        ${contentOpen}${contentHtml}${contentClose}`;
+    if (historyCard) {
+      return {
+        html: `
+          <a class="${contentClass}" href="${escapeHtml(historyCard.href)}" aria-label="Ouvrir la fiche Histoire : ${escapeHtml(ev.title)}">${contentHtml}</a>`
+      };
     }
 
-    if (!shouldAutoExpand && !historyCard) {
+    if (!shouldAutoExpand) {
       // Pas de onclick inline: le comportement reste dans le JS, le DOM généré reste déclaratif.
-      div.querySelector('.event-content').addEventListener('click', () => toggleExp(`exp-${eventIndex}`));
+      return {
+        html: `<div class="${contentClass}">${contentHtml}</div>`,
+        onClick: () => toggleExp(`exp-${eventIndex}`)
+      };
     }
 
-    eraWrap.appendChild(div);
-    idx++;
-  });
-
-  if (filter === 'all' && events.length > 0) {
-    // Petite extension en bas pour laisser le dernier fond respirer jusqu'au bas de page.
-    const tail = document.createElement('div');
-    tail.className = 'timeline-tail';
-    tl.appendChild(tail);
+    return { html: `<div class="${contentClass}">${contentHtml}</div>` };
   }
-
-  allEraTitleAnchors = Array.from(document.querySelectorAll('.era-title-wrap[data-era]'));
-  requestScrollBackgroundSync();
-}
-
-// Ouvre ou ferme les détails d'un événement dans la vue multi-cartes.
-function toggleExp(id) {
-  const el = document.getElementById(id);
-  el.classList.toggle('open');
-}
-
-// Synchronise l'état visuel des boutons avec le filtre actuellement appliqué.
-function setActiveEraButton(filter) {
-  document.querySelectorAll('.era-btn').forEach(btn => {
-    btn.classList.toggle('active', btn.dataset.filter === filter);
-  });
-}
-
-document.querySelectorAll('.era-btn').forEach(btn => {
-  btn.addEventListener('click', () => {
-    setActiveEraButton(btn.dataset.filter);
-    buildTimeline(btn.dataset.filter);
-  });
 });
-
-document.querySelectorAll('[data-nav-filter]').forEach(btn => {
-  btn.addEventListener('click', () => {
-    const filter = btn.dataset.navFilter;
-    setActiveEraButton(filter);
-    buildTimeline(filter);
-  });
-});
-
-window.addEventListener('scroll', requestScrollBackgroundSync, { passive: true });
-window.addEventListener('resize', requestScrollBackgroundSync);
-
-// Lecture du paramètre d’URL au chargement de la page.
-const initialFilter = (() => {
-  const era = new URLSearchParams(window.location.search).get('era');
-  return eraLabels[era] ? era : 'all';
-})();
-
-setActiveEraButton(initialFilter);
-buildTimeline(initialFilter);

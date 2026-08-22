@@ -13,11 +13,7 @@
   const backToTop = document.querySelector(".back-to-top");
   const entriesData = Array.isArray(window.KROSMOZ_LEXICON_ENTRIES) ? window.KROSMOZ_LEXICON_ENTRIES : [];
 
-  const normalizeSearch = (value) => (value || "")
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .replace(/['\u2019]/g, "")
-    .toLowerCase();
+  const normalizeSearch = (value) => window.KROSMOZ?.helpers?.normalizeSearch?.(value) ?? String(value || "");
 
   const slugifyLexiconEntry = (value) => normalizeSearch(value)
     .replace(/[^a-z0-9]+/g, "-")

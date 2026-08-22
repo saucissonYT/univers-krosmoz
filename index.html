@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr" class="home-page">
 <head>
 <meta charset="UTF-8">
@@ -22,209 +22,85 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=Crimson+Text:wght@400;600&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles/common.css">
-<link rel="stylesheet" href="styles/accueil/accueil.css?v=111">
+<link rel="stylesheet" href="assets/fonts/fonts.css?v=5dd475fbfa">
+<link rel="stylesheet" href="styles/common.css?v=8fb96787a3">
+<link rel="stylesheet" href="styles/legal-notice.css?v=f8b829299c">
+<link rel="stylesheet" href="styles/accueil/accueil.css?v=709a7abbb5">
 
 <script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"WebSite","name":"Accueil | Univers Krosmoz","headline":"Accueil | Univers Krosmoz","description":"Univers Krosmoz vous ouvre les portes du Monde des Douze : histoires, personnages, artefacts, régions et chronologies de Dofus, Wakfu et Waven.","url":"https://univers-krosmoz.fr/","image":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"},"publisher":{"@type":"Organization","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}}}</script>
-<script src="scripts/site-common.js" defer></script>
-<script src="scripts/home-meryde.js?v=4" defer></script>
+<script src="scripts/site-common.js?v=040d987118" defer></script>
+<script src="scripts/home-meryde.js?v=777f319420" defer></script>
+<script src="scripts/trending-display.js?v=ebbc751e49" defer></script>
 </head>
 <body>
 <header data-site-header></header>
-<div class="home-page-progress" role="progressbar" aria-label="Progression de la page" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
-  <span data-home-progress></span>
-</div>
 <main class="home-main">
   <section class="character-rail-section" aria-label="Personnages principaux">
     <div class="character-rail" data-character-rail></div>
-    <span class="home-scroll-indicator home-scroll-indicator-below" aria-hidden="true">SCROLL</span>
   </section>
 
-  <section class="home-category-band home-band-history" aria-labelledby="home-history-title">
-    <div class="home-band-link" aria-label="Histoire du Krosmoz">
-      <span class="home-band-media" aria-hidden="true"></span>
-      <span class="home-band-content">
-        <a class="home-history-title-link" href="pages/histoire/histoire-krosmoz.html" aria-label="Aller à la catégorie histoire">
-          <strong id="home-history-title">L'HISTOIRE DU KROSMOZ</strong>
-        </a>
-        <span class="home-band-copy">D&eacute;couvrez les &eacute;v&eacute;nements importants qui ont boulevers&eacute; le monde.</span>
-      </span>
-      <span class="home-scroll-indicator" aria-hidden="true">SCROLL</span>
+  <section class="uk-trends" aria-labelledby="home-trending-title">
+    <div class="uk-trends__inner">
+      <div class="uk-trends__heading">
+        <span class="uk-trends__line" aria-hidden="true"></span>
+        <div class="uk-trends__title-wrap">
+          <h2 id="home-trending-title">Tendances</h2>
+        </div>
+        <span class="uk-trends__line" aria-hidden="true"></span>
+      </div>
+      <div class="uk-trends__grid" data-trending data-trending-variant="home" data-limit="5"></div>
     </div>
   </section>
 
-  <section class="home-category-band home-band-personnages-full" aria-labelledby="home-personnages-feature-title">
-    <div class="home-band-link" aria-label="Personnages du Krosmoz">
-      <span class="home-band-media" aria-hidden="true"></span>
-      <span class="home-band-content">
-        <strong id="home-personnages-feature-title">LES PERSONNAGES</strong>
-        <span class="home-band-copy">Retrouvez les h&eacute;ros, compagnons et figures majeures qui traversent les aventures du Krosmoz.</span>
-      </span>
-      <span class="home-featured-characters">
-        <a class="home-featured-card home-featured-flopin" href="pages/personnages/personnages" aria-label="Explorer les personnages du Krosmoz avec Flopin">
-          <span class="home-featured-frame"></span>
-          <span class="home-featured-portrait">
-            <img src="assets/accueil/personnages-phares/flopin-cutout.png?v=2" alt="" loading="lazy" decoding="async">
+  <section class="uk-discover" aria-labelledby="home-discover-title">
+    <div class="uk-trends__inner">
+      <div class="uk-trends__heading">
+        <span class="uk-trends__line" aria-hidden="true"></span>
+        <div class="uk-trends__title-wrap">
+          <h2 id="home-discover-title">Krosmozdle</h2>
+        </div>
+        <span class="uk-trends__line" aria-hidden="true"></span>
+      </div>
+      <div class="uk-discover__grid">
+        <a class="uk-card uk-card--featured" href="/krosmoz-fighting" style="--card-image: url('/assets/jeux/krosmoz-fighting-home.png'); --focus-y: 42%;">
+          <span class="uk-card__visual" aria-hidden="true"></span>
+          <span class="uk-card__body">
+            <span class="uk-card__type">Combat en PJ</span>
+            <h3>Krosmoz Fighting</h3>
           </span>
-          <span class="home-featured-name">Flopin</span>
         </a>
-        <a class="home-featured-card home-featured-ruel" href="pages/personnages/personnages" aria-label="Explorer les personnages du Krosmoz avec Ruel">
-          <span class="home-featured-frame"></span>
-          <span class="home-featured-portrait">
-            <img src="assets/accueil/personnages-phares/ruel.webp" alt="" loading="lazy" decoding="async">
-          </span>
-          <span class="home-featured-name">Ruel</span>
-        </a>
-        <a class="home-featured-card home-featured-adamai" href="pages/personnages/personnages" aria-label="Explorer les personnages du Krosmoz avec Adama&iuml;">
-          <span class="home-featured-frame"></span>
-          <span class="home-featured-portrait">
-            <img src="assets/accueil/personnages-phares/adamai.webp" alt="" loading="lazy" decoding="async">
-          </span>
-          <span class="home-featured-name">Adama&iuml;</span>
-        </a>
-        <a class="home-featured-card home-featured-oropo" href="pages/personnages/personnages" aria-label="Explorer les personnages du Krosmoz avec Oropo">
-          <span class="home-featured-frame"></span>
-          <span class="home-featured-portrait">
-            <img src="assets/accueil/personnages-phares/oropo.webp" alt="" loading="lazy" decoding="async">
-          </span>
-          <span class="home-featured-name">Oropo</span>
-        </a>
-      </span>
-      <span class="home-scroll-indicator" aria-hidden="true">SCROLL</span>
-    </div>
-  </section>
-
-  <section class="home-category-band home-band-regions-full" aria-labelledby="home-regions-feature-title">
-    <div class="home-band-link" aria-label="R&eacute;gions du Krosmoz">
-      <span class="home-band-media" aria-hidden="true"></span>
-      <span class="home-regions-map-links" aria-label="Carte interactive des r&eacute;gions du Krosmoz">
-        <a class="home-region-map-link is-left-label" href="pages/regions/regions" style="--x: 32.2%; --y: 18.6%;"><span class="home-region-map-name">Plan Astral</span></a>
-        <a class="home-region-map-link is-left-label" href="pages/regions/arbre-vagabonds" style="--x: 45.0%; --y: 28.2%;"><span class="home-region-map-name">Arbre des Vagabonds</span></a>
-        <a class="home-region-map-link is-left-label" href="pages/regions/plan-materiel" style="--x: 33.2%; --y: 42.7%;"><span class="home-region-map-name">Plan Mat&eacute;riel</span></a>
-        <a class="home-region-map-link is-left-label" href="pages/regions/monde-des-douze" style="--x: 40.8%; --y: 61.5%;"><span class="home-region-map-name">Monde des Douze</span></a>
-        <a class="home-region-map-link is-left-label" href="pages/regions/shukrute" style="--x: 15.9%; --y: 54.1%;"><span class="home-region-map-name">Shukrute</span></a>
-        <a class="home-region-map-link is-left-label" href="pages/regions/externam" style="--x: 28.4%; --y: 69.7%;"><span class="home-region-map-name">Externam</span></a>
-        <a class="home-region-map-link is-left-label" href="pages/regions/pyramide-ocre" style="--x: 58.6%; --y: 45.8%;"><span class="home-region-map-name">Pyramide Ocre</span></a>
-        <a class="home-region-map-link is-right-label" href="pages/regions/incarnam" style="--x: 82.9%; --y: 27.5%;"><span class="home-region-map-name">Incarnam</span></a>
-        <a class="home-region-map-link is-right-label" href="pages/regions/inglorium" style="--x: 78.7%; --y: 43.5%;"><span class="home-region-map-name">Inglorium</span></a>
-        <a class="home-region-map-link is-right-label" href="pages/regions/ether" style="--x: 70.4%; --y: 65.2%;"><span class="home-region-map-name">&Eacute;ther</span></a>
-      </span>
-      <span class="home-band-content">
-        <span class="home-regions-heading-link">
-          <strong id="home-regions-feature-title">LES R&Eacute;GIONS</strong>
-        </span>
-        <span class="home-band-copy">Explorez les dimensions, les plans et les royaumes qui composent l'immensit&eacute; du Krosmoz.</span>
-      </span>
-      <span class="home-scroll-indicator" aria-hidden="true">SCROLL</span>
-    </div>
-  </section>
-
-  <section class="home-category-band home-band-artefacts-full" aria-labelledby="home-artefacts-feature-title">
-    <div class="home-band-link" aria-label="Artefacts du Krosmoz">
-      <span class="home-band-media" aria-hidden="true"></span>
-      <span class="home-artefact-floaters" aria-label="Artefacts majeurs">
-        <a class="home-artefact-floating home-artefact-floating-eliacube" href="pages/artefacts/artefacts#eliacube" aria-label="Voir l'Eliacube dans les artefacts" style="--x: 64%; --y: 24%; --float-delay: -0.6s;">
-          <span class="home-artefact-orb">
-            <img src="assets/artefacts/eliacube.webp" alt="L'Eliacube" loading="lazy" decoding="async">
-          </span>
-          <span class="home-artefact-name">L'Eliacube</span>
-        </a>
-        <a class="home-artefact-floating home-artefact-floating-emeraude" href="pages/artefacts/artefacts#dofus-emeraude" aria-label="Voir le Dofus Emeraude dans les artefacts" style="--x: 17%; --y: 28%; --float-delay: -2.4s;">
-          <span class="home-artefact-orb">
-            <img src="assets/artefacts/dofus-emeraude.webp" alt="Le Dofus Emeraude" loading="lazy" decoding="async">
-          </span>
-          <span class="home-artefact-name">Dofus Emeraude</span>
-        </a>
-        <a class="home-artefact-floating home-artefact-floating-ocre" href="pages/artefacts/artefacts#dofus-ocre" aria-label="Voir le Dofus Ocre dans les artefacts" style="--x: 40%; --y: 38%; --float-delay: -1.8s;">
-          <span class="home-artefact-orb">
-            <img src="assets/artefacts/dofus-ocre.webp" alt="Le Dofus Ocre" loading="lazy" decoding="async">
-          </span>
-          <span class="home-artefact-name">Dofus Ocre</span>
-        </a>
-        <a class="home-artefact-floating home-artefact-floating-pourpre" href="pages/artefacts/artefacts#dofus-pourpre" aria-label="Voir le Dofus Pourpre dans les artefacts" style="--x: 22%; --y: 48%; --float-delay: -0.2s;">
-          <span class="home-artefact-orb">
-            <img src="assets/artefacts/dofus-pourpre.webp" alt="Le Dofus Pourpre" loading="lazy" decoding="async">
-          </span>
-          <span class="home-artefact-name">Dofus Pourpre</span>
-        </a>
-        <a class="home-artefact-floating home-artefact-floating-turquoise" href="pages/artefacts/artefacts#dofus-turquoise" aria-label="Voir le Dofus Turquoise dans les artefacts" style="--x: 84%; --y: 36%; --float-delay: -1.1s;">
-          <span class="home-artefact-orb">
-            <img src="assets/artefacts/dofus-turquoise.webp" alt="Le Dofus Turquoise" loading="lazy" decoding="async">
-          </span>
-          <span class="home-artefact-name">Dofus Turquoise</span>
-        </a>
-        <a class="home-artefact-floating home-artefact-floating-ivoire" href="pages/artefacts/artefacts#dofus-ivoire" aria-label="Voir le Dofus Ivoire dans les artefacts" style="--x: 72%; --y: 49%; --float-delay: -3.1s;">
-          <span class="home-artefact-orb">
-            <img src="assets/artefacts/dofus-ivoire.webp" alt="Le Dofus Ivoire" loading="lazy" decoding="async">
-          </span>
-          <span class="home-artefact-name">Dofus Ivoire</span>
-        </a>
-      </span>
-      <span class="home-band-content">
-        <span class="home-artefacts-heading-link">
-          <strong id="home-artefacts-feature-title">LES ARTEFACTS</strong>
-        </span>
-        <span class="home-band-copy">Retrouvez les reliques, les Dofus et les objets l&eacute;gendaires qui fa&ccedil;onnent les destins du Krosmoz.</span>
-      </span>
-      <span class="home-scroll-indicator" aria-hidden="true">SCROLL</span>
-    </div>
-  </section>
-
-  <section class="home-category-band home-band-chronology-full" aria-labelledby="home-chronology-feature-title">
-    <div class="home-band-link home-chrono-stage" data-home-chrono-stage aria-label="Explorer la frise chronologique du Krosmoz">
-      <span class="home-band-media" aria-hidden="true"></span>
-      <div class="home-chrono-clock" data-home-chrono-clock>
-        <button class="home-chrono-nav home-chrono-nav-prev" type="button" data-home-chrono-prev aria-label="Revenir &agrave; l'&eacute;poque pr&eacute;c&eacute;dente">
-          <span aria-hidden="true">&lsaquo;</span>
-        </button>
-        <div class="home-chrono-clock-face" aria-live="polite">
-          <div class="home-chrono-era-image" data-home-chrono-image>
-            <img src="assets/accueil/chronologie-primitif-krosmoz.webp" alt="" data-home-chrono-img loading="lazy" decoding="async" style="object-position: 45.4% center; transform: translateY(10.5%) scale(1.22);">
-          </div>
-          <div class="home-chrono-standard-time" data-home-chrono-time>12:00</div>
-          <span class="home-chrono-hand home-chrono-hour-hand" data-home-chrono-hour-hand aria-hidden="true"></span>
-          <span class="home-chrono-hand home-chrono-minute-hand" data-home-chrono-minute-hand aria-hidden="true"></span>
-          <a class="home-chrono-era-card" href="pages/chronologies/chronologie-historique" data-home-chrono-link>
-            <span class="home-chrono-era-kicker" data-home-chrono-kicker>Origines</span>
-            <strong data-home-chrono-title>&Acirc;ge Primitif</strong>
+        <div class="uk-trends__small-grid">
+          <a class="uk-card" href="/classique-dle" style="--card-image: url('/assets/jeux/assets-dle/classique.webp'); --focus-y: 42%;">
+            <span class="uk-card__visual" aria-hidden="true"></span>
+            <span class="uk-card__body">
+              <span class="uk-card__type">Mode quotidien</span>
+              <h3>Classique</h3>
+            </span>
+          </a>
+          <a class="uk-card" href="/citation-dle" style="--card-image: url('/assets/regions/bilbyza/bilbyza.webp'); --focus-y: 50%;">
+            <span class="uk-card__visual" aria-hidden="true"></span>
+            <span class="uk-card__body">
+              <span class="uk-card__type">Mode quotidien</span>
+              <h3>Citation</h3>
+            </span>
+          </a>
+          <a class="uk-card" href="/splash-dle" style="--card-image: url('/assets/personnages/YUGO.webp'); --focus-y: 15%;">
+            <span class="uk-card__visual" aria-hidden="true"></span>
+            <span class="uk-card__body">
+              <span class="uk-card__type">Mode quotidien</span>
+              <h3>Splash</h3>
+            </span>
+          </a>
+          <a class="uk-card" href="/quiz-dle" style="--card-image: url('/assets/jeux/quizz.webp'); --focus-y: 50%;">
+            <span class="uk-card__visual" aria-hidden="true"></span>
+            <span class="uk-card__body">
+              <span class="uk-card__type">Mode quotidien</span>
+              <h3>Quiz</h3>
+            </span>
           </a>
         </div>
-        <button class="home-chrono-nav home-chrono-nav-next" type="button" data-home-chrono-next aria-label="Avancer &agrave; l'&eacute;poque suivante">
-          <span aria-hidden="true">&rsaquo;</span>
-        </button>
       </div>
-      <span class="home-band-content">
-        <a class="home-chronology-heading-link" href="pages/chronologies/chronologie-historique" aria-label="Voir toute la chronologie">
-          <strong id="home-chronology-feature-title">LA CHRONOLOGIE</strong>
-        </a>
-        <span class="home-band-copy">Remontez les grandes &egrave;res du Krosmoz, des origines aux fractures du monde.</span>
-      </span>
-      <span class="home-scroll-indicator" aria-hidden="true">SCROLL</span>
     </div>
-  </section>
-
-  <section class="home-category-band home-band-lexique-full" aria-labelledby="home-lexique-feature-title">
-    <a class="home-band-link" href="pages/lexique/lexique" aria-label="Explorer le lexique du Krosmoz">
-      <span class="home-band-media" aria-hidden="true"></span>
-      <span class="home-band-content">
-        <strong id="home-lexique-feature-title">LE LEXIQUE</strong>
-        <span class="home-band-copy">D&eacute;chiffrez les noms, les peuples et les notions qui traversent les r&eacute;cits du Krosmoz.</span>
-      </span>
-      <span class="home-scroll-indicator" aria-hidden="true">SCROLL</span>
-    </a>
-  </section>
-
-  <section class="home-category-band home-band-jeux-full" aria-labelledby="home-jeux-feature-title">
-    <a class="home-band-link" href="pages/jeux/jeux" aria-label="Explorer les jeux du Krosmoz">
-      <span class="home-band-media" aria-hidden="true"></span>
-      <span class="home-band-content">
-        <strong id="home-jeux-feature-title">LES JEUX</strong>
-        <span class="home-band-copy">Lancez les d&eacute;fis, quiz et exp&eacute;riences ludiques pour tester vos rep&egrave;res dans le Krosmoz.</span>
-      </span>
-    </a>
   </section>
 
 </main>
@@ -237,161 +113,157 @@
   const railPrev = null;
   const railNext = null;
   const backToTop = document.querySelector('.back-to-top');
-  const homeProgress = document.querySelector('[data-home-progress]');
-  const categoryBands = document.querySelectorAll('.home-category-band');
-  const homeBandVideos = document.querySelectorAll('.home-band-video');
   const navLinks = document.querySelectorAll('.top-nav a.nav-link[href]');
   const railCharacters = [
-    { href: 'pages/personnages/adamai', image: 'assets/personnages/ADAMAI.webp', alt: 'Adamaï', name: 'Adamaï', role: 'DRAGON ELIATROPE' },
+    { href: 'pages/personnages/adamai', image: 'assets/personnages/ADAMAI.webp', alt: 'Adamaï', name: 'Adamaï', role: 'DRAGON ÉLIATROPE' },
     { href: 'pages/personnages/aerafal', image: 'assets/personnages/AERAFAL.webp', alt: 'Aerafal', name: 'Aerafal', role: 'DRAGON' },
-    { href: 'pages/personnages/agard', image: 'assets/personnages/AGARD.webp', alt: 'Agard', name: 'Agard', role: 'Forgelance' },
+    { href: 'pages/personnages/agard', image: 'assets/personnages/AGARD.webp', alt: 'Agard', name: 'Agard', role: 'FORGELANCE' },
     { href: 'pages/personnages/aguabrial', image: 'assets/personnages/AGUABRIAL.webp', alt: 'Aguabrial', name: 'Aguabrial', role: 'DRAGON' },
-    { href: 'pages/personnages/alibert', image: 'assets/personnages/ALIBERT.webp', alt: 'Alibert', name: 'Alibert', role: 'ENUTROF' },
+    { href: 'pages/personnages/alibert', image: 'assets/personnages/ALIBERT.webp', alt: 'Alibert', name: 'Alibert', role: 'ÉNUTROF' },
     { href: 'pages/personnages/amalia-sheran-sharm', image: 'assets/personnages/AMALIA.webp', alt: 'Amalia Sheran Sharm', name: 'Amalia Sheran Sharm', role: 'SADIDA' },
-    { href: 'pages/personnages/amayiro', image: 'assets/personnages/cartes/amayiro.webp', alt: 'Amayiro', name: 'Amayiro', role: 'Inconnue' },
-    { href: 'pages/personnages/anathar', image: 'assets/personnages/ANATHAR.webp', alt: 'Anathar', name: 'Anathar', role: 'Shushu' },
+    { href: 'pages/personnages/amayiro', image: 'assets/personnages/cartes/amayiro.webp', alt: 'Amayiro', name: 'Amayiro', role: 'INCONNUE' },
+    { href: 'pages/personnages/anathar', image: 'assets/personnages/ANATHAR.webp', alt: 'Anathar', name: 'Anathar', role: 'SHUSHU' },
     { href: 'pages/personnages/armant-sheran-sharm', image: 'assets/personnages/ARMANT.webp', alt: 'Armant Sheran Sharm', name: 'Armant Sheran Sharm', role: 'SADIDA' },
-    { href: 'pages/personnages/arpagone', image: 'assets/personnages/ARPAGONE.webp', alt: 'Arpagone', name: 'Arpagone', role: 'ENUTROF' },
-    { href: 'pages/personnages/arty', image: 'assets/personnages/ARTY.webp', alt: 'Arty', name: 'Arty', role: 'Féca' },
+    { href: 'pages/personnages/arpagone', image: 'assets/personnages/ARPAGONE.webp', alt: 'Arpagone', name: 'Arpagone', role: 'ÉNUTROF' },
+    { href: 'pages/personnages/arty', image: 'assets/personnages/ARTY.webp', alt: 'Arty', name: 'Arty', role: 'FÉCA' },
     { href: 'pages/personnages/atcham-crepin', image: 'assets/personnages/ATCHAM.webp', alt: 'Atcham Crépin', name: 'Atcham Crépin', role: 'ÉCAFLIP' },
-    { href: 'pages/personnages/atone', image: 'assets/personnages/ATONE.webp', alt: 'Atone', name: 'Atone', role: 'Éliotrope' },
+    { href: 'pages/personnages/atone', image: 'assets/personnages/ATONE.webp', alt: 'Atone', name: 'Atone', role: 'ÉLIOTROPE' },
     { href: 'pages/personnages/aurora', image: 'assets/personnages/AURORA.webp', alt: 'Aurora', name: 'Aurora', role: 'OSAMODAS' },
-    { href: 'pages/personnages/az', image: 'assets/personnages/AZ.webp', alt: 'Az', name: 'Az', role: 'Monstre' },
-    { href: 'pages/personnages/bakara-jurgen', image: 'assets/personnages/bakara-jurgen.webp', alt: 'Bakara Jurgen', name: 'Bakara Jurgen', role: 'Huppermage' },
-    { href: 'pages/personnages/balthazar', image: 'assets/personnages/cartes/balthazar.webp', alt: 'Baltazar', name: 'Baltazar', role: 'DRAGON ELIATROPE' },
-    { href: 'pages/personnages/belladone', image: 'assets/personnages/BELLADONE.webp', alt: 'Belladone', name: 'Belladone', role: 'Eniripsa' },
-    { href: 'pages/personnages/bethel-akarna', image: 'assets/personnages/cartes/bethel-akarna.webp', alt: 'Bethel Akarna', name: 'Bethel Akarna', role: 'Osamodas' },
-    { href: 'pages/groupes/bellaphones', image: 'assets/groupes/bellaphones/bellaphones.webp', alt: 'Les Bellaphones', name: 'Les Bellaphones', role: 'Groupe' },
-    { href: 'pages/personnages/biste', image: 'assets/personnages/BISTE.webp', alt: 'Biste', name: 'Biste', role: 'Iop' },
-    { href: 'pages/personnages/bolgrot', image: 'assets/personnages/BOLGROT.webp', alt: 'Bolgrot', name: 'Bolgrot', role: 'Dragon' },
-    { href: 'pages/personnages/bordegann', image: 'assets/personnages/BORDEGANN.webp', alt: 'Bordegann', name: 'Bordegann', role: 'Forgelance' },
-    { href: 'pages/personnages/bouillon', image: 'assets/personnages/BOUILLON.webp', alt: 'Bouillon', name: 'Bouillon', role: 'Éliotrope' },
+    { href: 'pages/personnages/az', image: 'assets/personnages/cartes/az.webp', alt: 'Az', name: 'Az', role: 'MONSTRE' },
+    { href: 'pages/personnages/bakara-jurgen', image: 'assets/personnages/bakara-jurgen.webp', alt: 'Bakara Jurgen', name: 'Bakara Jurgen', role: 'HUPPERMAGE' },
+    { href: 'pages/personnages/balthazar', image: 'assets/personnages/cartes/balthazar.webp?v=20260821-baltazar', alt: 'Baltazar', name: 'Baltazar', role: 'DRAGON ÉLIATROPE' },
+    { href: 'pages/personnages/belladone', image: 'assets/personnages/BELLADONE.webp', alt: 'Belladone', name: 'Belladone', role: 'ÉNIRIPSA' },
+    { href: 'pages/personnages/bethel-akarna', image: 'assets/personnages/cartes/bethel-akarna.webp', alt: 'Bethel Akarna', name: 'Bethel Akarna', role: 'OSAMODAS' },
+    { href: 'pages/personnages/biste', image: 'assets/personnages/BISTE.webp', alt: 'Biste', name: 'Biste', role: 'IOP' },
+    { href: 'pages/personnages/bolgrot', image: 'assets/personnages/BOLGROT.webp', alt: 'Bolgrot', name: 'Bolgrot', role: 'DRAGON' },
+    { href: 'pages/personnages/bordegann', image: 'assets/personnages/BORDEGANN.webp', alt: 'Bordegann', name: 'Bordegann', role: 'FORGELANCE' },
+    { href: 'pages/personnages/bouillon', image: 'assets/personnages/BOUILLON.webp', alt: 'Bouillon', name: 'Bouillon', role: 'ÉLIOTROPE' },
     { href: 'pages/personnages/bump', image: 'assets/personnages/BUMP.webp', alt: 'Bump', name: 'Bump', role: 'FÉCA' },
-    { href: 'pages/personnages/cadence', image: 'assets/personnages/CADENCE.webp', alt: 'Cadence', name: 'Cadence', role: 'Xélor' },
-    { href: 'pages/personnages/chaille', image: 'assets/personnages/CHAILLE.webp', alt: 'Chaille', name: 'Chaille', role: 'Ouginak' },
-    { href: 'pages/personnages/chene-mou', image: 'assets/personnages/chene-mou.webp', alt: 'Chêne Mou', name: 'Chêne Mou', role: 'Monstre' },
-    { href: 'pages/personnages/chevalier-justice', image: 'assets/personnages/chevalier-justice.webp', alt: 'Chevalier Justice', name: 'Chevalier Justice', role: 'Iop' },
-    { href: 'pages/personnages/chibi', image: 'assets/personnages/CHIBI.webp', alt: 'Chibi', name: 'Chibi', role: 'ELIATROPE' },
-    { href: 'pages/personnages/cire-momore', image: 'assets/personnages/cire-momore.webp', alt: 'Cire Momore', name: 'Cire Momore', role: 'Maudit' },
+    { href: 'pages/personnages/cadence', image: 'assets/personnages/CADENCE.webp', alt: 'Cadence', name: 'Cadence', role: 'XÉLOR' },
+    { href: 'pages/personnages/chaille', image: 'assets/personnages/CHAILLE.webp', alt: 'Chaille', name: 'Chaille', role: 'OUGINAK' },
+    { href: 'pages/personnages/chene-mou', image: 'assets/personnages/chene-mou.webp', alt: 'Chêne Mou', name: 'Chêne Mou', role: 'MONSTRE' },
+    { href: 'pages/personnages/chevalier-justice', image: 'assets/personnages/chevalier-justice.webp', alt: 'Chevalier Justice', name: 'Chevalier Justice', role: 'IOP' },
+    { href: 'pages/personnages/chibi', image: 'assets/personnages/CHIBI.webp', alt: 'Chibi', name: 'Chibi', role: 'ÉLIATROPE' },
+    { href: 'pages/personnages/cire-momore', image: 'assets/personnages/cire-momore.webp', alt: 'Cire Momore', name: 'Cire Momore', role: 'MAUDIT' },
     { href: 'pages/personnages/cleophee', image: 'assets/personnages/CLEOPHEE.webp', alt: 'Cléophée', name: 'Cléophée', role: 'CRA' },
-    { href: 'pages/personnages/comte-harebourg', image: 'assets/personnages/comte-harebourg.webp', alt: 'Comte Harebourg', name: 'Comte Harebourg', role: 'XELOR' },
+    { href: 'pages/personnages/comte-harebourg', image: 'assets/personnages/comte-harebourg.webp', alt: 'Comte Harebourg', name: 'Comte Harebourg', role: 'XÉLOR' },
     { href: 'pages/personnages/coqueline', image: 'assets/personnages/COQUELINE.webp', alt: 'Coqueline', name: 'Coqueline', role: 'OSAMODAS' },
-    { href: 'pages/personnages/corbeau-noir', image: 'assets/personnages/corbeau-noir.webp', alt: 'Corbeau Noir', name: 'Corbeau Noir', role: 'Osamodas' },
-    { href: 'pages/personnages/cornu-mollu', image: 'assets/personnages/cornu-mollu.webp', alt: 'Cornu Mollu', name: 'Cornu Mollu', role: 'Sadida/Iop' },
-    { href: 'pages/personnages/echo', image: 'assets/personnages/cartes/echo.webp', alt: 'Dame Echo', name: 'Dame Echo', role: 'ENIRIPSA' },
+    { href: 'pages/personnages/corbeau-noir', image: 'assets/personnages/corbeau-noir.webp', alt: 'Corbeau Noir', name: 'Corbeau Noir', role: 'OSAMODAS' },
+    { href: 'pages/personnages/cornu-mollu', image: 'assets/personnages/cornu-mollu.webp', alt: 'Cornu Mollu', name: 'Cornu Mollu', role: 'SADIDA/IOP' },
+    { href: 'pages/personnages/echo', image: 'assets/personnages/cartes/echo.webp', alt: 'Dame Echo', name: 'Dame Echo', role: 'ÉNIRIPSA' },
     { href: 'pages/personnages/dardondakal', image: 'assets/personnages/DARDONDAKAL.webp', alt: 'Dardondakal', name: 'Dardondakal', role: 'DRAGON' },
-    { href: 'pages/personnages/dark-vlad', image: 'assets/personnages/dark-vlad.webp', alt: 'Dark Vlad', name: 'Dark Vlad', role: 'Iop' },
+    { href: 'pages/personnages/dark-vlad', image: 'assets/personnages/dark-vlad.webp', alt: 'Dark Vlad', name: 'Dark Vlad', role: 'IOP' },
     { href: 'pages/personnages/dathura', image: 'assets/personnages/DATHURA.webp', alt: 'Dathura', name: 'Dathura', role: 'SADIDA' },
     { href: 'pages/personnages/deesse-cra', image: 'assets/personnages/deesse-cra.webp', alt: 'Déesse Cra', name: 'Déesse Cra', role: 'CRA' },
-    { href: 'pages/personnages/deesse-eniripsa', image: 'assets/personnages/deesse-eniripsa.webp', alt: 'Déesse Eniripsa', name: 'Déesse Eniripsa', role: 'ENIRIPSA' },
+    { href: 'pages/personnages/deesse-eniripsa', image: 'assets/personnages/deesse-eniripsa.webp', alt: 'Déesse Éniripsa', name: 'Déesse Éniripsa', role: 'ÉNIRIPSA' },
     { href: 'pages/personnages/deesse-feca', image: 'assets/personnages/deesse-feca.webp', alt: 'Déesse Féca', name: 'Déesse Féca', role: 'FÉCA' },
     { href: 'pages/personnages/deesse-panda', image: 'assets/personnages/deesse-panda.webp', alt: 'Déesse Panda', name: 'Déesse Panda', role: 'PANDAWA' },
     { href: 'pages/personnages/deesse-sacrieur', image: 'assets/personnages/deesse-sacrieur.webp', alt: 'Déesse Sacrieur', name: 'Déesse Sacrieur', role: 'SACRIEUR' },
-    { href: 'pages/personnages/desperia', image: 'assets/personnages/DESPERIA.webp', alt: 'Desperia', name: 'Desperia', role: 'Éliotrope' },
+    { href: 'pages/personnages/desperia', image: 'assets/personnages/DESPERIA.webp', alt: 'Desperia', name: 'Desperia', role: 'ÉLIOTROPE' },
     { href: 'pages/personnages/dieu-ecaflip', image: 'assets/personnages/dieu-ecaflip.webp', alt: 'Dieu Écaflip', name: 'Dieu Écaflip', role: 'ÉCAFLIP' },
-    { href: 'pages/personnages/dieu-enutrof', image: 'assets/personnages/dieu-enutrof.webp', alt: 'Dieu Enutrof', name: 'Dieu Enutrof', role: 'ENUTROF' },
+    { href: 'pages/personnages/dieu-enutrof', image: 'assets/personnages/dieu-enutrof.webp', alt: 'Dieu Énutrof', name: 'Dieu Énutrof', role: 'ÉNUTROF' },
     { href: 'pages/personnages/dieu-iop', image: 'assets/personnages/dieu-iop.webp', alt: 'Dieu Iop', name: 'Dieu Iop', role: 'IOP' },
     { href: 'pages/personnages/dieu-osamodas', image: 'assets/personnages/dieu-osamodas.webp', alt: 'Dieu Osamodas', name: 'Dieu Osamodas', role: 'OSAMODAS' },
-    { href: 'pages/personnages/dieu-ouginak', image: 'assets/personnages/dieu-ouginak.webp', alt: 'Dieu Ouginak', name: 'Dieu Ouginak', role: 'Ouginak' },
+    { href: 'pages/personnages/dieu-ouginak', image: 'assets/personnages/dieu-ouginak.webp', alt: 'Dieu Ouginak', name: 'Dieu Ouginak', role: 'OUGINAK' },
     { href: 'pages/personnages/dieu-sadida', image: 'assets/personnages/dieu-sadida.webp', alt: 'Dieu Sadida', name: 'Dieu Sadida', role: 'SADIDA' },
     { href: 'pages/personnages/dieu-sram', image: 'assets/personnages/dieu-sram.webp', alt: 'Dieu Sram', name: 'Dieu Sram', role: 'SRAM' },
     { href: 'pages/personnages/dieu-xelor', image: 'assets/personnages/dieu-xelor.webp', alt: 'Dieu Xélor', name: 'Dieu Xélor', role: 'XÉLOR' },
-    { href: 'pages/personnages/djaul', image: 'assets/personnages/DJAUL.webp', alt: 'Djaul', name: 'Djaul', role: 'Shushu' },
-    { href: 'pages/personnages/dragon-cochon', image: 'assets/personnages/dragon-cochon.webp', alt: 'Dragon Cochon', name: 'Dragon Cochon', role: 'Monstre' },
-    { href: 'pages/personnages/ecaron', image: 'assets/personnages/cartes/ecaron.webp', alt: 'Ecaron', name: 'Ecaron', role: 'Ecaflip' },
-    { href: 'pages/personnages/efrim', image: 'assets/personnages/cartes/efrim.webp', alt: 'Efrim', name: 'Efrim', role: 'Dragon éliatrope' },
-    { href: 'pages/personnages/elaine-encre-noir', image: 'assets/personnages/elaine-encre-noir.webp', alt: 'Elaine & Encre noir', name: 'Elaine & Encre noir', role: 'Roublard' },
+    { href: 'pages/personnages/djaul', image: 'assets/personnages/DJAUL-2026.webp', alt: 'Djaul', name: 'Djaul', role: 'SHUSHU' },
+    { href: 'pages/personnages/dragon-cochon', image: 'assets/personnages/dragon-cochon.webp', alt: 'Dragon Cochon', name: 'Dragon Cochon', role: 'MONSTRE' },
+    { href: 'pages/personnages/ecaron', image: 'assets/personnages/cartes/ecaron.webp', alt: 'Ecaron', name: 'Ecaron', role: 'ÉCAFLIP' },
+    { href: 'pages/personnages/efrim', image: 'assets/personnages/cartes/efrim.webp', alt: 'Efrim', name: 'Efrim', role: 'DRAGON ÉLIATROPE' },
+    { href: 'pages/personnages/elaine-encre-noir', image: 'assets/personnages/elaine-encre-noir.webp', alt: 'Elaine & Encre noir', name: 'Elaine & Encre noir', role: 'ROUBLARD' },
     { href: 'pages/personnages/elante', image: 'assets/personnages/ELANTE.webp', alt: 'Élante', name: 'Élante', role: 'MONSTRE' },
     { href: 'pages/personnages/elely-de-percedal', image: 'assets/personnages/ELELY.webp', alt: 'Elely de Percedal', name: 'Elely de Percedal', role: 'IOP' },
     { href: 'pages/personnages/evangelyne', image: 'assets/personnages/EVA.webp', alt: 'Évangelyne', name: 'Évangelyne', role: 'CRA' },
     { href: 'pages/personnages/flopin-de-percedal', image: 'assets/personnages/FLOPIN.webp', alt: 'Flopin de Percedal', name: 'Flopin de Percedal', role: 'CRA' },
-    { href: 'pages/personnages/frida-mofette', image: 'assets/personnages/frida-mofette.webp', alt: 'Frida Mofette', name: 'Frida Mofette', role: 'Steamer' },
-    { href: 'pages/personnages/gein', image: 'assets/personnages/cartes/gein.webp', alt: 'Gein', name: 'Gein', role: 'Sram' },
-    { href: 'pages/personnages/glip', image: 'assets/personnages/GLIP.webp', alt: 'Glip', name: 'Glip', role: 'ELIATROPE' },
+    { href: 'pages/personnages/frida-mofette', image: 'assets/personnages/frida-mofette.webp', alt: 'Frida Mofette', name: 'Frida Mofette', role: 'STEAMER' },
+    { href: 'pages/personnages/gein', image: 'assets/personnages/cartes/gein.webp', alt: 'Gein', name: 'Gein', role: 'SRAM' },
+    { href: 'pages/personnages/glip', image: 'assets/personnages/GLIP.webp', alt: 'Glip', name: 'Glip', role: 'ÉLIATROPE' },
     { href: 'pages/personnages/goultard', image: 'assets/personnages/GOULTARD.webp', alt: 'Goultard', name: 'Goultard', role: 'IOP' },
     { href: 'pages/personnages/grand-dragon', image: 'assets/personnages/grand-dragon.webp', alt: 'Grand Dragon', name: 'Grand Dragon', role: 'DRAGON' },
-    { href: 'pages/personnages/grany-smisse', image: 'assets/personnages/remington-grany-smisse.webp', alt: 'Grany Smisse', name: 'Grany Smisse', role: 'Roublard' },
-    { href: 'pages/personnages/grougaloragran', image: 'assets/personnages/GROUGALORAGRAN.webp', alt: 'Grougaloragran', name: 'Grougaloragran', role: 'DRAGON ELIATROPE' },
+    { href: 'pages/personnages/grany-smisse', image: 'assets/personnages/remington-grany-smisse.webp', alt: 'Grany Smisse', name: 'Grany Smisse', role: 'ROUBLARD' },
+    { href: 'pages/personnages/grougaloragran', image: 'assets/personnages/GROUGALORAGRAN.webp', alt: 'Grougaloragran', name: 'Grougaloragran', role: 'DRAGON ÉLIATROPE' },
     { href: 'pages/personnages/grougalorasalar', image: 'assets/personnages/GROUGALORASALAR.webp', alt: 'Grougalorasalar', name: 'Grougalorasalar', role: 'DRAGON' },
     { href: 'pages/personnages/gruffon', image: 'assets/personnages/GRUFFON.webp', alt: 'Grufon', name: 'Grufon', role: 'SHUSHU' },
-    { href: 'pages/personnages/hyrkul', image: 'assets/personnages/HYRKUL.webp', alt: 'Hyrkul', name: 'Hyrkul', role: 'Féca' },
+    { href: 'pages/personnages/hyrkul', image: 'assets/personnages/HYRKUL.webp', alt: 'Hyrkul', name: 'Hyrkul', role: 'FÉCA' },
     { href: 'pages/personnages/ignemikhal', image: 'assets/personnages/IGNEMIKHAL.webp', alt: 'Ignemikhal', name: 'Ignemikhal', role: 'DRAGON' },
-    { href: 'pages/personnages/imagirorukam', image: 'assets/personnages/cartes/imagirorukam.webp', alt: 'Imagirorukam', name: 'Imagirorukam', role: 'Dragon' },
-    { href: 'pages/personnages/igole', image: 'assets/personnages/IGOLE.webp', alt: 'Igole', name: 'Igole', role: 'Monstre' },
-    { href: 'pages/personnages/indie-delagrandaventure', image: 'assets/personnages/indie-delagrandaventure.webp', alt: 'Indie Delagrandaventure', name: 'Indie Delagrandaventure', role: 'Ouginak' },
-    { href: 'pages/personnages/jahash-jurgen', image: 'assets/personnages/jahash-jurgen.webp', alt: 'Jahash Jurgen', name: 'Jahash Jurgen', role: 'Huppermage' },
-    { href: 'pages/personnages/ilyzaelle', image: 'assets/personnages/ilyzaelle.jpg', alt: 'Ilyzaelle', name: 'Ilyzaelle', role: 'Forgelance' },
-    { href: 'pages/personnages/jiva', image: 'assets/personnages/jiva-banniere.webp', alt: 'Jiva', name: 'Jiva', role: 'Divinité' },
+    { href: 'pages/personnages/imagirorukam', image: 'assets/personnages/cartes/imagirorukam.webp', alt: 'Imagirorukam', name: 'Imagirorukam', role: 'DRAGON' },
+    { href: 'pages/personnages/igole', image: 'assets/personnages/IGOLE.webp', alt: 'Igole', name: 'Igole', role: 'MONSTRE' },
+    { href: 'pages/personnages/indie-delagrandaventure', image: 'assets/personnages/indie-delagrandaventure.webp', alt: 'Indie Delagrandaventure', name: 'Indie Delagrandaventure', role: 'OUGINAK' },
+    { href: 'pages/personnages/jahash-jurgen', image: 'assets/personnages/jahash-jurgen.webp', alt: 'Jahash Jurgen', name: 'Jahash Jurgen', role: 'HUPPERMAGE' },
+    { href: 'pages/personnages/ilyzaelle', image: 'assets/personnages/cartes/ilyzaelle.webp', alt: 'Ilyzaelle', name: 'Ilyzaelle', role: 'FORGELANCE' },
+    { href: 'pages/personnages/jiva', image: 'assets/personnages/jiva-banniere.webp', alt: 'Jiva', name: 'Jiva', role: 'DIVINITÉ' },
     { href: 'pages/personnages/joris-jurgen', image: 'assets/personnages/JORIS.webp', alt: 'Joris Jurgen', name: 'Joris Jurgen', role: 'INCONNUE' },
-    { href: 'pages/personnages/julith-abigor', image: 'assets/personnages/julith-abigor.webp', alt: 'Julith Abigor', name: 'Julith Abigor', role: 'Huppermage' },
-    { href: 'pages/personnages/kali', image: 'assets/personnages/KALI.webp', alt: 'Kali', name: 'Kali', role: 'Sacrieur' },
+    { href: 'pages/personnages/julith-abigor', image: 'assets/personnages/cartes/julith-abigor.webp', alt: 'Julith Abigor', name: 'Julith Abigor', role: 'HUPPERMAGE' },
+    { href: 'pages/personnages/kali', image: 'assets/personnages/KALI.webp', alt: 'Kali', name: 'Kali', role: 'SACRIEUR' },
     { href: 'pages/personnages/karn', image: 'assets/personnages/KARN.webp', alt: 'Karn', name: 'Karn', role: 'IOP' },
-    { href: 'pages/personnages/katar', image: 'assets/personnages/KATAR.webp', alt: 'Katar', name: 'Katar', role: 'Sacrieur' },
+    { href: 'pages/personnages/katar', image: 'assets/personnages/KATAR.webp', alt: 'Katar', name: 'Katar', role: 'SACRIEUR' },
     { href: 'pages/personnages/kerubim-crepin', image: 'assets/personnages/KERUBIM.webp', alt: 'Kérubim Crépin', name: 'Kérubim Crépin', role: 'ÉCAFLIP' },
-    { href: 'pages/personnages/khan-karkass', image: 'assets/personnages/khan-karkass.webp', alt: 'Khan Karkass', name: 'Khan Karkass', role: 'Iop' },
-    { href: 'pages/personnages/kriss-la-krass', image: 'assets/personnages/kriss-la-krass.webp', alt: 'Kriss la Krass', name: 'Kriss la Krass', role: 'Sacrieur' },
-    { href: 'pages/personnages/grande-deesse-eliatrope', image: 'assets/personnages/grande-deesse.webp', alt: 'La Déesse Éliatrope', name: 'La Déesse Éliatrope', role: 'ELIATROPE' },
+    { href: 'pages/personnages/khan-karkass', image: 'assets/personnages/khan-karkass.webp', alt: 'Khan Karkass', name: 'Khan Karkass', role: 'IOP' },
+    { href: 'pages/personnages/kriss-la-krass', image: 'assets/personnages/kriss-la-krass.webp', alt: 'Kriss la Krass', name: 'Kriss la Krass', role: 'SACRIEUR' },
+    { href: 'pages/personnages/grande-deesse-eliatrope', image: 'assets/personnages/grande-deesse.webp', alt: 'La Déesse Éliatrope', name: 'La Déesse Éliatrope', role: 'ÉLIATROPE' },
     { href: 'pages/personnages/lancedur', image: 'assets/personnages/LANCEDUR.webp', alt: 'Lance Dur', name: 'Lance Dur', role: 'FORGELANCE' },
-    { href: 'pages/personnages/les-miss-moches', image: 'assets/personnages/miss-moche.webp', alt: 'Les Miss Moches', name: 'Les Miss Moches', role: 'Inconnue' },
-    { href: 'pages/personnages/lilotte', image: 'assets/personnages/LILOTTE.webp', alt: 'Lilotte', name: 'Lilotte', role: 'Ouginak' },
-    { href: 'pages/personnages/lokus', image: 'assets/personnages/LOKUS.webp', alt: 'Lokus', name: 'Lokus', role: 'Mechasme' },
-    { href: 'pages/personnages/lou', image: 'assets/personnages/LOU.webp', alt: 'Lou', name: 'Lou', role: 'Ouginak' },
-    { href: 'pages/personnages/luis', image: 'assets/personnages/LUIS.webp', alt: 'Luis', name: 'Luis', role: 'Shushu' },
+    { href: 'pages/personnages/les-miss-moches', image: 'assets/personnages/miss-moche.webp', alt: 'Les Miss Moches', name: 'Les Miss Moches', role: 'INCONNUE' },
+    { href: 'pages/personnages/lilotte', image: 'assets/personnages/LILOTTE.webp', alt: 'Lilotte', name: 'Lilotte', role: 'OUGINAK' },
+    { href: 'pages/personnages/lokus', image: 'assets/personnages/LOKUS.webp', alt: 'Lokus', name: 'Lokus', role: 'MECHASME' },
+    { href: 'pages/personnages/lou', image: 'assets/personnages/LOU.webp', alt: 'Lou', name: 'Lou', role: 'OUGINAK' },
+    { href: 'pages/personnages/luis', image: 'assets/personnages/LUIS.webp', alt: 'Luis', name: 'Luis', role: 'SHUSHU' },
     { href: 'pages/personnages/madagaskan', image: 'assets/personnages/MADAGASKAN.webp', alt: 'Madagaskan', name: 'Madagaskan', role: 'CRA' },
-    { href: 'pages/personnages/maskemane', image: 'assets/personnages/MASKEMANE.webp', alt: 'Maskemane', name: 'Maskemane', role: 'Zobal' },
-    { href: 'pages/personnages/maude', image: 'assets/personnages/MAUDE.webp', alt: 'Maude', name: 'Maude', role: 'Sram' },
-    { href: 'pages/personnages/medoroziam', image: 'assets/personnages/MEDOROZIAM.webp', alt: 'Médoroziam', name: 'Médoroziam', role: 'Démon' },
-    { href: 'pages/personnages/meriana', image: 'assets/personnages/cartes/meriana.webp', alt: 'Mériana', name: 'Mériana', role: 'Enutrof' },
-    { href: 'pages/personnages/mina', image: 'assets/personnages/MINA.webp', alt: 'Mina', name: 'Mina', role: 'Éliatrope' },
-    { href: 'pages/personnages/miranda', image: 'assets/personnages/MIRANDA.webp', alt: 'Miranda', name: 'Miranda', role: 'Ecaflip' },
-    { href: 'pages/personnages/monsieur-m', image: 'assets/personnages/cartes/monsieur-m.webp', alt: 'Monsieur M', name: 'Monsieur M', role: 'Inconnue' },
-    { href: 'pages/personnages/moon', image: 'assets/personnages/MOON.webp', alt: 'Moon', name: 'Moon', role: 'Monstre' },
-    { href: 'pages/personnages/mouche', image: 'assets/personnages/MOUCHE.webp', alt: 'Mouche', name: 'Mouche', role: 'Crâ' },
-    { href: 'pages/personnages/moumoune-stroud', image: 'assets/personnages/cartes/moumoune-stroud.webp', alt: 'Moumoune Stroud', name: 'Moumoune Stroud', role: 'Enutrof' },
+    { href: 'pages/personnages/maskemane', image: 'assets/personnages/MASKEMANE.webp', alt: 'Maskemane', name: 'Maskemane', role: 'ZOBAL' },
+    { href: 'pages/personnages/maude', image: 'assets/personnages/MAUDE.webp', alt: 'Maude', name: 'Maude', role: 'SRAM' },
+    { href: 'pages/personnages/medoroziam', image: 'assets/personnages/MEDOROZIAM.webp', alt: 'Médoroziam', name: 'Médoroziam', role: 'DÉMON' },
+    { href: 'pages/personnages/meriana', image: 'assets/personnages/cartes/meriana.webp', alt: 'Mériana', name: 'Mériana', role: 'ÉNUTROF' },
+    { href: 'pages/personnages/mina', image: 'assets/personnages/cartes/mina.webp', alt: 'Mina', name: 'Mina', role: 'ÉLIATROPE' },
+    { href: 'pages/personnages/miranda', image: 'assets/personnages/MIRANDA.webp', alt: 'Miranda', name: 'Miranda', role: 'ÉCAFLIP' },
+    { href: 'pages/personnages/monsieur-m', image: 'assets/personnages/cartes/monsieur-m.webp', alt: 'Monsieur M', name: 'Monsieur M', role: 'INCONNUE' },
+    { href: 'pages/personnages/moon', image: 'assets/personnages/MOON.webp', alt: 'Moon', name: 'Moon', role: 'MONSTRE' },
+    { href: 'pages/personnages/mouche', image: 'assets/personnages/MOUCHE.webp', alt: 'Mouche', name: 'Mouche', role: 'CRA' },
+    { href: 'pages/personnages/moumoune-stroud', image: 'assets/personnages/cartes/moumoune-stroud.webp', alt: 'Moumoune Stroud', name: 'Moumoune Stroud', role: 'ÉNUTROF' },
     { href: 'pages/personnages/nimoda', image: 'assets/personnages/NIMODA.webp', alt: 'Nimoda', name: 'Nimoda', role: 'OSAMODAS' },
-    { href: 'pages/personnages/nora', image: 'assets/personnages/cartes/nora.webp', alt: 'Nora', name: 'Nora', role: 'Éliatrope' },
-    { href: 'pages/personnages/nox', image: 'assets/personnages/NOX.webp', alt: 'Nox', name: 'Nox', role: 'XELOR' },
+    { href: 'pages/personnages/nora', image: 'assets/personnages/cartes/nora.webp', alt: 'Nora', name: 'Nora', role: 'ÉLIATROPE' },
+    { href: 'pages/personnages/nox', image: 'assets/personnages/NOX.webp', alt: 'Nox', name: 'Nox', role: 'XÉLOR' },
     { href: 'pages/personnages/ogrest', image: 'assets/personnages/OGREST.webp', alt: 'Ogrest', name: 'Ogrest', role: 'OGRE' },
-    { href: 'pages/personnages/otomai', image: 'assets/personnages/OTOMAI.webp', alt: 'Otomaï', name: 'Otomaï', role: 'Féca' },
-    { href: 'pages/personnages/oto-mustam', image: 'assets/personnages/cartes/oto-mustam.webp', alt: 'Oto Mustam', name: 'Oto Mustam', role: 'Inconnue' },
-    { href: 'pages/personnages/ombrage', image: 'assets/personnages/OMBRAGE.webp', alt: 'Ombrage', name: 'Ombrage', role: 'Shushu' },
-    { href: 'pages/personnages/orgonax', image: 'assets/personnages/ORGONAX.webp', alt: 'Orgonax', name: 'Orgonax', role: 'Mechasme' },
-    { href: 'pages/personnages/oropo', image: 'assets/personnages/OROPO.webp', alt: 'Oropo', name: 'Oropo', role: 'ELIOTROPE' },
-    { href: 'pages/personnages/pandiego-de-la-vega', image: 'assets/personnages/pandiego-de-la-vega.webp', alt: 'Pandiego de la Vega', name: 'Pandiego de la Vega', role: 'Pandawa' },
-    { href: 'pages/personnages/pandora', image: 'assets/personnages/PANDORA.webp', alt: 'Pandora', name: 'Pandora', role: 'Voyageur temporel' },
-    { href: 'pages/personnages/percimol', image: 'assets/personnages/cartes/percimol.webp', alt: 'Percimol', name: 'Percimol', role: 'Monstre' },
-    { href: 'pages/personnages/phaeris', image: 'assets/personnages/cartes/phaeris.webp', alt: 'Phaeris le puissant', name: 'Phaeris le puissant', role: 'Dragon éliatrope' },
+    { href: 'pages/personnages/otomai', image: 'assets/personnages/OTOMAI.webp', alt: 'Otomaï', name: 'Otomaï', role: 'FÉCA' },
+    { href: 'pages/personnages/oto-mustam', image: 'assets/personnages/cartes/oto-mustam.webp', alt: 'Oto Mustam', name: 'Oto Mustam', role: 'INCONNUE' },
+    { href: 'pages/personnages/ombrage', image: 'assets/personnages/OMBRAGE.webp', alt: 'Ombrage', name: 'Ombrage', role: 'SHUSHU' },
+    { href: 'pages/personnages/orgonax', image: 'assets/personnages/ORGONAX.webp', alt: 'Orgonax', name: 'Orgonax', role: 'MECHASME' },
+    { href: 'pages/personnages/oropo', image: 'assets/personnages/OROPO.webp', alt: 'Oropo', name: 'Oropo', role: 'ÉLIOTROPE' },
+    { href: 'pages/personnages/pandiego-de-la-vega', image: 'assets/personnages/pandiego-de-la-vega.webp', alt: 'Pandiego de la Vega', name: 'Pandiego de la Vega', role: 'PANDAWA' },
+    { href: 'pages/personnages/pandora', image: 'assets/personnages/PANDORA.webp', alt: 'Pandora', name: 'Pandora', role: 'VOYAGEUR TEMPOREL' },
+    { href: 'pages/personnages/percimol', image: 'assets/personnages/cartes/percimol.webp', alt: 'Percimol', name: 'Percimol', role: 'MONSTRE' },
+    { href: 'pages/personnages/phaeris', image: 'assets/personnages/cartes/phaeris.webp', alt: 'Phaeris le puissant', name: 'Phaeris le puissant', role: 'DRAGON ÉLIATROPE' },
     { href: 'pages/personnages/pin-de-percedal', image: 'assets/personnages/PIN.webp', alt: 'Pin de Percedal', name: 'Pin de Percedal', role: 'IOP' },
     { href: 'pages/personnages/poo', image: 'assets/personnages/POO.webp', alt: 'Poo', name: 'Poo', role: 'PANDAWA' },
-    { href: 'pages/personnages/prince-adale', image: 'assets/personnages/prince-adale.webp', alt: 'Prince Adale', name: 'Prince Adale', role: 'Steamer' },
-    { href: 'pages/personnages/prince-de-brakmar', image: 'assets/personnages/prince-de-brakmar.webp', alt: 'Prince de Brakmar', name: 'Prince de Brakmar', role: 'Sram' },
-    { href: 'pages/personnages/qilby', image: 'assets/personnages/QILBY.webp', alt: 'Qilby', name: 'Qilby', role: 'ELIATROPE' },
-    { href: 'pages/personnages/rasha', image: 'assets/personnages/RASHA.webp', alt: 'Rasha', name: 'Rasha', role: 'Démon' },
-    { href: 'pages/personnages/razortemps', image: 'assets/personnages/RAZORTEMPS.webp', alt: 'Razortemps', name: 'Razortemps', role: 'Machine de Nox' },
-    { href: 'pages/personnages/reines-de-bonta', image: 'assets/personnages/reines-de-bonta.webp', alt: 'Reines de Bonta', name: 'Reines de Bonta', role: 'Inconnue' },
-    { href: 'pages/personnages/remington-smisse', image: 'assets/personnages/remington-grany-smisse.webp', alt: 'Remington Smisse', name: 'Remington Smisse', role: 'Roublard' },
-    { href: 'pages/personnages/ripulse', image: 'assets/personnages/RIPULSE.webp', alt: 'Ripulse', name: 'Ripulse', role: 'Éliotrope' },
+    { href: 'pages/personnages/prince-adale', image: 'assets/personnages/prince-adale.webp', alt: 'Prince Adale', name: 'Prince Adale', role: 'STEAMER' },
+    { href: 'pages/personnages/prince-de-brakmar', image: 'assets/personnages/prince-de-brakmar.webp', alt: 'Prince de Brakmar', name: 'Prince de Brakmar', role: 'SRAM' },
+    { href: 'pages/personnages/qilby', image: 'assets/personnages/QILBY.webp', alt: 'Qilby', name: 'Qilby', role: 'ÉLIATROPE' },
+    { href: 'pages/personnages/rasha', image: 'assets/personnages/RASHA.webp', alt: 'Rasha', name: 'Rasha', role: 'DÉMON' },
+    { href: 'pages/personnages/razortemps', image: 'assets/personnages/RAZORTEMPS.webp', alt: 'Razortemps', name: 'Razortemps', role: 'MACHINE DE NOX' },
+    { href: 'pages/personnages/reines-de-bonta', image: 'assets/personnages/reines-de-bonta.webp', alt: 'Reines de Bonta', name: 'Reines de Bonta', role: 'INCONNUE' },
+    { href: 'pages/personnages/remington-smisse', image: 'assets/personnages/remington-grany-smisse.webp', alt: 'Remington Smisse', name: 'Remington Smisse', role: 'ROUBLARD' },
+    { href: 'pages/personnages/ripulse', image: 'assets/personnages/RIPULSE.webp', alt: 'Ripulse', name: 'Ripulse', role: 'ÉLIOTROPE' },
     { href: 'pages/personnages/roi-osamodas', image: 'assets/personnages/roi-osamodas.webp', alt: 'Roi Osamodas', name: 'Roi Osamodas', role: 'OSAMODAS' },
     { href: 'pages/personnages/roi-sheran-sharm', image: 'assets/personnages/roi-sheran-sharm.webp', alt: 'Roi Sheran Sharm', name: 'Roi Sheran Sharm', role: 'SADIDA' },
-    { href: 'pages/personnages/rotalstrom', image: 'assets/personnages/ROTALSTROM.webp', alt: 'Rotalstrom', name: 'Rotalstrom', role: 'Dragon' },
+    { href: 'pages/personnages/rotalstrom', image: 'assets/personnages/ROTALSTROM.webp', alt: 'Rotalstrom', name: 'Rotalstrom', role: 'DRAGON' },
     { href: 'pages/personnages/rubilax', image: 'assets/personnages/RUBILAX.webp', alt: 'Rubilax', name: 'Rubilax', role: 'SHUSHU' },
-    { href: 'pages/personnages/ruel-stroud', image: 'assets/personnages/RUEL.webp', alt: 'Ruel Stroud', name: 'Ruel Stroud', role: 'ENUTROF' },
+    { href: 'pages/personnages/ruel-stroud', image: 'assets/personnages/RUEL.webp', alt: 'Ruel Stroud', name: 'Ruel Stroud', role: 'ÉNUTROF' },
     { href: 'pages/personnages/rushu', image: 'assets/personnages/RUSHU.webp', alt: 'Rushu', name: 'Rushu', role: 'DÉMON' },
-    { href: 'pages/personnages/shinonome', image: 'assets/personnages/SHINONOME.webp', alt: 'Shinonomé', name: 'Shinonomé', role: 'Dragon éliatrope' },
-    { href: 'pages/personnages/sidaire', image: 'assets/personnages/SIDAIRE.webp', alt: 'Sidaire', name: 'Sidaire', role: 'Éliotrope' },
-    { href: 'pages/personnages/simone', image: 'assets/personnages/SIMONE.webp', alt: 'Simone', name: 'Simone', role: 'Osamodas' },
+    { href: 'pages/personnages/shinonome', image: 'assets/personnages/SHINONOME.webp', alt: 'Shinonomé', name: 'Shinonomé', role: 'DRAGON ÉLIATROPE' },
+    { href: 'pages/personnages/sidaire', image: 'assets/personnages/SIDAIRE.webp', alt: 'Sidaire', name: 'Sidaire', role: 'ÉLIOTROPE' },
+    { href: 'pages/personnages/simone', image: 'assets/personnages/SIMONE.webp', alt: 'Simone', name: 'Simone', role: 'OSAMODAS' },
     { href: 'pages/personnages/sipho', image: 'assets/personnages/SIPHO.webp', alt: 'Sipho', name: 'Sipho', role: 'DRAGON' },
     { href: 'pages/personnages/terrakourial', image: 'assets/personnages/TERRAKOURIAL.webp', alt: 'Terrakourial', name: 'Terrakourial', role: 'DRAGON' },
     { href: 'pages/personnages/toross-mordal', image: 'assets/personnages/TOROSS.webp', alt: 'Toross Mordal', name: 'Toross Mordal', role: 'IOP' },
-    { href: 'pages/personnages/toxine', image: 'assets/personnages/TOXINE.webp', alt: 'Toxine', name: 'Toxine', role: 'Sram' },
+    { href: 'pages/personnages/toxine', image: 'assets/personnages/TOXINE.webp', alt: 'Toxine', name: 'Toxine', role: 'SRAM' },
     { href: 'pages/personnages/tristepin', image: 'assets/personnages/TRISTEPIN.webp', alt: 'Tristepin de Percedal', name: 'Tristepin de Percedal', role: 'IOP' },
     { href: 'pages/personnages/uk-not-allag', image: 'assets/personnages/uk-not-allag.webp', alt: 'Uk’Not’Allag', name: 'Uk’Not’Allag', role: 'SHUSHU' },
     { href: 'pages/personnages/ush-galesh', image: 'assets/personnages/ush-galesh.webp', alt: 'Ush Galesh', name: 'Ush Galesh', role: 'ÉCAFLIP' },
-    { href: 'pages/personnages/vampyro', image: 'assets/personnages/VAMPYRO.webp', alt: 'Vampyro', name: 'Vampyro', role: 'Iop' },
-    { href: 'pages/personnages/wa-wabbit', image: 'assets/personnages/wa-wabbit.webp', alt: 'Wa Wabbit', name: 'Wa Wabbit', role: 'Monstre' },
-    { href: 'pages/personnages/xav-le-boulanger', image: 'assets/personnages/xav-le-boulanger.webp', alt: 'Xav le Boulanger', name: 'Xav le Boulanger', role: 'Inconnue' },
+    { href: 'pages/personnages/vampyro', image: 'assets/personnages/VAMPYRO.webp', alt: 'Vampyro', name: 'Vampyro', role: 'IOP' },
+    { href: 'pages/personnages/wa-wabbit', image: 'assets/personnages/wa-wabbit.webp', alt: 'Wa Wabbit', name: 'Wa Wabbit', role: 'MONSTRE' },
+    { href: 'pages/personnages/xav-le-boulanger', image: 'assets/personnages/xav-le-boulanger.webp', alt: 'Xav le Boulanger', name: 'Xav le Boulanger', role: 'INCONNUE' },
     { href: 'pages/personnages/yrehn', image: 'assets/personnages/YREHN.webp', alt: 'Yrehn', name: 'Yrehn', role: 'OSAMODAS' },
-    { href: 'pages/personnages/yugo', image: 'assets/personnages/YUGO.webp', alt: 'Yugo', name: 'Yugo', role: 'ELIATROPE' }
+    { href: 'pages/personnages/yugo', image: 'assets/personnages/YUGO.webp', alt: 'Yugo', name: 'Yugo', role: 'ÉLIATROPE' }
   ];
 
   const shuffleCharacters = (characters) => {
@@ -428,108 +300,6 @@
     return link;
   };
 
-  const prepareHomeBandVideo = (video) => {
-    video.muted = true;
-    video.defaultMuted = true;
-    video.autoplay = true;
-    video.loop = true;
-    video.playsInline = true;
-    video.webkitPlaysInline = true;
-    video.controls = false;
-    video.preload = 'auto';
-    video.setAttribute('muted', 'muted');
-    video.setAttribute('autoplay', 'autoplay');
-    video.setAttribute('loop', 'loop');
-    video.setAttribute('playsinline', 'playsinline');
-    video.setAttribute('webkit-playsinline', 'webkit-playsinline');
-    video.setAttribute('preload', 'auto');
-    video.removeAttribute('controls');
-
-    if (video.readyState === 0) {
-      video.load();
-    }
-  };
-
-  const videoRetryCounts = new WeakMap();
-  const videoRetryTimers = new WeakMap();
-
-  const playHomeBandVideo = (video, resetRetry = false) => {
-    if (!video) {
-      return;
-    }
-
-    prepareHomeBandVideo(video);
-    if (resetRetry) {
-      videoRetryCounts.set(video, 0);
-      window.clearTimeout(videoRetryTimers.get(video));
-      videoRetryTimers.delete(video);
-    }
-
-    const playAttempt = video.play();
-    if (playAttempt && typeof playAttempt.catch === 'function') {
-      playAttempt
-        .then(() => {
-          video.dataset.videoReady = 'true';
-          videoRetryCounts.set(video, 0);
-        })
-        .catch(() => {
-          const retryCount = videoRetryCounts.get(video) || 0;
-          if (retryCount >= 4) {
-            return;
-          }
-
-          videoRetryCounts.set(video, retryCount + 1);
-          window.clearTimeout(videoRetryTimers.get(video));
-          const retryTimer = window.setTimeout(() => {
-            videoRetryTimers.delete(video);
-            playHomeBandVideo(video);
-          }, 420 + retryCount * 360);
-          videoRetryTimers.set(video, retryTimer);
-        });
-    }
-  };
-
-  const playHomeBandVideos = (resetRetry = false) => {
-    homeBandVideos.forEach((video) => {
-      playHomeBandVideo(video, resetRetry);
-    });
-  };
-
-  if (homeBandVideos.length) {
-    playHomeBandVideos(true);
-    window.addEventListener('load', () => playHomeBandVideos(true), { once: true });
-    document.addEventListener('visibilitychange', () => {
-      if (!document.hidden) {
-        playHomeBandVideos(true);
-      }
-    });
-
-    ['pointerdown', 'touchstart', 'click', 'scroll'].forEach((eventName) => {
-      window.addEventListener(eventName, () => playHomeBandVideos(true), { passive: true, capture: true });
-    });
-
-    homeBandVideos.forEach((video) => {
-      ['loadeddata', 'canplay', 'canplaythrough'].forEach((eventName) => {
-        video.addEventListener(eventName, () => playHomeBandVideo(video, true));
-      });
-    });
-
-    if ('IntersectionObserver' in window) {
-      const videoObserver = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            playHomeBandVideos();
-          }
-        });
-      }, { threshold: 0.18 });
-
-      homeBandVideos.forEach((video) => {
-        const band = video.closest('.home-category-band') || video;
-        videoObserver.observe(band);
-      });
-    }
-  }
-
   if (navLinks.length) {
     const currentPath = new URL(window.location.href).pathname.replace(/\/index\.html$/, '/');
 
@@ -546,18 +316,13 @@
   }
 
   const mobileRailQuery = window.matchMedia('(max-width: 1024px)');
-  const featuredRailCharacter = railCharacters.find((character) => character.href === 'pages/groupes/bellaphones');
-  const randomizedRailCharacters = shuffleCharacters(railCharacters.filter((character) => character !== featuredRailCharacter));
+  const randomizedRailCharacters = shuffleCharacters(railCharacters);
   const getRailCharacterLimit = () => mobileRailQuery.matches ? 1 : 5;
   const renderCharacterRail = () => {
     if (!characterRail) return;
     const fragment = document.createDocumentFragment();
-    const visibleCharacters = randomizedRailCharacters.slice(0, Math.max(getRailCharacterLimit() - 1, 0));
+    const visibleCharacters = randomizedRailCharacters.slice(0, getRailCharacterLimit());
     const featuredIndex = Math.floor(visibleCharacters.length / 2);
-
-    if (featuredRailCharacter) {
-      visibleCharacters.splice(featuredIndex, 0, featuredRailCharacter);
-    }
 
     visibleCharacters.forEach((character, index) => {
       const card = createRailCharacter(character);
@@ -620,671 +385,8 @@
     });
   }
 
-  if (homeProgress) {
-    const progressRoot = homeProgress.closest('.home-page-progress');
-    let progressTicking = false;
-
-    const updateHomeProgress = () => {
-      const scrollableDistance = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-      const progress = Math.min(1, Math.max(0, window.scrollY / scrollableDistance));
-      const percent = Math.round(progress * 100);
-
-      homeProgress.style.transform = `scaleY(${progress})`;
-      progressRoot?.setAttribute('aria-valuenow', String(percent));
-      progressTicking = false;
-    };
-
-    const requestHomeProgressUpdate = () => {
-      if (progressTicking) {
-        return;
-      }
-
-      progressTicking = true;
-      window.requestAnimationFrame(updateHomeProgress);
-    };
-
-    window.addEventListener('scroll', requestHomeProgressUpdate, { passive: true });
-    window.addEventListener('resize', requestHomeProgressUpdate);
-    window.addEventListener('load', requestHomeProgressUpdate);
-    updateHomeProgress();
-  }
-
-  const chronologyClock = document.querySelector('[data-home-chrono-clock]');
-  if (chronologyClock) {
-    const chronologyStage = document.querySelector('[data-home-chrono-stage]');
-    const chronologyPageUrl = 'pages/chronologies/chronologie-historique';
-    const chronologyEras = [
-      {
-        title: '\u00c2ge Primitif',
-        kicker: 'Origines',
-        time: '12:00',
-        image: 'assets/accueil/chronologie-primitif-krosmoz.webp',
-        position: '45.4% center',
-        transform: 'translateY(10.5%) scale(1.22)',
-        href: chronologyPageUrl
-      },
-      {
-        title: '\u00c2ge des Dofus',
-        kicker: 'Fondation du temps',
-        time: '03:00',
-        image: 'assets/histoire/illustrations/dofus-illu.webp',
-        position: 'center',
-        transform: 'none',
-        href: chronologyPageUrl
-      },
-      {
-        title: '\u00c8re du Wakfu',
-        kicker: 'Apr\u00e8s le chaos',
-        time: '06:00',
-        image: 'assets/accueil/chronologie-wakfu-ogrest-clock.webp',
-        position: 'center',
-        transform: 'none',
-        href: chronologyPageUrl
-      },
-      {
-        title: '\u00c8re du Waven',
-        kicker: 'Monde fragment\u00e9',
-        time: '09:00',
-        image: 'assets/histoire/illustrations/waven-illu.webp',
-        position: 'center',
-        transform: 'none',
-        href: chronologyPageUrl
-      }
-    ];
-
-    const previousButton = chronologyClock.querySelector('[data-home-chrono-prev]');
-    const nextButton = chronologyClock.querySelector('[data-home-chrono-next]');
-    const image = chronologyClock.querySelector('[data-home-chrono-image]');
-    const time = chronologyClock.querySelector('[data-home-chrono-time]');
-    const title = chronologyClock.querySelector('[data-home-chrono-title]');
-    const kicker = chronologyClock.querySelector('[data-home-chrono-kicker]');
-    const link = chronologyClock.querySelector('[data-home-chrono-link]');
-    const imageElement = chronologyClock.querySelector('[data-home-chrono-img]');
-    const hourHand = chronologyClock.querySelector('[data-home-chrono-hour-hand]');
-    const minuteHand = chronologyClock.querySelector('[data-home-chrono-minute-hand]');
-    let chronologyEraIndex = 0;
-    let chronologyHourStep = 0;
-    let chronologyTurnFallback = null;
-    let chronologySwitchFallback = null;
-    let chronologyTransitionFallback = null;
-    let chronologyExitFallback = null;
-    const chronologyImagePreloads = new Map();
-
-    const setChronologyHandTurn = (hand, startAngle, endAngle) => {
-      if (!hand) return;
-      hand.style.setProperty('--chrono-hand-start-angle', `${startAngle}deg`);
-      hand.style.setProperty('--chrono-hand-end-angle', `${endAngle}deg`);
-      hand.style.setProperty('--hand-angle', `${endAngle}deg`);
-    };
-
-    const preloadChronologyEra = (era) => {
-      if (!era?.image) return Promise.resolve();
-      if (chronologyImagePreloads.has(era.image)) {
-        return chronologyImagePreloads.get(era.image);
-      }
-
-      const preloadImage = new Image();
-      preloadImage.decoding = 'async';
-      preloadImage.src = era.image;
-      const preloadPromise = preloadImage.decode
-        ? preloadImage.decode().catch(() => undefined)
-        : new Promise((resolve) => {
-            preloadImage.onload = resolve;
-            preloadImage.onerror = resolve;
-          });
-
-      chronologyImagePreloads.set(era.image, preloadPromise);
-      return preloadPromise;
-    };
-
-    const markChronologyReady = (enableControls = true) => {
-      chronologyClock.classList.remove('is-turning');
-      chronologyClock.classList.add('is-ready');
-      if (enableControls) {
-        if (previousButton) previousButton.disabled = false;
-        if (nextButton) nextButton.disabled = false;
-      }
-    };
-
-    const enableChronologyControls = () => {
-      if (previousButton) previousButton.disabled = false;
-      if (nextButton) nextButton.disabled = false;
-    };
-
-    const startChronologyEraExit = () => {
-      link?.classList.remove('is-era-leaving');
-      void chronologyClock.offsetWidth;
-      link?.classList.add('is-era-leaving');
-    };
-
-    const applyChronologyEra = (era, normalizedIndex, reveal = false) => {
-      let ghostImage = null;
-      if (reveal && image && imageElement) {
-        image.querySelectorAll('.home-chrono-era-ghost').forEach((ghost) => ghost.remove());
-        ghostImage = imageElement.cloneNode(false);
-        ghostImage.removeAttribute('data-home-chrono-img');
-        ghostImage.setAttribute('aria-hidden', 'true');
-        ghostImage.classList.remove('is-era-entering');
-        ghostImage.classList.add('home-chrono-era-ghost');
-        image.appendChild(ghostImage);
-        imageElement.classList.remove('is-era-entering');
-        link?.classList.remove('is-era-entering');
-        link?.classList.remove('is-era-leaving');
-      }
-
-      image?.style.setProperty('--chrono-era-image', `url('${era.image}')`);
-      if (imageElement) {
-        imageElement.src = era.image;
-        imageElement.style.objectPosition = era.position || 'center';
-        imageElement.style.transform = era.transform || 'none';
-      }
-      if (time) time.textContent = era.time;
-      if (title) title.textContent = era.title;
-      if (kicker) kicker.textContent = era.kicker;
-      if (link) link.href = era.href;
-      chronologyEraIndex = normalizedIndex;
-
-      if (reveal) {
-        void chronologyClock.offsetWidth;
-        imageElement?.classList.add('is-era-entering');
-        link?.classList.add('is-era-entering');
-        if (chronologyTransitionFallback) window.clearTimeout(chronologyTransitionFallback);
-        chronologyTransitionFallback = window.setTimeout(() => {
-          imageElement?.classList.remove('is-era-entering');
-          link?.classList.remove('is-era-entering');
-          link?.classList.remove('is-era-leaving');
-          ghostImage?.remove();
-          enableChronologyControls();
-        }, 700);
-      } else {
-        enableChronologyControls();
-      }
-    };
-
-    chronologyEras.forEach(preloadChronologyEra);
-
-    const setChronologyEra = async (index, direction = 1) => {
-      const normalizedIndex = (index + chronologyEras.length) % chronologyEras.length;
-      const era = chronologyEras[normalizedIndex];
-
-      if (!direction) {
-        applyChronologyEra(era, normalizedIndex);
-        markChronologyReady();
-        return;
-      }
-
-      if (previousButton) previousButton.disabled = true;
-      if (nextButton) nextButton.disabled = true;
-      await preloadChronologyEra(era);
-
-      const previousHourStep = chronologyHourStep;
-      chronologyHourStep += direction;
-      setChronologyHandTurn(hourHand, previousHourStep * 30, chronologyHourStep * 30);
-      setChronologyHandTurn(minuteHand, previousHourStep * 360, chronologyHourStep * 360);
-      chronologyClock.classList.remove('is-turning');
-      void chronologyClock.offsetWidth;
-      chronologyClock.classList.add('is-turning');
-      chronologyClock.classList.remove('is-ready');
-
-      let hasSwitched = false;
-      let hasApplied = false;
-      let handleTurnEnd;
-      const switchEra = () => {
-        if (hasSwitched) return;
-        hasSwitched = true;
-        if (chronologySwitchFallback) window.clearTimeout(chronologySwitchFallback);
-        if (chronologyExitFallback) window.clearTimeout(chronologyExitFallback);
-        applyChronologyEra(era, normalizedIndex, true);
-      };
-
-      const finishTurn = () => {
-        if (hasApplied) return;
-        hasApplied = true;
-        if (chronologyTurnFallback) window.clearTimeout(chronologyTurnFallback);
-        hourHand?.removeEventListener('animationend', handleTurnEnd);
-        if (!hasSwitched) switchEra();
-        markChronologyReady(false);
-      };
-
-      handleTurnEnd = (event) => {
-        if (event.animationName !== 'homeChronoHandTurn') return;
-        finishTurn();
-      };
-
-      hourHand?.addEventListener('animationend', handleTurnEnd, { once: true });
-      chronologyExitFallback = window.setTimeout(startChronologyEraExit, 700);
-      chronologySwitchFallback = window.setTimeout(switchEra, 760);
-      chronologyTurnFallback = window.setTimeout(finishTurn, 940);
-    };
-
-    previousButton?.addEventListener('click', () => {
-      setChronologyEra(chronologyEraIndex - 1, -1);
-    });
-
-    nextButton?.addEventListener('click', () => {
-      setChronologyEra(chronologyEraIndex + 1, 1);
-    });
-
-    chronologyStage?.addEventListener('click', (event) => {
-      if (event.target.closest('a, button')) return;
-      window.location.href = chronologyPageUrl;
-    });
-
-    setChronologyEra(0, 0);
-  }
-
-  if (categoryBands.length) {
-    const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
-
-    if (!('IntersectionObserver' in window) || motionQuery.matches) {
-      categoryBands.forEach((band) => band.classList.add('is-visible'));
-      document.querySelector('.home-band-history')?.classList.add('is-history-text-visible');
-      document.querySelector('.home-band-personnages-full')?.classList.add('is-personnages-text-visible');
-      document.querySelector('.home-band-regions-full')?.classList.add('is-regions-text-visible');
-      document.querySelector('.home-band-artefacts-full')?.classList.add('is-artefacts-text-visible');
-      document.querySelector('.home-band-chronology-full')?.classList.add('is-chronology-text-visible');
-      document.querySelector('.home-band-lexique-full')?.classList.add('is-lexique-text-visible');
-      document.querySelector('.home-band-jeux-full')?.classList.add('is-jeux-text-visible');
-    } else {
-      document.body.classList.add('reveal-ready');
-
-      const revealBand = (entries, observer) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) {
-            return;
-          }
-
-          entry.target.classList.add('is-visible');
-          observer.unobserve(entry.target);
-        });
-      };
-
-      const revealObserver = new IntersectionObserver(revealBand, {
-        root: null,
-        rootMargin: '0px 0px -18% 0px',
-        threshold: 0.18
-      });
-
-      categoryBands.forEach((band) => {
-        revealObserver.observe(band);
-      });
-
-      const setupFullscreenBand = (band, expandClass, textClass) => {
-        if (!band) {
-          return;
-        }
-
-        let isTicking = false;
-
-        const updateBandState = () => {
-          const rect = band.getBoundingClientRect();
-          const bandCenter = rect.top + rect.height / 2;
-          const viewportCenter = window.innerHeight / 2;
-          const revealDistance = Math.min(230, rect.height * 0.32);
-          const shouldExpand = rect.top < window.innerHeight * 0.18 && rect.bottom > window.innerHeight * 0.5;
-
-          if (shouldExpand) {
-            band.classList.add(expandClass);
-          }
-
-          if (!band.classList.contains(textClass) && Math.abs(bandCenter - viewportCenter) <= revealDistance) {
-            band.classList.add(textClass);
-          }
-        };
-
-        const requestBandUpdate = () => {
-          if (isTicking) {
-            return;
-          }
-
-          isTicking = true;
-          window.requestAnimationFrame(() => {
-            updateBandState();
-            isTicking = false;
-          });
-        };
-
-        window.addEventListener('scroll', requestBandUpdate, { passive: true });
-        window.addEventListener('resize', updateBandState);
-        updateBandState();
-      };
-
-      setupFullscreenBand(document.querySelector('.home-band-history'), 'is-history-expanded', 'is-history-text-visible');
-      setupFullscreenBand(document.querySelector('.home-band-personnages-full'), 'is-personnages-expanded', 'is-personnages-text-visible');
-      setupFullscreenBand(document.querySelector('.home-band-regions-full'), 'is-regions-expanded', 'is-regions-text-visible');
-      setupFullscreenBand(document.querySelector('.home-band-artefacts-full'), 'is-artefacts-expanded', 'is-artefacts-text-visible');
-      setupFullscreenBand(document.querySelector('.home-band-chronology-full'), 'is-chronology-expanded', 'is-chronology-text-visible');
-      setupFullscreenBand(document.querySelector('.home-band-lexique-full'), 'is-lexique-expanded', 'is-lexique-text-visible');
-      setupFullscreenBand(document.querySelector('.home-band-jeux-full'), 'is-jeux-expanded', 'is-jeux-text-visible');
-
-      const isSnapTargetVisible = (target) => target && window.getComputedStyle(target).display !== 'none' && target.offsetHeight > 0;
-
-      const snapTargets = [
-        document.querySelector('.character-rail-section'),
-        document.querySelector('.home-band-history'),
-        document.querySelector('.home-band-personnages-full'),
-        document.querySelector('.home-band-regions-full'),
-        document.querySelector('.home-band-artefacts-full'),
-        document.querySelector('.home-band-chronology-full'),
-        document.querySelector('.home-band-lexique-full'),
-        document.querySelector('.home-band-jeux-full')
-      ].filter(isSnapTargetVisible);
-
-      let snapLocked = false;
-      let wheelDelta = 0;
-      let wheelResetTimer = 0;
-      let settleTimer = 0;
-      let lastScrollY = window.scrollY;
-      let lastScrollDirection = 1;
-      let lastInputDirection = 1;
-      let lastInputAt = 0;
-      let touchStartY = 0;
-      let settleSuppressedUntil = 0;
-      let snapCooldownUntil = 0;
-      const snapLockDuration = 420;
-      const snapCooldownDuration = 80;
-      const wheelSnapThreshold = 54;
-      const touchSnapThreshold = 36;
-
-      const getSnapTop = (target) => {
-        const main = document.querySelector('.home-main');
-        const mainTop = main ? main.getBoundingClientRect().top + window.scrollY : 0;
-        const targetTop = mainTop + target.offsetTop;
-        return target === snapTargets[0] ? 0 : targetTop;
-      };
-
-      const finishSnap = (target) => {
-        const previousScrollBehavior = document.documentElement.style.scrollBehavior;
-        document.documentElement.style.scrollBehavior = 'auto';
-        window.scrollTo(0, getSnapTop(target));
-        document.documentElement.style.scrollBehavior = previousScrollBehavior;
-        target.classList.remove('is-snap-arriving');
-        snapLocked = false;
-        wheelDelta = 0;
-        touchStartY = 0;
-        snapCooldownUntil = Date.now() + snapCooldownDuration;
-        suppressSettle(snapCooldownDuration);
-        lastScrollY = window.scrollY;
-      };
-
-      const getCurrentSnapIndex = () => {
-        const scrollAnchor = window.scrollY + 12;
-        let currentIndex = 0;
-
-        snapTargets.forEach((target, index) => {
-          if (getSnapTop(target) <= scrollAnchor) {
-            currentIndex = index;
-          }
-        });
-
-        return currentIndex;
-      };
-
-      const markScrollIntent = (direction) => {
-        if (!direction) {
-          return;
-        }
-
-        lastInputDirection = direction;
-        lastInputAt = Date.now();
-        lastScrollDirection = direction;
-      };
-
-      const suppressSettle = (duration = 520) => {
-        window.clearTimeout(settleTimer);
-        settleSuppressedUntil = Math.max(settleSuppressedUntil, Date.now() + duration);
-      };
-
-      const isLeavingSnapArea = (direction, currentIndex = getCurrentSnapIndex()) => (
-        (direction > 0 && currentIndex === snapTargets.length - 1) ||
-        (direction < 0 && currentIndex === 0)
-      );
-
-      const isInsideSnapArea = () => {
-        const pageBottom = window.scrollY + window.innerHeight;
-        const snapStart = getSnapTop(snapTargets[0]);
-        const lastSnapTarget = snapTargets[snapTargets.length - 1];
-        const snapEnd = getSnapTop(lastSnapTarget) + lastSnapTarget.offsetHeight;
-        return pageBottom > snapStart && window.scrollY < snapEnd;
-      };
-
-      const snapToTarget = (target) => {
-        snapLocked = true;
-        wheelDelta = 0;
-        primeFullscreenTarget(target);
-        if (target.querySelector('.home-band-video')) {
-          playHomeBandVideos();
-        }
-        window.requestAnimationFrame(() => {
-          window.scrollTo({ top: getSnapTop(target), behavior: 'smooth' });
-        });
-        window.setTimeout(() => {
-          finishSnap(target);
-        }, snapLockDuration);
-      };
-
-      const primeFullscreenTarget = (target) => {
-        target.classList.add('is-snap-arriving');
-
-        if (target.classList.contains('home-band-history')) {
-          target.classList.add('is-history-expanded', 'is-history-text-visible');
-        }
-
-        if (target.classList.contains('home-band-personnages-full')) {
-          target.classList.add('is-personnages-expanded', 'is-personnages-text-visible');
-        }
-
-        if (target.classList.contains('home-band-chronology-full')) {
-          target.classList.add('is-chronology-expanded', 'is-chronology-text-visible');
-        }
-
-        if (target.classList.contains('home-band-regions-full')) {
-          target.classList.add('is-regions-expanded', 'is-regions-text-visible');
-        }
-
-        if (target.classList.contains('home-band-artefacts-full')) {
-          target.classList.add('is-artefacts-expanded', 'is-artefacts-text-visible');
-        }
-
-        if (target.classList.contains('home-band-lexique-full')) {
-          target.classList.add('is-lexique-expanded', 'is-lexique-text-visible');
-        }
-
-        if (target.classList.contains('home-band-jeux-full')) {
-          target.classList.add('is-jeux-expanded', 'is-jeux-text-visible');
-        }
-      };
-
-      const snapToHomeSection = (event) => {
-        window.clearTimeout(settleTimer);
-
-        if (snapLocked) {
-          event.preventDefault();
-          return;
-        }
-
-        if (Date.now() < snapCooldownUntil) {
-          return;
-        }
-
-        if (Math.abs(event.deltaY) < 10 || snapTargets.length < 2) {
-          return;
-        }
-
-        const rawDirection = event.deltaY > 0 ? 1 : -1;
-        markScrollIntent(rawDirection);
-
-        if (!isInsideSnapArea()) {
-          return;
-        }
-
-        const currentIndex = getCurrentSnapIndex();
-
-        if (rawDirection > 0 && currentIndex === 0 && isSnapTargetVisible(snapTargets[1])) {
-          event.preventDefault();
-          snapToTarget(snapTargets[1]);
-          return;
-        }
-
-        if (isLeavingSnapArea(rawDirection, currentIndex)) {
-          wheelDelta = 0;
-          suppressSettle();
-          return;
-        }
-
-        event.preventDefault();
-        window.clearTimeout(wheelResetTimer);
-        wheelDelta += event.deltaY;
-        wheelResetTimer = window.setTimeout(() => {
-          wheelDelta = 0;
-        }, 220);
-
-        if (Math.abs(wheelDelta) < wheelSnapThreshold) {
-          return;
-        }
-
-        const direction = wheelDelta > 0 ? 1 : -1;
-        markScrollIntent(direction);
-
-        if (isLeavingSnapArea(direction, currentIndex)) {
-          wheelDelta = 0;
-          suppressSettle();
-          return;
-        }
-
-        const targetIndex = Math.max(0, Math.min(snapTargets.length - 1, currentIndex + direction));
-        const target = snapTargets[targetIndex];
-
-        if (!target || target === snapTargets[currentIndex]) {
-          return;
-        }
-
-        snapToTarget(target);
-      };
-
-      window.addEventListener('wheel', snapToHomeSection, { passive: false });
-
-      window.addEventListener('touchstart', (event) => {
-        touchStartY = event.touches[0]?.clientY || 0;
-      }, { passive: true });
-
-      window.addEventListener('touchmove', (event) => {
-        if (snapLocked) {
-          event.preventDefault();
-          return;
-        }
-
-        if (Date.now() < snapCooldownUntil) {
-          return;
-        }
-
-        if (!touchStartY || snapTargets.length < 2) {
-          return;
-        }
-
-        const currentY = event.touches[0]?.clientY || touchStartY;
-        const touchDelta = touchStartY - currentY;
-
-        if (!isInsideSnapArea()) {
-          return;
-        }
-
-        if (Math.abs(touchDelta) < 8) {
-          event.preventDefault();
-          return;
-        }
-
-        const direction = touchDelta > 0 ? 1 : -1;
-        markScrollIntent(direction);
-
-        if (isLeavingSnapArea(direction)) {
-          wheelDelta = 0;
-          suppressSettle(620);
-          return;
-        }
-
-        event.preventDefault();
-
-        const currentIndex = getCurrentSnapIndex();
-
-        if (direction > 0 && currentIndex === 0 && isSnapTargetVisible(snapTargets[1])) {
-          touchStartY = 0;
-          snapToTarget(snapTargets[1]);
-          return;
-        }
-
-        if (Math.abs(touchDelta) < touchSnapThreshold) {
-          return;
-        }
-
-        const targetIndex = Math.max(0, Math.min(snapTargets.length - 1, currentIndex + direction));
-        const target = snapTargets[targetIndex];
-
-        if (!target || target === snapTargets[currentIndex]) {
-          return;
-        }
-
-        touchStartY = 0;
-        snapToTarget(target);
-      }, { passive: false });
-
-      const settleHomeScroll = () => {
-        if (snapLocked || snapTargets.length < 2 || Date.now() < settleSuppressedUntil || Date.now() < snapCooldownUntil) {
-          return;
-        }
-
-        const direction = Date.now() - lastInputAt < 900 ? lastInputDirection : lastScrollDirection;
-        const currentIndex = getCurrentSnapIndex();
-
-        if (isLeavingSnapArea(direction, currentIndex)) {
-          return;
-        }
-
-        const currentTop = window.scrollY;
-        const target = snapTargets[currentIndex + direction];
-
-        if (!target) {
-          return;
-        }
-
-        const distance = Math.abs(getSnapTop(target) - currentTop);
-
-        if (distance > window.innerHeight * 0.46) {
-          return;
-        }
-
-        snapToTarget(target);
-      };
-
-      window.addEventListener('scroll', () => {
-        if (snapLocked) {
-          return;
-        }
-
-        window.clearTimeout(settleTimer);
-        const scrollDelta = window.scrollY - lastScrollY;
-        if (Math.abs(scrollDelta) > 1) {
-          lastScrollDirection = scrollDelta > 0 ? 1 : -1;
-        }
-
-        const currentIndex = getCurrentSnapIndex();
-        if (scrollDelta > 1 && currentIndex === 0 && snapTargets[1] && window.scrollY > 24) {
-          snapToTarget(snapTargets[1]);
-          return;
-        }
-
-        if (scrollDelta < -1 && currentIndex === 1 && window.scrollY < getSnapTop(snapTargets[1]) - 24) {
-          snapToTarget(snapTargets[0]);
-          return;
-        }
-
-        settleTimer = window.setTimeout(settleHomeScroll, 120);
-        lastScrollY = window.scrollY;
-      }, { passive: true });
-    }
-  }
 </script>
 <!-- Site développé par phomsay pour zaki. Contact Discord : @phomsay671. Dev web : phomsay. Admin : sauci. Recherche et édition : Zaki & B. -->
-<script src="scripts/legal-notice.js"></script>
+<script src="scripts/legal-notice.js?v=905dfcb26a"></script>
 </body>
 </html>

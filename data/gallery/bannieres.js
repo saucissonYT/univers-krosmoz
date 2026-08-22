@@ -45,7 +45,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Allister",
         "href":  "allister",
         "slug":  "allister",
-        "path":  "assets/personnages/ALLISTER.webp",
+        "path":  "assets/personnages/cartes/allister.webp",
         "category":  "personnages"
     },
     {
@@ -122,7 +122,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Baltazar",
         "href":  "balthazar",
         "slug":  "balthazar",
-        "path":  "assets/personnages/BALTHAZAR.webp",
+        "path":  "assets/personnages/cartes/balthazar.webp",
         "category":  "personnages"
     },
     {
@@ -175,10 +175,31 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
+        "name":  "Bowisse",
+        "href":  "bowisse",
+        "slug":  "bowisse",
+        "path":  "assets/personnages/cartes/bowisse.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Brouce Boulgoure",
+        "href":  "brouce-boulgoure",
+        "slug":  "brouce-boulgoure",
+        "path":  "assets/personnages/cartes/brouce-boulgoure.webp",
+        "category":  "personnages"
+    },
+    {
         "name":  "Brumaire",
         "href":  "brumaire",
         "slug":  "brumaire",
-        "path":  "assets/personnages/BRUMAIRE.webp",
+        "path":  "assets/personnages/cartes/brumaire.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Brumen Tinctorias",
+        "href":  "brumen-tinctorias",
+        "slug":  "brumen-tinctorias",
+        "path":  "assets/personnages/cartes/brumen-tinctorias.webp",
         "category":  "personnages"
     },
     {
@@ -193,6 +214,13 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "href":  "cadence",
         "slug":  "cadence",
         "path":  "assets/personnages/CADENCE.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Captain Amakna",
+        "href":  "captain-amakna",
+        "slug":  "captain-amakna",
+        "path":  "assets/personnages/cartes/captain-amakna.webp",
         "category":  "personnages"
     },
     {
@@ -266,10 +294,31 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
+        "name":  "Crocoburio",
+        "href":  "crocoburio",
+        "slug":  "crocoburio",
+        "path":  "assets/personnages/cartes/crocoburio.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Croulaklakoss",
+        "href":  "croulaklakoss",
+        "slug":  "croulaklakoss",
+        "path":  "assets/personnages/cartes/croulaklakoss.webp",
+        "category":  "personnages"
+    },
+    {
         "name":  "Dame Echo",
         "href":  "echo",
         "slug":  "echo",
         "path":  "assets/personnages/ECHO.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Danathor",
+        "href":  "danathor",
+        "slug":  "danathor",
+        "path":  "assets/personnages/cartes/danathor.webp",
         "category":  "personnages"
     },
     {
@@ -399,10 +448,45 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
+        "name":  "Dodge",
+        "href":  "dodge",
+        "slug":  "dodge",
+        "path":  "assets/personnages/cartes/dodge.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Draconiros",
+        "href":  "draconiros",
+        "slug":  "draconiros",
+        "path":  "assets/personnages/cartes/draconiros.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Draegnerys",
+        "href":  "draegnerys",
+        "slug":  "draegnerys",
+        "path":  "assets/personnages/cartes/draegnerys.webp",
+        "category":  "personnages"
+    },
+    {
         "name":  "Dragon Cochon",
         "href":  "dragon-cochon",
         "slug":  "dragon-cochon",
         "path":  "assets/personnages/dragon-cochon.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Dramak",
+        "href":  "dramak",
+        "slug":  "dramak",
+        "path":  "assets/personnages/cartes/dramak.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Drill",
+        "href":  "drill",
+        "slug":  "drill",
+        "path":  "assets/personnages/cartes/drill.webp",
         "category":  "personnages"
     },
     {
@@ -455,6 +539,13 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
+        "name":  "Fallanster",
+        "href":  "fallanster",
+        "slug":  "fallanster",
+        "path":  "assets/personnages/cartes/fallanster.webp",
+        "category":  "personnages"
+    },
+    {
         "name":  "Flopin de Percedal",
         "href":  "flopin-de-percedal",
         "slug":  "flopin",
@@ -469,10 +560,31 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
+        "name":  "Galanthe",
+        "href":  "galanthe",
+        "slug":  "galanthe",
+        "path":  "assets/personnages/cartes/galanthe.webp",
+        "category":  "personnages"
+    },
+    {
         "name":  "Ganymède",
         "href":  "ganymede",
         "slug":  "ganymede",
         "path":  "assets/personnages/cartes/ganymede.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Gargandyas",
+        "href":  "gargandyas",
+        "slug":  "gargandyas",
+        "path":  "assets/personnages/cartes/gargandyas.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Gargoylone",
+        "href":  "gargoylone",
+        "slug":  "gargoylone",
+        "path":  "assets/personnages/cartes/gargoylone.webp",
         "category":  "personnages"
     },
     {
@@ -504,6 +616,13 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
+        "name":  "Gresgaoulian",
+        "href":  "gresgaoulian",
+        "slug":  "gresgaoulian",
+        "path":  "assets/personnages/cartes/gresgaoulian.webp",
+        "category":  "personnages"
+    },
+    {
         "name":  "Grougaloragran",
         "href":  "grougaloragran",
         "slug":  "grougaloragran",
@@ -525,10 +644,31 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
+        "name":  "Hazieff Taroun",
+        "href":  "hazieff-taroun",
+        "slug":  "hazieff-taroun",
+        "path":  "assets/personnages/cartes/hazieff-taroun.webp",
+        "category":  "personnages"
+    },
+    {
         "name":  "Hécate",
         "href":  "hecate",
         "slug":  "hecate",
-        "path":  "assets/personnages/HECATE.webp",
+        "path":  "assets/personnages/cartes/hecate.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Hel Munster",
+        "href":  "hel-munster",
+        "slug":  "hel-munster",
+        "path":  "assets/personnages/cartes/hel-munster.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Helioboros",
+        "href":  "helioboros",
+        "slug":  "helioboros",
+        "path":  "assets/personnages/cartes/helioboros.webp",
         "category":  "personnages"
     },
     {
@@ -536,6 +676,20 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "href":  "hell-mina",
         "slug":  "hell-mina",
         "path":  "assets/personnages/cartes/hell-mina.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Henual",
+        "href":  "henual",
+        "slug":  "henual",
+        "path":  "assets/personnages/cartes/henual.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Hogmeiser",
+        "href":  "hogmeiser",
+        "slug":  "hogmeiser",
+        "path":  "assets/personnages/cartes/hogmeiser.webp",
         "category":  "personnages"
     },
     {
@@ -605,7 +759,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Julith Abigor",
         "href":  "julith-abigor",
         "slug":  "julith-abigor",
-        "path":  "assets/personnages/julith-abigor.webp",
+        "path":  "assets/personnages/cartes/julith-abigor.webp",
         "category":  "personnages"
     },
     {
@@ -620,6 +774,13 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "href":  "kali",
         "slug":  "kali",
         "path":  "assets/personnages/KALI.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Kanigroula",
+        "href":  "kanigroula",
+        "slug":  "kanigroula",
+        "path":  "assets/personnages/cartes/kanigroula.webp",
         "category":  "personnages"
     },
     {
@@ -651,10 +812,24 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
+        "name":  "Khelebragon",
+        "href":  "khelebragon",
+        "slug":  "khelebragon",
+        "path":  "assets/personnages/cartes/khelebragon.webp",
+        "category":  "personnages"
+    },
+    {
         "name":  "Klime",
         "href":  "klime",
         "slug":  "klime",
         "path":  "assets/personnages/cartes/klime.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Kouto Smisse",
+        "href":  "kouto-smisse",
+        "slug":  "kouto-smisse",
+        "path":  "assets/personnages/cartes/kouto-smisse.webp",
         "category":  "personnages"
     },
     {
@@ -728,6 +903,13 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
+        "name":  "Lotie",
+        "href":  "lotie",
+        "slug":  "lotie",
+        "path":  "assets/personnages/cartes/mica.webp",
+        "category":  "personnages"
+    },
+    {
         "name":  "Lou",
         "href":  "lou",
         "slug":  "lou",
@@ -752,7 +934,14 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Maïmane",
         "href":  "maimane",
         "slug":  "maimane",
-        "path":  "assets/personnages/MAIMANE.webp",
+        "path":  "assets/personnages/cartes/maimane.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Major Qiu",
+        "href":  "major-qiu",
+        "slug":  "major-qiu",
+        "path":  "assets/personnages/cartes/major-qiu.webp",
         "category":  "personnages"
     },
     {
@@ -787,7 +976,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Ménalt",
         "href":  "menalt",
         "slug":  "menalt",
-        "path":  "assets/personnages/MENALT.webp",
+        "path":  "assets/personnages/cartes/menalt.webp",
         "category":  "personnages"
     },
     {
@@ -798,10 +987,24 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
+        "name":  "Mica",
+        "href":  "mica",
+        "slug":  "mica",
+        "path":  "assets/personnages/cartes/mica.webp",
+        "category":  "personnages"
+    },
+    {
         "name":  "Mina",
         "href":  "mina",
         "slug":  "mina",
-        "path":  "assets/personnages/MINA.webp",
+        "path":  "assets/personnages/cartes/mina.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Minuit",
+        "href":  "minuit",
+        "slug":  "minuit",
+        "path":  "assets/personnages/cartes/minuit.webp",
         "category":  "personnages"
     },
     {
@@ -861,6 +1064,20 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
+        "name":  "Nogord l'Ézarélé",
+        "href":  "nogord-l-ezarale",
+        "slug":  "nogord-l-ezarale",
+        "path":  "assets/personnages/cartes/nogord-l-ezarale.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Nomekop",
+        "href":  "nomekop",
+        "slug":  "nomekop",
+        "path":  "assets/personnages/cartes/nomekop.webp",
+        "category":  "personnages"
+    },
+    {
         "name":  "Nora",
         "href":  "nora",
         "slug":  "nora",
@@ -892,7 +1109,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Ombre",
         "href":  "ombre",
         "slug":  "ombre",
-        "path":  "assets/personnages/OMBRE.webp",
+        "path":  "assets/personnages/cartes/ombre.webp",
         "category":  "personnages"
     },
     {
@@ -914,6 +1131,20 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "href":  "otomai",
         "slug":  "otomai",
         "path":  "assets/personnages/OTOMAI.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Ouronigride",
+        "href":  "ouronigride",
+        "slug":  "ouronigride",
+        "path":  "assets/personnages/cartes/ouronigride.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Padgref Demoël",
+        "href":  "padgref-demoel",
+        "slug":  "padgref-demoel",
+        "path":  "assets/personnages/cartes/padgref-demoel.webp",
         "category":  "personnages"
     },
     {
@@ -969,7 +1200,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Pouchecot",
         "href":  "pouchecot",
         "slug":  "pouchecot",
-        "path":  "assets/personnages/POUCHECOT.webp",
+        "path":  "assets/personnages/cartes/pouchecot.webp",
         "category":  "personnages"
     },
     {
@@ -997,7 +1228,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Prysmaradoth",
         "href":  "prysmaradoth",
         "slug":  "prysmaradoth",
-        "path":  "assets/personnages/PRYSMARADOTH.webp",
+        "path":  "assets/regions/incarnam/incarnam.webp",
         "category":  "personnages"
     },
     {
@@ -1018,21 +1249,21 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Rathrosk",
         "href":  "rathrosk",
         "slug":  "rathrosk",
-        "path":  "assets/personnages/RATHROSK.webp",
+        "path":  "assets/personnages/cartes/rathrosk.webp",
         "category":  "personnages"
     },
     {
         "name":  "Raval",
         "href":  "raval",
         "slug":  "raval",
-        "path":  "assets/personnages/RAVAL.webp",
+        "path":  "assets/personnages/cartes/raval.webp",
         "category":  "personnages"
     },
     {
         "name":  "Razeriane",
         "href":  "razeriane",
         "slug":  "razeriane",
-        "path":  "assets/personnages/cartes/razeriane.webp",
+        "path":  "assets/personnages/cartes/bellodana.webp",
         "category":  "personnages"
     },
     {
@@ -1095,7 +1326,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Rosal",
         "href":  "rosal",
         "slug":  "rosal",
-        "path":  "assets/personnages/ROSAL.webp",
+        "path":  "assets/personnages/cartes/rosal.webp",
         "category":  "personnages"
     },
     {
@@ -1144,14 +1375,14 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Silouate",
         "href":  "silouate",
         "slug":  "silouate",
-        "path":  "assets/personnages/SILOUATE.webp",
+        "path":  "assets/personnages/cartes/silouate.webp",
         "category":  "personnages"
     },
     {
         "name":  "Silvosse",
         "href":  "silvosse",
         "slug":  "silvosse",
-        "path":  "assets/personnages/SILVOSSE.webp",
+        "path":  "assets/personnages/cartes/silvosse.webp",
         "category":  "personnages"
     },
     {
@@ -1172,14 +1403,21 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Solar",
         "href":  "solar",
         "slug":  "solar",
-        "path":  "assets/personnages/SOLAR.webp",
+        "path":  "assets/personnages/cartes/solar.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Spiritia",
+        "href":  "spiritia",
+        "slug":  "spiritia",
+        "path":  "assets/personnages/cartes/spiritia.webp",
         "category":  "personnages"
     },
     {
         "name":  "Sumens",
         "href":  "sumens",
         "slug":  "sumens",
-        "path":  "assets/personnages/SUMENS.webp",
+        "path":  "assets/personnages/cartes/sumens.webp",
         "category":  "personnages"
     },
     {
@@ -1187,6 +1425,13 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "href":  "sylargh",
         "slug":  "sylargh",
         "path":  "assets/personnages/cartes/sylargh.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Tal Kasha",
+        "href":  "tal-kasha",
+        "slug":  "tal-kasha",
+        "path":  "assets/personnages/cartes/tal-kasha.webp",
         "category":  "personnages"
     },
     {
@@ -1200,7 +1445,14 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Thanatena",
         "href":  "thanatena",
         "slug":  "thanatena",
-        "path":  "assets/personnages/THANATENA.webp",
+        "path":  "assets/personnages/cartes/thanatena.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Théodoran Ax",
+        "href":  "theodoran-ax",
+        "slug":  "theodoran-ax",
+        "path":  "assets/personnages/cartes/theodoran-ax.webp",
         "category":  "personnages"
     },
     {
@@ -1225,6 +1477,20 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
+        "name":  "Tylezia",
+        "href":  "tylezia",
+        "slug":  "tylezia",
+        "path":  "assets/personnages/cartes/tylezia.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Tyzerion",
+        "href":  "tyzerion",
+        "slug":  "tyzerion",
+        "path":  "assets/personnages/cartes/tyzerion.webp",
+        "category":  "personnages"
+    },
+    {
         "name":  "Uk’Not’Allag",
         "href":  "uk-not-allag",
         "slug":  "uk-not-allag",
@@ -1235,7 +1501,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Ulgrude",
         "href":  "ulgrude",
         "slug":  "ulgrude",
-        "path":  "assets/personnages/ULGRUDE.webp",
+        "path":  "assets/personnages/cartes/ulgrude.webp",
         "category":  "personnages"
     },
     {
@@ -1250,6 +1516,27 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "href":  "vampyro",
         "slug":  "vampyro",
         "path":  "assets/personnages/VAMPYRO.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Vargass",
+        "href":  "vargass",
+        "slug":  "vargass",
+        "path":  "assets/personnages/cartes/vargass.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Vil Smisse",
+        "href":  "vil-smisse",
+        "slug":  "vil-smisse",
+        "path":  "assets/personnages/cartes/vil-smisse.webp",
+        "category":  "personnages"
+    },
+    {
+        "name":  "Volkaragnar",
+        "href":  "volkaragnar",
+        "slug":  "volkaragnar",
+        "path":  "assets/personnages/cartes/volkaragnar.webp",
         "category":  "personnages"
     },
     {
@@ -1319,7 +1606,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Archipel de Vulkania",
         "href":  "vulkania",
         "slug":  "vulkania",
-        "path":  "assets/regions/vulkania/vulkania.jpg",
+        "path":  "assets/regions/vulkania/vulkania.webp",
         "category":  "regions"
     },
     {
@@ -1431,7 +1718,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Foire du Trool",
         "href":  "foire-du-trool",
         "slug":  "foire-du-trool",
-        "path":  "assets/regions/foire-du-trool/foire-du-trool.jpg",
+        "path":  "assets/regions/foire-du-trool/foire-du-trool.webp",
         "category":  "regions"
     },
     {
@@ -1501,7 +1788,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Île de Nowel",
         "href":  "ile-nowel",
         "slug":  "ile-nowel",
-        "path":  "assets/regions/ile-nowel/ile-nowel.jpg",
+        "path":  "assets/regions/ile-nowel/ile-nowel.webp",
         "category":  "regions"
     },
     {
@@ -1522,7 +1809,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Île des Wabbits",
         "href":  "ile-wabbits",
         "slug":  "ile-wabbits",
-        "path":  "assets/regions/ile-wabbits/ile-wabbits.jpg",
+        "path":  "assets/regions/ile-wabbits/ile-wabbits.webp",
         "category":  "regions"
     },
     {
@@ -1564,7 +1851,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Kelba",
         "href":  "kelba",
         "slug":  "kelba",
-        "path":  "assets/regions/kelba/kelba.webp?v=3",
+        "path":  "assets/regions/kelba/kelba.webp",
         "category":  "regions"
     },
     {
@@ -1627,7 +1914,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Osavora",
         "href":  "osavora",
         "slug":  "osavora",
-        "path":  "assets/regions/osavora/osavora.jpg",
+        "path":  "assets/regions/osavora/osavora.webp",
         "category":  "regions"
     },
     {
@@ -1669,7 +1956,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Royaume Chuchoku",
         "href":  "royaume-chuchoku",
         "slug":  "royaume-chuchoku",
-        "path":  "assets/regions/royaume-chuchoku/royaume-chuchoku.jpg",
+        "path":  "assets/regions/royaume-chuchoku/royaume-chuchoku.webp",
         "category":  "regions"
     },
     {
@@ -1718,7 +2005,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "La Confrérie du Tofu",
         "href":  "confrerie-du-tofu",
         "slug":  "confrerie-du-tofu",
-        "path":  "assets/groupes/confrerie-du-tofu/confrerie-du-tofu.jpg",
+        "path":  "assets/groupes/confrerie-du-tofu/confrerie-du-tofu.webp",
         "category":  "groupes"
     },
     {
@@ -1851,7 +2138,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Les Xélors",
         "href":  "xelors",
         "slug":  "xelors",
-        "path":  "assets/groupes/xelors/xelors.jpg",
+        "path":  "assets/groupes/xelors/xelors-carte.webp",
         "category":  "groupes"
     },
     {
@@ -1872,7 +2159,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Les Mérydes",
         "href":  "merydes",
         "slug":  "merydes",
-        "path":  "assets/groupes/merydes/merydes.png",
+        "path":  "assets/groupes/merydes/merydes.webp",
         "category":  "groupes"
     },
     {
@@ -1949,7 +2236,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Les Multiman (variante)",
         "href":  "multiman",
         "slug":  "multiman-418932",
-        "path":  "assets/groupes/multiman/multiman-418932.webp",
+        "path":  "assets/groupes/multiman/multiman-418932-carte.webp",
         "category":  "groupes"
     },
     {

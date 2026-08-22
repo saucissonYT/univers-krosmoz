@@ -5,15 +5,16 @@
   Recherche et édition : Zaki & B.
 */
 
-// Cibles partagées par plusieurs œuvres. Le tableau works stocke seulement linkType pour Éviter les doublons.
-// Liens externes partages: le tableau works reference seulement une cle courte.
+// Cibles partagées par plusieurs œuvres. Le tableau works stocke seulement linkType pour éviter les doublons.
+// Liens externes partagés: le tableau works référence seulement une clé courte.
 const LINK_TARGETS = {
   launcher: 'https://www.ankama.com/fr/launcher',
   webtoon: 'https://www.allskreen.com/webtoon'
 };
 
 // Source unique de la chronologie des œuvres: le DOM est régénéré depuis ce tableau à chaque filtre.
-// Données source des œuvres; buildTimeline() régénère le DOM après chaque filtre.
+// La frise (sections d'ère, filtres, fond au scroll) est construite par
+// scripts/timeline-engine.js, chargé avant ce fichier.
 const works = [
   {
     era: 'primitif',
@@ -443,6 +444,39 @@ const works = [
   },
   {
     era: 'wakfu',
+    date: 'OAV',
+    title: 'Wakfu - Livre 1',
+    type: 'Série / film',
+    href: '../histoire/wakfu-oav-livre-1',
+    image: '../../assets/oeuvres/wakfu-oav-livre-1.webp',
+    linkLabel: 'Fiche',
+    preview: 'Premier livre OAV WAKFU autour du Trône de Glace et des Dofus Éliatropes.',
+    details: ['Fiche dédiée à Wakfu OAV Livre 1.']
+  },
+  {
+    era: 'wakfu',
+    date: 'OAV',
+    title: 'Wakfu - Livre 2',
+    type: 'Série / film',
+    href: '../histoire/wakfu-oav-livre-2',
+    image: '../../assets/oeuvres/wakfu-oav-livre-1.webp',
+    linkLabel: 'Fiche',
+    preview: 'Deuxième livre OAV WAKFU consacré à Ush et à la Dimension Écaflip.',
+    details: ['Fiche dédiée à Wakfu OAV Livre 2.']
+  },
+  {
+    era: 'wakfu',
+    date: 'OAV',
+    title: 'Wakfu - Livre 3',
+    type: 'Série / film',
+    href: '../histoire/wakfu-oav-livre-3',
+    image: '../../assets/oeuvres/wakfu-oav-livre-1.webp',
+    linkLabel: 'Fiche',
+    preview: 'Troisième livre OAV WAKFU consacré au dénouement face à Ogrest.',
+    details: ['Fiche dédiée à Wakfu OAV Livre 3.']
+  },
+  {
+    era: 'wakfu',
     date: 'Ère du Wakfu',
     title: 'Wakfu les Gardiens 2',
     type: 'Game',
@@ -469,39 +503,6 @@ const works = [
   },
   {
     era: 'wakfu',
-    date: 'OAV',
-    title: 'Wakfu OAV - Livre I : Le Trone de Glace',
-    type: 'Webtoon',
-    href: '../histoire/wakfu-oav-livre-1',
-    image: '../../assets/oeuvres/wakfu-oav-livre-1.webp',
-    linkLabel: 'Fiche',
-    preview: 'Premier livre OAV WAKFU autour du Trône de Glace et des Dofus Éliatropes.',
-    details: ['Fiche dédiée à Wakfu OAV Livre 1.']
-  },
-  {
-    era: 'wakfu',
-    date: 'OAV',
-    title: 'Wakfu OAV - Livre II : Ush',
-    type: 'Webtoon',
-    href: '../histoire/wakfu-oav-livre-2',
-    image: '../../assets/oeuvres/wakfu-oav-livre-2.webp',
-    linkLabel: 'Fiche',
-    preview: 'Deuxième livre OAV WAKFU consacré à Ush et à la Dimension Ecaflip.',
-    details: ['Fiche dédiée à Wakfu OAV Livre 2.']
-  },
-  {
-    era: 'wakfu',
-    date: 'OAV',
-    title: 'Wakfu OAV - Livre III : Mont Dragons',
-    type: 'Webtoon',
-    href: '../histoire/wakfu-oav-livre-3',
-    image: '../../assets/oeuvres/wakfu-oav-livre-3.webp',
-    linkLabel: 'Fiche',
-    preview: 'Troisième livre OAV WAKFU consacré au dénouement face à Ogrest.',
-    details: ['Fiche dédiée à Wakfu OAV Livre 3.']
-  },
-  {
-    era: 'wakfu',
     date: 'Fin de l ère Wakfu',
     title: 'Wakfu - Saison 3',
     type: 'Série / film',
@@ -515,7 +516,7 @@ const works = [
   {
     era: 'wakfu',
     date: 'Fin de l ère Wakfu',
-    title: "WAKFU OAV Oropo : Bataille pour l'Éliacube",
+    title: 'Wakfu - OAV Oropo',
     type: 'Série / film',
     href: '../histoire/wakfu-oav-oropo',
     image: '../../assets/oeuvres/wakfu-oav-oropo.webp',
@@ -619,40 +620,63 @@ const works = [
   }
 ];
 
-window.KROSMOZ_WORKS = works;
-
-// Libellés et classes CSS utilisés pour les titres de sections et les couleurs d'ère.
-// Libellés d'ère affichés dans les sections générées.
-const eraLabels = {
-  primitif: { label: 'Ère Primitive', cls: 'primitif' },
-  dofus: { label: 'Âge des Dofus', cls: 'dofus' },
-  wakfu: { label: 'Ère du Wakfu', cls: 'wakfu' },
-  waven: { label: 'Ère du Waven', cls: 'waven' }
+// Images de repli : les œuvres sans image récupèrent leur visuel showcase
+// (comme dans l'ancienne vitrine) puis un fond d'ère en dernier recours.
+const WORK_SHOWCASE_IMAGES = {
+  'Ogrest - Épisodes 1 à 8': '../../assets/oeuvres/ogrest-episodes-1-8-showcase.webp',
+  'Mini Wakfu': '../../assets/oeuvres/mini-wakfu-showcase.webp',
+  'Dofus - Manga': '../../assets/oeuvres/dofus-manga-showcase.webp',
+  'Wakfu - Manga': '../../assets/oeuvres/wakfu-manga-showcase.webp',
+  'Wakfu - La Grande Vague': '../../assets/oeuvres/wakfu-grande-vague-showcase.webp',
+  'One More Gate: A Wakfu Legend': '../../assets/oeuvres/one-more-gate-showcase.webp'
+};
+const WORK_SHOWCASE_BY_ENTRY = {
+  'Dofus|Game': '../../assets/oeuvres/dofus-mmo-showcase.webp',
+  'Wakfu|Game': '../../assets/oeuvres/wakfu-mmo-showcase.webp'
+};
+const WORK_ERA_BACKGROUNDS = {
+  primitif: '../../assets/oeuvres/bg-primitive.webp',
+  dofus: '../../assets/oeuvres/bg-dofus.webp',
+  wakfu: '../../assets/oeuvres/bg-wakfu.webp',
+  waven: '../../assets/oeuvres/bg-waven.webp'
 };
 
-const eraBgClass = {
-  primitif: 'era-bg-primitif',
-  dofus: 'era-bg-dofus',
-  wakfu: 'era-bg-wakfu',
-  waven: 'era-bg-waven'
-};
+works.forEach((work) => {
+  if (work.image) return;
+  work.image = WORK_SHOWCASE_BY_ENTRY[`${work.title}|${work.type}`]
+    || WORK_SHOWCASE_IMAGES[work.title]
+    || WORK_ERA_BACKGROUNDS[work.era]
+    || '../../assets/oeuvres/oeuvres-hero-banner.webp';
+});
 
-// Etat minimal de l'interface: filtre courant et ancres utiles pour synchroniser le fond au scroll.
-let currentFilter = 'all';
-let allEraTitleAnchors = [];
-let scrollFramePending = false;
-
-function escapeHtml(value) {
-  return String(value ?? '').replace(/[&<>"']/g, char => ({
-    '&': '&amp;',
-    '<': '&lt;',
-    '>': '&gt;',
-    '"': '&quot;',
-    "'": '&#39;'
-  }[char]));
+// Slug unique par œuvre : sert au hub (pages/chronologies/oeuvre/<slug>).
+// Basé sur la fiche histoire quand elle existe, sinon dérivé du titre (dédoublonné).
+function slugifyWorkName(value) {
+  return String(value || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
 }
 
-// Transforme linkType en URL finale pour Éviter de recopier les mêmes liens.
+const usedWorkSlugs = new Map();
+works.forEach((work) => {
+  const base = work.href
+    ? String(work.href).split('/').pop().replace(/\.html$/i, '')
+    : slugifyWorkName(work.title);
+  const count = (usedWorkSlugs.get(base) || 0) + 1;
+  usedWorkSlugs.set(base, count);
+  work.slug = count === 1 ? base : `${base}-${count}`;
+});
+
+window.KROSMOZ_WORKS = works;
+
+function escapeHtml(value) {
+  return window.KROSMOZ?.helpers?.escapeHtml?.(value) ?? String(value ?? '');
+}
+
+// Transforme linkType en URL finale pour éviter de recopier les mêmes liens.
 function getWorkUrl(work) {
   if (work.href) {
     return work.href;
@@ -681,9 +705,9 @@ function getLinkLabel(work) {
   return '';
 }
 
-// Prepare les badges visibles sur chaque carte.
+// Prépare les badges visibles sur chaque carte.
 function renderMeta(work) {
-  // Les badges restent visuels; le lien cliquable est porte par la carte entière dans buildTimeline().
+  // Les badges restent visuels; le lien cliquable est porté par la carte entière dans buildTimeline().
   const url = getWorkUrl(work);
   const linkLabel = getLinkLabel(work);
   const linkClass = work.linkType ? escapeHtml(work.linkType) : 'internal';
@@ -697,173 +721,92 @@ function renderMeta(work) {
   `;
 }
 
-function setActiveBackground(filter) {
-  // Une seule image de fond est active à la fois pour garder une transition lisible.
-  const bgMap = {
-    primitif: document.getElementById('bg-primitif'),
-    dofus: document.getElementById('bg-dofus'),
-    wakfu: document.getElementById('bg-wakfu'),
-    waven: document.getElementById('bg-waven')
-  };
-
-  Object.values(bgMap).forEach(bg => bg.classList.remove('active'));
-
-  if (filter === 'all') {
-    bgMap.primitif.classList.add('active');
-    return;
-  }
-
-  if (bgMap[filter]) {
-    bgMap[filter].classList.add('active');
-  }
-}
-
-function syncBackgroundWithScroll() {
-  // En mode "all", on choisit le fond selon le dernier titre d'ère passe sous la ligne d'activation.
-  if (currentFilter !== 'all' || allEraTitleAnchors.length === 0) {
-    return;
-  }
-
-  const bottomThreshold = 24;
-  const reachedBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - bottomThreshold;
-
-  if (reachedBottom) {
-    setActiveBackground(allEraTitleAnchors[allEraTitleAnchors.length - 1].dataset.era);
-    return;
-  }
-
-  const activationLine = window.innerHeight * 0.35;
-  let activeEra = allEraTitleAnchors[0].dataset.era;
-
-  allEraTitleAnchors.forEach(anchor => {
-    if (anchor.getBoundingClientRect().top <= activationLine) {
-      activeEra = anchor.dataset.era;
-    }
-  });
-
-  setActiveBackground(activeEra);
-}
-
-function requestScrollBackgroundSync() {
-  if (scrollFramePending) {
-    return;
-  }
-
-  scrollFramePending = true;
-  window.requestAnimationFrame(() => {
-    scrollFramePending = false;
-    syncBackgroundWithScroll();
-  });
-}
-
-// Reconstruit la frise des œuvres selon le filtre choisi.
-function buildTimeline(filter) {
-  // Reconstruction complète: plus simple et plus fiable que de cacher/réordonner les anciennes cartes.
-  currentFilter = filter;
-  const timeline = document.getElementById('works-timeline');
-  timeline.innerHTML = '';
-  setActiveBackground(filter);
-
-  let currentEra = null;
-  let eraWrap = null;
-  let index = 0;
-
-  works.forEach(work => {
-    if (filter !== 'all' && work.era !== filter) {
-      return;
-    }
-
-    if (work.era !== currentEra) {
-      currentEra = work.era;
-
-      const titleWrap = document.createElement('div');
-      titleWrap.className = 'era-title-wrap';
-      titleWrap.dataset.era = work.era;
-      titleWrap.innerHTML = `<span class="era-title ${escapeHtml(eraLabels[work.era].cls)}">${escapeHtml(eraLabels[work.era].label)}</span>`;
-      timeline.appendChild(titleWrap);
-
-      eraWrap = document.createElement('div');
-      eraWrap.className = `era-bg ${eraBgClass[work.era]}`;
-      timeline.appendChild(eraWrap);
-    }
-
-    const isOdd = index % 2 === 0;
-    const event = document.createElement('div');
-    event.className = `event ${work.era}`;
-    event.style.animationDelay = `${index * 0.04}s`;
-
-    const url = getWorkUrl(work);
-    const isInternalCard = Boolean(work.href);
-    const contentTag = url ? 'a' : 'div';
-    const contentAttrs = url ? ` href="${url}"${isInternalCard ? ` aria-label="Ouvrir la fiche : ${escapeHtml(work.title)}"` : ' target="_blank" rel="noopener noreferrer"'}` : '';
-    const mediaHtml = isInternalCard && work.image ? `
-      <div class="event-history-media" aria-hidden="true">
-        <img src="${escapeHtml(work.image)}" alt="" loading="lazy" decoding="async">
-      </div>` : '';
-    const metaHtml = isInternalCard ? '' : renderMeta(work);
-    const previewHtml = isInternalCard ? `<div class="event-preview">${escapeHtml(work.preview)}</div>` : '';
-    const detailsHtml = isInternalCard && Array.isArray(work.details) ? `
-      <div class="event-expanded">
-        <ul>${work.details.map(detail => `<li>${escapeHtml(detail)}</li>`).join('')}</ul>
-      </div>` : '';
-    const contentHtml = `
-      ${mediaHtml}
-      <div class="event-date">${escapeHtml(work.date)}</div>
-      <div class="event-title">${escapeHtml(work.title)}</div>
-      ${metaHtml}
-      ${previewHtml}
-      ${detailsHtml}
-    `;
-
-    const contentClass = `event-content${isInternalCard ? ' has-history-link' : url ? ' direct-link' : ' static-open'}`;
-    const dot = `<div class="event-dot ${work.era}${work.major ? ' major' : ''}"></div>`;
-
-    if (isOdd) {
-      event.innerHTML = `
-        <${contentTag} class="${contentClass}"${contentAttrs}>${contentHtml}</${contentTag}>
-        <div class="event-dot-col">${dot}</div>
-        <div class="event-empty"></div>
-      `;
-    } else {
-      event.innerHTML = `
-        <div class="event-empty"></div>
-        <div class="event-dot-col">${dot}</div>
-        <${contentTag} class="${contentClass}"${contentAttrs}>${contentHtml}</${contentTag}>
-      `;
-    }
-
-    eraWrap.appendChild(event);
-    index++;
-  });
-
-  if (filter === 'all' && works.length > 0) {
-    const tail = document.createElement('div');
-    tail.className = 'timeline-tail';
-    timeline.appendChild(tail);
-  }
-
-  allEraTitleAnchors = Array.from(document.querySelectorAll('.era-title-wrap[data-era]'));
-  requestScrollBackgroundSync();
-}
-
-function setActiveEraButton(filter) {
-  document.querySelectorAll('.era-btn').forEach(button => {
-    button.classList.toggle('active', button.dataset.filter === filter);
-  });
-}
-
 const worksTimeline = document.getElementById('works-timeline');
 
 if (worksTimeline) {
-  document.querySelectorAll('.era-btn').forEach(button => {
-    button.addEventListener('click', () => {
-      setActiveEraButton(button.dataset.filter);
-      buildTimeline(button.dataset.filter);
-    });
+  window.KROSMOZ.timelineEngine({
+    containerId: 'works-timeline',
+    layout: 'horizontal-scroll',
+    // Fond FIXE de la transition cascade (l'image sera fournie par l'utilisateur).
+    cascadeBg: '../../assets/chronologie/cascade-bg.webp',
+    horizontalHeader: {
+      kicker: '',
+      title: 'Chronologies',
+      description: '',
+      tiles: [
+        {
+          href: '/pages/chronologies/chronologie-historique',
+          aria: 'Ouvrir la chronologie historique',
+          label: 'Univers Krosmoz',
+          title: 'Histoire',
+          image: '../../assets/histoire/illustrations/age-primitif-illu.webp'
+        },
+        {
+          href: '/pages/chronologies/chronologie-oeuvres',
+          aria: 'Ouvrir la chronologie des œuvres',
+          label: 'Animation · Jeux · Webtoon',
+          title: 'Œuvres',
+          image: '../../assets/oeuvres/oeuvres-hero-banner.webp'
+        }
+      ]
+    },
+    data: works,
+    renderCard: (work, index, { escapeHtml, layout }) => {
+      const url = getWorkUrl(work);
+      const isInternalCard = Boolean(work.href);
+      const ERA_LABELS = {
+        primitif: 'Ère Primitive',
+        dofus: 'Âge des Dofus',
+        wakfu: 'Ère du Wakfu',
+        waven: 'Ère du Waven'
+      };
+      const eraLabel = ERA_LABELS[work.era] || work.era;
+
+      // Mode frise à cartes images (.krosmoz-timeline).
+      if (layout === 'horizontal-scroll') {
+        const innerHtml = `
+          <span class="timeline-era">${escapeHtml(eraLabel)}</span>
+          <h3>${escapeHtml(work.title)}</h3>
+          <p>${escapeHtml(work.preview)}</p>`;
+
+        if (url) {
+          const attrs = isInternalCard
+            ? ` href="${url}" aria-label="Ouvrir la fiche : ${escapeHtml(work.title)}"`
+            : ` href="${url}" target="_blank" rel="noopener noreferrer"`;
+          return { html: `<a class="timeline-content"${attrs}>${innerHtml}</a>` };
+        }
+
+        return { html: `<div class="timeline-content">${innerHtml}</div>` };
+      }
+
+      // Mode vertical classique (frise gauche/droite).
+      const contentTag = url ? 'a' : 'div';
+      const contentAttrs = url ? ` href="${url}"${isInternalCard ? ` aria-label="Ouvrir la fiche : ${escapeHtml(work.title)}"` : ' target="_blank" rel="noopener noreferrer"'}` : '';
+      const mediaHtml = isInternalCard && work.image ? `
+        <div class="event-history-media" aria-hidden="true">
+          <img src="${escapeHtml(work.image)}" alt="" loading="lazy" decoding="async">
+        </div>` : '';
+      const metaHtml = isInternalCard ? '' : renderMeta(work);
+      const previewHtml = isInternalCard ? `<div class="event-preview">${escapeHtml(work.preview)}</div>` : '';
+      const detailsHtml = isInternalCard && Array.isArray(work.details) ? `
+        <div class="event-expanded">
+          <ul>${work.details.map(detail => `<li>${escapeHtml(detail)}</li>`).join('')}</ul>
+        </div>` : '';
+      const contentHtml = `
+        ${mediaHtml}
+        <div class="event-date">${escapeHtml(work.date)}</div>
+        <div class="event-title">${escapeHtml(work.title)}</div>
+        ${metaHtml}
+        ${previewHtml}
+        ${detailsHtml}
+      `;
+
+      const contentClass = `event-content${isInternalCard ? ' has-history-link' : url ? ' direct-link' : ' static-open'}`;
+
+      return {
+        html: `
+          <${contentTag} class="${contentClass}"${contentAttrs}>${contentHtml}</${contentTag}>`
+      };
+    }
   });
-
-  window.addEventListener('scroll', requestScrollBackgroundSync, { passive: true });
-  window.addEventListener('resize', requestScrollBackgroundSync);
-
-  buildTimeline('all');
 }

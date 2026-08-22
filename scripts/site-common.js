@@ -1,4 +1,4 @@
-/*
+﻿/*
   Site développé par phomsay pour zaki.
   Contact Discord : @phomsay671.
   Dev web : phomsay. Admin : sauci.
@@ -16,40 +16,23 @@
   const rootUrl = new URL(document.currentScript ? "../" : "./", document.currentScript ? document.currentScript.src : window.location.href);
 
   const links = [
-    { label: "Personnages", href: "pages/personnages/personnages", match: "/pages/personnages/" },
-    { label: "Groupes", href: "pages/groupes/groupes", match: "/pages/groupes/" },
-    { label: "Bestiaire", href: "pages/bestiaire/bestiaire", match: "/pages/bestiaire/" },
-    { label: "Régions", href: "pages/regions/regions", match: "/pages/regions/" },
-    { label: "Artefacts", href: "pages/artefacts/artefacts", match: "/pages/artefacts/" },
-    {
-      label: "Chronologie",
-      items: [
-        { label: "Histoire", href: "pages/chronologies/chronologie-historique" },
-        { label: "Œuvre", href: "pages/chronologies/chronologie-oeuvres" }
-      ],
-      match: [
-        "/pages/chronologies/chronologie-historique",
-        "/pages/chronologies/chronologie-oeuvres"
-      ]
-    },
-    { label: "Lexique", href: "pages/lexique/lexique", match: "/pages/lexique/" },
+    { label: "Histoire", href: "pages/histoire/histoire-krosmoz", match: ["/pages/histoire/"] },
+    { label: "Œuvres", href: "pages/chronologies/oeuvres", match: ["/pages/chronologies/oeuvres", "/pages/chronologies/oeuvre-detail"] },
+    { label: "Personnages", href: "personnages", match: ["/personnages", "/pages/personnages"] },
+    { label: "Régions", href: "pages/regions", match: "/pages/regions" },
+    { label: "Bestiaire", href: "bestiaire", match: "/bestiaire" },
+    { label: "Artefacts", href: "artefacts", match: ["/artefacts", "/pages/artefacts/"] },
+    { label: "Lexique", href: "pages/lexique", match: "/pages/lexique" },
     {
       label: "Autres",
       items: [
-        { label: "Jeux", href: "pages/jeux/jeux" },
-        { label: "Arbre des affinités", href: "pages/media/arbre-affinites" }
+        { label: "Chronologie", href: "pages/chronologies/chronologie-historique" },
+        { label: "Jeux", href: "jeux" }
       ],
-      match: ["/pages/jeux/", "/pages/media/"]
+      match: ["/pages/chronologies/chronologie-historique", "/jeux", "/pages/jeux/"]
     },
-    { label: "Contactez-nous", href: "pages/contact/contact", match: "/pages/contact/" }
+    { label: "Contactez-nous", href: "contact", match: ["/contact", "/pages/contact/"] }
   ];
-
-  const chronologyIndex = links.findIndex((entry) => entry.label === "Chronologie");
-  const otherIndex = links.findIndex((entry) => entry.label === "Autres");
-  if (chronologyIndex > -1 && otherIndex > -1 && chronologyIndex !== otherIndex - 1) {
-    const [chronologyLink] = links.splice(chronologyIndex, 1);
-    links.splice(chronologyIndex < otherIndex ? otherIndex - 1 : otherIndex, 0, chronologyLink);
-  }
 
   const socialLinks = [
     {
@@ -69,6 +52,112 @@
     }
   ];
 
+  window.KROSMOZ = window.KROSMOZ || {};
+  window.KROSMOZ.socialLinks = socialLinks;
+
+  const sharedSplitSentences = (text) => {
+    const normalizedText = (text || "").replace(/\s+/g, " ").trim();
+    if (!normalizedText) return [];
+    return normalizedText.match(/[^.!?…]+(?:[.!?…]+|$)/g)
+      ?.map((sentence) => sentence.trim())
+      .filter(Boolean) || [normalizedText];
+  };
+
+  const sharedToRoman = (value) => {
+    const numerals = [
+      ["M", 1000],
+      ["CM", 900],
+      ["D", 500],
+      ["CD", 400],
+      ["C", 100],
+      ["XC", 90],
+      ["L", 50],
+      ["XL", 40],
+      ["X", 10],
+      ["IX", 9],
+      ["V", 5],
+      ["IV", 4],
+      ["I", 1]
+    ];
+
+    let remaining = value;
+    let result = "";
+
+    numerals.forEach(([symbol, number]) => {
+      while (remaining >= number) {
+        result += symbol;
+        remaining -= number;
+      }
+    });
+
+    return result;
+  };
+
+  const sharedParisDateParts = (date = new Date()) => {
+    const parts = new Intl.DateTimeFormat("fr-FR", {
+      timeZone: "Europe/Paris",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit"
+    }).formatToParts(date);
+
+    return Object.fromEntries(parts.map((part) => [part.type, part.value]));
+  };
+
+  const sharedDayKey = (date = new Date()) => {
+    const parts = sharedParisDateParts(date);
+    return `${parts.year}-${parts.month}-${parts.day}`;
+  };
+
+  const sharedPreviousDayKey = (key) => {
+    const [year, month, day] = key.split("-").map(Number);
+    const previous = new Date(Date.UTC(year, month - 1, day - 1));
+    return `${previous.getUTCFullYear()}-${String(previous.getUTCMonth() + 1).padStart(2, "0")}-${String(previous.getUTCDate()).padStart(2, "0")}`;
+  };
+
+  const sharedIndexForKey = (key, length) => {
+    let hash = 2166136261;
+
+    for (const ch of key) {
+      hash ^= ch.charCodeAt(0);
+      hash = Math.imul(hash, 16777619);
+    }
+
+    return Math.abs(hash) % length;
+  };
+
+  const sharedEscapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    "\"": "&quot;",
+    "'": "&#39;"
+  }[char]));
+
+  const sharedNormalize = (value) => String(value ?? "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLocaleLowerCase("fr")
+    .trim();
+
+  // Variante robuste pour la recherche et le matching (DLE, lexique, galerie…) :
+  // supprime aussi les apostrophes et aplatit les espaces multiples.
+  const sharedNormalizeSearch = (value) => sharedNormalize(value)
+    .replace(/[’']/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+
+  window.KROSMOZ.helpers = {
+    splitSentences: sharedSplitSentences,
+    toRoman: sharedToRoman,
+    parisDateParts: sharedParisDateParts,
+    dayKey: sharedDayKey,
+    previousDayKey: sharedPreviousDayKey,
+    indexForKey: sharedIndexForKey,
+    escapeHtml: sharedEscapeHtml,
+    normalize: sharedNormalize,
+    normalizeSearch: sharedNormalizeSearch
+  };
   const relativeFromPage = (sitePath) => {
     const target = new URL(sitePath, rootUrl);
     return target.pathname.startsWith(basePath)
@@ -136,6 +225,161 @@
     document.head.append(style);
   };
 
+  const ensureMobileDropdownNav = () => {
+    if (document.head.querySelector("style[data-mobile-dropdown-nav]")) {
+      return;
+    }
+
+    const style = document.createElement("style");
+    style.dataset.mobileDropdownNav = "true";
+    style.textContent = `
+      @media (max-width: 720px) {
+        .site-topbar {
+          overflow: visible !important;
+        }
+
+        .site-topbar .top-nav {
+          position: fixed !important;
+          top: calc(var(--krosmoz-mobile-topbar-height, 54px) + 0.45rem) !important;
+          right: 0.65rem !important;
+          bottom: auto !important;
+          left: auto !important;
+          z-index: 10020 !important;
+          width: 148px !important;
+          min-width: 148px !important;
+          max-width: 148px !important;
+          max-height: calc(100dvh - var(--krosmoz-mobile-topbar-height, 54px) - 1rem) !important;
+          display: grid !important;
+          align-content: start !important;
+          justify-items: end !important;
+          gap: 0.12rem !important;
+          padding: 0.45rem !important;
+          box-sizing: border-box !important;
+          border: 1px solid rgba(201, 168, 76, 0.22) !important;
+          background: rgba(12, 12, 18, 0.97) !important;
+          box-shadow: 0 18px 45px rgba(0, 0, 0, 0.38) !important;
+          -webkit-mask: none !important;
+          mask: none !important;
+          overflow-x: hidden !important;
+          overflow-y: auto !important;
+          scrollbar-width: thin !important;
+          opacity: 0 !important;
+          visibility: hidden !important;
+          pointer-events: none !important;
+          transform: translateY(-8px) scale(0.98) !important;
+          transform-origin: top right !important;
+          transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease !important;
+        }
+
+        .site-topbar .top-nav::after {
+          display: none !important;
+        }
+
+        .site-topbar.is-mobile-nav-open .top-nav {
+          opacity: 1 !important;
+          visibility: visible !important;
+          pointer-events: auto !important;
+          transform: translateY(0) scale(1) !important;
+        }
+
+        .site-topbar .top-nav .nav-link {
+          width: 100% !important;
+          min-width: 0 !important;
+          min-height: 42px !important;
+          justify-content: flex-end !important;
+          padding: 0.72rem 0.78rem !important;
+          color: #f3efe4 !important;
+          font-size: 0.72rem !important;
+          letter-spacing: 0.08em !important;
+          line-height: 1.2 !important;
+          text-align: right !important;
+          white-space: nowrap !important;
+          box-sizing: border-box !important;
+          background: transparent !important;
+          border: 0 !important;
+        }
+
+        .site-topbar .top-nav .nav-link::after {
+          left: 0.82rem !important;
+          right: 0.82rem !important;
+          width: auto !important;
+          bottom: 0.38rem !important;
+        }
+
+        .site-topbar .top-nav .nav-caret {
+          order: -1 !important;
+          margin-left: 0 !important;
+          margin-right: 0.55rem !important;
+        }
+
+        .site-topbar .top-nav .nav-menu {
+          position: static !important;
+          display: none !important;
+          width: 100% !important;
+          justify-self: end !important;
+          min-width: 0 !important;
+          margin: 0.1rem 0 0.28rem !important;
+          padding: 0.2rem !important;
+          border: 1px solid rgba(201, 168, 76, 0.14) !important;
+          background: rgba(5, 5, 10, 0.42) !important;
+          box-shadow: none !important;
+          opacity: 1 !important;
+          visibility: visible !important;
+          transform: none !important;
+        }
+
+        .site-topbar .top-nav .nav-dropdown:hover .nav-menu,
+        .site-topbar .top-nav .nav-dropdown:focus-within .nav-menu {
+          display: grid !important;
+        }
+
+        .site-topbar .top-nav .nav-menu-item {
+          padding: 0.66rem 0.72rem !important;
+          color: rgba(246, 242, 231, 0.78) !important;
+          font-size: 0.68rem !important;
+          letter-spacing: 0.08em !important;
+          line-height: 1.2 !important;
+          text-align: right !important;
+          white-space: nowrap !important;
+          box-sizing: border-box !important;
+        }
+
+        .site-topbar .top-nav > a[href$="contact"],
+        .site-topbar .top-nav > a[href$="pages/contact/contact"] {
+          margin-left: 0 !important;
+        }
+
+        .site-topbar .top-nav .krosmoz-top-social-links,
+        .site-topbar.is-mobile-nav-open > .krosmoz-top-social-links {
+          width: 100% !important;
+          display: flex !important;
+          justify-content: flex-end !important;
+          align-items: center !important;
+          gap: 0.26rem !important;
+          margin: 0.38rem 0 0 !important;
+          padding: 0.42rem 0.12rem 0.04rem !important;
+          border-top: 1px solid rgba(201, 168, 76, 0.18) !important;
+          box-sizing: border-box !important;
+        }
+
+        .site-topbar .top-nav .krosmoz-social-link,
+        .site-topbar.is-mobile-nav-open > .krosmoz-top-social-links .krosmoz-social-link {
+          width: 24px !important;
+          height: 24px !important;
+          border: 0 !important;
+          background: transparent !important;
+        }
+
+        .site-topbar .top-nav .krosmoz-social-link svg,
+        .site-topbar.is-mobile-nav-open > .krosmoz-top-social-links .krosmoz-social-link svg {
+          width: 14px !important;
+          height: 14px !important;
+        }
+      }
+    `;
+    document.head.append(style);
+  };
+
   const isActive = (entry) => {
     const matches = Array.isArray(entry.match) ? entry.match : [entry.match];
     return matches.some((match) => currentPath.includes(match));
@@ -146,7 +390,7 @@
       const active = isActive(entry) ? " active" : "";
       return `
       <div class="nav-item nav-dropdown">
-        <button class="nav-link${active}" type="button">${entry.label} <span class="nav-caret">▾</span></button>
+        <button class="nav-link${active}" type="button">${entry.label} <span class="nav-caret">&#9662;</span></button>
         <div class="nav-menu">
           ${entry.items.map((item) => `<a class="nav-menu-item" href="${relativeFromPage(item.href)}">${item.label}</a>`).join("")}
         </div>
@@ -162,6 +406,40 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="${entry.path}"></path></svg>
       </a>`;
 
+  const KROSMOZ_MONTHS = [
+    "Javian",
+    "Flovor",
+    "Martalo",
+    "Aperirel",
+    "Maisial",
+    "Juinssidor",
+    "Joullier",
+    "Fraouctor",
+    "Septange",
+    "Octolliard",
+    "Novamaire",
+    "Descendre"
+  ];
+
+  const getAlmanaxDateLabel = () => {
+    const parts = sharedParisDateParts();
+    const monthIndex = Math.max(0, Math.min(KROSMOZ_MONTHS.length - 1, Number(parts.month) - 1));
+    return `${Number(parts.day)} ${KROSMOZ_MONTHS[monthIndex]}`;
+  };
+
+  const renderAlmanaxLink = () => {
+    const almanaxDateLabel = getAlmanaxDateLabel();
+    const almanaxDayKey = sharedDayKey();
+    return `
+    <a class="krosmoz-almanax-link" href="${relativeFromPage("almanax")}" aria-label="Almanax du ${almanaxDateLabel}" title="Almanax du ${almanaxDateLabel}">
+      <span class="brand-almanax-symbol" aria-hidden="true"></span>
+      <span class="krosmoz-almanax-copy">
+        <span class="krosmoz-almanax-label">Almanax</span>
+        <time class="krosmoz-almanax-date" datetime="${almanaxDayKey}">${almanaxDateLabel}</time>
+      </span>
+    </a>`;
+  };
+
   const mountHeader = () => {
     document.querySelectorAll("[data-site-header]").forEach((header) => {
       if (header.dataset.ready === "true") {
@@ -172,29 +450,16 @@
       header.innerHTML = `
   <div class="site-topbar">
     <div class="brand-shell">
-      <a class="brand" href="${relativeFromPage("")}" aria-label="Univers Krosmoz">
+      <a class="brand" href="/" aria-label="Univers Krosmoz">
         <img src="${relativeFromPage("assets/logo-krosmoz.webp")}" alt="">
         <span>Univers Krosmoz</span>
       </a>
-      <div class="brand-quick-menu" aria-label="Accès rapides Univers Krosmoz">
-        <a class="brand-quick-link brand-universe-link" href="${relativeFromPage("pages/histoire/histoire-krosmoz")}" aria-label="Ouvrir L'Histoire">
-          <span class="brand-universe-symbol" aria-hidden="true"></span>
-          <strong>L'Histoire</strong>
-        </a>
-        <a class="brand-quick-link brand-discover-link" href="${relativeFromPage("pages/chronologies/oeuvres")}" aria-label="Ouvrir À découvrir">
-          <span class="brand-discover-symbol" aria-hidden="true"></span>
-          <strong>À découvrir</strong>
-        </a>
-        <a class="brand-quick-link brand-almanax-link" href="${relativeFromPage("pages/almanax/almanax")}" aria-label="Ouvrir l'Almanax">
-          <span class="brand-almanax-symbol" aria-hidden="true"></span>
-          <strong>Almanax</strong>
-        </a>
-      </div>
     </div>
     <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-label="Afficher le menu"><span>Menu</span><span class="mobile-nav-icon" aria-hidden="true"></span></button>
     <nav class="top-nav" aria-label="Navigation principale">
       ${links.map(renderNavItem).join("")}
     </nav>
+    ${renderAlmanaxLink()}
     <div class="krosmoz-top-social-links" aria-label="Réseaux sociaux">
       ${socialLinks.map(renderSocialLink).join("")}
     </div>
@@ -207,67 +472,8 @@
         const navId = `site-nav-${Math.random().toString(36).slice(2)}`;
         topNav.id = navId;
         mobileToggle.setAttribute("aria-controls", navId);
-
-        const setMobileNavOpen = (isOpen) => {
-          topbar.classList.toggle("is-mobile-nav-open", isOpen);
-          mobileToggle.setAttribute("aria-expanded", String(isOpen));
-          mobileToggle.setAttribute("aria-label", isOpen ? "Masquer le menu" : "Afficher le menu");
-        };
-
-        mobileToggle.addEventListener("click", () => {
-          setMobileNavOpen(!topbar.classList.contains("is-mobile-nav-open"));
-        });
-
-        topNav.addEventListener("click", (event) => {
-          if (event.target.closest("a")) {
-            setMobileNavOpen(false);
-          }
-        });
-
-        document.addEventListener("click", (event) => {
-          if (!topbar.contains(event.target)) {
-            setMobileNavOpen(false);
-          }
-        });
-
-        document.addEventListener("keydown", (event) => {
-          if (event.key === "Escape") {
-            setMobileNavOpen(false);
-          }
-        });
-
-        window.addEventListener("resize", () => {
-          if (window.matchMedia("(min-width: 981px)").matches) {
-            setMobileNavOpen(false);
-          }
-        });
       }
 
-      const brandShell = header.querySelector(".brand-shell");
-      if (brandShell) {
-        let almanaxCloseTimeout;
-        const openAlmanax = () => {
-          window.clearTimeout(almanaxCloseTimeout);
-          brandShell.classList.add("is-almanax-open");
-        };
-        const closeAlmanax = () => {
-          window.clearTimeout(almanaxCloseTimeout);
-          almanaxCloseTimeout = window.setTimeout(() => {
-            brandShell.classList.remove("is-almanax-open");
-          }, 420);
-        };
-
-        brandShell.addEventListener("mouseenter", openAlmanax);
-        brandShell.addEventListener("mouseleave", closeAlmanax);
-        brandShell.addEventListener("focusin", openAlmanax);
-        brandShell.addEventListener("focusout", () => {
-          window.setTimeout(() => {
-            if (!brandShell.contains(document.activeElement)) {
-              closeAlmanax();
-            }
-          }, 0);
-        });
-      }
     });
 
     mountAnalytics();
@@ -328,6 +534,8 @@
     const isCharacterBiography = new URLSearchParams(window.location.search).get("bio") === "complete";
     const regionOverviewMatch = path.match(/^\/pages\/regions\/([a-z0-9-]+)$/i);
     const groupOverviewMatch = path.match(/^\/pages\/groupes\/([a-z0-9-]+)$/i);
+    const workOverviewMatch = path.match(/^\/pages\/chronologies\/oeuvre-detail$/i);
+    const workSlug = new URLSearchParams(window.location.search).get("work") || "";
     const isCharacterPage = Boolean(characterMatch) && characterMatch[1] !== "personnages";
     const isRegionBiography = document.body.classList.contains("region-biography-page")
       && /^\/pages\/regions\/[a-z0-9-]+-biographie$/i.test(path);
@@ -339,8 +547,11 @@
     const isGroupOverview = document.body.classList.contains("group-overview-page")
       && Boolean(groupOverviewMatch)
       && groupOverviewMatch[1] !== "groupes";
+    const isWorkOverview = document.body.classList.contains("work-overview-page")
+      && Boolean(workOverviewMatch)
+      && /^[a-z0-9-]{1,80}$/.test(workSlug);
 
-    if (!isCharacterPage && !isRegionBiography && !isGroupBiography && !isRegionOverview && !isGroupOverview) {
+    if (!isCharacterPage && !isRegionBiography && !isGroupBiography && !isRegionOverview && !isGroupOverview && !isWorkOverview) {
       return null;
     }
 
@@ -376,6 +587,15 @@
         page: `/pages/groupes/${groupOverviewMatch[1]}-biographie`,
         panel,
         biographyHref: `${groupOverviewMatch[1]}-biographie`
+      };
+    }
+
+    if (isWorkOverview) {
+      return {
+        mode: "vote",
+        page: `/pages/chronologies/oeuvre/${workSlug.toLowerCase()}`,
+        panel,
+        biographyHref: ""
       };
     }
 
@@ -449,12 +669,12 @@
     root.dataset.pageLike = "";
     root.innerHTML = target.mode === "summary"
       ? `
-      <p class="page-like-total"><span class="page-like-heart" aria-hidden="true">♥</span> <strong data-page-like-count>0</strong> <span data-page-like-count-label>c\u0153ur</span></p>
+      <p class="page-like-total"><span class="page-like-heart" aria-hidden="true">\u2665</span> <strong data-page-like-count>0</strong> <span data-page-like-count-label>c\u0153ur</span></p>
       <p class="page-like-note" data-page-like-note><a href="${target.biographyHref}">Lire la biographie</a> pour voter.</p>`
       : `
       <p class="page-like-title">Vous avez aim\u00e9 cette page ?</p>
       <button class="page-like-button" type="button" data-page-like-button aria-pressed="false">
-        <span class="page-like-heart" aria-hidden="true">♥</span>
+        <span class="page-like-heart" aria-hidden="true">\u2665</span>
         <span data-page-like-button-text>J'aime cette page</span>
       </button>
       <p class="page-like-total"><strong data-page-like-count>0</strong> <span data-page-like-count-label>c\u0153ur</span></p>`;
@@ -589,8 +809,276 @@
     }
   };
 
+  const initMobileNavigation = () => {
+    document.querySelectorAll(".site-topbar").forEach((topbar) => {
+      const toggle = topbar.querySelector(".mobile-nav-toggle");
+      const nav = topbar.querySelector(".top-nav");
+
+      if (!toggle || !nav || toggle.dataset.mobileNavReady === "true") {
+        return;
+      }
+
+      toggle.dataset.mobileNavReady = "true";
+
+      const mobileQuery = window.matchMedia("(max-width: 720px)");
+      const header = topbar.closest("header");
+      let lastScrollY = window.scrollY || 0;
+      let scrollFrame = 0;
+
+      const syncTopbarHeight = () => {
+        if (!mobileQuery.matches) {
+          header?.classList.remove("krosmoz-mobile-nav-shell");
+          topbar.classList.remove("is-mobile-scroll-ready", "is-mobile-scroll-hidden", "is-mobile-scroll-visible");
+          topbar.style.removeProperty("--krosmoz-mobile-topbar-height");
+          return;
+        }
+
+        const height = Math.ceil(topbar.getBoundingClientRect().height);
+        header?.classList.add("krosmoz-mobile-nav-shell");
+        topbar.style.setProperty("--krosmoz-mobile-topbar-height", `${height}px`);
+        topbar.classList.add("is-mobile-scroll-ready");
+      };
+
+      const setScrollVisibility = () => {
+        if (!mobileQuery.matches) {
+          syncTopbarHeight();
+          lastScrollY = window.scrollY || 0;
+          return;
+        }
+
+        const currentScrollY = Math.max(0, window.scrollY || document.documentElement.scrollTop || 0);
+        const isMenuOpen = topbar.classList.contains("is-mobile-nav-open");
+        const isScrollingUp = currentScrollY < lastScrollY - 6;
+        const isScrollingDown = currentScrollY > lastScrollY + 6;
+        const shouldShow = isMenuOpen || currentScrollY < 12 || isScrollingUp;
+        const shouldHide = !isMenuOpen && isScrollingDown && currentScrollY > (topbar.offsetHeight + 24);
+
+        if (shouldShow) {
+          topbar.classList.add("is-mobile-scroll-visible");
+          topbar.classList.remove("is-mobile-scroll-hidden");
+        } else if (shouldHide) {
+          topbar.classList.add("is-mobile-scroll-hidden");
+          topbar.classList.remove("is-mobile-scroll-visible");
+        }
+
+        lastScrollY = currentScrollY;
+      };
+
+      const requestScrollVisibility = () => {
+        if (scrollFrame) {
+          return;
+        }
+
+        scrollFrame = window.requestAnimationFrame(() => {
+          scrollFrame = 0;
+          setScrollVisibility();
+        });
+      };
+
+      const setOpen = (isOpen) => {
+        topbar.classList.toggle("is-mobile-nav-open", isOpen);
+        toggle.setAttribute("aria-expanded", String(isOpen));
+        toggle.setAttribute("aria-label", isOpen ? "Masquer le menu" : "Afficher le menu");
+        if (mobileQuery.matches) {
+          nav.style.setProperty("width", "148px", "important");
+          nav.style.setProperty("min-width", "148px", "important");
+          nav.style.setProperty("max-width", "148px", "important");
+          nav.style.setProperty("left", "auto", "important");
+          nav.style.setProperty("right", "0.65rem", "important");
+        } else {
+          nav.style.removeProperty("width");
+          nav.style.removeProperty("min-width");
+          nav.style.removeProperty("max-width");
+          nav.style.removeProperty("left");
+          nav.style.removeProperty("right");
+        }
+        if (isOpen) {
+          topbar.classList.add("is-mobile-scroll-visible");
+          topbar.classList.remove("is-mobile-scroll-hidden");
+        }
+        window.requestAnimationFrame(syncTopbarHeight);
+      };
+
+      syncTopbarHeight();
+      setScrollVisibility();
+      setOpen(false);
+
+      toggle.addEventListener("click", () => {
+        setOpen(!topbar.classList.contains("is-mobile-nav-open"));
+      });
+
+      nav.addEventListener("click", (event) => {
+        if (event.target.closest("a")) {
+          setOpen(false);
+        }
+      });
+
+      document.addEventListener("click", (event) => {
+        if (!topbar.contains(event.target)) {
+          setOpen(false);
+        }
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+          setOpen(false);
+        }
+      });
+
+      window.addEventListener("scroll", requestScrollVisibility, { passive: true });
+      window.addEventListener("resize", () => {
+        syncTopbarHeight();
+        setScrollVisibility();
+      });
+      window.addEventListener("orientationchange", () => {
+        window.setTimeout(() => {
+          syncTopbarHeight();
+          setScrollVisibility();
+        }, 160);
+      });
+    });
+  };
+
+  const trackTrendingVisit = () => {
+    try {
+      if (window.navigator && window.navigator.webdriver === true) {
+        return;
+      }
+
+      if (document.visibilityState === "prerender") {
+        return;
+      }
+
+      let visitorId = "";
+      try {
+        visitorId = window.localStorage.getItem("krosmoz_visitor") || "";
+        if (!visitorId) {
+          if (window.crypto && typeof window.crypto.randomUUID === "function") {
+            visitorId = window.crypto.randomUUID();
+          } else {
+            visitorId = `v-${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}-${Math.random().toString(36).slice(2)}`;
+          }
+          window.localStorage.setItem("krosmoz_visitor", visitorId);
+        }
+      } catch {
+        visitorId = "";
+      }
+
+      if (!visitorId) {
+        return;
+      }
+
+      const send = () => {
+        try {
+          window.fetch("/api/trending/visit", {
+            method: "POST",
+            headers: { "content-type": "application/json" },
+            body: JSON.stringify({ page: window.location.pathname, visitorId }),
+            keepalive: true
+          }).catch(() => {});
+        } catch {
+          // Le suivi ne doit jamais gêner la navigation.
+        }
+      };
+
+      if (document.readyState === "complete") {
+        window.setTimeout(send, 0);
+      } else {
+        window.addEventListener("load", () => window.setTimeout(send, 0), { once: true });
+      }
+    } catch {
+      // Ignore toute erreur de tracking.
+    }
+  };
+
+  /* ─── Espacement global des deux O consécutifs (Cinzel Decorative) ───
+     Dans Cinzel Decorative, les glyphes O débordent de leur avance : deux O
+     qui se suivent (ex. WEBTOON, GRIDOO) se chevauchent. On enveloppe chaque
+     paire dans un span qui les écarte, comme sur la Méryde de l'accueil. */
+  const OO_PAIR = /([Oo])([Oo])/g;
+  const OO_PAIR_CHECK = /([Oo])([Oo])/;
+
+  const applyOOLetterGap = (root) => {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    const targets = [];
+    while (walker.nextNode()) {
+      const text = walker.currentNode;
+      const value = text.nodeValue || "";
+      if (!OO_PAIR_CHECK.test(value)) continue;
+      const parent = text.parentElement;
+      if (!parent) continue;
+      if (parent.closest(".krosmoz-oo-gap, .meryde-o-gap")) continue;
+      const tag = parent.tagName;
+      if (tag === "SCRIPT" || tag === "STYLE" || tag === "NOSCRIPT" || tag === "TEXTAREA" || tag === "CODE") continue;
+      let font = "";
+      try {
+        font = window.getComputedStyle(parent).fontFamily || "";
+      } catch {
+        continue;
+      }
+      if (!/Cinzel Decorative/i.test(font)) continue;
+      targets.push(text);
+    }
+
+    targets.forEach((text) => {
+      const parent = text.parentElement;
+      const value = text.nodeValue || "";
+      OO_PAIR.lastIndex = 0;
+      if (!OO_PAIR.test(value)) return;
+      OO_PAIR.lastIndex = 0;
+      const frag = document.createDocumentFragment();
+      let lastIndex = 0;
+      let match;
+      while ((match = OO_PAIR.exec(value)) !== null) {
+        if (match.index > lastIndex) {
+          frag.appendChild(document.createTextNode(value.slice(lastIndex, match.index)));
+        }
+        const span = document.createElement("span");
+        span.className = "krosmoz-oo-gap";
+        span.textContent = match[0];
+        frag.appendChild(span);
+        lastIndex = match.index + match[0].length;
+      }
+      if (lastIndex < value.length) {
+        frag.appendChild(document.createTextNode(value.slice(lastIndex)));
+      }
+      parent.replaceChild(frag, text);
+    });
+  };
+
+  const runOOLetterGap = () => {
+    if (!document.body) return;
+    applyOOLetterGap(document.body);
+  };
+
+  const scheduleOOLetterGap = () => {
+    window.setTimeout(runOOLetterGap, 0);
+    window.setTimeout(runOOLetterGap, 250);
+    window.setTimeout(runOOLetterGap, 800);
+  };
+
+  let ooGapObserver = null;
+  let ooGapTimer = 0;
+  const mountOOLetterGap = () => {
+    scheduleOOLetterGap();
+    ooGapObserver = new MutationObserver(() => {
+      window.clearTimeout(ooGapTimer);
+      ooGapTimer = window.setTimeout(runOOLetterGap, 120);
+    });
+    ooGapObserver.observe(document.body, { childList: true, subtree: true });
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", mountOOLetterGap, { once: true });
+  } else {
+    mountOOLetterGap();
+  }
+
   ensureFavicons();
   ensureNavbarFont();
+  ensureMobileDropdownNav();
   mountHeader();
+  initMobileNavigation();
   mountPageLike();
+  trackTrendingVisit();
 }());

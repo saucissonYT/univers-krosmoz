@@ -6,16 +6,6 @@
 */
 
 (function () {
-  const searchInput = document.getElementById("region-search");
-  const sortButton = document.querySelector("[data-region-sort='az']");
-  const grid = document.querySelector(".regions-grid");
-
-  if (!searchInput || !sortButton || !grid) {
-    return;
-  }
-
-  const cards = Array.from(grid.querySelectorAll(".region-card"));
-  let isSortedAz = false;
   const regionTiers = [
     {
       id: "plans",
@@ -95,94 +85,80 @@
   ];
   const tierByRegion = new Map(regionTiers.flatMap((tier) => tier.regions.map((region) => [region, tier.id])));
   const orderByRegion = new Map(regionTiers.flatMap((tier) => tier.regions.map((region, index) => [region, index])));
-  const tierElements = new Map();
+  let tierElements = new Map();
 
-  cards.forEach((card, index) => {
-    card.dataset.originalOrder = String(index);
-    const regionKey = card.getAttribute("href") || "";
-    card.dataset.regionTier = tierByRegion.get(regionKey) || "monde";
-    card.dataset.regionOrder = String(orderByRegion.get(regionKey) ?? index);
-  });
-
-  grid.replaceChildren();
-  regionTiers.forEach((tier) => {
-    const section = document.createElement("section");
-    section.className = "region-tier";
-    section.dataset.regionTier = tier.id;
-    section.setAttribute("aria-labelledby", `region-tier-${tier.id}`);
-
-    const heading = document.createElement("div");
-    heading.className = "region-tier-heading";
-
-    const title = document.createElement("h2");
-    title.className = "region-tier-title";
-    title.id = `region-tier-${tier.id}`;
-    title.textContent = tier.title;
-
-    const subtitle = document.createElement("p");
-    subtitle.className = "region-tier-subtitle";
-    subtitle.textContent = tier.subtitle;
-
-    const list = document.createElement("div");
-    list.className = "region-tier-list";
-
-    heading.append(title, subtitle);
-    section.append(heading, list);
-    grid.append(section);
-    tierElements.set(tier.id, { section, list });
-  });
-
-  const getRegionName = (card) => card.querySelector(".region-card-copy strong")?.textContent?.trim() || "";
-  const normalizeSearch = (value) => String(value || "")
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLocaleLowerCase("fr")
-    .trim();
-
-  const refreshRegions = () => {
-    const query = normalizeSearch(searchInput.value);
-
-    cards.forEach((card) => {
-      const matchesSearch = !query || normalizeSearch(getRegionName(card)).includes(query);
-      card.hidden = !matchesSearch;
-    });
-
-    const sortedCards = [...cards].sort((first, second) => {
-      if (!isSortedAz) {
-        return Number(first.dataset.regionOrder) - Number(second.dataset.regionOrder);
-      }
-
-      return getRegionName(first).localeCompare(getRegionName(second), "fr", {
-        sensitivity: "base",
-        ignorePunctuation: true,
+  window.KROSMOZ.gridIndexEngine({
+    searchId: "region-search",
+    sortSelector: "[data-region-sort='az']",
+    filterSelector: "[data-region-tier-filter]",
+    filterDatasetKey: "regionTierFilter",
+    gridSelector: ".regions-grid",
+    cardSelector: ".region-card",
+    cardNameSelector: ".region-card-copy strong",
+    initialFilter: "plans",
+    resetSearchOnFilter: true,
+    matchesFilter: (card, filter, query) => query ? true : (card.dataset.regionTier || "monde") === filter,
+    sortInitialKey: (card) => Number(card.dataset.regionOrder),
+    buildGrid: (cards) => {
+      cards.forEach((card) => {
+        const href = String(card.getAttribute("href") || "");
+        const regionKey = href.split("/").filter(Boolean).pop() || href;
+        card.dataset.regionTier = tierByRegion.get(regionKey) || "monde";
+        card.dataset.regionOrder = String(orderByRegion.get(regionKey) ?? Number(card.dataset.originalOrder));
       });
-    });
 
-    regionTiers.forEach((tier) => {
-      const tierElement = tierElements.get(tier.id);
-      if (tierElement) {
-        tierElement.list.replaceChildren();
-      }
-    });
+      const tierFilterButtons = Array.from(document.querySelectorAll("[data-region-tier-filter]"));
+      tierFilterButtons.forEach((button) => {
+        const tierCards = cards.filter((card) => (card.dataset.regionTier || "monde") === button.dataset.regionTierFilter);
+        const randomCard = tierCards[Math.floor(Math.random() * tierCards.length)];
+        const randomImage = randomCard?.querySelector("img");
+        const tabImage = button.querySelector(".region-category-tab-image");
+        if (!randomImage || !tabImage) return;
 
-    sortedCards.forEach((card) => {
-      const tierElement = tierElements.get(card.dataset.regionTier || "monde") || tierElements.get("monde");
-      tierElement?.list.append(card);
-    });
+        tabImage.style.setProperty("--region-tab-image", `url("${randomImage.getAttribute("src")}")`);
+        tabImage.setAttribute("aria-label", randomImage.getAttribute("alt") || "");
+      });
 
-    tierElements.forEach(({ section, list }) => {
-      const hasVisibleCard = Array.from(list.children).some((card) => !card.hidden);
-      section.hidden = !hasVisibleCard;
-    });
-  };
+      const grid = document.querySelector(".regions-grid");
+      grid.replaceChildren();
+      tierElements = new Map();
+      regionTiers.forEach((tier) => {
+        const section = document.createElement("section");
+        section.className = "region-tier";
+        section.dataset.regionTier = tier.id;
+        section.setAttribute("aria-label", tier.title);
 
-  searchInput.addEventListener("input", refreshRegions);
-  sortButton.addEventListener("click", () => {
-    isSortedAz = true;
-    sortButton.classList.add("is-active");
-    sortButton.setAttribute("aria-pressed", "true");
-    refreshRegions();
+        const list = document.createElement("div");
+        list.className = "region-tier-list";
+
+        section.append(list);
+        grid.append(section);
+        tierElements.set(tier.id, { section, list });
+      });
+    },
+    redistribute: (sortedCards, query, activeFilter) => {
+      const isSearching = Boolean(query);
+
+      tierElements.forEach(({ list }) => {
+        list.replaceChildren();
+      });
+
+      sortedCards.forEach((card) => {
+        const targetTier = isSearching ? activeFilter : (card.dataset.regionTier || "monde");
+        const tierElement = tierElements.get(targetTier) || tierElements.get("monde");
+        tierElement?.list.append(card);
+      });
+
+      tierElements.forEach(({ section, list }) => {
+        const hasVisibleCard = Array.from(list.children).some((card) => !card.hidden);
+        section.hidden = !hasVisibleCard;
+      });
+    },
+    transitionBgUrl: new URL("../../assets/regions/bg-regions.webp", location.href).href,
+    onSearchChange: (query, visibleCount) => {
+      const isSearching = Boolean(query);
+      document.body.classList.toggle("is-regions-searching", isSearching);
+      document.body.classList.toggle("is-regions-searching-many", isSearching && visibleCount >= 5);
+    },
   });
-  sortButton.setAttribute("aria-pressed", "false");
-  refreshRegions();
-}());
+})();

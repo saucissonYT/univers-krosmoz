@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cadrage Krosmoz Fighting | Univers Krosmoz</title>
+<meta name="description" content="Outil local de cadrage des images Krosmoz Fighting.">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css?v=5dd475fbfa">
+<link rel="stylesheet" href="/styles/common.css?v=8fb96787a3">
+<link rel="stylesheet" href="/styles/legal-notice.css?v=f8b829299c">
+<link rel="stylesheet" href="/styles/jeux/krosmoz-fighting-cadrage.css?v=6d8b1cb3e7">
+<script src="/scripts/site-common.js?v=040d987118" defer></script>
+<script type="module" src="/scripts/krosmoz-fighting/cadrage.js?v=9b47d69231"></script>
+</head>
+<body class="kf-crop-page">
+<header data-site-header></header>
+<main class="kf-crop-shell">
+  <nav class="kf-crop-top">
+    <a href="/krosmoz-fighting">Retour</a>
+    <h1>Cadrage Krosmoz Fighting</h1>
+  </nav>
+
+  <section class="kf-crop-layout">
+    <aside class="kf-crop-list">
+      <div class="kf-crop-tabs" role="tablist" aria-label="Images à cadrer">
+        <button class="is-active" type="button" data-kf-category="combatants">Personnages</button>
+        <button type="button" data-kf-category="locations">Régions</button>
+      </div>
+      <div class="kf-crop-items" data-kf-items></div>
+    </aside>
+
+    <section class="kf-crop-workspace">
+      <div class="kf-crop-stage">
+        <canvas width="620" height="1040" data-kf-canvas></canvas>
+      </div>
+
+      <form class="kf-crop-controls" data-kf-controls>
+        <div>
+          <strong data-kf-current-name>--</strong>
+          <span data-kf-current-path>--</span>
+        </div>
+        <label>Zoom <input type="range" min="0.35" max="2.8" step="0.01" value="1" data-kf-zoom></label>
+        <label>X <input type="range" min="-500" max="500" step="1" value="0" data-kf-x></label>
+        <label>Y <input type="range" min="-500" max="500" step="1" value="0" data-kf-y></label>
+        <div class="kf-crop-actions">
+          <button class="kf-crop-button" type="button" data-kf-reset>Réinitialiser</button>
+          <button class="kf-crop-button is-primary" type="button" data-kf-save>Enregistrer WebP</button>
+        </div>
+        <p data-kf-status></p>
+      </form>
+    </section>
+  </section>
+</main>
+</body>
+</html>

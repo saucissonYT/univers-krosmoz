@@ -1,0 +1,2098 @@
+/*
+  Cadrages validés pour les cartes Personnages et Groupes.
+  Ce fichier est chargé après les styles de l'index pour que les positions soient effectives.
+*/
+
+/* crop-tool:personnage:adamai */
+body.characters-index-page .character-card[href$="/adamai"] img {
+  object-position: 100% 50% !important;
+}
+/* /crop-tool:personnage:adamai */
+
+/* crop-tool:personnage:amayiro */
+body.characters-index-page .character-card[href$="/amayiro"] img {
+  object-position: 21% 50% !important;
+}
+/* /crop-tool:personnage:amayiro */
+
+/* crop-tool:personnage:aerafal */
+body.characters-index-page .character-card[href$="/aerafal"] img {
+  object-position: 16% 50% !important;
+}
+/* /crop-tool:personnage:aerafal */
+
+/* crop-tool:personnage:agard */
+body.characters-index-page .character-card[href$="/agard"] img {
+  object-position: 51% 87% !important;
+  transform: scale(1.34) !important;
+}
+
+body.characters-index-page .character-card[href$="/agard"]:hover img,
+body.characters-index-page .character-card[href$="/agard"]:focus-visible img {
+  transform: scale(1.441) !important;
+}
+/* /crop-tool:personnage:agard */
+
+/* crop-tool:personnage:aguabrial */
+body.characters-index-page .character-card[href$="/aguabrial"] img {
+  object-position: 100% 20% !important;
+}
+/* /crop-tool:personnage:aguabrial */
+
+/* crop-tool:personnage:amalia-sheran-sharm */
+body.characters-index-page .character-card[href$="/amalia-sheran-sharm"] img {
+  object-position: 21% 50% !important;
+}
+/* /crop-tool:personnage:amalia-sheran-sharm */
+
+/* crop-tool:personnage:anathar */
+body.characters-index-page .character-card[href$="/anathar"] img {
+  object-position: 0% 50% !important;
+}
+/* /crop-tool:personnage:anathar */
+
+/* crop-tool:personnage:arpagone */
+body.characters-index-page .character-card[href$="/arpagone"] img {
+  object-position: 27% 50% !important;
+}
+/* /crop-tool:personnage:arpagone */
+
+/* crop-tool:personnage:arty */
+body.characters-index-page .character-card[href$="/arty"] img {
+  object-position: 31% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/arty"]:hover img,
+body.characters-index-page .character-card[href$="/arty"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:arty */
+
+/* crop-tool:personnage:atcham-crepin */
+body.characters-index-page .character-card[href$="/atcham-crepin"] img {
+  object-position: 0% 28% !important;
+}
+/* /crop-tool:personnage:atcham-crepin */
+
+/* crop-tool:personnage:atone */
+body.characters-index-page .character-card[href$="/atone"] img {
+  object-position: 41% 50% !important;
+}
+/* /crop-tool:personnage:atone */
+
+/* crop-tool:personnage:aurora */
+body.characters-index-page .character-card[href$="/aurora"] img {
+  object-position: 71% 50% !important;
+  transform: scale(1.19) !important;
+}
+
+body.characters-index-page .character-card[href$="/aurora"]:hover img,
+body.characters-index-page .character-card[href$="/aurora"]:focus-visible img {
+  transform: scale(1.279) !important;
+}
+/* /crop-tool:personnage:aurora */
+
+/* crop-tool:personnage:az */
+body.characters-index-page .character-card[href$="/az"] img {
+  object-position: 47% 50% !important;
+  transform: scale(1.19) !important;
+}
+
+body.characters-index-page .character-card[href$="/az"]:hover img,
+body.characters-index-page .character-card[href$="/az"]:focus-visible img {
+  transform: scale(1.279) !important;
+}
+/* /crop-tool:personnage:az */
+
+/* crop-tool:personnage:bakara-jurgen */
+body.characters-index-page .character-card[href$="/bakara-jurgen"] img {
+  object-position: 50% 8% !important;
+  transform: scale(1.14) !important;
+}
+
+body.characters-index-page .character-card[href$="/bakara-jurgen"]:hover img,
+body.characters-index-page .character-card[href$="/bakara-jurgen"]:focus-visible img {
+  transform: scale(1.225) !important;
+}
+/* /crop-tool:personnage:bakara-jurgen */
+
+/* crop-tool:personnage:balthazar */
+body.characters-index-page .character-card[href$="/balthazar"] img {
+  object-position: 50% 50% !important;
+}
+/* /crop-tool:personnage:balthazar */
+
+/* crop-tool:personnage:bellodana */
+body.characters-index-page .character-card[href$="/bellodana"] img {
+  object-position: 43% 50% !important;
+}
+/* /crop-tool:personnage:bellodana */
+
+/* crop-tool:personnage:bethel-akarna */
+body.characters-index-page .character-card[href$="/bethel-akarna"] img {
+  object-position: 57% 50% !important;
+}
+/* /crop-tool:personnage:bethel-akarna */
+
+/* crop-tool:personnage:bolgrot */
+body.characters-index-page .character-card[href$="/bolgrot"] img {
+  object-position: 39% 50% !important;
+}
+/* /crop-tool:personnage:bolgrot */
+
+/* crop-tool:personnage:bordegann */
+body.characters-index-page .character-card[href$="/bordegann"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.11) !important;
+}
+
+body.characters-index-page .character-card[href$="/bordegann"]:hover img,
+body.characters-index-page .character-card[href$="/bordegann"]:focus-visible img {
+  transform: scale(1.193) !important;
+}
+/* /crop-tool:personnage:bordegann */
+
+/* crop-tool:personnage:bouillon */
+body.characters-index-page .character-card[href$="/bouillon"] img {
+  object-position: 56% 50% !important;
+}
+/* /crop-tool:personnage:bouillon */
+
+/* crop-tool:personnage:bowisse */
+body.characters-index-page .character-card[href$="/bowisse"] img {
+  object-position: 44% 50% !important;
+}
+/* /crop-tool:personnage:bowisse */
+
+/* crop-tool:personnage:brumaire */
+body.characters-index-page .character-card[href$="/brumaire"] img {
+  object-position: 89% 50% !important;
+}
+/* /crop-tool:personnage:brumaire */
+
+/* crop-tool:personnage:bump */
+body.characters-index-page .character-card[href$="/bump"] img {
+  object-position: 53% 50% !important;
+  transform: scale(1.13) !important;
+}
+
+body.characters-index-page .character-card[href$="/bump"]:hover img,
+body.characters-index-page .character-card[href$="/bump"]:focus-visible img {
+  transform: scale(1.215) !important;
+}
+/* /crop-tool:personnage:bump */
+
+/* crop-tool:personnage:captain-amakna */
+body.characters-index-page .character-card[href$="/captain-amakna"] img {
+  object-position: 47% 50% !important;
+  transform: scale(1.32) !important;
+}
+
+body.characters-index-page .character-card[href$="/captain-amakna"]:hover img,
+body.characters-index-page .character-card[href$="/captain-amakna"]:focus-visible img {
+  transform: scale(1.419) !important;
+}
+/* /crop-tool:personnage:captain-amakna */
+
+/* crop-tool:personnage:cleophee */
+body.characters-index-page .character-card[href$="/cleophee"] img {
+  object-position: 0% 50% !important;
+}
+/* /crop-tool:personnage:cleophee */
+
+/* crop-tool:personnage:comte-harebourg */
+body.characters-index-page .character-card[href$="/comte-harebourg"] img {
+  object-position: 100% 50% !important;
+  transform: scale(1.06) !important;
+}
+
+body.characters-index-page .character-card[href$="/comte-harebourg"]:hover img,
+body.characters-index-page .character-card[href$="/comte-harebourg"]:focus-visible img {
+  transform: scale(1.139) !important;
+}
+/* /crop-tool:personnage:comte-harebourg */
+
+/* crop-tool:personnage:coqueline */
+body.characters-index-page .character-card[href$="/coqueline"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/coqueline"]:hover img,
+body.characters-index-page .character-card[href$="/coqueline"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:coqueline */
+
+/* crop-tool:personnage:cornu-mollu */
+body.characters-index-page .character-card[href$="/cornu-mollu"] img {
+  object-position: 100% 50% !important;
+}
+/* /crop-tool:personnage:cornu-mollu */
+
+/* crop-tool:personnage:echo */
+body.characters-index-page .character-card[href$="/echo"] img {
+  object-position: 44% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/echo"]:hover img,
+body.characters-index-page .character-card[href$="/echo"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:echo */
+
+/* crop-tool:personnage:danathor */
+body.characters-index-page .character-card[href$="/danathor"] img {
+  object-position: 70% 50% !important;
+}
+/* /crop-tool:personnage:danathor */
+
+/* crop-tool:personnage:dardondakal */
+body.characters-index-page .character-card[href$="/dardondakal"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.26) !important;
+}
+
+body.characters-index-page .character-card[href$="/dardondakal"]:hover img,
+body.characters-index-page .character-card[href$="/dardondakal"]:focus-visible img {
+  transform: scale(1.355) !important;
+}
+/* /crop-tool:personnage:dardondakal */
+
+/* crop-tool:personnage:dark-vlad */
+body.characters-index-page .character-card[href$="/dark-vlad"] img {
+  object-position: 29% 50% !important;
+}
+/* /crop-tool:personnage:dark-vlad */
+
+/* crop-tool:personnage:dathura */
+body.characters-index-page .character-card[href$="/dathura"] img {
+  object-position: 0% 48% !important;
+  transform: scale(1.12) !important;
+}
+
+body.characters-index-page .character-card[href$="/dathura"]:hover img,
+body.characters-index-page .character-card[href$="/dathura"]:focus-visible img {
+  transform: scale(1.204) !important;
+}
+/* /crop-tool:personnage:dathura */
+
+/* crop-tool:personnage:deesse-cra */
+body.characters-index-page .character-card[href$="/deesse-cra"] img {
+  object-position: 0% 22% !important;
+}
+/* /crop-tool:personnage:deesse-cra */
+
+/* crop-tool:personnage:deesse-eniripsa */
+body.characters-index-page .character-card[href$="/deesse-eniripsa"] img {
+  object-position: 0% 50% !important;
+  transform: scale(1.20) !important;
+}
+
+body.characters-index-page .character-card[href$="/deesse-eniripsa"]:hover img,
+body.characters-index-page .character-card[href$="/deesse-eniripsa"]:focus-visible img {
+  transform: scale(1.29) !important;
+}
+/* /crop-tool:personnage:deesse-eniripsa */
+
+/* crop-tool:personnage:deesse-feca */
+body.characters-index-page .character-card[href$="/deesse-feca"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.22) !important;
+}
+
+body.characters-index-page .character-card[href$="/deesse-feca"]:hover img,
+body.characters-index-page .character-card[href$="/deesse-feca"]:focus-visible img {
+  transform: scale(1.311) !important;
+}
+/* /crop-tool:personnage:deesse-feca */
+
+/* crop-tool:personnage:deesse-panda */
+body.characters-index-page .character-card[href$="/deesse-panda"] img {
+  object-position: 93% 50% !important;
+  transform: scale(1.10) !important;
+}
+
+body.characters-index-page .character-card[href$="/deesse-panda"]:hover img,
+body.characters-index-page .character-card[href$="/deesse-panda"]:focus-visible img {
+  transform: scale(1.183) !important;
+}
+/* /crop-tool:personnage:deesse-panda */
+
+/* crop-tool:personnage:deesse-sacrieur */
+body.characters-index-page .character-card[href$="/deesse-sacrieur"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.22) !important;
+}
+
+body.characters-index-page .character-card[href$="/deesse-sacrieur"]:hover img,
+body.characters-index-page .character-card[href$="/deesse-sacrieur"]:focus-visible img {
+  transform: scale(1.311) !important;
+}
+/* /crop-tool:personnage:deesse-sacrieur */
+
+/* crop-tool:personnage:desperia */
+body.characters-index-page .character-card[href$="/desperia"] img {
+  object-position: 60% 50% !important;
+  transform: scale(1.06) !important;
+}
+
+body.characters-index-page .character-card[href$="/desperia"]:hover img,
+body.characters-index-page .character-card[href$="/desperia"]:focus-visible img {
+  transform: scale(1.139) !important;
+}
+/* /crop-tool:personnage:desperia */
+
+/* crop-tool:personnage:dieu-ecaflip */
+body.characters-index-page .character-card[href$="/dieu-ecaflip"] img {
+  object-position: 100% 50% !important;
+  transform: scale(1.15) !important;
+}
+
+body.characters-index-page .character-card[href$="/dieu-ecaflip"]:hover img,
+body.characters-index-page .character-card[href$="/dieu-ecaflip"]:focus-visible img {
+  transform: scale(1.236) !important;
+}
+/* /crop-tool:personnage:dieu-ecaflip */
+
+/* crop-tool:personnage:dieu-enutrof */
+body.characters-index-page .character-card[href$="/dieu-enutrof"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.23) !important;
+}
+
+body.characters-index-page .character-card[href$="/dieu-enutrof"]:hover img,
+body.characters-index-page .character-card[href$="/dieu-enutrof"]:focus-visible img {
+  transform: scale(1.322) !important;
+}
+/* /crop-tool:personnage:dieu-enutrof */
+
+/* crop-tool:personnage:dieu-iop */
+body.characters-index-page .character-card[href$="/dieu-iop"] img {
+  object-position: 0% 50% !important;
+}
+/* /crop-tool:personnage:dieu-iop */
+
+/* crop-tool:personnage:dieu-osamodas */
+body.characters-index-page .character-card[href$="/dieu-osamodas"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.17) !important;
+}
+
+body.characters-index-page .character-card[href$="/dieu-osamodas"]:hover img,
+body.characters-index-page .character-card[href$="/dieu-osamodas"]:focus-visible img {
+  transform: scale(1.258) !important;
+}
+/* /crop-tool:personnage:dieu-osamodas */
+
+/* crop-tool:personnage:dieu-ouginak */
+body.characters-index-page .character-card[href$="/dieu-ouginak"] img {
+  object-position: 56% 50% !important;
+  transform: scale(1.10) !important;
+}
+
+body.characters-index-page .character-card[href$="/dieu-ouginak"]:hover img,
+body.characters-index-page .character-card[href$="/dieu-ouginak"]:focus-visible img {
+  transform: scale(1.183) !important;
+}
+/* /crop-tool:personnage:dieu-ouginak */
+
+/* crop-tool:personnage:dieu-sadida */
+body.characters-index-page .character-card[href$="/dieu-sadida"] img {
+  object-position: 50% 50% !important;
+}
+/* /crop-tool:personnage:dieu-sadida */
+
+/* crop-tool:personnage:dieu-sram */
+body.characters-index-page .character-card[href$="/dieu-sram"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.17) !important;
+}
+
+body.characters-index-page .character-card[href$="/dieu-sram"]:hover img,
+body.characters-index-page .character-card[href$="/dieu-sram"]:focus-visible img {
+  transform: scale(1.258) !important;
+}
+/* /crop-tool:personnage:dieu-sram */
+
+/* crop-tool:personnage:djaul */
+body.characters-index-page .character-card[href$="/djaul"] img {
+  object-position: 0% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/djaul"]:hover img,
+body.characters-index-page .character-card[href$="/djaul"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:djaul */
+
+/* crop-tool:personnage:draconiros */
+body.characters-index-page .character-card[href$="/draconiros"] img {
+  object-position: 20% 50% !important;
+  transform: scale(1.14) !important;
+}
+
+body.characters-index-page .character-card[href$="/draconiros"]:hover img,
+body.characters-index-page .character-card[href$="/draconiros"]:focus-visible img {
+  transform: scale(1.225) !important;
+}
+/* /crop-tool:personnage:draconiros */
+
+/* crop-tool:personnage:draegnerys */
+body.characters-index-page .character-card[href$="/draegnerys"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/draegnerys"]:hover img,
+body.characters-index-page .character-card[href$="/draegnerys"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:draegnerys */
+
+/* crop-tool:personnage:dragon-cochon */
+body.characters-index-page .character-card[href$="/dragon-cochon"] img {
+  object-position: 0% 50% !important;
+}
+/* /crop-tool:personnage:dragon-cochon */
+
+/* crop-tool:personnage:dramak */
+body.characters-index-page .character-card[href$="/dramak"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.23) !important;
+}
+
+body.characters-index-page .character-card[href$="/dramak"]:hover img,
+body.characters-index-page .character-card[href$="/dramak"]:focus-visible img {
+  transform: scale(1.322) !important;
+}
+/* /crop-tool:personnage:dramak */
+
+/* crop-tool:personnage:drill */
+body.characters-index-page .character-card[href$="/drill"] img {
+  object-position: 53% 50% !important;
+  transform: scale(1.37) !important;
+}
+
+body.characters-index-page .character-card[href$="/drill"]:hover img,
+body.characters-index-page .character-card[href$="/drill"]:focus-visible img {
+  transform: scale(1.473) !important;
+}
+/* /crop-tool:personnage:drill */
+
+/* crop-tool:personnage:ecaron */
+body.characters-index-page .character-card[href$="/ecaron"] img {
+  object-position: 37% 50% !important;
+  transform: scale(1.32) !important;
+}
+
+body.characters-index-page .character-card[href$="/ecaron"]:hover img,
+body.characters-index-page .character-card[href$="/ecaron"]:focus-visible img {
+  transform: scale(1.419) !important;
+}
+/* /crop-tool:personnage:ecaron */
+
+/* crop-tool:personnage:efrim */
+body.characters-index-page .character-card[href$="/efrim"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.23) !important;
+}
+
+body.characters-index-page .character-card[href$="/efrim"]:hover img,
+body.characters-index-page .character-card[href$="/efrim"]:focus-visible img {
+  transform: scale(1.322) !important;
+}
+/* /crop-tool:personnage:efrim */
+
+/* crop-tool:personnage:elaine-encre-noir */
+body.characters-index-page .character-card[href$="/elaine-encre-noir"] img {
+  object-position: 50% 50% !important;
+}
+/* /crop-tool:personnage:elaine-encre-noir */
+
+/* crop-tool:personnage:elante */
+body.characters-index-page .character-card[href$="/elante"] img {
+  object-position: 100% 57% !important;
+}
+/* /crop-tool:personnage:elante */
+
+/* crop-tool:personnage:elely-de-percedal */
+body.characters-index-page .character-card[href$="/elely-de-percedal"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.13) !important;
+}
+
+body.characters-index-page .character-card[href$="/elely-de-percedal"]:hover img,
+body.characters-index-page .character-card[href$="/elely-de-percedal"]:focus-visible img {
+  transform: scale(1.215) !important;
+}
+/* /crop-tool:personnage:elely-de-percedal */
+
+/* crop-tool:personnage:ereziah-melkewel */
+body.characters-index-page .character-card[href$="/ereziah-melkewel"] img {
+  object-position: 88% 50% !important;
+}
+/* /crop-tool:personnage:ereziah-melkewel */
+
+/* crop-tool:personnage:evangelyne */
+body.characters-index-page .character-card[href$="/evangelyne"] img {
+  object-position: 0% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/evangelyne"]:hover img,
+body.characters-index-page .character-card[href$="/evangelyne"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:evangelyne */
+
+/* crop-tool:personnage:fallanster */
+body.characters-index-page .character-card[href$="/fallanster"] img {
+  object-position: 49% 50% !important;
+  transform: scale(1.11) !important;
+}
+
+body.characters-index-page .character-card[href$="/fallanster"]:hover img,
+body.characters-index-page .character-card[href$="/fallanster"]:focus-visible img {
+  transform: scale(1.193) !important;
+}
+/* /crop-tool:personnage:fallanster */
+
+/* crop-tool:personnage:flopin-de-percedal */
+body.characters-index-page .character-card[href$="/flopin-de-percedal"] img {
+  object-position: 19% 50% !important;
+}
+/* /crop-tool:personnage:flopin-de-percedal */
+
+/* crop-tool:personnage:galanthe */
+body.characters-index-page .character-card[href$="/galanthe"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.21) !important;
+}
+
+body.characters-index-page .character-card[href$="/galanthe"]:hover img,
+body.characters-index-page .character-card[href$="/galanthe"]:focus-visible img {
+  transform: scale(1.301) !important;
+}
+/* /crop-tool:personnage:galanthe */
+
+/* crop-tool:personnage:ganymede */
+body.characters-index-page .character-card[href$="/ganymede"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/ganymede"]:hover img,
+body.characters-index-page .character-card[href$="/ganymede"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:ganymede */
+
+/* crop-tool:personnage:gargandyas */
+body.characters-index-page .character-card[href$="/gargandyas"] img {
+  object-position: 47% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/gargandyas"]:hover img,
+body.characters-index-page .character-card[href$="/gargandyas"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:gargandyas */
+
+/* crop-tool:personnage:gargoylone */
+body.characters-index-page .character-card[href$="/gargoylone"] img {
+  object-position: 12% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/gargoylone"]:hover img,
+body.characters-index-page .character-card[href$="/gargoylone"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:gargoylone */
+
+/* crop-tool:personnage:gein */
+body.characters-index-page .character-card[href$="/gein"] img {
+  object-position: 44% 50% !important;
+}
+/* /crop-tool:personnage:gein */
+
+/* crop-tool:personnage:glip */
+body.characters-index-page .character-card[href$="/glip"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.38) !important;
+}
+
+body.characters-index-page .character-card[href$="/glip"]:hover img,
+body.characters-index-page .character-card[href$="/glip"]:focus-visible img {
+  transform: scale(1.483) !important;
+}
+/* /crop-tool:personnage:glip */
+
+/* crop-tool:personnage:goultard */
+body.characters-index-page .character-card[href$="/goultard"] img {
+  object-position: 50% 50% !important;
+}
+/* /crop-tool:personnage:goultard */
+
+/* crop-tool:personnage:grand-dragon */
+body.characters-index-page .character-card[href$="/grand-dragon"] img {
+  object-position: 100% 50% !important;
+  transform: scale(1.20) !important;
+}
+
+body.characters-index-page .character-card[href$="/grand-dragon"]:hover img,
+body.characters-index-page .character-card[href$="/grand-dragon"]:focus-visible img {
+  transform: scale(1.29) !important;
+}
+/* /crop-tool:personnage:grand-dragon */
+
+/* crop-tool:personnage:grany-smisse */
+body.characters-index-page .character-card[href$="/grany-smisse"] img {
+  object-position: 0% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/grany-smisse"]:hover img,
+body.characters-index-page .character-card[href$="/grany-smisse"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:grany-smisse */
+
+/* crop-tool:personnage:grougaloragran */
+body.characters-index-page .character-card[href$="/grougaloragran"] img {
+  object-position: 0% 50% !important;
+  transform: scale(1.15) !important;
+}
+
+body.characters-index-page .character-card[href$="/grougaloragran"]:hover img,
+body.characters-index-page .character-card[href$="/grougaloragran"]:focus-visible img {
+  transform: scale(1.236) !important;
+}
+/* /crop-tool:personnage:grougaloragran */
+
+/* crop-tool:personnage:grougalorasalar */
+body.characters-index-page .character-card[href$="/grougalorasalar"] img {
+  object-position: 0% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/grougalorasalar"]:hover img,
+body.characters-index-page .character-card[href$="/grougalorasalar"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:grougalorasalar */
+
+/* crop-tool:personnage:gruffon */
+body.characters-index-page .character-card[href$="/gruffon"] img {
+  object-position: 0% 50% !important;
+  transform: scale(1.03) !important;
+}
+
+body.characters-index-page .character-card[href$="/gruffon"]:hover img,
+body.characters-index-page .character-card[href$="/gruffon"]:focus-visible img {
+  transform: scale(1.107) !important;
+}
+/* /crop-tool:personnage:gruffon */
+
+/* crop-tool:personnage:hecate */
+body.characters-index-page .character-card[href$="/hecate"] img {
+  object-position: 34% 50% !important;
+}
+/* /crop-tool:personnage:hecate */
+
+/* crop-tool:personnage:hel-munster */
+body.characters-index-page .character-card[href$="/hel-munster"] img {
+  object-position: 74% 50% !important;
+}
+/* /crop-tool:personnage:hel-munster */
+
+/* crop-tool:personnage:hell-mina */
+body.characters-index-page .character-card[href$="/hell-mina"] img {
+  object-position: 47% 50% !important;
+  transform: scale(1.38) !important;
+}
+
+body.characters-index-page .character-card[href$="/hell-mina"]:hover img,
+body.characters-index-page .character-card[href$="/hell-mina"]:focus-visible img {
+  transform: scale(1.483) !important;
+}
+/* /crop-tool:personnage:hell-mina */
+
+/* crop-tool:personnage:hogmeiser */
+body.characters-index-page .character-card[href$="/hogmeiser"] img {
+  object-position: 44% 50% !important;
+  transform: scale(1.28) !important;
+}
+
+body.characters-index-page .character-card[href$="/hogmeiser"]:hover img,
+body.characters-index-page .character-card[href$="/hogmeiser"]:focus-visible img {
+  transform: scale(1.376) !important;
+}
+/* /crop-tool:personnage:hogmeiser */
+
+/* crop-tool:personnage:hyrkul */
+body.characters-index-page .character-card[href$="/hyrkul"] img {
+  object-position: 67% 50% !important;
+  transform: scale(1.28) !important;
+}
+
+body.characters-index-page .character-card[href$="/hyrkul"]:hover img,
+body.characters-index-page .character-card[href$="/hyrkul"]:focus-visible img {
+  transform: scale(1.376) !important;
+}
+/* /crop-tool:personnage:hyrkul */
+
+/* crop-tool:personnage:ibago */
+body.characters-index-page .character-card[href$="/ibago"] img {
+  object-position: 50% 50% !important;
+}
+/* /crop-tool:personnage:ibago */
+
+/* crop-tool:personnage:ignemikhal */
+body.characters-index-page .character-card[href$="/ignemikhal"] img {
+  object-position: 50% 50% !important;
+}
+/* /crop-tool:personnage:ignemikhal */
+
+/* crop-tool:personnage:igole */
+body.characters-index-page .character-card[href$="/igole"] img {
+  object-position: 100% 42% !important;
+  transform: scale(1.14) !important;
+}
+
+body.characters-index-page .character-card[href$="/igole"]:hover img,
+body.characters-index-page .character-card[href$="/igole"]:focus-visible img {
+  transform: scale(1.225) !important;
+}
+/* /crop-tool:personnage:igole */
+
+/* crop-tool:personnage:ilyzaelle */
+body.characters-index-page .character-card[href$="/ilyzaelle"] img {
+  object-position: 21% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/ilyzaelle"]:hover img,
+body.characters-index-page .character-card[href$="/ilyzaelle"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:ilyzaelle */
+
+/* crop-tool:personnage:imagirorukam */
+body.characters-index-page .character-card[href$="/imagirorukam"] img {
+  object-position: 20% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/imagirorukam"]:hover img,
+body.characters-index-page .character-card[href$="/imagirorukam"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:imagirorukam */
+
+/* crop-tool:personnage:indie-delagrandaventure */
+body.characters-index-page .character-card[href$="/indie-delagrandaventure"] img {
+  object-position: 13% 50% !important;
+}
+/* /crop-tool:personnage:indie-delagrandaventure */
+
+/* crop-tool:personnage:jahash-jurgen */
+body.characters-index-page .character-card[href$="/jahash-jurgen"] img {
+  object-position: 100% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/jahash-jurgen"]:hover img,
+body.characters-index-page .character-card[href$="/jahash-jurgen"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:jahash-jurgen */
+
+/* crop-tool:personnage:jiva */
+body.characters-index-page .character-card[href$="/jiva"] img {
+  object-position: 0% 50% !important;
+  transform: scale(1.12) !important;
+}
+
+body.characters-index-page .character-card[href$="/jiva"]:hover img,
+body.characters-index-page .character-card[href$="/jiva"]:focus-visible img {
+  transform: scale(1.204) !important;
+}
+/* /crop-tool:personnage:jiva */
+
+/* crop-tool:personnage:joris-jurgen */
+body.characters-index-page .character-card[href$="/joris-jurgen"] img {
+  object-position: 64% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/joris-jurgen"]:hover img,
+body.characters-index-page .character-card[href$="/joris-jurgen"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:joris-jurgen */
+
+/* crop-tool:personnage:karn */
+body.characters-index-page .character-card[href$="/karn"] img {
+  object-position: 100% 50% !important;
+  transform: scale(1.39) !important;
+}
+
+body.characters-index-page .character-card[href$="/karn"]:hover img,
+body.characters-index-page .character-card[href$="/karn"]:focus-visible img {
+  transform: scale(1.494) !important;
+}
+/* /crop-tool:personnage:karn */
+
+/* crop-tool:personnage:katar */
+body.characters-index-page .character-card[href$="/katar"] img {
+  object-position: 100% 50% !important;
+}
+/* /crop-tool:personnage:katar */
+
+/* crop-tool:personnage:kerubim-crepin */
+body.characters-index-page .character-card[href$="/kerubim-crepin"] img {
+  object-position: 100% 50% !important;
+  transform: scale(1.15) !important;
+}
+
+body.characters-index-page .character-card[href$="/kerubim-crepin"]:hover img,
+body.characters-index-page .character-card[href$="/kerubim-crepin"]:focus-visible img {
+  transform: scale(1.236) !important;
+}
+/* /crop-tool:personnage:kerubim-crepin */
+
+/* crop-tool:personnage:khan-karkass */
+body.characters-index-page .character-card[href$="/khan-karkass"] img {
+  object-position: 0% 50% !important;
+  transform: scale(1.29) !important;
+}
+
+body.characters-index-page .character-card[href$="/khan-karkass"]:hover img,
+body.characters-index-page .character-card[href$="/khan-karkass"]:focus-visible img {
+  transform: scale(1.387) !important;
+}
+/* /crop-tool:personnage:khan-karkass */
+
+/* crop-tool:personnage:khelebragon */
+body.characters-index-page .character-card[href$="/khelebragon"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.08) !important;
+}
+
+body.characters-index-page .character-card[href$="/khelebragon"]:hover img,
+body.characters-index-page .character-card[href$="/khelebragon"]:focus-visible img {
+  transform: scale(1.161) !important;
+}
+/* /crop-tool:personnage:khelebragon */
+
+/* crop-tool:personnage:klime */
+body.characters-index-page .character-card[href$="/klime"] img {
+  object-position: 77% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/klime"]:hover img,
+body.characters-index-page .character-card[href$="/klime"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:klime */
+
+/* crop-tool:personnage:kouto-smisse */
+body.characters-index-page .character-card[href$="/kouto-smisse"] img {
+  object-position: 24% 50% !important;
+}
+/* /crop-tool:personnage:kouto-smisse */
+
+/* crop-tool:personnage:kriss-la-krass */
+body.characters-index-page .character-card[href$="/kriss-la-krass"] img {
+  object-position: 6% 50% !important;
+  transform: scale(1.04) !important;
+}
+
+body.characters-index-page .character-card[href$="/kriss-la-krass"]:hover img,
+body.characters-index-page .character-card[href$="/kriss-la-krass"]:focus-visible img {
+  transform: scale(1.118) !important;
+}
+/* /crop-tool:personnage:kriss-la-krass */
+
+/* crop-tool:groupe:ordre-du-coeur-vaillant */
+body.characters-index-page .group-card[href$="/ordre-du-coeur-vaillant"] img {
+  object-position: 50% 50% !important;
+}
+/* /crop-tool:groupe:ordre-du-coeur-vaillant */
+
+/* crop-tool:groupe:confrerie-du-tofu */
+body.characters-index-page .group-card[href$="/confrerie-du-tofu"] img {
+  object-position: 42% 50% !important;
+  transform: scale(1.06) !important;
+}
+
+body.characters-index-page .group-card[href$="/confrerie-du-tofu"]:hover img,
+body.characters-index-page .group-card[href$="/confrerie-du-tofu"]:focus-visible img {
+  transform: scale(1.139) !important;
+}
+/* /crop-tool:groupe:confrerie-du-tofu */
+
+/* crop-tool:personnage:grande-deesse-eliatrope */
+body.characters-index-page .character-card[href$="/grande-deesse-eliatrope"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.16) !important;
+}
+
+body.characters-index-page .character-card[href$="/grande-deesse-eliatrope"]:hover img,
+body.characters-index-page .character-card[href$="/grande-deesse-eliatrope"]:focus-visible img {
+  transform: scale(1.247) !important;
+}
+/* /crop-tool:personnage:grande-deesse-eliatrope */
+
+/* crop-tool:groupe:fratrie-des-oublies */
+body.characters-index-page .group-card[href$="/fratrie-des-oublies"] img {
+  object-position: 51% 50% !important;
+  transform: scale(1.22) !important;
+}
+
+body.characters-index-page .group-card[href$="/fratrie-des-oublies"]:hover img,
+body.characters-index-page .group-card[href$="/fratrie-des-oublies"]:focus-visible img {
+  transform: scale(1.311) !important;
+}
+/* /crop-tool:groupe:fratrie-des-oublies */
+
+/* crop-tool:personnage:lacrima */
+body.characters-index-page .character-card[href$="/lacrima"] img {
+  object-position: 66% 50% !important;
+}
+/* /crop-tool:personnage:lacrima */
+
+/* crop-tool:personnage:ladysally */
+body.characters-index-page .character-card[href$="/ladysally"] img {
+  object-position: 44% 50% !important;
+}
+/* /crop-tool:personnage:ladysally */
+
+/* crop-tool:personnage:lancedur */
+body.characters-index-page .character-card[href$="/lancedur"] img {
+  object-position: 76% 50% !important;
+}
+/* /crop-tool:personnage:lancedur */
+
+/* crop-tool:groupe:bellaphones */
+body.characters-index-page .group-card[href$="/bellaphones"] img {
+  object-position: 100% 62% !important;
+}
+/* /crop-tool:groupe:bellaphones */
+
+/* crop-tool:groupe:bontariens */
+body.characters-index-page .group-card[href$="/bontariens"] img {
+  object-position: 90% 50% !important;
+}
+/* /crop-tool:groupe:bontariens */
+
+/* crop-tool:groupe:brakmariens */
+body.characters-index-page .group-card[href$="/brakmariens"] img {
+  object-position: 93% 50% !important;
+}
+/* /crop-tool:groupe:brakmariens */
+
+/* crop-tool:groupe:dragons */
+body.characters-index-page .group-card[href$="/dragons"] img {
+  object-position: 89% 50% !important;
+}
+/* /crop-tool:groupe:dragons */
+
+/* crop-tool:groupe:eliotropes */
+body.characters-index-page .group-card[href$="/eliotropes"] img {
+  object-position: 81% 50% !important;
+}
+/* /crop-tool:groupe:eliotropes */
+
+/* crop-tool:groupe:enutrofs */
+body.characters-index-page .group-card[href$="/enutrofs"] img {
+  object-position: 84% 70% !important;
+}
+/* /crop-tool:groupe:enutrofs */
+
+/* crop-tool:groupe:fecas */
+body.characters-index-page .group-card[href$="/fecas"] img {
+  object-position: 90% 50% !important;
+}
+/* /crop-tool:groupe:fecas */
+
+/* crop-tool:groupe:forgelances */
+body.characters-index-page .group-card[href$="/forgelances"] img {
+  object-position: 27% 50% !important;
+  transform: scale(1.21) !important;
+}
+
+body.characters-index-page .group-card[href$="/forgelances"]:hover img,
+body.characters-index-page .group-card[href$="/forgelances"]:focus-visible img {
+  transform: scale(1.301) !important;
+}
+/* /crop-tool:groupe:forgelances */
+
+/* crop-tool:groupe:huppermages */
+body.characters-index-page .group-card[href$="/huppermages"] img {
+  object-position: 86% 50% !important;
+}
+/* /crop-tool:groupe:huppermages */
+
+/* crop-tool:groupe:iops */
+body.characters-index-page .group-card[href$="/iops"] img {
+  object-position: 54% 50% !important;
+}
+/* /crop-tool:groupe:iops */
+
+/* crop-tool:groupe:mechasmes */
+body.characters-index-page .group-card[href$="/mechasmes"] img {
+  object-position: 4% 50% !important;
+  transform: scale(1.34) !important;
+}
+
+body.characters-index-page .group-card[href$="/mechasmes"]:hover img,
+body.characters-index-page .group-card[href$="/mechasmes"]:focus-visible img {
+  transform: scale(1.441) !important;
+}
+/* /crop-tool:groupe:mechasmes */
+
+/* crop-tool:groupe:merydes */
+body.characters-index-page .group-card[href$="/merydes"] img {
+  object-position: 34% 50% !important;
+  transform: scale(1.18) !important;
+}
+
+body.characters-index-page .group-card[href$="/merydes"]:hover img,
+body.characters-index-page .group-card[href$="/merydes"]:focus-visible img {
+  transform: scale(1.268) !important;
+}
+/* /crop-tool:groupe:merydes */
+
+/* crop-tool:groupe:osamodas */
+body.characters-index-page .group-card[href$="/osamodas"] img {
+  object-position: 93% 50% !important;
+}
+/* /crop-tool:groupe:osamodas */
+
+/* crop-tool:groupe:ouginaks */
+body.characters-index-page .group-card[href$="/ouginaks"] img {
+  object-position: 21% 50% !important;
+}
+/* /crop-tool:groupe:ouginaks */
+
+/* crop-tool:groupe:pandawas */
+body.characters-index-page .group-card[href$="/pandawas"] img {
+  object-position: 96% 50% !important;
+}
+/* /crop-tool:groupe:pandawas */
+
+/* crop-tool:groupe:poupees-de-sadida */
+body.characters-index-page .group-card[href$="/poupees-de-sadida"] img {
+  object-position: 60% 50% !important;
+}
+/* /crop-tool:groupe:poupees-de-sadida */
+
+/* crop-tool:groupe:roublards */
+body.characters-index-page .group-card[href$="/roublards"] img {
+  object-position: 21% 50% !important;
+}
+/* /crop-tool:groupe:roublards */
+
+/* crop-tool:groupe:sadidas */
+body.characters-index-page .group-card[href$="/sadidas"] img {
+  object-position: 44% 50% !important;
+}
+/* /crop-tool:groupe:sadidas */
+
+/* crop-tool:groupe:shushus */
+body.characters-index-page .group-card[href$="/shushus"] img {
+  object-position: 63% 50% !important;
+  transform: scale(1.26) !important;
+}
+
+body.characters-index-page .group-card[href$="/shushus"]:hover img,
+body.characters-index-page .group-card[href$="/shushus"]:focus-visible img {
+  transform: scale(1.355) !important;
+}
+/* /crop-tool:groupe:shushus */
+
+/* crop-tool:groupe:srams */
+body.characters-index-page .group-card[href$="/srams"] img {
+  object-position: 0% 50% !important;
+}
+/* /crop-tool:groupe:srams */
+
+/* crop-tool:groupe:steamers */
+body.characters-index-page .group-card[href$="/steamers"] img {
+  object-position: 58% 50% !important;
+}
+/* /crop-tool:groupe:steamers */
+
+/* crop-tool:groupe:voyageurs-dimensionnels */
+body.characters-index-page .group-card[href$="/voyageurs-dimensionnels"] img {
+  object-position: 73% 50% !important;
+}
+/* /crop-tool:groupe:voyageurs-dimensionnels */
+
+/* crop-tool:groupe:xelors */
+body.characters-index-page .group-card[href$="/xelors"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.27) !important;
+}
+
+body.characters-index-page .group-card[href$="/xelors"]:hover img,
+body.characters-index-page .group-card[href$="/xelors"]:focus-visible img {
+  transform: scale(1.365) !important;
+}
+/* /crop-tool:groupe:xelors */
+
+/* crop-tool:personnage:lethaline-sigisbul */
+body.characters-index-page .character-card[href$="/lethaline-sigisbul"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.07) !important;
+}
+
+body.characters-index-page .character-card[href$="/lethaline-sigisbul"]:hover img,
+body.characters-index-page .character-card[href$="/lethaline-sigisbul"]:focus-visible img {
+  transform: scale(1.15) !important;
+}
+/* /crop-tool:personnage:lethaline-sigisbul */
+
+/* crop-tool:personnage:lilotte */
+body.characters-index-page .character-card[href$="/lilotte"] img {
+  object-position: 100% 50% !important;
+  transform: scale(1.12) !important;
+}
+
+body.characters-index-page .character-card[href$="/lilotte"]:hover img,
+body.characters-index-page .character-card[href$="/lilotte"]:focus-visible img {
+  transform: scale(1.204) !important;
+}
+/* /crop-tool:personnage:lilotte */
+
+/* crop-tool:personnage:lokus */
+body.characters-index-page .character-card[href$="/lokus"] img {
+  object-position: 51% 50% !important;
+}
+/* /crop-tool:personnage:lokus */
+
+/* crop-tool:personnage:lotie */
+body.characters-index-page .character-card[href$="/lotie"] img {
+  object-position: 55% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/lotie"]:hover img,
+body.characters-index-page .character-card[href$="/lotie"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:lotie */
+
+/* crop-tool:personnage:lou */
+body.characters-index-page .character-card[href$="/lou"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.18) !important;
+}
+
+body.characters-index-page .character-card[href$="/lou"]:hover img,
+body.characters-index-page .character-card[href$="/lou"]:focus-visible img {
+  transform: scale(1.268) !important;
+}
+/* /crop-tool:personnage:lou */
+
+/* crop-tool:personnage:madagaskan */
+body.characters-index-page .character-card[href$="/madagaskan"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.16) !important;
+}
+
+body.characters-index-page .character-card[href$="/madagaskan"]:hover img,
+body.characters-index-page .character-card[href$="/madagaskan"]:focus-visible img {
+  transform: scale(1.247) !important;
+}
+/* /crop-tool:personnage:madagaskan */
+
+/* crop-tool:personnage:maimane */
+body.characters-index-page .character-card[href$="/maimane"] img {
+  object-position: 22% 50% !important;
+  transform: scale(1.04) !important;
+}
+
+body.characters-index-page .character-card[href$="/maimane"]:hover img,
+body.characters-index-page .character-card[href$="/maimane"]:focus-visible img {
+  transform: scale(1.118) !important;
+}
+/* /crop-tool:personnage:maimane */
+
+/* crop-tool:personnage:major-qiu */
+body.characters-index-page .character-card[href$="/major-qiu"] img {
+  object-position: 60% 50% !important;
+  transform: scale(1.26) !important;
+}
+
+body.characters-index-page .character-card[href$="/major-qiu"]:hover img,
+body.characters-index-page .character-card[href$="/major-qiu"]:focus-visible img {
+  transform: scale(1.355) !important;
+}
+/* /crop-tool:personnage:major-qiu */
+
+/* crop-tool:personnage:maminala */
+body.characters-index-page .character-card[href$="/maminala"] img {
+  object-position: 54% 50% !important;
+  transform: scale(1.20) !important;
+}
+
+body.characters-index-page .character-card[href$="/maminala"]:hover img,
+body.characters-index-page .character-card[href$="/maminala"]:focus-visible img {
+  transform: scale(1.29) !important;
+}
+/* /crop-tool:personnage:maminala */
+
+/* crop-tool:personnage:maskemane */
+body.characters-index-page .character-card[href$="/maskemane"] img {
+  object-position: 100% 50% !important;
+  transform: scale(1.36) !important;
+}
+
+body.characters-index-page .character-card[href$="/maskemane"]:hover img,
+body.characters-index-page .character-card[href$="/maskemane"]:focus-visible img {
+  transform: scale(1.462) !important;
+}
+/* /crop-tool:personnage:maskemane */
+
+/* crop-tool:personnage:maude */
+body.characters-index-page .character-card[href$="/maude"] img {
+  object-position: 0% 50% !important;
+  transform: scale(1.38) !important;
+}
+
+body.characters-index-page .character-card[href$="/maude"]:hover img,
+body.characters-index-page .character-card[href$="/maude"]:focus-visible img {
+  transform: scale(1.483) !important;
+}
+/* /crop-tool:personnage:maude */
+
+/* crop-tool:personnage:medoroziam */
+body.characters-index-page .character-card[href$="/medoroziam"] img {
+  object-position: 0% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/medoroziam"]:hover img,
+body.characters-index-page .character-card[href$="/medoroziam"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:medoroziam */
+
+/* crop-tool:personnage:menalt */
+body.characters-index-page .character-card[href$="/menalt"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.21) !important;
+}
+
+body.characters-index-page .character-card[href$="/menalt"]:hover img,
+body.characters-index-page .character-card[href$="/menalt"]:focus-visible img {
+  transform: scale(1.301) !important;
+}
+/* /crop-tool:personnage:menalt */
+
+/* crop-tool:personnage:meriana */
+body.characters-index-page .character-card[href$="/meriana"] img {
+  object-position: 52% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/meriana"]:hover img,
+body.characters-index-page .character-card[href$="/meriana"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:meriana */
+
+/* crop-tool:personnage:mica */
+body.characters-index-page .character-card[href$="/mica"] img {
+  object-position: 28% 50% !important;
+  transform: scale(1.36) !important;
+}
+
+body.characters-index-page .character-card[href$="/mica"]:hover img,
+body.characters-index-page .character-card[href$="/mica"]:focus-visible img {
+  transform: scale(1.462) !important;
+}
+/* /crop-tool:personnage:mica */
+
+/* crop-tool:personnage:mina */
+body.characters-index-page .character-card[href$="/mina"] img {
+  object-position: 47% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/mina"]:hover img,
+body.characters-index-page .character-card[href$="/mina"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:mina */
+
+/* crop-tool:personnage:minuit */
+body.characters-index-page .character-card[href$="/minuit"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.07) !important;
+}
+
+body.characters-index-page .character-card[href$="/minuit"]:hover img,
+body.characters-index-page .character-card[href$="/minuit"]:focus-visible img {
+  transform: scale(1.15) !important;
+}
+/* /crop-tool:personnage:minuit */
+
+/* crop-tool:personnage:missiz-frizz */
+body.characters-index-page .character-card[href$="/missiz-frizz"] img {
+  object-position: 32% 50% !important;
+}
+/* /crop-tool:personnage:missiz-frizz */
+
+/* crop-tool:personnage:monsieur-m */
+body.characters-index-page .character-card[href$="/monsieur-m"] img {
+  object-position: 30% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/monsieur-m"]:hover img,
+body.characters-index-page .character-card[href$="/monsieur-m"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:monsieur-m */
+
+/* crop-tool:personnage:moon */
+body.characters-index-page .character-card[href$="/moon"] img {
+  object-position: 75% 50% !important;
+}
+/* /crop-tool:personnage:moon */
+
+/* crop-tool:personnage:nileza */
+body.characters-index-page .character-card[href$="/nileza"] img {
+  object-position: 79% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/nileza"]:hover img,
+body.characters-index-page .character-card[href$="/nileza"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:nileza */
+
+/* crop-tool:personnage:nogord-l-ezarale */
+body.characters-index-page .character-card[href$="/nogord-l-ezarale"] img {
+  object-position: 39% 50% !important;
+}
+/* /crop-tool:personnage:nogord-l-ezarale */
+
+/* crop-tool:personnage:nomekop */
+body.characters-index-page .character-card[href$="/nomekop"] img {
+  object-position: 55% 50% !important;
+  transform: scale(1.34) !important;
+}
+
+body.characters-index-page .character-card[href$="/nomekop"]:hover img,
+body.characters-index-page .character-card[href$="/nomekop"]:focus-visible img {
+  transform: scale(1.441) !important;
+}
+/* /crop-tool:personnage:nomekop */
+
+/* crop-tool:personnage:nora */
+body.characters-index-page .character-card[href$="/nora"] img {
+  object-position: 47% 50% !important;
+}
+/* /crop-tool:personnage:nora */
+
+/* crop-tool:personnage:nox */
+body.characters-index-page .character-card[href$="/nox"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/nox"]:hover img,
+body.characters-index-page .character-card[href$="/nox"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:nox */
+
+/* crop-tool:personnage:ogrest */
+body.characters-index-page .character-card[href$="/ogrest"] img {
+  object-position: 15% 50% !important;
+  transform: scale(1.01) !important;
+}
+
+body.characters-index-page .character-card[href$="/ogrest"]:hover img,
+body.characters-index-page .character-card[href$="/ogrest"]:focus-visible img {
+  transform: scale(1.086) !important;
+}
+/* /crop-tool:personnage:ogrest */
+
+/* crop-tool:personnage:ombrage */
+body.characters-index-page .character-card[href$="/ombrage"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.25) !important;
+}
+
+body.characters-index-page .character-card[href$="/ombrage"]:hover img,
+body.characters-index-page .character-card[href$="/ombrage"]:focus-visible img {
+  transform: scale(1.344) !important;
+}
+/* /crop-tool:personnage:ombrage */
+
+/* crop-tool:personnage:oropo */
+body.characters-index-page .character-card[href$="/oropo"] img {
+  object-position: 100% 50% !important;
+}
+/* /crop-tool:personnage:oropo */
+
+/* crop-tool:personnage:oto-mustam */
+body.characters-index-page .character-card[href$="/oto-mustam"] img {
+  object-position: 58% 50% !important;
+}
+/* /crop-tool:personnage:oto-mustam */
+
+/* crop-tool:personnage:otomai */
+body.characters-index-page .character-card[href$="/otomai"] img {
+  object-position: 100% 50% !important;
+}
+/* /crop-tool:personnage:otomai */
+
+/* crop-tool:personnage:ouronigride */
+body.characters-index-page .character-card[href$="/ouronigride"] img {
+  object-position: 40% 50% !important;
+  transform: scale(1.28) !important;
+}
+
+body.characters-index-page .character-card[href$="/ouronigride"]:hover img,
+body.characters-index-page .character-card[href$="/ouronigride"]:focus-visible img {
+  transform: scale(1.376) !important;
+}
+/* /crop-tool:personnage:ouronigride */
+
+/* crop-tool:personnage:pandiego-de-la-vega */
+body.characters-index-page .character-card[href$="/pandiego-de-la-vega"] img {
+  object-position: 27% 50% !important;
+  transform: scale(1.26) !important;
+}
+
+body.characters-index-page .character-card[href$="/pandiego-de-la-vega"]:hover img,
+body.characters-index-page .character-card[href$="/pandiego-de-la-vega"]:focus-visible img {
+  transform: scale(1.355) !important;
+}
+/* /crop-tool:personnage:pandiego-de-la-vega */
+
+/* crop-tool:personnage:pandora */
+body.characters-index-page .character-card[href$="/pandora"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.14) !important;
+}
+
+body.characters-index-page .character-card[href$="/pandora"]:hover img,
+body.characters-index-page .character-card[href$="/pandora"]:focus-visible img {
+  transform: scale(1.225) !important;
+}
+/* /crop-tool:personnage:pandora */
+
+/* crop-tool:personnage:pepavara */
+body.characters-index-page .character-card[href$="/pepavara"] img {
+  object-position: 60% 50% !important;
+}
+/* /crop-tool:personnage:pepavara */
+
+/* crop-tool:personnage:percimol */
+body.characters-index-page .character-card[href$="/percimol"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.27) !important;
+}
+
+body.characters-index-page .character-card[href$="/percimol"]:hover img,
+body.characters-index-page .character-card[href$="/percimol"]:focus-visible img {
+  transform: scale(1.365) !important;
+}
+/* /crop-tool:personnage:percimol */
+
+/* crop-tool:personnage:phaeris */
+body.characters-index-page .character-card[href$="/phaeris"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.39) !important;
+}
+
+body.characters-index-page .character-card[href$="/phaeris"]:hover img,
+body.characters-index-page .character-card[href$="/phaeris"]:focus-visible img {
+  transform: scale(1.494) !important;
+}
+/* /crop-tool:personnage:phaeris */
+
+/* crop-tool:personnage:pin-de-percedal */
+body.characters-index-page .character-card[href$="/pin-de-percedal"] img {
+  object-position: 0% 50% !important;
+  transform: scale(1.16) !important;
+}
+
+body.characters-index-page .character-card[href$="/pin-de-percedal"]:hover img,
+body.characters-index-page .character-card[href$="/pin-de-percedal"]:focus-visible img {
+  transform: scale(1.247) !important;
+}
+/* /crop-tool:personnage:pin-de-percedal */
+
+/* crop-tool:personnage:poo */
+body.characters-index-page .character-card[href$="/poo"] img {
+  object-position: 0% 50% !important;
+  transform: scale(1.21) !important;
+}
+
+body.characters-index-page .character-card[href$="/poo"]:hover img,
+body.characters-index-page .character-card[href$="/poo"]:focus-visible img {
+  transform: scale(1.301) !important;
+}
+/* /crop-tool:personnage:poo */
+
+/* crop-tool:personnage:pouchecot */
+body.characters-index-page .character-card[href$="/pouchecot"] img {
+  object-position: 40% 50% !important;
+  transform: scale(1.22) !important;
+}
+
+body.characters-index-page .character-card[href$="/pouchecot"]:hover img,
+body.characters-index-page .character-card[href$="/pouchecot"]:focus-visible img {
+  transform: scale(1.311) !important;
+}
+/* /crop-tool:personnage:pouchecot */
+
+/* crop-tool:personnage:prince-adale */
+body.characters-index-page .character-card[href$="/prince-adale"] img {
+  object-position: 6% 50% !important;
+  transform: scale(1.11) !important;
+}
+
+body.characters-index-page .character-card[href$="/prince-adale"]:hover img,
+body.characters-index-page .character-card[href$="/prince-adale"]:focus-visible img {
+  transform: scale(1.193) !important;
+}
+/* /crop-tool:personnage:prince-adale */
+
+/* crop-tool:personnage:prince-de-brakmar */
+body.characters-index-page .character-card[href$="/prince-de-brakmar"] img {
+  object-position: 54% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/prince-de-brakmar"]:hover img,
+body.characters-index-page .character-card[href$="/prince-de-brakmar"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:prince-de-brakmar */
+
+/* crop-tool:personnage:prosperus-elementor */
+body.characters-index-page .character-card[href$="/prosperus-elementor"] img {
+  object-position: 52% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/prosperus-elementor"]:hover img,
+body.characters-index-page .character-card[href$="/prosperus-elementor"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:prosperus-elementor */
+
+/* crop-tool:personnage:prysmaradoth */
+body.characters-index-page .character-card[href$="/prysmaradoth"] img {
+  object-position: 35% 50% !important;
+  transform: scale(1.21) !important;
+}
+
+body.characters-index-page .character-card[href$="/prysmaradoth"]:hover img,
+body.characters-index-page .character-card[href$="/prysmaradoth"]:focus-visible img {
+  transform: scale(1.301) !important;
+}
+/* /crop-tool:personnage:prysmaradoth */
+
+/* crop-tool:personnage:qilby */
+body.characters-index-page .character-card[href$="/qilby"] img {
+  object-position: 100% 50% !important;
+  transform: scale(1.20) !important;
+}
+
+body.characters-index-page .character-card[href$="/qilby"]:hover img,
+body.characters-index-page .character-card[href$="/qilby"]:focus-visible img {
+  transform: scale(1.29) !important;
+}
+/* /crop-tool:personnage:qilby */
+
+/* crop-tool:personnage:rathrosk */
+body.characters-index-page .character-card[href$="/rathrosk"] img {
+  object-position: 61% 50% !important;
+  transform: scale(1.25) !important;
+}
+
+body.characters-index-page .character-card[href$="/rathrosk"]:hover img,
+body.characters-index-page .character-card[href$="/rathrosk"]:focus-visible img {
+  transform: scale(1.344) !important;
+}
+/* /crop-tool:personnage:rathrosk */
+
+/* crop-tool:personnage:raval */
+body.characters-index-page .character-card[href$="/raval"] img {
+  object-position: 43% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/raval"]:hover img,
+body.characters-index-page .character-card[href$="/raval"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:raval */
+
+/* crop-tool:personnage:razeriane */
+body.characters-index-page .character-card[href$="/razeriane"] img {
+  object-position: 44% 50% !important;
+}
+/* /crop-tool:personnage:razeriane */
+
+/* crop-tool:personnage:razortemps */
+body.characters-index-page .character-card[href$="/razortemps"] img {
+  object-position: 100% 50% !important;
+}
+/* /crop-tool:personnage:razortemps */
+
+/* crop-tool:personnage:reine-des-voleurs */
+body.characters-index-page .character-card[href$="/reine-des-voleurs"] img {
+  object-position: 84% 50% !important;
+  transform: scale(1.36) !important;
+}
+
+body.characters-index-page .character-card[href$="/reine-des-voleurs"]:hover img,
+body.characters-index-page .character-card[href$="/reine-des-voleurs"]:focus-visible img {
+  transform: scale(1.462) !important;
+}
+/* /crop-tool:personnage:reine-des-voleurs */
+
+/* crop-tool:personnage:reines-de-bonta */
+body.characters-index-page .character-card[href$="/reines-de-bonta"] img {
+  object-position: 45% 50% !important;
+}
+/* /crop-tool:personnage:reines-de-bonta */
+
+/* crop-tool:personnage:remington-smisse */
+body.characters-index-page .character-card[href$="/remington-smisse"] img {
+  object-position: 90% 50% !important;
+  transform: scale(1.26) !important;
+}
+
+body.characters-index-page .character-card[href$="/remington-smisse"]:hover img,
+body.characters-index-page .character-card[href$="/remington-smisse"]:focus-visible img {
+  transform: scale(1.355) !important;
+}
+/* /crop-tool:personnage:remington-smisse */
+
+/* crop-tool:personnage:ripulse */
+body.characters-index-page .character-card[href$="/ripulse"] img {
+  object-position: 55% 50% !important;
+  transform: scale(1.15) !important;
+}
+
+body.characters-index-page .character-card[href$="/ripulse"]:hover img,
+body.characters-index-page .character-card[href$="/ripulse"]:focus-visible img {
+  transform: scale(1.236) !important;
+}
+/* /crop-tool:personnage:ripulse */
+
+/* crop-tool:personnage:roi-nidas */
+body.characters-index-page .character-card[href$="/roi-nidas"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.15) !important;
+}
+
+body.characters-index-page .character-card[href$="/roi-nidas"]:hover img,
+body.characters-index-page .character-card[href$="/roi-nidas"]:focus-visible img {
+  transform: scale(1.236) !important;
+}
+/* /crop-tool:personnage:roi-nidas */
+
+/* crop-tool:personnage:roi-osamodas */
+body.characters-index-page .character-card[href$="/roi-osamodas"] img {
+  object-position: 0% 50% !important;
+  transform: scale(1.12) !important;
+}
+
+body.characters-index-page .character-card[href$="/roi-osamodas"]:hover img,
+body.characters-index-page .character-card[href$="/roi-osamodas"]:focus-visible img {
+  transform: scale(1.204) !important;
+}
+/* /crop-tool:personnage:roi-osamodas */
+
+/* crop-tool:personnage:rosal */
+body.characters-index-page .character-card[href$="/rosal"] img {
+  object-position: 41% 50% !important;
+}
+/* /crop-tool:personnage:rosal */
+
+/* crop-tool:personnage:rubilax */
+body.characters-index-page .character-card[href$="/rubilax"] img {
+  object-position: 0% 50% !important;
+  transform: scale(1.21) !important;
+}
+
+body.characters-index-page .character-card[href$="/rubilax"]:hover img,
+body.characters-index-page .character-card[href$="/rubilax"]:focus-visible img {
+  transform: scale(1.301) !important;
+}
+/* /crop-tool:personnage:rubilax */
+
+/* crop-tool:personnage:ruel-stroud */
+body.characters-index-page .character-card[href$="/ruel-stroud"] img {
+  object-position: 53% 50% !important;
+  transform: scale(1.25) !important;
+}
+
+body.characters-index-page .character-card[href$="/ruel-stroud"]:hover img,
+body.characters-index-page .character-card[href$="/ruel-stroud"]:focus-visible img {
+  transform: scale(1.344) !important;
+}
+/* /crop-tool:personnage:ruel-stroud */
+
+/* crop-tool:personnage:rushu */
+body.characters-index-page .character-card[href$="/rushu"] img {
+  object-position: 100% 50% !important;
+}
+/* /crop-tool:personnage:rushu */
+
+/* crop-tool:personnage:shinonome */
+body.characters-index-page .character-card[href$="/shinonome"] img {
+  object-position: 52% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/shinonome"]:hover img,
+body.characters-index-page .character-card[href$="/shinonome"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:shinonome */
+
+/* crop-tool:personnage:sidaire */
+body.characters-index-page .character-card[href$="/sidaire"] img {
+  object-position: 41% 50% !important;
+}
+/* /crop-tool:personnage:sidaire */
+
+/* crop-tool:personnage:silouate */
+body.characters-index-page .character-card[href$="/silouate"] img {
+  object-position: 45% 50% !important;
+  transform: scale(1.38) !important;
+}
+
+body.characters-index-page .character-card[href$="/silouate"]:hover img,
+body.characters-index-page .character-card[href$="/silouate"]:focus-visible img {
+  transform: scale(1.483) !important;
+}
+/* /crop-tool:personnage:silouate */
+
+/* crop-tool:personnage:silvosse */
+body.characters-index-page .character-card[href$="/silvosse"] img {
+  object-position: 45% 50% !important;
+  transform: scale(1.21) !important;
+}
+
+body.characters-index-page .character-card[href$="/silvosse"]:hover img,
+body.characters-index-page .character-card[href$="/silvosse"]:focus-visible img {
+  transform: scale(1.301) !important;
+}
+/* /crop-tool:personnage:silvosse */
+
+/* crop-tool:personnage:simone */
+body.characters-index-page .character-card[href$="/simone"] img {
+  object-position: 0% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/simone"]:hover img,
+body.characters-index-page .character-card[href$="/simone"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:simone */
+
+/* crop-tool:personnage:sipho */
+body.characters-index-page .character-card[href$="/sipho"] img {
+  object-position: 42% 50% !important;
+  transform: scale(1.35) !important;
+}
+
+body.characters-index-page .character-card[href$="/sipho"]:hover img,
+body.characters-index-page .character-card[href$="/sipho"]:focus-visible img {
+  transform: scale(1.451) !important;
+}
+/* /crop-tool:personnage:sipho */
+
+/* crop-tool:personnage:solar */
+body.characters-index-page .character-card[href$="/solar"] img {
+  object-position: 35% 50% !important;
+  transform: scale(1.07) !important;
+}
+
+body.characters-index-page .character-card[href$="/solar"]:hover img,
+body.characters-index-page .character-card[href$="/solar"]:focus-visible img {
+  transform: scale(1.15) !important;
+}
+/* /crop-tool:personnage:solar */
+
+/* crop-tool:personnage:spiritia */
+body.characters-index-page .character-card[href$="/spiritia"] img {
+  object-position: 34% 50% !important;
+}
+/* /crop-tool:personnage:spiritia */
+
+/* crop-tool:personnage:sumens */
+body.characters-index-page .character-card[href$="/sumens"] img {
+  object-position: 57% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/sumens"]:hover img,
+body.characters-index-page .character-card[href$="/sumens"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:sumens */
+
+/* crop-tool:personnage:sylargh */
+body.characters-index-page .character-card[href$="/sylargh"] img {
+  object-position: 94% 72% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/sylargh"]:hover img,
+body.characters-index-page .character-card[href$="/sylargh"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:sylargh */
+
+/* crop-tool:personnage:tal-kasha */
+body.characters-index-page .character-card[href$="/tal-kasha"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.18) !important;
+}
+
+body.characters-index-page .character-card[href$="/tal-kasha"]:hover img,
+body.characters-index-page .character-card[href$="/tal-kasha"]:focus-visible img {
+  transform: scale(1.268) !important;
+}
+/* /crop-tool:personnage:tal-kasha */
+
+/* crop-tool:personnage:terrakourial */
+body.characters-index-page .character-card[href$="/terrakourial"] img {
+  object-position: 100% 50% !important;
+  transform: scale(1.21) !important;
+}
+
+body.characters-index-page .character-card[href$="/terrakourial"]:hover img,
+body.characters-index-page .character-card[href$="/terrakourial"]:focus-visible img {
+  transform: scale(1.301) !important;
+}
+/* /crop-tool:personnage:terrakourial */
+
+/* crop-tool:personnage:thanatena */
+body.characters-index-page .character-card[href$="/thanatena"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.11) !important;
+}
+
+body.characters-index-page .character-card[href$="/thanatena"]:hover img,
+body.characters-index-page .character-card[href$="/thanatena"]:focus-visible img {
+  transform: scale(1.193) !important;
+}
+/* /crop-tool:personnage:thanatena */
+
+/* crop-tool:personnage:theodoran-ax */
+body.characters-index-page .character-card[href$="/theodoran-ax"] img {
+  object-position: 50% 50% !important;
+}
+/* /crop-tool:personnage:theodoran-ax */
+
+/* crop-tool:personnage:toross-mordal */
+body.characters-index-page .character-card[href$="/toross-mordal"] img {
+  object-position: 45% 50% !important;
+  transform: scale(1.12) !important;
+}
+
+body.characters-index-page .character-card[href$="/toross-mordal"]:hover img,
+body.characters-index-page .character-card[href$="/toross-mordal"]:focus-visible img {
+  transform: scale(1.204) !important;
+}
+/* /crop-tool:personnage:toross-mordal */
+
+/* crop-tool:personnage:toxine */
+body.characters-index-page .character-card[href$="/toxine"] img {
+  object-position: 28% 50% !important;
+  transform: scale(1.14) !important;
+}
+
+body.characters-index-page .character-card[href$="/toxine"]:hover img,
+body.characters-index-page .character-card[href$="/toxine"]:focus-visible img {
+  transform: scale(1.225) !important;
+}
+/* /crop-tool:personnage:toxine */
+
+/* crop-tool:personnage:tristepin */
+body.characters-index-page .character-card[href$="/tristepin"] img {
+  object-position: 0% 50% !important;
+  transform: scale(1.08) !important;
+}
+
+body.characters-index-page .character-card[href$="/tristepin"]:hover img,
+body.characters-index-page .character-card[href$="/tristepin"]:focus-visible img {
+  transform: scale(1.161) !important;
+}
+/* /crop-tool:personnage:tristepin */
+
+/* crop-tool:personnage:tylezia */
+body.characters-index-page .character-card[href$="/tylezia"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.20) !important;
+}
+
+body.characters-index-page .character-card[href$="/tylezia"]:hover img,
+body.characters-index-page .character-card[href$="/tylezia"]:focus-visible img {
+  transform: scale(1.29) !important;
+}
+/* /crop-tool:personnage:tylezia */
+
+/* crop-tool:personnage:tyzerion */
+body.characters-index-page .character-card[href$="/tyzerion"] img {
+  object-position: 58% 50% !important;
+  transform: scale(1.26) !important;
+}
+
+body.characters-index-page .character-card[href$="/tyzerion"]:hover img,
+body.characters-index-page .character-card[href$="/tyzerion"]:focus-visible img {
+  transform: scale(1.355) !important;
+}
+/* /crop-tool:personnage:tyzerion */
+
+/* crop-tool:personnage:ulgrude */
+body.characters-index-page .character-card[href$="/ulgrude"] img {
+  object-position: 42% 50% !important;
+  transform: scale(1.08) !important;
+}
+
+body.characters-index-page .character-card[href$="/ulgrude"]:hover img,
+body.characters-index-page .character-card[href$="/ulgrude"]:focus-visible img {
+  transform: scale(1.161) !important;
+}
+/* /crop-tool:personnage:ulgrude */
+
+/* crop-tool:personnage:ush-galesh */
+body.characters-index-page .character-card[href$="/ush-galesh"] img {
+  object-position: 50% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/ush-galesh"]:hover img,
+body.characters-index-page .character-card[href$="/ush-galesh"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:ush-galesh */
+
+/* crop-tool:personnage:vampyro */
+body.characters-index-page .character-card[href$="/vampyro"] img {
+  object-position: 50% 50% !important;
+}
+/* /crop-tool:personnage:vampyro */
+
+/* crop-tool:personnage:vil-smisse */
+body.characters-index-page .character-card[href$="/vil-smisse"] img {
+  object-position: 67% 50% !important;
+}
+/* /crop-tool:personnage:vil-smisse */
+
+/* crop-tool:personnage:volkaragnar */
+body.characters-index-page .character-card[href$="/volkaragnar"] img {
+  object-position: 57% 50% !important;
+  transform: scale(1.20) !important;
+}
+
+body.characters-index-page .character-card[href$="/volkaragnar"]:hover img,
+body.characters-index-page .character-card[href$="/volkaragnar"]:focus-visible img {
+  transform: scale(1.29) !important;
+}
+/* /crop-tool:personnage:volkaragnar */
+
+/* crop-tool:personnage:wa-wabbit */
+body.characters-index-page .character-card[href$="/wa-wabbit"] img {
+  object-position: 100% 50% !important;
+  transform: scale(1.04) !important;
+}
+
+body.characters-index-page .character-card[href$="/wa-wabbit"]:hover img,
+body.characters-index-page .character-card[href$="/wa-wabbit"]:focus-visible img {
+  transform: scale(1.118) !important;
+}
+/* /crop-tool:personnage:wa-wabbit */
+
+/* crop-tool:personnage:xav-le-boulanger */
+body.characters-index-page .character-card[href$="/xav-le-boulanger"] img {
+  object-position: 45% 50% !important;
+  transform: scale(1.31) !important;
+}
+
+body.characters-index-page .character-card[href$="/xav-le-boulanger"]:hover img,
+body.characters-index-page .character-card[href$="/xav-le-boulanger"]:focus-visible img {
+  transform: scale(1.408) !important;
+}
+/* /crop-tool:personnage:xav-le-boulanger */
+
+/* crop-tool:personnage:yopo */
+body.characters-index-page .character-card[href$="/yopo"] img {
+  object-position: 56% 50% !important;
+}
+/* /crop-tool:personnage:yopo */
+
+/* crop-tool:personnage:yrehn */
+body.characters-index-page .character-card[href$="/yrehn"] img {
+  object-position: 100% 50% !important;
+}
+/* /crop-tool:personnage:yrehn */
+
+/* crop-tool:personnage:yugo */
+body.characters-index-page .character-card[href$="/yugo"] img {
+  object-position: 0% 50% !important;
+  transform: scale(1.40) !important;
+}
+
+body.characters-index-page .character-card[href$="/yugo"]:hover img,
+body.characters-index-page .character-card[href$="/yugo"]:focus-visible img {
+  transform: scale(1.505) !important;
+}
+/* /crop-tool:personnage:yugo */
+
+/* crop-tool:groupe:eliatropes */
+body.characters-index-page .group-card[href$="/eliatropes"] img {
+  object-position: 100% 50% !important;
+}
+/* /crop-tool:groupe:eliatropes */
+
+@media (max-width: 720px) {
+  body.characters-index-page.p2-page .character-card img,
+  body.characters-index-page.p2-page .group-card img,
+  body.characters-index-page.p2-page .character-card:hover img,
+  body.characters-index-page.p2-page .character-card:focus-visible img,
+  body.characters-index-page.p2-page .group-card:hover img,
+  body.characters-index-page.p2-page .group-card:focus-visible img {
+    width: 116px !important;
+    height: 116px !important;
+    min-width: 116px !important;
+    min-height: 0 !important;
+    object-fit: cover !important;
+    transform: none !important;
+  }
+}
+
+@media (max-width: 430px) {
+  body.characters-index-page.p2-page .character-card img,
+  body.characters-index-page.p2-page .group-card img {
+    width: 116px !important;
+    height: 116px !important;
+  }
+}

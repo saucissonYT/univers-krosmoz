@@ -1,0 +1,216 @@
+/*
+  Personnages — bascule personnages / groupes façon bestiaire + recherche par nom.
+  Site développé par phomsay pour zaki. Contact Discord : @phomsay671.
+  Dev web : phomsay. Admin : sauci. Recherche et édition : Zaki & B.
+*/
+
+(function () {
+  const MODE_LABELS = {
+    personnages: {
+      searchPlaceholder: "NOM DE PERSONNAGE",
+      gridLabel: "Liste des personnages"
+    },
+    groupes: {
+      searchPlaceholder: "NOM DE GROUPE",
+      gridLabel: "Liste des groupes"
+    }
+  };
+
+  const tabs = Array.from(document.querySelectorAll("[data-p2-mode]"));
+  const grids = Array.from(document.querySelectorAll("[data-p2-grid]"));
+  const searchInput = document.getElementById("p2-search");
+  const emptyState = document.querySelector("[data-p2-empty]");
+  if (!tabs.length || !grids.length || !searchInput || !emptyState) return;
+
+  let activeMode = "personnages";
+  let isTransitioning = false;
+  const FLIP_MS = 380;
+  const reduceMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  const normalize = (value) => String(value || "")
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[’']/g, " ")
+    .replace(/[^a-z0-9\s-]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+
+  const gridForMode = (mode) => grids.find((grid) => grid.dataset.p2Grid === mode);
+  const tabForMode = (mode) => tabs.find((tab) => tab.dataset.p2Mode === mode);
+
+  const cardName = (card) => {
+    const title = card.querySelector(".character-card-copy strong");
+    return normalize(title ? title.textContent : card.textContent);
+  };
+
+  const applyRandomTabImage = (mode) => {
+    const grid = gridForMode(mode);
+    const tab = tabForMode(mode);
+    if (!grid || !tab) return;
+    const cards = Array.from(grid.querySelectorAll("img[src]"));
+    if (!cards.length) return;
+    const random = cards[Math.floor(Math.random() * cards.length)];
+    tab.style.setProperty("--p2-tab-image", `url("${random.getAttribute("src")}")`);
+  };
+
+  const applySearch = () => {
+    const grid = gridForMode(activeMode);
+    if (!grid) return;
+    const query = normalize(searchInput.value);
+    const cards = Array.from(grid.querySelectorAll(".character-card"));
+    let visibleCount = 0;
+
+    cards.forEach((card) => {
+      const isVisible = !query || cardName(card).includes(query);
+      card.hidden = !isVisible;
+      if (isVisible) visibleCount += 1;
+    });
+
+    emptyState.hidden = visibleCount !== 0;
+  };
+
+  const BG_IMAGE_URL = new URL("../../assets/personnages/backgrounds/bg-personnages.webp", location.href).href;
+
+  const clearTransforms = (grid) => {
+    Array.from(grid.querySelectorAll(".character-card")).forEach((card) => {
+      card.getAnimations().forEach((anim) => anim.cancel());
+      card.style.transform = "";
+      card.style.opacity = "";
+    });
+  };
+
+  const flipVisibleCards = (grid, fromDeg, toDeg, duration) => {
+    const viewportBottom = window.innerHeight;
+    const cards = Array.from(grid.querySelectorAll(".character-card")).filter((card) => {
+      const rect = card.getBoundingClientRect();
+      return rect.bottom > 0 && rect.top < viewportBottom;
+    });
+    cards.forEach((card) => {
+      card.animate(
+        [
+          { transform: `rotateY(${fromDeg}deg)`, opacity: fromDeg === 0 ? 1 : 0.001 },
+          { transform: `rotateY(${toDeg}deg)`, opacity: 1 }
+        ],
+        { duration, easing: "linear", fill: "forwards" }
+      );
+    });
+  };
+
+  const setMode = (mode, options = {}) => {
+    if (!MODE_LABELS[mode]) return;
+    if (mode === activeMode) {
+      tabs.forEach((tab) => {
+        const isActive = tab.dataset.p2Mode === mode;
+        tab.classList.toggle("is-active", isActive);
+        tab.setAttribute("aria-current", isActive ? "page" : "false");
+      });
+      grids.forEach((grid) => {
+        grid.hidden = grid.dataset.p2Grid !== mode;
+      });
+      searchInput.placeholder = MODE_LABELS[mode].searchPlaceholder;
+      searchInput.setAttribute("aria-label", MODE_LABELS[mode].searchPlaceholder);
+      applySearch();
+      return;
+    }
+    if (isTransitioning) {
+      grids.forEach(clearTransforms);
+      isTransitioning = false;
+    }
+    const previousMode = activeMode;
+    activeMode = mode;
+
+    tabs.forEach((tab) => {
+      const isActive = tab.dataset.p2Mode === mode;
+      tab.classList.toggle("is-active", isActive);
+      tab.setAttribute("aria-current", isActive ? "page" : "false");
+    });
+
+    const currentGrid = gridForMode(previousMode);
+    const nextGrid = gridForMode(mode);
+    if (!currentGrid || !nextGrid) return;
+
+    const animate = options.animate !== false && !reduceMotion();
+    const duration = FLIP_MS;
+
+    const applyNext = ({ animateCards = animate, keepTransitioning = false } = {}) => {
+      currentGrid.hidden = true;
+      clearTransforms(currentGrid);
+      nextGrid.hidden = false;
+      nextGrid.setAttribute("aria-label", MODE_LABELS[mode].gridLabel);
+      if (animateCards) {
+        flipVisibleCards(nextGrid, -90, 0, duration);
+        window.setTimeout(() => {
+          clearTransforms(nextGrid);
+          isTransitioning = false;
+        }, duration + 60);
+      } else if (!keepTransitioning) {
+        isTransitioning = false;
+      }
+
+      searchInput.placeholder = MODE_LABELS[mode].searchPlaceholder;
+      searchInput.setAttribute("aria-label", MODE_LABELS[mode].searchPlaceholder);
+      applySearch();
+
+      if (options.updateHistory !== false && window.history?.pushState) {
+        window.history.pushState(null, "", `#${mode}`);
+      }
+    };
+
+    if (!animate) {
+      applyNext({ animateCards: false });
+      return;
+    }
+
+    if (typeof CascadeTransition !== "undefined") {
+      isTransitioning = true;
+      CascadeTransition.run({
+        bgImageUrl: BG_IMAGE_URL,
+        applySwap: () => {
+          applyNext({ animateCards: false, keepTransitioning: true });
+        },
+        done: () => { isTransitioning = false; }
+      });
+      return;
+    }
+
+    isTransitioning = true;
+    flipVisibleCards(currentGrid, 0, 90, duration);
+    window.setTimeout(applyNext, duration);
+  };
+
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", (event) => {
+      event.preventDefault();
+      setMode(tab.dataset.p2Mode);
+    });
+  });
+
+  searchInput.addEventListener("input", applySearch);
+
+  window.addEventListener("hashchange", () => {
+    const hashMode = window.location.hash.replace("#", "");
+    const mode = MODE_LABELS[hashMode] ? hashMode : "personnages";
+    setMode(mode, { animate: false, updateHistory: false });
+  });
+
+  const initialMode = window.location.hash.replace("#", "");
+  if (MODE_LABELS[initialMode]) {
+    setMode(initialMode, { animate: false, updateHistory: false });
+  } else {
+    activeMode = "personnages";
+    const grid = gridForMode(activeMode);
+    if (grid) {
+      grid.hidden = false;
+      grid.setAttribute("aria-label", MODE_LABELS.personnages.gridLabel);
+    }
+    const otherGrid = gridForMode("groupes");
+    if (otherGrid) otherGrid.hidden = true;
+    searchInput.placeholder = MODE_LABELS.personnages.searchPlaceholder;
+    searchInput.setAttribute("aria-label", MODE_LABELS.personnages.searchPlaceholder);
+    applySearch();
+  }
+
+  applyRandomTabImage("personnages");
+  applyRandomTabImage("groupes");
+})();

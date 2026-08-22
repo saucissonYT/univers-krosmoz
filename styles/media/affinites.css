@@ -9,7 +9,7 @@
 
 @font-face {
   font-family: "Cinzel Decorative";
-  src: url("../../assets/fonts/cinzel-decorative-700.ttf") format("truetype");
+  src: url("../../assets/fonts/cinzel-decorative-700-normal.woff2") format("woff2");
   font-weight: 600 700;
   font-style: normal;
   font-display: swap;
@@ -47,10 +47,38 @@ body.affinities-page::before {
 }
 
 .affinities-hero {
-  max-width: 1180px;
-  margin: 0 auto clamp(0.75rem, 2vw, 1.25rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1.1rem, 2.2vw, 1.5rem) clamp(2.5rem, 5vw, 4.35rem);
+  width: min(980px, calc(100vw - 2rem));
+  max-width: none;
+  margin: clamp(0.8rem, 2vh, 1.5rem) auto clamp(1.8rem, 3.8vh, 2.8rem);
   padding-bottom: 0;
   text-align: center;
+}
+
+.affinities-hero::before,
+.affinities-hero::after {
+  content: '';
+  width: min(100%, 360px);
+  height: 1px;
+  background: linear-gradient(to var(--affinities-heading-line-direction), transparent, rgba(201, 168, 76, 0.48));
+}
+
+.affinities-hero::before {
+  --affinities-heading-line-direction: right;
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: end;
+}
+
+.affinities-hero::after {
+  --affinities-heading-line-direction: left;
+  grid-column: 3;
+  grid-row: 1;
+  justify-self: start;
 }
 
 .affinities-kicker {
@@ -64,19 +92,49 @@ body.affinities-page::before {
 }
 
 .affinities-hero h1 {
+  position: relative;
+  display: inline-block;
+  grid-column: 2;
+  grid-row: 1;
   margin: 0;
-  color: #fff7df;
+  color: #d8b16a;
   font-family: "Cinzel Decorative", "Cinzel", serif;
-  font-size: clamp(2.3rem, 5vw, 4.4rem);
+  font-size: clamp(1.18rem, 2vw, 1.92rem);
   font-weight: 700;
   line-height: 1;
-  letter-spacing: 0;
+  letter-spacing: 0.46em;
   text-transform: uppercase;
   white-space: nowrap;
-  text-shadow: 0 10px 32px rgba(0, 0, 0, 0.75), 0 0 18px rgba(201, 168, 76, 0.18);
+  text-shadow: 0 0 16px rgba(216, 177, 106, 0.2), 0 10px 28px rgba(0, 0, 0, 0.9);
+}
+
+.affinities-hero h1::before,
+.affinities-hero h1::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: clamp(15px, 1.4vw, 22px);
+  height: clamp(15px, 1.4vw, 22px);
+  border: 0;
+  background: url('../../assets/personnages/ELIACUBE.webp') center / contain no-repeat;
+  filter:
+    drop-shadow(0 0 7px rgba(46,207,176,0.58))
+    drop-shadow(0 0 14px rgba(46,207,176,0.2));
+  transform: translateY(-50%);
+}
+
+.affinities-hero h1::before {
+  left: calc(-1 * clamp(2.05rem, 3.8vw, 3.35rem));
+}
+
+.affinities-hero h1::after {
+  right: calc(-1 * clamp(2.05rem, 3.8vw, 3.35rem));
 }
 
 .affinities-contribute {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  justify-self: center;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -114,11 +172,7 @@ body.affinities-page::before {
 }
 
 .affinities-rule {
-  width: min(520px, 76%);
-  height: 1px;
-  margin: 0.75rem auto 0;
-  background: linear-gradient(to right, transparent, rgba(201, 168, 76, 0.84), transparent);
-  position: relative;
+  display: none;
 }
 
 .affinities-rule::before,
@@ -1151,13 +1205,35 @@ body.affinity-editor-active .affinity-editor-svg .is-editor-selected {
   }
 
   .affinities-hero {
-    width: min(100% - 1.4rem, 1180px);
+    width: min(100% - 1.4rem, 560px);
+    gap: clamp(1rem, 4vw, 1.35rem) clamp(1.4rem, 5vw, 2rem);
+    margin-top: 0.9rem;
+    margin-bottom: 1.6rem;
   }
 
   .affinities-hero h1 {
-    font-size: clamp(1.7rem, 8vw, 3rem);
-    white-space: normal;
-    overflow-wrap: anywhere;
+    font-size: clamp(0.86rem, 3.9vw, 1.18rem);
+    letter-spacing: 0.24em;
+    white-space: nowrap;
+  }
+
+  .affinities-hero::before,
+  .affinities-hero::after {
+    max-width: 120px;
+  }
+
+  .affinities-hero h1::before,
+  .affinities-hero h1::after {
+    width: 18px;
+    height: 18px;
+  }
+
+  .affinities-hero h1::before {
+    left: -2rem;
+  }
+
+  .affinities-hero h1::after {
+    right: -2rem;
   }
 
   .affinities-tools {

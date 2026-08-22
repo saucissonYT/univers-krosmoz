@@ -1,0 +1,1065 @@
+﻿:root {
+  --gold: #c9a84c;
+  --gold-light: #e8c97a;
+  --wakfu-teal: #2ecfb0;
+  --dark-bg: #080810;
+  --text-main: #eee4d2;
+  --text-soft: #fff7df;
+  --text-muted: #b8aa92;
+  --dle-green: #2f7558;
+  --dle-green-border: #58be97;
+  --dle-orange: #9b692d;
+  --dle-orange-border: #e0b65f;
+  --dle-red: #783941;
+  --dle-red-border: #cf676f;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.dle-body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  overflow-x: hidden;
+  background: #07070e;
+  color: var(--text-main);
+  font-family: 'Crimson Text', Georgia, serif;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+body.dle-body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(6,7,13,.94), rgba(6,7,13,.57) 48%, rgba(6,7,13,.94)),
+    linear-gradient(180deg, rgba(6,7,13,.20), #07070e 90%),
+    url('../../assets/jeux/assets-dle/krosmoz-dle-background.webp') center / cover no-repeat;
+  opacity: .98;
+}
+
+body.dle-body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 72% 27%, rgba(46,207,176,.16), transparent 25rem),
+    radial-gradient(circle at 17% 68%, rgba(201,168,76,.15), transparent 24rem),
+    linear-gradient(180deg, transparent, rgba(0,0,0,.32));
+}
+
+.dle-main {
+  position: relative;
+  z-index: 2;
+  width: min(1180px, calc(100% - 2rem));
+  flex: 1 0 auto;
+  margin: 0 auto;
+  padding: clamp(2rem, 5vw, 4rem) 0 .75rem;
+}
+
+body.dle-body .krosmoz-legal-notice {
+  position: relative;
+  z-index: 2;
+  margin-top: .6rem;
+  color: #fff7df;
+}
+
+body.dle-body .krosmoz-about-link {
+  color: #fff7df;
+}
+
+body.dle-body .krosmoz-about-link:hover,
+body.dle-body .krosmoz-about-link:focus-visible {
+  color: var(--gold-light);
+}
+
+.dle-intro {
+  width: min(780px, 100%);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.dle-back {
+  display: inline-block;
+  margin-bottom: 1.25rem;
+  color: var(--text-muted);
+  font-family: 'Cinzel', serif;
+  font-size: .68rem;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.dle-back:hover,
+.dle-back:focus-visible {
+  color: var(--gold-light);
+  outline: none;
+}
+
+.dle-kicker {
+  margin: 0;
+  color: var(--gold-light);
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .20em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.dle-intro h1 {
+  margin: .7rem 0 0;
+  color: #fff7df;
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+  font-size: clamp(2.7rem, 6vw, 5.5rem);
+  font-weight: 700;
+  letter-spacing: .04em;
+  line-height: .98;
+  text-transform: uppercase;
+  text-shadow: 0 18px 54px rgba(0,0,0,.9), 0 0 34px rgba(201,168,76,.18);
+}
+
+.dle-description {
+  margin: 1rem auto 0;
+  color: #f5ead8;
+  font-size: clamp(1.08rem, 2vw, 1.32rem);
+  font-style: italic;
+}
+
+.dle-search {
+  width: min(650px, 100%);
+  margin: 1.8rem auto 0;
+  text-align: left;
+}
+
+.dle-search label {
+  display: block;
+  margin-bottom: .5rem;
+  color: var(--gold-light);
+  font-family: 'Cinzel', serif;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.dle-search-line {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: .55rem;
+}
+
+.dle-search-input {
+  position: relative;
+  min-width: 0;
+}
+
+.dle-search input {
+  width: 100%;
+  height: 48px;
+  padding: 0 .85rem;
+  border: 1px solid rgba(232,201,122,.30);
+  border-radius: 0;
+  outline: none;
+  background: rgba(8,8,16,.72);
+  color: #f5ead8;
+  font: 1rem 'Crimson Text', Georgia, serif;
+}
+
+.dle-search input::placeholder {
+  color: rgba(184,170,146,.72);
+}
+
+.dle-search input:focus {
+  border-color: rgba(232,201,122,.72);
+  background: rgba(8,8,16,.92);
+  box-shadow: 0 0 24px rgba(201,168,76,.12);
+}
+
+.dle-search button {
+  min-width: 118px;
+  height: 48px;
+  padding: 0 1rem;
+  border: 1px solid rgba(232,201,122,.32);
+  border-radius: 0;
+  background: rgba(8,8,16,.60);
+  color: var(--gold-light);
+  font-family: 'Cinzel', serif;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color .2s ease, background .2s ease, color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.dle-search button:hover,
+.dle-search button:focus-visible {
+  border-color: rgba(232,201,122,.78);
+  background: rgba(8,8,16,.82);
+  color: #fff7df;
+  box-shadow: 0 0 24px rgba(201,168,76,.18);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+.dle-message {
+  min-height: 1.4em;
+  margin: .45rem 0 0;
+  color: var(--text-muted);
+  font-size: .92rem;
+  font-style: italic;
+  text-align: center;
+}
+
+.dle-message a {
+  color: var(--gold-light);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.dle-message a:hover,
+.dle-message a:focus-visible {
+  color: #fff7df;
+  text-decoration: underline;
+  outline: none;
+}
+
+.dle-found-today {
+  width: min(650px, 100%);
+  margin: 1.45rem auto 0;
+  text-align: center;
+}
+
+.dle-found-today strong {
+  display: inline-block;
+  color: #fff7df;
+  font-family: 'Cinzel', serif;
+  font-size: clamp(.8rem, 1.5vw, .96rem);
+  font-weight: 700;
+  letter-spacing: .08em;
+  line-height: 1.45;
+  text-transform: uppercase;
+  text-shadow: 0 0 22px rgba(201,168,76,.20);
+}
+
+.dle-result-button-wrap {
+  width: min(650px, 100%);
+  margin: 1.1rem auto 0;
+  text-align: center;
+}
+
+.dle-result-button[hidden] {
+  display: none;
+}
+
+.dle-result-button {
+  min-height: 46px;
+  padding: 0.75rem 1.35rem;
+  border: 1px solid rgba(232, 201, 122, 0.38);
+  background: rgba(8, 8, 16, 0.62);
+  color: var(--gold-light);
+  font-family: "Cinzel", serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.dle-result-button:hover,
+.dle-result-button:focus-visible {
+  border-color: rgba(232, 201, 122, 0.78);
+  background: rgba(8, 8, 16, 0.84);
+  color: #fff7df;
+  outline: none;
+  transform: translateY(-1px);
+}
+
+.dle-yesterday-character {
+  width: min(1180px, 100%);
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  color: rgba(245,234,216,.86);
+  font-size: 1rem;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.dle-yesterday-character a {
+  margin-left: .22rem;
+  color: var(--gold-light);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.dle-yesterday-character a:hover,
+.dle-yesterday-character a:focus-visible {
+  color: #fff7df;
+  text-decoration: underline;
+  outline: none;
+}
+
+.dle-suggestions {
+  position: absolute;
+  z-index: 50;
+  top: 100%;
+  left: 0;
+  right: 0;
+  display: none;
+  max-height: 320px;
+  overflow-y: auto;
+  border: 1px solid rgba(232,201,122,.24);
+  background: rgba(8,8,16,.98);
+  box-shadow: 0 24px 62px rgba(0,0,0,.48);
+}
+
+.dle-suggestions.open {
+  display: block;
+}
+
+.dle-suggestion {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 42px minmax(0,1fr);
+  gap: .65rem;
+  align-items: center;
+  padding: .5rem .65rem;
+  border: 0;
+  border-bottom: 1px solid rgba(255,247,223,.08);
+  background: transparent;
+  color: #f5ead8;
+  text-align: left;
+  cursor: pointer;
+}
+
+.dle-suggestion:hover,
+.dle-suggestion:focus-visible {
+  background: rgba(201,168,76,.10);
+  outline: none;
+}
+
+.dle-suggestion img {
+  width: 42px;
+  height: 42px;
+  object-fit: cover;
+  border: 1px solid rgba(232,201,122,.30);
+}
+
+.dle-suggestion strong {
+  display: block;
+  color: #fff7df;
+  font-family: 'Cinzel', serif;
+  font-size: .75rem;
+}
+
+.dle-suggestion small {
+  color: var(--text-muted);
+  font-size: .78rem;
+}
+
+.dle-game {
+  margin-top: clamp(2rem, 5vw, 3.5rem);
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.dle-legend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  color: var(--text-muted);
+  font-family: 'Cinzel', serif;
+  font-size: .64rem;
+  font-weight: 700;
+  letter-spacing: .10em;
+  text-transform: uppercase;
+}
+
+.dle-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+}
+
+.legend-box {
+  width: 11px;
+  height: 11px;
+  display: inline-block;
+  border: 1px solid rgba(255,247,223,.16);
+}
+
+.legend-box.correct { background: var(--dle-green); border-color: var(--dle-green-border); }
+.legend-box.partial { background: var(--dle-orange); border-color: var(--dle-orange-border); }
+.legend-box.wrong { background: var(--dle-red); border-color: var(--dle-red-border); }
+.legend-box.unknown { background: #252633; border-color: rgba(255,247,223,.18); }
+
+.dle-board-scroll {
+  width: 100%;
+  overflow-x: auto;
+  padding-bottom: .4rem;
+}
+
+.dle-board {
+  min-width: 985px;
+}
+
+.dle-head,
+.dle-row {
+  display: grid;
+  grid-template-columns: 105px 105px 125px 190px 155px 190px 75px;
+  gap: .45rem;
+  justify-content: center;
+  perspective: 900px;
+}
+
+.dle-head {
+  margin-bottom: .45rem;
+}
+
+.dle-head span {
+  min-height: 35px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0 .2rem .42rem;
+  border-bottom: 1px solid rgba(232,201,122,.18);
+  color: var(--gold-light);
+  font-family: 'Cinzel', serif;
+  font-size: .63rem;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.dle-guesses {
+  display: grid;
+  gap: .45rem;
+}
+
+.dle-cell {
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: .5rem;
+  border: 1px solid rgba(255,247,223,.14);
+  background: rgba(255,255,255,.035);
+  color: #fff7df;
+  font-family: 'Cinzel', serif;
+  font-size: .72rem;
+  font-weight: 600;
+  line-height: 1.22;
+  text-align: center;
+  overflow-wrap: anywhere;
+  backface-visibility: hidden;
+  transform-origin: center;
+}
+
+.dle-cell.correct { background: rgba(47,117,88,.90); border-color: rgba(88,190,151,.62); }
+.dle-cell.partial { background: rgba(155,105,45,.90); border-color: rgba(224,182,95,.62); }
+.dle-cell.wrong { background: rgba(120,57,65,.90); border-color: rgba(207,103,111,.58); }
+.dle-cell.unknown { background: rgba(37,38,51,.92); border-color: rgba(255,247,223,.16); color: var(--text-muted); }
+
+.dle-character {
+  padding: 0;
+  border-color: transparent;
+  background: transparent;
+}
+
+.dle-character-portrait {
+  position: relative;
+  width: 100%;
+  height: 88px;
+  display: block;
+  overflow: hidden;
+  border: 1px solid rgba(232,201,122,.34);
+  background: rgba(232,201,122,.38);
+}
+
+.dle-character-portrait::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 28%, rgba(0,0,0,.78));
+  opacity: 0;
+  transition: opacity .18s ease;
+  pointer-events: none;
+}
+
+.dle-character-portrait img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  background: rgba(8,8,16,.78);
+}
+
+.dle-character-portrait strong {
+  position: absolute;
+  inset: auto .28rem .28rem;
+  z-index: 1;
+  color: #fff7df;
+  font-size: .58rem;
+  letter-spacing: .03em;
+  line-height: 1.12;
+  opacity: 0;
+  overflow-wrap: anywhere;
+  text-shadow: 0 2px 8px rgba(0,0,0,.9);
+  transition: opacity .18s ease;
+}
+
+.dle-character-portrait:hover::after,
+.dle-character-portrait:focus-within::after,
+.dle-character-portrait:hover strong,
+.dle-character-portrait:focus-within strong {
+  opacity: 1;
+}
+
+.dle-result {
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dle-result img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, .38));
+}
+
+.dle-empty {
+  padding: 1.15rem .5rem .35rem;
+  color: var(--text-muted);
+  font-style: italic;
+  text-align: center;
+}
+
+.dle-empty[hidden] {
+  display: none;
+}
+
+.dle-row.is-revealing .dle-cell:not(.dle-character),
+.dle-row.is-revealing .dle-result {
+  animation: dle-cell-flip .95s cubic-bezier(.24, .72, .22, 1) both;
+  animation-delay: var(--dle-reveal-delay, 0s);
+  transform-style: preserve-3d;
+  will-change: transform, opacity, filter;
+}
+
+@keyframes dle-cell-flip {
+  0% {
+    opacity: 0;
+    transform: perspective(900px) rotateY(92deg) scale(.98);
+    filter: brightness(.54);
+  }
+
+  12% {
+    opacity: 1;
+  }
+
+  62% {
+    transform: perspective(900px) rotateY(-10deg) scale(1.01);
+    filter: brightness(1.14);
+  }
+
+  84% {
+    transform: perspective(900px) rotateY(4deg) scale(1);
+  }
+
+  100% {
+    opacity: 1;
+    transform: perspective(900px) rotateY(0) scale(1);
+    filter: brightness(1);
+  }
+}
+
+@media (max-width: 760px) {
+  .dle-main {
+    width: min(100% - 1rem, 1180px);
+    padding-top: 1.5rem;
+  }
+
+  .dle-intro h1 {
+    font-size: clamp(2.35rem, 12vw, 3.7rem);
+  }
+
+  .dle-search-line {
+    grid-template-columns: 1fr;
+  }
+
+  .dle-search button {
+    width: 100%;
+  }
+
+  .dle-game {
+    padding: .75rem;
+  }
+
+  .dle-board {
+    min-width: 890px;
+  }
+
+  .dle-head,
+  .dle-row {
+    grid-template-columns: 95px 95px 112px 170px 140px 170px 65px;
+  }
+
+  .dle-cell {
+    min-height: 80px;
+    font-size: .68rem;
+  }
+
+  .dle-result {
+    min-height: 80px;
+  }
+
+  .dle-character-portrait {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dle-row.is-revealing .dle-cell:not(.dle-character),
+  .dle-row.is-revealing .dle-result {
+    animation: none;
+  }
+}
+
+/* =========================
+   VICTOIRE
+   ========================= */
+
+body.dle-modal-open {
+  overflow: hidden;
+}
+
+.dle-win-modal[hidden] {
+  display: none;
+}
+
+.dle-win-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.dle-win-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(3, 4, 8, 0.84);
+  backdrop-filter: blur(7px);
+}
+
+.dle-win-card {
+  position: relative;
+  z-index: 1;
+
+  width: min(460px, 100%);
+  padding: clamp(1.6rem, 4vw, 2.4rem);
+
+  border: 1px solid rgba(232, 201, 122, 0.38);
+
+  background:
+    radial-gradient(circle at 50% 15%, rgba(46, 207, 176, 0.12), transparent 14rem),
+    linear-gradient(145deg, rgba(15, 16, 25, 0.98), rgba(7, 8, 14, 0.98));
+
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 247, 223, 0.05),
+    0 40px 120px rgba(0, 0, 0, 0.78);
+
+  text-align: center;
+}
+
+.dle-win-kicker {
+  margin: 0 0 1rem;
+
+  color: var(--gold-light);
+
+  font-family: "Cinzel", serif;
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+
+  text-transform: uppercase;
+}
+
+.dle-win-image {
+  width: 150px;
+  height: 150px;
+
+  object-fit: cover;
+
+  border: 1px solid rgba(232, 201, 122, 0.48);
+
+  box-shadow:
+    0 0 0 5px rgba(201, 168, 76, 0.05),
+    0 20px 55px rgba(0, 0, 0, 0.48);
+}
+
+.dle-win-card h2 {
+  margin: 1.15rem 0 0;
+
+  color: #fff7df;
+
+  font-family: "Cinzel Decorative", "Cinzel", serif;
+  font-size: clamp(2rem, 8vw, 3rem);
+}
+
+.dle-win-name {
+  margin: 0.35rem 0 0;
+
+  color: var(--wakfu-teal);
+
+  font-family: "Cinzel", serif;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+
+  text-transform: uppercase;
+}
+
+.dle-win-attempts {
+  margin: 0.55rem 0 0;
+
+  color: #fff7df;
+
+  font-family: "Cinzel", serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+
+  text-transform: uppercase;
+}
+
+.dle-win-stats {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.45rem;
+  margin: 1rem 0 0;
+}
+
+.dle-win-stats div {
+  min-width: 0;
+  padding: 0.55rem 0.35rem;
+  border-top: 1px solid rgba(232, 201, 122, 0.22);
+  border-bottom: 1px solid rgba(232, 201, 122, 0.14);
+  background: rgba(255, 247, 223, 0.035);
+}
+
+.dle-win-stats dt,
+.dle-win-stats dd {
+  margin: 0;
+}
+
+.dle-win-stats dt {
+  color: var(--text-muted);
+  font-family: "Cinzel", serif;
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.dle-win-stats dd {
+  margin-top: 0.2rem;
+  color: #fff7df;
+  font-family: "Cinzel", serif;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.dle-win-text {
+  margin: 1rem 0 1.35rem;
+
+  color: var(--text-main);
+
+  font-family: "Crimson Text", Georgia, serif;
+  font-size: 1.08rem;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.dle-next-countdown {
+  margin: -0.35rem 0 1.25rem;
+  text-align: center;
+}
+
+.dle-next-countdown span {
+  display: block;
+  color: var(--text-muted);
+  font-family: "Cinzel", serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.dle-next-countdown strong {
+  display: block;
+  margin-top: 0.25rem;
+  color: #fff7df;
+  font-family: "Cinzel", serif;
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+}
+
+.dle-win-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.45rem;
+}
+
+.dle-win-link,
+.dle-win-share,
+.dle-win-close {
+  min-height: 44px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0.65rem 1rem;
+
+  font-family: "Cinzel", serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+
+  text-transform: uppercase;
+  text-decoration: none;
+
+  cursor: pointer;
+}
+
+.dle-win-link,
+.dle-win-share {
+  border: 1px solid rgba(232, 201, 122, 0.62);
+
+  background: rgba(201, 168, 76, 0.11);
+
+  color: var(--gold-light);
+}
+
+.dle-win-link:hover,
+.dle-win-share:hover {
+  background: rgba(201, 168, 76, 0.18);
+  color: #fff7df;
+}
+
+.dle-win-close {
+  border: 1px solid rgba(255, 247, 223, 0.14);
+
+  background: transparent;
+
+  color: var(--text-muted);
+}
+
+.dle-win-close:hover {
+  color: #fff7df;
+}
+
+.dle-share-status {
+  min-height: 1.2em;
+  margin: 0.7rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+body.dle-share-modal-open {
+  overflow: hidden;
+}
+
+.dle-share-modal[hidden] {
+  display: none;
+}
+
+.dle-share-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 11000;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.dle-share-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(3, 4, 8, 0.82);
+  backdrop-filter: blur(8px);
+}
+
+.dle-share-panel {
+  position: relative;
+  z-index: 1;
+  width: min(940px, 100%);
+  max-height: min(92vh, 880px);
+  overflow: auto;
+  padding: clamp(1rem, 3vw, 1.6rem);
+  border: 1px solid rgba(232, 201, 122, 0.28);
+  background:
+    linear-gradient(135deg, rgba(8, 8, 16, 0.98), rgba(10, 28, 30, 0.95)),
+    #080810;
+  box-shadow: 0 34px 90px rgba(0, 0, 0, 0.68);
+}
+
+.dle-share-close {
+  position: absolute;
+  top: 0.8rem;
+  right: 0.8rem;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255, 247, 223, 0.18);
+  background: rgba(8, 8, 16, 0.72);
+  color: #fff7df;
+  font-size: 1.7rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.dle-share-close:hover,
+.dle-share-close:focus-visible {
+  border-color: rgba(232, 201, 122, 0.72);
+  color: var(--gold-light);
+  outline: none;
+}
+
+.dle-share-kicker {
+  margin: 0.45rem 3rem 0 0;
+  color: var(--gold-light);
+  font-family: "Cinzel", serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.dle-share-panel h2 {
+  margin: 0.35rem 3rem 1rem 0;
+  color: #fff7df;
+  font-family: "Cinzel Decorative", "Cinzel", serif;
+  font-size: clamp(1.8rem, 5vw, 3.35rem);
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.dle-share-card-frame {
+  overflow: hidden;
+  border: 1px solid rgba(232, 201, 122, 0.24);
+  background: rgba(2, 4, 8, 0.58);
+  box-shadow: inset 0 0 0 1px rgba(255, 247, 223, 0.04);
+}
+
+.dle-share-card-frame img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 1200 / 630;
+  object-fit: contain;
+}
+
+.dle-share-actions {
+  display: grid;
+  gap: 0.7rem;
+  margin-top: 1rem;
+}
+
+.dle-share-actions button {
+  min-height: 46px;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid rgba(232, 201, 122, 0.34);
+  background: rgba(8, 8, 16, 0.66);
+  color: var(--gold-light);
+  font-family: "Cinzel", serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.15;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.dle-share-actions button:hover,
+.dle-share-actions button:focus-visible {
+  border-color: rgba(46, 207, 176, 0.72);
+  background: rgba(46, 207, 176, 0.1);
+  color: #fff7df;
+  outline: none;
+  transform: translateY(-1px);
+}
+
+.dle-share-modal-status {
+  min-height: 1.35rem;
+  margin: 0.8rem 0 0;
+  color: rgba(245, 234, 216, 0.82);
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+@media (max-width: 520px) {
+  .dle-win-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dle-win-stats div:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .dle-win-actions {
+    flex-direction: column;
+  }
+
+  .dle-win-link,
+  .dle-win-share,
+  .dle-win-close {
+    width: 100%;
+  }
+
+  .dle-share-actions {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Défilement tactile fluide du tableau sur mobile */
+.dle-board-scroll {
+  -webkit-overflow-scrolling: touch;
+}

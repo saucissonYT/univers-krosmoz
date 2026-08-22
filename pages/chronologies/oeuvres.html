@@ -3,102 +3,86 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Œuvres du Krosmoz à découvrir | Univers Krosmoz</title>
-<meta name="description" content="Une vitrine des œuvres du Krosmoz pour choisir par où entrer dans l'univers : séries, jeux, webtoons, films et récits majeurs.">
+<title>Œuvres du Krosmoz | Univers Krosmoz</title>
+<meta name="description" content="Parcourez les œuvres du Krosmoz : animation, jeux, webtoons et mangas dans un même index, avec bascule par onglets.">
 <link rel="canonical" href="https://univers-krosmoz.fr/pages/chronologies/oeuvres">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Univers Krosmoz">
-<meta property="og:title" content="Œuvres du Krosmoz à découvrir">
-<meta property="og:description" content="Une vitrine des œuvres du Krosmoz pour choisir par où entrer dans l'univers.">
+<meta property="og:title" content="Œuvres du Krosmoz | Univers Krosmoz">
+<meta property="og:description" content="Parcourez les œuvres du Krosmoz : animation, jeux, webtoons et mangas.">
 <meta property="og:url" content="https://univers-krosmoz.fr/pages/chronologies/oeuvres">
-<meta property="og:image" content="https://univers-krosmoz.fr/assets/oeuvres/oeuvres-hero-banner.jpg">
+<meta property="og:image" content="https://univers-krosmoz.fr/assets/oeuvres/oeuvres-hero-banner.webp">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Œuvres du Krosmoz à découvrir">
-<meta name="twitter:description" content="Séries, jeux, webtoons et récits majeurs du Krosmoz mis en avant.">
-<meta name="twitter:image" content="https://univers-krosmoz.fr/assets/oeuvres/oeuvres-hero-banner.jpg">
+<meta name="twitter:title" content="Œuvres du Krosmoz | Univers Krosmoz">
+<meta name="twitter:description" content="Animation, jeux, webtoons et mangas du Krosmoz.">
+<meta name="twitter:image" content="https://univers-krosmoz.fr/assets/oeuvres/oeuvres-hero-banner.webp">
 <link rel="icon" href="../../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600;700&family=Crimson+Text:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../styles/common.css">
-<link rel="stylesheet" href="../../styles/chronologies/oeuvres.css?v=centered-discover">
-<script src="../../scripts/site-common.js" defer></script>
-<script src="../../scripts/chronologie-oeuvres.js" defer></script>
-<script src="../../scripts/oeuvres-vitrine.js?v=webtoon-sfx" defer></script>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css?v=5dd475fbfa">
+<link rel="stylesheet" href="../../styles/common.css?v=8fb96787a3">
+<link rel="stylesheet" href="../../styles/legal-notice.css?v=f8b829299c">
+<link rel="stylesheet" href="../../styles/personnages/personnages-tabs.css?v=843c4e14ad">
+<link rel="stylesheet" href="../../styles/chronologies/oeuvres.css?v=ddd306cfd9">
+<script src="../../scripts/site-common.js?v=040d987118" defer></script>
+<script src="../../scripts/timeline-engine.js?v=3e3db5f431" defer></script>
+<script src="../../scripts/chronologie-oeuvres.js?v=7cf102b416" defer></script>
+<script src="../../scripts/cascade-transition.js?v=8933839088" defer></script>
+<script src="../../scripts/oeuvres-tabs.js?v=7aefaeaaae" defer></script>
 </head>
-<body class="works-showcase-page">
+<body class="works-showcase-page oeuvres-index-page">
 <header data-site-header></header>
 
-<main class="works-showcase-main">
-  <section class="works-hero" aria-labelledby="works-hero-title">
-    <div class="works-hero-media" aria-hidden="true">
-      <img src="../../assets/oeuvres/oeuvres-hero-banner.jpg" alt="" decoding="async">
-    </div>
-    <div class="works-hero-content">
-      <p class="works-kicker">Guide de découverte</p>
-      <h1 id="works-hero-title">Les œuvres du Krosmoz</h1>
-      <p>Une sélection pensée pour entrer dans le Krosmoz par ses œuvres les plus marquantes : séries, films, jeux, webtoons et mangas à explorer selon vos envies.</p>
-      <div class="works-hero-actions" aria-label="Accès rapides">
-        <a href="#works-featured">Commencer</a>
-        <a href="chronologie-oeuvres">Voir la chronologie</a>
-      </div>
-    </div>
+<div class="works-filter-band" aria-label="Recherche dans les œuvres">
+  <div class="works-tools">
+    <label class="works-search" for="works-search">
+      <span>Rechercher</span>
+      <input id="works-search" type="search" placeholder="Nom de l'œuvre" autocomplete="off">
+    </label>
+  </div>
+</div>
+
+<main class="works-showcase-main oeuvres-index">
+  <section class="oeuvres-heading" aria-labelledby="oeuvres-title">
+    <h1 id="oeuvres-title">Œuvres</h1>
+    <div class="oeuvres-rule" aria-hidden="true"></div>
   </section>
 
-  <section class="works-path" aria-label="Choisir son entrée dans le Krosmoz">
-    <a class="works-path-item works-path-series" href="#works-animated">
-      <img src="../../assets/oeuvres/dofus-ivoire.png" alt="" loading="lazy" decoding="async">
-      <strong>ANIMATION</strong>
+  <nav class="p2-tabs oeuvres-tabs" aria-label="Basculer entre Animation, Jeux et Webtoon">
+    <a class="p2-tab p2-tab--animation" href="#animation" data-works-mode="animation" aria-label="Voir l'Animation">
+      <span class="p2-tab-image" aria-hidden="true"></span>
+      <span class="p2-tab-icon" aria-hidden="true">◆</span>
+      <span>Animation</span>
     </a>
-    <a class="works-path-item works-path-games" href="#works-games">
-      <img src="../../assets/oeuvres/dofus-ebene.png" alt="" loading="lazy" decoding="async">
-      <strong>JEUX</strong>
+    <a class="p2-tab p2-tab--jeux" href="#jeux" data-works-mode="jeux" aria-label="Voir les Jeux">
+      <span class="p2-tab-image" aria-hidden="true"></span>
+      <span class="p2-tab-icon" aria-hidden="true">✦</span>
+      <span>Jeux</span>
     </a>
-    <a class="works-path-item works-path-webtoons" href="#works-webtoons">
-      <img src="../../assets/oeuvres/dofus-emeraude.png" alt="" loading="lazy" decoding="async">
-      <strong>WEBTOON</strong>
+    <a class="p2-tab p2-tab--webtoon" href="#webtoon" data-works-mode="webtoon" aria-label="Voir les Webtoon">
+      <span class="p2-tab-image" aria-hidden="true"></span>
+      <span class="p2-tab-icon" aria-hidden="true">◆</span>
+      <span>Webtoon</span>
     </a>
+  </nav>
+
+  <p class="works-empty" hidden data-works-empty>Aucun résultat ne correspond à votre recherche.</p>
+
+  <section class="works-grid p2-grid" data-works-grid="animation" aria-label="Œuvres d'animation">
   </section>
 
-  <section class="works-section" id="works-featured" aria-labelledby="works-featured-title">
-    <div class="works-section-heading">
-      <h2 id="works-featured-title">Coups de cœur</h2>
-    </div>
-    <div class="works-featured-grid" data-featured-works></div>
+  <section class="works-grid p2-grid" data-works-grid="jeux" aria-label="Jeux du Krosmoz" hidden>
   </section>
 
-  <section class="works-section" id="works-animated" aria-labelledby="works-animated-title">
-    <div class="works-section-heading">
-      <h2 id="works-animated-title">Animation Ankama</h2>
-    </div>
-    <div class="works-rail" data-work-group="animated"></div>
-  </section>
-
-  <section class="works-section" id="works-games" aria-labelledby="works-games-title">
-    <div class="works-section-heading">
-      <h2 id="works-games-title">Ankama Games</h2>
-    </div>
-    <div class="works-rail works-rail-compact" data-work-group="games"></div>
-  </section>
-
-  <section class="works-section" id="works-webtoons" aria-labelledby="works-webtoons-title">
-    <div class="works-section-heading">
-      <p class="works-kicker">Lecture</p>
-      <h2 id="works-webtoons-title">Webtoons et mangas</h2>
-    </div>
-    <div class="works-library" data-work-group="webtoons"></div>
+  <section class="works-grid p2-grid" data-works-grid="webtoon" aria-label="Webtoons et mangas" hidden>
   </section>
 
 </main>
 
 <button class="back-to-top" type="button" aria-label="Revenir en haut de la page" title="Revenir en haut">
-  <span aria-hidden="true"></span>
+  <span aria-hidden="true">↑</span>
 </button>
-<script src="../../scripts/legal-notice.js"></script>
-
-<!-- Site développé par phomsay pour zaki. Contact Discord : @phomsay671. Dev web : phomsay. Admin : sauci. Recherche et édition : Zaki & B. -->
+<script src="../../scripts/legal-notice.js?v=905dfcb26a"></script>
 </body>
 </html>

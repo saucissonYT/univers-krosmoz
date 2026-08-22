@@ -1161,7 +1161,7 @@ function getAffinityIconForName(name, preferredIcon = "") {
     "LANCE DUR": "lancedur.webp",
     "OTOMAÏ": "otomai.webp",
     "OTOMAI": "otomai.webp",
-    "ILYZAELLE": "ilyzaelle.jpg",
+    "ILYZAELLE": "ilyzaelle.webp",
     "OTO MUSTAM": "oto-mustam.webp",
     "AMAYIRO": "amayiro.webp",
     "AZ": "az.webp",
@@ -1171,7 +1171,7 @@ function getAffinityIconForName(name, preferredIcon = "") {
     "MÉDOROZIAM": "medoroziam.webp",
     "MÉDOROZIAM": "medoroziam.webp",
     "MEDOROZIAM": "medoroziam.webp",
-    "DJAUL": "djaul.webp",
+    "DJAUL": "djaul-2026.webp",
     "DAME ECHO": "echo.webp",
     "JULITH ABIGOR": "julith-abigor.webp",
     "KATAR": "katar.webp",
@@ -1596,7 +1596,7 @@ function createAffinityRelations() {
   const shushu = ["DJAUL", "ANATHAR", "OMBRAGE", "RUBILAX", "GRUFON", "LUIS", "UK’NOT’ALLAG"];
   const gods = [
     "DIEU ÉCAFLIP",
-    "DIEU ENUTROF",
+    "DIEU ÉNUTROF",
     "DIEU IOP",
     "DIEU OSAMODAS",
     "DIEU OUGINAK",
@@ -1604,7 +1604,7 @@ function createAffinityRelations() {
     "DIEU SRAM",
     "DIEU XÉLOR",
     "DÉESSE CRA",
-    "DÉESSE ENIRIPSA",
+    "DÉESSE ÉNIRIPSA",
     "DÉESSE FÉCA",
     "DÉESSE PANDA",
     "DÉESSE SACRIEUR"
@@ -1639,7 +1639,7 @@ function createAffinityRelations() {
 
   parent("DIEU OSAMODAS", ["COQUELINE"], "Père");
   parent("DIEU ÉCAFLIP", ["ATCHAM CRÉPIN", "USH GALESH", "KÉRUBIM CRÉPIN", "ECARON"], "Père");
-  parent("DIEU ENUTROF", ["MÉRIANA"], "Père");
+  parent("DIEU ÉNUTROF", ["MÉRIANA"], "Père");
   parent("DIEU SADIDA", ["DATHURA", "MAMINALA", "LOPHAPHARO", "BELLODANA", "PEPAVARA", "YÔPO", "LADYSALLY", "IBAGO", "LACRIMA", "RAZERIANE", "CORNU MOLLU"], "Père");
   parent("LACRIMA", ["CORNU MOLLU"], "Mère");
   siblings(["DATHURA", "MAMINALA", "LOPHAPHARO", "BELLODANA", "PEPAVARA", "YÔPO", "LADYSALLY", "IBAGO", "LACRIMA", "RAZERIANE"], "Sœurs");
@@ -2029,7 +2029,7 @@ function createAffinityRelations() {
   enemy("DAME ECHO", ["TOXINE", "RIPULSE", "GEIN"]);
   removeFriend("DAME ECHO", ["RIPULSE"]);
   enemy("OROPO", ["RIPULSE"]);
-  parent("DÉESSE ENIRIPSA", ["DAME ECHO"], "Mère");
+  parent("DÉESSE ÉNIRIPSA", ["DAME ECHO"], "Mère");
 
   enemy("CIRE MOMORE", ["AGARD", "BISTE", "CADENCE", "CHAILLE", "MOUCHE", "ADAMAÏ"]);
 
@@ -2054,7 +2054,7 @@ function createAffinityRelations() {
   enemy("LUIS", ["JULITH ABIGOR"]);
 
   friendship("DÉESSE CRA", ["ÉVANGELYNE", "TRISTEPIN DE PERCEDAL", "PIN DE PERCEDAL"]);
-  friendship("DIEU ENUTROF", ["RUEL STROUD", "ÉVANGELYNE", "TRISTEPIN DE PERCEDAL"]);
+  friendship("DIEU ÉNUTROF", ["RUEL STROUD", "ÉVANGELYNE", "TRISTEPIN DE PERCEDAL"]);
   familyRelation("ÉLANTE", "Lien fusionnel", "YREHN", "Lien fusionnel");
   friendship("MIRANDA", ["GRUFON", "ÉVANGELYNE", "AMALIA SHERAN SHARM", "RUEL STROUD"]);
   friendship("CORBEAU NOIR", ["GRUFON"]);
@@ -2225,11 +2225,7 @@ function cleanLabel(value) {
 }
 
 function escapeHtml(value) {
-  return String(value)
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
+  return window.KROSMOZ?.helpers?.escapeHtml?.(value) ?? String(value);
 }
 
 function cleanDisplayLabel(value, size = 0) {

@@ -22,18 +22,18 @@
 <link rel="icon" href="../../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=Crimson+Text:wght@400;600;700&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../styles/common.css">
-<link rel="stylesheet" href="../../styles/jeux/test-personnalite.css">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css?v=5dd475fbfa">
+<link rel="stylesheet" href="../../styles/common.css?v=8fb96787a3">
+<link rel="stylesheet" href="../../styles/legal-notice.css?v=f8b829299c">
+<link rel="stylesheet" href="../../styles/jeux/test-personnalite.css?v=2cfa4a1866">
 <script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"WebPage","name":"Jeu personnage | Univers Krosmoz","headline":"Jeu personnage | Univers Krosmoz","description":"Découvrez le personnage du Krosmoz que vous incarnez le plus.","url":"https://univers-krosmoz.fr/pages/jeux/jeu-personnage","image":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"}}</script>
-<script src="../../scripts/site-common.js" defer></script>
+<script src="../../scripts/site-common.js?v=040d987118" defer></script>
 </head>
 <body class="personality-page">
 <header data-site-header></header>
 
 <main class="personality-main">
+  <button class="personality-howto" type="button" data-howto-open>Comment jouer</button>
   <section class="personality-hero" aria-labelledby="personality-title">
     <p class="personality-kicker">Jeu du Krosmoz</p>
     <h1 id="personality-title">Quel personnage incarnez-vous ?</h1>
@@ -62,7 +62,7 @@
   <section class="result-shell" data-result hidden>
     <div class="result-card">
       <div class="result-media">
-        <img data-result-image src="../../assets/logo-krosmoz.webp" alt="" decoding="async">
+        <img data-result-image src="../../assets/logo-krosmoz.webp" alt="" decoding="async" width="478" height="524">
       </div>
       <div class="result-copy">
         <p class="personality-kicker">Votre reflet dans le Krosmoz</p>
@@ -88,7 +88,7 @@
           <em data-share-archetype></em>
           <p>Et vous, quel personnage du Krosmoz êtes-vous ?</p>
         </div>
-        <img data-share-image src="../../assets/logo-krosmoz.webp" alt="" decoding="async">
+        <img data-share-image src="../../assets/logo-krosmoz.webp" alt="" decoding="async" width="478" height="524" loading="lazy">
       </div>
       <div class="share-tools">
         <button class="share-button" type="button" data-open-share-modal>Partager mon résultat</button>
@@ -106,18 +106,59 @@
     <p class="personality-kicker">Fiche de résultat</p>
     <h2 id="share-modal-title">Partager mon résultat</h2>
     <div class="share-card-frame">
-      <img data-generated-share-image src="../../assets/logo-krosmoz.webp" alt="Fiche de résultat générée" decoding="async">
+      <img data-generated-share-image src="../../assets/logo-krosmoz.webp" alt="Fiche de résultat générée" decoding="async" width="478" height="524" loading="lazy">
     </div>
     <div class="share-modal-actions">
       <button type="button" data-share-x>Partager sur X</button>
+      <button type="button" data-share-discord>Partager sur Discord</button>
       <button type="button" data-download-share-card>Télécharger l’image</button>
     </div>
     <p class="share-modal-note" data-share-modal-status aria-live="polite"></p>
   </section>
 </div>
 
-<script src="../../scripts/test-personnalite.js"></script>
-<script src="../../scripts/legal-notice.js"></script>
+<section class="howto-modal" data-howto-modal hidden aria-label="Comment jouer ?">
+  <div class="howto-backdrop" data-howto-close></div>
+  <div class="howto-panel" role="dialog" aria-modal="true" aria-labelledby="howto-title">
+    <button class="howto-close" type="button" data-howto-close aria-label="Fermer">×</button>
+    <p class="personality-kicker">Règles du jeu</p>
+    <h2 id="howto-title">Comment jouer ?</h2>
+    <div class="howto-body">
+      <div class="howto-step">
+        <span class="howto-step-num" aria-hidden="true">1</span>
+        <div>
+          <h3>Réponds instinctivement</h3>
+          <p>20 questions tirées au hasard te sont posées, avec 4 réponses chacune. Fie-toi à ton premier réflexe : il n&rsquo;y a ni bonne ni mauvaise réponse.</p>
+        </div>
+      </div>
+      <div class="howto-step">
+        <span class="howto-step-num" aria-hidden="true">2</span>
+        <div>
+          <h3>Chaque choix te façonne</h3>
+          <p>Chaque réponse ajoute des points sur 10 axes (cœur, action, sagesse, ambition, ombre, mystère, liberté, devoir, chaos, lien). Tu peux revenir en arrière avec « Retour » pour corriger une réponse.</p>
+        </div>
+      </div>
+      <div class="howto-step">
+        <span class="howto-step-num" aria-hidden="true">3</span>
+        <div>
+          <h3>Découvre ton reflet</h3>
+          <p>À la fin, le jeu compare ton profil aux personnages du Krosmoz et te rapproche de celui qui te ressemble le plus, avec 3 autres personnages proches.</p>
+        </div>
+      </div>
+      <div class="howto-step">
+        <span class="howto-step-num" aria-hidden="true">4</span>
+        <div>
+          <h3>Partage ton résultat</h3>
+          <p>Copie le lien, télécharge ou partage ta fiche de résultat pour défier tes amis.</p>
+        </div>
+      </div>
+    </div>
+    <button class="howto-done" type="button" data-howto-close>Compris !</button>
+  </div>
+</section>
+
+<script src="../../scripts/test-personnalite.js?v=325d53d136"></script>
+<script src="../../scripts/legal-notice.js?v=905dfcb26a"></script>
 <!-- Site développé par phomsay pour zaki. Contact Discord : @phomsay671. Dev web : phomsay. Admin : sauci. Recherche et édition : Zaki & B. -->
 </body>
 </html>

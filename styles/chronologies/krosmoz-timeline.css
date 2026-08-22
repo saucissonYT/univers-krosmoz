@@ -1,0 +1,1177 @@
+/* ──────────────────────────────────────────────────────────
+   Krosmoz Timeline – frise horizontale à cartes images
+   Les cartes (portrait) s'explorent de gauche à droite.
+   ────────────────────────────────────────────────────────── */
+
+/* ── THÈME APPLIQUÉ À TOUTE LA PAGE ────────────────────────
+   Les tokens de la frise deviennent ceux de la page entière :
+   les surfaces, textes et accents de l'en-tête, de la barre
+   de filtres et du pied de page reprennent la palette sombre
+   de .krosmoz-timeline (#090c0f / #c9a463 / #f2eee5). */
+:root {
+  --bg: #090c0f;
+  --panel: #11161b;
+  --panel-light: #171d23;
+  --text: #f2eee5;
+  --muted: #9b9b96;
+  --gold: #c9a463;
+  --gold-light: #e2c78f;
+
+  /* Alias compatibles avec chronologie.css / chronologie-oeuvres.css */
+  --dark-bg: #090c0f;
+  --card-bg: #11161b;
+  --card-border: #171d23;
+  --text-main: #f2eee5;
+  --text-muted: #9b9b96;
+}
+
+body {
+  background:
+    radial-gradient(
+      circle at 50% -20%,
+      rgba(83, 116, 119, 0.13),
+      transparent 45%
+    ),
+    var(--bg);
+  color: var(--text);
+}
+
+/* Fond des surfaces partagées (topbar, menus) en harmonie avec --bg. */
+.site-topbar {
+  background: rgba(9, 12, 15, 0.94);
+}
+
+header {
+  border-bottom-color: rgba(201, 168, 76, 0.15);
+}
+
+/* La ligne centrale de l'ancienne frise verticale (chronologie.css)
+   ne doit plus s'afficher quand le moteur rend .krosmoz-timeline. */
+.timeline:has(> .krosmoz-timeline)::before {
+  content: none;
+}
+
+/* La frise sort du <main> centré (900px) et s'étend sur toute la
+   largeur de la page : le bandeau sombre couvre tout l'écran et la
+   ligne de temps se centre sur 1400px (cf. padding du .timeline-track). */
+.timeline:has(> .krosmoz-timeline) {
+  position: relative;
+  width: 100vw;
+  max-width: 100vw;
+  margin-left: calc(50% - 50vw);
+}
+
+.krosmoz-timeline {
+  --bg: #090c0f;
+  --panel: #11161b;
+  --panel-light: #171d23;
+
+  --text: #f2eee5;
+  --muted: #9b9b96;
+
+  --gold: #c9a463;
+  --gold-light: #e2c78f;
+
+  position: relative;
+  width: 100%;
+  /* Le calque de fond d'ère déborde volontairement sous le bandeau, jusqu'aux
+     mentions légales (hauteur posée par chronologies-mode.js). Seul l'axe
+     vertical est visible : l'horizontal est clipé (queues de fondu du
+     pointillé) pour ne jamais créer de scrollbar horizontale. */
+  overflow-x: clip;
+  overflow-y: visible;
+
+  /* Confine le calque de fond d'ère (z-index négatif) au bandeau. */
+  isolation: isolate;
+
+  padding: 55px 0 25px;
+
+  background:
+    radial-gradient(
+      circle at 50% -20%,
+      rgba(83, 116, 119, 0.13),
+      transparent 45%
+    ),
+    var(--bg);
+
+  color: var(--text);
+}
+
+/* FOND D'ÈRE : le bandeau change d'ambiance selon l'ère de la position
+   courante — crois-fondu entre les images des quatre ères (comme sur
+   l'ancienne chronologie verticale). */
+
+.timeline-era-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.timeline-era-bg .bg-img {
+  position: absolute;
+  inset: 0;
+
+  background-size: cover;
+  background-position: center;
+
+  opacity: 0;
+
+  transition: opacity 1.2s ease;
+}
+
+.timeline-era-bg .bg-img.active {
+  opacity: 0.14;
+}
+
+.timeline-era-bg .bg-primitif {
+  background-image: url('../../assets/chronologie/bg-primitive.webp');
+}
+
+.timeline-era-bg .bg-dofus {
+  background-image: url('../../assets/chronologie/bg-dofus.webp');
+}
+
+.timeline-era-bg .bg-wakfu {
+  background-image: url('../../assets/chronologie/bg-wakfu.webp');
+}
+
+.timeline-era-bg .bg-waven {
+  background-image: url('../../assets/chronologie/bg-waven.webp');
+}
+
+
+/* HEADER — même présentation que les titres Œuvres / Personnages / Régions */
+
+.timeline-header {
+  width: min(1400px, calc(100% - 80px));
+  margin: 0 auto 60px;
+
+  text-align: center;
+}
+
+.timeline-kicker {
+  display: block;
+
+  margin-bottom: clamp(0.8rem, 2vh, 1.5rem);
+
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 0.22em;
+}
+
+/* Bloc titre : lignes dégradées de part et d'autre, cube ELIACUBE, typo Cinzel Decorative. */
+.timeline-heading {
+  width: min(92%, 980px);
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(2.5rem, 5vw, 4.35rem);
+}
+
+.timeline-heading::before,
+.timeline-heading::after {
+  content: '';
+
+  flex: 1 1 0;
+  max-width: 360px;
+  height: 1px;
+
+  background: linear-gradient(to var(--heading-line-direction), transparent, rgba(201, 164, 99, 0.48));
+}
+
+.timeline-heading::before {
+  --heading-line-direction: right;
+}
+
+.timeline-heading::after {
+  --heading-line-direction: left;
+}
+
+.timeline-heading h2 {
+  position: relative;
+
+  flex: 0 0 auto;
+  margin: 0;
+
+  font-family: 'Cinzel Decorative', 'Cinzel', Georgia, serif;
+  font-style: normal;
+  font-size: clamp(1.18rem, 2vw, 1.92rem);
+  font-weight: 700;
+  line-height: 1;
+
+  letter-spacing: 0.46em;
+  text-transform: uppercase;
+
+  color: #d8b16a;
+
+  text-shadow:
+    0 0 16px rgba(216, 177, 106, 0.2),
+    0 10px 28px rgba(0, 0, 0, 0.9);
+
+  text-align: center;
+}
+
+.timeline-heading h2::before,
+.timeline-heading h2::after {
+  content: '';
+
+  position: absolute;
+  top: 50%;
+
+  width: clamp(15px, 1.4vw, 22px);
+  height: clamp(15px, 1.4vw, 22px);
+
+  background: url('../../assets/personnages/ELIACUBE.webp') center / contain no-repeat;
+
+  filter:
+    drop-shadow(0 0 7px rgba(46, 207, 176, 0.58))
+    drop-shadow(0 0 14px rgba(46, 207, 176, 0.2));
+
+  transform: translateY(-50%);
+}
+
+.timeline-heading h2::before {
+  left: calc(-1 * clamp(2.05rem, 3.8vw, 3.35rem));
+}
+
+.timeline-heading h2::after {
+  right: calc(-1 * clamp(2.05rem, 3.8vw, 3.35rem));
+}
+
+.timeline-header p {
+  width: min(600px, 100%);
+
+  margin: 18px auto 0;
+
+  color: var(--muted);
+
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+
+/* TUILES HEXAGONALES (HISTOIRE / ŒUVRES) — sous le titre, dans le style
+   des onglets Animation / Jeux / Webtoon de l'index Œuvres. */
+
+.timeline-tiles {
+  display: grid;
+  grid-template-columns: repeat(2, clamp(150px, 19vw, 190px));
+  justify-content: center;
+  gap: clamp(1.1rem, 2.5vw, 2rem);
+
+  margin: clamp(2rem, 4vw, 3rem) auto 0;
+}
+
+.timeline-tile {
+  position: relative;
+
+  display: grid;
+  place-items: center;
+
+  aspect-ratio: 150 / 164;
+
+  color: #1f1a14;
+  font-family: 'Cinzel Decorative', 'Cinzel', Georgia, serif;
+  font-size: clamp(0.92rem, 1.1vw, 1.05rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+/* Fond irisé de la tuile + ombre portée hexagonale. */
+.timeline-tile::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  clip-path: polygon(50% 0, 100% 18%, 100% 78%, 50% 100%, 0 78%, 0 18%);
+  background:
+    linear-gradient(145deg,
+      rgba(255, 244, 192, 0.9) 0%,
+      rgba(122, 234, 255, 0.58) 28%,
+      rgba(221, 176, 255, 0.56) 54%,
+      rgba(255, 234, 164, 0.88) 100%);
+  filter: drop-shadow(0 8px 13px rgba(0, 0, 0, 0.35));
+}
+
+/* Voile blanc nacré au-dessus de la tuile. */
+.timeline-tile::after {
+  content: "";
+  position: absolute;
+  inset: 3px 3px 4px;
+  z-index: 2;
+  pointer-events: none;
+  clip-path: polygon(50% 0, 100% 18%, 100% 78%, 50% 100%, 0 78%, 0 18%);
+  background:
+    linear-gradient(115deg,
+      transparent 0%,
+      transparent 16%,
+      rgba(255, 255, 255, 0.62) 17%,
+      rgba(118, 230, 255, 0.22) 21%,
+      transparent 27%,
+      transparent 48%,
+      rgba(219, 158, 255, 0.2) 50%,
+      rgba(255, 255, 255, 0.48) 54%,
+      transparent 60%),
+    radial-gradient(circle at 32% 22%, rgba(255, 255, 255, 0.92), transparent 28%),
+    radial-gradient(circle at 70% 78%, rgba(255, 224, 143, 0.28), transparent 34%),
+    conic-gradient(from 215deg at 50% 46%,
+      rgba(255, 251, 238, 0.98),
+      rgba(231, 255, 255, 0.95),
+      rgba(252, 238, 255, 0.96),
+      rgba(255, 246, 223, 0.99),
+      rgba(255, 251, 238, 0.98));
+  opacity: 0.5;
+}
+
+/* Halo irisé au survol (liseré + flou). */
+.timeline-tile-icon {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: block;
+  pointer-events: none;
+}
+
+.timeline-tile-icon::before,
+.timeline-tile-icon::after {
+  content: "";
+  position: absolute;
+  display: block;
+  clip-path: polygon(50% 0, 100% 18%, 100% 78%, 50% 100%, 0 78%, 0 18%);
+  pointer-events: none;
+}
+
+.timeline-tile-icon::before {
+  inset: -7px;
+  background:
+    linear-gradient(145deg,
+      rgba(255, 239, 181, 0.92) 0%,
+      rgba(122, 234, 255, 0.58) 35%,
+      rgba(221, 176, 255, 0.5) 66%,
+      rgba(255, 239, 181, 0.82) 100%);
+  opacity: 0;
+  filter: blur(4px);
+  transform: scale(0.985);
+  transition: opacity 0.22s ease, transform 0.22s ease;
+}
+
+.timeline-tile-icon::after {
+  inset: -1px;
+  border: 1px solid transparent;
+  background:
+    linear-gradient(145deg,
+      rgba(255, 246, 208, 0.95),
+      rgba(151, 237, 255, 0.68),
+      rgba(238, 205, 255, 0.62),
+      rgba(255, 238, 176, 0.9)) border-box;
+  opacity: 0;
+  transition: opacity 0.22s ease;
+  mask:
+    linear-gradient(#000 0 0) padding-box,
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  -webkit-mask:
+    linear-gradient(#000 0 0) padding-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+}
+
+.timeline-tile:hover .timeline-tile-icon::before,
+.timeline-tile:focus-visible .timeline-tile-icon::before {
+  opacity: 0.62;
+  transform: scale(1);
+}
+
+.timeline-tile:hover .timeline-tile-icon::after,
+.timeline-tile:focus-visible .timeline-tile-icon::after {
+  opacity: 0.82;
+}
+
+/* Image du mode, fondue dans la tuile hexagonale. */
+.timeline-tile-image {
+  position: absolute;
+  inset: 3px 3px 4px;
+  z-index: 3;
+  display: block;
+  clip-path: polygon(50% 0, 100% 18%, 100% 78%, 50% 100%, 0 78%, 0 18%);
+  background:
+    linear-gradient(180deg, rgba(255, 250, 240, 0.24), rgba(255, 245, 221, 0.12)),
+    linear-gradient(180deg, transparent 0 52%, rgba(255, 250, 240, 0.42) 100%),
+    var(--timeline-tile-image) center / cover no-repeat;
+  opacity: 0.78;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.timeline-tile-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 42% 28%, rgba(255, 255, 255, 0.5), transparent 34%),
+    linear-gradient(115deg,
+      transparent 0%,
+      transparent 14%,
+      rgba(255, 255, 255, 0.34) 17%,
+      rgba(118, 230, 255, 0.12) 23%,
+      transparent 30%,
+      transparent 50%,
+      rgba(219, 158, 255, 0.16) 54%,
+      transparent 64%);
+  pointer-events: none;
+}
+
+.timeline-tile:hover .timeline-tile-image,
+.timeline-tile:focus-visible .timeline-tile-image {
+  opacity: 0.92;
+  transform: scale(1.035);
+}
+
+/* Libellé sombre sur tuile claire (HISTOIRE / ŒUVRES). */
+.timeline-tile-label {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  z-index: 4;
+  width: 94%;
+  display: block;
+  padding: 0;
+  margin: 0;
+  color: #1f1a14;
+  line-height: 1.05;
+  text-align: center;
+  white-space: nowrap;
+  transform: translate(-50%, -50%);
+  text-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.68),
+    0 0 10px rgba(255, 246, 218, 0.64);
+}
+
+.timeline-tile:hover,
+.timeline-tile:focus-visible {
+  color: #1f1a14;
+  outline: none;
+}
+
+/* BANDEAU DE RECHERCHE — même modèle que les bandeaux des index
+   Œuvres / Régions / Personnages (.works-filter-band). */
+
+.timeline-filter-band {
+  position: relative;
+  z-index: 18;
+  width: 100%;
+  border-top: 0;
+  border-bottom: 1px solid rgba(201, 168, 76, 0.12);
+  background: #07070c;
+  box-shadow:
+    inset 0 1px 0 #c9a84c,
+    0 18px 48px rgba(0, 0, 0, 0.34);
+}
+
+.timeline-filter-tools {
+  width: min(1220px, calc(100% - 2rem));
+  min-height: 76px;
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr);
+  align-items: center;
+  margin: 0 auto;
+  padding: 0.7rem 0;
+}
+
+.timeline-filter-search {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 0.85rem;
+  min-width: 0;
+}
+
+.timeline-filter-search::before {
+  content: "";
+  width: clamp(30px, 3vw, 40px);
+  height: clamp(30px, 3vw, 40px);
+  background: url('../../assets/personnages/ELIACUBE.webp') center / contain no-repeat;
+  filter:
+    drop-shadow(0 0 10px rgba(46, 207, 176, 0.62))
+    drop-shadow(0 0 18px rgba(46, 207, 176, 0.26));
+}
+
+.timeline-filter-search span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.timeline-filter-search input {
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #fff7df;
+  font-family: 'Cinzel', serif;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.timeline-filter-search input::placeholder {
+  color: rgba(201, 168, 76, 0.5);
+}
+
+.timeline-filter-search input:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+@media (max-width: 920px) {
+  .timeline-filter-tools {
+    width: min(100% - 1.2rem, 760px);
+    min-height: 0;
+    grid-template-columns: 1fr;
+    padding: 0.7rem 0;
+  }
+
+  .timeline-filter-search {
+    min-height: 42px;
+  }
+
+  .timeline-filter-search input {
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+  }
+}
+
+
+/* Message affiché quand la recherche ne donne aucun résultat. */
+.timeline-empty {
+  margin: 60px auto;
+  color: var(--muted);
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+
+/* Le header avec tuiles laisse moins d'espace avant la frise. */
+.timeline-header:has(.timeline-tiles) {
+  margin-bottom: 30px;
+}
+
+
+/* SCROLL HORIZONTAL
+   La barre native est masquée : remplacée par la barre pointillée
+   segmentée par ère (.timeline-scrollbar), dont le personnage sert de
+   poignée. Le scroll reste possible à la molette / au trackpad. */
+
+.timeline-scroll {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  padding: 25px 40px 20px;
+
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.timeline-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+
+/* LIGNE DE TEMPS */
+
+.timeline-track {
+  position: relative;
+
+  display: flex;
+  gap: 28px;
+
+  width: max-content;
+
+  padding: 0 max(
+    0px,
+    calc((100vw - 1400px) / 2)
+  );
+}
+
+
+/* ligne horizontale */
+
+.timeline-track::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  right: 0;
+
+  bottom: 7px;
+
+  height: 1px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(201, 164, 99, 0.2) 5%,
+    rgba(201, 164, 99, 0.85) 50%,
+    rgba(201, 164, 99, 0.2) 95%,
+    transparent
+  );
+}
+
+
+/* ITEM */
+
+.timeline-item {
+  position: relative;
+
+  flex: 0 0 340px;
+
+  padding-bottom: 52px;
+}
+
+
+/* DATE : centrée sous la carte, au niveau du losange sur la ligne */
+
+.timeline-date {
+  position: absolute;
+
+  left: 50%;
+  bottom: 24px;
+
+  transform: translateX(-50%);
+
+  text-align: center;
+  white-space: nowrap;
+
+  color: var(--gold-light);
+
+  font-size: 11px;
+  font-weight: 600;
+
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+
+/* CARD */
+
+.timeline-card {
+  position: relative;
+
+  height: 445px;
+
+  overflow: hidden;
+
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 5px;
+
+  background: var(--panel);
+
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.timeline-card::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  pointer-events: none;
+
+  border: 1px solid transparent;
+
+  transition: border-color 0.35s ease;
+}
+
+
+/* IMAGE
+   L'image est sortie du flux (absolute) : sinon, dans la piste en
+   width: max-content, sa taille intrinsèque étire le track de plusieurs
+   milliers de pixels et crée un vide après la dernière carte. */
+
+.timeline-card img {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transform: scale(1.01);
+
+  transition:
+    transform 0.6s cubic-bezier(.2, .7, .2, 1),
+    filter 0.4s ease;
+}
+
+
+/* DEGRADE */
+
+.timeline-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(4, 6, 8, 0.05) 0%,
+      rgba(4, 6, 8, 0.05) 35%,
+      rgba(4, 6, 8, 0.75) 68%,
+      rgba(4, 6, 8, 0.98) 100%
+    );
+}
+
+
+/* TEXTE */
+
+.timeline-content {
+  position: absolute;
+
+  left: 25px;
+  right: 25px;
+  bottom: 25px;
+
+  z-index: 2;
+}
+
+.timeline-era {
+  display: inline-block;
+
+  margin-bottom: 9px;
+
+  color: var(--gold);
+
+  font-size: 9px;
+  font-weight: 700;
+
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.timeline-content h3 {
+  margin: 0 0 10px;
+
+  font-family: "Cinzel", serif;
+  font-size: 20px;
+  font-weight: 600;
+
+  line-height: 1.25;
+}
+
+.timeline-content p {
+  margin: 0;
+
+  color: rgba(242, 238, 229, 0.7);
+
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Les fiches liées à un article restent identiques aux autres cartes :
+   pas de soulignement ni de couleur de lien par défaut. */
+a.timeline-content {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.timeline-content:hover,
+a.timeline-content:focus-visible {
+  color: inherit;
+  text-decoration: none;
+}
+
+
+/* NODE : posé sur la ligne horizontale, sous la carte */
+
+.timeline-node {
+  position: absolute;
+
+  left: 50%;
+  bottom: 0;
+
+  z-index: 5;
+
+  width: 15px;
+  height: 15px;
+
+  transform: translateX(-50%) rotate(45deg);
+
+  border: 2px solid var(--gold);
+  border-radius: 2px;
+
+  background: var(--bg);
+
+  box-shadow:
+    0 0 0 5px var(--bg),
+    0 0 18px rgba(201, 164, 99, 0.18);
+}
+
+
+/* BARRE DE SCROLL : ligne pointillée segmentée par ère, avec le
+   personnage comme poignée. Cliquer ou saisir n'importe où sur la barre
+   déplace la frise ; le marcheur suit le pointeur. */
+
+.timeline-scrollbar {
+  --tl-tail: clamp(28px, 4vw, 110px);
+  --tl-h: 46px;
+  --tl-line-top: 23px;
+
+  position: relative;
+
+  width: min(1400px, calc(100% - 80px));
+  height: var(--tl-h);
+
+  margin: 20px auto 0;
+
+  cursor: grab;
+
+  touch-action: none;
+
+  transition: opacity 0.3s ease;
+}
+
+.timeline-scrollbar.is-dragging {
+  cursor: grabbing;
+}
+
+/* segments pointillés : un par ère, dans la couleur de l'âge */
+
+.timeline-scrollbar-line {
+  position: absolute;
+
+  left: calc(-1 * var(--tl-tail));
+  right: calc(-1 * var(--tl-tail));
+  top: var(--tl-line-top);
+
+  display: flex;
+
+  height: 0;
+}
+
+/* Queues en fondu : le pointillé reste pleinement visible sur toute la
+   barre, et se prolonge seulement au-delà (hors de la barre) en fondu
+   jusqu'à sa disparition. On masque les queues avec un dégradé de la
+   couleur de fond — pas de mask-image (var() non résolu dans les masques
+   rendait la ligne invisible). */
+.timeline-scrollbar::before,
+.timeline-scrollbar::after {
+  content: "";
+
+  position: absolute;
+  top: var(--tl-line-top);
+
+  z-index: 2;
+
+  width: var(--tl-tail);
+  height: 2px;
+
+  transform: translateY(-50%);
+
+  pointer-events: none;
+}
+
+.timeline-scrollbar::before {
+  left: calc(-1 * var(--tl-tail));
+
+  background: linear-gradient(to right, var(--bg) 0%, rgba(9, 12, 15, 0) 100%);
+}
+
+.timeline-scrollbar::after {
+  right: calc(-1 * var(--tl-tail));
+
+  background: linear-gradient(to left, var(--bg) 0%, rgba(9, 12, 15, 0) 100%);
+}
+
+.timeline-scrollbar-line span {
+  display: block;
+
+  height: 0;
+
+  border-top: 2px dashed;
+
+  opacity: 0.9;
+}
+
+/* Logo de l'ère centré sur la ligne pointillée, dans un médaillon
+   circulaire doré, au début de chaque segment (sous le personnage qui se
+   balade sur les pointillés). `left` est fixé en % par le moteur. */
+.tl-logo {
+  position: absolute;
+
+  /* Centré sur la ligne pointillée. */
+  top: calc(var(--tl-line-top) - 17px);
+
+  z-index: 3;
+
+  width: 34px;
+  height: 34px;
+
+  box-sizing: border-box;
+  padding: 4px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(201, 164, 99, 0.6);
+
+  background:
+    radial-gradient(circle at 50% 28%, rgba(201, 164, 99, 0.2), transparent 62%),
+    #0d1116;
+
+  /* Halo sombre : coupe proprement le pointillé autour du médaillon. */
+  box-shadow:
+    0 0 0 4px var(--bg, #090c0f),
+    0 0 14px rgba(201, 164, 99, 0.22);
+
+  object-fit: contain;
+
+  pointer-events: none;
+}
+
+.timeline-scrollbar-line span.tl-seg-primitif {
+  border-top-color: var(--primitif-violet);
+}
+
+.timeline-scrollbar-line span.tl-seg-dofus {
+  border-top-color: var(--dofus-amber);
+}
+
+.timeline-scrollbar-line span.tl-seg-wakfu {
+  border-top-color: var(--wakfu-teal);
+}
+
+.timeline-scrollbar-line span.tl-seg-waven {
+  border-top-color: var(--waven-blue);
+}
+
+
+/* CURSEUR : le petit marcheur est posé sur la barre de scroll, les
+   pieds sur la ligne pointillée. */
+
+.timeline-cursor {
+  position: absolute;
+
+  left: 0;
+  bottom: calc(var(--tl-h) - var(--tl-line-top) - 6px);
+
+  z-index: 6;
+
+  width: 58px;
+  height: 58px;
+
+  transform: translateX(var(--cursor-x, 0px));
+
+  will-change: transform;
+
+  transition: transform 0.12s linear;
+}
+
+.timeline-cursor img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  /* Le fond noir de l'image se fond dans le fond sombre de la frise. */
+  mix-blend-mode: screen;
+
+  cursor: inherit;
+
+  filter:
+    drop-shadow(0 0 6px rgba(201, 164, 99, 0.25));
+
+  animation: timeline-walk 0.55s linear infinite;
+}
+
+.timeline-cursor.is-dragging {
+  transition: none;
+}
+
+@keyframes timeline-walk {
+  0%, 100% {
+    transform: translateY(0) rotate(-1.5deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(1.5deg);
+  }
+}
+
+
+/* HOVER */
+
+.timeline-item:hover .timeline-card {
+  transform: translateY(-5px);
+
+  border-color: rgba(201, 164, 99, 0.3);
+
+  box-shadow:
+    0 25px 50px rgba(0, 0, 0, 0.32);
+}
+
+.timeline-item:hover .timeline-card img {
+  transform: scale(1.045);
+}
+
+.timeline-item:hover .timeline-card::after {
+  border-color: rgba(201, 164, 99, 0.14);
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .krosmoz-timeline {
+    padding: 35px 0 20px;
+  }
+
+  .timeline-header {
+    width: calc(100% - 40px);
+    margin-bottom: 35px;
+  }
+
+  .timeline-tiles {
+    grid-template-columns: repeat(2, 140px);
+    gap: 1rem;
+  }
+
+  .timeline-heading {
+    gap: 1.4rem;
+  }
+
+  .timeline-heading h2 {
+    letter-spacing: 0.28em;
+  }
+
+  .timeline-heading h2::before {
+    left: calc(-1 * 2rem);
+  }
+
+  .timeline-heading h2::after {
+    right: calc(-1 * 2rem);
+  }
+
+  .timeline-scroll {
+    padding:
+      15px 20px
+      15px;
+  }
+
+  .timeline-scrollbar {
+    width: calc(100% - 40px);
+    --tl-h: 40px;
+    --tl-line-top: 20px;
+
+    margin-top: 18px;
+  }
+
+  .tl-logo {
+    top: calc(var(--tl-line-top) - 14px);
+
+    width: 28px;
+    height: 28px;
+
+    padding: 3px;
+  }
+
+  .timeline-cursor {
+    width: 48px;
+    height: 48px;
+  }
+
+  .timeline-track {
+    gap: 15px;
+  }
+
+  .timeline-item {
+    flex-basis: 280px;
+  }
+
+  .timeline-card {
+    height: 390px;
+  }
+
+  .timeline-content {
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+  }
+
+  .timeline-content h3 {
+    font-size: 18px;
+  }
+
+  .timeline-content p {
+    font-size: 12px;
+  }
+}
+
+
+/* Tuile du mode courant (HISTOIRE / ŒUVRES) : halo irisé persistant,
+   comme au survol, pour indiquer la frise affichée. */
+.timeline-tile.is-active .timeline-tile-icon::before {
+  opacity: 0.62;
+  transform: scale(1);
+}
+
+.timeline-tile.is-active .timeline-tile-icon::after {
+  opacity: 0.82;
+}
+
+/* Scrollbar de page masquée : la scrollbar native est peinte par le
+   navigateur au-dessus de tout contenu — elle créait une bande vide à droite
+   pendant la transition cascade. En la masquant, la couverture couvre
+   l'écran bord à bord ; le défilement reste possible (molette, clavier,
+   glisser). La frise masque déjà sa propre scrollbar horizontale. Ciblée
+   sur html ET body (!important) : selon la propagation d'overflow du
+   navigateur, la scrollbar peut appartenir à l'un ou l'autre. */
+html,
+body {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+/* BAS DE PAGE — compacte l'espace entre la frise, le bouton de
+   contribution et le pied de page (styles injectés par legal-notice.js). */
+main > .krosmoz-page-actions {
+  margin-top: clamp(0.9rem, 2vw, 1.4rem);
+}
+
+main .krosmoz-page-share {
+  margin-top: 0.9rem;
+}
+
+body > .krosmoz-legal-notice {
+  margin-top: 1rem;
+  padding-top: 0.7rem;
+}

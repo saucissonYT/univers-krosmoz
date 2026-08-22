@@ -1,0 +1,234 @@
+:root {
+  --kf-gold: #d7b56c;
+  --kf-gold-soft: #f0d892;
+  --kf-ink: #07070d;
+  --kf-panel: rgba(10, 12, 18, 0.84);
+  --kf-line: rgba(215, 181, 108, 0.28);
+  --kf-text: #fff7df;
+  --kf-muted: #b8aa92;
+  --kf-teal: #35d0bb;
+}
+
+.kf-crop-page {
+  min-height: 100vh;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(5, 6, 12, 0.96), rgba(6, 8, 15, 0.82), rgba(5, 6, 12, 0.98)),
+    url("../../assets/jeux/krosmoz-fighting.webp") center top / cover fixed no-repeat;
+  color: var(--kf-text);
+  font-family: "Cinzel", serif;
+}
+
+.kf-crop-shell {
+  width: min(1480px, calc(100% - 1.5rem));
+  height: calc(100vh - 5.8rem);
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 1rem;
+  margin: 0 auto;
+  padding: 1rem 0;
+}
+
+.kf-crop-top {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+}
+
+.kf-crop-top a,
+.kf-crop-button,
+.kf-crop-tabs button,
+.kf-crop-gabarits button {
+  border: 1px solid rgba(240, 216, 146, 0.42);
+  background: rgba(5, 7, 12, 0.62);
+  color: var(--kf-text);
+  cursor: pointer;
+  font-family: "Cinzel", serif;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.kf-crop-top a {
+  padding: 0.7rem 0.9rem;
+}
+
+.kf-crop-top h1 {
+  margin: 0;
+  color: var(--kf-text);
+  font-family: "Cinzel Decorative", "Cinzel", serif;
+  font-size: clamp(1.4rem, 3vw, 2.6rem);
+  text-align: center;
+}
+
+.kf-crop-layout {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(260px, 340px) minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.kf-crop-list,
+.kf-crop-workspace,
+.kf-crop-controls {
+  border: 1px solid var(--kf-line);
+  background: var(--kf-panel);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.36);
+}
+
+.kf-crop-list {
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  overflow: hidden;
+}
+
+.kf-crop-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.kf-crop-tabs button {
+  min-height: 42px;
+}
+
+.kf-crop-tabs button.is-active {
+  color: var(--kf-teal);
+}
+
+.kf-crop-items {
+  display: grid;
+  align-content: start;
+  gap: 0.45rem;
+  overflow: auto;
+  padding: 0.75rem;
+}
+
+.kf-crop-item {
+  min-height: 58px;
+  display: grid;
+  grid-template-columns: 46px minmax(0, 1fr);
+  gap: 0.65rem;
+  align-items: center;
+  border: 1px solid rgba(240, 216, 146, 0.14);
+  background: rgba(0, 0, 0, 0.24);
+  color: var(--kf-text);
+  cursor: pointer;
+  font-family: "Cinzel", serif;
+  text-align: left;
+}
+
+.kf-crop-item.is-active {
+  border-color: var(--kf-teal);
+}
+
+.kf-crop-item img {
+  width: 46px;
+  height: 58px;
+  object-fit: cover;
+}
+
+.kf-crop-workspace {
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 340px);
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.kf-crop-gabarits {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.kf-crop-gabarits button {
+  min-height: 38px;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.78rem;
+}
+
+.kf-crop-gabarits button.is-active {
+  border-color: var(--kf-teal);
+  color: var(--kf-teal);
+}
+
+.kf-crop-stage {
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+/* Le ratio est réglé en JS selon le gabarit (16:9, 3:2, 4:3, 1:1, 2:3). */
+.kf-crop-stage canvas {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  display: block;
+  cursor: grab;
+  touch-action: none;
+}
+
+.kf-crop-stage canvas:active {
+  cursor: grabbing;
+}
+
+.kf-crop-controls {
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.kf-crop-controls strong,
+.kf-crop-controls span {
+  display: block;
+}
+
+.kf-crop-controls span,
+.kf-crop-controls p {
+  color: var(--kf-muted);
+  font-family: "Crimson Text", Georgia, serif;
+}
+
+.kf-crop-controls label {
+  display: grid;
+  gap: 0.45rem;
+  color: var(--kf-gold-soft);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.kf-crop-controls input {
+  width: 100%;
+}
+
+.kf-crop-actions {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.kf-crop-button {
+  min-height: 44px;
+}
+
+.kf-crop-button.is-primary {
+  border-color: rgba(53, 208, 187, 0.58);
+  color: var(--kf-teal);
+}
+
+@media (max-width: 880px) {
+  .kf-crop-layout,
+  .kf-crop-workspace {
+    grid-template-columns: 1fr;
+  }
+}

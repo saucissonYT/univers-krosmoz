@@ -1,0 +1,3799 @@
+[
+  {
+    "slug": "adamai",
+    "nom": "Adamaï",
+    "image": "/assets/personnages/cartes/adamai.webp",
+    "lien": "/pages/personnages/adamai",
+    "sexe": "Inconnu",
+    "classe": "DRAGON ÉLIATROPE",
+    "role": "Frère jumeau de Yugo",
+    "groupe": [
+      "Confrérie du Tofu",
+      "Éliatrope primordial"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "aerafal",
+    "nom": "Aerafal",
+    "image": "/assets/personnages/cartes/aerafal.webp",
+    "lien": "/pages/personnages/aerafal",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Dragon élémentaire de l’air",
+    "groupe": [
+      "Dragon primordial"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "agard",
+    "nom": "Agard",
+    "image": "/assets/personnages/cartes/agard.webp",
+    "lien": "/pages/personnages/agard",
+    "sexe": "Inconnu",
+    "classe": "FORGELANCE",
+    "role": "Successeur de Lancedur",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Lancedur"
+    ]
+  },
+  {
+    "slug": "aguabrial",
+    "nom": "Aguabrial",
+    "image": "/assets/personnages/cartes/aguabrial.webp",
+    "lien": "/pages/personnages/aguabrial",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Dragon élémentaire de l’eau",
+    "groupe": [
+      "Dragon primordial"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "alibert",
+    "nom": "Alibert",
+    "image": "/assets/personnages/cartes/alibert.webp",
+    "lien": "/pages/personnages/alibert",
+    "sexe": "Inconnu",
+    "classe": "ÉNUTROF",
+    "role": "Père adoptif de Yugo",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "allister",
+    "nom": "Allister",
+    "image": "/assets/personnages/cartes/allister.webp",
+    "lien": "/pages/personnages/allister",
+    "sexe": "Inconnu",
+    "classe": "FÉCA",
+    "role": "Souverain du Royaume d’Amakna",
+    "groupe": [
+      "Héros",
+      "Mythe & Légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "amalia-sheran-sharm",
+    "nom": "Amalia Sheran Sharm",
+    "image": "/assets/personnages/cartes/amalia-sheran-sharm.webp",
+    "lien": "/pages/personnages/amalia-sheran-sharm",
+    "sexe": "Inconnu",
+    "classe": "SADIDA",
+    "role": "Reine du Royaume Sadida",
+    "groupe": [
+      "Confrérie du Tofu",
+      "Famille Sheran Sharm"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "amayiro",
+    "nom": "Amayiro",
+    "image": "/assets/personnages/cartes/amayiro.webp",
+    "lien": "/pages/personnages/amayiro",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Chef de la milice bontarienne",
+    "groupe": [
+      "Bontarien"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "anathar",
+    "nom": "Anathar",
+    "image": "/assets/personnages/cartes/anathar.webp",
+    "lien": "/pages/personnages/anathar",
+    "sexe": "Inconnu",
+    "classe": "SHUSHU",
+    "role": "Commandant des armées shushu",
+    "groupe": [
+      "Ennemis",
+      "Shushu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "armant-sheran-sharm",
+    "nom": "Armant Sheran Sharm",
+    "image": "/assets/personnages/cartes/armant-sheran-sharm.webp",
+    "lien": "/pages/personnages/armant-sheran-sharm",
+    "sexe": "Inconnu",
+    "classe": "SADIDA",
+    "role": "Roi du Royaume Sadida",
+    "groupe": [
+      "Famille Sheran Sharm"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "arpagone",
+    "nom": "Arpagone",
+    "image": "/assets/personnages/cartes/arpagone.webp",
+    "lien": "/pages/personnages/arpagone",
+    "sexe": "Inconnu",
+    "classe": "ÉNUTROF",
+    "role": "philanthrope",
+    "groupe": [
+      "Demi-dieu",
+      "Fratrie"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "arty",
+    "nom": "Arty",
+    "image": "/assets/personnages/cartes/arty.webp",
+    "lien": "/pages/personnages/arty",
+    "sexe": "Inconnu",
+    "classe": "FÉCA",
+    "role": "L'identité secrète d'Ignemikhal",
+    "groupe": [
+      "Dragon primordial"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "atcham-crepin",
+    "nom": "Atcham Crépin",
+    "image": "/assets/personnages/cartes/atcham-crepin.webp",
+    "lien": "/pages/personnages/atcham-crepin",
+    "sexe": "Inconnu",
+    "classe": "ÉCAFLIP",
+    "role": "Assassin",
+    "groupe": [
+      "Crépin"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série",
+      "Dofus le film"
+    ]
+  },
+  {
+    "slug": "atone",
+    "nom": "Atone",
+    "image": "/assets/personnages/cartes/atone.webp",
+    "lien": "/pages/personnages/atone",
+    "sexe": "Inconnu",
+    "classe": "ÉLIOTROPE",
+    "role": "À la recherche d'émotions",
+    "groupe": [
+      "Ennemis",
+      "Fratrie",
+      "Éliotropes"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "aurora",
+    "nom": "Aurora",
+    "image": "/assets/personnages/cartes/aurora.webp",
+    "lien": "/pages/personnages/aurora",
+    "sexe": "Inconnu",
+    "classe": "OSAMODAS",
+    "role": "Princesse Osamodas",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "az",
+    "nom": "Az",
+    "image": "/assets/personnages/cartes/az.webp",
+    "lien": "/pages/personnages/az",
+    "sexe": "Inconnu",
+    "classe": "MONSTRE",
+    "role": "Messager draconique",
+    "groupe": [
+      "Confrérie du Tofu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "bakara-jurgen",
+    "nom": "Bakara Jurgen",
+    "image": "/assets/personnages/cartes/bakara-jurgen.webp",
+    "lien": "/pages/personnages/bakara-jurgen",
+    "sexe": "Inconnu",
+    "classe": "HUPPERMAGE",
+    "role": "L'huppermage de génie",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Dofus le film"
+    ]
+  },
+  {
+    "slug": "balance-krosmique",
+    "nom": "Balance Krosmique",
+    "image": "/assets/personnages/cartes/balance-krosmique.webp",
+    "lien": "/pages/personnages/balance-krosmique",
+    "sexe": "Inconnu",
+    "classe": "HUPPERMAGE",
+    "role": "Gardienne de l'équilibre",
+    "groupe": [
+      "Dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "balthazar",
+    "nom": "Baltazar",
+    "image": "/assets/personnages/cartes/balthazar.webp",
+    "lien": "/pages/personnages/balthazar",
+    "sexe": "Inconnu",
+    "classe": "DRAGON ÉLIATROPE",
+    "role": "Protecteur des enfants éliatropes",
+    "groupe": [
+      "Éliatrope primordial"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "belladone",
+    "nom": "Belladone",
+    "image": "/assets/personnages/cartes/belladone.webp",
+    "lien": "/pages/personnages/belladone",
+    "sexe": "Inconnu",
+    "classe": "ÉNIRIPSA",
+    "role": "Gardienne de la chambre des maléfices",
+    "groupe": [
+      "Mythe & légende",
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Lancedur"
+    ]
+  },
+  {
+    "slug": "bellodana",
+    "nom": "Bellodana",
+    "image": "/assets/personnages/cartes/bellodana.webp",
+    "lien": "/pages/personnages/bellodana",
+    "sexe": "Inconnu",
+    "classe": "SADIDA",
+    "role": "Poupée du Dofus Ébène",
+    "groupe": [
+      "Poupée de Sadida"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "bethel-akarna",
+    "nom": "Bethel Akarna",
+    "image": "/assets/personnages/cartes/bethel-akarna.webp",
+    "lien": "/pages/personnages/bethel-akarna",
+    "sexe": "Inconnu",
+    "classe": "OSAMODAS",
+    "role": "Mage déchu de Koutoulou",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "biste",
+    "nom": "Biste",
+    "image": "/assets/personnages/cartes/biste.webp",
+    "lien": "/pages/personnages/biste",
+    "sexe": "Inconnu",
+    "classe": "IOP",
+    "role": "Guerrière au grand cœur",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Lancedur"
+    ]
+  },
+  {
+    "slug": "bolgrot",
+    "nom": "Bolgrot",
+    "image": "/assets/personnages/cartes/bolgrot.webp",
+    "lien": "/pages/personnages/bolgrot",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "De monstre héros",
+    "groupe": [
+      "Héros",
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "bordegann",
+    "nom": "Bordegann",
+    "image": "/assets/personnages/cartes/bordegann.webp",
+    "lien": "/pages/personnages/bordegann",
+    "sexe": "Inconnu",
+    "classe": "FORGELANCE",
+    "role": "Gardien de la fontaine maudite",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "bouillon",
+    "nom": "Bouillon",
+    "image": "/assets/personnages/cartes/bouillon.webp",
+    "lien": "/pages/personnages/bouillon",
+    "sexe": "Inconnu",
+    "classe": "ÉLIOTROPE",
+    "role": "Le plus fort des Éliotropes",
+    "groupe": [
+      "Ennemis",
+      "Fratrie",
+      "Éliotropes"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "bowisse",
+    "nom": "Bowisse",
+    "image": "/assets/personnages/cartes/bowisse.webp",
+    "lien": "/pages/personnages/bowisse",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Grand Maître de l'Ordre du Cul Botté",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "brouce-boulgoure",
+    "nom": "Brouce Boulgoure",
+    "image": "/assets/personnages/cartes/brouce-boulgoure.webp",
+    "lien": "/pages/personnages/brouce-boulgoure",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Bûcheron légendaire d'Amakna",
+    "groupe": [
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "brumaire",
+    "nom": "Brumaire",
+    "image": "/assets/personnages/cartes/brumaire.webp",
+    "lien": "/pages/personnages/brumaire",
+    "sexe": "Inconnu",
+    "classe": "Gardien des mois",
+    "role": "Protecteur du mois de Novamaire",
+    "groupe": [
+      "Brakmarien",
+      "Protecteur"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "brumen-tinctorias",
+    "nom": "Brumen Tinctorias",
+    "image": "/assets/personnages/cartes/brumen-tinctorias.webp",
+    "lien": "/pages/personnages/brumen-tinctorias",
+    "sexe": "Inconnu",
+    "classe": "ÉNIRIPSA",
+    "role": "Alchimiste hanté par la mort de Sacha",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "bump",
+    "nom": "Bump",
+    "image": "/assets/personnages/cartes/bump.webp",
+    "lien": "/pages/personnages/bump",
+    "sexe": "Inconnu",
+    "classe": "FÉCA",
+    "role": "Collectionneur de slips",
+    "groupe": [
+      "Fratrie",
+      "Demi-dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "cadence",
+    "nom": "Cadence",
+    "image": "/assets/personnages/cartes/cadence.webp",
+    "lien": "/pages/personnages/cadence",
+    "sexe": "Inconnu",
+    "classe": "XÉLOR",
+    "role": "Le regret de Lancedur",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Lancedur"
+    ]
+  },
+  {
+    "slug": "captain-amakna",
+    "nom": "Captain Amakna",
+    "image": "/assets/personnages/cartes/captain-amakna.webp",
+    "lien": "/pages/personnages/captain-amakna",
+    "sexe": "Inconnu",
+    "classe": "IOP",
+    "role": "Protecteur du royaume d'Allister",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "chaille",
+    "nom": "Chaille",
+    "image": "/assets/personnages/cartes/chaille.webp",
+    "lien": "/pages/personnages/chaille",
+    "sexe": "Inconnu",
+    "classe": "OUGINAK",
+    "role": "L'eclaireur de Lancedur",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Lancedur"
+    ]
+  },
+  {
+    "slug": "chene-mou",
+    "nom": "Chêne Mou",
+    "image": "/assets/personnages/cartes/chene-mou.webp",
+    "lien": "/pages/personnages/chene-mou",
+    "sexe": "Inconnu",
+    "classe": "MONSTRE",
+    "role": "Gardien des forêts",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série",
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "chevalier-justice",
+    "nom": "Chevalier Justice",
+    "image": "/assets/personnages/cartes/chevalier-justice.webp",
+    "lien": "/pages/personnages/chevalier-justice",
+    "sexe": "Inconnu",
+    "classe": "IOP",
+    "role": "Chasseur de Shushus",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "chibi",
+    "nom": "Chibi",
+    "image": "/assets/personnages/cartes/chibi.webp",
+    "lien": "/pages/personnages/chibi",
+    "sexe": "Inconnu",
+    "classe": "ÉLIATROPE",
+    "role": "Premier roi des Éliatropes",
+    "groupe": [
+      "Éliatrope primordial"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "cire-momore",
+    "nom": "Cire Momore",
+    "image": "/assets/personnages/cartes/cire-momore.webp",
+    "lien": "/pages/personnages/cire-momore",
+    "sexe": "Inconnu",
+    "classe": "MAUDIT",
+    "role": "La mort inéluctable",
+    "groupe": [
+      "Mythe & légende",
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Lancedur"
+    ]
+  },
+  {
+    "slug": "cleophee",
+    "nom": "Cléophée",
+    "image": "/assets/personnages/cartes/cleophee.webp",
+    "lien": "/pages/personnages/cleophee",
+    "sexe": "Inconnu",
+    "classe": "CRA",
+    "role": "Archère Cra",
+    "groupe": [
+      "Famille d'Évangelyne"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "comte-harebourg",
+    "nom": "Comte Harebourg",
+    "image": "/assets/personnages/cartes/comte-harebourg.webp",
+    "lien": "/pages/personnages/comte-harebourg",
+    "sexe": "Inconnu",
+    "classe": "XÉLOR",
+    "role": "Comte de Frigost",
+    "groupe": [
+      "Demi-dieu",
+      "Fratrie"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série",
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "coqueline",
+    "nom": "Coqueline",
+    "image": "/assets/personnages/cartes/coqueline.webp",
+    "lien": "/pages/personnages/coqueline",
+    "sexe": "Inconnu",
+    "classe": "OSAMODAS",
+    "role": "Protectrice de la faune du monde",
+    "groupe": [
+      "Demi-dieu",
+      "Fratrie"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "corbeau-noir",
+    "nom": "Corbeau Noir",
+    "image": "/assets/personnages/cartes/corbeau-noir.webp",
+    "lien": "/pages/personnages/corbeau-noir",
+    "sexe": "Inconnu",
+    "classe": "OSAMODAS",
+    "role": "La face cachée de Kabrok",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "cornu-mollu",
+    "nom": "Cornu Mollu",
+    "image": "/assets/personnages/cartes/cornu-mollu.webp",
+    "lien": "/pages/personnages/cornu-mollu",
+    "sexe": "Inconnu",
+    "classe": "SADIDA/IOP",
+    "role": "L’Ultime dieu maudit",
+    "groupe": [
+      "Dieu",
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "crocoburio",
+    "nom": "Crocoburio",
+    "image": "/assets/personnages/cartes/crocoburio.webp",
+    "lien": "/pages/personnages/crocoburio",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Le conquérant des Crocodailles",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "croulaklakoss",
+    "nom": "Croulaklakoss",
+    "image": "/assets/personnages/cartes/croulaklakoss.webp",
+    "lien": "/pages/personnages/croulaklakoss",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Dragon blanc",
+    "groupe": [
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "echo",
+    "nom": "Dame Echo",
+    "image": "/assets/personnages/cartes/echo.webp",
+    "lien": "/pages/personnages/echo",
+    "sexe": "Inconnu",
+    "classe": "ÉNIRIPSA",
+    "role": "Amante d’Oropo",
+    "groupe": [
+      "Demi-dieu",
+      "Ennemis",
+      "Fratrie des Oubliés"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "danathor",
+    "nom": "Danathor",
+    "image": "/assets/personnages/cartes/danathor.webp",
+    "lien": "/pages/personnages/danathor",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Intendant de Bonta",
+    "groupe": [
+      "Bontarien"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "dardondakal",
+    "nom": "Dardondakal",
+    "image": "/assets/personnages/cartes/dardondakal.webp",
+    "lien": "/pages/personnages/dardondakal",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Dragon Blanc",
+    "groupe": [
+      "Dragon primordial"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série",
+      "Dofus le film"
+    ]
+  },
+  {
+    "slug": "dark-vlad",
+    "nom": "Dark Vlad",
+    "image": "/assets/personnages/cartes/dark-vlad.webp",
+    "lien": "/pages/personnages/dark-vlad",
+    "sexe": "Inconnu",
+    "classe": "IOP",
+    "role": "La face sombre de Goultard",
+    "groupe": [
+      "Fratrie",
+      "Demi-dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "dathura",
+    "nom": "Dathura",
+    "image": "/assets/personnages/cartes/dathura.webp",
+    "lien": "/pages/personnages/dathura",
+    "sexe": "Inconnu",
+    "classe": "SADIDA",
+    "role": "Poupée Divine",
+    "groupe": [
+      "Poupée de Sadida"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "deesse-cra",
+    "nom": "Déesse Cra",
+    "image": "/assets/personnages/cartes/deesse-cra.webp",
+    "lien": "/pages/personnages/deesse-cra",
+    "sexe": "Inconnu",
+    "classe": "CRA",
+    "role": "Déesse du jugement et de la précision",
+    "groupe": [
+      "Dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série",
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "deesse-eniripsa",
+    "nom": "Déesse Éniripsa",
+    "image": "/assets/personnages/cartes/deesse-eniripsa.webp",
+    "lien": "/pages/personnages/deesse-eniripsa",
+    "sexe": "Inconnu",
+    "classe": "ÉNIRIPSA",
+    "role": "Déesse du soin",
+    "groupe": [
+      "Dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série",
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "deesse-feca",
+    "nom": "Déesse Féca",
+    "image": "/assets/personnages/cartes/deesse-feca.webp",
+    "lien": "/pages/personnages/deesse-feca",
+    "sexe": "Inconnu",
+    "classe": "FÉCA",
+    "role": "Déesse de la protection",
+    "groupe": [
+      "Dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série",
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "deesse-panda",
+    "nom": "Déesse Panda",
+    "image": "/assets/personnages/cartes/deesse-panda.webp",
+    "lien": "/pages/personnages/deesse-panda",
+    "sexe": "Inconnu",
+    "classe": "PANDAWA",
+    "role": "Déesse de la fête",
+    "groupe": [
+      "Dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série",
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "deesse-sacrieur",
+    "nom": "Déesse Sacrieur",
+    "image": "/assets/personnages/cartes/deesse-sacrieur.webp",
+    "lien": "/pages/personnages/deesse-sacrieur",
+    "sexe": "Inconnu",
+    "classe": "SACRIEUR",
+    "role": "Déesse de la souffrance",
+    "groupe": [
+      "Dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série",
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "desperia",
+    "nom": "Desperia",
+    "image": "/assets/personnages/cartes/desperia.webp",
+    "lien": "/pages/personnages/desperia",
+    "sexe": "Inconnu",
+    "classe": "ÉLIOTROPE",
+    "role": "L'espionne d'Oropo",
+    "groupe": [
+      "Ennemis",
+      "Fratrie",
+      "Éliotropes"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "dieu-ecaflip",
+    "nom": "Dieu Écaflip",
+    "image": "/assets/personnages/cartes/dieu-ecaflip.webp",
+    "lien": "/pages/personnages/dieu-ecaflip",
+    "sexe": "Inconnu",
+    "classe": "ÉCAFLIP",
+    "role": "Dieu du hasard",
+    "groupe": [
+      "Dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série",
+      "Dofus",
+      "Dofus aux trésors de Kérubim"
+    ]
+  },
+  {
+    "slug": "dieu-enutrof",
+    "nom": "Dieu Énutrof",
+    "image": "/assets/personnages/cartes/dieu-enutrof.webp",
+    "lien": "/pages/personnages/dieu-enutrof",
+    "sexe": "Inconnu",
+    "classe": "ÉNUTROF",
+    "role": "Dieu de la richesse",
+    "groupe": [
+      "Dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série",
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "dieu-iop",
+    "nom": "Dieu Iop",
+    "image": "/assets/personnages/cartes/dieu-iop.webp",
+    "lien": "/pages/personnages/dieu-iop",
+    "sexe": "Inconnu",
+    "classe": "IOP",
+    "role": "Dieu de la bravoure et du combat",
+    "groupe": [
+      "Dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série",
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "dieu-osamodas",
+    "nom": "Dieu Osamodas",
+    "image": "/assets/personnages/cartes/dieu-osamodas.webp",
+    "lien": "/pages/personnages/dieu-osamodas",
+    "sexe": "Inconnu",
+    "classe": "OSAMODAS",
+    "role": "Dieu des créatures",
+    "groupe": [
+      "Dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série",
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "dieu-ouginak",
+    "nom": "Dieu Ouginak",
+    "image": "/assets/personnages/cartes/dieu-ouginak.webp",
+    "lien": "/pages/personnages/dieu-ouginak",
+    "sexe": "Inconnu",
+    "classe": "OUGINAK",
+    "role": "Dieu de la chasse",
+    "groupe": [
+      "Dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "dieu-sadida",
+    "nom": "Dieu Sadida",
+    "image": "/assets/personnages/cartes/dieu-sadida.webp",
+    "lien": "/pages/personnages/dieu-sadida",
+    "sexe": "Inconnu",
+    "classe": "SADIDA",
+    "role": "Dieu des plantes",
+    "groupe": [
+      "Dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série",
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "dieu-sram",
+    "nom": "Dieu Sram",
+    "image": "/assets/personnages/cartes/dieu-sram.webp",
+    "lien": "/pages/personnages/dieu-sram",
+    "sexe": "Inconnu",
+    "classe": "SRAM",
+    "role": "Dieu des ombres",
+    "groupe": [
+      "Dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série",
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "dieu-xelor",
+    "nom": "Dieu Xélor",
+    "image": "/assets/personnages/cartes/dieu-xelor.webp",
+    "lien": "/pages/personnages/dieu-xelor",
+    "sexe": "Inconnu",
+    "classe": "XÉLOR",
+    "role": "Dieu du Temps",
+    "groupe": [
+      "Dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série",
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "djaul",
+    "nom": "Djaul",
+    "image": "/assets/personnages/cartes/djaul-2026.webp",
+    "lien": "/pages/personnages/djaul",
+    "sexe": "Inconnu",
+    "classe": "Shushu, Gardien des mois",
+    "role": "Gardien de Descendre",
+    "groupe": [
+      "Brakmarien",
+      "Shushu",
+      "Protecteur"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "dodge",
+    "nom": "Dodge",
+    "image": "/assets/personnages/cartes/dodge.webp",
+    "lien": "/pages/personnages/dodge",
+    "sexe": "Inconnu",
+    "classe": "ÉCAFLIP",
+    "role": "Marinier et joueur d'Ecaflip",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "draconiros",
+    "nom": "Draconiros",
+    "image": "/assets/personnages/cartes/draconiros.webp",
+    "lien": "/pages/personnages/draconiros",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Maître des rêves",
+    "groupe": [
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "draegnerys",
+    "nom": "Draegnerys",
+    "image": "/assets/personnages/cartes/draegnerys.webp",
+    "lien": "/pages/personnages/draegnerys",
+    "sexe": "Inconnu",
+    "classe": "OSAMODAS",
+    "role": "Gardienne des Dragoeufs",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "dragon-cochon",
+    "nom": "Dragon Cochon",
+    "image": "/assets/personnages/cartes/dragon-cochon.webp",
+    "lien": "/pages/personnages/dragon-cochon",
+    "sexe": "Inconnu",
+    "classe": "MONSTRE",
+    "role": "Moitié dragon moitié cochon",
+    "groupe": [
+      "Ennemis",
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "dramak",
+    "nom": "Dramak",
+    "image": "/assets/personnages/cartes/dramak.webp",
+    "lien": "/pages/personnages/dramak",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Le Maître des pantins",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "drill",
+    "nom": "Drill",
+    "image": "/assets/personnages/cartes/drill.webp",
+    "lien": "/pages/personnages/drill",
+    "sexe": "Inconnu",
+    "classe": "OSAMODAS",
+    "role": "Gardien du Sanctuaire du Dragon",
+    "groupe": [
+      "Protecteur"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "ecaron",
+    "nom": "Ecaron",
+    "image": "/assets/personnages/cartes/ecaron.webp",
+    "lien": "/pages/personnages/ecaron",
+    "sexe": "Inconnu",
+    "classe": "ÉCAFLIP",
+    "role": "Voyageur aux neuf vies",
+    "groupe": [
+      "Demi-dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "efrim",
+    "nom": "Efrim",
+    "image": "/assets/personnages/cartes/efrim.webp",
+    "lien": "/pages/personnages/efrim",
+    "sexe": "Inconnu",
+    "classe": "DRAGON ÉLIATROPE",
+    "role": "Dragon Éliatrope nécrome",
+    "groupe": [
+      "Éliatrope primordial",
+      "Nécromes"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "elaine-encre-noir",
+    "nom": "Elaine & Encre noir",
+    "image": "/assets/personnages/cartes/elaine-encre-noir.webp",
+    "lien": "/pages/personnages/elaine-encre-noir",
+    "sexe": "Inconnu",
+    "classe": "ROUBLARD",
+    "role": "Le rêve de pirate",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "elante",
+    "nom": "Élante",
+    "image": "/assets/personnages/cartes/elante.webp",
+    "lien": "/pages/personnages/elante",
+    "sexe": "Inconnu",
+    "classe": "MONSTRE",
+    "role": "Joyau du sanctuaire d’Yrehn",
+    "groupe": [
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Waven",
+      "Bestiale"
+    ]
+  },
+  {
+    "slug": "elely-de-percedal",
+    "nom": "Elely de Percedal",
+    "image": "/assets/personnages/cartes/elely-de-percedal.webp",
+    "lien": "/pages/personnages/elely-de-percedal",
+    "sexe": "Inconnu",
+    "classe": "IOP",
+    "role": "Jeune combattante Iop",
+    "groupe": [
+      "Famille Percedal"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "ereziah-melkewel",
+    "nom": "Ereziah Melkewel",
+    "image": "/assets/personnages/cartes/ereziah-melkewel.webp",
+    "lien": "/pages/personnages/ereziah-melkewel",
+    "sexe": "Inconnu",
+    "classe": "FÉCA",
+    "role": "Créateur des Multimen",
+    "groupe": [
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "evangelyne",
+    "nom": "Évangelyne",
+    "image": "/assets/personnages/cartes/evangelyne.webp",
+    "lien": "/pages/personnages/evangelyne",
+    "sexe": "Inconnu",
+    "classe": "CRA",
+    "role": "Archère",
+    "groupe": [
+      "Confrérie du Tofu",
+      "Famille Percedal",
+      "Famille d'Évangelyne"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "fallanster",
+    "nom": "Fallanster",
+    "image": "/assets/personnages/cartes/fallanster.webp",
+    "lien": "/pages/personnages/fallanster",
+    "sexe": "Inconnu",
+    "classe": "FÉCA",
+    "role": "Chef du Conseil d'Astrub",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "flopin-de-percedal",
+    "nom": "Flopin de Percedal",
+    "image": "/assets/personnages/cartes/flopin-de-percedal.webp",
+    "lien": "/pages/personnages/flopin-de-percedal",
+    "sexe": "Inconnu",
+    "classe": "CRA",
+    "role": "Apprenti Cra",
+    "groupe": [
+      "Famille Percedal"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "frida-mofette",
+    "nom": "Frida Mofette",
+    "image": "/assets/personnages/cartes/frida-mofette.webp",
+    "lien": "/pages/personnages/frida-mofette",
+    "sexe": "Inconnu",
+    "classe": "STEAMER",
+    "role": "Commandante de l'armée sufokienne",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "galanthe",
+    "nom": "Galanthe",
+    "image": "/assets/personnages/cartes/galanthe.webp",
+    "lien": "/pages/personnages/galanthe",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Épouse de Noximilien Colxen",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "ganymede",
+    "nom": "Ganymède",
+    "image": "/assets/personnages/cartes/ganymede.webp",
+    "lien": "/pages/personnages/ganymede",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Guide et pédagogue",
+    "groupe": [
+      "Mythe & Légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "gargandyas",
+    "nom": "Gargandyas",
+    "image": "/assets/personnages/cartes/gargandyas.webp",
+    "lien": "/pages/personnages/gargandyas",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Le Titan d'Osavora",
+    "groupe": [
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "gargoylone",
+    "nom": "Gargoylone",
+    "image": "/assets/personnages/cartes/gargoylone.webp",
+    "lien": "/pages/personnages/gargoylone",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Dragon noir",
+    "groupe": [
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "gein",
+    "nom": "Gein",
+    "image": "/assets/personnages/cartes/gein.webp",
+    "lien": "/pages/personnages/gein",
+    "sexe": "Inconnu",
+    "classe": "SRAM",
+    "role": "Assassin silencieux de Srambad",
+    "groupe": [
+      "Demi-dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "glip",
+    "nom": "Glip",
+    "image": "/assets/personnages/cartes/glip.webp",
+    "lien": "/pages/personnages/glip",
+    "sexe": "Inconnu",
+    "classe": "ÉLIATROPE",
+    "role": "Frère de Balthazar",
+    "groupe": [
+      "Éliatrope primordial"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "goultard",
+    "nom": "Goultard",
+    "image": "/assets/personnages/cartes/goultard.webp",
+    "lien": "/pages/personnages/goultard",
+    "sexe": "Inconnu",
+    "classe": "IOP",
+    "role": "Mentor de Tristepin",
+    "groupe": [
+      "Famille Percedal"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "grand-dragon",
+    "nom": "Grand Dragon",
+    "image": "/assets/personnages/cartes/grand-dragon.webp",
+    "lien": "/pages/personnages/grand-dragon",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Entité primordiale de la Stasis",
+    "groupe": [
+      "Dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "grany-smisse",
+    "nom": "Grany Smisse",
+    "image": "/assets/personnages/cartes/grany-smisse.webp",
+    "lien": "/pages/personnages/grany-smisse",
+    "sexe": "Inconnu",
+    "classe": "ROUBLARD",
+    "role": "Jusqu'à la mort frère Smisse",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "gresgaoulian",
+    "nom": "Gresgaoulian",
+    "image": "/assets/personnages/cartes/gresgaoulian.webp",
+    "lien": "/pages/personnages/gresgaoulian",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Dragon blanc",
+    "groupe": [
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "grougaloragran",
+    "nom": "Grougaloragran",
+    "image": "/assets/personnages/cartes/grougaloragran.webp",
+    "lien": "/pages/personnages/grougaloragran",
+    "sexe": "Inconnu",
+    "classe": "DRAGON ÉLIATROPE",
+    "role": "Gardien de Yugo et d'Adamaï",
+    "groupe": [
+      "Éliatrope primordial"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "grougalorasalar",
+    "nom": "Grougalorasalar",
+    "image": "/assets/personnages/cartes/grougalorasalar.webp",
+    "lien": "/pages/personnages/grougalorasalar",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Dragon Noir",
+    "groupe": [
+      "Dragon primordial"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série",
+      "Dofus le film"
+    ]
+  },
+  {
+    "slug": "gruffon",
+    "nom": "Grufon",
+    "image": "/assets/personnages/cartes/gruffon.webp",
+    "lien": "/pages/personnages/gruffon",
+    "sexe": "Inconnu",
+    "classe": "SHUSHU",
+    "role": "Carte magique",
+    "groupe": [
+      "Shushu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "hazieff-taroun",
+    "nom": "Hazieff Taroun",
+    "image": "/assets/personnages/cartes/hazieff-taroun.webp",
+    "lien": "/pages/personnages/hazieff-taroun",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Vulcanologue de la Clepsydre",
+    "groupe": [
+      "Frigost"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "hecate",
+    "nom": "Hécate",
+    "image": "/assets/personnages/cartes/hecate.webp",
+    "lien": "/pages/personnages/hecate",
+    "sexe": "Inconnu",
+    "classe": "Gardien des mois",
+    "role": "Protectrice du mois de Joullier",
+    "groupe": [
+      "Protecteur"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "hel-munster",
+    "nom": "Hel Munster",
+    "image": "/assets/personnages/cartes/hel-munster.webp",
+    "lien": "/pages/personnages/hel-munster",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Inventeur de la Forgemagie",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "helioboros",
+    "nom": "Helioboros",
+    "image": "/assets/personnages/cartes/helioboros.webp",
+    "lien": "/pages/personnages/helioboros",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Dragon du Feu Blanc",
+    "groupe": [
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "hell-mina",
+    "nom": "Hell Mina",
+    "image": "/assets/personnages/cartes/hell-mina.webp",
+    "lien": "/pages/personnages/hell-mina",
+    "sexe": "Inconnu",
+    "classe": "IOP",
+    "role": "Souveraine de la Forêt Maléfique",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "henual",
+    "nom": "Henual",
+    "image": "/assets/personnages/cartes/henual.webp",
+    "lien": "/pages/personnages/henual",
+    "sexe": "Inconnu",
+    "classe": "XÉLOR",
+    "role": "Gardien du Temps",
+    "groupe": [
+      "Protecteur"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "hogmeiser",
+    "nom": "Hogmeiser",
+    "image": "/assets/personnages/cartes/hogmeiser.webp",
+    "lien": "/pages/personnages/hogmeiser",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Fondateur de l'Ordre du Cul Botté",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "hyrkul",
+    "nom": "Hyrkul",
+    "image": "/assets/personnages/cartes/hyrkul.webp",
+    "lien": "/pages/personnages/hyrkul",
+    "sexe": "Inconnu",
+    "classe": "FÉCA",
+    "role": "Champion de Brakmar",
+    "groupe": [
+      "Brakmarien",
+      "Héros",
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "ibago",
+    "nom": "Ibago",
+    "image": "/assets/personnages/cartes/ibago.webp",
+    "lien": "/pages/personnages/ibago",
+    "sexe": "Inconnu",
+    "classe": "SADIDA",
+    "role": "Poupée du Dofus Ivoire",
+    "groupe": [
+      "Poupée de Sadida"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "ignemikhal",
+    "nom": "Ignemikhal",
+    "image": "/assets/personnages/cartes/ignemikhal.webp",
+    "lien": "/pages/personnages/ignemikhal",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Dragon élémentaire du feu",
+    "groupe": [
+      "Dragon primordial"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "igole",
+    "nom": "Igole",
+    "image": "/assets/personnages/cartes/igole.webp",
+    "lien": "/pages/personnages/igole",
+    "sexe": "Inconnu",
+    "classe": "MONSTRE",
+    "role": "Chienchien de Nox",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "ilyzaelle",
+    "nom": "Ilyzaelle",
+    "image": "/assets/personnages/cartes/ilyzaelle.webp",
+    "lien": "/pages/personnages/ilyzaelle",
+    "sexe": "Inconnu",
+    "classe": "FORGELANCE",
+    "role": "Championne de Jiva",
+    "groupe": [
+      "Bontarien"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "imagirorukam",
+    "nom": "Imagirorukam",
+    "image": "/assets/personnages/cartes/imagirorukam.webp",
+    "lien": "/pages/personnages/imagirorukam",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Pondeur du Dofus Tacheté",
+    "groupe": [
+      "Dragon"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "indie-delagrandaventure",
+    "nom": "Indie Delagrandaventure",
+    "image": "/assets/personnages/cartes/indie-delagrandaventure.webp",
+    "lien": "/pages/personnages/indie-delagrandaventure",
+    "sexe": "Inconnu",
+    "classe": "OUGINAK",
+    "role": "Noble aventurier",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Dofus aux trésors de Kérubim"
+    ]
+  },
+  {
+    "slug": "jahash-jurgen",
+    "nom": "Jahash Jurgen",
+    "image": "/assets/personnages/cartes/jahash-jurgen.webp",
+    "lien": "/pages/personnages/jahash-jurgen",
+    "sexe": "Inconnu",
+    "classe": "HUPPERMAGE",
+    "role": "Père de Joris",
+    "groupe": [
+      "Héros",
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Dofus le film"
+    ]
+  },
+  {
+    "slug": "jiva",
+    "nom": "Jiva",
+    "image": "/assets/personnages/cartes/jiva-carte-v2.webp",
+    "lien": "/pages/personnages/jiva",
+    "sexe": "Inconnu",
+    "classe": "Gardien des mois",
+    "role": "Protectrice de Javian",
+    "groupe": [
+      "Bontarien",
+      "Protecteur"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série",
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "joris-jurgen",
+    "nom": "Joris Jurgen",
+    "image": "/assets/personnages/cartes/joris-jurgen.webp",
+    "lien": "/pages/personnages/joris-jurgen",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "émissaire de Bonta",
+    "groupe": [
+      "Héros",
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série",
+      "Dofus le film",
+      "Dofus aux trésors de Kérubim"
+    ]
+  },
+  {
+    "slug": "julith-abigor",
+    "nom": "Julith Abigor",
+    "image": "/assets/personnages/cartes/julith-abigor.webp",
+    "lien": "/pages/personnages/julith-abigor",
+    "sexe": "Inconnu",
+    "classe": "HUPPERMAGE",
+    "role": "Bouchère de Brakmar",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus le film"
+    ]
+  },
+  {
+    "slug": "kabrok",
+    "nom": "Kabrok",
+    "image": "/assets/personnages/cartes/kabrok.webp",
+    "lien": "/pages/personnages/kabrok",
+    "sexe": "Inconnu",
+    "classe": "OSAMODAS",
+    "role": "En manque d'aventure",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "kali",
+    "nom": "Kali",
+    "image": "/assets/personnages/cartes/kali.webp",
+    "lien": "/pages/personnages/kali",
+    "sexe": "Inconnu",
+    "classe": "SACRIEUR",
+    "role": "Cruelle Muette",
+    "groupe": [
+      "Fratrie",
+      "Demi-dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "kanigroula",
+    "nom": "Kanigroula",
+    "image": "/assets/personnages/cartes/kanigroula.webp",
+    "lien": "/pages/personnages/kanigroula",
+    "sexe": "Inconnu",
+    "classe": "SRAM",
+    "role": "La Grande Matriarche",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "karn",
+    "nom": "Karn",
+    "image": "/assets/personnages/cartes/karn.webp",
+    "lien": "/pages/personnages/karn",
+    "sexe": "Inconnu",
+    "classe": "IOP",
+    "role": "Chasseur-mangeur légendaire",
+    "groupe": [
+      "Ennemis",
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Waven",
+      "Bestiale"
+    ]
+  },
+  {
+    "slug": "katar",
+    "nom": "Katar",
+    "image": "/assets/personnages/cartes/katar.webp",
+    "lien": "/pages/personnages/katar",
+    "sexe": "Inconnu",
+    "classe": "SACRIEUR",
+    "role": "L’éternel rancunier",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "kerubim-crepin",
+    "nom": "Kérubim Crépin",
+    "image": "/assets/personnages/cartes/kerubim-crepin.webp",
+    "lien": "/pages/personnages/kerubim-crepin",
+    "sexe": "Inconnu",
+    "classe": "ÉCAFLIP",
+    "role": "Aventurier légendaire",
+    "groupe": [
+      "Demi-dieu",
+      "Héros",
+      "Crépin"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série",
+      "Dofus le film",
+      "Dofus aux trésors de Kérubim"
+    ]
+  },
+  {
+    "slug": "khan-karkass",
+    "nom": "Khan Karkass",
+    "image": "/assets/personnages/cartes/khan-karkass.webp",
+    "lien": "/pages/personnages/khan-karkass",
+    "sexe": "Inconnu",
+    "classe": "IOP",
+    "role": "Boufbawler ultime",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Dofus le film"
+    ]
+  },
+  {
+    "slug": "khelebragon",
+    "nom": "Khelebragon",
+    "image": "/assets/personnages/cartes/khelebragon.webp",
+    "lien": "/pages/personnages/khelebragon",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Le dragon du Dofus Nébuleux",
+    "groupe": [
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "klime",
+    "nom": "Klime",
+    "image": "/assets/personnages/cartes/klime.webp",
+    "lien": "/pages/personnages/klime",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Maître cordonnier du château d'Harebourg",
+    "groupe": [
+      "Frigost",
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "kouto-smisse",
+    "nom": "Kouto Smisse",
+    "image": "/assets/personnages/cartes/kouto-smisse.webp",
+    "lien": "/pages/personnages/kouto-smisse",
+    "sexe": "Inconnu",
+    "classe": "ROUBLARD",
+    "role": "Roi des Roublards",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "kriss-la-krass",
+    "nom": "Kriss la Krass",
+    "image": "/assets/personnages/cartes/kriss-la-krass.webp",
+    "lien": "/pages/personnages/kriss-la-krass",
+    "sexe": "Inconnu",
+    "classe": "SACRIEUR",
+    "role": "Le plus grand Boufbowler brakmarien",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "grande-deesse-eliatrope",
+    "nom": "La Déesse Éliatrope",
+    "image": "/assets/personnages/cartes/grande-deesse-eliatrope.webp",
+    "lien": "/pages/personnages/grande-deesse-eliatrope",
+    "sexe": "Inconnu",
+    "classe": "ÉLIATROPE",
+    "role": "Déesse créatrice du peuple Éliatrope",
+    "groupe": [
+      "Dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu - Dofus"
+    ]
+  },
+  {
+    "slug": "lacrima",
+    "nom": "Lacrima",
+    "image": "/assets/personnages/cartes/lacrima.webp",
+    "lien": "/pages/personnages/lacrima",
+    "sexe": "Inconnu",
+    "classe": "SADIDA",
+    "role": "Poupée Divine oubliée",
+    "groupe": [
+      "Poupée de Sadida"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "ladysally",
+    "nom": "Ladysally",
+    "image": "/assets/personnages/cartes/ladysally.webp",
+    "lien": "/pages/personnages/ladysally",
+    "sexe": "Inconnu",
+    "classe": "SADIDA",
+    "role": "Poupée du Dofus Pourpre",
+    "groupe": [
+      "Poupée de Sadida"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "lancedur",
+    "nom": "Lance Dur",
+    "image": "/assets/personnages/cartes/lancedur.webp",
+    "lien": "/pages/personnages/lancedur",
+    "sexe": "Inconnu",
+    "classe": "FORGELANCE",
+    "role": "Roi d'Albuera",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Lancedur"
+    ]
+  },
+  {
+    "slug": "les-miss-moches",
+    "nom": "Les Miss Moches",
+    "image": "/assets/personnages/cartes/les-miss-moches.webp",
+    "lien": "/pages/personnages/les-miss-moches",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Les princesses maudites",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "lethaline-sigisbul",
+    "nom": "Léthaline Sigisbul",
+    "image": "/assets/personnages/cartes/lethaline-sigisbul.webp",
+    "lien": "/pages/personnages/lethaline-sigisbul",
+    "sexe": "Inconnu",
+    "classe": "OSAMODAS",
+    "role": "Mercenaire au service de Minuit",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "lilotte",
+    "nom": "Lilotte",
+    "image": "/assets/personnages/cartes/lilotte.webp",
+    "lien": "/pages/personnages/lilotte",
+    "sexe": "Inconnu",
+    "classe": "OUGINAK",
+    "role": "La meilleure amie de Joris",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus le film",
+      "Dofus aux trésors de Kérubim"
+    ]
+  },
+  {
+    "slug": "lokus",
+    "nom": "Lokus",
+    "image": "/assets/personnages/cartes/lokus.webp",
+    "lien": "/pages/personnages/lokus",
+    "sexe": "Inconnu",
+    "classe": "MECHASME",
+    "role": "Méchasme puissant",
+    "groupe": [
+      "Méchasmes"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "lophapharo",
+    "nom": "Lophapharo",
+    "image": "/assets/personnages/cartes/lophapharo.webp",
+    "lien": "/pages/personnages/lophapharo",
+    "sexe": "Inconnu",
+    "classe": "SADIDA",
+    "role": "Poupée Divine muette",
+    "groupe": [
+      "Poupée de Sadida"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "lotie",
+    "nom": "Lotie",
+    "image": "/assets/personnages/cartes/mica.webp",
+    "lien": "/pages/personnages/lotie",
+    "sexe": "Inconnu",
+    "classe": "OSAMODAS",
+    "role": "Recueilleuse d'animaux des Monts Kipik",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "lou",
+    "nom": "Lou",
+    "image": "/assets/personnages/cartes/lou.webp",
+    "lien": "/pages/personnages/lou",
+    "sexe": "Inconnu",
+    "classe": "OUGINAK",
+    "role": "Partenaire de Kérubim Crépin",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus aux trésors de Kérubim"
+    ]
+  },
+  {
+    "slug": "luis",
+    "nom": "Luis",
+    "image": "/assets/personnages/cartes/luis.webp",
+    "lien": "/pages/personnages/luis",
+    "sexe": "Inconnu",
+    "classe": "SHUSHU",
+    "role": "La maison shushu",
+    "groupe": [
+      "Héros",
+      "Shushu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus aux trésors de Kérubim"
+    ]
+  },
+  {
+    "slug": "madagaskan",
+    "nom": "Madagaskan",
+    "image": "/assets/personnages/cartes/madagaskan.webp",
+    "lien": "/pages/personnages/madagaskan",
+    "sexe": "Inconnu",
+    "classe": "CRA",
+    "role": "Assassin et mentor",
+    "groupe": [
+      "Guilde des Murmures",
+      "Famille d'Évangelyne"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "maimane",
+    "nom": "Maïmane",
+    "image": "/assets/personnages/cartes/maimane.webp",
+    "lien": "/pages/personnages/maimane",
+    "sexe": "Inconnu",
+    "classe": "Gardien des mois",
+    "role": "Protectrice du mois d’Octolliard",
+    "groupe": [
+      "Protecteur"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "major-qiu",
+    "nom": "Major Qiu",
+    "image": "/assets/personnages/cartes/major-qiu.webp",
+    "lien": "/pages/personnages/major-qiu",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Pionnier des Voyageurs Dimensionnels",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "maminala",
+    "nom": "Maminala",
+    "image": "/assets/personnages/cartes/maminala.webp",
+    "lien": "/pages/personnages/maminala",
+    "sexe": "Inconnu",
+    "classe": "SADIDA",
+    "role": "Première Poupée Divine",
+    "groupe": [
+      "Poupée de Sadida"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "maskemane",
+    "nom": "Maskemane",
+    "image": "/assets/personnages/cartes/maskemane.webp",
+    "lien": "/pages/personnages/maskemane",
+    "sexe": "Inconnu",
+    "classe": "ZOBAL",
+    "role": "L'homme aux 3 masques",
+    "groupe": [
+      "Mythe & légende",
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "maude",
+    "nom": "Maude",
+    "image": "/assets/personnages/cartes/maude.webp",
+    "lien": "/pages/personnages/maude",
+    "sexe": "Inconnu",
+    "classe": "SRAM",
+    "role": "Boufbowleuse masquée",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "medoroziam",
+    "nom": "Médoroziam",
+    "image": "/assets/personnages/cartes/medoroziam.webp",
+    "lien": "/pages/personnages/medoroziam",
+    "sexe": "Inconnu",
+    "classe": "DÉMON",
+    "role": "L'un des 10 démons",
+    "groupe": [
+      "Démon"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "menalt",
+    "nom": "Ménalt",
+    "image": "/assets/personnages/cartes/menalt.webp",
+    "lien": "/pages/personnages/menalt",
+    "sexe": "Inconnu",
+    "classe": "Gardien des mois",
+    "role": "Premier protecteur du mois de Martalo",
+    "groupe": [
+      "Bontarien",
+      "Protecteur"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "meriana",
+    "nom": "Mériana",
+    "image": "/assets/personnages/cartes/meriana.webp",
+    "lien": "/pages/personnages/meriana",
+    "sexe": "Inconnu",
+    "classe": "ÉNUTROF",
+    "role": "Gardienne des Dofus Primordiaux",
+    "groupe": [
+      "Demi-dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "mica",
+    "nom": "Mica",
+    "image": "/assets/personnages/cartes/mica.webp",
+    "lien": "/pages/personnages/mica",
+    "sexe": "Inconnu",
+    "classe": "OSAMODAS",
+    "role": "Recueilleur d'animaux des Monts Kipik",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "mina",
+    "nom": "Mina",
+    "image": "/assets/personnages/cartes/mina.webp",
+    "lien": "/pages/personnages/mina",
+    "sexe": "Inconnu",
+    "classe": "ÉLIATROPE",
+    "role": "Sœur de Phaeris",
+    "groupe": [
+      "Éliatrope primordial"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "minuit",
+    "nom": "Minuit",
+    "image": "/assets/personnages/cartes/minuit.webp",
+    "lien": "/pages/personnages/minuit",
+    "sexe": "Inconnu",
+    "classe": "DÉMON",
+    "role": "Démone de la vingt-quatrième heure",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "miranda",
+    "nom": "Miranda",
+    "image": "/assets/personnages/cartes/miranda.webp",
+    "lien": "/pages/personnages/miranda",
+    "sexe": "Inconnu",
+    "classe": "ÉCAFLIP",
+    "role": "Brocanteuse de Kelba",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "missiz-frizz",
+    "nom": "Missiz Frizz",
+    "image": "/assets/personnages/cartes/missiz-frizz.webp",
+    "lien": "/pages/personnages/missiz-frizz",
+    "sexe": "Inconnu",
+    "classe": "XÉLOR",
+    "role": "Dame de Glace de la Forgefroide",
+    "groupe": [
+      "Frigost",
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "monsieur-m",
+    "nom": "Monsieur M",
+    "image": "/assets/personnages/cartes/monsieur-m.webp",
+    "lien": "/pages/personnages/monsieur-m",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "On l'appelle Maryline",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "moon",
+    "nom": "Moon",
+    "image": "/assets/personnages/cartes/moon.webp",
+    "lien": "/pages/personnages/moon",
+    "sexe": "Inconnu",
+    "classe": "MONSTRE",
+    "role": "Divinité des Kanibouls",
+    "groupe": [
+      "Dieu",
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série",
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "mouche",
+    "nom": "Mouche",
+    "image": "/assets/personnages/cartes/mouche.webp",
+    "lien": "/pages/personnages/mouche",
+    "sexe": "Inconnu",
+    "classe": "CRA",
+    "role": "Ses tirs font mouche",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Lancedur"
+    ]
+  },
+  {
+    "slug": "moumoune-stroud",
+    "nom": "Moumoune Stroud",
+    "image": "/assets/personnages/cartes/moumoune-stroud.webp",
+    "lien": "/pages/personnages/moumoune-stroud",
+    "sexe": "Inconnu",
+    "classe": "ÉNUTROF",
+    "role": "La force de l'âge",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "nileza",
+    "nom": "Nileza",
+    "image": "/assets/personnages/cartes/nileza.webp",
+    "lien": "/pages/personnages/nileza",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Alchimiste des Jardins d'Hiver",
+    "groupe": [
+      "Frigost",
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "nimoda",
+    "nom": "Nimoda",
+    "image": "/assets/personnages/cartes/nimoda.webp",
+    "lien": "/pages/personnages/nimoda",
+    "sexe": "Inconnu",
+    "classe": "OSAMODAS",
+    "role": "Comtesse d’Yrehn",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Waven",
+      "Bestiale"
+    ]
+  },
+  {
+    "slug": "nogord-l-ezarale",
+    "nom": "Nogord l'Ézarélé",
+    "image": "/assets/personnages/cartes/nogord-l-ezarale.webp",
+    "lien": "/pages/personnages/nogord-l-ezarale",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Dragon prismatique de l'Inglorium",
+    "groupe": [
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "nomekop",
+    "nom": "Nomekop",
+    "image": "/assets/personnages/cartes/nomekop.webp",
+    "lien": "/pages/personnages/nomekop",
+    "sexe": "Inconnu",
+    "classe": "ÉCAFLIP",
+    "role": "Le Crapoteur",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "nora",
+    "nom": "Nora",
+    "image": "/assets/personnages/cartes/nora.webp",
+    "lien": "/pages/personnages/nora",
+    "sexe": "Inconnu",
+    "classe": "ÉLIATROPE",
+    "role": "La libératrice",
+    "groupe": [
+      "Éliatrope primordial"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "nox",
+    "nom": "Nox",
+    "image": "/assets/personnages/cartes/nox.webp",
+    "lien": "/pages/personnages/nox",
+    "sexe": "Inconnu",
+    "classe": "XÉLOR",
+    "role": "Maître de l'Éliacube",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "ogrest",
+    "nom": "Ogrest",
+    "image": "/assets/personnages/cartes/ogrest.webp",
+    "lien": "/pages/personnages/ogrest",
+    "sexe": "Inconnu",
+    "classe": "OGRE",
+    "role": "Porteur des Dofus Primordiaux",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "ombrage",
+    "nom": "Ombrage",
+    "image": "/assets/personnages/cartes/ombrage.webp",
+    "lien": "/pages/personnages/ombrage",
+    "sexe": "Inconnu",
+    "classe": "SHUSHU",
+    "role": "Shushu à la chevelure infinie",
+    "groupe": [
+      "Shushu",
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "ombre",
+    "nom": "Ombre",
+    "image": "/assets/personnages/cartes/ombre.webp",
+    "lien": "/pages/personnages/ombre",
+    "sexe": "Inconnu",
+    "classe": "Multiman",
+    "role": "Multiman des ténèbres",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu"
+    ]
+  },
+  {
+    "slug": "orgonax",
+    "nom": "Orgonax",
+    "image": "/assets/personnages/cartes/orgonax.webp",
+    "lien": "/pages/personnages/orgonax",
+    "sexe": "Inconnu",
+    "classe": "MECHASME",
+    "role": "Le plus jeune des Méchasmes",
+    "groupe": [
+      "Méchasmes"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "oropo",
+    "nom": "Oropo",
+    "image": "/assets/personnages/cartes/oropo.webp",
+    "lien": "/pages/personnages/oropo",
+    "sexe": "Inconnu",
+    "classe": "ÉLIOTROPE",
+    "role": "Dernier des Éliotropes",
+    "groupe": [
+      "Ennemis",
+      "Fratrie des Oubliés",
+      "Éliotropes"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "oto-mustam",
+    "nom": "Oto Mustam",
+    "image": "/assets/personnages/cartes/oto-mustam.webp",
+    "lien": "/pages/personnages/oto-mustam",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Dirigeant de Brâkmar",
+    "groupe": [
+      "Brakmarien"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "otomai",
+    "nom": "Otomaï",
+    "image": "/assets/personnages/cartes/otomai.webp",
+    "lien": "/pages/personnages/otomai",
+    "sexe": "Inconnu",
+    "classe": "FÉCA",
+    "role": "Créateur d'Ogrest",
+    "groupe": [
+      "Héros",
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "ouronigride",
+    "nom": "Ouronigride",
+    "image": "/assets/personnages/cartes/ouronigride.webp",
+    "lien": "/pages/personnages/ouronigride",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Dragon du Feu Noir",
+    "groupe": [
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "padgref-demoel",
+    "nom": "Padgref Demoël",
+    "image": "/assets/personnages/cartes/padgref-demoel.webp",
+    "lien": "/pages/personnages/padgref-demoel",
+    "sexe": "Inconnu",
+    "classe": "SACRIEUR",
+    "role": "Le Sacrieur invaincu",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "pandiego-de-la-vega",
+    "nom": "Pandiego de la Vega",
+    "image": "/assets/personnages/cartes/pandiego-de-la-vega.webp",
+    "lien": "/pages/personnages/pandiego-de-la-vega",
+    "sexe": "Inconnu",
+    "classe": "PANDAWA",
+    "role": "Sauveteur de la Pandalousie",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "pandora",
+    "nom": "Pandora",
+    "image": "/assets/personnages/cartes/pandora.webp",
+    "lien": "/pages/personnages/pandora",
+    "sexe": "Inconnu",
+    "classe": "VOYAGEUR TEMPOREL",
+    "role": "Explorancienne",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "pepavara",
+    "nom": "Pepavara",
+    "image": "/assets/personnages/cartes/pepavara.webp",
+    "lien": "/pages/personnages/pepavara",
+    "sexe": "Inconnu",
+    "classe": "SADIDA",
+    "role": "Poupée Divine",
+    "groupe": [
+      "Poupée de Sadida"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "percimol",
+    "nom": "Percimol",
+    "image": "/assets/personnages/cartes/percimol.webp",
+    "lien": "/pages/personnages/percimol",
+    "sexe": "Inconnu",
+    "classe": "MONSTRE",
+    "role": "Légende des Flaqueux",
+    "groupe": [
+      "Mythe & légende",
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série",
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "phaeris",
+    "nom": "Phaeris le puissant",
+    "image": "/assets/personnages/cartes/phaeris.webp",
+    "lien": "/pages/personnages/phaeris",
+    "sexe": "Inconnu",
+    "classe": "DRAGON ÉLIATROPE",
+    "role": "Frere jumeau de Mina",
+    "groupe": [
+      "Éliatrope primordial"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "pin-de-percedal",
+    "nom": "Pin de Percedal",
+    "image": "/assets/personnages/cartes/pin-de-percedal.webp",
+    "lien": "/pages/personnages/pin-de-percedal",
+    "sexe": "Inconnu",
+    "classe": "IOP",
+    "role": "Demi-dieu Iop",
+    "groupe": [
+      "Famille Percedal"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "poo",
+    "nom": "Poo",
+    "image": "/assets/personnages/cartes/poo.webp",
+    "lien": "/pages/personnages/poo",
+    "sexe": "Inconnu",
+    "classe": "PANDAWA",
+    "role": "Domestique des Percedal",
+    "groupe": [
+      "Demi-dieu",
+      "Fratrie"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "pouchecot",
+    "nom": "Pouchecot",
+    "image": "/assets/personnages/cartes/pouchecot.webp",
+    "lien": "/pages/personnages/pouchecot",
+    "sexe": "Inconnu",
+    "classe": "Gardien des mois",
+    "role": "Protecteur du mois de Fraouctor",
+    "groupe": [
+      "Bontarien",
+      "Protecteur"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "prince-adale",
+    "nom": "Prince Adale",
+    "image": "/assets/personnages/cartes/prince-adale.webp",
+    "lien": "/pages/personnages/prince-adale",
+    "sexe": "Inconnu",
+    "classe": "STEAMER",
+    "role": "Prince de l'ancien empire sufokien",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "prince-de-brakmar",
+    "nom": "Prince de Brakmar",
+    "image": "/assets/personnages/cartes/prince-de-brakmar.webp",
+    "lien": "/pages/personnages/prince-de-brakmar",
+    "sexe": "Inconnu",
+    "classe": "SRAM",
+    "role": "La caricature brakmarienne parfaite",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "prosperus-elementor",
+    "nom": "Prosperus Elementor",
+    "image": "/assets/personnages/cartes/prosperus-elementor.webp",
+    "lien": "/pages/personnages/prosperus-elementor",
+    "sexe": "Inconnu",
+    "classe": "HUPPERMAGE",
+    "role": "Premier Huppermage",
+    "groupe": [
+      "Héros",
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "prysmaradoth",
+    "nom": "Prysmaradoth",
+    "image": "/assets/regions/incarnam/incarnam.webp",
+    "lien": "/pages/personnages/prysmaradoth",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Porteur d’Incarnam",
+    "groupe": [
+      "Dragon"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu"
+    ]
+  },
+  {
+    "slug": "qilby",
+    "nom": "Qilby",
+    "image": "/assets/personnages/cartes/qilby.webp",
+    "lien": "/pages/personnages/qilby",
+    "sexe": "Inconnu",
+    "classe": "ÉLIATROPE",
+    "role": "Gardien du savoir Éliatrope",
+    "groupe": [
+      "Ennemis",
+      "Éliatrope primordial"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "rasha",
+    "nom": "Rasha",
+    "image": "/assets/personnages/cartes/rasha.webp",
+    "lien": "/pages/personnages/rasha",
+    "sexe": "Inconnu",
+    "classe": "DÉMON",
+    "role": "Démon scellé",
+    "groupe": [
+      "Démon"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "rathrosk",
+    "nom": "Rathrosk",
+    "image": "/assets/personnages/cartes/rathrosk.webp",
+    "lien": "/pages/personnages/rathrosk",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Main Grise",
+    "groupe": [
+      "Dragon"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu"
+    ]
+  },
+  {
+    "slug": "raval",
+    "nom": "Raval",
+    "image": "/assets/personnages/cartes/raval.webp",
+    "lien": "/pages/personnages/raval",
+    "sexe": "Inconnu",
+    "classe": "Gardien des mois",
+    "role": "Protecteur du mois de Septange",
+    "groupe": [
+      "Protecteur"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "razeriane",
+    "nom": "Razeriane",
+    "image": "/assets/personnages/cartes/bellodana.webp",
+    "lien": "/pages/personnages/razeriane",
+    "sexe": "Inconnu",
+    "classe": "SADIDA",
+    "role": "Poupée du Dofus Émeraude",
+    "groupe": [
+      "Poupée de Sadida"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "razortemps",
+    "nom": "Razortemps",
+    "image": "/assets/personnages/cartes/razortemps.webp",
+    "lien": "/pages/personnages/razortemps",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Machine de Nox",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "reine-des-voleurs",
+    "nom": "Reine des Voleurs",
+    "image": "/assets/personnages/cartes/reine-des-voleurs.webp",
+    "lien": "/pages/personnages/reine-des-voleurs",
+    "sexe": "Inconnu",
+    "classe": "SRAM",
+    "role": "Souveraine de Srambad",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "reines-de-bonta",
+    "nom": "Reines de Bonta",
+    "image": "/assets/personnages/cartes/reines-de-bonta.webp",
+    "lien": "/pages/personnages/reines-de-bonta",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Les reines complémentaires",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "remington-smisse",
+    "nom": "Remington Smisse",
+    "image": "/assets/personnages/cartes/remington-smisse.webp",
+    "lien": "/pages/personnages/remington-smisse",
+    "sexe": "Inconnu",
+    "classe": "ROUBLARD",
+    "role": "Frère Smisse jusqu'à la mort",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "ripulse",
+    "nom": "Ripulse",
+    "image": "/assets/personnages/cartes/ripulse.webp",
+    "lien": "/pages/personnages/ripulse",
+    "sexe": "Inconnu",
+    "classe": "ÉLIOTROPE",
+    "role": "L'Éliotrope dans l'ombre",
+    "groupe": [
+      "Ennemis",
+      "Fratrie",
+      "Éliotropes"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "roi-nidas",
+    "nom": "Roi Nidas",
+    "image": "/assets/personnages/cartes/roi-nidas.webp",
+    "lien": "/pages/personnages/roi-nidas",
+    "sexe": "Inconnu",
+    "classe": "ÉNUTROF",
+    "role": "Souverain d’Enutrosor",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "roi-osamodas",
+    "nom": "Roi Osamodas",
+    "image": "/assets/personnages/cartes/roi-osamodas.webp",
+    "lien": "/pages/personnages/roi-osamodas",
+    "sexe": "Inconnu",
+    "classe": "OSAMODAS",
+    "role": "Stratège politique",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "roi-sheran-sharm",
+    "nom": "Roi Sheran Sharm",
+    "image": "/assets/personnages/cartes/roi-sheran-sharm.webp",
+    "lien": "/pages/personnages/roi-sheran-sharm",
+    "sexe": "Inconnu",
+    "classe": "SADIDA",
+    "role": "Roi du Royaume Sadida",
+    "groupe": [
+      "Famille Sheran Sharm"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "rosal",
+    "nom": "Rosal",
+    "image": "/assets/personnages/cartes/rosal.webp",
+    "lien": "/pages/personnages/rosal",
+    "sexe": "Inconnu",
+    "classe": "Gardien des mois",
+    "role": "Protecteur du mois de Maisial",
+    "groupe": [
+      "Protecteur"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "rotalstrom",
+    "nom": "Rotalstrom",
+    "image": "/assets/personnages/cartes/rotalstrom.webp",
+    "lien": "/pages/personnages/rotalstrom",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Dragon du nécromonde",
+    "groupe": [
+      "Nécromes",
+      "Dragon primordial"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "rubilax",
+    "nom": "Rubilax",
+    "image": "/assets/personnages/cartes/rubilax.webp",
+    "lien": "/pages/personnages/rubilax",
+    "sexe": "Inconnu",
+    "classe": "SHUSHU",
+    "role": "Démon scellé",
+    "groupe": [
+      "Shushu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "ruel-stroud",
+    "nom": "Ruel Stroud",
+    "image": "/assets/personnages/cartes/ruel-stroud.webp",
+    "lien": "/pages/personnages/ruel-stroud",
+    "sexe": "Inconnu",
+    "classe": "ÉNUTROF",
+    "role": "Chasseur de trésors",
+    "groupe": [
+      "Confrérie du Tofu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "rushu",
+    "nom": "Rushu",
+    "image": "/assets/personnages/cartes/rushu.webp",
+    "lien": "/pages/personnages/rushu",
+    "sexe": "Inconnu",
+    "classe": "DÉMON",
+    "role": "Roi des Shushus",
+    "groupe": [
+      "Démon",
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "shinonome",
+    "nom": "Shinonomé",
+    "image": "/assets/personnages/cartes/shinonome.webp",
+    "lien": "/pages/personnages/shinonome",
+    "sexe": "Inconnu",
+    "classe": "DRAGON ÉLIATROPE",
+    "role": "Dragonne à la mémoire éternelle",
+    "groupe": [
+      "Éliatrope primordial"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "sidaire",
+    "nom": "Sidaire",
+    "image": "/assets/personnages/cartes/sidaire.webp",
+    "lien": "/pages/personnages/sidaire",
+    "sexe": "Inconnu",
+    "classe": "ÉLIOTROPE",
+    "role": "Le plus rapide des Éliotropes",
+    "groupe": [
+      "Ennemis",
+      "Fratrie",
+      "Éliotropes"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "silouate",
+    "nom": "Silouate",
+    "image": "/assets/personnages/cartes/silouate.webp",
+    "lien": "/pages/personnages/silouate",
+    "sexe": "Inconnu",
+    "classe": "Gardien des mois",
+    "role": "Protecteur du mois d’Aperirel",
+    "groupe": [
+      "Protecteur"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "silvosse",
+    "nom": "Silvosse",
+    "image": "/assets/personnages/cartes/silvosse.webp",
+    "lien": "/pages/personnages/silvosse",
+    "sexe": "Inconnu",
+    "classe": "Gardien des mois",
+    "role": "Protecteur du mois de Flovor",
+    "groupe": [
+      "Protecteur"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "simone",
+    "nom": "Simone",
+    "image": "/assets/personnages/cartes/simone.webp",
+    "lien": "/pages/personnages/simone",
+    "sexe": "Inconnu",
+    "classe": "OSAMODAS",
+    "role": "Gouvernante des Crépin",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus aux trésors de Kérubim"
+    ]
+  },
+  {
+    "slug": "sipho",
+    "nom": "Sipho",
+    "image": "/assets/personnages/cartes/sipho.webp",
+    "lien": "/pages/personnages/sipho",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Métamorphe ultime",
+    "groupe": [
+      "Fratrie",
+      "Demi-dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "solar",
+    "nom": "Solar",
+    "image": "/assets/personnages/cartes/solar.webp",
+    "lien": "/pages/personnages/solar",
+    "sexe": "Inconnu",
+    "classe": "Iop, Gardien des mois",
+    "role": "Premier protecteur du mois de Javian",
+    "groupe": [
+      "Protecteur"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "spiritia",
+    "nom": "Spiritia",
+    "image": "/assets/personnages/cartes/spiritia.webp",
+    "lien": "/pages/personnages/spiritia",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Dragonne multicolore d'Osamodas",
+    "groupe": [
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "sumens",
+    "nom": "Sumens",
+    "image": "/assets/personnages/cartes/sumens.webp",
+    "lien": "/pages/personnages/sumens",
+    "sexe": "Inconnu",
+    "classe": "Énutrof, Gardien des mois",
+    "role": "Protecteur du mois de Juinssidor",
+    "groupe": [
+      "Protecteur"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "sylargh",
+    "nom": "Sylargh",
+    "image": "/assets/personnages/cartes/sylargh.webp",
+    "lien": "/pages/personnages/sylargh",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Inventeur du transporteur brigandin",
+    "groupe": [
+      "Frigost",
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "tal-kasha",
+    "nom": "Tal Kasha",
+    "image": "/assets/personnages/cartes/tal-kasha.webp",
+    "lien": "/pages/personnages/tal-kasha",
+    "sexe": "Inconnu",
+    "classe": "OUGINAK",
+    "role": "Reine des Maudits",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "terrakourial",
+    "nom": "Terrakourial",
+    "image": "/assets/personnages/cartes/terrakourial.webp",
+    "lien": "/pages/personnages/terrakourial",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Dragon élémentaire de la terre",
+    "groupe": [
+      "Dragon primordial"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "thanatena",
+    "nom": "Thanatena",
+    "image": "/assets/personnages/cartes/thanatena.webp",
+    "lien": "/pages/personnages/thanatena",
+    "sexe": "Inconnu",
+    "classe": "Grande Faucheuse",
+    "role": "Souveraine d’Externam",
+    "groupe": [
+      "Dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu"
+    ]
+  },
+  {
+    "slug": "theodoran-ax",
+    "nom": "Théodoran Ax",
+    "image": "/assets/personnages/cartes/theodoran-ax.webp",
+    "lien": "/pages/personnages/theodoran-ax",
+    "sexe": "Inconnu",
+    "classe": "ÉNUTROF",
+    "role": "Maître du Bibliotemple",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "toross-mordal",
+    "nom": "Toross Mordal",
+    "image": "/assets/personnages/cartes/toross-mordal.webp",
+    "lien": "/pages/personnages/toross-mordal",
+    "sexe": "Inconnu",
+    "classe": "IOP",
+    "role": "Roi des Nécromes",
+    "groupe": [
+      "Nécromes"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "toxine",
+    "nom": "Toxine",
+    "image": "/assets/personnages/cartes/toxine.webp",
+    "lien": "/pages/personnages/toxine",
+    "sexe": "Inconnu",
+    "classe": "SRAM",
+    "role": "Toxine",
+    "groupe": [
+      "Fratrie",
+      "Demi-dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "tristepin",
+    "nom": "Tristepin de Percedal",
+    "image": "/assets/personnages/cartes/tristepin.webp",
+    "lien": "/pages/personnages/tristepin",
+    "sexe": "Inconnu",
+    "classe": "IOP",
+    "role": "Gardien de Shushu",
+    "groupe": [
+      "Confrérie du Tofu",
+      "Famille Percedal"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "tylezia",
+    "nom": "Tylezia",
+    "image": "/assets/personnages/cartes/tylezia.webp",
+    "lien": "/pages/personnages/tylezia",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "La Mort Rouge",
+    "groupe": [
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "tyzerion",
+    "nom": "Tyzerion",
+    "image": "/assets/personnages/cartes/tyzerion.webp",
+    "lien": "/pages/personnages/tyzerion",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Dragon de kobalte",
+    "groupe": [
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "uk-not-allag",
+    "nom": "Uk’Not’Allag",
+    "image": "/assets/personnages/cartes/uk-not-allag.webp",
+    "lien": "/pages/personnages/uk-not-allag",
+    "sexe": "Inconnu",
+    "classe": "SHUSHU",
+    "role": "Démon de la Shukrute",
+    "groupe": [
+      "Shushu",
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "ulgrude",
+    "nom": "Ulgrude",
+    "image": "/assets/personnages/cartes/ulgrude.webp",
+    "lien": "/pages/personnages/ulgrude",
+    "sexe": "Inconnu",
+    "classe": "Gardien des mois",
+    "role": "Protecteur du mois de Martalo",
+    "groupe": [
+      "Protecteur"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "ush-galesh",
+    "nom": "Ush Galesh",
+    "image": "/assets/personnages/cartes/ush-galesh.webp",
+    "lien": "/pages/personnages/ush-galesh",
+    "sexe": "Inconnu",
+    "classe": "ÉCAFLIP",
+    "role": "Joueur invétéré",
+    "groupe": [
+      "Fratrie",
+      "Demi-dieu"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "vampyro",
+    "nom": "Vampyro",
+    "image": "/assets/personnages/cartes/vampyro.webp",
+    "lien": "/pages/personnages/vampyro",
+    "sexe": "Inconnu",
+    "classe": "IOP",
+    "role": "Comte de Katrepat",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "vargass",
+    "nom": "Vargass",
+    "image": "/assets/personnages/cartes/vargass.webp",
+    "lien": "/pages/personnages/vargass",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Prêteur sur gage",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "vil-smisse",
+    "nom": "Vil Smisse",
+    "image": "/assets/personnages/cartes/vil-smisse.webp",
+    "lien": "/pages/personnages/vil-smisse",
+    "sexe": "Inconnu",
+    "classe": "ROUBLARD",
+    "role": "Roublard de Brâkmar",
+    "groupe": [
+      "Ennemis"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "volkaragnar",
+    "nom": "Volkaragnar",
+    "image": "/assets/personnages/cartes/volkaragnar.webp",
+    "lien": "/pages/personnages/volkaragnar",
+    "sexe": "Inconnu",
+    "classe": "DRAGON",
+    "role": "Forgeron dragon de Sidimote",
+    "groupe": [
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "wa-wabbit",
+    "nom": "Wa Wabbit",
+    "image": "/assets/personnages/cartes/wa-wabbit.webp",
+    "lien": "/pages/personnages/wa-wabbit",
+    "sexe": "Inconnu",
+    "classe": "MONSTRE",
+    "role": "Le Roi perfide",
+    "groupe": [
+      "Ennemis",
+      "Mythe & légende"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus",
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "xav-le-boulanger",
+    "nom": "Xav le Boulanger",
+    "image": "/assets/personnages/cartes/xav-le-boulanger.webp",
+    "lien": "/pages/personnages/xav-le-boulanger",
+    "sexe": "Inconnu",
+    "classe": "Inconnu",
+    "role": "Boulanger ultime",
+    "groupe": [
+      "Figurants"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  },
+  {
+    "slug": "yopo",
+    "nom": "Yôpo",
+    "image": "/assets/personnages/cartes/yopo.webp",
+    "lien": "/pages/personnages/yopo",
+    "sexe": "Inconnu",
+    "classe": "SADIDA",
+    "role": "Conteuse des Poupées Divines",
+    "groupe": [
+      "Poupée de Sadida"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Dofus"
+    ]
+  },
+  {
+    "slug": "yrehn",
+    "nom": "Yrehn",
+    "image": "/assets/personnages/cartes/yrehn.webp",
+    "lien": "/pages/personnages/yrehn",
+    "sexe": "Inconnu",
+    "classe": "OSAMODAS",
+    "role": "Gardienne de l’Élante",
+    "groupe": [
+      "Héros"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Waven",
+      "Bestiale"
+    ]
+  },
+  {
+    "slug": "yugo",
+    "nom": "Yugo",
+    "image": "/assets/personnages/cartes/yugo.webp",
+    "lien": "/pages/personnages/yugo",
+    "sexe": "Inconnu",
+    "classe": "ÉLIATROPE",
+    "role": "Roi Éliatrope",
+    "groupe": [
+      "Confrérie du Tofu",
+      "Éliatrope primordial"
+    ],
+    "origine": "Inconnu",
+    "univers": [
+      "Wakfu la série"
+    ]
+  }
+]

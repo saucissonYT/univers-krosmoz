@@ -31,11 +31,25 @@ body.works-showcase-page {
   margin: 0;
   min-height: 100vh;
   overflow-x: hidden;
-  background:
-    linear-gradient(180deg, rgba(8, 8, 16, 0.18), var(--dark-bg) 72%),
-    var(--dark-bg);
+  background: var(--dark-bg);
   color: var(--text-main);
   font-family: 'Cinzel', Georgia, serif;
+}
+
+body.oeuvres-index-page::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background:
+    radial-gradient(1px 1px at 12% 18%, rgba(255,255,255,0.62), transparent),
+    radial-gradient(1px 1px at 28% 46%, rgba(255,255,255,0.38), transparent),
+    radial-gradient(2px 2px at 78% 22%, rgba(232,201,122,0.32), transparent),
+    radial-gradient(1px 1px at 88% 66%, rgba(46,207,176,0.42), transparent),
+    linear-gradient(180deg, rgba(2, 3, 8, 0.78), rgba(2, 3, 8, 0.86)),
+    url('../../assets/oeuvres/oeuvres-bg.jpg') center / cover no-repeat;
+  opacity: 0.42;
 }
 
 .works-showcase-main *,
@@ -60,18 +74,7 @@ body.works-showcase-page .krosmoz-contribution-link * {
   font-style: normal !important;
 }
 
-body.works-showcase-page::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: -2;
-  pointer-events: none;
-  background:
-    radial-gradient(1px 1px at 12% 18%, rgba(255,255,255,0.62), transparent),
-    radial-gradient(1px 1px at 28% 46%, rgba(255,255,255,0.38), transparent),
-    radial-gradient(2px 2px at 78% 22%, rgba(232,201,122,0.32), transparent),
-    radial-gradient(1px 1px at 88% 66%, rgba(46,207,176,0.42), transparent);
-}
+
 
 .works-showcase-main {
   position: relative;
@@ -530,7 +533,7 @@ body.works-showcase-page::before {
   touch-action: pan-y;
 }
 
-.work-card {
+[data-featured-works] .work-card {
   --featured-step: clamp(228px, 21vw, 300px);
   --featured-position: -50%;
   position: relative;
@@ -570,16 +573,16 @@ body.works-showcase-page::before {
   border-top: 0;
 }
 
-.work-card:first-child {
+[data-featured-works] .work-card:first-child {
   grid-row: auto;
 }
 
-.work-card:nth-child(2),
-.work-card:nth-child(3) {
+[data-featured-works] .work-card:nth-child(2),
+[data-featured-works] .work-card:nth-child(3) {
   box-shadow: none;
 }
 
-.work-card::after {
+[data-featured-works] .work-card::after {
   content: '';
   position: absolute;
   left: 0;
@@ -718,7 +721,7 @@ body.works-showcase-page::before {
   transform: translate(4px, -50%);
 }
 
-.work-card img {
+[data-featured-works] .work-card img {
   position: absolute;
   inset: 0;
   z-index: -2;
@@ -731,22 +734,22 @@ body.works-showcase-page::before {
   transition: transform 0.34s ease, filter 0.34s ease;
 }
 
-.work-card:hover img,
-.work-card:focus-visible img {
+[data-featured-works] .work-card:hover img,
+[data-featured-works] .work-card:focus-visible img {
   filter: saturate(1) contrast(1.08) brightness(0.86);
   transform: scale(1.08);
 }
 
-.work-card:not(.is-active) img {
+[data-featured-works] .work-card:not(.is-active) img {
   filter: grayscale(1) saturate(0.2) contrast(1.1) brightness(0.7);
 }
 
-.work-card.is-active img {
+[data-featured-works] .work-card.is-active img {
   filter: saturate(1.04) contrast(1.08) brightness(0.82);
 }
 
-.work-card:focus,
-.work-card:focus-visible {
+[data-featured-works] .work-card:focus,
+[data-featured-works] .work-card:focus-visible {
   outline: 2px solid rgba(232,201,122,0.86);
   outline-offset: -2px;
 }
@@ -1389,7 +1392,7 @@ body.works-showcase-page::before {
     grid-template-columns: 1fr;
   }
 
-  .work-card:first-child {
+  [data-featured-works] .work-card:first-child {
     grid-row: auto;
   }
 
@@ -1496,5 +1499,495 @@ body.works-showcase-page::before {
   .work-card,
   .work-mini {
     min-height: 340px;
+  }
+}
+
+/* ========================================
+   HEADING STYLE PERSONNAGES
+   ======================================== */
+
+.oeuvres-index {
+  width: min(1400px, calc(100% - clamp(2rem, 6vw, 5rem)));
+  margin: 0 auto;
+  padding-top: clamp(2.6rem, 5vw, 4.6rem);
+}
+
+.oeuvres-index .oeuvres-heading {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(92%, 980px);
+  gap: clamp(2.5rem, 5vw, 4.35rem);
+  margin: clamp(0.8rem, 2vh, 1.5rem) auto clamp(1.8rem, 3.8vh, 2.8rem);
+  text-align: center;
+}
+
+.oeuvres-index .oeuvres-heading::before,
+.oeuvres-index .oeuvres-heading::after {
+  content: '';
+  flex: 1 1 0;
+  max-width: 360px;
+  height: 1px;
+  background: linear-gradient(to var(--oeuvres-heading-line-direction), transparent, rgba(201, 168, 76, 0.48));
+}
+
+.oeuvres-index .oeuvres-heading::before {
+  --oeuvres-heading-line-direction: right;
+}
+
+.oeuvres-index .oeuvres-heading::after {
+  --oeuvres-heading-line-direction: left;
+}
+
+.oeuvres-heading h1 {
+  position: relative;
+  display: inline-block;
+  flex: 0 0 auto;
+  margin: 0;
+  font-family: 'Cinzel Decorative', 'Cinzel', Georgia, serif !important;
+  font-style: normal;
+  font-size: clamp(1.18rem, 2vw, 1.92rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.46em;
+  text-transform: uppercase;
+  color: #d8b16a;
+  text-shadow: 0 0 16px rgba(216, 177, 106, 0.2), 0 10px 28px rgba(0, 0, 0, 0.9);
+  text-align: center;
+}
+
+.oeuvres-heading h1::before,
+.oeuvres-heading h1::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: clamp(15px, 1.4vw, 22px);
+  height: clamp(15px, 1.4vw, 22px);
+  border: 0;
+  background: url('../../assets/personnages/ELIACUBE.webp') center / contain no-repeat;
+  filter:
+    drop-shadow(0 0 7px rgba(46, 207, 176, 0.58))
+    drop-shadow(0 0 14px rgba(46, 207, 176, 0.2));
+  transform: translateY(-50%);
+}
+
+.oeuvres-heading h1::before {
+  left: calc(-1 * clamp(2.05rem, 3.8vw, 3.35rem));
+}
+
+.oeuvres-heading h1::after {
+  right: calc(-1 * clamp(2.05rem, 3.8vw, 3.35rem));
+}
+
+.oeuvres-rule {
+  display: none;
+}
+
+/* ========================================
+   ONGLETS STYLE PERSONNAGES
+   ======================================== */
+
+.oeuvres-tabs {
+  margin-top: clamp(0.5rem, 1.5vh, 1.2rem);
+  grid-template-columns: repeat(3, 150px);
+  width: min(100%, 500px);
+}
+
+.oeuvres-tabs .p2-tab {
+  font-family: 'Cinzel Decorative', 'Cinzel', Georgia, serif !important;
+  font-style: normal;
+}
+
+.oeuvres-tabs .p2-tab > span:last-child {
+  font-family: 'Cinzel Decorative', 'Cinzel', Georgia, serif !important;
+  font-style: normal;
+}
+
+/* Espacement des deux O de WEBTOON dans la tuile : un écart léger qui sépare
+   les O (ils se chevauchent de ~1px en Cinzel Decorative) sans se lire comme
+   un espace — 0.6em était beaucoup trop large. */
+.oeuvres-tabs .p2-tab .krosmoz-oo-gap {
+  letter-spacing: 0.05em;
+  margin-right: -0.05em;
+}
+
+/* Tuiles de catégorie — mêmes dimensions que les tuiles de la page Régions. */
+@media (max-width: 720px) {
+  .oeuvres-tabs {
+    grid-template-columns: repeat(3, minmax(0, 106px));
+    gap: 0.28rem;
+    width: min(100% - 0.7rem, 340px);
+    margin-bottom: 1.45rem;
+  }
+
+  .oeuvres-tabs .p2-tab {
+    width: min(100%, 106px);
+    max-width: 106px;
+    height: 116px;
+    min-height: 0;
+    padding: 0.55rem 0.45rem 0.68rem;
+    font-size: clamp(0.54rem, 2.42vw, 0.72rem);
+    letter-spacing: 0.01em;
+  }
+
+  .oeuvres-tabs .p2-tab > span:last-child {
+    font-size: clamp(0.54rem, 2.42vw, 0.72rem);
+    letter-spacing: 0.01em;
+  }
+}
+
+.works-empty {
+  width: min(92vw, 980px);
+  margin: 2rem auto;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+}
+
+/* Filtre de recherche des œuvres — même présentation que Bestiaire / Personnages. */
+.works-filter-band {
+  position: relative;
+  z-index: 18;
+  width: 100%;
+  border-top: 0;
+  border-bottom: 1px solid rgba(201, 168, 76, 0.12);
+  background: #07070c;
+  box-shadow:
+    inset 0 1px 0 #c9a84c,
+    0 18px 48px rgba(0, 0, 0, 0.34);
+}
+
+.works-tools {
+  width: min(1220px, calc(100% - 2rem));
+  min-height: 76px;
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr);
+  align-items: center;
+  margin: 0 auto;
+  padding: 0.7rem 0;
+}
+
+.works-search {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 0.85rem;
+  min-width: 0;
+}
+
+.works-search::before {
+  content: "";
+  width: clamp(30px, 3vw, 40px);
+  height: clamp(30px, 3vw, 40px);
+  background: url("../../assets/personnages/ELIACUBE.webp") center / contain no-repeat;
+  filter:
+    drop-shadow(0 0 10px rgba(46, 207, 176, 0.62))
+    drop-shadow(0 0 18px rgba(46, 207, 176, 0.26));
+  opacity: 1;
+}
+
+.works-search span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.works-search input {
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #fff7df;
+  font-family: "Cinzel", serif;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.works-search input::placeholder {
+  color: rgba(201, 168, 76, 0.5);
+}
+
+.works-search input:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.work-card[hidden] {
+  display: none;
+}
+
+@media (max-width: 920px) {
+  .works-tools {
+    width: min(100% - 1.2rem, 760px);
+    min-height: 0;
+    grid-template-columns: 1fr;
+    padding: 0.7rem 0;
+  }
+
+  .works-search {
+    min-height: 42px;
+  }
+
+  .works-search input {
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+  }
+}
+
+/* ========================================
+   GRILLE DE FICHES ŒUVRES (copie identique des fiches Personnages index)
+   ======================================== */
+
+.oeuvres-index .works-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(1.25rem, 3vw, 2.9rem) clamp(0.75rem, 1.1vw, 1.05rem);
+  align-items: start;
+  margin-top: clamp(1.5rem, 3vh, 2.5rem);
+}
+
+.oeuvres-index .works-grid[hidden] { display: none; }
+
+.work-card {
+  --index-card-lift: clamp(8px, 1.05vw, 14px);
+  --index-card-scale: 1.018;
+  --index-image-scale: 1.075;
+  --index-copy-height: clamp(86px, 6.8vw, 112px);
+  position: relative;
+  display: block;
+  aspect-ratio: 0.58;
+  min-height: 0;
+  overflow: hidden;
+  border: 1px solid transparent;
+  border-radius: 0;
+  background: #050508;
+  color: var(--text-main);
+  text-decoration: none;
+  box-shadow: 0 24px 56px rgba(0, 0, 0, 0.34);
+  transition: transform 0.32s ease, border-color 0.32s ease, box-shadow 0.32s ease;
+}
+
+.work-card[hidden] { display: none; }
+
+.work-card:hover,
+.work-card:focus-visible {
+  border-color: rgba(216, 177, 106, 0.58);
+  box-shadow: 0 34px 78px rgba(0, 0, 0, 0.56);
+  transform: translateY(calc(var(--index-card-lift) * -1)) scale(var(--index-card-scale));
+  outline: none;
+}
+
+.work-card img {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  filter: saturate(0.95) contrast(1.04) brightness(0.82);
+  transform: scale(1);
+  transition: transform 0.46s ease, filter 0.46s ease;
+}
+
+.work-card:hover img,
+.work-card:focus-visible img {
+  filter: grayscale(0.72) saturate(0.42) contrast(1.18) brightness(0.62);
+  transform: scale(var(--index-image-scale));
+}
+
+.work-card-shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(to bottom, rgba(4, 4, 8, 0.08) 0%, rgba(4, 4, 8, 0.04) 50%, rgba(4, 4, 8, 0.32) 100%),
+    linear-gradient(to right, rgba(4, 4, 8, 0.16), transparent 38%, rgba(4, 4, 8, 0.16));
+  transition: background 0.32s ease, opacity 0.32s ease;
+}
+
+.work-card:hover .work-card-shade,
+.work-card:focus-visible .work-card-shade {
+  background:
+    linear-gradient(to bottom, rgba(8, 8, 16, 0) 0%, rgba(8, 8, 16, 0.04) 38%, rgba(8, 8, 16, 0.88) 100%),
+    linear-gradient(to right, rgba(8, 8, 16, 0.22), transparent 38%, rgba(8, 8, 16, 0.2));
+}
+
+.work-card-copy {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  gap: 0.3rem;
+  height: var(--index-copy-height);
+  align-content: center;
+  padding: clamp(1rem, 1.25vw, 1.25rem) 0.7rem;
+  border-top: 2px solid rgba(201, 168, 76, 0.46);
+  background: rgba(4, 4, 8, 0.7);
+  box-shadow: inset 0 18px 28px rgba(255, 255, 255, 0.012);
+  backdrop-filter: blur(2px);
+  text-align: center;
+  transition: background 0.32s ease, border-color 0.32s ease, box-shadow 0.32s ease;
+}
+
+.work-card:hover .work-card-copy,
+.work-card:focus-visible .work-card-copy {
+  border-color: rgba(216, 177, 106, 0.56);
+  background: rgba(5, 5, 10, 0.74);
+  box-shadow: 0 -18px 34px rgba(0, 0, 0, 0.2), inset 0 18px 28px rgba(255, 255, 255, 0.018);
+}
+
+.work-card-copy strong {
+  font-family: 'Cinzel Decorative', 'Cinzel', serif !important;
+  font-style: normal;
+  color: #d8b16a;
+  font-size: clamp(0.86rem, 1.04vw, 1.1rem);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: color 0.32s ease, text-shadow 0.32s ease;
+}
+
+.work-card:hover .work-card-copy strong,
+.work-card:focus-visible .work-card-copy strong {
+  color: #fff4c9;
+  text-shadow:
+    0 0 8px rgba(255, 248, 223, 0.42),
+    0 0 18px rgba(255, 219, 132, 0.34),
+    0 0 30px rgba(216, 177, 106, 0.18);
+}
+
+.work-card-copy span {
+  font-family: 'Cinzel Decorative', 'Cinzel', serif !important;
+  font-style: normal;
+  color: #f7ead0;
+  font-size: clamp(0.64rem, 0.78vw, 0.78rem);
+  line-height: 1.18;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* Responsive */
+@media (max-width: 900px) and (min-width: 721px) {
+  .oeuvres-index .works-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .oeuvres-index {
+    width: 100%;
+  }
+
+  .oeuvres-index .works-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+    width: 100%;
+    margin-top: 1.4rem;
+  }
+
+  .work-card {
+    display: grid;
+    grid-template-columns: 116px minmax(0, 1fr) auto;
+    align-items: center;
+    min-height: 116px;
+    border-width: 1px 0 0;
+    border-color: rgba(201, 168, 76, 0.12);
+    background: linear-gradient(90deg, rgba(12, 12, 18, 0.96), rgba(8, 8, 14, 0.98) 55%, rgba(12, 10, 12, 0.96));
+    box-shadow: none;
+    transform: none;
+    aspect-ratio: auto;
+  }
+
+  .work-card:last-child {
+    border-bottom: 1px solid rgba(201, 168, 76, 0.12);
+  }
+
+  .work-card:hover,
+  .work-card:focus-visible {
+    border-color: rgba(232, 201, 122, 0.34);
+    background: linear-gradient(90deg, rgba(20, 18, 24, 0.98), rgba(10, 10, 16, 0.99) 52%, rgba(22, 17, 14, 0.98));
+    box-shadow: inset 0 0 0 1px rgba(232, 201, 122, 0.08);
+    transform: none;
+  }
+
+  .work-card img {
+    width: 116px;
+    height: 116px;
+    filter: saturate(0.98) contrast(1.04) brightness(0.9);
+    transform: none !important;
+  }
+
+  .work-card:hover img,
+  .work-card:focus-visible img {
+    filter: saturate(1.08) contrast(1.07) brightness(1);
+    transform: none !important;
+  }
+
+  .work-card-shade { display: none; }
+
+  .work-card-copy {
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    grid-column: 2;
+    min-height: 0;
+    height: auto;
+    gap: 0.28rem;
+    padding: 0.9rem 0.65rem 0.9rem 1.05rem;
+    border-top: 0;
+    background: transparent;
+    text-align: left;
+    backdrop-filter: none;
+    box-shadow: none;
+  }
+
+  .work-card:hover .work-card-copy,
+  .work-card:focus-visible .work-card-copy {
+    border-color: transparent;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .work-card-copy strong {
+    color: #d7ad64;
+    font-size: clamp(0.88rem, 4.7vw, 1.14rem);
+    line-height: 1.15;
+    letter-spacing: 0.16em;
+  }
+
+  .work-card:hover .work-card-copy strong,
+  .work-card:focus-visible .work-card-copy strong {
+    color: #d7ad64;
+    text-shadow: none;
+  }
+
+  .work-card-copy span {
+    color: rgba(246, 242, 231, 0.88);
+    font-size: 0.74rem;
+    line-height: 1.18;
+    letter-spacing: 0.08em;
+  }
+}
+
+@media (max-width: 430px) {
+  .oeuvres-index .works-grid {
+    grid-template-columns: 1fr;
   }
 }

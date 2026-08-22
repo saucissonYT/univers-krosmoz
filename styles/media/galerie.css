@@ -30,80 +30,183 @@ body.is-gallery-modal-open {
 }
 
 .gallery-main {
-  width: min(1180px, calc(100% - 36px));
+  width: 100%;
   margin: 0 auto;
-  padding: 112px 0 96px;
+  padding: clamp(2.6rem, 5vw, 4.6rem) 0 96px;
 }
 
-.gallery-hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(280px, 360px);
-  gap: 32px;
-  align-items: end;
-  padding-bottom: 34px;
-  border-bottom: 1px solid var(--gallery-line);
+.gallery-heading {
+  width: min(92%, 980px);
+  max-width: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(2.5rem, 5vw, 4.35rem);
+  margin: clamp(0.8rem, 2vh, 1.5rem) auto clamp(1.8rem, 3.8vh, 2.8rem);
+  text-align: center;
 }
 
-.gallery-kicker,
-.gallery-count {
+.gallery-heading::before,
+.gallery-heading::after {
+  content: "";
+  flex: 1 1 0;
+  max-width: 360px;
+  height: 1px;
+  background: linear-gradient(to var(--gallery-heading-line-direction), transparent, rgba(201, 168, 76, 0.48));
+}
+
+.gallery-heading::before {
+  --gallery-heading-line-direction: right;
+}
+
+.gallery-heading::after {
+  --gallery-heading-line-direction: left;
+}
+
+.gallery-heading h1 {
+  position: relative;
+  display: inline-block;
+  flex: 0 0 auto;
   margin: 0;
-  color: var(--gallery-gold);
-  font-family: "Cinzel", serif;
-  font-size: 0.82rem;
-  font-weight: 600;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-}
-
-.gallery-hero h1 {
-  margin: 10px 0 14px;
-  color: var(--gallery-cream);
-  font-family: "Cinzel Decorative", "Cinzel", serif;
-  font-size: clamp(3rem, 8vw, 6.8rem);
+  color: #d8b16a;
+  font-family: "Cinzel Decorative", "Cinzel", Georgia, serif !important;
+  font-size: clamp(1.18rem, 2vw, 1.92rem);
   font-weight: 700;
-  line-height: 0.95;
-  letter-spacing: 0;
+  line-height: 1;
+  letter-spacing: 0.46em;
   text-transform: uppercase;
+  text-shadow: 0 0 16px rgba(216, 177, 106, 0.2), 0 10px 28px rgba(0, 0, 0, 0.9);
+  text-align: center;
 }
 
-.gallery-hero-copy p:last-child {
-  max-width: 720px;
-  margin: 0;
-  color: var(--gallery-muted);
-  font-family: "Crimson Text", serif;
-  font-size: 1.25rem;
-  line-height: 1.55;
+.gallery-heading h1::before,
+.gallery-heading h1::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: clamp(15px, 1.4vw, 22px);
+  height: clamp(15px, 1.4vw, 22px);
+  border: 0;
+  background: url("../../assets/personnages/ELIACUBE.webp") center / contain no-repeat;
+  filter:
+    drop-shadow(0 0 7px rgba(46, 207, 176, 0.58))
+    drop-shadow(0 0 14px rgba(46, 207, 176, 0.2));
+  transform: translateY(-50%);
+}
+
+.gallery-heading h1::before {
+  left: calc(-1 * clamp(2.05rem, 3.8vw, 3.35rem));
+}
+
+.gallery-heading h1::after {
+  right: calc(-1 * clamp(2.05rem, 3.8vw, 3.35rem));
+}
+
+.gallery-filter-band {
+  position: relative;
+  z-index: 18;
+  width: 100%;
+  border: 0;
+  background: #07070c;
+  box-shadow: none;
+}
+
+.gallery-filter-band::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 3;
+  height: 1px;
+  background:
+    linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(201, 168, 76, 0.08) 16%,
+      rgba(232, 201, 122, 0.34) 50%,
+      rgba(201, 168, 76, 0.08) 84%,
+      transparent 100%
+    );
+  box-shadow: 0 1px 8px rgba(232, 201, 122, 0.08);
+  pointer-events: none;
 }
 
 .gallery-tools {
+  width: min(1220px, calc(100% - 2rem));
+  min-height: 76px;
   display: grid;
-  gap: 12px;
+  grid-template-columns: minmax(220px, 1fr) auto;
+  align-items: center;
+  gap: clamp(0.65rem, 1.4vw, 1.1rem);
+  margin: 0 auto;
+  padding: 0.7rem 0;
 }
 
-.gallery-search-label {
-  color: var(--gallery-gold);
-  font-family: "Cinzel", serif;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+.gallery-search-wrap {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 0.85rem;
+  min-width: 0;
+}
+
+.gallery-search-wrap::before {
+  content: "";
+  width: clamp(30px, 3vw, 40px);
+  height: clamp(30px, 3vw, 40px);
+  background: url("../../assets/personnages/ELIACUBE.webp") center / contain no-repeat;
+  filter:
+    drop-shadow(0 0 10px rgba(46, 207, 176, 0.62))
+    drop-shadow(0 0 18px rgba(46, 207, 176, 0.26));
+  opacity: 1;
+}
+
+.gallery-search-wrap span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
 
 .gallery-search {
   width: 100%;
-  min-height: 48px;
-  border: 1px solid var(--gallery-line);
-  border-radius: 0;
-  padding: 0 16px;
-  color: var(--gallery-cream);
-  background: rgba(2, 2, 6, 0.72);
-  font: 600 0.95rem "Cinzel", serif;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #fff7df;
+  font-family: "Cinzel", serif;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-align: left;
+  text-transform: uppercase;
   outline: none;
 }
 
+.gallery-search::placeholder {
+  color: rgba(201, 168, 76, 0.5);
+}
+
 .gallery-search:focus {
-  border-color: rgba(232, 200, 121, 0.9);
-  box-shadow: 0 0 0 3px rgba(232, 200, 121, 0.13);
+  box-shadow: none;
+}
+
+.gallery-count {
+  margin: 0;
+  color: rgba(216, 177, 106, 0.85);
+  font-family: "Cinzel", serif;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-align: right;
+  text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .gallery-section {
@@ -317,13 +420,25 @@ body.is-gallery-modal-open {
 
 @media (max-width: 780px) {
   .gallery-main {
-    width: min(100% - 24px, 1180px);
     padding-top: 92px;
   }
 
-  .gallery-hero {
+  .gallery-heading {
+    width: min(100% - 24px, 980px);
+    gap: clamp(1.7rem, 7vw, 2.6rem);
+  }
+
+  .gallery-heading h1 {
+    font-size: clamp(1.02rem, 5vw, 1.34rem);
+    letter-spacing: 0.28em;
+  }
+
+  .gallery-tools {
     grid-template-columns: 1fr;
-    gap: 24px;
+  }
+
+  .gallery-count {
+    text-align: left;
   }
 
   .gallery-grid {

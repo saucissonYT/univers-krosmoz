@@ -15,6 +15,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "A",
+    "title": "Abraknyde Ancestral",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "L'Abraknyde Ancestral est le gardien du Domaine Ancestral et l'un des plus anciens habitants de la forêt des Abraknydes. Considéré comme le plus vieux magicien de la forêt, il possède une connaissance immense des lieux et de leurs secrets."
+  },
+  {
+    "letter": "A",
     "title": "Almanax",
     "category": "objets",
     "type": "Objets",
@@ -50,6 +57,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "A",
+    "title": "Armutin",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Armutins sont des armures vivantes créées par Missiz Frizz après la glaciation de Frigost. Derrière leurs imposantes carapaces metalliques ne se cachent ni soldats ni automates, mais les ames de Frigostiens disparus lors de l'hiver éternel."
+  },
+  {
+    "letter": "A",
     "title": "Astrub",
     "category": "lieux",
     "type": "Lieux",
@@ -61,6 +75,20 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "lieux",
     "type": "Lieux",
     "description": "Île hostile dominée par les Possédés, des Douziens ayant fusionné avec des Ravageurs grâce à de dangereux rituels. Serviteurs du nécromant Kabahal, ils s’affrontent sans relâche dans le Pandamonium pour conquérir le pouvoir et renforcer leur influence démoniaque."
+  },
+  {
+    "letter": "B",
+    "title": "Barberyl Clochecuivre",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Barberyl Clochecuivre est une Nimbos du clan Boutefeu et la cheffe d'une expédition installée sur Ereboria depuis des siècles."
+  },
+  {
+    "letter": "B",
+    "title": "Batofu",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Batofu est le gardien du Donjon des Tofus et un justicier légendaire dévoué à la protection de ses congénères. Toujours masque, il veille sur les Tofus du Monde des Douze et intervient des qu'il estime que ceux-ci sont menacés."
   },
   {
     "letter": "B",
@@ -85,10 +113,38 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "B",
+    "title": "Bitolder",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Bitolders sont des créatures légendaires dont l'existence même relève presque du mythe. Autrefois, leur espèce était suffisamment nombreuse pour former un véritable peuple, mais leur histoire fut marquée par une guerre interne particulièrement destructrice."
+  },
+  {
+    "letter": "B",
     "title": "Bitouf",
     "category": "monstres",
     "type": "Monstres",
     "description": "Étranges créatures vivant principalement sur l’Île d’Otomaï, issues de nombreuses expérimentations et mutations biologiques. Leur apparence difforme cache une grande agressivité ainsi qu’une étonnante capacité d’adaptation à leur environnement. Chaque variété de Bitouf possède des particularités uniques, rendant cette espèce aussi imprévisible que dangereuse."
+  },
+  {
+    "letter": "B",
+    "title": "Blanc",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Blanc est le gardien des Égouts de Bonta et l'un des plus célèbres représentants du peuple des rats."
+  },
+  {
+    "letter": "B",
+    "title": "Blero",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Bléros étaient autrefois de simples animaux vivant sur l'île de Frigost. Comme de nombreuses espèces adaptées au climat rigoureux de l'île, ils passaient une partie de l'annee en hibernation afin de survivre aux périodes les plus froides."
+  },
+  {
+    "letter": "B",
+    "title": "Blop Multicolore Royal",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Blop Multicolore Royal est le gardien du Donjon des Blops, dont l'entrée se situe à l'ouest du lac de Cania."
   },
   {
     "letter": "B",
@@ -106,6 +162,20 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "B",
+    "title": "Boo",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Boos sont d'étranges créatures constituées de boue vivante que l'on rencontre dans certaines zones humides du Monde des Douze."
+  },
+  {
+    "letter": "B",
+    "title": "Boostache",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Boostache est un fantôme qui hante la Maison Fantôme de la Foire du Trool. Figure emblématique de cette attraction, il rôde dans les couloirs obscurs du bâtiment et contribue à la réputation inquiétante des lieux auprès des visiteurs."
+  },
+  {
+    "letter": "B",
     "title": "Boufbawl",
     "category": "generale",
     "type": "Générale",
@@ -120,10 +190,31 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "B",
+    "title": "Bouftou Royal",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Bouftou Royal est le chef des troupeaux de Bouftous de Tainéla et règne sur la bergerie de Rotabla. Autrefois soumis aux bergers de la région, lui et ses congénères finirent par se rebeller contre le Berger Triste afin de prendre le contrôle des lieux."
+  },
+  {
+    "letter": "B",
+    "title": "Boulepique",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Boulepiques sont des animaux que l'on rencontre dans les étendues désertiques de Saharach."
+  },
+  {
+    "letter": "B",
     "title": "Brakmar",
     "category": "lieux",
     "type": "Lieux",
     "description": "Cité sombre et industrielle du Monde des Douze, forgée dans les flammes, le métal et les ambitions dévorantes. Rivale historique de Bonta, elle valorise la puissance, la liberté et la survie dans un environnement marqué par les conflits, les intrigues et les influences démoniaques."
+  },
+  {
+    "letter": "B",
+    "title": "Brikolereux",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Brikolereux sont des automates de bois créés par Sylargh durant les travaux de construction de la Clepsydre du Comte Harebourg. Dotes d'une remarquable ingéniosité mécanique, ils furent conçus pour assister les artisans mobilises sur ce gigantesque chantier."
   },
   {
     "letter": "B",
@@ -133,11 +224,32 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Peuple brutal et désorganisé vivant principalement dans les zones sauvages et reculées du Monde des Douze. Reconnaissables à leur langage déformé, leur culture guerrière et leurs campements chaotiques, les Bworks survivent grâce aux pillages, aux combats et à leur force physique."
   },
   {
+    "letter": "B",
+    "title": "Bworker",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Bworker est le chef suprême des Bworks et l'une des figures les plus célèbres de son peuple."
+  },
+  {
+    "letter": "B",
+    "title": "Bworkette",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "La Bworkette est la gardienne du Donjon des Bworks et la dirigeante du village des Bworks. Belle-sœur du Bworker, elle hérita du commandement de la tribu lorsque celui-ci quitta le village pour s'installer dans les landes de Sidimote."
+  },
+  {
     "letter": "C",
     "title": "Cacterre",
     "category": "monstres",
     "type": "Monstres",
     "description": "Créatures végétales vivant dans les régions arides et désertiques du Monde des Douze, notamment à Saharach. Recouverts d’épines et parfaitement adaptés aux climats extrêmes, ils attaquent quiconque s’aventure sur leur territoire. Malgré leur apparence immobile, les Cacterres peuvent se révéler particulièrement résistants et dangereux lorsqu’ils surgissent du sable."
+  },
+  {
+    "letter": "C",
+    "title": "Centoror",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Centorors sont des créatures mi-homme mi-cheval autrefois dirigées par le légendaire Menalt. Guerriers fiers et loyaux, ils combattirent sous sa bannière jusqu'à la bataille de l'Aurore Pourpre, un affrontement décisif au cours duquel leur chef trouva la mort."
   },
   {
     "letter": "C",
@@ -152,6 +264,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Chafers sont les squelettes réanimés de Douziens revenus à la vie à cause de malédictions, du feu noir ou de puissantes forces obscures liées notamment au dieu Sram. Présents dans la plupart des cimetières du Monde des Douze, ils errent aux côtés de fantômes, vampires et autres créatures de la nuit sous l’autorité de puissants chefs morts-vivants. Utilisés comme soldats à Brâkmar ou victimes de sombres malédictions comme sur l’île de Moon."
+  },
+  {
+    "letter": "C",
+    "title": "Chafer Ronin",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Chafer Ronin est un puissant Chafer qui règne sur le Donjon des Squelettes et compte parmi les plus redoutables morts-vivants du cimetière d'Amakna."
   },
   {
     "letter": "C",
@@ -176,6 +295,27 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "C",
+    "title": "Chêne Mou",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Chêne Mou est le gardien de la clairière qui porte son nom au cœur de la forêt des Abraknydes. Autrefois simple arbre magique, son destin bascula lorsqu'il choisit de se déraciner pour sauver une jeune disciple Sadida nommée Feuille de la noyade."
+  },
+  {
+    "letter": "C",
+    "title": "Chouque",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Chouque est un célèbre capitaine pirate qui commande le Perlouze, un navire sillonnant les eaux entourant l'île de Moon. Connu pour son tempérament vindicatif et sa ténacité, il est aujourd'hui condamné à errer sous une forme spectrale avec son équipage."
+  },
+  {
+    "letter": "C",
+    "title": "Chtigre",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Chtigres sont de redoutables prédateurs originaires de Pandala. Réputés pour leur puissance, leur agilité et leur férocité, ils figurent parmi les créatures les plus emblématiques de l'île."
+  },
+  {
+    "letter": "C",
     "title": "Chuchoteur",
     "category": "monstres",
     "type": "Monstres",
@@ -183,10 +323,31 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "C",
+    "title": "Claymomore",
+    "category": "armes",
+    "type": "Armes",
+    "description": "La Claymomore est l’arme du terrible Cire Momore. Selon la notice qui accompagne l’arme, elle est capable de tuer sur le coup toute personne tentant de voler les biens de son propriétaire, avant d’aspirer son âme."
+  },
+  {
+    "letter": "C",
+    "title": "Corailleur Magistral",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Corailleur Magistral est le gardien de la Grotte Hesque, sur l'île d'Otomaï. Chef des Corailleurs, il représente l'autorité suprême de son peuple et veille sur les profondeurs coralliennes qui servent de refuge à ses congénères."
+  },
+  {
+    "letter": "C",
     "title": "Corbac",
     "category": "monstres",
     "type": "Monstres",
     "description": "Oiseaux de mauvais augure présents dans de nombreuses régions du Monde des Douze, des plaines de Cania aux landes de Sidimote en passant par Kelba. Charognards et opportunistes, ils nichent parfois jusque dans les branches de l’Abraknyde Ancestral. Les plus évolués d’entre eux vivent aux côtés du Maître Corbac, au cœur de son immense bibliothèque ou au sommet de Kelba avec le Corbeau noir."
+  },
+  {
+    "letter": "C",
+    "title": "Corbeau Noir",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Corbeau Noir est l'identité adoptée par au moins deux célèbres bandits de l'ère du Wakfu."
   },
   {
     "letter": "C",
@@ -211,10 +372,59 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "C",
+    "title": "Craqueleur Légendaire",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Craqueleur Légendaire est le gardien du Donjon des Craqueleurs et l'un des plus imposants représentants de son espèce."
+  },
+  {
+    "letter": "C",
+    "title": "Crocabulia",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Crocabulia est la souveraine des Dragoeufs et la gardienne du Sanctuaire des Dragoeufs. Redoutable dragonne au tempérament autoritaire, elle veille depuis des siècles sur ses protégés et sur les terres qu'ils occupent."
+  },
+  {
+    "letter": "C",
+    "title": "Crocobur",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Crocobur est une épée légendaire forgée par le redoutable Volkaragnar. Sa lame est gravée de runes de protection et sa garde abrite une gemme de résurrection."
+  },
+  {
+    "letter": "C",
     "title": "Crocodaille",
     "category": "monstres",
     "type": "Monstres",
     "description": "Redoutables reptiles amphibies vivant dans les marécages, jungles et zones tropicales du Monde des Douze. Rusées et extrêmement agressives, elles chassent aussi bien dans l’eau que sur la terre ferme grâce à leur puissance et leur mâchoire dévastatrice. Leur présence suffit souvent à rendre une région dangereuse pour les voyageurs imprudents."
+  },
+  {
+    "letter": "C",
+    "title": "Crustorail",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Crustorails sont des créatures que l'on rencontre sur la plage de corail de l'île d'Otomaï."
+  },
+  {
+    "letter": "D",
+    "title": "Dantinea",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Dantinea est la gardienne du Palais de Dantinea et la souveraine des Trithons, un peuple des profondeurs marines connu pour ses relations conflictuelles avec ses voisins."
+  },
+  {
+    "letter": "D",
+    "title": "Darkli Moon",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Darkli Moon est la manifestation de la part obscure de Moon, née lors de l'affrontement opposant le célèbre singe aux pirates du Chouque."
+  },
+  {
+    "letter": "D",
+    "title": "Déchireuse",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "La Déchireuse, de son vrai nom Kilthari, est la gardienne de l'Autel de la Déchireuse au sein de la dimension d'Osavora. Figure respectée parmi les Léosas, elle occupe une place centrale dans les traditions de son peuple."
   },
   {
     "letter": "D",
@@ -232,6 +442,111 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "D",
+    "title": "Dofus Argenté",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Le Dofus Argenté est un œuf draconique créé par Rathrosk, le Dragon Gris, à une époque antérieure à l’existence du Monde des Douze."
+  },
+  {
+    "letter": "D",
+    "title": "Dofus Cawotte",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Le Dofus Cawotte est une fausse relique créée par le Wa Wabbit afin d’attirer les aventuriers dans son royaume."
+  },
+  {
+    "letter": "D",
+    "title": "Dofus des Glaces",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Le Dofus des Glaces est un Dofus associé au froid et au temps, qui aurait été pondu par Aguabrial, tout comme le Dofus Turquoise."
+  },
+  {
+    "letter": "D",
+    "title": "Dofus des Veilleurs",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Dofus, le toucher ravive les souvenirs. Le Dofus des Veilleurs est un faux Dofus créé artificiellement par magie à partir du souvenir nébuleux d’un véritable œuf de dragon."
+  },
+  {
+    "letter": "D",
+    "title": "Dofus Ébène",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Le Dofus Ébène est l’un des six Dofus primordiaux du Krosmoz. Il fut pondu par le dragon noir Grougalorasalar par amour pour une poupée créée par Sadida."
+  },
+  {
+    "letter": "D",
+    "title": "Dofus Émeraude",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Le Dofus Émeraude est l’un des six Dofus primordiaux apparus durant l’Âge des Dofus. Pondu par le dragon Aerafal par amour pour la poupée Razériane, il est intimement lié aux notions de vie, d’harmonie et de protection."
+  },
+  {
+    "letter": "D",
+    "title": "Dofus Forgelave",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Le Dofus Forgelave est un authentique œuf de dragon connu pour la chaleur intense qu’il dégage en permanence."
+  },
+  {
+    "letter": "D",
+    "title": "Dofus Ivoire",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Le Dofus Ivoire est l’un des six Dofus primordiaux du Krosmoz. Il fut pondu par le dragon blanc Dardondakal par amour pour la poupée Ibago créée par Sadida."
+  },
+  {
+    "letter": "D",
+    "title": "Dofus Ocre",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Le Dofus Ocre est l’un des six Dofus primordiaux du Krosmoz. Il fut pondu par le dragon Terrakourial par amour pour la poupée Maminala créée par Sadida."
+  },
+  {
+    "letter": "D",
+    "title": "Dofus Pourpre",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Le Dofus Pourpre est l’un des six Dofus primordiaux du Krosmoz. Il fut pondu par le dragon Ignemikhal par amour pour la poupée Ladysally créée par Sadida."
+  },
+  {
+    "letter": "D",
+    "title": "Dofus Tacheté",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Le Dofus Tacheté est un Dofus lié à Imagirorukam, le dragon protecteur de Pandala. Il rassemble les énergies du Wukin et du Wukang, deux forces intimement liées à l’histoire et à l’équilibre de l’île."
+  },
+  {
+    "letter": "D",
+    "title": "Dofus Turquoise",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Le Dofus Turquoise est l’un des six Dofus primordiaux du Krosmoz. Il fut pondu par le dragon Aguabrial par amour pour la poupée Dathura créée par Sadida."
+  },
+  {
+    "letter": "D",
+    "title": "Dofus Vulbis",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Le Dofus Vulbis est un Dofus pondu par la dragonne Tylezia à une époque reculée où les hommes vivaient encore dans le Village Primordial et élevaient des Dragœufs. Attirés par la puissance de l’œuf, les habitants tentèrent de s’en emparer, provoquant la colère du dieu Osamodas."
+  },
+  {
+    "letter": "D",
+    "title": "Dokoko",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Le Dokoko est un faux Dofus issu de l’Île de Moon. Il provient directement de l’Arbre de Moon, un immense kokotier sacré entouré de nombreuses légendes chez les Kannibouls."
+  },
+  {
+    "letter": "D",
+    "title": "Dolmanax",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Le Dolmanax est un Dofus créé par un dragon dont l’identité s’est perdue au fil des âges. Selon la légende, il aurait façonné ces œufs par amour pour un colporteur de calendriers venu jusqu’à sa caverne."
+  },
+  {
+    "letter": "D",
     "title": "Domaine Sauvage",
     "category": "lieux",
     "type": "Lieux",
@@ -239,10 +554,31 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "D",
+    "title": "Domakuro",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Le Domakuro, également connu sous le nom de Dofus d’encre, est un Dofus issu du dragon Orukam. Né de la séparation du Dofus Tacheté, il représente l’une des deux reliques complémentaires créées lorsque l’âme d’Imagirorukam se divisa."
+  },
+  {
+    "letter": "D",
     "title": "Dopeul",
     "category": "monstres",
     "type": "Monstres",
     "description": "Créatures magiques prenant l’apparence et les capacités des différentes classes du Monde des Douze. Utilisés comme gardiens et partenaires d’entraînement dans les temples de classes, ils permettent aux aventuriers d’affronter une représentation des pouvoirs de chaque disciple divin."
+  },
+  {
+    "letter": "D",
+    "title": "Dorigami",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Le Dorigami, également connu sous le nom de Dofus de papier, est un Dofus issu du dragon Imagiro. Né de la séparation du Dofus Tacheté, il constitue l’une des deux reliques créées lorsque l’âme d’Imagirorukam se divisa."
+  },
+  {
+    "letter": "D",
+    "title": "Dostrogo",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Dostrogo est un oiseau appartenant à la famille des dodus et originaire de la Jungle Interdite de l'île de Moon. Cette espèce rare évolue au coeur de l'une des régions les plus sauvages et les plus mystérieuses de l'île, loin des zones frequentees par les aventuriers."
   },
   {
     "letter": "D",
@@ -260,6 +596,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "D",
+    "title": "Dragon Cochon",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Massif, fantasque et totalement imprévisible, le Dragon Cochon est une créature légendaire à l'apparence singulière, mi-dragon, mi-porcos."
+  },
+  {
+    "letter": "D",
     "title": "Dragœufs",
     "category": "monstres",
     "type": "Monstres",
@@ -271,6 +614,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "peuples",
     "type": "Peuples",
     "description": "Disciples du dieu Écaflip, divinité du hasard, de la chance et du jeu. Agiles et imprévisibles, ils combattent en s’appuyant sur la fortune, les coups critiques et le destin, faisant du risque et de l’audace le cœur même de leur philosophie."
+  },
+  {
+    "letter": "E",
+    "title": "El Piko",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "El Piko est le gardien de la Caverne d'El Piko et le chef des Cacterres, un peuple autochtone du désert de Saharach."
   },
   {
     "letter": "E",
@@ -309,17 +659,17 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "E",
-    "title": "Eniripsa",
+    "title": "Éniripsa",
     "category": "peuples",
     "type": "Peuples",
-    "description": "Disciples de la déesse Eniripsa, réputés pour leurs pouvoirs de soin, de protection et de régénération. Maîtres des mots magiques et du soutien, ils jouent un rôle essentiel dans l’équilibre et la survie des peuples du Monde des Douze."
+    "description": "Disciples de la déesse Éniripsa, réputés pour leurs pouvoirs de soin, de protection et de régénération. Maîtres des mots magiques et du soutien, ils jouent un rôle essentiel dans l’équilibre et la survie des peuples du Monde des Douze."
   },
   {
     "letter": "E",
-    "title": "Enutrof",
+    "title": "Énutrof",
     "category": "peuples",
     "type": "Peuples",
-    "description": "Disciples du dieu Enutrof, célèbres pour leur obsession des richesses, des trésors et des ressources rares. Experts en prospection et en exploration, ils parcourent le Monde des Douze à la recherche de fortunes enfouies et de reliques oubliées."
+    "description": "Disciples du dieu Énutrof, célèbres pour leur obsession des richesses, des trésors et des ressources rares. Experts en prospection et en exploration, ils parcourent le Monde des Douze à la recherche de fortunes enfouies et de reliques oubliées."
   },
   {
     "letter": "E",
@@ -327,6 +677,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "lieux",
     "type": "Lieux",
     "description": "Région sous-marine lugubre remplie de navires engloutis et de marins revenus d’entre les morts sous la forme des Submergés. Dirigées par Bethel au nom de Raval, ces profondeurs glacées abritent l’armée spectrale des Trépamorts dans les abysses de Frigost."
+  },
+  {
+    "letter": "E",
+    "title": "Épée de la Reine des Voleurs",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Cette épée vivante appartient à la Reine des Voleurs, souveraine de Srambad. Malgré sa taille imposante, elle reste parfaitement maniable et ne quitte jamais sa propriétaire."
   },
   {
     "letter": "E",
@@ -341,6 +698,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "peuples",
     "type": "Peuples",
     "description": "Disciples de la déesse Féca, protectrice des foyers et des boucliers. Spécialistes de la défense, des glyphes et des protections magiques, ils consacrent leur savoir à protéger leurs alliés et à maintenir l’équilibre face aux dangers du Monde des Douze."
+  },
+  {
+    "letter": "F",
+    "title": "Fennex",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Fennex sont des animaux du désert que l'on rencontre principalement dans les Dunes des Ossements, a Saharach."
   },
   {
     "letter": "F",
@@ -365,6 +729,20 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "F",
+    "title": "Founoroshi",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Founoroshi est le gardien de la Fabrique des Foux d'Artifice de Feudala et le chef des Firefoux. Rusé et imprévisible, il s'est emparé de l'atelier de fabrication des célèbres feux d'artifice pandaliens afin de participer à sa manière aux célébrations de Feudala."
+  },
+  {
+    "letter": "F",
+    "title": "Fricochères",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Fricochères sont des créatures vivant dans la forêt des Pins Perdus sur l'île de Frigost. Cousins des Sanglaciers, ils occupent les étendues enneigees de cette région hostile où ils ont développé une culture guerrière particulièrement marquée."
+  },
+  {
+    "letter": "F",
     "title": "Frigost",
     "category": "lieux",
     "type": "Lieux",
@@ -383,6 +761,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "Créatures gélatineuses capables d’absorber les éléments et de prendre différentes couleurs selon leur nature. Présentes dans de nombreuses régions du Monde des Douze, elles se déplacent en groupes et se divisent parfois pour survivre. Derrière leur apparence simple et amusante se cache une étonnante capacité d’adaptation."
+  },
+  {
+    "letter": "G",
+    "title": "Gélikans",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Gélikans sont de grands oiseaux que l'on rencontre principalement sur les côtés et le port de Frigost. Leur présence est bien connue des habitants de l'île, qui doivent régulièrement composer avec leur comportement particulièrement envahissant."
   },
   {
     "letter": "G",
@@ -407,10 +792,59 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "G",
+    "title": "Glourséleste",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Glourséleste est la figure tutélaire des Gloursons et veille aujourd'hui sur son peuple depuis l'antichambre de leur immense ruche. Respecté pour sa sagesse et son ancienneté, il demeure le guide de sa communauté malgré les épreuves qui ont bouleversé son histoire."
+  },
+  {
+    "letter": "G",
+    "title": "Gloursons",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Gloursons sont des créatures vivant sur Frigost, principalement dans la région du Mont Torrideau. Malgré leur apparence parfois imposante, ils sont surtout connus pour leur passion démesurée pour le miel."
+  },
+  {
+    "letter": "G",
+    "title": "Glutins",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Glutins sont une variété de gobelins vivant sur l'île de Nowel. Connus pour leur tempérament facétieux et leur goût prononcé pour les plaisanteries, ils occupent une place importante dans les traditions de l'île."
+  },
+  {
+    "letter": "G",
+    "title": "Gobelins",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Gobelins, souvent appelés Gobs, sont de petites créatures connues pour leur intelligence limitée et leur comportement parfois absurde. Présents dans de nombreuses régions du Monde des Douze, ils constituent l'un des peuples les plus anciens connus."
+  },
+  {
+    "letter": "G",
     "title": "Goules",
     "category": "monstres",
     "type": "Monstres",
     "description": "Créature morte-vivante née de malédictions, de corruptions démoniaques ou d’expériences interdites. Présentes dans plusieurs régions sombres du Monde des Douze comme Katrepat, les goules errent entre folie et faim insatiable, attaquant tout être vivant croisant leur route."
+  },
+  {
+    "letter": "G",
+    "title": "Gourlo le Terrible",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Gourlo le Terrible est un bwork devenu célèbre pour avoir pris le contrôle de l'Arche d'Otomaï à la suite d'une mutinerie menee par des pirates."
+  },
+  {
+    "letter": "G",
+    "title": "Grolloum",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Grolloum règne sur les mines de Sakaï, un territoire qu'il a repris avec son gang après le départ de N, l'ancien maître de l'île. Depuis lors, il exerce son autorité sur les profondeurs minières, où sa réputation s'est bâtie autant sur sa force que sur son avidité."
+  },
+  {
+    "letter": "G",
+    "title": "Grunob",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Grunob est le directeur et fondateur de l'Akadémie des Gobs, une école créée dans le but d'offrir une éducation aux jeunes Gobelins du campement."
   },
   {
     "letter": "H",
@@ -425,13 +859,6 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "lieux",
     "type": "Lieux",
     "description": "Territoire isolé de l'ère wakfu, imprégné de mysticisme et hanté par les conséquences d’anciennes trahisons. Dominée par la mystérieuse Nonne du Sliptorium, l’île abrite des moines au dialecte singulier ainsi que le Vignoble Ignoble exploité par les Viticultistes de Sydonia."
-  },
-  {
-    "letter": "I",
-    "title": "Île d’Otomaï",
-    "category": "lieux",
-    "type": "Lieux",
-    "description": "Île tropicale découverte par Otomaï, devenue un immense centre de recherches consacré à l’alchimie, aux mutations et aux sciences naturelles. Entre jungles, marécages et ruines d’une ancienne civilisation, l’île conserve encore de nombreux mystères enfouis sous ses laboratoires et vestiges oubliés."
   },
   {
     "letter": "I",
@@ -481,6 +908,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "lieux",
     "type": "Lieux",
     "description": "Île énigmatique dominée par le célèbre Labyrinthe du Minotoror, refuge du redoutable Minotoror et du puissant Minotot. Entre pièges, créatures légendaires et secrets anciens, l’île est surtout connue pour les rumeurs entourant le mythique Dofus Pourpre caché au cœur du sanctuaire."
+  },
+  {
+    "letter": "I",
+    "title": "Île d’Otomaï",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Île tropicale découverte par Otomaï, devenue un immense centre de recherches consacré à l’alchimie, aux mutations et aux sciences naturelles. Entre jungles, marécages et ruines d’une ancienne civilisation, l’île conserve encore de nombreux mystères enfouis sous ses laboratoires et vestiges oubliés."
   },
   {
     "letter": "I",
@@ -602,6 +1036,27 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Peuple guerrier vivant sur l’Île des Wabbits, reconnaissables à leur discipline militaire et à leur culture inspirée des anciens empires orientaux. Plus organisés et redoutables que les Wabbits classiques, ils protègent leurs terres avec stratégie et honneur. Leur société hiérarchisée et leurs techniques de combat en font des adversaires particulièrement dangereux."
   },
   {
+    "letter": "L",
+    "title": "Leohyene",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Léohyènes sont des prédateurs qui peuplent les étendues arides de Saharach. Adaptés aux conditions extrêmes du désert, ces chasseurs parcourent les dunes et les terres rocailleuses à la recherche de proies, faisant d'eux l'une des créatures les plus redoutées de la région."
+  },
+  {
+    "letter": "M",
+    "title": "Maître Pandore",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Maitre Pandore est le chef des Pandissidants, plus connus sous le nom de Pandikazes. Longtemps gardien de leur repaire, il dirige ce mouvement indépendantiste qui refuse l'autorité du Grandapan et s'oppose à l'influence grandissante du continent sur Pandala."
+  },
+  {
+    "letter": "M",
+    "title": "Mallefisk",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Mallefisk est un Koffrefor pas comme les autres. Derrière son apparence de coffre vivant se cache en realite l'ame d'une puissante sorciere Énutrof."
+  },
+  {
     "letter": "M",
     "title": "Malters",
     "category": "monstres",
@@ -614,6 +1069,20 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "Ancien peuple migrateur de Frigost qui venait autrefois envahir les plages et les lacs durant les saisons froides. Après la glaciation de l’île, ils se sont définitivement installés sur le lac gelé, profitant de l’abondance de poisskailles et de la disparition des Mini Nuits, leurs anciens prédateurs. Malgré leur apparence étrange et parfois comique, les Mansots restent des créatures parfaitement adaptées aux conditions extrêmes de Frigost."
+  },
+  {
+    "letter": "M",
+    "title": "Mantiscore",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Mantiscore est le gardien du Cimetière des Mastodontes, une immense necropole de Saharach où reposent les ossements de créatures gigantesques. Guerrier redouté, il règne sur ces terres desolees avec un tempérament aussi tranchant que les armés qu'il manie."
+  },
+  {
+    "letter": "M",
+    "title": "Marteau de Moon",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Le Marteau de Moon est un marteau magique capable de déclencher des tempêtes et de provoquer de puissants tremblements de terre. Moon le découvre alors qu’il est capturé par un pirate braconnier."
   },
   {
     "letter": "M",
@@ -631,10 +1100,66 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "M",
+    "title": "Meulou",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Meulou est le gardien de la Tanière du Meulou, située dans les Hauts des Hurlements au nord des landes de Sidimote. Plus grand, plus féroce et plus rusé que les autres Mulous, il se distingue également par sa fourrure violette, devenue sa marque la plus reconnaissable."
+  },
+  {
+    "letter": "M",
+    "title": "Milimulous",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Milimulous sont des créatures qui peuplent principalement les forêts d'Astrub et d'Amakna."
+  },
+  {
+    "letter": "M",
+    "title": "Minotoror",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Minotoror est le gardien du Labyrinthe du Minotoror. Bien qu'il soit souvent présente comme une créature sanguinaire et invincible, la realite semble bien differente."
+  },
+  {
+    "letter": "M",
+    "title": "Minotot",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Minotot est le gardien de l'Antichambre du Labyrinthe du Minotoror et le véritable maître des lieux. Bien plus puissant et mystérieux que son disciple, il considère le labyrinthe comme un immense jeu dont il modifie les règles selon son bon vouloir."
+  },
+  {
+    "letter": "M",
+    "title": "Mob l'Eponge",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Mob l'Eponge est le gardien du Château de Sable, autrefois connu sous le nom de Donjon Ensable. Cette gigantesque éponge de mer vit dans les calanques d'Astrub, où elle règne sur un domaine entièrement façonné à partir de sable."
+  },
+  {
+    "letter": "M",
     "title": "Mont Zinit",
     "category": "lieux",
     "type": "Lieux",
     "description": "Plus haut sommet du Monde des Douze et le lieu où Ogrest pleure depuis des siècles après la trahison de Dathura, provoquant le Chaos d’Ogrest. À proximité de son sommet repose également le légendaire Vaisseau Zinit, ancien vestige de la civilisation éliatrope."
+  },
+  {
+    "letter": "M",
+    "title": "Moon",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Moon est un petit singe vénéré comme une divinité par les Kannibouls de l'île qui porte aujourd'hui son nom. Échoué sur les rivages de l'ancienne île d'Oom après un naufrage, il s'installa au sommet du plus grand arbre de l'île."
+  },
+  {
+    "letter": "M",
+    "title": "Moskito",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Moskitos sont de grands insectes que l'on rencontre dans de nombreuses régions du Monde des Douze."
+  },
+  {
+    "letter": "M",
+    "title": "Mufafah",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Mufafahs sont des prédateurs originaires de l'île d'Otomaï, où ils arpentent les vastes plaines couvertes d'herbes hautes. Discrets et patients, ils privilégient l'embuscade à la poursuite, attendant qu'une proie s'approche suffisamment avant de surgir de leur cachette."
   },
   {
     "letter": "M",
@@ -652,10 +1177,38 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "N",
+    "title": "Nagate",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Nagate est la gardienne de la Vallée de la Dame des Eaux, à Akwadala. Entité aquatique intimement liée à l'esprit de l'Eau, elle affirme être le reflet de ses désirs et agit en son nom au sein des terres pandaliennes."
+  },
+  {
+    "letter": "N",
     "title": "Nécromes",
     "category": "peuples",
     "type": "Peuples",
     "description": "Peuple d'un monde maudit par Toross Mordal dû à l'utilisation des Dofus primordiaux du nécromonde, capables de consumer le Wakfu et de transformer les êtres vivants en entités mortes-vivantes. Apparues comme une menace majeure du Krosmoz, elles incarnent une force destructrice opposée à l’équilibre naturel du cycle de la vie."
+  },
+  {
+    "letter": "N",
+    "title": "Necrotique",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Nécrotiques sont d'étranges insectes géants originaires des catacombes de Srambad. Adaptés aux profondeurs obscures de la dimension du dieu Sram, ils prosperent dans les galeries souterraines et les lieux où la mort est omnipresente."
+  },
+  {
+    "letter": "N",
+    "title": "Nelween",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Nelween était autrefois un simple Croc Gland vivant dans les landes de Sidimote. Son destin bascula lorsque l'alchimiste Brumen Tinctorias mit au point une potion de résurrection à partir de la Manolia, une fleur réputée capable de ramener les morts à la vie."
+  },
+  {
+    "letter": "N",
+    "title": "Neuf Queues",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Neuf Queues est l’épée utilisée par Ecaflip lors du combat contre l’Hydre qui l’éleva au rang de divinité. Il la conçut lui-même afin qu’elle puisse résister aux fortes chaleurs de l’affrontement."
   },
   {
     "letter": "N",
@@ -670,6 +1223,20 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "lieux",
     "type": "Lieux",
     "description": "Île sanctuaire créée par Coqueline, fille d’Osamodas, afin de protéger les espèces menacées du Monde des Douze. Véritable paradis naturel où prédateurs et proies coexistent en harmonie, l’île est cependant menacée par les Chassouilleurs venus traquer ses créatures rares."
+  },
+  {
+    "letter": "N",
+    "title": "Noir",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Noir est le gardien des Égouts de Brakmar et le chef des rats de la cité sombre. Ancien élevé de Sphincter Cell, il combattit autrefois aux côtés de son maître lors de la lutte contre Ali Grothor."
+  },
+  {
+    "letter": "O",
+    "title": "Obsidiantre",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "L'Obsidiantre est le gardien de l'Hypogée de l'Obsidiantre, dans les profondeurs du Mont Torrideau sur Frigost."
   },
   {
     "letter": "O",
@@ -687,6 +1254,20 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "O",
+    "title": "Ondine",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Ondines sont des créatures aquatiques à l'apparence singulière, possédant un buste de femme et une queue de poisson. Très peu d'informations fiables circulent à leur sujet, car elles demeurent discrètes et mystérieuses."
+  },
+  {
+    "letter": "O",
+    "title": "Oni",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Onis sont des créatures maléfiques reconnaissables à leur unique et immense œil."
+  },
+  {
+    "letter": "O",
     "title": "Osamodas",
     "category": "peuples",
     "type": "Peuples",
@@ -701,10 +1282,24 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "O",
+    "title": "Ougah",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Ougah est une divinité mineure à tête de champignon, considérée comme le dieu des champignons comestibles. Son culte est particulièrement répandu chez les Porcos, qui lui vouent un profond respect."
+  },
+  {
+    "letter": "O",
     "title": "Ouginak",
     "category": "peuples",
     "type": "Peuples",
     "description": "Les Ouginaks sont les disciples du Ouginak, un peuple nomade et guerrier vivant selon des traditions fondées sur la chasse, l’honneur et la ténacité. Répartis en plusieurs tribus des plaines de Cania aux landes de Sidimote, ils entretiennent une forte spiritualité liée aux esprits ancestraux et aux rites shamaniques."
+  },
+  {
+    "letter": "O",
+    "title": "Ouroboulos",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Ouroboulos sont des animaux que l'on rencontre dans les étendues désertiques de Saharach."
   },
   {
     "letter": "P",
@@ -729,10 +1324,31 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "P",
+    "title": "Pandikaze",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Pandikazes sont des guérilleros indépendantistes originaires de Pandala. Opposés à toute influence extérieure sur leur île, ils agissent dans l'ombre afin de préserver ce qu'ils considèrent comme l'héritage de leurs ancêtres."
+  },
+  {
+    "letter": "P",
+    "title": "Peki-Peki",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Peki-Peki est un Chienchien originaire de Feudala, longtemps considéré comme l'une des créatures les plus dangereuses de Pandala."
+  },
+  {
+    "letter": "P",
     "title": "Phorreur",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Les Phorreurs sont des créatures originaires de la dimension d’Enutrosor, réputées pour leur talent naturel à creuser d’immenses galeries souterraines. Généralement pacifiques, ils deviennent toutefois extrêmement dangereux lorsqu’on menace leur territoire ou leur famille. Très liés aux Enutrofs, ils les accompagnent souvent dans l’exploration des mines et la recherche de trésors enfouis."
+    "description": "Les Phorreurs sont des créatures originaires de la dimension d’Enutrosor, réputées pour leur talent naturel à creuser d’immenses galeries souterraines. Généralement pacifiques, ils deviennent toutefois extrêmement dangereux lorsqu’on menace leur territoire ou leur famille. Très liés aux Énutrofs, ils les accompagnent souvent dans l’exploration des mines et la recherche de trésors enfouis."
+  },
+  {
+    "letter": "P",
+    "title": "Phossile",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Phossile est le gardien de la Galerie du Phossile, dans la dimension divine d'Enutrosor. Cette imposante créature est connue pour sa puissance destructrice et pour les ravages qu'elle aurait causes au sein de la dimension."
   },
   {
     "letter": "P",
@@ -757,6 +1373,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "P",
+    "title": "Pissenlit Diabolique",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Pissenlits Diaboliques sont des vermines que l'on rencontre principalement dans les champs d'Astrub et les pâturages de Bonta."
+  },
+  {
+    "letter": "P",
     "title": "Plasmogrine",
     "category": "objets",
     "type": "Objets",
@@ -768,6 +1391,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "Petites créatures nocturnes vivant dans le Fourré de Tonkult sous l’influence du Chêne Mou. Nés des tourments et des peurs des Douziens, ces êtres d’ombre peuvent fusionner avec d’autres créatures pour les “polteriser”, provoquant corruption et mutations végétales. Leur apparition est liée aux Dents de la Forêt, et leur menace marqua notamment l’attaque du village d’Emelka."
+  },
+  {
+    "letter": "P",
+    "title": "Porcos",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Porcos sont des cochons réputés pour leur mauvais caractère et leur agressivité. Présents principalement au sud d'Amakna, ils forment un peuple singulier dont les origines sont entourees de légendes."
   },
   {
     "letter": "P",
@@ -791,6 +1421,20 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Petite créature épineuse du Monde des Douze réputée pour son tempérament farceur et sa capacité à renvoyer les attaques grâce à ses piquants. Vivant principalement dans les forêts et zones sauvages, les prespics sont connus des aventuriers pour leur agilité et leur comportement imprévisible."
   },
   {
+    "letter": "P",
+    "title": "Protozorreur",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Protozorreur est le gardien du Ventre de la Baleine sur Frigost. Il est considéré comme le chef des Krobes, d'étranges macro-organismes ayant contamine la baleine Kidibom avant de se répandre dans la région du Roc des Salbatroces."
+  },
+  {
+    "letter": "R",
+    "title": "Rakoopeur",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Rakoopeur est le gardien du Refuge Sylvestre de l'île d'Albuera. Roi des animaux de la futaie enneigée et chef des rebelles de la forêt, il s'oppose depuis longtemps à l'expansion de la colonie de la Nouvelle Albuera."
+  },
+  {
     "letter": "R",
     "title": "Rats",
     "category": "monstres",
@@ -799,10 +1443,31 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "R",
+    "title": "Razielle",
+    "category": "armes",
+    "type": "Armes",
+    "description": "Cette épée a été bénie par les larmes de l’ange Raziel. Dotée d’une puissance terriblement destructrice, elle permet à son porteur d’affronter les adversaires les plus redoutables."
+  },
+  {
+    "letter": "R",
     "title": "Récif des Shushardes",
     "category": "lieux",
     "type": "Lieux",
     "description": "Passage menant vers la Shukrute durant l'ère Wakfu, la dimension-prison des démons scellée après le pacte conclu avec les dieux du Monde des Dix. Lieu marqué par les invasions démoniaques et les manipulations des Shushus, le récif fut notamment au cœur du conflit opposant Rushu à la Confrérie et aux forces sufokiennes en l’an 982."
+  },
+  {
+    "letter": "R",
+    "title": "Reine Nyee",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "La reine Nyee est la souveraine des Arak-Hai et la gardienne de leur repaire au cœur de la forêt des Abraknydes. Pourtant, rien ne la destinait à un tel rôle."
+  },
+  {
+    "letter": "R",
+    "title": "Ribs",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Ribs sont la version squelettique des Bouftous. Revenus à la vie sous l'effet de malédictions, de nécromancie ou d'autres phénomènes liés à la mort, ils conservent la silhouette caractéristique de leurs cousins laineux, bien que leur corps ne soit plus constitue que d'os."
   },
   {
     "letter": "R",
@@ -820,10 +1485,38 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "R",
+    "title": "Roi Dazak",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le roi Dazak est le gardien de la Brasserie de Dazak et l'un des plus eminents représentants du clan Martegel, l'un des clans les plus prestigieux parmi les Nimbos."
+  },
+  {
+    "letter": "R",
+    "title": "Roi Nidas",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Roi Nidas est le souverain d'Enutrosor, la dimension placée sous la protection du dieu Énutrof. Choisi par ce dernier pour veiller sur le royaume et ses richesses, il règne depuis la Retraite des Éternels, où il gouverne les enutrofors."
+  },
+  {
+    "letter": "R",
+    "title": "Roses Démoniaques",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Roses Démoniaques sont des créatures végétales que l'on rencontre principalement dans les champs du Monde des Douze. Derrière leur apparence de simples fleurs se cachent des organismes particulièrement dangereux, capables d'attaquer quiconque s'approche trop près."
+  },
+  {
+    "letter": "R",
     "title": "Roublard",
     "category": "peuples",
     "type": "Peuples",
     "description": "Organisation de bandits et d’artificiers spécialisés dans les explosifs, les armes à feu et les braquages. Rusés et opportunistes, ils privilégient la stratégie, les bombes et les coups préparés pour imposer leur loi à travers le Monde des Douze."
+  },
+  {
+    "letter": "R",
+    "title": "Royalmouth",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Figure dominante parmi les Boufmouths de Frigost, le Royalmouth s'est imposé au fil des années comme le chef incontesté de son espèce."
   },
   {
     "letter": "R",
@@ -838,6 +1531,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "lieux",
     "type": "Lieux",
     "description": "Un des grands royaumes de l’Ère du Wakfu, bâti autour de l’Arbre de Vie, symbole sacré du dieu Sadida. Gouverné par la dynastie des Sheran Sharm et lié à Bonta, il possède une concentration exceptionnelle de vie et de Wakfu, faisant de son territoire un enjeu stratégique majeur du Monde des Douze."
+  },
+  {
+    "letter": "R",
+    "title": "Rykaon",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Rykaons sont des êtres maudits originaires du nord de Saharach. Ces créatures hostiles rôdent dans les régions les plus inhospitalières du désert, où leur présence est redoutée aussi bien par les voyageurs que par les habitants des environs."
   },
   {
     "letter": "S",
@@ -876,10 +1576,59 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "S",
+    "title": "Sanglacier",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Sanglaciers sont des créatures vivant dans la forêt des Pins Perdus sur l'île de Frigost. Adaptés au climat rigoureux de la région, ils figurent parmi les nombreux prédateurs qui rôdent entre les arbres enneigés et les étendues glacées de cette partie du continent."
+  },
+  {
+    "letter": "S",
+    "title": "Sanglier",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Sangliers sont des animaux communs que l'on rencontre dans les forêts d'Astrub et d'Amakna. Robustes et parfois agressifs lorsqu'ils se sentent menacés, ils font partie des créatures les plus emblématiques des régions boisées du Monde des Douze."
+  },
+  {
+    "letter": "S",
+    "title": "Scarabosse Dore",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Scarabosse Dore est le redoutable gardien du donjon des Scarafeuilles. Dominant ses semblables par sa taille et sa puissance, il veille sur les profondeurs du repaire avec une vigilance qui decourage les aventuriers les moins téméraires."
+  },
+  {
+    "letter": "S",
     "title": "Scarafeuille",
     "category": "monstres",
     "type": "Monstres",
     "description": "Insectes emblématiques du Monde des Douze, reconnaissables à leurs carapaces colorées liées aux éléments. Vivant souvent en colonies, ils puisent leur énergie dans la nature qui les entourent. Malgré leur petite taille, certains spécimens peuvent devenir redoutablement puissants et agressifs envers les aventuriers comme le scarafeuille doré."
+  },
+  {
+    "letter": "S",
+    "title": "Scorbute",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Scorbutes sont de gigantesques scorpions que l'on rencontre dans les landes de Sidimote. Adaptés a cet environnement hostile et désolé, ils comptent parmi les créatures les plus redoutées de la région."
+  },
+  {
+    "letter": "S",
+    "title": "Scordion",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Scordions sont des monstres que l'on rencontre dans le désert de Saharach. Adaptés aux conditions extrêmes de cette région aride, ils figurent parmi les nombreuses créatures qui se disputent les ressources rares du désert."
+  },
+  {
+    "letter": "S",
+    "title": "Shin Larve",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "La Shin Larve est la souveraine incontestée des larves, une créature gigantesque dont l'apparence visqueuse et inquiétante suffit à repousser la plupart des curieux."
+  },
+  {
+    "letter": "S",
+    "title": "Shogun Tofugawa",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Shogun Tofugawa est le gardien de la tombe qui porte son nom, mais également l'un des nombreux esprits condamnés à errer sur l'île de Grobe."
   },
   {
     "letter": "S",
@@ -894,6 +1643,20 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Sidoas sont d’étranges créatures poilues rappelant les Shushus, réputées pour leurs talents de constructeurs et de mineurs. Installés dans les carrières d’Astrub, ils ont progressivement chassé les habitants afin d’y développer leurs propres installations et machines. Ambitieux et dangereux, les Sidoas allèrent jusqu’à capturer Rathrosk pour utiliser les flammes du dragon dans leurs inventions."
+  },
+  {
+    "letter": "S",
+    "title": "Sinistrofu",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Sinistros sont des oiseaux mécaniques créés par le Comte Harebourg afin de le servir et de protéger la Clepsydre. Entièrement artificiels, ces automates ailés patrouillent autour des installations du Comte et participent à la défense des territoires placés sous son contrôle."
+  },
+  {
+    "letter": "S",
+    "title": "Sinistros",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Sinistros sont des oiseaux mécaniques créés par le Comte Harebourg afin de le servir et de protéger la Clepsydre. Entièrement artificiels, ces automates ailés patrouillent autour des installations du Comte et participent à la défense des territoires placés sous son contrôle."
   },
   {
     "letter": "S",
@@ -960,6 +1723,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "T",
+    "title": "Tofu Royal",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Tofu Royal est le souverain des Tofus et le protecteur de son peuple. Plus grand que ses congénères, il conserve toutefois l'agilité, la vivacité et le caractère espiègle caractéristiques de son espèce."
+  },
+  {
+    "letter": "T",
     "title": "Tour minérale",
     "category": "lieux",
     "type": "Lieux",
@@ -971,6 +1741,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "Créature gigantesque et brutale du Monde des Douze, réputée pour sa force colossale et son tempérament imprévisible. Présents dans plusieurs régions sauvages et arènes comme la Foire du Trool, les trools comptent parmi les monstres les plus emblématiques et redoutés du Monde des Douze."
+  },
+  {
+    "letter": "T",
+    "title": "Trooll",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Les Troolls sont de gigantesques créatures humanoïdes couvertes d'une épaisse fourrure que l'on rencontre dans de nombreuses régions du Monde des Douze."
   },
   {
     "letter": "T",
@@ -1013,6 +1790,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "lieux",
     "type": "Lieux",
     "description": "Île volcanique accessible uniquement durant l’été, célèbre pour ses plages exotiques et son immense volcan abritant les dragons Grozilla et Grasmera. Entre attraction touristique et territoire dangereux peuplé de créatures préhistoriques, Vulkania attire chaque année de nombreux aventuriers en quête de défis."
+  },
+  {
+    "letter": "W",
+    "title": "Wa Wabbit",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Wa Wabbit est le souverain des Wabbits et l'un des dirigeants les plus tyranniques du Monde des Douze. Derrière son apparence ridicule se cache un personnage perfide, manipulateur et particulièrement opportuniste."
   },
   {
     "letter": "W",

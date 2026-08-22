@@ -1,358 +1,556 @@
 <!DOCTYPE html>
+<!-- Site développé par phomsay pour zaki. Contact Discord : @phomsay671. Dev web : phomsay. Admin : sauci. Recherche et édition : Zaki & B. -->
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Artefacts | Univers Krosmoz</title>
-<meta name="description" content="Galerie des artefacts majeurs du Krosmoz, pr&eacute;sent&eacute;s comme des pi&egrave;ces de mus&eacute;e.">
-<link rel="canonical" href="https://univers-krosmoz.fr/pages/artefacts/artefacts">
+
+<meta name="description" content="Explorez les artefacts majeurs de l'Univers Krosmoz.">
+<link rel="canonical" href="https://univers-krosmoz.fr/artefacts">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Univers Krosmoz">
 <meta property="og:title" content="Artefacts | Univers Krosmoz">
-<meta property="og:description" content="Galerie des artefacts majeurs du Krosmoz, pr&eacute;sent&eacute;s comme des pi&egrave;ces de mus&eacute;e.">
-<meta property="og:url" content="https://univers-krosmoz.fr/pages/artefacts/artefacts">
-<meta property="og:image" content="https://univers-krosmoz.fr/assets/artefacts/eliacube.webp">
+<meta property="og:description" content="Explorez les artefacts majeurs de l'Univers Krosmoz.">
+<meta property="og:url" content="https://univers-krosmoz.fr/artefacts">
+<meta property="og:image" content="https://univers-krosmoz.fr/assets/artefacts/background-artefacts-desature.webp">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Artefacts | Univers Krosmoz">
-<meta name="twitter:description" content="Galerie des artefacts majeurs du Krosmoz, pr&eacute;sent&eacute;s comme des pi&egrave;ces de mus&eacute;e.">
-<meta name="twitter:image" content="https://univers-krosmoz.fr/assets/artefacts/eliacube.webp">
+<meta name="twitter:description" content="Explorez les artefacts majeurs de l'Univers Krosmoz.">
+<meta name="twitter:image" content="https://univers-krosmoz.fr/assets/artefacts/background-artefacts-desature.webp">
+
 <link rel="icon" href="../../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=Crimson+Text:wght@400;600;700&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../styles/common.css">
-<link rel="stylesheet" href="../../styles/artefacts/artefacts.css?v=31">
-<script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"CollectionPage","name":"Artefacts | Univers Krosmoz","headline":"Artefacts | Univers Krosmoz","description":"Galerie des artefacts majeurs du Krosmoz, presentes comme des pieces de musee.","url":"https://univers-krosmoz.fr/pages/artefacts/artefacts","image":"https://univers-krosmoz.fr/assets/artefacts/eliacube.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"}}</script>
-<script src="../../scripts/site-common.js" defer></script>
-<script src="../../scripts/artefacts.js?v=8" defer></script>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css?v=5dd475fbfa">
+<link rel="stylesheet" href="../../styles/common.css?v=8fb96787a3">
+<link rel="stylesheet" href="../../styles/legal-notice.css?v=f8b829299c">
+<link rel="stylesheet" href="../../styles/bestiaire/bestiaire.css?v=af078f5ec0">
+<script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"CollectionPage","name":"Artefacts | Univers Krosmoz","headline":"Artefacts | Univers Krosmoz","description":"Explorez les artefacts majeurs de l'Univers Krosmoz.","url":"https://univers-krosmoz.fr/artefacts","image":"https://univers-krosmoz.fr/assets/artefacts/background-artefacts-desature.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"},"publisher":{"@type":"Organization","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}}}</script>
+<script src="../../scripts/site-common.js?v=040d987118" defer></script>
+<script src="../../scripts/cascade-transition.js?v=8933839088" defer></script>
+<script src="../../scripts/bestiary-engine.js?v=d7b530a503" defer></script>
+<script src="../../data/artefacts-items.js?v=004fc62dbf" defer></script>
+<script src="../../data/artefacts-wakfu-items.js?v=8653da1d32" defer></script>
+<script src="../../scripts/artefacts.js?v=8e74026a44" defer></script>
 </head>
-<body class="artefacts-page">
+<body class="bestiary-index-page">
 <header data-site-header></header>
+<div class="bestiary-filter-band" aria-label="Recherche dans les artefacts">
+  <div class="bestiary-tools">
+    <label class="bestiary-search" for="bestiary-search">
+      <span>Rechercher</span>
+      <input id="bestiary-search" data-bestiary-search type="search" placeholder="Nom de l'artefact" autocomplete="off">
+    </label>
+    <output class="bestiary-filter-count" data-bestiary-filter-count for="bestiary-search" aria-live="polite"></output>
+  </div>
+</div>
 
-<main class="artefacts-main" aria-labelledby="artefacts-title">
-  <section class="artifact-hall" data-artifact-hall aria-label="Galerie des artefacts">
-    <div class="artifact-search-band" aria-label="Recherche d'artefact">
-      <div class="artifact-tools">
-        <label class="artifact-search" for="artifact-search">
-          <span>Recherche d'artefact</span>
-          <input id="artifact-search" data-artifact-search type="search" placeholder="Nom ou mot-clé d'artefact" autocomplete="off">
-        </label>
-        <output class="artifact-search-count" data-artifact-search-count for="artifact-search" aria-live="polite"></output>
+<main class="bestiary-main artefacts-main">
+  <section class="bestiary-hunter-index" data-bestiary-hunter data-bestiary-mode="reliques" aria-label="Artefacts du Krosmoz">
+    <div class="bestiary-hunter-book">
+      <div class="bestiary-immersive-heading" aria-labelledby="artefacts-title">
+        <h1 id="artefacts-title">Artefacts</h1>
       </div>
-    </div>
-    <button class="artifact-nav artifact-nav-prev" type="button" data-artifact-prev aria-label="Artefact pr&eacute;c&eacute;dent">
-      <span aria-hidden="true">&larr;</span>
-    </button>
-    <button class="artifact-nav artifact-nav-next" type="button" data-artifact-next aria-label="Artefact suivant">
-      <span aria-hidden="true">&rarr;</span>
-    </button>
-    <span class="artifact-pedestal artifact-pedestal-fixed" aria-hidden="true"></span>
-    <div class="artifact-track">
-      <article id="eliacube" class="museum-artifact is-active" tabindex="0" aria-labelledby="eliacube-title">
-        <div class="artifact-glow" aria-hidden="true"></div>
-        <figure class="artifact-display">
-          <img src="../../assets/artefacts/eliacube.webp" alt="Eliacube" decoding="async">
-          <figcaption class="artifact-display-caption">
-            <span>Artefact l&eacute;gendaire</span>
-            <strong id="eliacube-title">L&rsquo;Eliacube</strong>
-          </figcaption>
-        </figure>
-        <div class="artifact-description">
-          <h1 id="artefacts-title">L&rsquo;Eliacube</h1>
-          <p>L&rsquo;Eliacube est un artefact l&eacute;gendaire con&ccedil;u par Qilby &agrave; partir du c&oelig;ur du M&eacute;chasme Orgonax. V&eacute;ritable condensateur de Wakfu, il poss&egrave;de la capacit&eacute; de stocker, amplifier et redistribuer une quantit&eacute; d&rsquo;&eacute;nergie pratiquement illimit&eacute;e. Son immense puissance permet d&rsquo;alimenter des machines colossales, de remodeler la mati&egrave;re, de manipuler l&rsquo;espace ou encore d&rsquo;ouvrir des portails interdimensionnels &agrave; travers le Krosmoz.</p>
-          <p>L&rsquo;Eliacube fut notamment utilis&eacute; comme source d&rsquo;&eacute;nergie principale du vaisseau Zinit durant l&rsquo;exode des Eliatropes. L&rsquo;artefact r&eacute;agit &eacute;galement aux pens&eacute;es et aux &eacute;motions de son porteur, influen&ccedil;ant parfois son esprit au fil du temps. Sa structure vivante peut se d&eacute;ployer sous diff&eacute;rentes formes, servant aussi bien de moteur, d&rsquo;arme ou de catalyseur magique.</p>
-          <p>Symbole du g&eacute;nie des Eliatropes autant que de leur chute, l&rsquo;Eliacube demeure l&rsquo;un des objets les plus convoit&eacute;s et redout&eacute;s du Krosmoz.</p>
+      <div class="bestiary-side-tabs" aria-label="Sections des artefacts">
+        <a class="bestiary-side-tab-link bestiary-side-tab-family is-active" href="/artefacts#reliques" data-artifact-mode="reliques" aria-label="Voir les reliques">
+          <span class="bestiary-side-tab-icon" aria-hidden="true">◆</span>
+          <span class="bestiary-side-tab-image" aria-hidden="true"></span>
+          <span>Reliques</span>
+        </a>
+        <a class="bestiary-side-tab-link bestiary-side-tab-boss" href="/artefacts#objets" data-artifact-mode="objets" aria-label="Voir les objets">
+          <span class="bestiary-side-tab-icon" aria-hidden="true">★</span>
+          <span class="bestiary-side-tab-image" aria-hidden="true"></span>
+          <span>Objets</span>
+        </a>
+      </div>
+      <div class="bestiary-hunter-page bestiary-hunter-list-page">
+        <div class="bestiary-hunter-list" data-bestiary-hunter-list aria-label="Index des artefacts"></div>
+        <div class="bestiary-hunter-index-controls" aria-label="Pages de l'index">
+          <button type="button" data-bestiary-hunter-prev aria-label="Artefacts précédents">&#8963;</button>
+          <span data-bestiary-hunter-page-label>1 / 1</span>
+          <button type="button" data-bestiary-hunter-next aria-label="Artefacts suivants">&#8964;</button>
         </div>
-      </article>
-      <article id="dofus-emeraude" class="museum-artifact artifact-emerald" tabindex="0" aria-labelledby="dofus-emeraude-title">
-        <div class="artifact-glow" aria-hidden="true"></div>
-        <figure class="artifact-display">
-          <img src="../../assets/artefacts/dofus-emeraude.webp" alt="Dofus &Eacute;meraude" decoding="async">
-          <figcaption class="artifact-display-caption">
-            <span>Dofus primordial</span>
-            <strong id="dofus-emeraude-title">Le Dofus &Eacute;meraude</strong>
-          </figcaption>
-        </figure>
-        <div class="artifact-description">
-          <h2>Le Dofus &Eacute;meraude</h2>
+      </div>
+      <aside class="bestiary-hunter-page bestiary-hunter-detail" data-bestiary-hunter-detail aria-live="polite">
+        <div class="bestiary-hunter-selected">
+          <figure class="bestiary-hunter-portrait"><img data-bestiary-hunter-image src="../../assets/artefacts/objets/eliacube.webp" alt="Éliacube" decoding="async" width="1254" height="1254" srcset="../../assets/artefacts/objets/eliacube-640w.webp 640w, ../../assets/artefacts/objets/eliacube.webp 1254w" sizes="(max-width: 640px) 100vw, 1254px"></figure>
+          <div class="bestiary-hunter-selected-copy"><h2 data-bestiary-hunter-title>L&rsquo;Éliacube</h2><span data-bestiary-hunter-kicker>Artefact l&eacute;gendaire</span></div>
+        </div>
+        <div class="bestiary-hunter-summary" data-bestiary-hunter-summary tabindex="0" aria-label="Texte de l'artefact"></div>
+      </aside>
+    </div>
+  </section>
+  <section class="bestiary-spread is-focused-left" data-bestiary-spread aria-label="Artefacts" hidden aria-hidden="true" inert>
+    <article class="bestiary-page-card" data-artifact-category="reliques" data-bestiary-page="right" aria-labelledby="eliacube-title" hidden>
+      <div class="bestiary-page-number">1</div>
+      <figure class="bestiary-illustration">
+        <img src="../../assets/artefacts/objets/eliacube.webp" alt="Éliacube" decoding="async" width="1254" height="1254" loading="lazy" srcset="../../assets/artefacts/objets/eliacube-640w.webp 640w, ../../assets/artefacts/objets/eliacube.webp 1254w" sizes="(max-width: 640px) 100vw, 1254px">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Cœur d&rsquo;Orgonax</p>
+        <h2 id="eliacube-title">L&rsquo;Éliacube</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
+          <p>L&rsquo;Éliacube est un artefact l&eacute;gendaire con&ccedil;u par Qilby &agrave; partir du c&oelig;ur du M&eacute;chasme Orgonax. V&eacute;ritable condensateur de Wakfu, il poss&egrave;de la capacit&eacute; de stocker, amplifier et redistribuer une quantit&eacute; d&rsquo;&eacute;nergie pratiquement illimit&eacute;e. Son immense puissance permet d&rsquo;alimenter des machines colossales, de remodeler la mati&egrave;re, de manipuler l&rsquo;espace ou encore d&rsquo;ouvrir des portails interdimensionnels &agrave; travers le Krosmoz.</p>
+          <p>L&rsquo;Éliacube fut notamment utilis&eacute; comme source d&rsquo;&eacute;nergie principale du vaisseau Zinit durant l&rsquo;exode des Éliatropes. L&rsquo;artefact r&eacute;agit &eacute;galement aux pens&eacute;es et aux &eacute;motions de son porteur, influen&ccedil;ant parfois son esprit au fil du temps. Sa structure vivante peut se d&eacute;ployer sous diff&eacute;rentes formes, servant aussi bien de moteur, d&rsquo;arme ou de catalyseur magique.</p>
+          <p>Symbole du g&eacute;nie des Éliatropes autant que de leur chute, l&rsquo;Éliacube demeure l&rsquo;un des objets les plus convoit&eacute;s et redout&eacute;s du Krosmoz.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="reliques" data-bestiary-page="right" aria-labelledby="eliasphere-title" hidden>
+      <div class="bestiary-page-number">2</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/reliques/eliasphere.webp" alt="Eliasphère" decoding="async" width="1275" height="1234" srcset="../../assets/artefacts/reliques/eliasphere-640w.webp 640w, ../../assets/artefacts/reliques/eliasphere.webp 1275w" sizes="(max-width: 640px) 100vw, 1275px">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Cœur de Lokus</p>
+        <h2 id="eliasphere-title">L’Eliasphère</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
+          <p>L’Eliasphère est un artéfact mystique d’une puissance fabuleuse, bien supérieure à celle de l’Éliacube. Elle constitue le cœur de Lokus, le deuxième Méchasme connu après son jeune frère Orgonax. Lokus permit à Qilby de l’extraire de son corps après l’avoir jugé digne de la recevoir.</p>
+          <p>Qilby l’utilisa contre Toross afin de secourir Yugo, avant de la lui confier, conscient que son utilisation finirait par le consumer. Yugo se servit ensuite de sa puissance pour renforcer la Confrérie du Tofu, ainsi qu’Armand, Goultard et Joris, tout en les avertissant des dangers qu’elle représentait.</p>
+          <p>L’Eliasphère consume en effet le Wakfu de ceux qui l’utilisent et peut, lorsqu’elle est trop sollicitée, permettre de manipuler la Stasis. Armand en fut finalement consumé après avoir sacrifié tout son Wakfu dans une ultime attaque contre Rotalström afin d’assurer un avenir à son peuple.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="objets" data-bestiary-page="right" aria-labelledby="crocobur-title" hidden>
+      <div class="bestiary-page-number">2</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/objets/crocobur.webp" alt="Crocobur" decoding="async" width="500" height="500">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Épée légendaire</p>
+        <h2 id="crocobur-title">Crocobur</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
+          <p>Crocobur est une épée légendaire forgée par le redoutable Volkaragnar. Sa lame est gravée de runes de protection et sa garde abrite une gemme de résurrection. L’arme fut confiée à Crocoburio par son père, Grougalorasalar, et lui conféra d’importants pouvoirs magiques.</p>
+          <p>Crocoburio l’utilisa notamment lors de sa marche sur Bonta, à la tête de milliers de Crocodailles. Alors que la cité préparait ses défenses, il se tenait au milieu de son armée, dominant ses soldats de plusieurs têtes et brandissant Crocobur en direction des portes.</p>
+          <p>Lorsque les Crocodailles avancèrent, les défenseurs de Bonta comprirent qu’une terrible bataille était sur le point de commencer.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="objets" data-bestiary-page="right" aria-labelledby="marteau-de-moon-title" hidden>
+      <div class="bestiary-page-number">3</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/objets/marteau-de-moon.webp" alt="Marteau de Moon" decoding="async" width="600" height="600">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Marteau magique</p>
+        <h2 id="marteau-de-moon-title">Le Marteau de Moon</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
+          <p>Le Marteau de Moon est un marteau magique capable de déclencher des tempêtes et de provoquer de puissants tremblements de terre. Moon le découvre alors qu’il est capturé par un pirate braconnier.</p>
+          <p>Entre ses mains, un simple coup porté au sol suffit à faire trembler la terre, un pouvoir qu’il utilise notamment pour faire tomber les noix de Kokoko des kokotiers.</p>
+          <p>Grâce aux pouvoirs du marteau, Moon devient une véritable divinité aux yeux des Kannibouls, qui le considèrent comme l’Astrosouffleur, celui qui les guidera jusqu’à la lune.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="objets" data-bestiary-page="right" aria-labelledby="neuf-queues-title" hidden>
+      <div class="bestiary-page-number">4</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/objets/neuf-queues.webp" alt="Neuf Queues" decoding="async" width="600" height="600">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Épée divine</p>
+        <h2 id="neuf-queues-title">Neuf Queues</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
+          <p>Neuf Queues est l’épée utilisée par Ecaflip lors du combat contre l’Hydre qui l’éleva au rang de divinité. Il la conçut lui-même afin qu’elle puisse résister aux fortes chaleurs de l’affrontement. L’arme est composée de neuf poils, chacun prélevé sur l’une des neuf queues d’Ecaflip, symboles de ses neuf vies. Deux de ces poils auraient cependant été arrachés par des hommes préhistoriques.</p>
+          <p>Son manche porte également des traces de dents laissées par Lanceflop du Lac, qui transporta l’épée dans sa bouche lors de sa traversée du désert. Au fil de ses aventures, Neuf Queues aurait aussi conservé une odeur de sel et de soupe, ainsi que quelques traces de peinture laissées par Vax.</p>
+          <p>L’arme provoquerait enfin de fortes réactions allergiques chez ceux qui la frôlent. Elle est aujourd’hui en possession de Kerubim Crépin.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="objets" data-bestiary-page="right" aria-labelledby="claymomore-title" hidden>
+      <div class="bestiary-page-number">5</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/objets/claymomore.webp" alt="Claymomore" decoding="async" width="600" height="600">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Arme maudite</p>
+        <h2 id="claymomore-title">La Claymomore</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
+          <p>La Claymomore est l’arme du terrible Cire Momore. Selon la notice qui accompagne l’arme, elle est capable de tuer sur le coup toute personne tentant de voler les biens de son propriétaire, avant d’aspirer son âme.</p>
+          <p>Cette description apparaît en caractères gras, juste au-dessus des précautions d’usage et d’une clause déclinant toute responsabilité en cas d’éventration involontaire.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="objets" data-bestiary-page="right" aria-labelledby="razielle-title" hidden>
+      <div class="bestiary-page-number">6</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/objets/razielle.webp" alt="Razielle" decoding="async" width="1254" height="1254" srcset="../../assets/artefacts/objets/razielle-640w.webp 640w, ../../assets/artefacts/objets/razielle.webp 1254w" sizes="(max-width: 640px) 100vw, 1254px">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Épée sacrée</p>
+        <h2 id="razielle-title">Razielle</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
+          <p>Cette épée a été bénie par les larmes de l’ange Raziel.</p>
+          <p>Dotée d’une puissance terriblement destructrice, elle permet à son porteur d’affronter les adversaires les plus redoutables.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="objets" data-bestiary-page="right" aria-labelledby="epee-reine-des-voleurs-title" hidden>
+      <div class="bestiary-page-number">7</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/objets/epee-reine-des-voleurs.webp" alt="Épée de la Reine des Voleurs" decoding="async" width="600" height="600">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Épée vivante</p>
+        <h2 id="epee-reine-des-voleurs-title">L’Épée de la Reine des Voleurs</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
+          <p>Cette épée vivante appartient à la Reine des Voleurs, souveraine de Srambad. Malgré sa taille imposante, elle reste parfaitement maniable et ne quitte jamais sa propriétaire.</p>
+          <p>Certains racontent même qu’elle serait sa principale confidente et sa meilleure amie.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="reliques" data-bestiary-page="right" aria-labelledby="dofus-emeraude-title" hidden>
+      <div class="bestiary-page-number">2</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/reliques/dofus-emeraude.webp" alt="Dofus &Eacute;meraude" decoding="async" width="200" height="200">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Dofus primordial</p>
+        <h2 id="dofus-emeraude-title">Le Dofus &Eacute;meraude</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
           <p>Le Dofus &Eacute;meraude est l&rsquo;un des six Dofus primordiaux apparus durant l&rsquo;&Acirc;ge des Dofus. Pondu par le dragon Aerafal par amour pour la poup&eacute;e Raz&eacute;riane, il est intimement li&eacute; aux notions de vie, d&rsquo;harmonie et de protection.</p>
           <p>Avec les cinq autres Dofus primordiaux, il fut entrepos&eacute; par les dieux dans un lieu nomm&eacute; la Source afin de terraformer le Monde des Douze et permettre &agrave; la vie de s&rsquo;y d&eacute;velopper harmonieusement. Lorsque les six Dofus battent &agrave; l&rsquo;unisson, ils diffusent leur &eacute;nergie &agrave; travers le monde et renforcent le cycle naturel du Wakfu.</p>
           <p>Le Dofus &Eacute;meraude fut convoit&eacute; par de nombreuses figures l&eacute;gendaires comme Dark Vlad, Kerubim Cr&eacute;pin ou encore Ogrest. Il servit &eacute;galement &agrave; Ereziah Melkewel pour cr&eacute;er le Multiman Korbax. Symbole de puissance et de vitalit&eacute;, le Dofus &Eacute;meraude demeure l&rsquo;une des reliques les plus pr&eacute;cieuses et dangereuses du Krosmoz.</p>
         </div>
-      </article>
-      <article id="dofus-ebene" class="museum-artifact artifact-ebony" tabindex="0" aria-labelledby="dofus-ebene-title">
-        <div class="artifact-glow" aria-hidden="true"></div>
-        <figure class="artifact-display">
-          <img src="../../assets/artefacts/dofus-ebene.webp" alt="Dofus &Eacute;b&egrave;ne" decoding="async">
-          <figcaption class="artifact-display-caption">
-            <span>Dofus primordial</span>
-            <strong id="dofus-ebene-title">Le Dofus &Eacute;b&egrave;ne</strong>
-          </figcaption>
-        </figure>
-        <div class="artifact-description">
-          <h2>Le Dofus &Eacute;b&egrave;ne</h2>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="reliques" data-bestiary-page="right" aria-labelledby="dofus-ebene-title" hidden>
+      <div class="bestiary-page-number">3</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/reliques/dofus-ebene.webp" alt="Dofus &Eacute;b&egrave;ne" decoding="async" width="200" height="200">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Dofus primordial</p>
+        <h2 id="dofus-ebene-title">Le Dofus &Eacute;b&egrave;ne</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
           <p>Le Dofus &Eacute;b&egrave;ne est l&rsquo;un des six Dofus primordiaux du Krosmoz. Il fut pondu par le dragon noir Grougalorasalar par amour pour une poup&eacute;e cr&eacute;&eacute;e par Sadida.</p>
           <p>Avec les cinq autres Dofus primordiaux, il fut entrepos&eacute; par les dieux dans un lieu nomm&eacute; la Source afin de terraformer le Monde des Douze et y insuffler la vie. Reli&eacute; &agrave; des pouvoirs immenses, le Dofus &Eacute;b&egrave;ne est associ&eacute; aux t&eacute;n&egrave;bres, &agrave; l&rsquo;&acirc;me et &agrave; des forces particuli&egrave;rement instables. Son essence servit notamment &agrave; Ereziah Melkewel pour donner naissance au Multiman Ombre.</p>
           <p>Au fil des si&egrave;cles, le Dofus passa entre les mains de Julith Abigor avant d&rsquo;&ecirc;tre gravement endommag&eacute; lors d&rsquo;une confrontation avec le Dofus Ivoire. L&rsquo;&acirc;me de Grougalorasalar qu&rsquo;il renfermait quitta alors l&rsquo;&oelig;uf pour rejoindre le corps du jeune Joris Jurgen.</p>
           <p>Les fragments du Dofus furent ensuite r&eacute;cup&eacute;r&eacute;s par K&eacute;rubim Cr&eacute;pin qui les conserva dans son temple d&rsquo;Ecaflipus jusqu&rsquo;&agrave; la r&eacute;g&eacute;n&eacute;ration compl&egrave;te de l&rsquo;&oelig;uf, faisant de Joris son nouveau gardien.</p>
         </div>
-      </article>
-      <article id="dofus-ocre" class="museum-artifact artifact-ochre" tabindex="0" aria-labelledby="dofus-ocre-title">
-        <div class="artifact-glow" aria-hidden="true"></div>
-        <figure class="artifact-display">
-          <img src="../../assets/artefacts/dofus-ocre.webp" alt="Dofus Ocre" decoding="async">
-          <figcaption class="artifact-display-caption">
-            <span>Dofus primordial</span>
-            <strong id="dofus-ocre-title">Le Dofus Ocre</strong>
-          </figcaption>
-        </figure>
-        <div class="artifact-description">
-          <h2>Le Dofus Ocre</h2>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="reliques" data-bestiary-page="right" aria-labelledby="dofus-ocre-title" hidden>
+      <div class="bestiary-page-number">4</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/reliques/dofus-ocre.webp" alt="Dofus Ocre" decoding="async" width="200" height="200">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Dofus primordial</p>
+        <h2 id="dofus-ocre-title">Le Dofus Ocre</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
           <p>Le Dofus Ocre est l&rsquo;un des six Dofus primordiaux du Krosmoz. Il fut pondu par le dragon Terrakourial par amour pour la poup&eacute;e Maminala cr&eacute;&eacute;e par Sadida.</p>
           <p>Avec les cinq autres Dofus primordiaux, il fut entrepos&eacute; par les dieux dans un lieu nomm&eacute; la Source afin de terraformer le Monde des Douze et permettre &agrave; la vie de s&rsquo;y d&eacute;velopper harmonieusement. Reli&eacute; &agrave; des pouvoirs colossaux, le Dofus Ocre est associ&eacute; &agrave; la terre, &agrave; la vitalit&eacute; et aux forces primitives du monde.</p>
           <p>Il fut autrefois gard&eacute; par Terrakourial avant d&rsquo;&ecirc;tre convoit&eacute; par Osamodas qui utilisa ses pouvoirs avec ceux du Dofus Vulbis pour donner naissance aux premiers Drag&oelig;ufs. Son essence servit &eacute;galement &agrave; Ereziah Melkewel pour cr&eacute;er le Multiman Masse.</p>
           <p>Au fil des si&egrave;cles, le Dofus passa entre les mains d&rsquo;Otoma&iuml; puis d&rsquo;Ogrest dont la qu&ecirc;te des Dofus primordiaux provoqua la fin de l&rsquo;&egrave;re des Dofus et le d&eacute;but du Chaos d&rsquo;Ogrest.</p>
         </div>
-      </article>
-      <article id="dofus-pourpre" class="museum-artifact artifact-crimson" tabindex="0" aria-labelledby="dofus-pourpre-title">
-        <div class="artifact-glow" aria-hidden="true"></div>
-        <figure class="artifact-display">
-          <img src="../../assets/artefacts/dofus-pourpre.webp" alt="Dofus Pourpre" decoding="async">
-          <figcaption class="artifact-display-caption">
-            <span>Dofus primordial</span>
-            <strong id="dofus-pourpre-title">Le Dofus Pourpre</strong>
-          </figcaption>
-        </figure>
-        <div class="artifact-description">
-          <h2>Le Dofus Pourpre</h2>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="reliques" data-bestiary-page="right" aria-labelledby="dofus-pourpre-title" hidden>
+      <div class="bestiary-page-number">5</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/reliques/dofus-pourpre.webp" alt="Dofus Pourpre" decoding="async" width="200" height="200">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Dofus primordial</p>
+        <h2 id="dofus-pourpre-title">Le Dofus Pourpre</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
           <p>Le Dofus Pourpre est l&rsquo;un des six Dofus primordiaux du Krosmoz. Il fut pondu par le dragon Ignemikhal par amour pour la poup&eacute;e Ladysally cr&eacute;&eacute;e par Sadida.</p>
           <p>Avec les cinq autres Dofus primordiaux, il fut entrepos&eacute; par les dieux dans un lieu nomm&eacute; la Source afin de terraformer le Monde des Douze et permettre &agrave; la vie de s&rsquo;y d&eacute;velopper harmonieusement. Le Dofus Pourpre est associ&eacute; &agrave; la puissance brute, &agrave; la force physique et &agrave; l&rsquo;&eacute;nergie destructrice des dragons primordiaux.</p>
           <p>Son essence fut utilis&eacute;e par Ereziah Melkewel pour donner naissance au Multiman Scoreur. Comme les autres Dofus, il fut aval&eacute; par le dragon Bolgrot avant d&rsquo;&ecirc;tre r&eacute;cup&eacute;r&eacute; puis dissimul&eacute; au c&oelig;ur du Labyrinthe du Minotoror par le Minotot.</p>
           <p>Des si&egrave;cles plus tard, il finit entre les mains d&rsquo;Ogrest dont la r&eacute;union des Dofus primordiaux provoqua le cataclysme mettant fin &agrave; l&rsquo;&egrave;re des Dofus.</p>
         </div>
-      </article>
-      <article id="dofus-turquoise" class="museum-artifact artifact-turquoise" tabindex="0" aria-labelledby="dofus-turquoise-title">
-        <div class="artifact-glow" aria-hidden="true"></div>
-        <figure class="artifact-display">
-          <img src="../../assets/artefacts/dofus-turquoise.webp" alt="Dofus Turquoise" decoding="async">
-          <figcaption class="artifact-display-caption">
-            <span>Dofus primordial</span>
-            <strong id="dofus-turquoise-title">Le Dofus Turquoise</strong>
-          </figcaption>
-        </figure>
-        <div class="artifact-description">
-          <h2>Le Dofus Turquoise</h2>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="reliques" data-bestiary-page="right" aria-labelledby="dofus-turquoise-title" hidden>
+      <div class="bestiary-page-number">6</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/reliques/dofus-turquoise.webp" alt="Dofus Turquoise" decoding="async" width="200" height="200">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Dofus primordial</p>
+        <h2 id="dofus-turquoise-title">Le Dofus Turquoise</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
           <p>Le Dofus Turquoise est l&rsquo;un des six Dofus primordiaux du Krosmoz. Il fut pondu par le dragon Aguabrial par amour pour la poup&eacute;e Dathura cr&eacute;&eacute;e par Sadida.</p>
           <p>Avec les cinq autres Dofus primordiaux, il fut entrepos&eacute; par les dieux dans un lieu nomm&eacute; la Source afin de terraformer le Monde des Douze et permettre &agrave; la vie de s&rsquo;y d&eacute;velopper harmonieusement. Associ&eacute; &agrave; l&rsquo;eau, au Wakfu et &agrave; l&rsquo;&eacute;quilibre des flux vitaux, le Dofus Turquoise poss&egrave;de une &eacute;nergie immense capable d&rsquo;influencer profond&eacute;ment le monde.</p>
           <p>En l&rsquo;an 10, un second Dofus Turquoise na&icirc;t accidentellement apr&egrave;s que Djaul manipule Aguabrial &agrave; l&rsquo;aide de la Shuccube, donnant naissance au dragon Bolgrot et provoquant une rupture de l&rsquo;harmonie des Dofus primordiaux.</p>
           <p>Son essence servit &eacute;galement &agrave; Ereziah Melkewel pour cr&eacute;er le Multiman Skale. Comme les autres Dofus primordiaux, il finit par &ecirc;tre aval&eacute; par Ogrest, contribuant au cataclysme qui bouleversa d&eacute;finitivement le Monde des Douze.</p>
         </div>
-      </article>
-      <article id="dofus-ivoire" class="museum-artifact artifact-ivory" tabindex="0" aria-labelledby="dofus-ivoire-title">
-        <div class="artifact-glow" aria-hidden="true"></div>
-        <figure class="artifact-display">
-          <img src="../../assets/artefacts/dofus-ivoire.webp" alt="Dofus Ivoire" decoding="async">
-          <figcaption class="artifact-display-caption">
-            <span>Dofus primordial</span>
-            <strong id="dofus-ivoire-title">Le Dofus Ivoire</strong>
-          </figcaption>
-        </figure>
-        <div class="artifact-description">
-          <h2>Le Dofus Ivoire</h2>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="reliques" data-bestiary-page="right" aria-labelledby="dofus-ivoire-title" hidden>
+      <div class="bestiary-page-number">7</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/reliques/dofus-ivoire.webp" alt="Dofus Ivoire" decoding="async" width="200" height="200">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Dofus primordial</p>
+        <h2 id="dofus-ivoire-title">Le Dofus Ivoire</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
           <p>Le Dofus Ivoire est l&rsquo;un des six Dofus primordiaux du Krosmoz. Il fut pondu par le dragon blanc Dardondakal par amour pour la poup&eacute;e Ibago cr&eacute;&eacute;e par Sadida.</p>
           <p>Avec les cinq autres Dofus primordiaux, il fut entrepos&eacute; par les dieux dans un lieu nomm&eacute; la Source afin de terraformer le Monde des Douze et permettre &agrave; la vie de s&rsquo;y d&eacute;velopper harmonieusement. Associ&eacute; &agrave; la lumi&egrave;re, &agrave; la puret&eacute; et &agrave; l&rsquo;&eacute;quilibre, le Dofus Ivoire est r&eacute;put&eacute; pour contenir une puissance sacr&eacute;e extr&ecirc;mement rare.</p>
           <p>Son emplacement exact demeure cependant entour&eacute; de myst&egrave;res et de nombreuses l&eacute;gendes circulent &agrave; son sujet &agrave; travers les &acirc;ges. Certains r&eacute;cits affirment qu&rsquo;il aurait &eacute;t&eacute; prot&eacute;g&eacute; par le Lenald Ronald avant d&rsquo;&ecirc;tre cach&eacute; sur l&rsquo;&Icirc;le de Grobe, tandis que d&rsquo;autres pr&eacute;tendent qu&rsquo;il aurait un temps &eacute;t&eacute; aval&eacute; par Kidibom.</p>
           <p>Une autre rumeur raconte enfin que le Dofus aurait &eacute;t&eacute; conserv&eacute; dans un temple de la dimension d&rsquo;Ecaflipus sous la garde de K&eacute;rubim Cr&eacute;pin.</p>
         </div>
-      </article>
-      <article id="dofus-des-veilleurs" class="museum-artifact artifact-memory" tabindex="0" aria-labelledby="dofus-des-veilleurs-title">
-        <div class="artifact-glow" aria-hidden="true"></div>
-        <figure class="artifact-display">
-          <img src="../../assets/artefacts/faux-dofus.webp" alt="Dofus des Veilleurs" decoding="async">
-          <figcaption class="artifact-display-caption">
-            <span>Faux Dofus</span>
-            <strong id="dofus-des-veilleurs-title">Le Dofus des Veilleurs</strong>
-          </figcaption>
-        </figure>
-        <div class="artifact-description">
-          <h2>Le Dofus des Veilleurs</h2>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="reliques" data-bestiary-page="right" aria-labelledby="dofus-des-veilleurs-title" hidden>
+      <div class="bestiary-page-number">8</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/reliques/faux-dofus.webp" alt="Dofus des Veilleurs" decoding="async" width="200" height="200">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Faux Dofus</p>
+        <h2 id="dofus-des-veilleurs-title">Le Dofus des Veilleurs</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
           <p>Dofus, le toucher ravive les souvenirs.</p>
           <p>Le Dofus des Veilleurs est un faux Dofus cr&eacute;&eacute; artificiellement par magie &agrave; partir du souvenir n&eacute;buleux d&rsquo;un v&eacute;ritable &oelig;uf de dragon. Contrairement aux authentiques Dofus, il ne poss&egrave;de ni origine dragonique ni puissance primordiale.</p>
           <p>Le Dofus des Veilleurs est toutefois dot&eacute; d&rsquo;une propri&eacute;t&eacute; particuli&egrave;re : son contact ravive les souvenirs enfouis de celui qui le touche.</p>
           <p>Ces r&eacute;miniscences permettent de revivre des moments anciens ou oubli&eacute;s, comme les premiers instants pass&eacute;s sur Incarnam ou les d&eacute;buts d&rsquo;une aventure dans le Monde des Douze.</p>
         </div>
-      </article>
-      <article id="dokoko" class="museum-artifact artifact-dokoko" tabindex="0" aria-labelledby="dokoko-title">
-        <div class="artifact-glow" aria-hidden="true"></div>
-        <figure class="artifact-display">
-          <img src="../../assets/artefacts/dokoko.webp" alt="Dokoko" decoding="async">
-          <figcaption class="artifact-display-caption">
-            <span>Faux Dofus</span>
-            <strong id="dokoko-title">Le Dokoko</strong>
-          </figcaption>
-        </figure>
-        <div class="artifact-description">
-          <h2>Le Dokoko</h2>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="reliques" data-bestiary-page="right" aria-labelledby="dokoko-title" hidden>
+      <div class="bestiary-page-number">9</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/reliques/dokoko.webp" alt="Dokoko" decoding="async" width="200" height="200">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Faux Dofus</p>
+        <h2 id="dokoko-title">Le Dokoko</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
           <p>Le Dokoko est un faux Dofus issu de l&rsquo;&Icirc;le de Moon. Il provient directement de l&rsquo;Arbre de Moon, un immense kokotier sacr&eacute; entour&eacute; de nombreuses l&eacute;gendes chez les Kannibouls.</p>
           <p>Selon leurs croyances, cet arbre serait en r&eacute;alit&eacute; un dragon immortel venu de la lune qui aurait pris cette apparence pour prot&eacute;ger une princesse du soleil. Les Kannibouls consid&egrave;rent ainsi le Dokoko comme un v&eacute;ritable Dofus, bien qu&rsquo;aucune preuve ne confirme cette th&eacute;orie.</p>
           <p>Contrairement aux authentiques Dofus primordiaux, le Dokoko reste class&eacute; parmi les faux Dofus, des artefacts ne poss&eacute;dant ni origine dragonique av&eacute;r&eacute;e ni lien avec les dragons primordiaux.</p>
         </div>
-      </article>
-      <article id="dofus-des-glaces" class="museum-artifact artifact-ice" tabindex="0" aria-labelledby="dofus-des-glaces-title">
-        <div class="artifact-glow" aria-hidden="true"></div>
-        <figure class="artifact-display">
-          <img src="../../assets/artefacts/dofus-des-glaces.webp" alt="Dofus des Glaces" decoding="async">
-          <figcaption class="artifact-display-caption">
-            <span>Dofus majeur</span>
-            <strong id="dofus-des-glaces-title">Le Dofus des Glaces</strong>
-          </figcaption>
-        </figure>
-        <div class="artifact-description">
-          <h2>Le Dofus des Glaces</h2>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="reliques" data-bestiary-page="right" aria-labelledby="dofus-des-glaces-title" hidden>
+      <div class="bestiary-page-number">10</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/reliques/dofus-des-glaces.webp" alt="Dofus des Glaces" decoding="async" width="200" height="200">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Dofus majeur</p>
+        <h2 id="dofus-des-glaces-title">Le Dofus des Glaces</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
           <p>Le Dofus des Glaces est un Dofus associ&eacute; au froid et au temps, qui aurait &eacute;t&eacute; pondu par Aguabrial, tout comme le Dofus Turquoise.</p>
           <p>En l&rsquo;an 551, Jiva le confia au Comte Harebourg afin d&rsquo;alimenter la Clepsydre, une immense machine destin&eacute;e &agrave; prolonger les saisons chaudes sur Frigost et limiter l&rsquo;influence de Djaul. Apr&egrave;s une victoire &eacute;clatante de Jiva sur le d&eacute;mon, Djaul se vengea l&rsquo;ann&eacute;e suivante en lan&ccedil;ant sa mal&eacute;diction sur Frigost, plongeant l&rsquo;&icirc;le dans un hiver &eacute;ternel.</p>
           <p>Depuis lors, le Dofus des Glaces demeure au c&oelig;ur de la Clepsydre. Comme les autres Dofus, il existerait une infinit&eacute; de copies du Dofus des Glaces, mais l&rsquo;original ne peut &ecirc;tre retir&eacute; de la machine sans provoquer sa destruction.</p>
           <p>Une telle catastrophe entra&icirc;nerait le retour brutal de l&rsquo;Horloge Divine de X&eacute;lor sur Frigost, condamnant presque tous ses habitants &agrave; mourir instantan&eacute;ment de vieillesse.</p>
         </div>
-      </article>
-      <article id="dofus-tachete" class="museum-artifact artifact-spotted" tabindex="0" aria-labelledby="dofus-tachete-title">
-        <div class="artifact-glow" aria-hidden="true"></div>
-        <figure class="artifact-display">
-          <img src="../../assets/artefacts/dofus-tachete.png" alt="Dofus Tachet&eacute;" decoding="async">
-          <figcaption class="artifact-display-caption">
-            <span>Dofus majeur</span>
-            <strong id="dofus-tachete-title">Le Dofus Tachet&eacute;</strong>
-          </figcaption>
-        </figure>
-        <div class="artifact-description">
-          <h2>Le Dofus Tachet&eacute;</h2>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="reliques" data-bestiary-page="right" aria-labelledby="dofus-tachete-title" hidden>
+      <div class="bestiary-page-number">11</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/reliques/dofus-tachete.webp" alt="Dofus Tachet&eacute;" decoding="async" width="200" height="200">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Dofus majeur</p>
+        <h2 id="dofus-tachete-title">Le Dofus Tachet&eacute;</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
           <p>Le Dofus Tachet&eacute; est un Dofus li&eacute; &agrave; Imagirorukam, le dragon protecteur de Pandala. Il rassemble les &eacute;nergies du Wukin et du Wukang, deux forces intimement li&eacute;es &agrave; l&rsquo;histoire et &agrave; l&rsquo;&eacute;quilibre de l&rsquo;&icirc;le. Selon les l&eacute;gendes pandaliennes, ce Dofus est n&eacute; d&rsquo;une &icirc;le et d&rsquo;un dragon, symbolisant l&rsquo;union de deux mondes.</p>
           <p>Le Dofus Tachet&eacute; est directement associ&eacute; &agrave; Imagirorukam, dont l&rsquo;&acirc;me &eacute;tait partag&eacute;e entre le Wukin et le Wukang. Lors de sa travers&eacute;e des &acirc;ges pour sauver Pandala, l&rsquo;&acirc;me du dragon se divisa en deux, donnant naissance aux dragons jumeaux Imagiro et Orukam. Cette s&eacute;paration eut &eacute;galement des cons&eacute;quences sur le Dofus Tachet&eacute;, qui se scinda &agrave; son tour en deux Dofus compl&eacute;mentaires.</p>
           <p>De cette division naquirent Dorigami, le Dofus de papier, et Domakuro, le Dofus d&rsquo;encre. Chacun est li&eacute; &agrave; l&rsquo;une des deux entit&eacute;s issues d&rsquo;Imagirorukam. Dorigami est associ&eacute; &agrave; Imagiro tandis que Domakuro est li&eacute; &agrave; Orukam. Bien que s&eacute;par&eacute;s, les deux Dofus demeurent compl&eacute;mentaires et, r&eacute;unis, reconstituent le Dofus Tachet&eacute;.</p>
           <p>&Agrave; travers son histoire, le Dofus Tachet&eacute; reste indissociable des myst&egrave;res de Pandala, d&rsquo;Imagirorukam et des forces du Wukin et du Wukang. Son existence t&eacute;moigne du lien qui unit ces puissances et des &eacute;v&eacute;nements qui conduisirent &agrave; la s&eacute;paration du dragon protecteur de l&rsquo;&icirc;le.</p>
         </div>
-      </article>
-      <article id="dofus-argente" class="museum-artifact artifact-silver" tabindex="0" aria-labelledby="dofus-argente-title">
-        <div class="artifact-glow" aria-hidden="true"></div>
-        <figure class="artifact-display">
-          <img src="../../assets/artefacts/dofus-argente.png" alt="Dofus Argent&eacute;" decoding="async">
-          <figcaption class="artifact-display-caption">
-            <span>Dofus majeur</span>
-            <strong id="dofus-argente-title">Le Dofus Argent&eacute;</strong>
-          </figcaption>
-        </figure>
-        <div class="artifact-description">
-          <h2>Le Dofus Argent&eacute;</h2>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="reliques" data-bestiary-page="right" aria-labelledby="dofus-argente-title" hidden>
+      <div class="bestiary-page-number">12</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/reliques/dofus-argente.webp" alt="Dofus Argent&eacute;" decoding="async" width="200" height="200">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Dofus majeur</p>
+        <h2 id="dofus-argente-title">Le Dofus Argent&eacute;</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
           <p>Le Dofus Argent&eacute; est un &oelig;uf draconique cr&eacute;&eacute; par Rathrosk, le Dragon Gris, &agrave; une &eacute;poque ant&eacute;rieure &agrave; l&rsquo;existence du Monde des Douze. Bien que son pouvoir n&rsquo;&eacute;gale pas celui d&rsquo;un Dofus Primordial, il demeure une relique extr&ecirc;mement ancienne dont les origines restent largement m&eacute;connues.</p>
           <p>Sa cr&eacute;ation est associ&eacute;e &agrave; un &eacute;v&eacute;nement extraordinaire, le retour &agrave; la vie de la premi&egrave;re des Ph&eacute;nix. Depuis lors, le Dofus Argent&eacute; a travers&eacute; les &acirc;ges, survivant &agrave; la disparition de dieux et &agrave; l&rsquo;extinction d&rsquo;&eacute;toiles sans jamais perdre son &eacute;clat.</p>
           <p>Aujourd&rsquo;hui encore, il scintille de mille feux, entour&eacute; d&rsquo;un myst&egrave;re que seules les Nordes et le dieu X&eacute;lor semblent v&eacute;ritablement comprendre. Ancien t&eacute;moin des premiers &acirc;ges, le Dofus Argent&eacute; demeure l&rsquo;une des reliques les plus &eacute;nigmatiques connues.</p>
         </div>
-      </article>
-      <article id="dofus-cawotte" class="museum-artifact artifact-cawotte" tabindex="0" aria-labelledby="dofus-cawotte-title">
-        <div class="artifact-glow" aria-hidden="true"></div>
-        <figure class="artifact-display">
-          <img src="../../assets/artefacts/dofus-cawotte.png" alt="Dofus Cawotte" decoding="async">
-          <figcaption class="artifact-display-caption">
-            <span>Faux Dofus</span>
-            <strong id="dofus-cawotte-title">Le Dofus Cawotte</strong>
-          </figcaption>
-        </figure>
-        <div class="artifact-description">
-          <h2>Le Dofus Cawotte</h2>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="reliques" data-bestiary-page="right" aria-labelledby="dofus-cawotte-title" hidden>
+      <div class="bestiary-page-number">13</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/reliques/dofus-cawotte.webp" alt="Dofus Cawotte" decoding="async" width="200" height="200">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Faux Dofus</p>
+        <h2 id="dofus-cawotte-title">Le Dofus Cawotte</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
           <p>Le Dofus Cawotte est une fausse relique cr&eacute;&eacute;e par le Wa Wabbit afin d&rsquo;attirer les aventuriers dans son royaume. En faisant croire &agrave; l&rsquo;existence d&rsquo;un v&eacute;ritable Dofus cach&eacute; parmi les Wabbits, le monarque esp&egrave;re attirer de nouveaux visiteurs pour les d&eacute;pouiller de leurs richesses et de leurs &eacute;quipements.</p>
           <p>Bien qu&rsquo;il ne soit pas issu d&rsquo;un dragon et ne fasse pas partie des v&eacute;ritables Dofus, le Dofus Cawotte poss&egrave;de n&eacute;anmoins des propri&eacute;t&eacute;s magiques bien r&eacute;elles. L&rsquo;enchantement dont il est impr&eacute;gn&eacute; augmente notamment la sagesse de son porteur, ce qui lui a permis de conserver une certaine valeur aux yeux des aventuriers.</p>
           <p>Longtemps consid&eacute;r&eacute; comme un authentique Dofus par les voyageurs les plus cr&eacute;dules, le Dofus Cawotte demeure aujourd&rsquo;hui l&rsquo;une des reliques les plus embl&eacute;matiques du Royaume des Wabbits et l&rsquo;une des plus c&eacute;l&egrave;bres supercheries du Monde des Douze.</p>
         </div>
-      </article>
-      <article id="dolmanax" class="museum-artifact artifact-dolmanax" tabindex="0" aria-labelledby="dolmanax-title">
-        <div class="artifact-glow" aria-hidden="true"></div>
-        <figure class="artifact-display">
-          <img src="../../assets/artefacts/dolmanax.png" alt="Dolmanax" decoding="async">
-          <figcaption class="artifact-display-caption">
-            <span>Dofus</span>
-            <strong id="dolmanax-title">Le Dolmanax</strong>
-          </figcaption>
-        </figure>
-        <div class="artifact-description">
-          <h2>Le Dolmanax</h2>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="reliques" data-bestiary-page="right" aria-labelledby="dolmanax-title" hidden>
+      <div class="bestiary-page-number">14</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/reliques/dolmanax.webp" alt="Dolmanax" decoding="async" width="200" height="200">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Dofus</p>
+        <h2 id="dolmanax-title">Le Dolmanax</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
           <p>Le Dolmanax est un Dofus cr&eacute;&eacute; par un dragon dont l&rsquo;identit&eacute; s&rsquo;est perdue au fil des &acirc;ges. Selon la l&eacute;gende, il aurait fa&ccedil;onn&eacute; ces &oelig;ufs par amour pour un colporteur de calendriers venu jusqu&rsquo;&agrave; sa caverne. Contrairement &agrave; la plupart des Dofus connus, les Dolmanax ne sont pas uniques et existeraient en plusieurs exemplaires.</p>
           <p>Bien des si&egrave;cles plus tard, Th&eacute;odoran Ax d&eacute;couvrit une caverne renfermant ces myst&eacute;rieux Dofus. Depuis, il en offre un aux visiteurs du Bibliotemple ayant effectu&eacute; des offrandes quotidiennes aux M&eacute;rydes pendant une ann&eacute;e enti&egrave;re, r&eacute;compensant ainsi leur assiduit&eacute; et leur d&eacute;votion.</p>
           <p>Le Dolmanax poss&egrave;de &eacute;galement une particularit&eacute; remarquable, il r&eacute;agit au passage des saisons. Froid et dur durant l&rsquo;hiver, il devient plus chaud lorsque l&rsquo;&eacute;t&eacute; arrive, t&eacute;moignant du lien &eacute;troit qu&rsquo;il entretient avec le calendrier des M&eacute;rydes et le cycle du temps.</p>
         </div>
-      </article>
-      <article id="domakuro" class="museum-artifact artifact-domakuro" tabindex="0" aria-labelledby="domakuro-title">
-        <div class="artifact-glow" aria-hidden="true"></div>
-        <figure class="artifact-display">
-          <img src="../../assets/artefacts/domakuro.png" alt="Domakuro" decoding="async">
-          <figcaption class="artifact-display-caption">
-            <span>Dofus d&rsquo;encre</span>
-            <strong id="domakuro-title">Le Domakuro</strong>
-          </figcaption>
-        </figure>
-        <div class="artifact-description">
-          <h2>Le Domakuro</h2>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="reliques" data-bestiary-page="right" aria-labelledby="domakuro-title" hidden>
+      <div class="bestiary-page-number">15</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/reliques/domakuro.webp" alt="Domakuro" decoding="async" width="200" height="200">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Dofus d&rsquo;encre</p>
+        <h2 id="domakuro-title">Le Domakuro</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
           <p>Le Domakuro, &eacute;galement connu sous le nom de Dofus d&rsquo;encre, est un Dofus issu du dragon Orukam. N&eacute; de la s&eacute;paration du Dofus Tachet&eacute;, il repr&eacute;sente l&rsquo;une des deux reliques compl&eacute;mentaires cr&eacute;&eacute;es lorsque l&rsquo;&acirc;me d&rsquo;Imagirorukam se divisa. Son pendant est le Dorigami, le Dofus de papier. R&eacute;unis, les deux Dofus reconstituent le Dofus Tachet&eacute; originel.</p>
           <p>Selon les l&eacute;gendes de Pandala, le Domakuro est associ&eacute; &agrave; l&rsquo;encre, comme l&rsquo;illustre le c&eacute;l&egrave;bre adage : &laquo; Comme la lune voil&eacute;e par les sombres nuages de la nuit, la plus vive des lumi&egrave;res se cache souvent dans la plus noire des encres &raquo;.</p>
           <p>Peu avant le r&eacute;veil de Pandala, le Domakuro fut confi&eacute; au Ma&icirc;tre Pandore, le seigneur des Pandikazes. Au fil du temps, ce dernier aurait alt&eacute;r&eacute; l&rsquo;essence m&ecirc;me du Dofus, modifiant ainsi la nature de la relique. Malgr&eacute; cela, le Domakuro demeure indissociable de l&rsquo;histoire d&rsquo;Orukam, de Pandala et du Dofus Tachet&eacute; dont il constitue l&rsquo;une des deux moiti&eacute;s.</p>
         </div>
-      </article>
-      <article id="dorigami" class="museum-artifact artifact-dorigami" tabindex="0" aria-labelledby="dorigami-title">
-        <div class="artifact-glow" aria-hidden="true"></div>
-        <figure class="artifact-display">
-          <img src="../../assets/artefacts/dorigami.png" alt="Dorigami" decoding="async">
-          <figcaption class="artifact-display-caption">
-            <span>Dofus de papier</span>
-            <strong id="dorigami-title">Le Dorigami</strong>
-          </figcaption>
-        </figure>
-        <div class="artifact-description">
-          <h2>Le Dorigami</h2>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="reliques" data-bestiary-page="right" aria-labelledby="dorigami-title" hidden>
+      <div class="bestiary-page-number">16</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/reliques/dorigami.webp" alt="Dorigami" decoding="async" width="200" height="200">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Dofus de papier</p>
+        <h2 id="dorigami-title">Le Dorigami</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
           <p>Le Dorigami, &eacute;galement connu sous le nom de Dofus de papier, est un Dofus issu du dragon Imagiro. N&eacute; de la s&eacute;paration du Dofus Tachet&eacute;, il constitue l&rsquo;une des deux reliques cr&eacute;&eacute;es lorsque l&rsquo;&acirc;me d&rsquo;Imagirorukam se divisa. Son pendant est le Domakuro, le Dofus d&rsquo;encre. R&eacute;unis, les deux Dofus permettent de reformer le Dofus Tachet&eacute; originel.</p>
           <p>Les l&eacute;gendes de Pandala lui associent ces mots : &laquo; On dit que chacun des mille plis du Dorigami dissimule un myst&egrave;re, le reflet d&rsquo;un mensonge ou d&rsquo;une v&eacute;rit&eacute; &agrave; l&rsquo;&eacute;clat douloureux, d&rsquo;une puret&eacute; aveuglante, &agrave; l&rsquo;instar des facettes d&rsquo;un diamant de papier &raquo;.</p>
           <p>Durant de nombreuses ann&eacute;es, le Dorigami fut gard&eacute; par le peuple des Lenalds de Pandala sous la protection de Ronald le Sage. Afin de pr&eacute;server la relique, ce dernier la dissimula sur l&rsquo;&icirc;le de Grobe. Le Dofus fut n&eacute;anmoins d&eacute;rob&eacute; par le Shogun Tofugawa avec l&rsquo;aide du P&eacute;ki Garou. Apr&egrave;s le vol, la cr&eacute;ature trouva refuge dans la Cime Maudite en emportant le Dofus avec elle.</p>
           <p>Selon les r&eacute;cits pandaliens, le P&eacute;ki Garou aurait alt&eacute;r&eacute; l&rsquo;essence m&ecirc;me du Dorigami. Malgr&eacute; cet &eacute;v&eacute;nement, le Dofus demeure l&rsquo;une des deux moiti&eacute;s du Dofus Tachet&eacute; et reste &eacute;troitement li&eacute; &agrave; l&rsquo;histoire d&rsquo;Imagiro, des Lenalds et de Pandala.</p>
         </div>
-      </article>
-      <article id="dofus-vulbis" class="museum-artifact artifact-vulbis" tabindex="0" aria-labelledby="dofus-vulbis-title">
-        <div class="artifact-glow" aria-hidden="true"></div>
-        <figure class="artifact-display">
-          <img src="../../assets/artefacts/dofus-vulbis.png" alt="Dofus Vulbis" decoding="async">
-          <figcaption class="artifact-display-caption">
-            <span>Dofus</span>
-            <strong id="dofus-vulbis-title">Le Dofus Vulbis</strong>
-          </figcaption>
-        </figure>
-        <div class="artifact-description">
-          <h2>Le Dofus Vulbis</h2>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="reliques" data-bestiary-page="right" aria-labelledby="dofus-vulbis-title" hidden>
+      <div class="bestiary-page-number">17</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/reliques/dofus-vulbis.webp" alt="Dofus Vulbis" decoding="async" width="200" height="200">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Dofus</p>
+        <h2 id="dofus-vulbis-title">Le Dofus Vulbis</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
           <p>Le Dofus Vulbis est un Dofus pondu par la dragonne Tylezia &agrave; une &eacute;poque recul&eacute;e o&ugrave; les hommes vivaient encore dans le Village Primordial et &eacute;levaient des Drag&oelig;ufs. Attir&eacute;s par la puissance de l&rsquo;&oelig;uf, les habitants tent&egrave;rent de s&rsquo;en emparer, provoquant la col&egrave;re du dieu Osamodas. Pour les punir, ce dernier l&acirc;cha sur eux les terribles Grozilla et Grasmera, plongeant la r&eacute;gion dans le chaos.</p>
           <p>Face &agrave; cette menace et afin de pr&eacute;server le Dofus, la dragonne Crocabulia sortit de son sanctuaire et prit l&rsquo;&oelig;uf sous sa protection. D&egrave;s lors, le Dofus Vulbis demeura &eacute;troitement li&eacute; &agrave; l&rsquo;histoire des dragons et aux &eacute;v&eacute;nements qui marqu&egrave;rent les premiers &acirc;ges du Monde des Douze.</p>
           <p>Le Dofus Vulbis est &eacute;galement associ&eacute; &agrave; Tyzerion, le fils de Tylezia. Selon les l&eacute;gendes, celui-ci serait issu de ce Dofus, que la dragonne avait pondu pour Oyukipoca, la d&eacute;esse des Chagouars. Ainsi, au-del&agrave; de sa valeur de relique draconique, le Dofus Vulbis occupe une place particuli&egrave;re dans les r&eacute;cits li&eacute;s aux dragons primordiaux, aux Chagouars et aux origines du Monde des Douze.</p>
         </div>
-      </article>
-      <article id="dofus-forgelave" class="museum-artifact artifact-forgelave" tabindex="0" aria-labelledby="dofus-forgelave-title">
-        <div class="artifact-glow" aria-hidden="true"></div>
-        <figure class="artifact-display">
-          <img src="../../assets/artefacts/dofus-forgelave.png" alt="Dofus Forgelave" decoding="async">
-          <figcaption class="artifact-display-caption">
-            <span>Dofus</span>
-            <strong id="dofus-forgelave-title">Le Dofus Forgelave</strong>
-          </figcaption>
-        </figure>
-        <div class="artifact-description">
-          <h2>Le Dofus Forgelave</h2>
+      </div>
+    </article>
+
+    <article class="bestiary-page-card" data-artifact-category="reliques" data-bestiary-page="right" aria-labelledby="dofus-forgelave-title" hidden>
+      <div class="bestiary-page-number">18</div>
+      <figure class="bestiary-illustration">
+        <img loading="lazy" src="../../assets/artefacts/reliques/dofus-forgelave.webp" alt="Dofus Forgelave" decoding="async" width="200" height="200">
+      </figure>
+      <div class="bestiary-copy">
+        <p class="bestiary-kicker">Dofus</p>
+        <h2 id="dofus-forgelave-title">Le Dofus Forgelave</h2>
+        <div class="bestiary-rule" aria-hidden="true"></div>
+        <div class="bestiary-scroll">
           <p>Le Dofus Forgelave est un authentique &oelig;uf de dragon connu pour la chaleur intense qu&rsquo;il d&eacute;gage en permanence. Malgr&eacute; son apparence atypique, il s&rsquo;agit bien d&rsquo;un v&eacute;ritable Dofus dont l&rsquo;&eacute;nergie est telle qu&rsquo;il peut r&eacute;chauffer son porteur durant les longues nuits d&rsquo;hiver ou servir &agrave; alimenter un feu lors des p&eacute;riodes les plus froides.</p>
           <p>Cette relique est notamment associ&eacute;e &agrave; Volkaragnar, le l&eacute;gendaire forgeron de la Fratrie des Oubli&eacute;s. R&eacute;put&eacute; pour avoir forg&eacute; des armes destin&eacute;es aussi bien aux mortels qu&rsquo;aux dragons et aux dieux, il est &eacute;galement le cr&eacute;ateur de Crocobur, de la dague d&rsquo;Imaguni et des Volkornes. Bien qu&rsquo;il pr&eacute;f&egrave;re g&eacute;n&eacute;ralement se tenir &agrave; l&rsquo;&eacute;cart des intrigues qui agitent le monde, c&rsquo;est lui qui remet le Dofus Forgelave aux aventuriers jug&eacute;s dignes de l&rsquo;obtenir.</p>
           <p>&Agrave; l&rsquo;image de son gardien, le Dofus Forgelave est &eacute;troitement li&eacute; au feu et &agrave; la lave. Sa chaleur constante en fait une relique aussi remarquable que dangereuse, au point qu&rsquo;il est pr&eacute;f&eacute;rable de le tenir &eacute;loign&eacute; des mati&egrave;res inflammables. Malgr&eacute; les nombreux r&eacute;cits qui l&rsquo;entourent, ses origines exactes demeurent largement m&eacute;connues.</p>
         </div>
-      </article>
-    </div>
+      </div>
+    </article>
   </section>
 </main>
 
-<script src="../../scripts/legal-notice.js"></script>
-<!-- Site développé par phomsay pour zaki. Contact Discord : @phomsay671. Dev web : phomsay. Admin : sauci. Recherche et édition : Zaki & B. -->
+<section class="bestiary-hunter-popup bestiary-hunter-popup--artefact" data-bestiary-hunter-popup aria-hidden="true" hidden inert>
+  <div class="bestiary-hunter-popup-backdrop" data-bestiary-hunter-popup-backdrop></div>
+  <button type="button" class="bestiary-hunter-popup-nav bestiary-hunter-popup-nav-prev" data-bestiary-hunter-popup-prev aria-label="Artefact précédent">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="bestiary-hunter-popup-nav bestiary-hunter-popup-nav-next" data-bestiary-hunter-popup-next aria-label="Artefact suivant">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <div class="bestiary-hunter-popup-card" role="dialog" aria-modal="true" aria-labelledby="bestiary-popup-title">
+    <button type="button" class="bestiary-hunter-popup-close" data-bestiary-hunter-popup-close aria-label="Fermer la fiche">&#10005;</button>
+    <div class="bestiary-hunter-popup-copy">
+      <p class="bestiary-kicker" data-bestiary-hunter-popup-kicker></p>
+      <h2 id="bestiary-popup-title" data-bestiary-hunter-popup-title></h2>
+      <div class="bestiary-rule" aria-hidden="true"></div>
+      <div class="bestiary-popup-scroll" data-bestiary-hunter-popup-summary tabindex="0"></div>
+    </div>
+    <aside class="bestiary-hunter-popup-panel" aria-label="Fiche de l'artefact">
+      <p class="bestiary-hunter-popup-panel-title" data-bestiary-hunter-popup-panel-title>Fiche artefact</p>
+      <figure class="bestiary-hunter-popup-portrait">
+        <img data-bestiary-hunter-popup-image alt="" decoding="async" width="1024" height="1024">
+      </figure>
+      <dl class="bestiary-hunter-popup-legend">
+        <div class="bestiary-hunter-popup-field">
+          <dt>Nature</dt>
+          <dd data-bestiary-hunter-popup-nature></dd>
+        </div>
+        <div class="bestiary-hunter-popup-field">
+          <dt>Catégorie</dt>
+          <dd data-bestiary-hunter-popup-category></dd>
+        </div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<script src="../../scripts/legal-notice.js?v=905dfcb26a"></script>
 </body>
 </html>

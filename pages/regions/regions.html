@@ -6,13 +6,13 @@
 <title>Régions | Univers Krosmoz</title>
 
 <meta name="description" content="Explorez les régions majeures du Monde des Douze, de Frigost aux terres encore à cartographier.">
-<link rel="canonical" href="https://univers-krosmoz.fr/pages/regions/regions">
+<link rel="canonical" href="https://univers-krosmoz.fr/pages/regions">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Univers Krosmoz">
 <meta property="og:title" content="Régions | Univers Krosmoz">
 <meta property="og:description" content="Explorez les régions majeures du Monde des Douze, de Frigost aux terres encore à cartographier.">
-<meta property="og:url" content="https://univers-krosmoz.fr/pages/regions/regions">
+<meta property="og:url" content="https://univers-krosmoz.fr/pages/regions">
 <meta property="og:image" content="https://univers-krosmoz.fr/assets/regions/frigost/frigost.webp">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Régions | Univers Krosmoz">
@@ -22,16 +22,17 @@
 <link rel="icon" href="../../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=Crimson+Text:wght@400;600&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../styles/common.css">
-<link rel="stylesheet" href="../../styles/personnages/personnages.css">
-<link rel="stylesheet" href="../../styles/regions/regions.css">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css?v=5dd475fbfa">
+<link rel="stylesheet" href="../../styles/common.css?v=8fb96787a3">
+<link rel="stylesheet" href="../../styles/legal-notice.css?v=f8b829299c">
+<link rel="stylesheet" href="../../styles/personnages/personnages.css?v=7adec1f31c">
+<link rel="stylesheet" href="../../styles/regions/regions.css?v=54146bec0d">
 
-<script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"CollectionPage","name":"Régions | Univers Krosmoz","headline":"Régions | Univers Krosmoz","description":"Explorez les régions majeures du Monde des Douze, de Frigost aux terres encore à cartographier.","url":"https://univers-krosmoz.fr/pages/regions/regions","image":"https://univers-krosmoz.fr/assets/regions/frigost/frigost.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"},"publisher":{"@type":"Organization","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}}}</script>
-<script src="../../scripts/site-common.js" defer></script>
-<script src="../../scripts/regions-index.js" defer></script>
+<script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"CollectionPage","name":"Régions | Univers Krosmoz","headline":"Régions | Univers Krosmoz","description":"Explorez les régions majeures du Monde des Douze, de Frigost aux terres encore à cartographier.","url":"https://univers-krosmoz.fr/pages/regions","image":"https://univers-krosmoz.fr/assets/regions/frigost/frigost.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"},"publisher":{"@type":"Organization","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}}}</script>
+<script src="../../scripts/site-common.js?v=040d987118" defer></script>
+<script src="../../scripts/cascade-transition.js?v=8933839088" defer></script>
+<script src="../../scripts/grid-index-engine.js?v=aa11faf5c9" defer></script>
+<script src="../../scripts/regions-index.js?v=a27412b0a1" defer></script>
 </head>
 <body class="regions-index-page">
 <header data-site-header></header>
@@ -52,433 +53,451 @@
     <div class="characters-rule" aria-hidden="true"></div>
   </section>
 
+  <nav class="region-category-tabs" aria-label="Categories des regions">
+    <button class="region-category-tab is-active" type="button" data-region-tier-filter="plans" aria-pressed="true">
+      <span class="region-category-tab-frame" aria-hidden="true"></span>
+      <span class="region-category-tab-image" aria-hidden="true"></span>
+      <span class="region-category-tab-label">Plan</span>
+    </button>
+    <button class="region-category-tab" type="button" data-region-tier-filter="dimensions" aria-pressed="false">
+      <span class="region-category-tab-frame" aria-hidden="true"></span>
+      <span class="region-category-tab-image" aria-hidden="true"></span>
+      <span class="region-category-tab-label">Dimension</span>
+    </button>
+    <button class="region-category-tab" type="button" data-region-tier-filter="monde" aria-pressed="false">
+      <span class="region-category-tab-frame" aria-hidden="true"></span>
+      <span class="region-category-tab-image" aria-hidden="true"></span>
+      <span class="region-category-tab-label">Monde</span>
+    </button>
+  </nav>
+
   <section class="regions-grid" aria-label="Liste des régions">
-    <a class="character-card region-card" href="krosmoz" aria-label="Lire la fiche Krosmoz">
-      <img src="../../assets/regions/krosmoz/krosmoz.webp" alt="Le Krosmoz represente par un oeuf cosmique entoure de flux bleus et roses" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/krosmoz" aria-label="Lire la fiche Krosmoz">
+      <img src="../../assets/regions/krosmoz/krosmoz.webp" alt="Le Krosmoz represente par un oeuf cosmique entoure de flux bleus et roses" decoding="async" width="1672" height="941">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Univers cosmique</span>
         <strong>Krosmoz</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="plan-materiel" aria-label="Lire la fiche Plan Matériel">
-      <img src="../../assets/regions/plan-materiel/plan-materiel.webp" alt="Galaxies et planètes du Plan Matériel" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/plan-materiel" aria-label="Lire la fiche Plan Matériel">
+      <img src="../../assets/regions/plan-materiel/plan-materiel.webp" alt="Galaxies et planètes du Plan Matériel" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Espace physique</span>
         <strong>Plan Matériel</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="ether" aria-label="Lire la fiche Ether">
-      <img src="../../assets/regions/ether/ether.webp" alt="Étendue cosmique pourpre et azurée de l'Ether" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/ether" aria-label="Lire la fiche Ether">
+      <img src="../../assets/regions/ether/ether.webp" alt="Étendue cosmique pourpre et azurée de l'Ether" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Plan Éthéré</span>
         <strong>Ether</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="arbre-vagabonds" aria-label="Lire la fiche Arbre des Vagabonds">
-      <img src="../../assets/regions/arbre-vagabonds/arbre-vagabonds.webp" alt="Arbre lumineux flottant dans l'Ether" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/arbre-vagabonds" aria-label="Lire la fiche Arbre des Vagabonds">
+      <img src="../../assets/regions/arbre-vagabonds/arbre-vagabonds.webp" alt="Arbre lumineux flottant dans l'Ether" decoding="async" width="1672" height="941" loading="lazy" srcset="../../assets/regions/arbre-vagabonds/arbre-vagabonds-640w.webp 640w, ../../assets/regions/arbre-vagabonds/arbre-vagabonds.webp 1672w" sizes="(max-width: 640px) 100vw, 1672px">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Refuge de l'Ether</span>
         <strong>Arbre des Vagabonds</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="pyramide-ocre" aria-label="Lire la fiche Pyramide Ocre">
-      <img src="../../assets/regions/pyramide-ocre/pyramide-ocre.webp" alt="Pyramide Ocre dérivant dans l'Ether" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/pyramide-ocre" aria-label="Lire la fiche Pyramide Ocre">
+      <img src="../../assets/regions/pyramide-ocre/pyramide-ocre.webp" alt="Pyramide Ocre dérivant dans l'Ether" decoding="async" width="1672" height="941" loading="lazy" srcset="../../assets/regions/pyramide-ocre/pyramide-ocre-640w.webp 640w, ../../assets/regions/pyramide-ocre/pyramide-ocre.webp 1672w" sizes="(max-width: 640px) 100vw, 1672px">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Sanctuaire de l'Ether</span>
         <strong>Pyramide Ocre</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="inglorium" aria-label="Lire la fiche Inglorium">
-      <img src="../../assets/regions/inglorium/inglorium.webp" alt="Ruines célestes de l'Inglorium avec des fragments de temples flottant dans le ciel" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/inglorium" aria-label="Lire la fiche Inglorium">
+      <img src="../../assets/regions/inglorium/inglorium.webp" alt="Ruines célestes de l'Inglorium avec des fragments de temples flottant dans le ciel" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Plan divin</span>
         <strong>Inglorium</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="monde-des-douze" aria-label="Lire la fiche Monde des Douze">
-      <img src="../../assets/regions/monde-des-douze/monde-des-douze.webp" alt="Planète du Monde des Douze flottant dans l'espace" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/monde-des-douze" aria-label="Lire la fiche Monde des Douze">
+      <img src="../../assets/regions/monde-des-douze/monde-des-douze.webp" alt="Planète du Monde des Douze flottant dans l'espace" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Planète majeure</span>
         <strong>Monde des Douze</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="mont-zinit" aria-label="Lire la fiche Mont Zinit">
-      <img src="../../assets/regions/mont-zinit/mont-zinit.webp" alt="Mont Zinit entouré de tempêtes et d'éclairs" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/mont-zinit" aria-label="Lire la fiche Mont Zinit">
+      <img src="../../assets/regions/mont-zinit/mont-zinit.webp" alt="Mont Zinit entouré de tempêtes et d'éclairs" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Montagne d'Ogrest</span>
         <strong>Mont Zinit</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="incarnam" aria-label="Lire la fiche Incarnam">
-      <img src="../../assets/regions/incarnam/incarnam.webp" alt="Île céleste d'Incarnam portée par Prysmaradoth" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/incarnam" aria-label="Lire la fiche Incarnam">
+      <img src="../../assets/regions/incarnam/incarnam.webp" alt="Île céleste d'Incarnam portée par Prysmaradoth" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Plan spirituel</span>
         <strong>Incarnam</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="externam" aria-label="Lire la fiche Externam">
-      <img src="../../assets/regions/externam/externam.webp" alt="Architecture spectrale d'Externam dans le royaume des morts" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/externam" aria-label="Lire la fiche Externam">
+      <img src="../../assets/regions/externam/externam.webp" alt="Architecture spectrale d'Externam dans le royaume des morts" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Royaume des morts</span>
         <strong>Externam</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="necromonde" aria-label="Lire la fiche Nécromonde">
-      <img src="../../assets/regions/necromonde/necromonde.webp" alt="Planète obscure du Nécromonde dominée par une tour spectrale" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/necromonde" aria-label="Lire la fiche Nécromonde">
+      <img src="../../assets/regions/necromonde/necromonde.webp" alt="Planète obscure du Nécromonde dominée par une tour spectrale" decoding="async" width="1600" height="900" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Planète mourante</span>
         <strong>Nécromonde</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="xelorium" aria-label="Lire la fiche Xélorium">
-      <img src="../../assets/regions/xelorium/xelorium.webp" alt="Dieu Xélor au cœur d'une mécanique temporelle bleue et violette" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/xelorium" aria-label="Lire la fiche Xélorium">
+      <img src="../../assets/regions/xelorium/xelorium.webp" alt="Dieu Xélor au cœur d'une mécanique temporelle bleue et violette" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Dimension divine</span>
         <strong>Xélorium</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="hormonde" aria-label="Lire la fiche Hormonde">
-      <img src="../../assets/regions/hormonde/hormonde.webp" alt="Vitrail circulaire de l'Hormonde entouré d'engrenages dorés" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/hormonde" aria-label="Lire la fiche Hormonde">
+      <img src="../../assets/regions/hormonde/hormonde.webp" alt="Vitrail circulaire de l'Hormonde entouré d'engrenages dorés" decoding="async" width="1672" height="941" loading="lazy" srcset="../../assets/regions/hormonde/hormonde-640w.webp 640w, ../../assets/regions/hormonde/hormonde.webp 1672w" sizes="(max-width: 640px) 100vw, 1672px">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Prison temporelle</span>
         <strong>Hormonde</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="ecaflipus" aria-label="Lire la fiche Ecaflipus">
-      <img src="../../assets/regions/ecaflipus/ecaflipus.webp" alt="Îlots flottants et statues de chachas dans la dimension Ecaflipus" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/ecaflipus" aria-label="Lire la fiche Ecaflipus">
+      <img src="../../assets/regions/ecaflipus/ecaflipus.webp" alt="Îlots flottants et statues de chachas dans la dimension Ecaflipus" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Royaume du hasard</span>
         <strong>Ecaflipus</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="shukrute" aria-label="Lire la fiche Shukrute">
-      <img src="../../assets/regions/shukrute/shukrute.webp" alt="Dimension infernale de la Shukrute avec forteresse démoniaque et spirales chaotiques" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/shukrute" aria-label="Lire la fiche Shukrute">
+      <img src="../../assets/regions/shukrute/shukrute.webp" alt="Dimension infernale de la Shukrute avec forteresse démoniaque et spirales chaotiques" decoding="async" width="1672" height="941" loading="lazy" srcset="../../assets/regions/shukrute/shukrute-640w.webp 640w, ../../assets/regions/shukrute/shukrute.webp 1672w" sizes="(max-width: 640px) 100vw, 1672px">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Plan infernal</span>
         <strong>Shukrute</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="srambad" aria-label="Lire la fiche Srambad">
-      <img src="../../assets/regions/srambad/srambad.webp" alt="Cité sombre de Srambad éclairée par des lueurs bleues" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/srambad" aria-label="Lire la fiche Srambad">
+      <img src="../../assets/regions/srambad/srambad.webp" alt="Cité sombre de Srambad éclairée par des lueurs bleues" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Cité du mal</span>
         <strong>Srambad</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="osavora" aria-label="Lire la fiche Osavora">
-      <img src="../../assets/regions/osavora/osavora.jpg" alt="Gargandyas domine les terres sauvages d'Osavora" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/osavora" aria-label="Lire la fiche Osavora">
+      <img src="../../assets/regions/osavora/osavora.webp" alt="Gargandyas domine les terres sauvages d'Osavora" decoding="async" width="1920" height="1080" loading="lazy" srcset="../../assets/regions/osavora/osavora-640w.webp 640w, ../../assets/regions/osavora/osavora.webp 1920w" sizes="(max-width: 640px) 100vw, 1920px">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Dimension sauvage</span>
         <strong>Osavora</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="enutrosor" aria-label="Lire la fiche Enutrosor">
-      <img src="../../assets/regions/enutrosor/enutrosor.webp" alt="Grande porte dorée du royaume d'Enutrosor" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/enutrosor" aria-label="Lire la fiche Enutrosor">
+      <img src="../../assets/regions/enutrosor/enutrosor.webp" alt="Grande porte dorée du royaume d'Enutrosor" decoding="async" width="1672" height="941" loading="lazy" srcset="../../assets/regions/enutrosor/enutrosor-640w.webp 640w, ../../assets/regions/enutrosor/enutrosor.webp 1672w" sizes="(max-width: 640px) 100vw, 1672px">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Coffre-fort céleste</span>
         <strong>Enutrosor</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="dimension-obscure" aria-label="Lire la fiche Dimension Obscure">
-      <img src="../../assets/regions/dimension-obscure/dimension-obscure.webp" alt="Îlots flottants et portails de la Dimension Obscure" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/dimension-obscure" aria-label="Lire la fiche Dimension Obscure">
+      <img src="../../assets/regions/dimension-obscure/dimension-obscure.webp" alt="Îlots flottants et portails de la Dimension Obscure" decoding="async" width="1920" height="1080" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Royaume des ténèbres</span>
         <strong>Dimension Obscure</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="frigost" aria-label="Lire la fiche Frigost">
-      <img src="../../assets/regions/frigost/frigost.webp" alt="Île de Frigost vue depuis la carte du Monde des Douze" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/frigost" aria-label="Lire la fiche Frigost">
+      <img src="../../assets/regions/frigost/frigost.webp" alt="Île de Frigost vue depuis la carte du Monde des Douze" decoding="async" width="2554" height="1431" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Île glacée</span>
         <strong>Frigost</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="royaume-chuchoku" aria-label="Lire la fiche Royaume Chuchoku">
-      <img src="../../assets/regions/royaume-chuchoku/royaume-chuchoku.jpg" alt="Royaume Chuchoku formé de falaises minérales au-dessus de la mer" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/royaume-chuchoku" aria-label="Lire la fiche Royaume Chuchoku">
+      <img src="../../assets/regions/royaume-chuchoku/royaume-chuchoku.webp" alt="Royaume Chuchoku formé de falaises minérales au-dessus de la mer" decoding="async" width="1920" height="1080" loading="lazy" srcset="../../assets/regions/royaume-chuchoku/royaume-chuchoku-640w.webp 640w, ../../assets/regions/royaume-chuchoku/royaume-chuchoku.webp 1920w" sizes="(max-width: 640px) 100vw, 1920px">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Royaume des Chuchoteurs</span>
         <strong>Royaume Chuchoku</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="cania" aria-label="Lire la fiche Plaines de Cania">
-      <img src="../../assets/regions/cania/cania.webp" alt="Cimetière et plaines herbeuses de Cania" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/cania" aria-label="Lire la fiche Plaines de Cania">
+      <img src="../../assets/regions/cania/cania.webp" alt="Cimetière et plaines herbeuses de Cania" decoding="async" width="1672" height="941" loading="lazy" srcset="../../assets/regions/cania/cania-640w.webp 640w, ../../assets/regions/cania/cania.webp 1672w" sizes="(max-width: 640px) 100vw, 1672px">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Grandes plaines sauvages</span>
         <strong>Plaines de Cania</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="bibliotemple" aria-label="Lire la fiche Bibliotemple">
-      <img src="../../assets/regions/bibliotemple/bibliotemple.webp" alt="Salle intérieure du Bibliotemple consacrée aux Mérydes" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/bibliotemple" aria-label="Lire la fiche Bibliotemple">
+      <img src="../../assets/regions/bibliotemple/bibliotemple.webp" alt="Salle intérieure du Bibliotemple consacrée aux Mérydes" decoding="async" width="1500" height="614" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Sanctuaire des Mérydes</span>
         <strong>Bibliotemple</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="bonta" aria-label="Lire la fiche Bonta">
-      <img src="../../assets/regions/bonta/bonta.webp" alt="Cité de Bonta vue depuis la carte du Monde des Douze" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/bonta" aria-label="Lire la fiche Bonta">
+      <img src="../../assets/regions/bonta/bonta.webp" alt="Cité de Bonta vue depuis la carte du Monde des Douze" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Cité blanche</span>
         <strong>Bonta</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="foire-du-trool" aria-label="Lire la fiche Foire du Trool">
-      <img src="../../assets/regions/foire-du-trool/foire-du-trool.jpg" alt="Allée festive de la Foire du Trool avec attractions et visiteurs" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/foire-du-trool" aria-label="Lire la fiche Foire du Trool">
+      <img src="../../assets/regions/foire-du-trool/foire-du-trool.webp" alt="Allée festive de la Foire du Trool avec attractions et visiteurs" decoding="async" width="1920" height="1080" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Fête foraine de Cania</span>
         <strong>Foire du Trool</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="brakmar" aria-label="Lire la fiche Brakmar">
-      <img src="../../assets/regions/brakmar/brakmar.webp" alt="Panorama de Brakmar traversé par ses fleuves de lave" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/brakmar" aria-label="Lire la fiche Brakmar">
+      <img src="../../assets/regions/brakmar/brakmar.webp" alt="Panorama de Brakmar traversé par ses fleuves de lave" decoding="async" width="1920" height="1080" loading="lazy" srcset="../../assets/regions/brakmar/brakmar-640w.webp 640w, ../../assets/regions/brakmar/brakmar.webp 1920w" sizes="(max-width: 640px) 100vw, 1920px">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Cité sombre</span>
         <strong>Brakmar</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="katrepat" aria-label="Lire la fiche Katrepat">
-      <img src="../../assets/regions/katrepat/katrepat.webp" alt="Village nocturne de Katrepat éclairé par des lanternes" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/katrepat" aria-label="Lire la fiche Katrepat">
+      <img src="../../assets/regions/katrepat/katrepat.webp" alt="Village nocturne de Katrepat éclairé par des lanternes" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Village maudit</span>
         <strong>Katrepat</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="ile-aux-moines" aria-label="Lire la fiche Île aux Moines">
-      <img src="../../assets/regions/ile-aux-moines/ile-aux-moines.webp" alt="Moines et créatures de l'Île aux Moines sur un ponton sombre" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/ile-aux-moines" aria-label="Lire la fiche Île aux Moines">
+      <img src="../../assets/regions/ile-aux-moines/ile-aux-moines.webp" alt="Moines et créatures de l'Île aux Moines sur un ponton sombre" decoding="async" width="1825" height="862" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Couvent hanté</span>
         <strong>Île aux Moines</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="sufokia" aria-label="Lire la fiche Sufokia">
-      <img src="../../assets/regions/sufokia/sufokia.webp" alt="Région de Sufokia vue depuis la carte du Monde des Douze" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/sufokia" aria-label="Lire la fiche Sufokia">
+      <img src="../../assets/regions/sufokia/sufokia.webp" alt="Région de Sufokia vue depuis la carte du Monde des Douze" decoding="async" width="2550" height="1427" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Rivages du sud</span>
         <strong>Sufokia</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="abysses-sufokia" aria-label="Lire la fiche Abysses de Sufokia">
-      <img src="../../assets/regions/abysses-sufokia/abysses-sufokia.webp" alt="Créature abyssale dans les profondeurs de Sufokia" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/abysses-sufokia" aria-label="Lire la fiche Abysses de Sufokia">
+      <img src="../../assets/regions/abysses-sufokia/abysses-sufokia.webp" alt="Créature abyssale dans les profondeurs de Sufokia" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Profondeurs englouties</span>
         <strong>Abysses de Sufokia</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="bilbyza" aria-label="Lire la fiche Bilbyza">
-      <img src="../../assets/regions/bilbyza/bilbyza.webp" alt="Scène festive lumineuse de Bilbyza" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/bilbyza" aria-label="Lire la fiche Bilbyza">
+      <img src="../../assets/regions/bilbyza/bilbyza.webp" alt="Scène festive lumineuse de Bilbyza" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Île festive</span>
         <strong>Bilbyza</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="pandala" aria-label="Lire la fiche Pandala">
-      <img src="../../assets/regions/pandala/pandala.webp" alt="Île de Pandala vue depuis la carte du Monde des Douze" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/pandala" aria-label="Lire la fiche Pandala">
+      <img src="../../assets/regions/pandala/pandala.webp" alt="Île de Pandala vue depuis la carte du Monde des Douze" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Île élémentaire</span>
         <strong>Pandala</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="pandalousie" aria-label="Lire la fiche Pandalousie">
-      <img src="../../assets/regions/pandalousie/pandalousie.webp" alt="Paysage verdoyant de Pandalousie entouré de montagnes et de bambous" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/pandalousie" aria-label="Lire la fiche Pandalousie">
+      <img src="../../assets/regions/pandalousie/pandalousie.webp" alt="Paysage verdoyant de Pandalousie entouré de montagnes et de bambous" decoding="async" width="1672" height="941" loading="lazy" srcset="../../assets/regions/pandalousie/pandalousie-640w.webp 640w, ../../assets/regions/pandalousie/pandalousie.webp 1672w" sizes="(max-width: 640px) 100vw, 1672px">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Paradis pandalien</span>
         <strong>Pandalousie</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="amakna" aria-label="Lire la fiche Amakna">
-      <img src="../../assets/regions/amakna/amakna.webp" alt="Région d'Amakna vue depuis la carte du Monde des Douze" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/amakna" aria-label="Lire la fiche Amakna">
+      <img src="../../assets/regions/amakna/amakna.webp" alt="Région d'Amakna vue depuis la carte du Monde des Douze" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Cœur du monde</span>
         <strong>Amakna</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="domaine-sauvage" aria-label="Lire la fiche Domaine Sauvage">
-      <img src="../../assets/regions/domaine-sauvage/domaine-sauvage.webp" alt="Pâturages du Domaine Sauvage entre Bouftous et campement bwork" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/domaine-sauvage" aria-label="Lire la fiche Domaine Sauvage">
+      <img src="../../assets/regions/domaine-sauvage/domaine-sauvage.webp" alt="Pâturages du Domaine Sauvage entre Bouftous et campement bwork" decoding="async" width="1672" height="941" loading="lazy" srcset="../../assets/regions/domaine-sauvage/domaine-sauvage-640w.webp 640w, ../../assets/regions/domaine-sauvage/domaine-sauvage.webp 1672w" sizes="(max-width: 640px) 100vw, 1672px">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Pâturage indompté</span>
         <strong>Domaine Sauvage</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="kolizeum" aria-label="Lire la fiche Kolizéum">
-      <img src="../../assets/regions/kolizeum/kolizeum.webp" alt="Entrée du Kolizéum, arène compétitive du Monde des Douze" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/kolizeum" aria-label="Lire la fiche Kolizéum">
+      <img src="../../assets/regions/kolizeum/kolizeum.webp" alt="Entrée du Kolizéum, arène compétitive du Monde des Douze" decoding="async" width="1536" height="1024" loading="lazy" srcset="../../assets/regions/kolizeum/kolizeum-640w.webp 640w, ../../assets/regions/kolizeum/kolizeum.webp 1536w" sizes="(max-width: 640px) 100vw, 1536px">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Arène compétitive</span>
         <strong>Kolizéum</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="royaume-sadida" aria-label="Lire la fiche Royaume Sadida">
-      <img src="../../assets/regions/royaume-sadida/royaume-sadida.webp" alt="Arbre de Vie au cœur du Royaume Sadida" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/royaume-sadida" aria-label="Lire la fiche Royaume Sadida">
+      <img src="../../assets/regions/royaume-sadida/royaume-sadida.webp" alt="Arbre de Vie au cœur du Royaume Sadida" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Royaume de l'Arbre de Vie</span>
         <strong>Royaume Sadida</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="montagnes-koalaks" aria-label="Lire la fiche Montagnes des Koalaks">
-      <img src="../../assets/regions/montagnes-koalaks/montagnes-koalaks.webp" alt="Vallée verdoyante des Montagnes des Koalaks" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/montagnes-koalaks" aria-label="Lire la fiche Montagnes des Koalaks">
+      <img src="../../assets/regions/montagnes-koalaks/montagnes-koalaks.webp" alt="Vallée verdoyante des Montagnes des Koalaks" decoding="async" width="1672" height="941" loading="lazy" srcset="../../assets/regions/montagnes-koalaks/montagnes-koalaks-640w.webp 640w, ../../assets/regions/montagnes-koalaks/montagnes-koalaks.webp 1672w" sizes="(max-width: 640px) 100vw, 1672px">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Massif sauvage</span>
         <strong>Montagnes des Koalaks</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="kelba" aria-label="Lire la fiche Kelba">
-      <img src="../../assets/regions/kelba/kelba.webp?v=3" alt="Marchands et contrebandiers sur les routes de Kelba" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/kelba" aria-label="Lire la fiche Kelba">
+      <img src="../../assets/regions/kelba/kelba.webp" alt="Marchands et contrebandiers sur les routes de Kelba" decoding="async" width="1280" height="720" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Marché des contrebandiers</span>
         <strong>Kelba</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="astrub" aria-label="Lire la fiche Astrub">
-      <img src="../../assets/regions/astrub/astrub.webp" alt="Cité d'Astrub vue depuis la carte du Monde des Douze" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/astrub" aria-label="Lire la fiche Astrub">
+      <img src="../../assets/regions/astrub/astrub.webp" alt="Cité d'Astrub vue depuis la carte du Monde des Douze" decoding="async" width="1920" height="1080" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Cité des aventuriers</span>
         <strong>Astrub</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="mer-dasse" aria-label="Lire la fiche Mer d'Asse">
-      <img src="../../assets/regions/mer-dasse/mer-dasse.webp" alt="Silhouette sous-marine dans les profondeurs de la Mer d'Asse" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/mer-dasse" aria-label="Lire la fiche Mer d'Asse">
+      <img src="../../assets/regions/mer-dasse/mer-dasse.webp" alt="Silhouette sous-marine dans les profondeurs de la Mer d'Asse" decoding="async" width="1672" height="941" loading="lazy" srcset="../../assets/regions/mer-dasse/mer-dasse-640w.webp 640w, ../../assets/regions/mer-dasse/mer-dasse.webp 1672w" sizes="(max-width: 640px) 100vw, 1672px">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Étendue maritime</span>
         <strong>Mer d'Asse</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="ile-des-brumes" aria-label="Lire la fiche Île des Brumes">
-      <img src="../../assets/regions/ile-des-brumes/ile-des-brumes.webp" alt="Île des Brumes encerclée par les nuages et la mer" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/ile-des-brumes" aria-label="Lire la fiche Île des Brumes">
+      <img src="../../assets/regions/ile-des-brumes/ile-des-brumes.webp" alt="Île des Brumes encerclée par les nuages et la mer" decoding="async" width="1672" height="941" loading="lazy" srcset="../../assets/regions/ile-des-brumes/ile-des-brumes-640w.webp 640w, ../../assets/regions/ile-des-brumes/ile-des-brumes.webp 1672w" sizes="(max-width: 640px) 100vw, 1672px">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Île insaisissable</span>
         <strong>Île des Brumes</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="ile-de-rok" aria-label="Lire la fiche Île de Rok">
-      <img src="../../assets/regions/ile-de-rok/ile-de-rok.webp" alt="Île de Rok flottant comme une main de pierre" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/ile-de-rok" aria-label="Lire la fiche Île de Rok">
+      <img src="../../assets/regions/ile-de-rok/ile-de-rok.webp" alt="Île de Rok flottant comme une main de pierre" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Sanctuaire huppermage</span>
         <strong>Île de Rok</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="ile-wabbits" aria-label="Lire la fiche Île des Wabbits">
-      <img src="../../assets/regions/ile-wabbits/ile-wabbits.jpg" alt="Wa Wabbit et créatures de l'Île des Wabbits" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/ile-wabbits" aria-label="Lire la fiche Île des Wabbits">
+      <img src="../../assets/regions/ile-wabbits/ile-wabbits.webp" alt="Wa Wabbit et créatures de l'Île des Wabbits" decoding="async" width="3840" height="2160" loading="lazy" srcset="../../assets/regions/ile-wabbits/ile-wabbits-640w.webp 640w, ../../assets/regions/ile-wabbits/ile-wabbits.webp 3840w" sizes="(max-width: 640px) 100vw, 3840px">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Archipel de la Cawotte</span>
         <strong>Île des Wabbits</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="vulkania" aria-label="Lire la fiche Archipel de Vulkania">
-      <img src="../../assets/regions/vulkania/vulkania.jpg" alt="Grozilla et Grasmera poursuivant un aventurier sur les plages de Vulkania" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/vulkania" aria-label="Lire la fiche Archipel de Vulkania">
+      <img src="../../assets/regions/vulkania/vulkania.webp" alt="Grozilla et Grasmera poursuivant un aventurier sur les plages de Vulkania" decoding="async" width="1920" height="1080" loading="lazy" srcset="../../assets/regions/vulkania/vulkania-640w.webp 640w, ../../assets/regions/vulkania/vulkania.webp 1920w" sizes="(max-width: 640px) 100vw, 1920px">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Archipel volcanique</span>
         <strong>Archipel de Vulkania</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="ile-nowel" aria-label="Lire la fiche Île de Nowel">
-      <img src="../../assets/regions/ile-nowel/ile-nowel.jpg" alt="Paysage enneigé de l'Île de Nowel avec aventuriers et cadeaux" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/ile-nowel" aria-label="Lire la fiche Île de Nowel">
+      <img src="../../assets/regions/ile-nowel/ile-nowel.webp" alt="Paysage enneigé de l'Île de Nowel avec aventuriers et cadeaux" decoding="async" width="1920" height="1080" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Île hivernale</span>
         <strong>Île de Nowel</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="crocuzko" aria-label="Lire la fiche Crocuzko">
-      <img src="../../assets/regions/crocuzko/crocuzko.webp" alt="Île mystérieuse de Crocuzko observée à travers une loupe" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/crocuzko" aria-label="Lire la fiche Crocuzko">
+      <img src="../../assets/regions/crocuzko/crocuzko.webp" alt="Île mystérieuse de Crocuzko observée à travers une loupe" decoding="async" width="1920" height="1080" loading="lazy" srcset="../../assets/regions/crocuzko/crocuzko-640w.webp 640w, ../../assets/regions/crocuzko/crocuzko.webp 1920w" sizes="(max-width: 640px) 100vw, 1920px">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Île hors des cartes</span>
         <strong>Crocuzko</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="ile-minotoror" aria-label="Lire la fiche Île du Minotoror">
-      <img src="../../assets/regions/ile-minotoror/ile-minotoror.webp" alt="Minotoror au cœur du labyrinthe antique" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/ile-minotoror" aria-label="Lire la fiche Île du Minotoror">
+      <img src="../../assets/regions/ile-minotoror/ile-minotoror.webp" alt="Minotoror au cœur du labyrinthe antique" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Labyrinthe antique</span>
         <strong>Île du Minotoror</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="ile-otomai" aria-label="Lire la fiche Île d'Otomaï">
-      <img src="../../assets/regions/ile-otomai/ile-otomai.webp" alt="Île d'Otomaï vue depuis la carte du Monde des Douze" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/ile-otomai" aria-label="Lire la fiche Île d'Otomaï">
+      <img src="../../assets/regions/ile-otomai/ile-otomai.webp" alt="Île d'Otomaï vue depuis la carte du Monde des Douze" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Île scientifique</span>
         <strong>Île d'Otomaï</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="nimotopia" aria-label="Lire la fiche Nimotopia">
-      <img src="../../assets/regions/nimotopia/nimotopia.webp" alt="Paysage paradisiaque de Nimotopia" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/nimotopia" aria-label="Lire la fiche Nimotopia">
+      <img src="../../assets/regions/nimotopia/nimotopia.webp" alt="Paysage paradisiaque de Nimotopia" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Sanctuaire animalier</span>
         <strong>Nimotopia</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="saharach" aria-label="Lire la fiche Saharach">
-      <img src="../../assets/regions/saharach/saharach.webp" alt="Saharach vue depuis la carte du Monde des Douze" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/saharach" aria-label="Lire la fiche Saharach">
+      <img src="../../assets/regions/saharach/saharach.webp" alt="Saharach vue depuis la carte du Monde des Douze" decoding="async" width="1528" height="1029" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Étendues désertiques</span>
         <strong>Saharach</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="archipel-valonia" aria-label="Lire la fiche Archipel de Valonia">
-      <img src="../../assets/regions/archipel-valonia/archipel-valonia.webp" alt="Archipel de Valonia vu depuis la carte du Monde des Douze" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/archipel-valonia" aria-label="Lire la fiche Archipel de Valonia">
+      <img src="../../assets/regions/archipel-valonia/archipel-valonia.webp" alt="Archipel de Valonia vu depuis la carte du Monde des Douze" decoding="async" width="1537" height="1023" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Archipel lointain</span>
         <strong>Archipel de Valonia</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="ereboria" aria-label="Lire la fiche Ereboria">
-      <img src="../../assets/regions/ereboria/ereboria.webp" alt="Île volcanique maudite d'Ereboria" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/ereboria" aria-label="Lire la fiche Ereboria">
+      <img src="../../assets/regions/ereboria/ereboria.webp" alt="Île volcanique maudite d'Ereboria" decoding="async" width="1672" height="941" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Île maudite</span>
         <strong>Ereboria</strong>
       </span>
     </a>
-    <a class="character-card region-card" href="ile-moon" aria-label="Lire la fiche Île de Moon">
-      <img src="../../assets/regions/ile-moon/ile-de-moon.webp" alt="Île de Moon vue depuis la carte du Monde des Douze" decoding="async">
+    <a class="character-card region-card" href="/pages/regions/ile-moon" aria-label="Lire la fiche Île de Moon">
+      <img src="../../assets/regions/ile-moon/ile-de-moon.webp" alt="Île de Moon vue depuis la carte du Monde des Douze" decoding="async" width="1548" height="1016" loading="lazy">
       <span class="character-card-shade"></span>
       <span class="region-card-copy character-card-copy">
         <span>Île tropicale</span>
@@ -488,6 +507,6 @@
   </section>
 </main>
 <!-- Site développé par phomsay pour zaki. Contact Discord : @phomsay671. Dev web : phomsay. Admin : sauci. Recherche et édition : Zaki & B. -->
-<script src="../../scripts/legal-notice.js"></script>
+<script src="../../scripts/legal-notice.js?v=905dfcb26a"></script>
 </body>
 </html>

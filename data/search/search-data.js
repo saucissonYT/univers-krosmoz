@@ -21,6 +21,181 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Almanax almanax Almanax"
   },
   {
+    "title": "Bowisse",
+    "type": "Personnage",
+    "href": "pages/personnages/bowisse",
+    "summary": "Inconnue - Figurants - Dofus",
+    "keywords": "Bowisse Grand Maître de l'Ordre du Cul Botté Inconnue Figurants Dofus Découvrez Bowisse, célèbre cordonnier d'Amakna devenu Grand Maître de l'Ordre du Cul Botté, gardien des bottes du Dark Vlad."
+  },
+  {
+    "title": "Brouce Boulgoure",
+    "type": "Personnage",
+    "href": "pages/personnages/brouce-boulgoure",
+    "summary": "Inconnue - Mythe & légende - Dofus",
+    "keywords": "Brouce Boulgoure Bûcheron légendaire d'Amakna Inconnue Mythe & légende Dofus Découvrez Brouce Boulgoure, bûcheron légendaire d'Amakna à la force démesurée, maudit par Sadida après avoir déraciné le Chêne Mou."
+  },
+  {
+    "title": "Brumen Tinctorias",
+    "type": "Personnage",
+    "href": "pages/personnages/brumen-tinctorias",
+    "summary": "Éniripsa - Ennemis - Dofus",
+    "keywords": "Brumen Tinctorias Alchimiste hanté par la mort de Sacha Éniripsa Ennemis Dofus Découvrez Brumen Tinctorias, Eniripsa alchimiste de génie des landes de Sidimote, prêt à tout pour ramener à la vie la Iop Sacha."
+  },
+  {
+    "title": "Captain Amakna",
+    "type": "Personnage",
+    "href": "pages/personnages/captain-amakna",
+    "summary": "Iop - Héros - Dofus",
+    "keywords": "Captain Amakna Protecteur du royaume d'Allister Iop Héros Dofus Découvrez Captain Amakna, justicier au bouclier indestructible et protecteur du royaume d'Allister, adversaire de Dramak et Merkator."
+  },
+  {
+    "title": "Crocoburio",
+    "type": "Personnage",
+    "href": "pages/personnages/crocoburio",
+    "summary": "Dragon - Ennemis - Dofus",
+    "keywords": "Crocoburio Le conquérant des Crocodailles Dragon Ennemis Dofus Découvrez Crocoburio, fils de Grougalorasalar et Crocabulia, conquérant des Crocodailles mort face à Bonta puis réincarné grâce à Crocobur."
+  },
+  {
+    "title": "Croulaklakoss",
+    "type": "Personnage",
+    "href": "pages/personnages/croulaklakoss",
+    "summary": "Dragon - Mythe & légende - Dofus",
+    "keywords": "Croulaklakoss Dragon blanc Dragon Mythe & légende Dofus Découvrez Croulaklakoss, l'un des trois Dragons Blancs engendrés par Helioboros, vainqueur de Grougalorasalar lors de l'attaque de Bonta."
+  },
+  {
+    "title": "Danathor",
+    "type": "Personnage",
+    "href": "pages/personnages/danathor",
+    "summary": "Inconnue - Bontarien - Dofus",
+    "keywords": "Danathor Intendant de Bonta Inconnue Bontarien Dofus Découvrez Danathor, intendant de Bonta nommé par Jiva, rival d'Amayiro et partisan d'une politique offensive contre Brâkmar."
+  },
+  {
+    "title": "Dodge",
+    "type": "Personnage",
+    "href": "pages/personnages/dodge",
+    "summary": "Écaflip - Héros - Dofus",
+    "keywords": "Dodge Marinier et joueur d'Ecaflip Écaflip Héros Dofus Découvrez Dodge, Ecaflip joueur marqué par la malchance, compagnon d'Ejipe puis membre des Gardiens aux côtés d'Arty et Goultard."
+  },
+  {
+    "title": "Draconiros",
+    "type": "Personnage",
+    "href": "pages/personnages/draconiros",
+    "summary": "Dragon - Mythe & légende - Dofus",
+    "keywords": "Draconiros Maître des rêves Dragon Mythe & légende Dofus Découvrez Draconiros, fils de Prysmaradoth, Maître des rêves et Seigneur des cauchemars, acteur majeur de la lutte contre l'Éliocalypse."
+  },
+  {
+    "title": "Draegnerys",
+    "type": "Personnage",
+    "href": "pages/personnages/draegnerys",
+    "summary": "Osamodas - Figurants - Dofus",
+    "keywords": "Draegnerys Gardienne des Dragoeufs Osamodas Figurants Dofus Découvrez Draegnerys, Osamodas gardienne des Dragoeufs de la presqu'île éponyme, veillant sur les œufs après le départ de Tylezia."
+  },
+  {
+    "title": "Dramak",
+    "type": "Personnage",
+    "href": "pages/personnages/dramak",
+    "summary": "Inconnue - Ennemis - Dofus",
+    "keywords": "Dramak Le Maître des pantins Inconnue Ennemis Dofus Découvrez Dramak, le marionnettiste manigancien capable de contrôler les esprits, ennemi du Captain Amakna retranché sur Kartonpath."
+  },
+  {
+    "title": "Drill",
+    "type": "Personnage",
+    "href": "pages/personnages/drill",
+    "summary": "Osamodas - Protecteur - Dofus",
+    "keywords": "Drill Gardien du Sanctuaire du Dragon Osamodas Protecteur Dofus Découvrez Drill, vieil Osamodas gardien du Dofus de Chibi et Grougaloragran dans les Monts Kipik, père de Mica et Lotie."
+  },
+  {
+    "title": "Fallanster",
+    "type": "Personnage",
+    "href": "pages/personnages/fallanster",
+    "summary": "Féca - Héros - Dofus",
+    "keywords": "Fallanster Chef du Conseil d'Astrub Féca Héros Dofus Découvrez Fallanster, Féca frère du roi Allister, gardien des clés des entraves d'Uk'Not'Allag et chef du Conseil d'Astrub."
+  },
+  {
+    "title": "Galanthe",
+    "type": "Personnage",
+    "href": "pages/personnages/galanthe",
+    "summary": "Inconnue - Figurants - Dofus",
+    "keywords": "Galanthe Épouse de Noximilien Colxen Inconnue Figurants Dofus Découvrez Galanthe Colxen, épouse de Noximilien et mère de Quartz, Aiguille et Pulsar, disparue dans le chaos d'Ogrest."
+  },
+  {
+    "title": "Gargandyas",
+    "type": "Personnage",
+    "href": "pages/personnages/gargandyas",
+    "summary": "Inconnue - Mythe & légende - Dofus",
+    "keywords": "Gargandyas Le Titan d'Osavora Inconnue Mythe & légende Dofus Découvrez Gargandyas, Titan dompté par Osamodas sur lequel repose la dimension d'Osavora."
+  },
+  {
+    "title": "Gargoylone",
+    "type": "Personnage",
+    "href": "pages/personnages/gargoylone",
+    "summary": "Dragon - Mythe & légende - Dofus",
+    "keywords": "Gargoylone Dragon noir Dragon Mythe & légende Dofus Découvrez Gargoylone, l'un des trois Dragons Noirs engendrés par l'énergie d'Ouronigride, frère de Grougalorasalar."
+  },
+  {
+    "title": "Gresgaoulian",
+    "type": "Personnage",
+    "href": "pages/personnages/gresgaoulian",
+    "summary": "Dragon - Mythe & légende - Dofus",
+    "keywords": "Gresgaoulian Dragon blanc Dragon Mythe & légende Dofus Découvrez Gresgaoulian, Dragon Blanc fils d'Helioboros, créateur du Dofus de Calypso di Mettronome."
+  },
+  {
+    "title": "Hazieff Taroun",
+    "type": "Personnage",
+    "href": "pages/personnages/hazieff-taroun",
+    "summary": "Inconnue - Frigost - Dofus",
+    "keywords": "Hazieff Taroun Vulcanologue de la Clepsydre Inconnue Frigost Dofus Découvrez Hazieff Taroun, vulcanologue recruté par le Comte Harebourg pour alimenter la Clepsydre de Frigost."
+  },
+  {
+    "title": "Hel Munster",
+    "type": "Personnage",
+    "href": "pages/personnages/hel-munster",
+    "summary": "Inconnue - Figurants - Dofus",
+    "keywords": "Hel Munster Inventeur de la Forgemagie Inconnue Figurants Dofus Découvrez Hel Munster, magicien du Bois des Arak-Haï, inventeur de la Forgemagie et des Concasseurs."
+  },
+  {
+    "title": "Helioboros",
+    "type": "Personnage",
+    "href": "pages/personnages/helioboros",
+    "summary": "Dragon - Mythe & légende - Dofus",
+    "keywords": "Helioboros Dragon du Feu Blanc Dragon Mythe & légende Dofus Découvrez Helioboros, Dragon du Feu Blanc, père de Dardondakal, Croulaklakoss et Gresgaoulian."
+  },
+  {
+    "title": "Henual",
+    "type": "Personnage",
+    "href": "pages/personnages/henual",
+    "summary": "Xélor - Protecteur - Dofus",
+    "keywords": "Henual Gardien du Temps Xélor Protecteur Dofus Découvrez Henual, puissant Xélor chargé par le dieu Xélor de surveiller l'Horloge Divine depuis sa salle secrète d'Amakna."
+  },
+  {
+    "title": "Hogmeiser",
+    "type": "Personnage",
+    "href": "pages/personnages/hogmeiser",
+    "summary": "Inconnue - Figurants - Dofus",
+    "keywords": "Hogmeiser Fondateur de l'Ordre du Cul Botté Inconnue Figurants Dofus Découvrez Hogmeiser, célèbre cordonnier d'Amakna fondateur de l'Ordre du Cul Botté, à la recherche des fragments de la Quadraforce."
+  },
+  {
+    "title": "Kanigroula",
+    "type": "Personnage",
+    "href": "pages/personnages/kanigroula",
+    "summary": "Sram - Figurants - Dofus",
+    "keywords": "Kanigroula La Grande Matriarche Sram Figurants Dofus Découvrez Kanigroula, disciple de Sram devenue Grande Matriarche du peuple des Kanigs aux Dents de Pierre."
+  },
+  {
+    "title": "Khelebragon",
+    "type": "Personnage",
+    "href": "pages/personnages/khelebragon",
+    "summary": "Dragon - Mythe & légende - Dofus",
+    "keywords": "Khelebragon Le dragon du Dofus Nébuleux Dragon Mythe & légende Dofus Découvrez Khelebragon, dragon épris de Méthée, pondeur du Dofus Nébuleux, en quête de souvenirs perdus près du temple de Xélor."
+  },
+  {
+    "title": "Kouto Smisse",
+    "type": "Personnage",
+    "href": "pages/personnages/kouto-smisse",
+    "summary": "Roublard - Ennemis - Dofus",
+    "keywords": "Kouto Smisse Roi des Roublards Roublard Ennemis Dofus Découvrez Kouto Smisse, Roi des Roublards et père de Grany et Remington, à la recherche des neuf Masques Primordiaux."
+  },
+  {
     "title": "L'Eliacube",
     "type": "Artefact",
     "href": "pages/artefacts/artefacts",
@@ -640,8 +815,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "L'Âge primitif",
     "type": "Histoire",
     "href": "pages/histoire/histoire-origines",
-    "summary": "Suivez les grands événements du Krosmoz à travers Âge primitif.",
-    "keywords": "L'Âge primitif histoire origines L'Âge primitif Repère"
+    "summary": "Naissance du Krosmoz, pacte des Dieux, exil de la Grande Déesse et chute de l’ancienne civilisation éliatrope.",
+    "keywords": "L'Âge primitif histoire origines Krosmoz Wakfu Stasis Méchasmes Qilby Orgonax Grande Déesse Éliatrope Repère"
   },
   {
     "title": "L'Ère de la Piraterie",
@@ -700,6 +875,48 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Le Nécromonde histoire necromonde Le Nécromonde Repère"
   },
   {
+    "title": "Lotie",
+    "type": "Personnage",
+    "href": "pages/personnages/lotie",
+    "summary": "Osamodas - Figurants - Dofus",
+    "keywords": "Lotie Recueilleuse d'animaux des Monts Kipik Osamodas Figurants Dofus Découvrez Lotie, jeune Osamodas des Monts Kipik qui recueille avec Mica les animaux blessés, dont le chienchien Igôle."
+  },
+  {
+    "title": "Major Qiu",
+    "type": "Personnage",
+    "href": "pages/personnages/major-qiu",
+    "summary": "Inconnue - Figurants - Dofus",
+    "keywords": "Major Qiu Pionnier des Voyageurs Dimensionnels Inconnue Figurants Dofus Découvrez le Major Qiu, spécialiste des passages dimensionnels de l'Ordre des Voyageurs Dimensionnels et inventeur technomagique."
+  },
+  {
+    "title": "Mica",
+    "type": "Personnage",
+    "href": "pages/personnages/mica",
+    "summary": "Osamodas - Figurants - Dofus",
+    "keywords": "Mica Recueilleur d'animaux des Monts Kipik Osamodas Figurants Dofus Découvrez Mica, fils de Drill et frère de Lotie, qui recueille avec elle les animaux blessés dans les Monts Kipik."
+  },
+  {
+    "title": "Minuit",
+    "type": "Personnage",
+    "href": "pages/personnages/minuit",
+    "summary": "Démon - Ennemis - Dofus",
+    "keywords": "Minuit Démone de la vingt-quatrième heure Démon Ennemis Dofus Découvrez Minuit, l'une des Démons des Heures de l'Hormonde, mère de Pym Eoliath et maîtresse de Léthaline Sigisbul."
+  },
+  {
+    "title": "Nogord l'Ézarélé",
+    "type": "Personnage",
+    "href": "pages/personnages/nogord-l-ezarale",
+    "summary": "Dragon - Mythe & légende - Dofus",
+    "keywords": "Nogord l'Ézarélé Dragon prismatique de l'Inglorium Dragon Mythe & légende Dofus Découvrez Nogord l'Ézarélé, Dragon Mineur prismatique de l'Inglorium maîtrisant les quatre éléments, gardien du Dofus Prismatique."
+  },
+  {
+    "title": "Nomekop",
+    "type": "Personnage",
+    "href": "pages/personnages/nomekop",
+    "summary": "Écaflip - Ennemis - Dofus",
+    "keywords": "Nomekop Le Crapoteur Écaflip Ennemis Dofus Découvrez Nomekop, le Crapoteur, Ecaflip des célèbres Bandits de Cania détenteur de l'Écaille de Férocité."
+  },
+  {
     "title": "OAV Noximilien l'horloger",
     "type": "Histoire",
     "href": "pages/histoire/noximilien-horloger",
@@ -714,11 +931,81 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Ogrest la Légende ogrest la legende Ogrest la Légende Repère"
   },
   {
+    "title": "Ouronigride",
+    "type": "Personnage",
+    "href": "pages/personnages/ouronigride",
+    "summary": "Dragon - Mythe & légende - Dofus",
+    "keywords": "Ouronigride Dragon du Feu Noir Dragon Mythe & légende Dofus Découvrez Ouronigride, Dragon du Feu Noir lié au dieu Osamodas, à l'origine de la lignée des Dragons Noirs."
+  },
+  {
+    "title": "Padgref Demoël",
+    "type": "Personnage",
+    "href": "pages/personnages/padgref-demoel",
+    "summary": "Sacrieur - Ennemis - Dofus",
+    "keywords": "Padgref Demoël Le Sacrieur invaincu Sacrieur Ennemis Dofus Découvrez Padgref Demoël, puissant Sacrieur resté invaincu, criminel recherché dans les Plaines de Cania puis prisonnier d'Astrub."
+  },
+  {
     "title": "Savara",
     "type": "Histoire",
     "href": "pages/histoire/savara",
     "summary": "Découvrez Savara, aventure rogue-lite d'Ankama où le Dieu Iop met les guerriers du Monde des Douze à l'épreuve dans les profondeurs d'Iopabagar.",
     "keywords": "Savara savara Savara Repère"
+  },
+  {
+    "title": "Spiritia",
+    "type": "Personnage",
+    "href": "pages/personnages/spiritia",
+    "summary": "Dragon - Mythe & légende - Dofus",
+    "keywords": "Spiritia Dragonne multicolore d'Osamodas Dragon Mythe & légende Dofus Découvrez Spiritia, dragonne multicolore fille de Prysmaradoth, mère des Dragons Primordiaux à l'origine des Dofus."
+  },
+  {
+    "title": "Tal Kasha",
+    "type": "Personnage",
+    "href": "pages/personnages/tal-kasha",
+    "summary": "Ouginak - Ennemis - Dofus",
+    "keywords": "Tal Kasha Reine des Maudits Ouginak Ennemis Dofus Découvrez Tal Kasha, Ouginak chef des rebelles de la Cité du Sablier, devenue reine des Maudits de la pyramide de Saharach."
+  },
+  {
+    "title": "Théodoran Ax",
+    "type": "Personnage",
+    "href": "pages/personnages/theodoran-ax",
+    "summary": "Énutrof - Figurants - Dofus",
+    "keywords": "Théodoran Ax Maître du Bibliotemple Énutrof Figurants Dofus Découvrez Théodoran Ax, Énutrof maître du Bibliotemple, gardien du culte des Mérydes et de l'œuvre de son frère le Mage Ax."
+  },
+  {
+    "title": "Tylezia",
+    "type": "Personnage",
+    "href": "pages/personnages/tylezia",
+    "summary": "Dragon - Mythe & légende - Dofus",
+    "keywords": "Tylezia La Mort Rouge Dragon Mythe & légende Dofus Découvrez Tylezia, la Mort Rouge, dragonne de rubis fille de Terrakourial et mère des Dragoeufs, pondeuse du Dofus Vulbis."
+  },
+  {
+    "title": "Tyzerion",
+    "type": "Personnage",
+    "href": "pages/personnages/tyzerion",
+    "summary": "Dragon - Mythe & légende - Dofus",
+    "keywords": "Tyzerion Dragon de kobalte Dragon Mythe & légende Dofus Découvrez Tyzerion, dragon de kobalte fils de Tylezia, assassiné par Crocabulia sur ordre d'Osamodas pour avoir découvert la vérité."
+  },
+  {
+    "title": "Vargass",
+    "type": "Personnage",
+    "href": "pages/personnages/vargass",
+    "summary": "Inconnue - Figurants - Dofus",
+    "keywords": "Vargass Prêteur sur gage Inconnue Figurants Dofus Découvrez Vargass, prêteur sur gage des Colxen, celui qui annonça à Noximilien la mort de Galanthe et de leurs enfants."
+  },
+  {
+    "title": "Vil Smisse",
+    "type": "Personnage",
+    "href": "pages/personnages/vil-smisse",
+    "summary": "Roublard - Ennemis - Dofus",
+    "keywords": "Vil Smisse Roublard de Brâkmar Roublard Ennemis Dofus Découvrez Vil Smisse, célèbre Roublard fils d'Ewesson Smisse, commandant des armées de Brâkmar et adversaire de la Reine des Voleurs."
+  },
+  {
+    "title": "Volkaragnar",
+    "type": "Personnage",
+    "href": "pages/personnages/volkaragnar",
+    "summary": "Dragon - Mythe & légende - Dofus",
+    "keywords": "Volkaragnar Forgeron dragon de Sidimote Dragon Mythe & légende Dofus Découvrez Volkaragnar, dragon forgeron des Landes de Sidimote, créateur de Crocobur et pondeur du Dofus Forgelave."
   },
   {
     "title": "Wakfu - Saison 1",

@@ -7,24 +7,73 @@
 
 html:has(> body.bestiary-index-page) {
   width: 100%;
-  height: 100%;
-  overflow: hidden;
+  max-width: 100%;
+  min-height: 100%;
+  overflow-x: hidden !important;
+  overflow-y: auto;
+}
+
+body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-list {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  justify-items: center !important;
+  align-content: flex-start !important;
+  gap: clamp(0.45rem, 0.9vw, 0.85rem) clamp(0.65rem, 1.2vw, 1rem) !important;
+  width: min(100%, calc(8 * var(--desktop-bestiary-tile-size, 9.5rem) + 7rem)) !important;
+  margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-item,
+body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-item.is-staggered-row,
+body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-item:nth-child(n) {
+  flex: 0 0 var(--desktop-bestiary-tile-size, 9.5rem) !important;
+  grid-column: auto !important;
+  grid-row: auto !important;
+  transform: none !important;
+}
+
+@media (max-width: 920px) {
+  body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-list {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    width: min(100%, calc(3 * var(--mobile-tile-size, 6.2rem) + 2rem)) !important;
+    margin-right: auto !important;
+    margin-left: auto !important;
+  }
+
+  body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-item,
+  body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-item.is-staggered-row,
+  body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-item:nth-child(n) {
+    flex-basis: var(--mobile-tile-size, 6.2rem) !important;
+  }
 }
 
 body.bestiary-index-page {
   position: relative;
   width: 100%;
-  height: 100vh;
-  height: 100dvh;
-  min-height: 0;
-  max-height: 100vh;
-  max-height: 100dvh;
-  overflow: hidden;
+  max-width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: hidden !important;
+  overflow-y: auto;
   background:
-    linear-gradient(180deg, rgba(8, 7, 5, 0.12), rgba(8, 7, 5, 0.38)),
-    url("../../assets/bestiaire/bestiaire-background.webp?v=20260612-background-2") center center / cover fixed no-repeat,
+    linear-gradient(180deg, rgba(8, 7, 5, 0.9), rgba(8, 7, 5, 0.95)),
+    url("../../assets/bestiaire/backgrounds/bg-bestiaire.webp?v=20260820-bg2") center center / cover fixed no-repeat,
     #090807;
   color: #2a190d;
+}
+
+body.bestiary-index-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 50% 28%, rgba(10, 20, 38, 0.18), transparent 42%),
+    linear-gradient(180deg, rgba(5, 7, 15, 0.16), rgba(5, 7, 15, 0.32));
 }
 
 .bestiary-index-page .brand {
@@ -61,6 +110,15 @@ body.bestiary-index-page {
   border-bottom: 0;
 }
 
+.bestiary-index-page header {
+  z-index: 1300;
+}
+
+.bestiary-index-page .site-topbar {
+  position: relative;
+  z-index: 1310;
+}
+
 .bestiary-index-page .nav-link.active:not(:hover):not(:focus-visible)::after,
 .bestiary-index-page .nav-link.is-active:not(:hover):not(:focus-visible)::after {
   opacity: 0;
@@ -79,11 +137,15 @@ body.bestiary-index-page {
     0 18px 48px rgba(0, 0, 0, 0.34);
 }
 
+body.bestiary-index-page .bestiary-filter-band {
+  margin-top: 69px;
+}
+
 .bestiary-tools {
   width: min(1220px, calc(100% - 2rem));
   min-height: 76px;
   display: grid;
-  grid-template-columns: minmax(220px, 1fr) minmax(160px, 220px) auto;
+  grid-template-columns: minmax(220px, 1fr) auto;
   align-items: center;
   gap: clamp(0.65rem, 1.4vw, 1.1rem);
   margin: 0 auto;
@@ -282,45 +344,43 @@ body.bestiary-index-page {
 .bestiary-main {
   position: relative;
   z-index: 2;
-  height: calc(100vh - 86px);
-  height: calc(100dvh - 86px);
+  height: auto;
   min-height: 0;
   overflow: visible;
-  padding: clamp(0.15rem, 0.8vw, 0.55rem) clamp(0.35rem, 1vw, 0.8rem) clamp(0.8rem, 1.8vw, 1.4rem);
+  padding: clamp(0.15rem, 0.8vw, 0.55rem) clamp(0.35rem, 1vw, 0.8rem) 0;
 }
 
 body.bestiary-index-page .krosmoz-legal-notice {
-  position: fixed;
-  z-index: 1;
-  left: 50%;
+  position: relative;
+  z-index: 2;
+  left: auto;
   right: auto;
-  bottom: 0.45rem;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
-  column-gap: 0.7rem;
-  width: min(760px, calc(100vw - 2rem));
-  max-height: 3rem;
-  overflow: hidden;
-  margin: 0 !important;
-  padding-top: 0.35rem !important;
-  border-top-color: rgba(201, 168, 76, 0.1) !important;
-  font-size: 0.48rem !important;
-  line-height: 1.22 !important;
-  opacity: 0.72;
-  transform: translateX(-50%);
-  pointer-events: none;
+  bottom: auto;
+  display: block;
+  width: min(92vw, 980px);
+  max-height: none;
+  overflow: visible;
+  margin: 0 auto !important;
+  padding: 0.18rem 0 0 !important;
+  border-top-color: rgba(201, 168, 76, 0.18) !important;
+  font-size: 0.68rem !important;
+  line-height: 1.35 !important;
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
 }
 
 body.bestiary-index-page .krosmoz-legal-links {
-  margin-top: 0 !important;
-  justify-content: flex-end;
-  white-space: nowrap;
+  display: inline-flex !important;
+  margin-top: 0.12rem !important;
+  margin-bottom: 0 !important;
+  justify-content: center;
+  white-space: normal;
 }
 
 body.bestiary-index-page .krosmoz-about-link {
-  gap: 0.25rem;
-  font-size: 0.5rem !important;
+  gap: 0.42rem;
+  font-size: 0.68rem !important;
 }
 
 body.bestiary-index-page .krosmoz-legal-notice a {
@@ -328,7 +388,7 @@ body.bestiary-index-page .krosmoz-legal-notice a {
 }
 
 .bestiary-index-page {
-  --bestiary-page-image-filter: sepia(0.74) saturate(0.68) hue-rotate(346deg) brightness(1.04) contrast(0.92);
+  --bestiary-page-image-filter: saturate(0.86) contrast(1.03) brightness(1.02);
   --bestiary-page-image-opacity: 0.88;
 }
 
@@ -390,6 +450,134 @@ body.bestiary-index-page .krosmoz-legal-notice a {
 .bestiary-side-tab-boss {
   top: 52%;
   height: 42%;
+}
+
+@media (min-width: 921px) {
+  body.bestiary-index-page .bestiary-side-tabs {
+    position: relative;
+    top: auto;
+    right: auto;
+    left: auto;
+    z-index: 6;
+    display: grid;
+    grid-template-columns: repeat(2, 150px);
+    justify-content: center;
+    gap: clamp(0.5rem, 1.1vw, 0.85rem);
+    width: min(100%, 320px);
+    height: auto;
+    margin: 0 auto clamp(1.35rem, 2.8vh, 2.3rem);
+    padding: 0;
+    overflow: visible;
+  }
+
+  body.bestiary-index-page .bestiary-side-tab-link {
+    --category-border: rgba(255, 246, 218, 0.82);
+    position: relative;
+    top: auto;
+    left: auto;
+    display: grid;
+    place-items: center;
+    width: 150px;
+    max-width: 150px;
+    height: 164px;
+    padding: 0.72rem 0.6rem 0.86rem;
+    border-radius: 0;
+    color: #1f1a14;
+    font-family: "Cinzel Decorative", "Cinzel", Georgia, serif;
+    font-size: 0.92rem;
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: 0.06em;
+    text-align: center;
+    text-transform: uppercase;
+    isolation: isolate;
+    filter: drop-shadow(0 8px 13px rgba(0, 0, 0, 0.22));
+    transition: color 0.24s ease, filter 0.24s ease, transform 0.24s ease;
+  }
+
+  body.bestiary-index-page .bestiary-side-tab-family,
+  body.bestiary-index-page .bestiary-side-tab-boss {
+    top: auto;
+    height: 164px;
+  }
+
+  body.bestiary-index-page .bestiary-side-tab-link::before,
+  body.bestiary-index-page .bestiary-side-tab-link::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    clip-path: polygon(50% 0, 100% 18%, 100% 78%, 50% 100%, 0 78%, 0 18%);
+  }
+
+  body.bestiary-index-page .bestiary-side-tab-link::before {
+    inset: 0;
+    z-index: 0;
+    display: block;
+    background:
+      linear-gradient(145deg,
+        rgba(255, 244, 192, 0.9) 0%,
+        rgba(122, 234, 255, 0.58) 28%,
+        rgba(221, 176, 255, 0.56) 54%,
+        rgba(255, 234, 164, 0.88) 100%);
+  }
+
+  body.bestiary-index-page .bestiary-side-tab-link::after {
+    inset: 3px 3px 4px;
+    z-index: 2;
+    display: block;
+    background:
+      linear-gradient(115deg,
+        transparent 0%,
+        transparent 16%,
+        rgba(255, 255, 255, 0.62) 17%,
+        rgba(118, 230, 255, 0.22) 21%,
+        transparent 27%,
+        transparent 48%,
+        rgba(219, 158, 255, 0.2) 50%,
+        rgba(255, 255, 255, 0.48) 54%,
+        transparent 60%),
+      radial-gradient(circle at 32% 22%, rgba(255, 255, 255, 0.92), transparent 28%),
+      radial-gradient(circle at 70% 78%, rgba(255, 224, 143, 0.28), transparent 34%),
+      conic-gradient(from 215deg at 50% 46%,
+        rgba(255, 251, 238, 0.98),
+        rgba(231, 255, 255, 0.95),
+        rgba(252, 238, 255, 0.96),
+        rgba(255, 246, 223, 0.99),
+        rgba(255, 251, 238, 0.98));
+    mix-blend-mode: screen;
+    opacity: 0.86;
+  }
+
+  body.bestiary-index-page .bestiary-side-tab-icon {
+    display: none;
+  }
+
+  body.bestiary-index-page .bestiary-side-tab-link span:last-child {
+    position: absolute;
+    inset: 0.6rem;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: none;
+    color: #1f1a14;
+    text-shadow:
+      0 1px 0 rgba(255, 255, 255, 0.68),
+      0 0 10px rgba(255, 246, 218, 0.64);
+    white-space: nowrap;
+  }
+
+  body.bestiary-index-page .bestiary-side-tab-link:hover,
+  body.bestiary-index-page .bestiary-side-tab-link:focus-visible,
+  body.bestiary-index-page .bestiary-side-tab-link.is-active {
+    --category-border: rgba(255, 234, 164, 0.84);
+    color: #1f1a14;
+    filter:
+      drop-shadow(0 12px 18px rgba(0, 0, 0, 0.32))
+      drop-shadow(0 0 16px rgba(164, 246, 234, 0.26));
+    outline: none;
+    transform: translateY(-3px);
+  }
 }
 
 .bestiary-hunter-book {
@@ -591,7 +779,7 @@ body.bestiary-index-page .krosmoz-legal-notice a {
   z-index: 1;
   width: var(--hunter-ring-size);
   aspect-ratio: 1;
-  background: url("../../assets/bestiaire/index/selection-ring.png?v=20260609") center / contain no-repeat;
+  background: url("../../assets/bestiaire/index/selection-ring.webp?v=20260818") center / contain no-repeat;
   filter: drop-shadow(0 2px 3px rgba(55, 31, 12, 0.22));
   transform: translateY(-50%);
   pointer-events: none;
@@ -695,8 +883,8 @@ body.bestiary-index-page .krosmoz-legal-notice a {
 
 .bestiary-hunter-item.active .bestiary-hunter-item-copy strong,
 .bestiary-hunter-item.active .bestiary-hunter-page-number {
-  color: #110703;
-  text-shadow: 0 1px 0 rgba(255, 236, 176, 0.48);
+  color: #281509;
+  text-shadow: none;
 }
 
 .bestiary-hunter-item.active .bestiary-hunter-leader {
@@ -1462,6 +1650,10 @@ body.bestiary-index-page .krosmoz-legal-notice a {
     overflow-x: clip;
   }
 
+  body.bestiary-index-page .bestiary-filter-band {
+    margin-top: 0;
+  }
+
   .bestiary-tools {
     width: min(100% - 1.2rem, 760px);
     min-height: 0;
@@ -1706,4 +1898,3283 @@ body.bestiary-index-page .krosmoz-legal-notice a {
     border-top-width: 3px;
     border-left-width: 3px;
   }
+}
+
+@media (min-width: 921px) {
+  body.bestiary-index-page {
+    background:
+      linear-gradient(180deg, rgba(5, 7, 15, 0.88), rgba(5, 7, 15, 0.95)),
+      url("../../assets/bestiaire/backgrounds/bg-bestiaire.webp?v=20260820-bg2") center center / cover fixed no-repeat,
+      #080810;
+    color: #f7efd9;
+  }
+
+  .bestiary-index-page header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1300;
+    border-bottom: 1px solid rgba(201, 168, 76, 0.22);
+    background: rgba(5, 7, 15, 0.94);
+    box-shadow:
+      0 16px 34px rgba(0, 0, 0, 0.38),
+      inset 0 -1px 0 rgba(46, 207, 176, 0.1);
+  }
+
+  .bestiary-index-page .site-topbar {
+    position: relative;
+    z-index: 1310;
+    border-bottom: 0;
+  }
+
+  .bestiary-main {
+    width: 100%;
+    max-width: 100vw;
+    height: auto;
+    min-height: 0;
+    display: block;
+    padding: 0;
+    overflow-x: hidden;
+    overflow-y: visible;
+  }
+
+  .bestiary-hunter-index {
+    width: 100%;
+    max-width: 100vw;
+    min-height: 0;
+    height: auto;
+    margin: 0;
+    overflow-x: hidden;
+    overflow-y: visible;
+  }
+
+  .bestiary-hunter-book {
+    width: 100%;
+    max-width: 100vw;
+    min-height: 0;
+    height: auto;
+    aspect-ratio: auto;
+    overflow-x: hidden;
+    overflow-y: visible;
+    padding: clamp(5.2rem, 12vh, 8rem) clamp(1rem, 3vw, 3rem) 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .bestiary-hunter-book::before {
+    display: none;
+  }
+
+  .bestiary-hunter-book::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background:
+      radial-gradient(circle at 82% 82%, rgba(255, 255, 255, 0.22), transparent 2px),
+      radial-gradient(circle at 68% 22%, rgba(255, 255, 255, 0.22), transparent 1px),
+      radial-gradient(circle at 28% 20%, rgba(255, 255, 255, 0.16), transparent 1px);
+    background-size: 220px 180px, 180px 150px, 260px 210px;
+    pointer-events: none;
+  }
+
+  .bestiary-immersive-heading {
+    position: relative;
+    top: auto;
+    left: auto;
+    z-index: 4;
+    width: min(92%, 980px);
+    margin: 0 auto clamp(1.2rem, 2.6vh, 1.9rem);
+    transform: none;
+    color: rgba(255, 255, 255, 0.92);
+    font-family: "Cinzel Decorative", "Cinzel", Georgia, serif;
+    font-size: 5.8rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    line-height: 0.9;
+    text-align: center;
+    text-transform: uppercase;
+    text-shadow: 0 10px 28px rgba(0, 0, 0, 0.34);
+  }
+
+  .bestiary-hunter-list-page {
+    position: relative;
+    top: auto;
+    left: auto;
+    z-index: 5;
+    width: min(86rem, 100%);
+    max-width: 100%;
+    overflow-x: hidden;
+    overflow-y: visible !important;
+    height: auto;
+    min-height: 0;
+    margin: 0 auto;
+    transform: none;
+  }
+
+  .bestiary-book-search {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: min(560px, 64%);
+    height: 2.7rem;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0 1rem;
+    border: 1px solid rgba(232, 201, 122, 0.18);
+    background: rgba(6, 7, 14, 0.44);
+    backdrop-filter: blur(8px);
+    margin: 0 auto 2rem;
+    pointer-events: auto;
+    transform: none;
+  }
+
+  .bestiary-book-search::before,
+  .bestiary-book-search::after {
+    display: none;
+  }
+
+  .bestiary-book-search span {
+    position: static;
+    color: rgba(232, 201, 122, 0.82);
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 0.62rem;
+    letter-spacing: 0;
+    transform: none;
+  }
+
+  .bestiary-book-search input {
+    position: static;
+    width: 100%;
+    color: #fff7df;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 0.8rem;
+    font-style: normal;
+    font-weight: 600;
+    letter-spacing: 0;
+    text-align: left;
+    text-transform: uppercase;
+  }
+
+  .bestiary-book-search input::placeholder {
+    color: rgba(255, 247, 223, 0.48);
+  }
+
+  .bestiary-hunter-list {
+    --tile-stagger: 75px;
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(138px, 150px));
+    align-content: start;
+    justify-content: center;
+    justify-items: center;
+    gap: 0 clamp(0.08rem, 0.34vw, 0.26rem);
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    padding: 0.35rem var(--tile-stagger) 0;
+    overflow-x: hidden;
+    overflow-y: visible !important;
+    scrollbar-width: none;
+  }
+
+  .bestiary-hunter-list::-webkit-scrollbar,
+  .bestiary-hunter-list-page::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  .bestiary-hunter-item {
+    --tile-border: rgba(157, 236, 226, 0.46);
+    --tile-fill: rgba(26, 34, 62, 0.38);
+    --tile-row-x: 0px;
+    --tile-row-y: 0px;
+    position: relative;
+    width: 100%;
+    max-width: 150px;
+    height: 164px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 108px 38px;
+    align-content: center;
+    gap: 0.08rem;
+    justify-items: center;
+    padding: 0.72rem 0.68rem 0.88rem;
+    color: #f8efd6;
+    background: transparent;
+    filter: drop-shadow(0 10px 13px rgba(0, 0, 0, 0.28));
+    isolation: isolate;
+    transform: translate(var(--tile-row-x), var(--tile-row-y));
+    transition: transform 0.18s ease, filter 0.18s ease;
+  }
+
+  .bestiary-hunter-tile-frame,
+  .bestiary-hunter-tile-fill {
+    display: none;
+  }
+
+  .bestiary-hunter-item::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    clip-path: polygon(50% 0, 100% 18%, 100% 78%, 50% 100%, 0 78%, 0 18%);
+  }
+
+  .bestiary-hunter-item::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background:
+      radial-gradient(circle at 50% 34%, rgba(255, 255, 255, 0.32), transparent 36%),
+      linear-gradient(180deg, var(--tile-border), rgba(190, 132, 255, 0.34));
+    clip-path: polygon(50% 0, 100% 18%, 100% 78%, 50% 100%, 0 78%, 0 18%);
+    pointer-events: none;
+  }
+
+  .bestiary-hunter-item::after {
+    inset: 3px 3px 4px;
+    z-index: 1;
+    background:
+      radial-gradient(circle at 50% 26%, rgba(180, 255, 244, 0.28), transparent 50%),
+      radial-gradient(circle at 50% 68%, rgba(255, 255, 255, 0.1), transparent 46%),
+      linear-gradient(180deg, transparent 0 60%, rgba(3, 5, 12, 0.78) 60% 100%),
+      linear-gradient(180deg, rgba(56, 66, 106, 0.34), var(--tile-fill));
+  }
+
+  .bestiary-hunter-item.active::before {
+    inset: 0;
+    width: auto;
+    aspect-ratio: auto;
+    background:
+      radial-gradient(circle at 50% 34%, rgba(255, 255, 255, 0.32), transparent 36%),
+      linear-gradient(180deg, var(--tile-border), rgba(190, 132, 255, 0.34));
+    opacity: 1;
+    transform: none;
+  }
+
+  .bestiary-hunter-item.active::after {
+    top: auto;
+    left: auto;
+    inset: 3px 3px 4px;
+    width: auto;
+    aspect-ratio: auto;
+    background:
+      radial-gradient(circle at 50% 26%, rgba(180, 255, 244, 0.28), transparent 50%),
+      radial-gradient(circle at 50% 68%, rgba(255, 255, 255, 0.1), transparent 46%),
+      linear-gradient(180deg, transparent 0 60%, rgba(3, 5, 12, 0.78) 60% 100%),
+      linear-gradient(180deg, rgba(56, 66, 106, 0.34), var(--tile-fill));
+    filter: none;
+    transform: none;
+  }
+
+  .bestiary-hunter-item:hover,
+  .bestiary-hunter-item:focus-visible {
+    transform: translate(var(--tile-row-x), calc(var(--tile-row-y) - 3px));
+    filter:
+      drop-shadow(0 12px 18px rgba(0, 0, 0, 0.32))
+      drop-shadow(0 0 16px rgba(164, 246, 234, 0.3));
+    outline: none;
+  }
+
+  .bestiary-hunter-item.is-staggered-row {
+    --tile-row-x: var(--tile-stagger);
+  }
+
+  .bestiary-hunter-item.active {
+    --tile-border: rgba(157, 236, 226, 0.46);
+    --tile-fill: rgba(26, 34, 62, 0.38);
+    transform: translate(var(--tile-row-x), var(--tile-row-y));
+    filter: drop-shadow(0 10px 13px rgba(0, 0, 0, 0.28));
+    outline: none;
+  }
+
+  .bestiary-hunter-item.active:hover,
+  .bestiary-hunter-item.active:focus-visible {
+    transform: translate(var(--tile-row-x), var(--tile-row-y));
+    filter: drop-shadow(0 10px 13px rgba(0, 0, 0, 0.28));
+  }
+
+  .bestiary-hunter-medallion {
+    position: relative;
+    z-index: 3;
+    width: 112px;
+    height: 108px;
+    border-radius: 0;
+    overflow: hidden;
+    background: transparent;
+    clip-path: none;
+  }
+
+  .bestiary-hunter-medallion img {
+    width: 98%;
+    height: 98%;
+    max-width: 98%;
+    max-height: 98%;
+    object-fit: contain;
+    transform: none;
+    filter: drop-shadow(0 10px 14px rgba(0, 0, 0, 0.38));
+    mix-blend-mode: normal;
+    opacity: 1;
+  }
+
+  .bestiary-hunter-portrait img {
+    width: 88%;
+    height: 88%;
+    max-width: 88%;
+    max-height: 88%;
+    object-fit: contain;
+    transform: none;
+    filter: drop-shadow(0 10px 14px rgba(0, 0, 0, 0.38));
+    mix-blend-mode: normal;
+    opacity: 1;
+  }
+
+  .bestiary-hunter-item-copy {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 60%;
+    z-index: 4;
+    width: auto;
+    height: 26%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    padding: 0 0.72rem;
+    text-align: center;
+  }
+
+  .bestiary-hunter-item-copy strong {
+    width: fit-content;
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    overflow: visible;
+    color: #fff6dc;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 0.68rem;
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: 0;
+    line-height: 1.06;
+    text-align: center;
+    text-wrap: balance;
+    text-transform: uppercase;
+    white-space: normal;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.48);
+  }
+
+  .bestiary-hunter-item.active .bestiary-hunter-item-copy strong {
+    color: #fff6dc;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.48);
+  }
+
+  .bestiary-hunter-leader,
+  .bestiary-hunter-page-number,
+  .bestiary-hunter-index-controls {
+    display: none;
+  }
+
+  .bestiary-side-tabs {
+    position: relative;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    z-index: 6;
+    width: min(100%, 320px);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(0.55rem, 1.2vw, 0.9rem);
+    padding: 0;
+    margin: 0 auto clamp(2.4rem, 4.8vh, 3.8rem);
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    backdrop-filter: none;
+    transform: none;
+    clip-path: none;
+  }
+
+  .bestiary-side-tab-link {
+    --category-border: rgba(255, 246, 218, 0.82);
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 150px;
+    max-width: 150px;
+    height: 164px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    align-items: center;
+    justify-items: center;
+    gap: 0;
+    padding: 0.72rem 0.68rem 0.88rem;
+    border-radius: 0;
+    overflow: visible;
+    color: #fff7e3;
+    text-decoration: none;
+    background: transparent;
+    filter: drop-shadow(0 10px 13px rgba(0, 0, 0, 0.28));
+    clip-path: none;
+    box-shadow: none;
+    isolation: isolate;
+    transition:
+      color 0.16s ease,
+      filter 0.16s ease,
+      transform 0.16s ease;
+  }
+
+  .bestiary-side-tab-link::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    display: block;
+    background:
+      linear-gradient(180deg, var(--category-border), rgba(190, 132, 255, 0.28));
+    clip-path: polygon(50% 0, 100% 18%, 100% 78%, 50% 100%, 0 78%, 0 18%);
+    pointer-events: none;
+  }
+
+  .bestiary-side-tab-link::after {
+    content: "";
+    position: absolute;
+    inset: 3px 3px 4px;
+    z-index: 1;
+    display: block;
+    background: #fffaf0;
+    clip-path: polygon(50% 0, 100% 18%, 100% 78%, 50% 100%, 0 78%, 0 18%);
+    pointer-events: none;
+  }
+
+  .bestiary-side-tab-link:hover,
+  .bestiary-side-tab-link:focus-visible {
+    --category-border: rgba(255, 234, 164, 0.76);
+    color: #1f1a14;
+    filter:
+      drop-shadow(0 12px 18px rgba(0, 0, 0, 0.32))
+      drop-shadow(0 0 16px rgba(164, 246, 234, 0.26));
+    outline: none;
+    transform: translateY(-3px);
+  }
+
+  .bestiary-side-tab-link.is-active {
+    --category-border: rgba(255, 234, 164, 0.84);
+    color: #1f1a14;
+  }
+
+  .bestiary-side-tab-link:hover::before,
+  .bestiary-side-tab-link:focus-visible::before,
+  .bestiary-side-tab-link.is-active::before {
+    display: block;
+  }
+
+  .bestiary-side-tab-icon {
+    display: none;
+  }
+
+  .bestiary-side-tab-link span:last-child {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1f1a14;
+    font-family: "Cinzel Decorative", "Cinzel", Georgia, serif;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    line-height: 1.08;
+    text-transform: uppercase;
+    text-align: center;
+    text-wrap: balance;
+    text-shadow: none;
+  }
+
+  .bestiary-hunter-detail {
+    position: fixed;
+    inset: 0;
+    z-index: 30;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    display: none;
+    grid-template-columns: minmax(250px, 1fr) minmax(240px, 360px) minmax(250px, 1fr);
+    grid-template-rows: minmax(0, auto) minmax(0, 1fr);
+    align-items: center;
+    justify-items: center;
+    gap: clamp(1.35rem, 3.4vw, 3.8rem);
+    padding: clamp(4.6rem, 8vh, 6.2rem) clamp(1.4rem, 4vw, 4.8rem) clamp(2.4rem, 5vh, 4.2rem);
+    overflow-x: hidden;
+    overflow-y: hidden;
+    color: #f8efd6;
+    background:
+      radial-gradient(circle at 50% 48%, rgba(46, 207, 176, 0.1), transparent 26rem),
+      linear-gradient(90deg, rgba(3, 5, 11, 0.98), rgba(5, 8, 18, 0.94) 42%, rgba(3, 5, 11, 0.98)),
+      rgba(3, 5, 11, 0.97);
+    backdrop-filter: blur(9px);
+    opacity: 0;
+    pointer-events: none;
+    transform: none;
+    transition: opacity 0.22s ease;
+  }
+
+  .bestiary-hunter-index.is-detail-open .bestiary-hunter-detail {
+    display: grid;
+    opacity: 1;
+    pointer-events: auto;
+    transform: none;
+  }
+
+  .bestiary-hunter-close {
+    position: absolute;
+    top: clamp(4.7rem, 8vh, 5.8rem);
+    left: clamp(1rem, 2.4vw, 2.2rem);
+    z-index: 4;
+    min-height: 42px;
+    padding: 0.58rem 0.9rem;
+    border: 1px solid rgba(232, 201, 122, 0.28);
+    background: rgba(8, 8, 16, 0.62);
+    color: #fff7df;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.28);
+    transition: border-color 0.16s ease, background 0.16s ease, transform 0.16s ease;
+  }
+
+  .bestiary-hunter-close:hover,
+  .bestiary-hunter-close:focus-visible {
+    border-color: rgba(232, 201, 122, 0.56);
+    background: rgba(18, 16, 27, 0.78);
+    outline: none;
+    transform: translateY(-1px);
+  }
+
+  .bestiary-hunter-selected {
+    display: contents;
+  }
+
+  .bestiary-hunter-portrait {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: center;
+    justify-self: center;
+    position: relative;
+    z-index: 2;
+    width: min(36vw, 480px);
+    max-width: 100%;
+    aspect-ratio: 1;
+    margin: 0;
+    transform: none;
+    filter: drop-shadow(0 30px 48px rgba(0, 0, 0, 0.64));
+  }
+
+  .bestiary-hunter-portrait::before {
+    content: "";
+    position: absolute;
+    inset: 7%;
+    z-index: 0;
+    border-radius: 50%;
+    background:
+      radial-gradient(circle at 50% 48%, rgba(46, 207, 176, 0.2), transparent 52%),
+      radial-gradient(circle at 50% 64%, rgba(0, 0, 0, 0.58), transparent 62%);
+    pointer-events: none;
+  }
+
+  .bestiary-hunter-portrait img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    filter:
+      drop-shadow(0 0 22px rgba(46, 207, 176, 0.32))
+      drop-shadow(0 24px 42px rgba(0, 0, 0, 0.68));
+    animation: bestiaryDetailFloat 4.8s ease-in-out infinite;
+  }
+
+  .bestiary-hunter-selected-copy {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: start;
+    align-self: end;
+    align-items: start;
+    width: min(100%, 560px);
+    padding: 0 clamp(0.9rem, 1.7vw, 1.5rem);
+    border-left: 1px solid rgba(201, 168, 76, 0.34);
+    text-align: left;
+    opacity: 0;
+    transform: translateX(28px);
+    transition: opacity 0.24s ease, transform 0.24s ease;
+  }
+
+  .bestiary-hunter-detail.is-copy-left .bestiary-hunter-selected-copy {
+    grid-column: 1;
+    justify-self: end;
+    border-right: 1px solid rgba(201, 168, 76, 0.34);
+    border-left: 0;
+    text-align: right;
+    transform: translateX(-28px);
+  }
+
+  .bestiary-hunter-index.is-detail-open .bestiary-hunter-selected-copy {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  .bestiary-hunter-selected-copy h2 {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.94);
+    font-family: "Cinzel Decorative", "Cinzel", Georgia, serif;
+    font-size: clamp(2rem, 4.3vw, 4.4rem);
+    line-height: 0.95;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    text-shadow: 0 16px 34px rgba(0, 0, 0, 0.58);
+  }
+
+  .bestiary-hunter-selected-copy span {
+    display: block;
+    margin-top: 0.8rem;
+    color: #2ecfb0;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 0.94rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    text-transform: uppercase;
+  }
+
+  .bestiary-hunter-summary {
+    grid-column: 3;
+    grid-row: 2;
+    justify-self: start;
+    align-self: start;
+    width: min(100%, 560px);
+    max-height: min(54vh, 560px);
+    overflow-y: auto;
+    padding: clamp(1rem, 1.8vw, 1.45rem);
+    border-left: 1px solid rgba(201, 168, 76, 0.26);
+    background:
+      linear-gradient(90deg, rgba(7, 7, 13, 0.78), rgba(7, 7, 13, 0.18)),
+      radial-gradient(circle at 0 0, rgba(46, 207, 176, 0.12), transparent 18rem);
+    color: rgba(255, 247, 223, 0.92);
+    font-family: "Crimson Text", Georgia, serif;
+    font-size: 1.12rem;
+    font-style: normal;
+    line-height: 1.52;
+    text-align: left;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(201, 168, 76, 0.38) rgba(7, 7, 13, 0.16);
+    opacity: 0;
+    transform: translateX(28px);
+    transition: opacity 0.24s ease, transform 0.24s ease;
+  }
+
+  .bestiary-hunter-detail.is-copy-left .bestiary-hunter-summary {
+    grid-column: 1;
+    justify-self: end;
+    border-right: 1px solid rgba(201, 168, 76, 0.26);
+    border-left: 0;
+    background:
+      linear-gradient(270deg, rgba(7, 7, 13, 0.78), rgba(7, 7, 13, 0.18)),
+      radial-gradient(circle at 100% 0, rgba(46, 207, 176, 0.12), transparent 18rem);
+    text-align: right;
+    transform: translateX(-28px);
+  }
+
+  .bestiary-hunter-index.is-detail-open .bestiary-hunter-summary {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  .bestiary-hunter-summary p {
+    margin: 0 0 0.9rem;
+  }
+
+  @keyframes bestiaryDetailFloat {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-7px);
+    }
+  }
+
+  .bestiary-hunter-detail {
+    inset: auto;
+    top: clamp(12.5rem, 24vh, 18rem);
+    bottom: auto;
+    width: clamp(280px, 27vw, 430px);
+    max-height: min(58vh, 540px);
+    display: block;
+    grid-template-columns: none;
+    grid-template-rows: none;
+    padding: clamp(0.9rem, 1.35vw, 1.25rem);
+    overflow: visible;
+    border: 1px solid rgba(201, 168, 76, 0.18);
+    border-left: 2px solid rgba(46, 207, 176, 0.42);
+    background:
+      linear-gradient(90deg, rgba(4, 7, 16, 0.95), rgba(4, 7, 16, 0.86)),
+      radial-gradient(circle at 0 0, rgba(46, 207, 176, 0.12), transparent 16rem);
+    box-shadow:
+      0 24px 54px rgba(0, 0, 0, 0.42),
+      inset 0 1px 0 rgba(255, 247, 223, 0.05);
+    backdrop-filter: none;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(24px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+
+  .bestiary-hunter-detail.is-copy-left {
+    left: clamp(1rem, 3vw, 3.2rem);
+    right: auto;
+    border-right: 2px solid rgba(46, 207, 176, 0.42);
+    border-left: 1px solid rgba(201, 168, 76, 0.18);
+    background:
+      linear-gradient(270deg, rgba(4, 7, 16, 0.95), rgba(4, 7, 16, 0.86)),
+      radial-gradient(circle at 100% 0, rgba(46, 207, 176, 0.12), transparent 16rem);
+    transform: translateX(-24px);
+  }
+
+  .bestiary-hunter-detail.is-copy-right {
+    right: clamp(1rem, 3vw, 3.2rem);
+    left: auto;
+  }
+
+  .bestiary-hunter-index.is-detail-open .bestiary-hunter-detail {
+    display: block;
+    opacity: 1;
+    pointer-events: none;
+    transform: translateX(0);
+  }
+
+  .bestiary-hunter-close,
+  .bestiary-hunter-portrait,
+  .bestiary-hunter-selected-copy span {
+    display: none;
+  }
+
+  .bestiary-hunter-selected {
+    display: block;
+  }
+
+  .bestiary-hunter-selected-copy,
+  .bestiary-hunter-detail.is-copy-left .bestiary-hunter-selected-copy {
+    width: 100%;
+    padding: 0 0 0.85rem;
+    border: 0;
+    text-align: left;
+    opacity: 1;
+    transform: none;
+  }
+
+  .bestiary-hunter-selected-copy h2 {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.94);
+    font-size: clamp(1.45rem, 2.4vw, 2.35rem);
+    line-height: 1;
+    text-shadow: 0 12px 30px rgba(0, 0, 0, 0.62);
+  }
+
+  .bestiary-hunter-summary,
+  .bestiary-hunter-detail.is-copy-left .bestiary-hunter-summary {
+    width: 100%;
+    max-height: min(42vh, 390px);
+    padding: 0 0 0 1rem;
+    overflow-y: auto;
+    border-right: 0;
+    border-left: 2px solid rgba(46, 207, 176, 0.72);
+    background: transparent;
+    color: rgba(255, 247, 223, 0.92);
+    font-size: clamp(0.92rem, 1.05vw, 1.06rem);
+    line-height: 1.46;
+    text-align: left;
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+  }
+
+  .bestiary-hunter-summary p {
+    margin: 0 0 0.75rem;
+  }
+
+  .bestiary-hunter-list-page,
+  .bestiary-hunter-list {
+    height: auto !important;
+    max-height: none !important;
+    overflow: hidden visible !important;
+    overflow-x: hidden !important;
+    overflow-y: visible !important;
+    scrollbar-width: none !important;
+  }
+
+  .bestiary-hunter-list-page::-webkit-scrollbar,
+  .bestiary-hunter-list::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+  }
+}
+
+body.bestiary-index-page .bestiary-hunter-list-page,
+body.bestiary-index-page .bestiary-hunter-list {
+  height: auto !important;
+  max-height: none !important;
+  overflow-x: hidden !important;
+  overflow-y: visible !important;
+  overscroll-behavior: auto !important;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+body.bestiary-index-page .bestiary-hunter-list-page::-webkit-scrollbar,
+body.bestiary-index-page .bestiary-hunter-list::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+@media (max-width: 920px) {
+  body.bestiary-index-page {
+    background:
+      linear-gradient(180deg, rgba(4, 7, 16, 0.88), rgba(4, 7, 16, 0.95)),
+      url("../../assets/bestiaire/backgrounds/bg-bestiaire.webp?v=20260820-bg2") center top / cover fixed no-repeat,
+      #050914 !important;
+    color: #f7efd9;
+  }
+
+  body.bestiary-index-page::before {
+    background:
+      radial-gradient(circle at 50% 18%, rgba(46, 207, 176, 0.12), transparent 15rem),
+      linear-gradient(180deg, rgba(2, 5, 12, 0.06), rgba(2, 5, 12, 0.34));
+  }
+
+  .bestiary-hunter-book {
+    padding: clamp(2rem, 6vh, 3.2rem) 0.65rem 1rem;
+  }
+
+  .bestiary-hunter-book::after {
+    background:
+      radial-gradient(circle at 78% 12%, rgba(46, 207, 176, 0.14), transparent 10rem),
+      radial-gradient(circle at 16% 18%, rgba(190, 132, 255, 0.13), transparent 11rem),
+      linear-gradient(180deg, rgba(3, 8, 18, 0.2), rgba(3, 8, 18, 0.34));
+  }
+
+  .bestiary-immersive-heading {
+    margin-bottom: 0.95rem;
+    font-size: clamp(2.6rem, 14vw, 3.55rem);
+  }
+
+  .bestiary-side-tabs {
+    margin-bottom: 1.35rem;
+  }
+
+  .bestiary-hunter-list {
+    --tile-stagger: 0px;
+    grid-template-columns: repeat(3, minmax(0, 104px));
+    justify-content: center;
+    gap: 0.18rem 0.28rem;
+    padding: 0;
+  }
+
+  .bestiary-hunter-item,
+  .bestiary-hunter-item.is-staggered-row {
+    position: relative;
+    max-width: 104px;
+    height: 118px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 76px 28px;
+    align-content: center;
+    justify-items: center;
+    padding: 0.5rem 0.4rem 0.58rem;
+    isolation: isolate;
+    background: transparent;
+    filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.28));
+  }
+
+  .bestiary-hunter-item::before,
+  .bestiary-hunter-item.active::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    top: auto;
+    left: auto;
+    z-index: 0;
+    width: auto;
+    aspect-ratio: auto;
+    background:
+      radial-gradient(circle at 50% 34%, rgba(255, 255, 255, 0.28), transparent 36%),
+      linear-gradient(180deg, rgba(157, 236, 226, 0.46), rgba(190, 132, 255, 0.26));
+    clip-path: polygon(50% 0, 100% 18%, 100% 78%, 50% 100%, 0 78%, 0 18%);
+    opacity: 1;
+    filter: none;
+    transform: none;
+    pointer-events: none;
+  }
+
+  .bestiary-hunter-item.active::before {
+    background:
+      radial-gradient(circle at 50% 34%, rgba(255, 255, 255, 0.32), transparent 36%),
+      linear-gradient(180deg, rgba(255, 234, 164, 0.82), rgba(190, 132, 255, 0.28));
+  }
+
+  .bestiary-hunter-item::after,
+  .bestiary-hunter-item.active::after {
+    content: "";
+    position: absolute;
+    inset: 3px 3px 4px;
+    top: auto;
+    left: auto;
+    z-index: 1;
+    width: auto;
+    aspect-ratio: auto;
+    background:
+      radial-gradient(circle at 50% 26%, rgba(180, 255, 244, 0.22), transparent 48%),
+      linear-gradient(180deg, transparent 0 60%, rgba(3, 5, 12, 0.84) 60% 100%),
+      linear-gradient(180deg, rgba(44, 58, 88, 0.42), rgba(18, 25, 48, 0.5));
+    clip-path: polygon(50% 0, 100% 18%, 100% 78%, 50% 100%, 0 78%, 0 18%);
+    opacity: 1;
+    filter: none;
+    transform: none;
+    pointer-events: none;
+  }
+
+  .bestiary-hunter-item.active::after {
+    background:
+      radial-gradient(circle at 50% 26%, rgba(180, 255, 244, 0.24), transparent 48%),
+      linear-gradient(180deg, transparent 0 60%, rgba(3, 5, 12, 0.86) 60% 100%),
+      linear-gradient(180deg, rgba(72, 55, 34, 0.44), rgba(18, 25, 48, 0.5));
+  }
+
+  .bestiary-hunter-medallion {
+    position: relative;
+    z-index: 3;
+    width: 78px;
+    height: 76px;
+    border-radius: 0;
+    overflow: visible;
+    clip-path: none;
+    contain: none;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .bestiary-hunter-medallion img {
+    position: relative;
+    z-index: 4;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    object-position: center;
+    filter: drop-shadow(0 9px 12px rgba(0, 0, 0, 0.42));
+    mix-blend-mode: normal;
+    opacity: 1;
+    transform: none;
+  }
+
+  .bestiary-hunter-item-copy {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 60%;
+    z-index: 4;
+    width: auto;
+    height: 27%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 0.28rem;
+    text-align: center;
+  }
+
+  .bestiary-hunter-item-copy strong,
+  .bestiary-hunter-item.active .bestiary-hunter-item-copy strong {
+    color: #fff6dc;
+    font-size: 0.5rem;
+    line-height: 1.02;
+    text-shadow: 0 2px 7px rgba(0, 0, 0, 0.58);
+  }
+
+  .bestiary-hunter-detail {
+    position: fixed;
+    inset: clamp(0.65rem, 2.5vw, 1rem);
+    top: clamp(4.65rem, 12vh, 5.8rem);
+    z-index: 90;
+    width: auto;
+    max-height: none;
+    margin: 0;
+    padding: clamp(1rem, 4.8vw, 1.45rem);
+    display: none;
+    overflow: hidden;
+    border: 1px solid rgba(232, 201, 122, 0.26);
+    background:
+      linear-gradient(180deg, rgba(8, 12, 28, 0.98), rgba(4, 7, 16, 0.96)),
+      radial-gradient(circle at 82% 18%, rgba(46, 207, 176, 0.18), transparent 13rem);
+    box-shadow:
+      0 26px 70px rgba(0, 0, 0, 0.62),
+      inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    opacity: 1;
+    pointer-events: auto;
+    transform: none !important;
+  }
+
+  .bestiary-hunter-index.is-detail-open .bestiary-hunter-detail {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
+    gap: 0.85rem;
+  }
+
+  .bestiary-hunter-close {
+    position: absolute;
+    top: 0.65rem;
+    right: 0.65rem;
+    left: auto;
+    z-index: 5;
+    width: 38px;
+    height: 38px;
+    min-height: 0;
+    display: grid !important;
+    place-items: center;
+    padding: 0;
+    border: 1px solid rgba(232, 201, 122, 0.32);
+    background: rgba(3, 5, 12, 0.72);
+    color: transparent;
+    font-size: 0;
+    cursor: pointer;
+  }
+
+  .bestiary-hunter-close::before,
+  .bestiary-hunter-close::after {
+    content: "";
+    position: absolute;
+    width: 17px;
+    height: 2px;
+    border-radius: 999px;
+    background: #fff7df;
+  }
+
+  .bestiary-hunter-close::before {
+    transform: rotate(45deg);
+  }
+
+  .bestiary-hunter-close::after {
+    transform: rotate(-45deg);
+  }
+
+  .bestiary-hunter-selected-copy,
+  .bestiary-hunter-detail.is-copy-left .bestiary-hunter-selected-copy {
+    padding: 0 2.5rem 0.65rem 0;
+  }
+
+  .bestiary-hunter-selected-copy h2 {
+    color: rgba(255, 255, 255, 0.96);
+    font-size: clamp(1.55rem, 8.5vw, 2.35rem);
+    line-height: 0.98;
+  }
+
+  .bestiary-hunter-summary,
+  .bestiary-hunter-detail.is-copy-left .bestiary-hunter-summary {
+    min-height: 0;
+    max-height: none;
+    overflow-y: auto;
+    padding: 0 0.35rem 0 0.85rem;
+    border-left: 2px solid rgba(46, 207, 176, 0.72);
+    color: rgba(255, 247, 223, 0.92);
+    font-size: 1rem;
+    line-height: 1.48;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(201, 168, 76, 0.45) rgba(7, 7, 13, 0.28);
+  }
+}
+
+@media (max-width: 380px) {
+  .bestiary-hunter-list {
+    grid-template-columns: repeat(2, minmax(0, 108px));
+  }
+
+  .bestiary-hunter-item,
+  .bestiary-hunter-item.is-staggered-row {
+    max-width: 108px;
+  }
+}
+
+@media (min-width: 921px) and (max-width: 1280px) {
+  .bestiary-immersive-heading {
+    margin-bottom: clamp(0.85rem, 1.8vh, 1.35rem);
+    font-size: clamp(3.9rem, 7vw, 4.9rem);
+  }
+
+  .bestiary-side-tabs {
+    width: min(100%, 286px);
+    margin-bottom: clamp(1.6rem, 3.4vh, 2.6rem);
+  }
+
+  .bestiary-side-tab-link {
+    width: 132px;
+    max-width: 132px;
+    height: 146px;
+  }
+
+  .bestiary-side-tab-link span:last-child {
+    font-size: 0.86rem;
+  }
+
+  .bestiary-hunter-book {
+    padding-top: clamp(2.6rem, 7vh, 4.2rem);
+  }
+
+  .bestiary-hunter-list {
+    --tile-stagger: 60px;
+    grid-template-columns: repeat(auto-fit, minmax(116px, 132px));
+    padding-inline: var(--tile-stagger);
+  }
+
+  .bestiary-hunter-item {
+    max-width: 132px;
+    height: 146px;
+    grid-template-rows: 94px 34px;
+    padding: 0.62rem 0.55rem 0.76rem;
+  }
+
+  .bestiary-hunter-medallion {
+    width: 96px;
+    height: 94px;
+  }
+
+  .bestiary-hunter-item-copy strong {
+    font-size: 0.6rem;
+    line-height: 1.05;
+  }
+
+  .bestiary-hunter-detail {
+    top: clamp(10.8rem, 22vh, 15rem);
+    width: clamp(250px, 25vw, 340px);
+  }
+
+  .bestiary-hunter-selected-copy h2 {
+    font-size: clamp(1.25rem, 2vw, 1.9rem);
+  }
+
+  .bestiary-hunter-summary,
+  .bestiary-hunter-detail.is-copy-left .bestiary-hunter-summary {
+    max-height: min(38vh, 330px);
+    font-size: 0.92rem;
+  }
+}
+
+@media (min-width: 921px) and (max-height: 1100px) {
+  .bestiary-hunter-book {
+    padding-top: clamp(2.6rem, 7vh, 4.2rem);
+  }
+
+  .bestiary-side-tabs {
+    margin-bottom: clamp(1.35rem, 2.8vh, 2.15rem);
+  }
+
+  .bestiary-hunter-list {
+    --tile-stagger: 68px;
+    grid-template-columns: repeat(auto-fit, minmax(126px, 136px));
+    gap: clamp(0.28rem, 0.9vh, 0.62rem) clamp(0.08rem, 0.32vw, 0.28rem);
+    padding: 0.1rem var(--tile-stagger) 0;
+  }
+
+  .bestiary-hunter-item {
+    max-width: 136px;
+    height: 154px;
+    grid-template-rows: 92px 38px;
+    align-content: start;
+    padding: 0.54rem 0.58rem 0.74rem;
+  }
+
+  .bestiary-hunter-item:hover,
+  .bestiary-hunter-item:focus-visible {
+    transform: translate(var(--tile-row-x), calc(var(--tile-row-y) - 3px));
+  }
+
+  .bestiary-hunter-item.active,
+  .bestiary-hunter-item.active:hover,
+  .bestiary-hunter-item.active:focus-visible {
+    transform: translate(var(--tile-row-x), var(--tile-row-y));
+    filter: drop-shadow(0 10px 13px rgba(0, 0, 0, 0.28));
+  }
+
+  .bestiary-hunter-medallion {
+    width: 92px;
+    height: 86px;
+    align-self: start;
+    overflow: hidden;
+  }
+
+  .bestiary-hunter-medallion img {
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    transform: translateY(-2px);
+  }
+
+  .bestiary-hunter-item-copy {
+    top: 61%;
+    height: 28%;
+    padding-inline: 0.58rem;
+  }
+
+  .bestiary-hunter-item-copy strong {
+    font-size: 0.62rem;
+    line-height: 1.04;
+  }
+}
+
+@media (max-width: 920px) {
+  html:has(> body.bestiary-index-page),
+  body.bestiary-index-page {
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+  }
+
+  .bestiary-main {
+    display: block;
+    padding: 0;
+    overflow: visible;
+  }
+
+  .bestiary-hunter-index {
+    display: block !important;
+    width: 100%;
+    max-width: 100vw;
+    margin: 0;
+    overflow: visible;
+  }
+
+  .bestiary-spread,
+  .bestiary-page-turn {
+    display: none !important;
+  }
+
+  .bestiary-hunter-book {
+    width: 100%;
+    max-width: 100vw;
+    min-height: 0;
+    height: auto;
+    margin: 0;
+    padding: clamp(4.7rem, 13vh, 6.2rem) 0.55rem 0;
+    aspect-ratio: auto;
+    overflow: visible;
+    background: transparent;
+  }
+
+  .bestiary-hunter-book::before {
+    display: none;
+  }
+
+  .bestiary-hunter-book::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background:
+      radial-gradient(circle at 72% 18%, rgba(46, 207, 176, 0.13), transparent 12rem),
+      radial-gradient(circle at 18% 20%, rgba(190, 132, 255, 0.13), transparent 12rem);
+    pointer-events: none;
+  }
+
+  .bestiary-immersive-heading {
+    position: relative;
+    z-index: 4;
+    width: min(100%, 420px);
+    margin: 0 auto 0.85rem;
+    color: rgba(255, 255, 255, 0.94);
+    font-family: "Cinzel Decorative", "Cinzel", Georgia, serif;
+    font-size: clamp(2.45rem, 13vw, 3.35rem);
+    line-height: 0.95;
+    text-align: center;
+    text-transform: uppercase;
+    text-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+    transform: none;
+  }
+
+  .bestiary-side-tabs {
+    position: relative;
+    z-index: 6;
+    width: min(100%, 236px);
+    display: flex;
+    justify-content: center;
+    gap: 0.48rem;
+    margin: 0 auto 1.15rem;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    transform: none;
+  }
+
+  .bestiary-side-tab-link {
+    position: relative;
+    top: auto !important;
+    width: 106px;
+    max-width: 106px;
+    height: 116px !important;
+    display: grid;
+    place-items: center;
+    padding: 0.55rem 0.45rem 0.68rem;
+    color: #fff7e3;
+    text-decoration: none;
+    background: transparent;
+    filter: drop-shadow(0 8px 11px rgba(0, 0, 0, 0.28));
+  }
+
+  .bestiary-side-tab-link::before,
+  .bestiary-side-tab-link::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    clip-path: polygon(50% 0, 100% 18%, 100% 78%, 50% 100%, 0 78%, 0 18%);
+  }
+
+  .bestiary-side-tab-link::before {
+    inset: 0;
+    z-index: 0;
+    background: linear-gradient(180deg, rgba(255, 246, 218, 0.82), rgba(190, 132, 255, 0.28));
+  }
+
+  .bestiary-side-tab-link::after {
+    inset: 3px 3px 4px;
+    z-index: 1;
+    background: #fff7e7;
+  }
+
+  .bestiary-side-tab-link span:last-child {
+    position: relative;
+    z-index: 4;
+    color: #1f1a14;
+    font-family: "Cinzel Decorative", "Cinzel", Georgia, serif;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+  }
+
+  .bestiary-side-tab-icon {
+    display: none;
+  }
+
+  .bestiary-hunter-list-page {
+    position: relative;
+    z-index: 5;
+    width: 100%;
+    max-width: 100vw;
+    margin: 0 auto;
+    overflow: visible !important;
+  }
+
+  .bestiary-hunter-list {
+    --tile-stagger: 0px;
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(86px, 1fr));
+    justify-content: center;
+    justify-items: center;
+    gap: 0.08rem;
+    width: 100%;
+    max-width: 100%;
+    padding: 0 0.12rem;
+    overflow: visible !important;
+  }
+
+  .bestiary-hunter-item,
+  .bestiary-hunter-item.is-staggered-row {
+    --tile-row-x: 0px !important;
+    --tile-row-y: 0px !important;
+    width: 100%;
+    max-width: 96px;
+    height: 108px;
+    grid-template-columns: 1fr;
+    grid-template-rows: 70px 26px;
+    gap: 0;
+    padding: 0.42rem 0.34rem 0.55rem;
+    transform: none !important;
+  }
+
+  .bestiary-hunter-medallion {
+    width: 72px;
+    height: 70px;
+  }
+
+  .bestiary-hunter-medallion img {
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transform: none;
+  }
+
+  .bestiary-hunter-item-copy {
+    top: 60%;
+    height: 26%;
+    padding: 0 0.28rem;
+  }
+
+  .bestiary-hunter-item-copy strong {
+    color: #fff6dc;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 0.48rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+    text-transform: uppercase;
+    white-space: normal;
+    text-shadow: 0 2px 7px rgba(0, 0, 0, 0.5);
+  }
+
+  .bestiary-hunter-leader,
+  .bestiary-hunter-page-number,
+  .bestiary-hunter-index-controls {
+    display: none !important;
+  }
+
+  .bestiary-hunter-detail {
+    position: relative;
+    top: auto;
+    left: auto !important;
+    right: auto !important;
+    z-index: 7;
+    width: min(100% - 1rem, 540px);
+    max-height: none;
+    margin: 1rem auto 0;
+    padding: 0;
+    display: none;
+    overflow: visible;
+    background: transparent;
+    opacity: 1;
+    pointer-events: auto;
+    transform: none !important;
+  }
+
+  .bestiary-hunter-index.is-detail-open .bestiary-hunter-detail {
+    display: block;
+  }
+
+  .bestiary-hunter-close,
+  .bestiary-hunter-portrait,
+  .bestiary-hunter-selected-copy span {
+    display: none !important;
+  }
+
+  .bestiary-hunter-selected-copy,
+  .bestiary-hunter-detail.is-copy-left .bestiary-hunter-selected-copy {
+    padding: 0 0 0.55rem;
+    border: 0;
+    text-align: left;
+    opacity: 1;
+    transform: none;
+  }
+
+  .bestiary-hunter-selected-copy h2 {
+    font-size: clamp(1.35rem, 8vw, 2rem);
+    line-height: 1;
+  }
+
+  .bestiary-hunter-summary,
+  .bestiary-hunter-detail.is-copy-left .bestiary-hunter-summary {
+    width: 100%;
+    max-height: none;
+    padding: 0 0 0 0.85rem;
+    overflow: visible;
+    border-left: 2px solid rgba(46, 207, 176, 0.72);
+    border-right: 0;
+    color: rgba(255, 247, 223, 0.92);
+    font-size: 0.98rem;
+    line-height: 1.45;
+    text-align: left;
+  }
+}
+
+@media (max-width: 920px) {
+  html,
+  body.bestiary-index-page {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden !important;
+  }
+
+  body.bestiary-index-page .bestiary-main,
+  body.bestiary-index-page .bestiary-hunter-index,
+  body.bestiary-index-page .bestiary-hunter-book,
+  body.bestiary-index-page .bestiary-hunter-list-page {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    overflow-x: hidden !important;
+    overflow-y: visible !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-list-page {
+    display: flex !important;
+    justify-content: center !important;
+  }
+
+  body.bestiary-index-page .bestiary-main {
+    min-height: 100vh;
+    padding: 0 !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-book {
+    --mobile-track-size: clamp(47px, 14.8vw, 56px);
+    --mobile-tile-size: calc(var(--mobile-track-size) * 1.86);
+    padding: clamp(2rem, 6vh, 3.2rem) 0.5rem 0 !important;
+  }
+
+  body.bestiary-index-page .bestiary-side-tabs {
+    width: calc(var(--mobile-track-size) * 6) !important;
+    max-width: calc(100vw - 0.75rem) !important;
+    display: grid !important;
+    grid-template-columns: repeat(6, var(--mobile-track-size)) !important;
+    justify-content: center !important;
+    justify-items: center !important;
+    gap: 0 !important;
+    margin: 0 auto 0 !important;
+  }
+
+  body.bestiary-index-page .bestiary-side-tab-link {
+    width: var(--mobile-tile-size) !important;
+    min-width: var(--mobile-tile-size) !important;
+    max-width: var(--mobile-tile-size) !important;
+    height: calc(var(--mobile-tile-size) * 1.13) !important;
+    grid-column: span 2 !important;
+    padding: calc(var(--mobile-tile-size) * 0.12) calc(var(--mobile-tile-size) * 0.08) !important;
+  }
+
+  body.bestiary-index-page .bestiary-side-tab-family {
+    grid-column: 2 / span 2 !important;
+  }
+
+  body.bestiary-index-page .bestiary-side-tab-boss {
+    grid-column: 4 / span 2 !important;
+  }
+
+  body.bestiary-index-page .bestiary-side-tab-link span:last-child {
+    z-index: 4 !important;
+    font-size: clamp(0.7rem, 3.2vw, 0.86rem) !important;
+    font-weight: 800 !important;
+    color: #1a150d !important;
+    text-shadow:
+      0 1px 0 rgba(255, 255, 255, 0.85),
+      0 0 6px rgba(255, 250, 240, 0.95),
+      0 0 18px rgba(255, 250, 240, 0.85) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-list {
+    --tile-stagger: 0px !important;
+    width: calc(var(--mobile-track-size) * 6) !important;
+    max-width: calc(100vw - 0.75rem) !important;
+    box-sizing: border-box !important;
+    display: grid !important;
+    grid-template-columns: repeat(6, var(--mobile-track-size)) !important;
+    grid-auto-flow: row !important;
+    grid-auto-rows: calc(var(--mobile-tile-size) * 1.02) !important;
+    justify-content: center !important;
+    justify-items: center !important;
+    align-items: start !important;
+    gap: 0 !important;
+    margin: calc(var(--mobile-tile-size) * 0.08) auto 0 max(0px, calc(50% - (var(--mobile-track-size) * 3) - (var(--mobile-track-size) * 0.78))) !important;
+    padding: 0 !important;
+    overflow-x: hidden !important;
+    overflow-y: visible !important;
+    transform: none !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-item,
+  body.bestiary-index-page .bestiary-hunter-item.is-staggered-row {
+    --tile-row-x: 0px !important;
+    --tile-row-y: 0px !important;
+    position: relative !important;
+    isolation: isolate !important;
+    width: var(--mobile-tile-size) !important;
+    min-width: var(--mobile-tile-size) !important;
+    max-width: var(--mobile-tile-size) !important;
+    height: calc(var(--mobile-tile-size) * 1.13) !important;
+    display: grid !important;
+    grid-column: span 2 !important;
+    grid-template-columns: 1fr !important;
+    grid-template-rows: calc(var(--mobile-tile-size) * 0.72) calc(var(--mobile-tile-size) * 0.28) !important;
+    justify-items: center !important;
+    align-content: start !important;
+    gap: 0 !important;
+    margin: 0 !important;
+    padding: 0.56rem 0.42rem 0.68rem !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    color: #fff6dc !important;
+    text-align: center !important;
+    overflow: visible !important;
+    transform: none !important;
+    filter: drop-shadow(0 9px 12px rgba(0, 0, 0, 0.34)) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-item.is-staggered-row {
+    transform: none !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-item:nth-child(5n + 1) {
+    grid-column: 1 / span 2 !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-item:nth-child(5n + 2) {
+    grid-column: 3 / span 2 !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-item:nth-child(5n + 3) {
+    grid-column: 5 / span 2 !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-item:nth-child(5n + 4) {
+    grid-column: 2 / span 2 !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-item:nth-child(5n + 5) {
+    grid-column: 4 / span 2 !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-item::before,
+  body.bestiary-index-page .bestiary-hunter-item.active::before {
+    display: none !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-item::after,
+  body.bestiary-index-page .bestiary-hunter-item.active::after {
+    display: none !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-tile-frame,
+  body.bestiary-index-page .bestiary-hunter-tile-fill {
+    position: absolute !important;
+    display: block !important;
+    pointer-events: none !important;
+    clip-path: polygon(50% 0, 100% 18%, 100% 78%, 50% 100%, 0 78%, 0 18%) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-tile-frame {
+    inset: 0 !important;
+    z-index: 0 !important;
+    background:
+      radial-gradient(circle at 50% 30%, rgba(255, 255, 255, 0.28), transparent 38%),
+      linear-gradient(180deg, rgba(155, 231, 226, 0.48), rgba(181, 128, 247, 0.28)) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-item.active .bestiary-hunter-tile-frame {
+    background:
+      radial-gradient(circle at 50% 30%, rgba(255, 255, 255, 0.34), transparent 38%),
+      linear-gradient(180deg, rgba(255, 232, 164, 0.84), rgba(181, 128, 247, 0.32)) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-tile-fill {
+    inset: 3px 3px 4px !important;
+    z-index: 1 !important;
+    background:
+      radial-gradient(circle at 50% 24%, rgba(183, 255, 245, 0.22), transparent 46%),
+      linear-gradient(180deg, transparent 0 60%, rgba(3, 5, 12, 0.9) 60% 100%),
+      linear-gradient(180deg, rgba(44, 58, 88, 0.46), rgba(18, 25, 48, 0.55)) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-medallion {
+    position: relative !important;
+    z-index: 3 !important;
+    width: calc(var(--mobile-tile-size) * 0.72) !important;
+    height: calc(var(--mobile-tile-size) * 0.69) !important;
+    margin: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    clip-path: none !important;
+    overflow: visible !important;
+    contain: none !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-medallion::before,
+  body.bestiary-index-page .bestiary-hunter-medallion::after {
+    display: none !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-medallion img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+    display: block !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    opacity: 1 !important;
+    mix-blend-mode: normal !important;
+    transform: none !important;
+    filter: drop-shadow(0 8px 11px rgba(0, 0, 0, 0.42)) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-medallion[data-creature="centoror"] img {
+    width: 82% !important;
+    height: 82% !important;
+    max-width: 82% !important;
+    max-height: 82% !important;
+    margin: auto !important;
+    object-position: center !important;
+    transform: translateY(2%) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-item-copy {
+    position: absolute !important;
+    left: 0 !important;
+    right: 0 !important;
+    top: 60% !important;
+    z-index: 4 !important;
+    height: 28% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 0 !important;
+    padding: 0 0.34rem !important;
+    text-align: center !important;
+    pointer-events: none !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-item-copy strong,
+  body.bestiary-index-page .bestiary-hunter-item.active .bestiary-hunter-item-copy strong {
+    color: #fff6dc !important;
+    font-family: "Cinzel", Georgia, serif !important;
+    font-size: 0.52rem !important;
+    font-style: normal !important;
+    font-weight: 700 !important;
+    line-height: 1.03 !important;
+    letter-spacing: 0 !important;
+    text-align: center !important;
+    text-transform: uppercase !important;
+    white-space: normal !important;
+    text-shadow: 0 2px 7px rgba(0, 0, 0, 0.6) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-index.is-detail-open::before {
+    content: none !important;
+    display: none !important;
+    background: transparent !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-detail {
+    position: fixed !important;
+    inset: clamp(0.65rem, 2.6vw, 1rem) !important;
+    top: clamp(4.65rem, 12vh, 5.75rem) !important;
+    z-index: 100 !important;
+    isolation: isolate !important;
+    width: auto !important;
+    max-width: none !important;
+    max-height: none !important;
+    min-height: 0 !important;
+    display: none !important;
+    grid-template-rows: auto minmax(0, 1fr) !important;
+    gap: 0.8rem !important;
+    margin: 0 !important;
+    padding: 1rem 1rem 1.1rem !important;
+    border: 1px solid rgba(201, 168, 76, 0.34) !important;
+    border-left-color: rgba(46, 207, 176, 0.42) !important;
+    border-radius: 0 !important;
+    background:
+      linear-gradient(90deg, rgba(7, 7, 13, 0.99), rgba(7, 7, 13, 0.96)),
+      radial-gradient(circle at 0 0, rgba(46, 207, 176, 0.11), transparent 18rem),
+      radial-gradient(circle at 100% 100%, rgba(201, 168, 76, 0.08), transparent 16rem) !important;
+    box-shadow:
+      0 28px 70px rgba(0, 0, 0, 0.46),
+      inset 0 1px 0 rgba(255, 247, 223, 0.08),
+      inset 0 0 36px rgba(46, 207, 176, 0.055) !important;
+    opacity: 1 !important;
+    color: rgba(255, 247, 223, 0.96) !important;
+    filter: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    overflow: hidden !important;
+    pointer-events: auto !important;
+    transform: none !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-index.is-detail-open .bestiary-hunter-detail {
+    display: grid !important;
+    filter: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-index.is-detail-open .bestiary-hunter-selected,
+  body.bestiary-index-page .bestiary-hunter-index.is-detail-open .bestiary-hunter-selected-copy,
+  body.bestiary-index-page .bestiary-hunter-index.is-detail-open .bestiary-hunter-selected-copy h2,
+  body.bestiary-index-page .bestiary-hunter-index.is-detail-open .bestiary-hunter-summary,
+  body.bestiary-index-page .bestiary-hunter-index.is-detail-open .bestiary-hunter-summary p {
+    filter: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    opacity: 1 !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-close {
+    position: absolute !important;
+    top: 0.62rem !important;
+    right: 0.68rem !important;
+    z-index: 3 !important;
+    width: 2rem !important;
+    height: 2rem !important;
+    display: grid !important;
+    place-items: center !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    color: transparent !important;
+    overflow: hidden !important;
+    box-shadow: none !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-close::before {
+    content: "" !important;
+    position: absolute !important;
+    width: 1.45rem !important;
+    height: 1.45rem !important;
+    background:
+      linear-gradient(45deg, transparent 46%, rgba(255, 247, 223, 0.92) 47% 53%, transparent 54%),
+      linear-gradient(-45deg, transparent 46%, rgba(255, 247, 223, 0.92) 47% 53%, transparent 54%) !important;
+    filter:
+      drop-shadow(0 0 5px rgba(46, 207, 176, 0.26))
+      drop-shadow(0 2px 5px rgba(0, 0, 0, 0.55)) !important;
+    opacity: 0.9 !important;
+    transform: rotate(0deg) !important;
+    transition: opacity 0.16s ease, transform 0.16s ease, filter 0.16s ease !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-close::after {
+    content: none !important;
+    display: none !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-close:hover::before,
+  body.bestiary-index-page .bestiary-hunter-close:focus-visible::before {
+    opacity: 1 !important;
+    transform: rotate(90deg) scale(1.05) !important;
+    filter:
+      drop-shadow(0 0 8px rgba(46, 207, 176, 0.42))
+      drop-shadow(0 2px 6px rgba(0, 0, 0, 0.62)) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-selected-copy,
+  body.bestiary-index-page .bestiary-hunter-detail.is-copy-left .bestiary-hunter-selected-copy {
+    min-width: 0 !important;
+    padding: 0 2.25rem 0 0 !important;
+    border: 0 !important;
+    text-align: left !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-selected-copy h2 {
+    color: rgba(255, 255, 255, 0.96) !important;
+    font-family: "Cinzel Decorative", "Cinzel", Georgia, serif !important;
+    font-size: clamp(1.65rem, 9vw, 2.35rem) !important;
+    font-style: normal !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+    text-align: left !important;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.42), 0 0 18px rgba(46, 207, 176, 0.12) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-summary,
+  body.bestiary-index-page .bestiary-hunter-detail.is-copy-left .bestiary-hunter-summary {
+    width: 100% !important;
+    max-height: none !important;
+    min-height: 0 !important;
+    padding: 0 0.25rem 0 0.85rem !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    border-left: 2px solid rgba(46, 207, 176, 0.72) !important;
+    border-right: 0 !important;
+    color: rgba(255, 247, 223, 0.98) !important;
+    font-family: "Crimson Text", Georgia, serif !important;
+    font-size: 1.12rem !important;
+    font-style: normal !important;
+    font-weight: 400 !important;
+    line-height: 1.52 !important;
+    text-align: left !important;
+    text-shadow: none !important;
+    scrollbar-width: thin !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-summary p,
+  body.bestiary-index-page .bestiary-hunter-detail.is-copy-left .bestiary-hunter-summary p {
+    margin: 0 0 1rem !important;
+    color: rgba(255, 247, 223, 0.98) !important;
+    font-family: "Crimson Text", Georgia, serif !important;
+    font-size: 1.12rem !important;
+    font-style: normal !important;
+    font-weight: 400 !important;
+    line-height: 1.52 !important;
+    text-align: left !important;
+    text-shadow: none !important;
+  }
+}
+
+@media (min-width: 921px) {
+  body.bestiary-index-page .bestiary-hunter-index.is-detail-open .bestiary-hunter-detail {
+    width: clamp(430px, 40vw, 560px) !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0.75rem !important;
+    padding: clamp(1.25rem, 2.4vw, 2rem) !important;
+    border: 0 !important;
+    border-left: 1px solid rgba(201, 168, 76, 0.28) !important;
+    background:
+      linear-gradient(90deg, rgba(7, 7, 13, 0.82), rgba(7, 7, 13, 0.28)),
+      radial-gradient(circle at 0 0, rgba(46, 207, 176, 0.09), transparent 18rem) !important;
+    box-shadow:
+      0 24px 58px rgba(0, 0, 0, 0.42) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-detail.is-copy-left {
+    border: 0 !important;
+    border-right: 1px solid rgba(201, 168, 76, 0.28) !important;
+    background:
+      linear-gradient(270deg, rgba(7, 7, 13, 0.82), rgba(7, 7, 13, 0.28)),
+      radial-gradient(circle at 100% 0, rgba(46, 207, 176, 0.09), transparent 18rem) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-selected-copy,
+  body.bestiary-index-page .bestiary-hunter-summary,
+  body.bestiary-index-page .bestiary-hunter-detail.is-copy-left .bestiary-hunter-selected-copy,
+  body.bestiary-index-page .bestiary-hunter-detail.is-copy-left .bestiary-hunter-summary {
+    background: transparent !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-selected-copy {
+    padding: 0 !important;
+    box-shadow: none !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-selected-copy h2 {
+    color: #fff7df !important;
+    font-size: clamp(1.75rem, 3.2vw, 3.25rem) !important;
+    line-height: 0.95 !important;
+    letter-spacing: 0.05em !important;
+    text-shadow: none !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-summary,
+  body.bestiary-index-page .bestiary-hunter-detail.is-copy-left .bestiary-hunter-summary {
+    flex: 0 0 auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    padding: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-summary p,
+  body.bestiary-index-page .bestiary-hunter-detail.is-copy-left .bestiary-hunter-summary p {
+    color: #d9cfbd !important;
+    font-size: clamp(1.18rem, 1.45vw, 1.34rem) !important;
+    line-height: 1.5 !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-index.is-detail-open .bestiary-hunter-detail {
+    pointer-events: auto !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-close {
+    position: absolute !important;
+    top: 0.72rem !important;
+    right: 0.78rem !important;
+    left: auto !important;
+    z-index: 8 !important;
+    width: 2.1rem !important;
+    height: 2.1rem !important;
+    min-height: 0 !important;
+    display: grid !important;
+    place-items: center !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    color: transparent !important;
+    font-size: 0 !important;
+    line-height: 1 !important;
+    cursor: pointer !important;
+    overflow: visible !important;
+    box-shadow: none !important;
+    opacity: 0.82 !important;
+    pointer-events: auto !important;
+    transition: opacity 0.16s ease, transform 0.16s ease, filter 0.16s ease !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-close::before,
+  body.bestiary-index-page .bestiary-hunter-close::after {
+    content: "" !important;
+    position: absolute !important;
+    width: 1.35rem !important;
+    height: 2px !important;
+    border-radius: 999px !important;
+    background: rgba(217, 207, 189, 0.92) !important;
+    filter:
+      drop-shadow(0 0 6px rgba(46, 207, 176, 0.24))
+      drop-shadow(0 2px 5px rgba(0, 0, 0, 0.58)) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-close::before {
+    transform: rotate(45deg) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-close::after {
+    display: block !important;
+    transform: rotate(-45deg) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-close:hover,
+  body.bestiary-index-page .bestiary-hunter-close:focus-visible {
+    opacity: 1 !important;
+    outline: none !important;
+    transform: scale(1.08) !important;
+    filter: drop-shadow(0 0 10px rgba(46, 207, 176, 0.24)) !important;
+  }
+}
+
+body.bestiary-index-page .bestiary-main,
+body.bestiary-index-page .bestiary-hunter-index,
+body.bestiary-index-page .bestiary-hunter-book,
+body.bestiary-index-page .bestiary-hunter-list-page,
+body.bestiary-index-page .bestiary-hunter-list {
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+  overflow-x: visible !important;
+  overflow-y: visible !important;
+  overscroll-behavior: auto !important;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+html:has(body.bestiary-index-page),
+body.bestiary-index-page {
+  overflow-x: hidden !important;
+}
+
+body.bestiary-index-page .bestiary-main::-webkit-scrollbar,
+body.bestiary-index-page .bestiary-hunter-index::-webkit-scrollbar,
+body.bestiary-index-page .bestiary-hunter-book::-webkit-scrollbar,
+body.bestiary-index-page .bestiary-hunter-list-page::-webkit-scrollbar,
+body.bestiary-index-page .bestiary-hunter-list::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+@media (max-width: 920px) {
+  body.bestiary-index-page .bestiary-hunter-index.is-detail-open .bestiary-hunter-detail {
+    position: fixed !important;
+    left: clamp(0.85rem, 4vw, 1.35rem) !important;
+    right: clamp(0.85rem, 4vw, 1.35rem) !important;
+    top: clamp(5.2rem, 13vh, 6.25rem) !important;
+    bottom: auto !important;
+    z-index: 100 !important;
+    width: auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: calc(100dvh - 7rem) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0.75rem !important;
+    padding: clamp(1.25rem, 4.5vw, 2rem) !important;
+    border: 0 !important;
+    border-left: 1px solid rgba(201, 168, 76, 0.28) !important;
+    border-radius: 0 !important;
+    background:
+      linear-gradient(90deg, rgba(7, 7, 13, 0.86), rgba(7, 7, 13, 0.42)),
+      radial-gradient(circle at 0 0, rgba(46, 207, 176, 0.09), transparent 18rem) !important;
+    box-shadow: 0 24px 58px rgba(0, 0, 0, 0.42) !important;
+    color: #d9cfbd !important;
+    opacity: 1 !important;
+    filter: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    overflow: visible !important;
+    transform: none !important;
+    pointer-events: auto !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-selected-copy,
+  body.bestiary-index-page .bestiary-hunter-summary,
+  body.bestiary-index-page .bestiary-hunter-detail.is-copy-left .bestiary-hunter-selected-copy,
+  body.bestiary-index-page .bestiary-hunter-detail.is-copy-left .bestiary-hunter-summary {
+    background: transparent !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-selected-copy,
+  body.bestiary-index-page .bestiary-hunter-detail.is-copy-left .bestiary-hunter-selected-copy {
+    padding: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-selected-copy h2 {
+    color: #fff7df !important;
+    font-size: clamp(1.75rem, 3.2vw, 3.25rem) !important;
+    line-height: 0.95 !important;
+    letter-spacing: 0.05em !important;
+    text-align: left !important;
+    text-shadow: none !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-summary,
+  body.bestiary-index-page .bestiary-hunter-detail.is-copy-left .bestiary-hunter-summary {
+    flex: 0 0 auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    padding: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    color: #d9cfbd !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-summary p,
+  body.bestiary-index-page .bestiary-hunter-detail.is-copy-left .bestiary-hunter-summary p {
+    color: #d9cfbd !important;
+    font-size: clamp(1.18rem, 1.45vw, 1.34rem) !important;
+    line-height: 1.5 !important;
+    text-shadow: none !important;
+  }
+}
+
+body.bestiary-index-page .bestiary-side-tab-link::before {
+  inset: 0 !important;
+  z-index: 0 !important;
+  background:
+    linear-gradient(145deg,
+      rgba(255, 244, 192, 0.9) 0%,
+      rgba(122, 234, 255, 0.58) 28%,
+      rgba(221, 176, 255, 0.56) 54%,
+      rgba(255, 234, 164, 0.88) 100%) !important;
+  opacity: 1 !important;
+  filter: none !important;
+  transform: none !important;
+  transition: filter 0.24s ease, background 0.24s ease !important;
+}
+
+body.bestiary-index-page .bestiary-side-tab-link:hover::before,
+body.bestiary-index-page .bestiary-side-tab-link:focus-visible::before {
+  filter:
+    drop-shadow(0 0 10px rgba(122, 234, 255, 0.42))
+    drop-shadow(0 0 22px rgba(221, 176, 255, 0.34))
+    drop-shadow(0 0 34px rgba(255, 224, 143, 0.22)) !important;
+}
+
+body.bestiary-index-page .bestiary-side-tab-link::after {
+  inset: 3px 3px 4px !important;
+  z-index: 2 !important;
+  background:
+    radial-gradient(circle at 34% 24%, rgba(255, 255, 255, 0.82), transparent 30%),
+    radial-gradient(circle at 70% 76%, rgba(255, 224, 143, 0.24), transparent 36%),
+    conic-gradient(from 215deg at 50% 46%,
+      rgba(255, 251, 238, 0.98),
+      rgba(231, 255, 255, 0.95),
+      rgba(252, 238, 255, 0.96),
+      rgba(255, 246, 223, 0.99),
+      rgba(255, 251, 238, 0.98)) !important;
+  border: 0 !important;
+  opacity: 0.86 !important;
+  mask: none !important;
+  mix-blend-mode: screen !important;
+  transition: none !important;
+}
+
+body.bestiary-index-page .bestiary-side-tab-icon {
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 1 !important;
+  display: block !important;
+  color: transparent !important;
+  font-size: 0 !important;
+  line-height: 0 !important;
+  pointer-events: none !important;
+}
+
+body.bestiary-index-page .bestiary-side-tab-icon::before,
+body.bestiary-index-page .bestiary-side-tab-icon::after {
+  content: "" !important;
+  position: absolute !important;
+  display: block !important;
+  clip-path: polygon(50% 0, 100% 18%, 100% 78%, 50% 100%, 0 78%, 0 18%) !important;
+  pointer-events: none !important;
+}
+
+body.bestiary-index-page .bestiary-side-tab-icon::before {
+  inset: -7px !important;
+  z-index: 0 !important;
+  background:
+    linear-gradient(145deg,
+      rgba(255, 239, 181, 0.92) 0%,
+      rgba(122, 234, 255, 0.58) 35%,
+      rgba(221, 176, 255, 0.5) 66%,
+      rgba(255, 239, 181, 0.82) 100%) !important;
+  opacity: 0 !important;
+  filter: blur(4px) !important;
+  transform: scale(0.985) !important;
+  transition: opacity 0.22s ease, transform 0.22s ease !important;
+}
+
+body.bestiary-index-page .bestiary-side-tab-icon::after {
+  inset: -1px !important;
+  z-index: 1 !important;
+  border: 1px solid transparent !important;
+  background:
+    linear-gradient(145deg,
+      rgba(255, 246, 208, 0.95),
+      rgba(151, 237, 255, 0.68),
+      rgba(238, 205, 255, 0.62),
+      rgba(255, 238, 176, 0.9)) border-box !important;
+  opacity: 0 !important;
+  transition: opacity 0.22s ease !important;
+  mask:
+    linear-gradient(#000 0 0) padding-box,
+    linear-gradient(#000 0 0) !important;
+  mask-composite: exclude !important;
+}
+
+body.bestiary-index-page .bestiary-side-tab-link:hover .bestiary-side-tab-icon::before,
+body.bestiary-index-page .bestiary-side-tab-link:focus-visible .bestiary-side-tab-icon::before {
+  opacity: 0.62 !important;
+  transform: scale(1) !important;
+}
+
+body.bestiary-index-page .bestiary-side-tab-link:hover .bestiary-side-tab-icon::after,
+body.bestiary-index-page .bestiary-side-tab-link:focus-visible .bestiary-side-tab-icon::after {
+  opacity: 0.82 !important;
+}
+
+body.bestiary-index-page .bestiary-side-tab-image {
+  position: absolute;
+  inset: 3px 3px 4px;
+  z-index: 3;
+  display: block;
+  clip-path: polygon(50% 0, 100% 18%, 100% 78%, 50% 100%, 0 78%, 0 18%);
+  background:
+    linear-gradient(180deg, rgba(255, 250, 240, 0.34), rgba(255, 245, 221, 0.2)),
+    linear-gradient(180deg, transparent 0 48%, rgba(255, 250, 240, 0.46) 100%),
+    var(--bestiary-tab-image) center / cover no-repeat;
+  opacity: 0.58;
+  filter: saturate(0.78) contrast(0.9) brightness(1.2);
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  transition: opacity 0.24s ease, filter 0.24s ease, transform 0.24s ease;
+}
+
+body.bestiary-index-page .bestiary-side-tab-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 42% 28%, rgba(255, 255, 255, 0.52), transparent 34%),
+    linear-gradient(115deg,
+      transparent 0%,
+      transparent 14%,
+      rgba(255, 255, 255, 0.34) 17%,
+      rgba(118, 230, 255, 0.12) 23%,
+      transparent 30%,
+      transparent 50%,
+      rgba(219, 158, 255, 0.16) 54%,
+      transparent 64%);
+  pointer-events: none;
+}
+
+body.bestiary-index-page .bestiary-side-tab-link:hover .bestiary-side-tab-image,
+body.bestiary-index-page .bestiary-side-tab-link:focus-visible .bestiary-side-tab-image,
+body.bestiary-index-page .bestiary-side-tab-link.is-active .bestiary-side-tab-image {
+  opacity: 0.72;
+  filter: saturate(0.88) contrast(0.92) brightness(1.28);
+  transform: scale(1.035);
+}
+
+@media (min-width: 921px) {
+  body.bestiary-index-page .bestiary-side-tab-link span:last-child {
+    position: absolute !important;
+    top: 60% !important;
+    left: 50% !important;
+    z-index: 4 !important;
+    width: 94% !important;
+    max-width: 94% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    display: block !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    line-height: 1.05 !important;
+    text-align: center !important;
+    white-space: nowrap !important;
+    transform: translate(-50%, -50%) !important;
+  }
+}
+
+body.bestiary-index-page .bestiary-side-tab-link:hover::after,
+body.bestiary-index-page .bestiary-side-tab-link:focus-visible::after,
+body.bestiary-index-page .bestiary-side-tab-link.is-active::after {
+  opacity: 0.86 !important;
+}
+
+@media (min-width: 921px) {
+  body.bestiary-index-page .bestiary-side-tab-link,
+  body.bestiary-index-page .bestiary-side-tab-link:hover,
+  body.bestiary-index-page .bestiary-side-tab-link:focus-visible,
+  body.bestiary-index-page .bestiary-side-tab-link.is-active {
+    filter: drop-shadow(0 8px 13px rgba(0, 0, 0, 0.22)) !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  body.bestiary-index-page .bestiary-side-tab-link::before,
+  body.bestiary-index-page .bestiary-side-tab-link::after,
+  body.bestiary-index-page .bestiary-side-tab-icon::before,
+  body.bestiary-index-page .bestiary-side-tab-icon::after,
+  body.bestiary-index-page .bestiary-side-tab-image,
+  body.bestiary-index-page .bestiary-side-tab-image::after {
+    transition: inherit !important;
+  }
+}
+
+@media (min-width: 921px) {
+  body.bestiary-index-page .bestiary-hunter-list {
+    --desktop-bestiary-tile-size: clamp(9.15rem, 8.35vw, 10.25rem);
+    --desktop-bestiary-column-gap: clamp(0.42rem, 0.58vw, 0.72rem);
+    --desktop-bestiary-track-size: calc((var(--desktop-bestiary-tile-size) + var(--desktop-bestiary-column-gap)) / 2);
+    display: grid !important;
+    grid-template-columns: repeat(16, var(--desktop-bestiary-track-size)) !important;
+    grid-auto-flow: row !important;
+    grid-auto-rows: calc(var(--desktop-bestiary-tile-size) * 1.08) !important;
+    justify-content: center !important;
+    justify-items: center !important;
+    align-items: start !important;
+    gap: 0 !important;
+    width: calc(var(--desktop-bestiary-track-size) * 16) !important;
+    max-width: min(100%, calc(100vw - 2rem)) !important;
+    margin: 0 auto 4rem !important;
+    padding: 0 0 3rem !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-item,
+  body.bestiary-index-page .bestiary-hunter-item.is-staggered-row {
+    --tile-row-x: 0px !important;
+    --tile-row-y: 0px !important;
+    width: var(--desktop-bestiary-tile-size) !important;
+    min-width: var(--desktop-bestiary-tile-size) !important;
+    max-width: var(--desktop-bestiary-tile-size) !important;
+    height: calc(var(--desktop-bestiary-tile-size) * 1.13) !important;
+    grid-column: span 2 !important;
+    grid-template-rows:
+      calc(var(--desktop-bestiary-tile-size) * 0.72)
+      calc(var(--desktop-bestiary-tile-size) * 0.28) !important;
+    padding: 0.7rem 0.52rem 0.82rem !important;
+    margin: 0 !important;
+    transform: none !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-item {
+    grid-column: var(--tile-grid-column, auto) !important;
+    grid-row: var(--tile-grid-row, auto) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-item[style] {
+    --tile-row-x: 0px !important;
+    --tile-row-y: 0px !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-item:hover,
+  body.bestiary-index-page .bestiary-hunter-item:focus-visible,
+  body.bestiary-index-page .bestiary-hunter-item.active,
+  body.bestiary-index-page .bestiary-hunter-item.active:hover,
+  body.bestiary-index-page .bestiary-hunter-item.active:focus-visible {
+    transform: none !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-medallion {
+    width: calc(var(--desktop-bestiary-tile-size) * 0.72) !important;
+    height: calc(var(--desktop-bestiary-tile-size) * 0.69) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-item-copy strong {
+    font-size: clamp(0.76rem, 0.72vw, 0.95rem) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-page-number {
+    font-size: clamp(0.66rem, 0.62vw, 0.82rem) !important;
+  }
+}
+
+body.bestiary-index-page.is-bestiary-tab-transitioning {
+  cursor: wait;
+}
+
+body.bestiary-index-page.is-bestiary-tab-transitioning .bestiary-side-tab-link {
+  pointer-events: none;
+}
+
+body.bestiary-index-page .bestiary-hunter-list,
+body.bestiary-index-page.is-bestiary-tab-transitioning .bestiary-hunter-list {
+  perspective: 1200px !important;
+}
+
+body.bestiary-index-page:not(.is-bestiary-tab-transitioning) .bestiary-hunter-item,
+body.bestiary-index-page:not(.is-bestiary-tab-transitioning) .bestiary-hunter-item::before,
+body.bestiary-index-page:not(.is-bestiary-tab-transitioning) .bestiary-hunter-item::after,
+body.bestiary-index-page:not(.is-bestiary-tab-transitioning) .bestiary-hunter-tile-frame,
+body.bestiary-index-page:not(.is-bestiary-tab-transitioning) .bestiary-hunter-tile-fill,
+body.bestiary-index-page:not(.is-bestiary-tab-transitioning) .bestiary-hunter-medallion,
+body.bestiary-index-page:not(.is-bestiary-tab-transitioning) .bestiary-hunter-medallion img,
+body.bestiary-index-page:not(.is-bestiary-tab-transitioning) .bestiary-hunter-item-copy,
+body.bestiary-index-page:not(.is-bestiary-tab-transitioning) .bestiary-hunter-item-copy strong,
+body.bestiary-index-page:not(.is-bestiary-tab-transitioning) .bestiary-hunter-page-number {
+  animation: none !important;
+  transition: none !important;
+}
+
+body.bestiary-index-page.is-bestiary-tab-transitioning .bestiary-hunter-item {
+  transform-style: preserve-3d !important;
+  transform-origin: center center !important;
+  transition:
+    transform 420ms linear,
+    filter 420ms linear !important;
+  transition-delay: var(--tab-flip-delay, 0ms), var(--tab-flip-delay, 0ms), var(--tab-flip-delay, 0ms) !important;
+  will-change: transform, filter, opacity;
+  pointer-events: none !important;
+}
+
+body.bestiary-index-page.is-bestiary-tab-transitioning.is-bestiary-flip-out .bestiary-hunter-item {
+  transform: rotateY(89.5deg) !important;
+}
+
+body.bestiary-index-page.is-bestiary-tab-transitioning.is-bestiary-flip-in-prep .bestiary-hunter-item {
+  transition: none !important;
+  transform: rotateY(-89.5deg) !important;
+  opacity: 0.001 !important;
+}
+
+body.bestiary-index-page.is-bestiary-tab-transitioning.is-bestiary-flip-in .bestiary-hunter-item {
+  transform: rotateY(0deg) !important;
+}
+
+body.bestiary-index-page.is-bestiary-game-switching .bestiary-hunter-item {
+  filter: drop-shadow(0 9px 12px rgba(0, 0, 0, 0.34)) !important;
+}
+
+body.bestiary-index-page.is-bestiary-tab-transitioning .bestiary-hunter-tile-frame,
+body.bestiary-index-page.is-bestiary-tab-transitioning .bestiary-hunter-tile-fill,
+body.bestiary-index-page.is-bestiary-tab-transitioning .bestiary-hunter-medallion,
+body.bestiary-index-page.is-bestiary-tab-transitioning .bestiary-hunter-item-copy,
+body.bestiary-index-page.is-bestiary-tab-transitioning .bestiary-hunter-item::before,
+body.bestiary-index-page.is-bestiary-tab-transitioning .bestiary-hunter-item::after {
+  backface-visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.bestiary-index-page.is-bestiary-tab-transitioning .bestiary-hunter-item {
+    transition: none !important;
+    transform: none !important;
+    opacity: 0.3 !important;
+  }
+}
+
+body.bestiary-index-page .bestiary-immersive-heading {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  z-index: 4;
+  width: min(980px, calc(100vw - 2rem)) !important;
+  max-width: none !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(2.5rem, 5vw, 4.35rem);
+  margin: 0 auto clamp(2.2rem, 4vw, 3.5rem) !important;
+  color: #d8b16a;
+  line-height: 1;
+  text-align: center;
+  transform: none !important;
+}
+
+body.bestiary-index-page .bestiary-immersive-heading::before,
+body.bestiary-index-page .bestiary-immersive-heading::after {
+  content: "";
+  flex: 1 1 0;
+  max-width: 360px;
+  height: 1px;
+  background: linear-gradient(to var(--heading-line-direction), transparent, rgba(201, 168, 76, 0.48));
+}
+
+body.bestiary-index-page .bestiary-immersive-heading::before {
+  --heading-line-direction: right;
+}
+
+body.bestiary-index-page .bestiary-immersive-heading::after {
+  --heading-line-direction: left;
+}
+
+body.bestiary-index-page .bestiary-immersive-heading h1 {
+  position: relative;
+  display: inline-block;
+  flex: 0 0 auto;
+  margin: 0;
+  color: #d8b16a;
+  font-family: "Cinzel Decorative", "Cinzel", serif;
+  font-size: clamp(1.18rem, 2vw, 1.92rem);
+  font-weight: 700;
+  letter-spacing: 0.46em;
+  line-height: 1;
+  text-shadow:
+    0 0 16px rgba(216, 177, 106, 0.2),
+    0 10px 28px rgba(0, 0, 0, 0.9);
+}
+
+body.bestiary-index-page .bestiary-immersive-heading h1::before,
+body.bestiary-index-page .bestiary-immersive-heading h1::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: clamp(15px, 1.4vw, 22px);
+  height: clamp(15px, 1.4vw, 22px);
+  background: url("../../assets/personnages/ELIACUBE.webp") center / contain no-repeat;
+  filter:
+    drop-shadow(0 0 7px rgba(46, 207, 176, 0.58))
+    drop-shadow(0 0 14px rgba(46, 207, 176, 0.2));
+  transform: translateY(-50%);
+}
+
+body.bestiary-index-page .bestiary-immersive-heading h1::before {
+  left: calc(-1 * clamp(2.05rem, 3.8vw, 3.35rem));
+}
+
+body.bestiary-index-page .bestiary-immersive-heading h1::after {
+  right: calc(-1 * clamp(2.05rem, 3.8vw, 3.35rem));
+}
+
+@media (max-width: 720px) {
+  body.bestiary-index-page .bestiary-immersive-heading {
+    width: min(calc(100% - 1.4rem), 560px) !important;
+    gap: clamp(1.4rem, 5vw, 2.2rem);
+    margin-bottom: clamp(1.35rem, 5vw, 2rem) !important;
+  }
+
+  body.bestiary-index-page .bestiary-immersive-heading::before,
+  body.bestiary-index-page .bestiary-immersive-heading::after {
+    max-width: 120px;
+  }
+
+  body.bestiary-index-page .bestiary-immersive-heading h1 {
+    font-size: clamp(1.08rem, 5vw, 1.42rem);
+    letter-spacing: 0.34em;
+  }
+}
+
+/* ============ Popup fiche monstre (clique sur un hexagone) ============ */
+.bestiary-hunter-popup {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.bestiary-hunter-popup[hidden] {
+  display: none;
+}
+
+html:has(> body.is-bestiary-popup-open),
+body.is-bestiary-popup-open {
+  overflow: hidden !important;
+}
+
+.bestiary-hunter-popup-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(3, 5, 11, 0.6);
+  backdrop-filter: blur(3px);
+  cursor: pointer;
+}
+
+.bestiary-hunter-popup-card {
+  position: relative;
+  z-index: 1;
+  width: min(840px, 100%);
+  max-height: min(88vh, 720px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  grid-template-areas: "copy panel";
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  border: 1px solid rgba(205, 170, 95, 0.45);
+  border-radius: 10px;
+  background:
+    linear-gradient(90deg, rgba(6, 8, 16, 0.98) 0%, rgba(9, 12, 22, 0.95) 45%, rgba(13, 16, 28, 0.92) 100%),
+    url("../../assets/bestiaire/backgrounds/bg-bestiaire.webp?v=20260820-bg2") center / cover no-repeat;
+  box-shadow:
+    0 22px 55px rgba(0, 0, 0, 0.6),
+    0 0 0 1px rgba(0, 0, 0, 0.5);
+  animation: bestiary-popup-in 0.18s ease both;
+}
+
+.bestiary-hunter-popup-card::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.bestiary-hunter-popup--artefact .bestiary-hunter-popup-card {
+  background:
+    linear-gradient(90deg, rgba(6, 8, 16, 0.98) 0%, rgba(9, 12, 22, 0.95) 45%, rgba(13, 16, 28, 0.92) 100%),
+    url("../../assets/artefacts/background-artefacts-desature.webp") center / cover no-repeat;
+}
+
+@keyframes bestiary-popup-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.bestiary-hunter-popup-close {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.7rem;
+  z-index: 3;
+  width: 1.8rem;
+  height: 1.8rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(205, 170, 95, 0.4);
+  border-radius: 50%;
+  background: rgba(8, 11, 20, 0.7);
+  color: #e3c987;
+  font-family: "Cinzel", serif;
+  font-size: 0.8rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.bestiary-hunter-popup-close:hover,
+.bestiary-hunter-popup-close:focus-visible {
+  background: rgba(120, 90, 40, 0.55);
+  transform: scale(1.06);
+  outline: none;
+}
+
+.bestiary-hunter-popup-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 4;
+  display: grid;
+  place-items: center;
+  padding: 0.6rem;
+  border: 0;
+  background: transparent;
+  color: #e8c878;
+  cursor: pointer;
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.bestiary-hunter-popup-nav svg {
+  width: 3rem;
+  height: 3rem;
+  filter: none;
+}
+
+.bestiary-hunter-popup-nav:hover,
+.bestiary-hunter-popup-nav:focus-visible {
+  color: #ffe9b8;
+  transform: translateY(-50%) scale(1.08);
+  outline: none;
+}
+
+.bestiary-hunter-popup-nav:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.bestiary-hunter-popup-nav-prev {
+  left: max(0.5rem, calc(50% - 30rem));
+}
+
+.bestiary-hunter-popup-nav-next {
+  right: max(0.5rem, calc(50% - 30rem));
+}
+
+.bestiary-hunter-popup-portrait {
+  position: relative;
+  margin: 0;
+  min-height: clamp(180px, 30vh, 250px);
+  display: grid;
+  place-items: center;
+  padding: 0.6rem 0 0.9rem;
+  pointer-events: none;
+  user-select: none;
+}
+
+.bestiary-hunter-popup-portrait img[data-bestiary-hunter-popup-image] {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 22px rgba(0, 0, 0, 0.55));
+}
+
+.bestiary-hunter-popup-eras {
+  display: inline-flex;
+  gap: 0.5rem;
+  pointer-events: none;
+}
+
+.bestiary-hunter-popup-eras img {
+  width: clamp(2.2rem, 4.5vw, 2.8rem);
+  height: clamp(2.2rem, 4.5vw, 2.8rem);
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.5));
+}
+
+.bestiary-hunter-popup-copy {
+  grid-area: copy;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.9rem 1.8rem 1.3rem;
+  border-right: 1px solid rgba(205, 170, 95, 0.28);
+  color: rgba(242, 230, 208, 0.94);
+  text-align: center;
+}
+
+.bestiary-hunter-popup-copy .bestiary-kicker {
+  margin: 0 0 0.35rem;
+  color: #c9ac72;
+  font-family: "Cinzel", serif;
+  font-size: clamp(0.62rem, 1.2vw, 0.72rem);
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.bestiary-hunter-popup-copy h2 {
+  margin: 0 0 0.65rem;
+  color: #f2e6d0;
+  font-family: "Cinzel Decorative", "Cinzel", serif;
+  font-size: clamp(1.7rem, 4vw, 2.5rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+}
+
+.bestiary-hunter-popup-copy .bestiary-rule {
+  width: 4.5rem;
+  height: 1px;
+  margin: 0 0 0.9rem;
+  background: linear-gradient(90deg, transparent, rgba(205, 170, 95, 0.65), transparent);
+  border: 0;
+}
+
+.bestiary-popup-scroll {
+  width: 100%;
+  padding: 0 0.3rem;
+  font-family: "Crimson Text", Georgia, serif;
+  font-size: clamp(0.95rem, 1.5vw, 1.08rem);
+  line-height: 1.6;
+  color: rgba(242, 230, 208, 0.96);
+  text-align: left;
+}
+
+.bestiary-popup-scroll p {
+  margin: 0 0 0.45rem;
+  text-transform: none;
+}
+
+.bestiary-popup-scroll p:last-child {
+  margin-bottom: 0;
+}
+
+.bestiary-hunter-popup-panel {
+  grid-area: panel;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 1.3rem 1.4rem 1.1rem;
+  background:
+    radial-gradient(circle at 50% 12%, rgba(120, 170, 230, 0.1), transparent 60%),
+    rgba(8, 9, 14, 0.32);
+}
+
+.bestiary-hunter-popup-panel-title {
+  margin: 0 0 0.4rem;
+  padding-right: 2.4rem;
+  color: #c9ac72;
+  font-family: "Cinzel", serif;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  text-align: right;
+}
+
+.bestiary-hunter-popup-legend {
+  margin: 0;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 0.3rem;
+}
+
+.bestiary-hunter-popup-field {
+  padding: 0.6rem 0 0.5rem;
+  border-top: 1px solid rgba(205, 170, 95, 0.25);
+}
+
+.bestiary-hunter-popup-field:first-child {
+  border-top: 0;
+  padding-top: 0.3rem;
+}
+
+.bestiary-hunter-popup-field dt {
+  margin: 0 0 0.2rem;
+  color: rgba(201, 172, 114, 0.85);
+  font-family: "Cinzel", serif;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+.bestiary-hunter-popup-field dd {
+  margin: 0;
+  color: rgba(242, 230, 208, 0.95);
+  font-family: "Cinzel", serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.bestiary-hunter-popup-era-value {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+
+.bestiary-varieties-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 0.9rem;
+  padding: 0.26rem 0.7rem 0.26rem 0.4rem;
+  border: 1px solid rgba(205, 170, 95, 0.45);
+  border-radius: 999px;
+  background: rgba(120, 90, 40, 0.18);
+  color: #e3c987;
+  font-family: "Cinzel", serif;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.bestiary-varieties-open[hidden] {
+  display: none;
+}
+
+.bestiary-varieties-open:hover,
+.bestiary-varieties-open:focus-visible {
+  background: rgba(120, 90, 40, 0.4);
+  border-color: rgba(205, 170, 95, 0.72);
+  outline: none;
+  transform: translateY(-1px);
+}
+
+.bestiary-varieties-open-plus {
+  display: grid;
+  place-items: center;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  background: rgba(205, 170, 95, 0.22);
+  color: #ffe9b8;
+  font-size: 1.05rem;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.bestiary-varieties-open-label {
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.bestiary-hunter-popup-varieties {
+  grid-area: varieties;
+  display: none;
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+  align-items: center;
+  padding: 3.2rem 1.8rem 1.4rem;
+  color: rgba(242, 230, 208, 0.94);
+  text-align: center;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.bestiary-hunter-popup-varieties:not([hidden]) {
+  display: flex;
+}
+
+.bestiary-hunter-popup-card.is-varieties-open {
+  grid-template-columns: 1fr;
+  grid-template-areas: "varieties";
+}
+
+.bestiary-hunter-popup-card.is-varieties-open .bestiary-hunter-popup-copy,
+.bestiary-hunter-popup-card.is-varieties-open .bestiary-hunter-popup-panel {
+  display: none;
+}
+
+.bestiary-varieties-back {
+  position: absolute;
+  top: 0.7rem;
+  left: 0.7rem;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.3rem 0.7rem;
+  border: 1px solid rgba(205, 170, 95, 0.4);
+  border-radius: 999px;
+  background: rgba(8, 11, 20, 0.7);
+  color: #e3c987;
+  font-family: "Cinzel", serif;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.bestiary-varieties-back:hover,
+.bestiary-varieties-back:focus-visible {
+  background: rgba(120, 90, 40, 0.55);
+  transform: scale(1.04);
+  outline: none;
+}
+
+.bestiary-varieties-back-arrow {
+  font-size: 1.05rem;
+  line-height: 1;
+}
+
+.bestiary-hunter-popup-varieties .bestiary-kicker {
+  margin: 0 0 0.35rem;
+  color: #c9ac72;
+  font-family: "Cinzel", serif;
+  font-size: clamp(0.62rem, 1.2vw, 0.72rem);
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.bestiary-hunter-popup-varieties h2 {
+  margin: 0 0 0.65rem;
+  color: #f2e6d0;
+  font-family: "Cinzel Decorative", "Cinzel", serif;
+  font-size: clamp(1.6rem, 3.6vw, 2.2rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+}
+
+.bestiary-hunter-popup-varieties .bestiary-rule {
+  width: 4.5rem;
+  height: 1px;
+  margin: 0 0 1rem;
+  background: linear-gradient(90deg, transparent, rgba(205, 170, 95, 0.65), transparent);
+  border: 0;
+}
+
+.bestiary-varieties-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 0.9rem;
+  justify-items: center;
+}
+
+.bestiary-variety-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.8rem 0.6rem 0.7rem;
+  border: 1px solid rgba(205, 170, 95, 0.28);
+  border-radius: 8px;
+  background: rgba(8, 9, 14, 0.38);
+}
+
+.bestiary-variety-item img {
+  width: 100%;
+  max-width: 96px;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.5));
+}
+
+.bestiary-variety-item span {
+  color: rgba(242, 230, 208, 0.95);
+  font-family: "Cinzel", serif;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1.3;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/* Fenetres fiche uniformes sur PC pour bestiaire et artefacts. */
+@media (min-width: 921px) {
+  .bestiary-hunter-popup {
+    padding: 2.5rem 3.5rem;
+  }
+
+  .bestiary-hunter-popup-card,
+  .bestiary-hunter-popup--artefact .bestiary-hunter-popup-card {
+    width: min(980px, calc(100vw - 7rem));
+    min-height: 430px;
+    height: auto;
+    max-height: min(590px, calc(100vh - 5rem));
+    grid-template-columns: minmax(0, 1.22fr) clamp(260px, 27vw, 320px);
+    grid-template-areas: "copy panel";
+    overflow: hidden;
+    background:
+      linear-gradient(90deg, rgba(6, 8, 16, 0.98) 0%, rgba(9, 12, 22, 0.96) 45%, rgba(13, 16, 28, 0.93) 100%),
+      radial-gradient(circle at 78% 18%, rgba(73, 112, 138, 0.2), transparent 46%),
+      url("../../assets/bestiaire/backgrounds/bg-bestiaire.webp?v=20260820-bg2") center / cover no-repeat;
+  }
+
+  .bestiary-hunter-popup-copy {
+    height: 100%;
+    padding: 1.85rem 2rem 1.55rem;
+  }
+
+  .bestiary-hunter-popup-copy h2 {
+    font-size: clamp(1.85rem, 2.6vw, 2.65rem);
+  }
+
+  .bestiary-popup-scroll {
+    flex: 0 1 auto;
+    min-height: 0;
+    max-height: 330px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 0 0.45rem 0 0.1rem;
+    font-size: clamp(1rem, 1.25vw, 1.12rem);
+  }
+
+  .bestiary-hunter-popup-panel {
+    height: 100%;
+    padding: 1.25rem 1.3rem 1.15rem;
+  }
+
+  .bestiary-hunter-popup-portrait {
+    width: 100%;
+    height: clamp(190px, 28vh, 250px);
+    min-height: 0;
+    margin: 0 auto 0.7rem;
+    padding: 0.7rem;
+    border-bottom: 1px solid rgba(205, 170, 95, 0.18);
+  }
+
+  .bestiary-hunter-popup-portrait img[data-bestiary-hunter-popup-image] {
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+
+  .bestiary-hunter-popup-legend {
+    flex: 0 1 auto;
+    min-height: 0;
+  }
+
+  .bestiary-hunter-popup-card.is-varieties-open {
+    grid-template-columns: 1fr;
+    grid-template-areas: "varieties";
+  }
+
+  .bestiary-hunter-popup-varieties {
+    height: 100%;
+  }
+
+  .bestiary-hunter-popup-nav-prev {
+    left: max(1rem, calc(50% - 590px));
+  }
+
+  .bestiary-hunter-popup-nav-next {
+    right: max(1rem, calc(50% - 590px));
+  }
+}
+
+
+@media (max-width: 640px) {
+  .bestiary-hunter-popup {
+    padding: 0.6rem;
+  }
+
+  .bestiary-hunter-popup-card {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "copy"
+      "panel";
+    max-height: 92vh;
+  }
+
+  .bestiary-hunter-popup-copy {
+    border-right: 0;
+    border-bottom: 1px solid rgba(205, 170, 95, 0.28);
+    padding: 1.4rem 1rem 1.1rem;
+  }
+
+  .bestiary-hunter-popup-panel {
+    padding: 0.9rem 1rem 1rem;
+  }
+
+  .bestiary-hunter-popup-varieties {
+    padding: 3rem 1rem 1.1rem;
+  }
+
+  .bestiary-hunter-popup-panel-title {
+    padding-right: 2.2rem;
+  }
+
+  .bestiary-hunter-popup-portrait {
+    min-height: clamp(130px, 28vh, 190px);
+    padding: 0.4rem 0 0.6rem;
+  }
+
+  .bestiary-hunter-popup-nav svg {
+    width: 2.4rem;
+    height: 2.4rem;
+  }
+
+  .bestiary-hunter-popup-nav-prev {
+    left: 0.4rem;
+  }
+
+  .bestiary-hunter-popup-nav-next {
+    right: 0.4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bestiary-hunter-popup-card {
+    animation: none;
+  }
+}
+
+/* post-merge mobile repair:start */
+@media (max-width: 920px) {
+  body.bestiary-index-page .bestiary-main,
+  body.bestiary-index-page .bestiary-hunter-index,
+  body.bestiary-index-page .bestiary-hunter-book {
+    width: 100% !important;
+    max-width: 100vw !important;
+    overflow-x: hidden !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-book {
+    --mobile-track-size: clamp(44px, 13.8vw, 52px) !important;
+    --mobile-tile-size: calc(var(--mobile-track-size) * 1.86) !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-list-page {
+    position: relative !important;
+    top: auto !important;
+    left: 0 !important;
+    right: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    overflow-x: hidden !important;
+  }
+
+  body.bestiary-index-page .bestiary-hunter-list,
+  body.bestiary-index-page .bestiary-side-tabs {
+    width: calc(var(--mobile-track-size) * 6) !important;
+    max-width: calc(100vw - 1rem) !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+}
+/* post-merge mobile repair:end */
+
+@media (prefers-reduced-motion: reduce) {
+  .bestiary-hunter-popup-card {
+    animation: none;
+  }
+}
+
+/* ===== Style de page extrait des <style> inline (2026-08-22) ===== */
+body.bestiary-index-page {
+  background:
+    linear-gradient(180deg, rgba(8, 7, 5, 0.56), rgba(8, 7, 5, 0.69)),
+    url("../../assets/artefacts/background-artefacts-desature.webp?v=20260814-background") center center / cover fixed no-repeat,
+    #090807;
 }

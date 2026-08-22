@@ -9,11 +9,15 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
-    <loc>https://univers-krosmoz.fr/pages/almanax/almanax</loc>
+    <loc>https://univers-krosmoz.fr/almanax</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
-    <loc>https://univers-krosmoz.fr/pages/artefacts/artefacts</loc>
+    <loc>https://univers-krosmoz.fr/artefacts</loc>
+    <lastmod>2026-06-04</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/bestiaire</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
@@ -29,7 +33,7 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
-    <loc>https://univers-krosmoz.fr/pages/contact/contact</loc>
+    <loc>https://univers-krosmoz.fr/contact</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
@@ -215,10 +219,6 @@
   <url>
     <loc>https://univers-krosmoz.fr/pages/groupes/pandawas-biographie</loc>
     <lastmod>2026-06-05</lastmod>
-  </url>
-  <url>
-    <loc>https://univers-krosmoz.fr/pages/groupes/groupes</loc>
-    <lastmod>2026-06-04</lastmod>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/groupes/mechasmes</loc>
@@ -461,15 +461,35 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
-    <loc>https://univers-krosmoz.fr/pages/jeux/jeux</loc>
+    <loc>https://univers-krosmoz.fr/jeux</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
-    <loc>https://univers-krosmoz.fr/pages/jeux/quiz-krosmoz</loc>
+    <loc>https://univers-krosmoz.fr/quiz-dle</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
-    <loc>https://univers-krosmoz.fr/pages/lexique/lexique</loc>
+    <loc>https://univers-krosmoz.fr/hub-dle</loc>
+    <lastmod>2026-08-18</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/classique-dle</loc>
+    <lastmod>2026-08-18</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/citation-dle</loc>
+    <lastmod>2026-08-18</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/splash-dle</loc>
+    <lastmod>2026-08-18</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/krosmoz-fighting</loc>
+    <lastmod>2026-08-15</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/lexique</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
@@ -589,10 +609,22 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/bowisse</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/brouce-boulgoure</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/brumaire</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/brumen-tinctorias</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/bump</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -601,6 +633,10 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/captain-amakna</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/chaille</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -641,6 +677,18 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/crocoburio</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/croulaklakoss</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/danathor</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/dardondakal</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -713,10 +761,30 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/dodge</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/draconiros</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/draegnerys</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/dragon-cochon</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/dramak</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/drill</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/ecaron</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -749,6 +817,10 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/fallanster</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/flopin-de-percedal</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -757,10 +829,22 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/galanthe</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/ganymede</loc>
     <lastmod>2026-06-06</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/gargandyas</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/gargoylone</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/gein</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -785,6 +869,10 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/gresgaoulian</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/grougaloragran</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -797,14 +885,34 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/hazieff-taroun</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/hecate</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/hel-munster</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/helioboros</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/hell-mina</loc>
     <lastmod>2026-06-06</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/henual</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/hogmeiser</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/hyrkul</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -857,6 +965,10 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/kanigroula</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/karn</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -873,10 +985,18 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/khelebragon</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/klime</loc>
     <lastmod>2026-06-05</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/kouto-smisse</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/kriss-la-krass</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -893,14 +1013,14 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
-    <loc>https://univers-krosmoz.fr/pages/personnages/lance-originelle</loc>
-    <lastmod>2026-06-04</lastmod>
-  </url>
-  <url>
     <loc>https://univers-krosmoz.fr/pages/personnages/les-miss-moches</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/lethaline-sigisbul</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/lilotte</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -913,6 +1033,10 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/lotie</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/lou</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -929,6 +1053,10 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/major-qiu</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/maminala</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -953,10 +1081,18 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/mica</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/mina</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/minuit</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/miranda</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -989,6 +1125,14 @@
     <lastmod>2026-06-05</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/nogord-l-ezarale</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/nomekop</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/nora</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -1025,6 +1169,14 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/ouronigride</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/padgref-demoel</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/pandiego-de-la-vega</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -1041,8 +1193,8 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
-    <loc>https://univers-krosmoz.fr/pages/personnages/personnages</loc>
-    <lastmod>2026-06-04</lastmod>
+    <loc>https://univers-krosmoz.fr/personnages</loc>
+    <lastmod>2026-08-19</lastmod>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/personnages/phaeris</loc>
@@ -1177,6 +1329,10 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/spiritia</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/sumens</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -1185,6 +1341,10 @@
     <lastmod>2026-06-05</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/tal-kasha</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/terrakourial</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -1193,6 +1353,10 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/theodoran-ax</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/toross-mordal</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -1205,6 +1369,14 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/tylezia</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/tyzerion</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/uk-not-allag</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -1221,6 +1393,18 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/vargass</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/vil-smisse</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/volkaragnar</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
     <loc>https://univers-krosmoz.fr/pages/personnages/wa-wabbit</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -1398,22 +1582,6 @@
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/regions/frigost-biographie</loc>
-    <lastmod>2026-06-04</lastmod>
-  </url>
-  <url>
-    <loc>https://univers-krosmoz.fr/pages/regions/frigost-chateau-du-comte-harebourg</loc>
-    <lastmod>2026-06-04</lastmod>
-  </url>
-  <url>
-    <loc>https://univers-krosmoz.fr/pages/regions/frigost-la-bourgade</loc>
-    <lastmod>2026-06-04</lastmod>
-  </url>
-  <url>
-    <loc>https://univers-krosmoz.fr/pages/regions/frigost-sakai</loc>
-    <lastmod>2026-06-04</lastmod>
-  </url>
-  <url>
-    <loc>https://univers-krosmoz.fr/pages/regions/frigost-village-enseveli</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
@@ -1625,7 +1793,7 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
-    <loc>https://univers-krosmoz.fr/pages/regions/regions</loc>
+    <loc>https://univers-krosmoz.fr/pages/regions</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>

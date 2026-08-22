@@ -1,0 +1,45 @@
+/*
+  Hub d'une œuvre du Krosmoz — style calqué sur les hubs Régions.
+  Site développé par phomsay pour zaki. Contact Discord : @phomsay671.
+*/
+
+body.oeuvre-detail-page.region-overview-page {
+  background: #05050b;
+}
+
+body.oeuvre-detail-page.region-overview-page .region-hero {
+  z-index: 1;
+}
+
+body.oeuvre-detail-page.region-overview-page .region-detail-main {
+  z-index: 1;
+}
+
+body.oeuvre-detail-page .region-overview-summary {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: 0 !important;
+}
+
+body.oeuvre-detail-page .region-overview-copy p {
+  color: #f5ead6;
+  font-family: 'Crimson Text', Georgia, serif;
+  font-size: clamp(1.05rem, 1.45vw, 1.24rem);
+  line-height: 1.75;
+  text-align: center;
+}
+
+body.oeuvre-detail-page .region-biography-link {
+  margin-top: 1.8rem;
+}
+
+/* Les œuvres sans image de fiche utilisent la bannière en fond de hero */
+body.oeuvre-detail-page .region-hero[data-fallback-image="true"]::before {
+  background-position: center 32%;
+}
+
+@media (max-width: 720px) {
+  body.oeuvre-detail-page.region-overview-page .region-hero {
+    min-height: 62vh;
+  }
+}

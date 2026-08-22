@@ -1,0 +1,516 @@
+body.citation-dle-page::before {
+  background:
+    linear-gradient(90deg, rgba(6,7,13,.94), rgba(6,7,13,.56) 48%, rgba(6,7,13,.94)),
+    linear-gradient(180deg, rgba(6,7,13,.18), #07070e 92%),
+    url('../../assets/regions/bilbyza/bilbyza.webp') center 86% / cover no-repeat;
+}
+
+.citation-dle-page .dle-intro {
+  width: min(900px, 100%);
+}
+
+.citation-card {
+  position: relative;
+  width: min(840px, 100%);
+  margin: 2rem auto 0;
+  padding: clamp(1.45rem, 4vw, 2.25rem) clamp(1.1rem, 5vw, 3rem);
+  overflow: hidden;
+  border: 1px solid rgba(232,201,122,.30);
+  background:
+    radial-gradient(circle at 52% 18%, rgba(46,207,176,.10), transparent 19rem),
+    linear-gradient(145deg, rgba(255,247,223,.055), rgba(8,8,16,.76));
+  box-shadow: 0 22px 56px rgba(0,0,0,.36);
+}
+
+.citation-card h2 {
+  margin: 0 0 .8rem;
+  color: var(--gold-light);
+  font-family: 'Cinzel', serif;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.citation-card blockquote {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  margin: 0 auto;
+  color: #fff7df;
+  font-family: 'IM Fell English', Georgia, serif;
+  font-size: clamp(1.35rem, 3.3vw, 2.2rem);
+  line-height: 1.35;
+  text-shadow: 0 12px 32px rgba(0,0,0,.54);
+}
+
+.citation-mark {
+  position: absolute;
+  z-index: 0;
+  color: rgba(232,201,122,.13);
+  font-family: Georgia, serif;
+  font-size: 10rem;
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+}
+
+.citation-mark--open {
+  inset: -.65rem auto auto 1rem;
+}
+
+.citation-mark--close {
+  inset: auto 1rem -3.15rem auto;
+}
+
+.citation-source {
+  margin: 1rem 0 0;
+  color: rgba(245,234,216,.68);
+  font-family: 'Cinzel', serif;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.citation-tools {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .7rem;
+  width: min(760px, 100%);
+  margin: 1.1rem auto 0;
+}
+
+.citation-clue-button {
+  min-height: 48px;
+  border: 1px solid rgba(232,201,122,.30);
+  border-radius: 0;
+  background: rgba(8,8,16,.62);
+  color: var(--gold-light);
+  font-family: 'Cinzel', serif;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color .2s ease, background .2s ease, color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.citation-clue-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .65rem;
+  width: auto;
+  padding: 0 1rem;
+  white-space: nowrap;
+}
+
+.citation-clue-button strong {
+  color: var(--wakfu-teal);
+  font-size: .76rem;
+  white-space: nowrap;
+}
+
+.citation-clue-button:hover:not(:disabled),
+.citation-clue-button:focus-visible {
+  border-color: rgba(232,201,122,.78);
+  background: rgba(8,8,16,.82);
+  color: #fff7df;
+  box-shadow: 0 0 24px rgba(201,168,76,.18);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+.citation-clue-button:disabled {
+  opacity: .48;
+  cursor: default;
+}
+
+.citation-clue-button.is-locked {
+  color: rgba(245,234,216,.62);
+}
+
+.citation-hint,
+.citation-audio {
+  width: min(650px, 100%);
+  margin: .8rem auto 0;
+  padding: 1rem 1.1rem;
+  border: 1px solid rgba(232,201,122,.20);
+  background: rgba(8,8,16,.56);
+  text-align: left;
+}
+
+.citation-hint span {
+  display: block;
+  margin-bottom: .35rem;
+  color: var(--gold-light);
+  font-family: 'Cinzel', serif;
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.citation-hint p {
+  margin: 0;
+  color: #f5ead8;
+  font-size: 1.12rem;
+}
+
+.citation-audio audio,
+.citation-win-audio {
+  width: 100%;
+}
+
+.citation-status {
+  position: relative;
+  z-index: 2;
+  width: min(820px, 100%);
+  margin: 1.25rem auto 0;
+  padding: 0;
+}
+
+.citation-guesses {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .55rem;
+  min-height: 0;
+}
+
+.citation-guess {
+  position: relative;
+  width: 95px;
+  height: 95px;
+  display: block;
+  overflow: hidden;
+  border: 1px solid rgba(232,201,122,.34);
+  background: rgba(8,8,16,.72);
+  box-shadow: 0 12px 24px rgba(0,0,0,.25);
+}
+
+.citation-guess::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 26%, rgba(0,0,0,.82));
+  opacity: 0;
+  transition: opacity .18s ease;
+  pointer-events: none;
+}
+
+.citation-guess img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.citation-guess strong {
+  position: absolute;
+  inset: auto .35rem .42rem;
+  z-index: 1;
+  color: #fff7df;
+  font-family: 'Cinzel', serif;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .03em;
+  line-height: 1.08;
+  opacity: 0;
+  overflow-wrap: anywhere;
+  text-align: center;
+  text-shadow: 0 2px 8px rgba(0,0,0,.9);
+  transition: opacity .18s ease;
+}
+
+.citation-guess:hover::after,
+.citation-guess:hover strong {
+  opacity: 1;
+}
+
+.citation-dle-page .dle-win-card {
+  width: min(620px, calc(100vw - 2rem));
+}
+
+.citation-win-quote {
+  margin: .9rem 0 .45rem;
+  color: #f5ead8;
+  font-family: 'IM Fell English', Georgia, serif;
+  font-size: 1.16rem;
+  line-height: 1.35;
+}
+
+.citation-win-source {
+  margin: 0 0 .75rem;
+  color: var(--gold-light);
+  font-family: 'Cinzel', serif;
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.citation-dle-page .dle-yesterday-character {
+  margin-top: 1rem;
+}
+
+@media (max-width: 720px) {
+  .citation-tools {
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .citation-clue-button {
+    width: min(100%, 310px);
+    justify-content: space-between;
+    gap: .8rem;
+    padding: .75rem;
+  }
+
+  .citation-card {
+    margin-top: 1.45rem;
+  }
+
+  .citation-card blockquote {
+    font-size: 1.3rem;
+  }
+
+  .citation-mark {
+    font-size: 7rem;
+  }
+
+  .citation-mark--open {
+    inset: -.4rem auto auto .55rem;
+  }
+
+  .citation-mark--close {
+    inset: auto .55rem -2.2rem auto;
+  }
+}
+
+/* Mode test : simulation indépendante du jeu quotidien. */
+.citation-test-tools {
+  width: min(860px, 100%);
+  margin: 1.5rem auto 0;
+  text-align: center;
+}
+
+.citation-test-toggle,
+.citation-test-panel button {
+  min-height: 42px;
+  border: 1px solid rgba(232,201,122,.35);
+  background: rgba(8,8,16,.58);
+  color: rgba(245,234,216,.9);
+  font-family: 'Cinzel', serif;
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.citation-test-toggle { padding: .7rem 1rem; border-style: dashed; }
+.citation-test-panel button { padding: .65rem .8rem; }
+.citation-test-toggle:hover,
+.citation-test-toggle:focus-visible,
+.citation-test-panel button:hover,
+.citation-test-panel button:focus-visible {
+  border-color: rgba(232,201,122,.82);
+  color: #fff7df;
+}
+
+.citation-test-panel {
+  margin-top: 1rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid rgba(232,201,122,.24);
+  background: rgba(7,7,14,.94);
+  text-align: left;
+}
+
+.citation-test-head,
+.citation-test-nav,
+.citation-test-clues,
+.citation-test-search-line {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+}
+.citation-test-head { justify-content: space-between; margin-bottom: .55rem; }
+.citation-test-kicker { margin: 0 0 .25rem; color: var(--wakfu-teal); font-family: 'Cinzel', serif; font-size: .64rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.citation-test-head h2 { margin: 0; color: var(--gold-light); font-family: 'Cinzel', serif; font-size: 1.05rem; }
+.citation-test-head > strong { color: rgba(245,234,216,.7); font-family: 'Cinzel', serif; font-size: .68rem; white-space: nowrap; }
+.citation-test-note { margin: 0 0 1rem; color: rgba(245,234,216,.62); font-size: .92rem; line-height: 1.45; }
+.citation-test-nav { flex-wrap: wrap; justify-content: center; margin-bottom: 1rem; }
+.citation-test-nav span { color: rgba(245,234,216,.78); font-family: 'Cinzel', serif; font-size: .72rem; min-width: 120px; text-align: center; }
+
+.citation-test-sim { padding: clamp(1rem, 3vw, 1.4rem); border: 1px solid rgba(232,201,122,.18); background: rgba(255,255,255,.025); }
+.citation-test-id { margin: 0 0 .35rem; color: var(--wakfu-teal); font-family: 'Cinzel', serif; font-size: .66rem; letter-spacing: .12em; text-transform: uppercase; }
+.citation-test-sim h3 { margin: 0 0 .65rem; color: var(--gold-light); font-family: 'Cinzel', serif; font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; }
+.citation-test-sim blockquote { margin: 0 0 .55rem; color: #f5ead8; font-family: 'IM Fell English', Georgia, serif; font-size: clamp(1.15rem, 2.5vw, 1.45rem); line-height: 1.42; text-align: center; }
+.citation-test-meta { margin: .35rem 0 1rem; color: rgba(245,234,216,.58); font-size: .84rem; text-align: center; }
+.citation-test-clues { justify-content: center; flex-wrap: wrap; }
+.citation-test-hint-box { margin-top: .8rem; padding: .75rem .9rem; border-left: 2px solid rgba(232,201,122,.55); background: rgba(232,201,122,.06); color: #f5ead8; }
+.citation-test-audio-box { margin-top: .8rem; }
+.citation-test-audio-box audio { width: 100%; }
+.citation-test-audio-status { margin: .35rem 0 0; color: rgba(245,234,216,.58); font-size: .8rem; }
+.citation-test-search { margin-top: 1rem; }
+.citation-test-search label { display: block; margin-bottom: .4rem; color: var(--gold-light); font-family: 'Cinzel', serif; font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; }
+.citation-test-search-input { position: relative; flex: 1; min-width: 0; }
+.citation-test-search-input input { width: 100%; min-height: 46px; padding: .7rem .85rem; border: 1px solid rgba(232,201,122,.28); background: rgba(3,3,10,.72); color: #f5ead8; font: inherit; }
+.citation-test-search-input .dle-suggestions { left: 0; right: 0; }
+.citation-test-message { min-height: 1.4em; margin: .65rem 0 0; color: rgba(245,234,216,.78); font-style: italic; }
+.citation-test-message.is-correct { color: var(--gold-light); }
+
+@media (max-width: 560px) {
+  .citation-test-head { align-items: flex-start; flex-direction: column; }
+  .citation-test-search-line { align-items: stretch; flex-direction: column; }
+  .citation-test-search-line > button { width: 100%; }
+}
+
+/* Tableau de suivi du mode test : ordre stable, statut sans spoiler. */
+.citation-test-review {
+  margin-top: 1rem;
+  padding: clamp(1rem, 3vw, 1.35rem);
+  border: 1px solid rgba(232,201,122,.18);
+  background: rgba(255,255,255,.018);
+}
+
+.citation-test-review-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: .9rem;
+}
+
+.citation-test-review-head h3 {
+  margin: 0;
+  color: var(--gold-light);
+  font-family: 'Cinzel', serif;
+  font-size: .9rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.citation-test-review-head > strong {
+  color: rgba(245,234,216,.72);
+  font-family: 'Cinzel', serif;
+  font-size: .68rem;
+  white-space: nowrap;
+}
+
+.citation-test-verdicts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .6rem;
+  margin-bottom: 1rem;
+}
+
+.citation-test-verdict {
+  min-width: 190px;
+}
+
+.citation-test-verdict-good:hover,
+.citation-test-verdict-good:focus-visible {
+  border-color: rgba(88,210,139,.8) !important;
+  background: rgba(38,128,78,.18) !important;
+}
+
+.citation-test-verdict-bad:hover,
+.citation-test-verdict-bad:focus-visible {
+  border-color: rgba(232,91,91,.82) !important;
+  background: rgba(145,45,45,.18) !important;
+}
+
+.citation-test-reset-review {
+  opacity: .7;
+}
+
+.citation-test-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(58px, 1fr));
+  gap: .5rem;
+}
+
+.citation-test-grid-item {
+  position: relative;
+  aspect-ratio: 1;
+  min-height: 0 !important;
+  padding: .35rem !important;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(232,201,122,.25) !important;
+  background: rgba(8,8,16,.68) !important;
+  color: rgba(245,234,216,.78) !important;
+  transition: transform .15s ease, border-color .15s ease, background .15s ease, box-shadow .15s ease;
+}
+
+.citation-test-grid-item strong {
+  font-family: 'Cinzel', serif;
+  font-size: .76rem;
+  letter-spacing: .04em;
+}
+
+.citation-test-grid-item span {
+  position: absolute;
+  right: .3rem;
+  bottom: .16rem;
+  font-size: .72rem;
+  opacity: .8;
+}
+
+.citation-test-grid-item:hover,
+.citation-test-grid-item:focus-visible {
+  transform: translateY(-1px);
+  border-color: rgba(232,201,122,.75) !important;
+  outline: none;
+}
+
+.citation-test-grid-item.is-current {
+  border-color: var(--gold-light) !important;
+  box-shadow: 0 0 0 2px rgba(232,201,122,.18), 0 0 20px rgba(232,201,122,.12);
+}
+
+.citation-test-grid-item.is-good {
+  border-color: rgba(88,210,139,.72) !important;
+  background: rgba(30,112,68,.32) !important;
+  color: #dff8e8 !important;
+}
+
+.citation-test-grid-item.is-bad {
+  border-color: rgba(232,91,91,.78) !important;
+  background: rgba(128,38,38,.34) !important;
+  color: #ffe0e0 !important;
+}
+
+.citation-test-grid-item.is-good.is-current {
+  box-shadow: 0 0 0 2px rgba(88,210,139,.2), 0 0 20px rgba(88,210,139,.13);
+}
+
+.citation-test-grid-item.is-bad.is-current {
+  box-shadow: 0 0 0 2px rgba(232,91,91,.2), 0 0 20px rgba(232,91,91,.13);
+}
+
+@media (max-width: 560px) {
+  .citation-test-review-head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .citation-test-verdicts {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .citation-test-verdicts > button {
+    width: 100%;
+  }
+
+  .citation-test-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}

@@ -47,10 +47,10 @@
     'Lancedur': '../../assets/oeuvres/lancedur-showcase.webp',
     'Bestiale': '../../assets/oeuvres/bestiale-showcase.webp',
     'Dofus le film': '../../assets/oeuvres/dofus-film-showcase.webp',
-    'Ogrest - Épisodes 1 à 8': '../../assets/oeuvres/ogrest-episodes-1-8-showcase.jpg',
-    'Mini Wakfu': '../../assets/oeuvres/mini-wakfu-showcase.jpg',
+    'Ogrest - Épisodes 1 à 8': '../../assets/oeuvres/ogrest-episodes-1-8-showcase.webp',
+    'Mini Wakfu': '../../assets/oeuvres/mini-wakfu-showcase.webp',
     'Dofus aux trésors de Kérubim': '../../assets/oeuvres/aux-tresors-kerubim-showcase.webp',
-    'Dofus - Manga': '../../assets/oeuvres/dofus-manga-showcase.jpg',
+    'Dofus - Manga': '../../assets/oeuvres/dofus-manga-showcase.webp',
     'Wakfu - Saison 1': '../../assets/oeuvres/wakfu-saison-1-showcase.webp',
     'Wakfu - Saison 2': '../../assets/oeuvres/wakfu-saison-2-showcase.webp',
     'Wakfu - Saison 3': '../../assets/oeuvres/wakfu-saison-3-showcase.webp',
@@ -62,11 +62,11 @@
     'Wakfu OAV - Livre II : Ush': '../../assets/oeuvres/wakfu-oav-livre-2-showcase.webp',
     'Wakfu OAV - Livre III : Mont Dragons': '../../assets/oeuvres/wakfu-oav-livre-3-showcase.webp',
     "WAKFU OAV Oropo : Bataille pour l'Éliacube": '../../assets/oeuvres/wakfu-oav-oropo-showcase.webp',
-    'One More Gate: A Wakfu Legend': '../../assets/oeuvres/one-more-gate-showcase.jpg',
+    'One More Gate: A Wakfu Legend': '../../assets/oeuvres/one-more-gate-showcase.webp',
     'Savara': '../../assets/oeuvres/savara-showcase.webp'
   };
   const showcaseImagesByEntry = {
-    'Dofus|Game': '../../assets/oeuvres/dofus-mmo-showcase.jpg',
+    'Dofus|Game': '../../assets/oeuvres/dofus-mmo-showcase.webp',
     'Wakfu|Game': '../../assets/oeuvres/wakfu-mmo-showcase.webp'
   };
   const getUrl = (work) => work.href || targets[work.linkType] || '';

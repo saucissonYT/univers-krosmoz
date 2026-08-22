@@ -157,6 +157,12 @@ body::after {
   height: clamp(380px, calc(100vh - 500px), 480px);
 }
 
+.game-card-fighting {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: calc(50% - 0.5rem);
+}
+
 .game-card {
   min-height: 0;
 }
@@ -225,10 +231,6 @@ body::after {
 .game-card-personality .game-card-media {
   background-image: url('../../assets/jeux/jeu-personnage.webp');
   background-position: center;
-}
-
-.game-card-quiz .game-card-media {
-  background-image: url('../../assets/jeux/quizz.webp');
 }
 
 .game-card-content {
@@ -420,6 +422,12 @@ body.games-page .krosmoz-legal-notice {
     gap: 1.4rem;
   }
 
+  .game-card-fighting {
+    grid-column: auto;
+    justify-self: stretch;
+    width: 100%;
+  }
+
   .game-card a {
     min-height: clamp(300px, 62vw, 430px);
   }
@@ -496,4 +504,14 @@ body.games-page .krosmoz-legal-notice {
     0 0 24px rgba(46,207,176,0.18);
   transform: scale(1.035);
   outline: none;
+}
+
+.game-card-dle .game-card-media {
+  background-image: url('../../assets/jeux/dle.webp');
+  background-position: center;
+}
+
+.game-card-fighting .game-card-media {
+  background-image: url('../../assets/jeux/krosmoz-fighting.webp');
+  background-position: center;
 }

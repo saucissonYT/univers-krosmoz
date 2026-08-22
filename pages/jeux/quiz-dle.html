@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quizdle | Univers Krosmoz</title>
+<meta name="description" content="Répondez chaque jour à une question sur le Krosmoz. La même pour tout le monde !">
+<link rel="canonical" href="https://univers-krosmoz.fr/quiz-dle">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Univers Krosmoz">
+<meta property="og:title" content="Quizdle | Univers Krosmoz">
+<meta property="og:description" content="Répondez chaque jour à une question sur le Krosmoz. La même pour tout le monde !">
+<meta property="og:url" content="https://univers-krosmoz.fr/quiz-dle">
+<meta property="og:image" content="https://univers-krosmoz.fr/assets/jeux/quizz.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Quizdle | Univers Krosmoz">
+<meta name="twitter:description" content="Répondez chaque jour à une question sur le Krosmoz. La même pour tout le monde !">
+<meta name="twitter:image" content="https://univers-krosmoz.fr/assets/jeux/quizz.webp">
+
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css?v=5dd475fbfa">
+
+<link rel="stylesheet" href="../../styles/common.css?v=8fb96787a3">
+<link rel="stylesheet" href="../../styles/legal-notice.css?v=f8b829299c">
+<link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=e2ed4ca0ed">
+<link rel="stylesheet" href="../../styles/jeux/quiz-dle.css?v=cf5ea89fca">
+<script src="../../scripts/site-common.js?v=040d987118" defer></script>
+</head>
+
+<body class="dle-body quiz-dle-page">
+<header data-site-header></header>
+
+<main class="dle-main">
+  <section class="dle-intro" aria-labelledby="quiz-dle-title">
+    <a class="dle-back" href="/hub-dle">← Retour au hub Dle</a>
+    <h1 id="quiz-dle-title">Quizdle</h1>
+    <p class="dle-description">
+      Répondez chaque jour à une question sur le Krosmoz. La même pour tout le monde !
+    </p>
+  </section>
+
+  <div class="quiz-dle-found" aria-live="polite">
+    <strong data-found-count>-- personnes ont déjà joué aujourd'hui !</strong>
+  </div>
+
+  <h2 class="quiz-dle-question" data-question-title></h2>
+
+  <section class="quiz-dle-panel" data-quiz-panel hidden aria-live="polite">
+    <div class="quiz-dle-answers" data-answer-list></div>
+    <div class="quiz-dle-feedback" data-feedback hidden>
+      <strong data-feedback-title></strong>
+      <p data-feedback-text></p>
+    </div>
+    <div class="quiz-dle-actions">
+      <button class="dle-button quiz-dle-next" type="button" data-next-question disabled>Question suivante</button>
+    </div>
+  </section>
+
+  <p class="dle-yesterday-character quiz-dle-countdown">
+    Le prochain quiz est dans
+    <strong data-next-countdown>-- h -- min -- s</strong>
+  </p>
+</main>
+
+<div class="quiz-dle-result-modal" data-quiz-result hidden>
+  <div class="quiz-dle-result-backdrop" data-close-quiz-result></div>
+  <section class="quiz-dle-result-panel" role="dialog" aria-modal="true" aria-labelledby="quiz-dle-result-title">
+    <button class="quiz-dle-result-close" type="button" data-close-quiz-result aria-label="Fermer le résultat">×</button>
+    <p class="dle-kicker">Résultat du jour</p>
+    <h2 id="quiz-dle-result-title" data-result-title></h2>
+    <p data-result-copy></p>
+    <div class="quiz-dle-result-score" data-result-score></div>
+    <div class="quiz-dle-result-breakdown" data-result-breakdown></div>
+    <div class="quiz-dle-result-actions">
+      <button type="button" data-copy-result>Copier le résultat</button>
+      <button type="button" data-download-result>Télécharger l'image</button>
+    </div>
+    <p class="quiz-dle-result-note" data-card-status aria-live="polite"></p>
+  </section>
+</div>
+
+<script src="../../scripts/quiz-dle.js?v=a01ab171c0"></script>
+<script src="../../scripts/legal-notice.js?v=905dfcb26a"></script>
+<!-- Site développé par phomsay pour zaki. Contact Discord : @phomsay671. Dev web : phomsay. Admin : sauci. Recherche et édition : Zaki & B. -->
+</body>
+</html>

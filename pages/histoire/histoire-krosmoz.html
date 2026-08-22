@@ -22,14 +22,13 @@
 <link rel="icon" href="../../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=Crimson+Text:wght@400;600;700&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../styles/common.css">
-<link rel="stylesheet" href="../../styles/histoire/histoire-krosmoz.css">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css?v=5dd475fbfa">
+<link rel="stylesheet" href="../../styles/common.css?v=8fb96787a3">
+<link rel="stylesheet" href="../../styles/legal-notice.css?v=f8b829299c">
+<link rel="stylesheet" href="../../styles/histoire/histoire-krosmoz.css?v=c1e3d439f6">
 
 <script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"WebPage","name":"Histoire | Univers Krosmoz","headline":"Histoire | Univers Krosmoz","description":"Lisez l'histoire du Krosmoz, de l'âge primitif aux ères de Dofus, Wakfu et Waven.","url":"https://univers-krosmoz.fr/pages/histoire/histoire-krosmoz","image":"https://univers-krosmoz.fr/assets/histoire/KROSMOZ.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"},"publisher":{"@type":"Organization","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}}}</script>
-<script src="../../scripts/site-common.js" defer></script>
+<script src="../../scripts/site-common.js?v=040d987118" defer></script>
 </head>
 <body class="story-reading-page" data-era="krosmoz">
 <div class="story-atmosphere" aria-hidden="true">
@@ -42,6 +41,16 @@
 
 <header data-site-header></header>
 
+<div class="story-filter-band" aria-label="Selection d'un evenement historique">
+  <div class="story-filter-tools" role="search">
+    <label class="story-event-search" for="story-event-search">
+      <span>Selectionner un evenement</span>
+      <input id="story-event-search" type="search" placeholder="NOM DE L'EVENEMENT" autocomplete="off" list="story-event-options">
+    </label>
+    <datalist id="story-event-options"></datalist>
+  </div>
+</div>
+
 <aside class="reading-compass" aria-label="Navigation des eres">
   <a href="#age-primitif" data-compass-era="krosmoz">Âge primitif</a>
   <a href="#age-dofus" data-compass-era="dofus">Âge des Dofus</a>
@@ -50,30 +59,27 @@
 </aside>
 
 <main class="story-scroll">
-  <section class="story-opening" data-story-era="krosmoz" aria-labelledby="history-title">
-    <h1 id="history-title">L'histoire du Krosmoz</h1>
-    <p class="story-lead">Une lecture longue pour traverser les âges, voir le monde changer de visage, et sentir chaque ère comme un chapitre vivant.</p>
-    <a class="story-start" href="#age-primitif">Commencer la lecture</a>
-  </section>
-
   <article class="story-chapter story-chapter-krosmoz" id="age-primitif" data-story-era="krosmoz">
     <header class="chapter-head">
       <span class="chapter-number">I</span>
       <p class="chapter-kicker">Avant les cités</p>
       <h2>L'Âge primitif</h2>
-      <p>Avant le <a href="../regions/monde-des-douze">Monde des Douze</a>, avant les peuples et les légendes, le <a href="../regions/krosmoz">Krosmoz</a> naît d'une tension première entre création et destruction.</p>
+      <p>Avant le <a href="../regions/monde-des-douze">Monde des Douze</a>, le <a href="../regions/krosmoz">Krosmoz</a> naît de l’équilibre entre le <a href="../lexique/lexique?q=Wakfu#wakfu">Wakfu</a>, la <a href="../lexique/lexique?q=Stasis#stasis">Stasis</a>, la Grande Déesse Éliatrope et le <a href="../personnages/grand-dragon">Grand Dragon</a>.</p>
       <a class="chapter-next" href="#age-dofus">Suite</a>
     </header>
 
     <div class="chapter-body">
-      <p>Le Krosmoz est un œuf-univers né de l'union entre deux forces primordiales, le <a href="../lexique/lexique?q=Wakfu#wakfu">Wakfu</a> et la <a href="../lexique/lexique?q=Stasis#stasis">Stasis</a>. Le Wakfu, énergie de création incarnée par la Grande Déesse Éliatrope, et la Stasis, énergie de destruction incarnée par le <a href="../personnages/grand-dragon">Grand Dragon</a>, furent les premières existences à émerger du néant.</p>
-      <p>De leur danse cosmique naît un univers vivant, organisé en une multitude de plans. <a href="../regions/incarnam">Incarnam</a> devient le passage des âmes et de la naissance, l'<a href="../regions/externam">Externam</a> le royaume des morts, tandis que le <a href="../regions/plan-materiel">Plan Matériel</a> accueille des galaxies, des mondes et, plus tard, le Monde des Douze.</p>
+      <p>Au commencement, il n'y avait rien. Face à ce vide infini et oppressant, deux entités erraient dans la solitude, jusqu’au jour où leurs chemins finirent par se croiser.</p>
+      <p>Ces deux êtres, la Grande Déesse Éliatrope et le <a href="../personnages/grand-dragon">Grand Dragon</a>, furent si heureux de s’être enfin trouvés qu’ils se mirent à danser ensemble. Ils tournoyèrent, virevoltèrent, s’enlacèrent dans une danse cosmique, et de cette union symbolique naquit un immense œuf-univers.</p>
+      <p>Cet œuf allait devenir le berceau de toute chose.</p>
+      <p>Il fut baptisé <strong><a href="../regions/krosmoz">le Krosmoz</a></strong>.</p>
+      <p>Les premiers a naître sont les <a href="../lexique/lexique?q=M%C3%A9chasmes#mechasmes">Mécasmes</a>, peuple primordial dont Lokus est l’un des plus anciens représentants. Viennent ensuite les premiers Dieux, les Dix Démons, l’<a href="../regions/inglorium">Inglorium</a>, la <a href="../regions/shukrute">Shukrute</a> et les premiers mondes soumis à l’influence divine.</p>
       <figure class="story-illustration story-illustration-left">
-        <img src="../../assets/histoire/illustrations/age-primitif-illu.webp" alt="Illustration de l'âge primitif" loading="lazy" decoding="async">
+        <img src="../../assets/histoire/illustrations/age-primitif-illu.webp" alt="Illustration de l'âge primitif" loading="lazy" decoding="async" width="1672" height="941">
       </figure>
-      <p>À peine le Krosmoz formé, des âmes cherchent à s'y incarner. Les premiers Dieux s'installent dans l'<a href="../regions/inglorium">Inglorium</a>, les Démons prennent possession de la <a href="../regions/shukrute">Shukrute</a>, et le Plan Matériel demeure entre ces deux puissances comme un territoire ouvert, instable et convoité.</p>
-      <p>La Grande Déesse Éliatrope et le Grand Dragon donnent ensuite naissance à six <a href="../lexique/lexique?q=Dofus#dofus">Dofus</a> sacrés. De ces œufs surgissent les <a href="../lexique/lexique?q=%C3%89liatropes#eliatropes">Éliatropes</a> et leurs frères dragons, premiers-nés d'un peuple ancien qui fondera le Conseil des Six et marquera durablement l'histoire cosmique.</p>
-      <p>Mais l'univers porte aussi des présences plus froides, plus anciennes, presque incompréhensibles, les <a href="../lexique/lexique?q=M%C3%A9chasmes#mechasmes">Méchasmes</a>. Lorsque les Éliatropes s'approprient le cœur d'<a href="../personnages/orgonax">Orgonax</a>, leur neutralité se brise et une guerre dévastatrice précipite l'exode du peuple Éliatrope à bord du Zinit.</p>
+      <p>Pour préserver l’équilibre entre les divinités, aucun Dieu ne doit contrôler seul un monde entier. La Grande Déesse rompt pourtant ce pacte lorsqu’elle donne naissance avec le Grand Dragon aux six <a href="../lexique/lexique?q=Dofus#dofus">Dofus</a> Éliatropes, puis installe ses enfants sur un monde placé sous sa seule influence.</p>
+      <p>Les Dieux la condamnent alors à l’exil sur le Nécromonde. Séparés de leur mère, les <a href="../lexique/lexique?q=%C3%89liatropes#eliatropes">Éliatropes</a> développent une civilisation avancée, jusqu’à ce que <a href="../personnages/qilby">Qilby</a>, prisonnier de sa mémoire infinie, utilise le cœur d’<a href="../personnages/orgonax">Orgonax</a> et attire les Méchasmes sur leur trace.</p>
+      <p>La guerre qui suit précipite l’exode du peuple éliatrope, la fuite des enfants vers Emrub et la destruction d’une grande partie de leur civilisation. Nora et Efrim survivent à la catastrophe avant de partir à la recherche de la Grande Déesse, clôturant ainsi l’Âge primitif.</p>
     </div>
 
     <footer class="chapter-foot">
@@ -84,7 +90,7 @@
       <h3 id="story-nécromonde-title">Le Nécromonde</h3>
       <p>Aux confins du Krosmoz, une planète entière se consume dans une pénombre sans fin. Jadis terre d’incarnation pour les disciples des dieux, le <a href="../regions/necromonde">Nécromonde</a> devient un monde affamé lorsque <a href="../personnages/toross-mordal">Toross Mordal</a> réunit les six Dofus de sa planète et provoque la disparition progressive du Wakfu.</p>
       <figure class="story-event-illustration">
-        <img src="../../assets/histoire/illustrations/necromonde.webp" alt="Paysage du Nécromonde plongé dans la pénombre" loading="lazy" decoding="async">
+        <img src="../../assets/regions/necromonde/necromonde.webp" alt="Paysage du Nécromonde plongé dans la pénombre" loading="lazy" decoding="async" width="1600" height="900">
       </figure>
       <p>Des millénaires plus tard, la Grande Déesse Éliatrope y est bannie par les dieux du panthéon. Toross comprend alors qu’elle représente une source de Wakfu capable de sauver les <a href="../lexique/lexique?q=N%C3%A9cromes#necromes">Nécromes</a>, mais cette survie forcée transforme son peuple en menace tournée vers les mondes encore vivants.</p>
       <a class="story-read-more story-event-link" href="histoire-necromonde" data-hover="Ouvrir la page" aria-label="Ouvrir la fiche complète du Nécromonde"><span>+</span></a>
@@ -104,7 +110,7 @@
       <p>L'Âge des Dofus marque l'essor des premières grandes civilisations du Monde des Douze. Les Dieux portent leur attention sur une planète, y déposent les œufs des Dragons Primordiaux, puis façonnent l'influence des classes qui les vénèrent.</p>
       <p>Peu à peu, les nations émergent. <a href="../regions/amakna">Amakna</a> prospère sur ses plaines fertiles, Bonta s'élève dans l'ordre et la lumière, <a href="../regions/brakmar">Brakmar</a> s'enfonce dans les ambitions démoniaques, tandis que <a href="../regions/sufokia">Sufokia</a>, <a href="../regions/frigost">Frigost</a> ou <a href="../regions/pandala">Pandala</a> gardent des mystères hérités des premiers âges.</p>
       <figure class="story-illustration story-illustration-right">
-        <img src="../../assets/histoire/illustrations/dofus-illu.webp" alt="Illustration de l'âge des Dofus" loading="lazy" decoding="async">
+        <img src="../../assets/histoire/illustrations/dofus-illu.webp" alt="Illustration de l'âge des Dofus" loading="lazy" decoding="async" width="950" height="531">
       </figure>
       <p>Les Dofus Primordiaux deviennent le symbole absolu du pouvoir. Leur existence attise les convoitises des rois, des sorciers, des aventuriers et parfois même des demi-dieux. Autour d'eux naissent des expéditions, des guerres, des trahisons et des légendes.</p>
       <p>Cette ère voit aussi grandir les affrontements entre les forces célestes et démoniaques. <a href="../personnages/rushu">Rushu</a> et ses armées cherchent à étendre l'influence de la Shukrute, tandis que les gardiens du monde tentent de préserver l'équilibre fragile du Monde des Douze.</p>
@@ -119,7 +125,7 @@
       <h3 id="story-brakmar-bonta-title">Brâkmar et Bonta</h3>
       <p>Dans les premières années de l'âge des Dofus, Rushu cherche à étendre son influence sur le Monde des Douze. Tandis que <a href="../personnages/djaul">Djaul</a> érige Brâkmar à sa gloire, <a href="../personnages/jiva">Jiva</a>, Ménalt et Pouchecot fondent <a href="../regions/bonta">Bonta</a> pour contenir la menace démoniaque.</p>
       <figure class="story-event-illustration">
-        <img src="../../assets/histoire/illustrations/aurore-pourpre.webp" alt="Affrontement entre les armées de Bonta et de Brâkmar" loading="lazy" decoding="async">
+        <img src="../../assets/histoire/illustrations/aurore-pourpre.webp" alt="Affrontement entre les armées de Bonta et de Brâkmar" loading="lazy" decoding="async" width="1600" height="900" srcset="../../assets/histoire/illustrations/aurore-pourpre-640w.webp 640w, ../../assets/histoire/illustrations/aurore-pourpre.webp 1600w" sizes="(max-width: 640px) 100vw, 1600px">
       </figure>
       <p>Dans la nuit du 11 au 12 Septange 26, les armées brâkmariennes déferlent depuis les landes de Sidimote. L'assaut mené par <a href="../personnages/hyrkul">Hyrkul</a> tourne au carnage, jusqu'à l'intervention de <a href="../personnages/raval">Raval</a> et à la contre-attaque de Bonta. Au matin, une aurore rougeâtre teintée de cendres et de sang marque le début de la Guerre des Cités.</p>
       <a class="story-read-more story-event-link" href="histoire-aurore-pourpre" data-hover="Ouvrir la page" aria-label="Ouvrir la fiche complète de Brâkmar et Bonta"><span>+</span></a>
@@ -139,7 +145,7 @@
       <p>L'Ère du Wakfu s'ouvre sur la fin d'un monde. En l'an 789, Ogrest, brisé par le rejet de <a href="../personnages/dathura">Dathura</a> malgré la réunion des six Dofus Primordiaux, se retire au sommet du <a href="../regions/mont-zinit">Mont Zinit</a>. Ses larmes, chargées d'une puissance impossible à contenir, deviennent un cataclysme.</p>
       <p>Les mers gonflent, les plaines disparaissent, des cités sombrent et les anciennes frontières se dissolvent. Le Monde des Douze ne continue pas simplement, il survit. Les royaumes deviennent des îles, les routes se perdent, les ruines réapparaissent au rythme des marées.</p>
       <figure class="story-illustration story-illustration-left">
-        <img src="../../assets/histoire/illustrations/wakfu-illu.webp" alt="Illustration de l'Ère du Wakfu" loading="lazy" decoding="async">
+        <img src="../../assets/histoire/illustrations/wakfu-illu.webp" alt="Illustration de l'Ère du Wakfu" loading="lazy" decoding="async" width="1200" height="675">
       </figure>
       <p>Même les Dieux demeurent impuissants face à <a href="../personnages/ogrest">Ogrest</a>. Dans cette époque instable, le Wakfu circule avec une intensité nouvelle. Les secrets Éliatropes ressurgissent, les dimensions divines s'agitent, et les menaces anciennes reviennent frapper un monde déjà meurtri.</p>
       <p>Pourtant, l'espoir refuse de disparaître. De nouveaux héros se lèvent, explorent les vestiges engloutis de l'ancien âge, protègent les <a href="../lexique/lexique?q=Douzien#douzien">Douziens</a> et percent les mystères laissés par les civilisations disparues. C'est dans cette tension que se déploient les grands événements de Wakfu.</p>
@@ -154,7 +160,7 @@
       <h3 id="story-source-title">La Source</h3>
       <p>Durant l'Ère du Wakfu, le Monde des Douze révèle un lieu aussi ancien que mystérieux : la Source. Considérée comme le point d'origine du monde, elle serait l'endroit où les dieux déposèrent les six Dofus Primordiaux, laissant leurs vagues de Wakfu façonner les terres, les océans et les formes de vie.</p>
       <figure class="story-event-illustration">
-        <img src="../../assets/histoire/illustrations/la-source.webp" alt="Logo de La Source, l'Héritage des Dofus, baigné dans une lumière de Wakfu" loading="lazy" decoding="async">
+        <img src="../../assets/histoire/illustrations/la-source.webp" alt="Logo de La Source, l'Héritage des Dofus, baigné dans une lumière de Wakfu" loading="lazy" decoding="async" width="1600" height="900">
       </figure>
       <p>Sanctuaire naturel pour des Dragons Primordiaux comme <a href="../personnages/grougalorasalar">Grougalorasalar</a> et <a href="../personnages/dardondakal">Dardondakal</a>, la Source devient le centre de secrets anciens. Les dragons y cherchent à libérer leurs frères et à préparer le monde face à un cataclysme encore indistinct.</p>
       <a class="story-read-more story-event-link" href="histoire-la-source" data-hover="Ouvrir la page" aria-label="Ouvrir la fiche complète de La Source"><span>+</span></a>
@@ -173,7 +179,7 @@
       <p>L'ère de <a href="waven-jeu">Waven</a> débute en l'an 1010, après les bouleversements de l'Ère du Wakfu et les conséquences irréversibles de l'<a href="../lexique/lexique?q=%C3%89liocalypse#eliocalypse">Éliocalypse</a>. Le Monde des Douze, déjà fragilisé par des siècles de chaos, est presque entièrement brisé.</p>
       <p>Les continents, les royaumes et les anciennes nations sont ravagés par le passage des quatre Cavaliers de l'Éliocalypse. Les civilisations s'effondrent, laissant derrière elles un monde en ruines, fragmenté en milliers de débris au milieu d'un océan sans fin.</p>
       <figure class="story-illustration story-illustration-right">
-        <img src="../../assets/histoire/illustrations/waven-illu.webp" alt="Illustration de l'Ère du Waven" loading="lazy" decoding="async">
+        <img src="../../assets/histoire/illustrations/waven-illu.webp" alt="Illustration de l'Ère du Waven" loading="lazy" decoding="async" width="1672" height="941">
       </figure>
       <p>Les Dieux eux-mêmes sortent affaiblis de cette catastrophe. Leur influence diminue, leurs fidèles se retrouvent livrés à eux-mêmes, et les Havre-îles deviennent les derniers refuges offerts aux survivants pour préserver ce qui peut encore l'être.</p>
       <p>Dans cette nouvelle époque, les peuples réapprennent à vivre parmi les vestiges. Les mers recouvrent presque tout, les voyageurs relient les îles par navire, et les reliques oubliées deviennent des ressources vitales pour comprendre, survivre et reconstruire.</p>
@@ -188,7 +194,7 @@
       <h3 id="story-piraterie-title">L'Ère de la Piraterie</h3>
       <p>Des siècles après le <a href="../lexique/lexique?q=Chaos%20d'Ogrest#chaos-dogrest">Chaos d'Ogrest</a>, le Monde des Douze n'est plus que l'ombre de lui-même. Les océans dominent désormais le paysage, les anciennes nations sont bouleversées, et une nouvelle ère de piraterie, d'exploration et de survie s'impose aux habitants.</p>
       <figure class="story-event-illustration">
-        <img src="../../assets/histoire/illustrations/ere-piraterie.webp" alt="Petit navire à voile rouge traversant des ruines englouties dans l'Ère du Waven" loading="lazy" decoding="async">
+        <img src="../../assets/histoire/illustrations/ere-piraterie.webp" alt="Petit navire à voile rouge traversant des ruines englouties dans l'Ère du Waven" loading="lazy" decoding="async" width="1600" height="900" srcset="../../assets/histoire/illustrations/ere-piraterie-640w.webp 640w, ../../assets/histoire/illustrations/ere-piraterie.webp 1600w" sizes="(max-width: 640px) 100vw, 1600px">
       </figure>
       <p>Dans ce monde fragmenté émerge une capitaine surnommée La Stropia, accompagnée d'un enfant sauvage, d'une mouette grincheuse et d'un équipage de marginaux. Leur voyage traverse vestiges engloutis, conflits maritimes et phénomènes magiques, avec en toile de fond la reconstruction d'un univers brisé.</p>
       <a class="story-read-more story-event-link" href="histoire-ere-piraterie" data-hover="Ouvrir la page" aria-label="Ouvrir la fiche complète de l'Ère de la Piraterie"><span>+</span></a>
@@ -210,8 +216,8 @@
   <span aria-hidden="true">↑</span>
 </button>
 
-<script src="../../scripts/histoire-krosmoz.js"></script>
-<script src="../../scripts/legal-notice.js"></script>
+<script src="../../scripts/histoire-krosmoz.js?v=1edd440218"></script>
+<script src="../../scripts/legal-notice.js?v=905dfcb26a"></script>
 <!-- Site développé par phomsay pour zaki. Contact Discord : @phomsay671. Dev web : phomsay. Admin : sauci. Recherche et édition : Zaki & B. -->
 </body>
 </html>

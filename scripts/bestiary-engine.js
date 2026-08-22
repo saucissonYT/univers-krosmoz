@@ -1,0 +1,1254 @@
+/*
+  Site développé par phomsay pour zaki.
+  Contact Discord : @phomsay671.
+  Dev web : phomsay. Admin : sauci.
+  Recherche et édition : Zaki & B.
+*/
+
+(function () {
+  window.KROSMOZ = window.KROSMOZ || {};
+
+  // Moteur partagé du bestiaire et des artefacts : feuilletage, index "chasseur",
+  // popup de fiche, recherche, filtres et bascule de mode, paramétrés par page.
+  window.KROSMOZ.bestiaryEngine = (config) => {
+    const cfg = {
+      modeLabels: null,
+      entryExtra: null,
+      popup: {
+        eras: null,
+        panelTitle: () => "",
+        fitSummary: false
+      },
+      search: {
+        loadAllModes: false,
+        field: "search",
+        raceSafe: false,
+        showFirstMatch: false,
+        resultLabel: (count) => `${count}`
+      },
+      transition: {
+        async: false,
+        flipTarget: null,
+        outDelay: 260,
+        inDelay: 540
+      },
+      syncLayoutOnModeSwitch: false,
+      syncUrlOnDetailSwitch: false,
+      legalNoticeLift: false,
+      ...config
+    };
+
+    const spread = document.querySelector("[data-bestiary-spread]");
+    if (!spread) return;
+
+    let pages = Array.from(spread.querySelectorAll("[data-bestiary-page]"));
+    const initialPages = pages;
+    const turnButtons = Array.from(spread.querySelectorAll("[data-bestiary-turn]"));
+    const searchInputs = Array.from(document.querySelectorAll("[data-bestiary-search]"));
+    const searchInput = searchInputs.find((input) => input.closest(".bestiary-book-search")) || searchInputs[0] || null;
+    const filter = document.querySelector("[data-bestiary-filter]");
+    const filterToggle = filter?.querySelector(".bestiary-filter-toggle");
+    const filterLabel = filterToggle?.querySelector("strong");
+    const filterMenu = filter?.querySelector(".bestiary-filter-menu");
+    const filterCount = document.querySelector("[data-bestiary-filter-count]");
+    const hunter = document.querySelector("[data-bestiary-hunter]");
+    const hunterList = document.querySelector("[data-bestiary-hunter-list]");
+    const hunterDetail = document.querySelector("[data-bestiary-hunter-detail]");
+    const hunterImage = document.querySelector("[data-bestiary-hunter-image]");
+    const hunterNumber = document.querySelector("[data-bestiary-hunter-number]");
+    const hunterTitle = document.querySelector("[data-bestiary-hunter-title]");
+    const hunterKicker = document.querySelector("[data-bestiary-hunter-kicker]");
+    const hunterNature = document.querySelector("[data-bestiary-hunter-nature]");
+    const hunterSummary = document.querySelector("[data-bestiary-hunter-summary]");
+    const hunterOpen = document.querySelector("[data-bestiary-hunter-open]");
+    const hunterPrev = document.querySelector("[data-bestiary-hunter-prev]");
+    const hunterNext = document.querySelector("[data-bestiary-hunter-next]");
+    const hunterPageLabel = document.querySelector("[data-bestiary-hunter-page-label]");
+    const modeOptionLinks = Array.from(document.querySelectorAll(".bestiary-side-tab-link"));
+    const parchmentUrl = "/assets/bestiaire/parcho-page-v1.webp?v=20260605-single";
+    const hunterPageSize = 999;
+    const mobileMedia = window.matchMedia("(max-width: 920px)");
+    let spreadStart = 0;
+    let focusedSide = "left";
+    let selectedHunterIndex = 0;
+    let hunterIndexPage = 0;
+    let filteredEntries = null;
+    let isModeSwitching = false;
+    let searchRequestId = 0;
+
+    const initialMode = cfg.getInitialMode(hunter);
+    let selectedMode = initialMode;
+
+    const hunterClose = hunterDetail ? document.createElement("button") : null;
+    if (hunterClose) {
+      hunterClose.type = "button";
+      hunterClose.className = "bestiary-hunter-close";
+      hunterClose.setAttribute("aria-label", cfg.gridLabel);
+      hunterClose.textContent = "Retour";
+      hunterDetail.prepend(hunterClose);
+    }
+
+    const lockHunterTileScroll = () => {
+      [
+        hunterList,
+        hunterList?.closest(".bestiary-hunter-list-page"),
+        hunterList?.closest(".bestiary-hunter-book"),
+        hunter,
+        hunter?.closest(".bestiary-main")
+      ].forEach((element) => {
+        if (!element) return;
+        element.style.setProperty("height", "auto", "important");
+        element.style.setProperty("max-height", "none", "important");
+        element.style.removeProperty("overflow");
+        element.style.setProperty("overflow", "visible", "important");
+        element.style.setProperty("overflow-x", "visible", "important");
+        element.style.setProperty("overflow-y", "visible", "important");
+        element.style.setProperty("scrollbar-width", "none", "important");
+        element.style.setProperty("-ms-overflow-style", "none", "important");
+      });
+    };
+    lockHunterTileScroll();
+
+    pages.forEach((page) => {
+      page.style.setProperty("--bestiary-parchment", `url("${parchmentUrl}")`);
+    });
+
+    const getMaxSpreadStart = () => Math.max(0, pages.length - 2);
+    const clampSpreadStart = (index) => Math.min(Math.max(0, index), getMaxSpreadStart());
+
+    const normalize = (value) => (value || "")
+      .toString()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, " ")
+      .trim();
+
+    const getEntrySlug = (value) => normalize(value).replace(/\s+/g, "-");
+    const isFallbackImage = (src) => /(?:^|[\\/])notfound\.png(?:[?#]|$)/i.test(String(src || ""));
+
+    const toRoman = window.KROSMOZ.helpers.toRoman;
+
+    const splitSentences = window.KROSMOZ.helpers.splitSentences;
+
+    const getOnePageParagraphs = (paragraphs) => {
+      const candidateSentences = paragraphs
+        .map((paragraph) => splitSentences(paragraph)[0])
+        .filter(Boolean);
+
+      if (!candidateSentences.length) return [];
+
+      const selected = [];
+      let totalLength = 0;
+      const maxLength = 780;
+
+      candidateSentences.forEach((sentence) => {
+        if (selected.length >= 3) return;
+        const nextLength = totalLength + sentence.length;
+        if (selected.length < 2 || nextLength <= maxLength) {
+          selected.push(sentence);
+          totalLength = nextLength;
+        }
+      });
+
+      if (selected.length < 2) {
+        const extraSentence = splitSentences(paragraphs[0] || "")[1];
+        if (extraSentence && totalLength + extraSentence.length <= maxLength) {
+          selected.push(extraSentence);
+        }
+      }
+
+      return selected.length <= 1 ? selected : [selected[0], selected.slice(1).join(" ")];
+    };
+
+    const getPopupParagraphs = (paragraphs) => {
+      const sentences = [];
+      for (const paragraph of paragraphs) {
+        for (const sentence of splitSentences(paragraph)) {
+          sentences.push(sentence);
+          if (sentences.length >= 3) break;
+        }
+        if (sentences.length >= 3) break;
+      }
+      const excerpt = [];
+      let length = 0;
+      for (const sentence of sentences) {
+        if (excerpt.length && length + sentence.length > 560) break;
+        excerpt.push(sentence);
+        length += sentence.length;
+      }
+      return excerpt.length ? [excerpt.join(" ")] : [];
+    };
+
+    const fitSummaryToBox = (container) => {
+      if (!container) return;
+      const paragraph = container.querySelector("p");
+      if (!paragraph) return;
+      let text = paragraph.textContent;
+      let guard = 0;
+      while (container.scrollHeight > container.clientHeight + 1 && guard < 40) {
+        text = text.replace(/\s+\S*$/, "");
+        paragraph.textContent = text;
+        guard += 1;
+      }
+    };
+
+    const modeEntries = new Map();
+
+    const buildEntries = (pageNodes, mode = selectedMode) => {
+      const builtEntries = pageNodes.map((page, index) => {
+        const title = page.querySelector("h2")?.textContent?.trim() || `Fiche ${index + 1}`;
+        const kicker = page.querySelector(".bestiary-kicker")?.textContent?.trim() || "";
+        const image = page.querySelector(".bestiary-illustration img");
+        const paragraphs = Array.from(page.querySelectorAll(".bestiary-scroll p"))
+          .map((paragraph) => paragraph.textContent?.trim())
+          .filter(Boolean);
+        return {
+          index,
+          page,
+          title,
+          kicker,
+          number: "",
+          imageSrc: image?.getAttribute("src") || "",
+          imageAlt: image?.getAttribute("alt") || title,
+          isFallbackImage: isFallbackImage(image?.getAttribute("src") || ""),
+          paragraphs,
+          compactParagraphs: getOnePageParagraphs(paragraphs),
+          popupParagraphs: getPopupParagraphs(paragraphs),
+          slug: getEntrySlug(title),
+          mode,
+          titleSearch: normalize(title),
+          search: normalize(`${title} ${kicker} ${page.textContent || ""}`),
+          ...(cfg.entryExtra ? cfg.entryExtra({ page, mode, title, kicker }) : {})
+        };
+      }).sort((a, b) => a.title.localeCompare(b.title, "fr", { sensitivity: "base" }));
+
+      builtEntries.forEach((entry, index) => {
+        entry.index = index;
+        entry.number = toRoman(index + 1);
+        entry.page.querySelector(".bestiary-page-number")?.replaceChildren(document.createTextNode(entry.number));
+      });
+
+      return {
+        entries: builtEntries,
+        pages: builtEntries.map((entry) => entry.page)
+      };
+    };
+
+    cfg.initialModeData(initialPages, initialMode).forEach(({ mode, pages: modePages }) => {
+      modeEntries.set(mode, buildEntries(modePages, mode));
+    });
+    let entries = modeEntries.get(selectedMode).entries;
+    pages = modeEntries.get(selectedMode).pages;
+
+    const syncLayoutMode = () => {
+      if (hunter) hunter.hidden = false;
+      spread.hidden = true;
+      spread.setAttribute("aria-hidden", "true");
+      spread.setAttribute("inert", "");
+      lockHunterTileScroll();
+    };
+
+    const loadModeData = async (mode) => {
+      if (modeEntries.has(mode)) return modeEntries.get(mode);
+
+      const template = document.querySelector(`[data-bestiary-mode-template="${mode}"]`);
+      if (template) {
+        const templatePages = Array.from(template.querySelectorAll("[data-bestiary-page]"));
+        const built = buildEntries(templatePages, mode);
+        modeEntries.set(mode, built);
+        return built;
+      }
+
+      const url = cfg.modeUrl(mode);
+      const response = await fetch(url, { credentials: "same-origin" });
+      if (!response.ok) throw new Error(`Impossible de charger ${url}`);
+
+      const html = await response.text();
+      const doc = new DOMParser().parseFromString(html, "text/html");
+      const remotePages = Array.from(doc.querySelectorAll("[data-bestiary-page]"));
+      const built = buildEntries(remotePages, mode);
+      modeEntries.set(mode, built);
+      return built;
+    };
+
+    const syncModeUrl = (mode) => {
+      if (!window.history?.replaceState) return;
+      const nextUrl = `${window.location.pathname}${window.location.search}${cfg.urlHash(mode)}`;
+      const currentUrl = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+      if (currentUrl !== nextUrl) {
+        window.history.replaceState(null, "", nextUrl);
+      }
+    };
+
+    const setActiveModeTab = () => {
+      modeOptionLinks.forEach((link) => {
+        const mode = cfg.getModeFromLink(link);
+        const isActive = mode === selectedMode;
+        link.classList.toggle("is-active", isActive);
+        link.setAttribute("aria-current", isActive ? "page" : "false");
+      });
+    };
+
+    const applyRandomModeTabImage = (mode) => {
+      const modeData = modeEntries.get(mode);
+      if (!modeData?.entries?.length) return;
+
+      const tab = modeOptionLinks.find((link) => cfg.getModeFromLink(link) === mode);
+      const imageLayer = tab?.querySelector(".bestiary-side-tab-image");
+      if (!imageLayer) return;
+
+      const tileEntries = modeData.entries.filter((entry) => !entry.isFallbackImage);
+      if (!tileEntries.length) return;
+      const randomEntry = tileEntries[Math.floor(Math.random() * tileEntries.length)];
+      imageLayer.style.setProperty("--bestiary-tab-image", `url("${randomEntry.imageSrc}")`);
+    };
+
+    const applyRandomModeTabImages = () => {
+      modeOptionLinks.forEach((link) => {
+        applyRandomModeTabImage(cfg.getModeFromLink(link));
+      });
+    };
+
+    const applyModeEntries = (mode, options = {}) => {
+      const modeData = modeEntries.get(mode);
+      if (!modeData) return;
+
+      selectedMode = mode;
+      entries = modeData.entries;
+      pages = modeData.pages;
+      spreadStart = 0;
+      focusedSide = "left";
+      hunterIndexPage = 0;
+      hunter?.setAttribute("data-bestiary-mode", selectedMode);
+      if (cfg.modeLabels) {
+        const labels = cfg.modeLabels[selectedMode];
+        if (hunterList) hunterList.setAttribute("aria-label", labels.list);
+        if (hunterPrev) hunterPrev.setAttribute("aria-label", labels.previous);
+        if (hunterNext) hunterNext.setAttribute("aria-label", labels.next);
+      }
+      setActiveModeTab();
+      if (!options.preserveFilterState) {
+        resetFilterState();
+      }
+      populateFilterMenu();
+      renderSpread();
+      if (!options.light) {
+        renderHunterPage();
+        closeHunterDetail();
+        if (cfg.syncLayoutOnModeSwitch) syncLayoutMode();
+      }
+      if (options.syncUrl) syncModeUrl(mode);
+      return true;
+    };
+
+    const setActiveHunterItem = (index, mode = selectedMode) => {
+      hunterList?.querySelectorAll(".bestiary-hunter-item").forEach((item) => {
+        const isActive = Number(item.dataset.index) === index && (item.dataset.mode || selectedMode) === mode;
+        item.classList.toggle("active", isActive);
+        item.setAttribute("aria-pressed", String(isActive));
+      });
+    };
+
+    // Le catalogue conserve les entrées sans image pour qu'elles restent consultables ;
+    // le style de tuile réduit leur placeholder sans modifier la fiche détaillée.
+    const getVisibleEntries = () => filteredEntries || entries;
+
+    const getHunterPageCount = () => Math.max(1, Math.ceil(getVisibleEntries().length / hunterPageSize));
+
+    const updateHunterControls = () => {
+      const pageCount = getHunterPageCount();
+      if (hunterPageLabel) hunterPageLabel.textContent = `${hunterIndexPage + 1} / ${pageCount}`;
+      if (hunterPrev) hunterPrev.disabled = hunterIndexPage === 0;
+      if (hunterNext) hunterNext.disabled = hunterIndexPage >= pageCount - 1;
+    };
+
+    let staggerFrame = 0;
+    const applyHunterStagger = () => {
+      if (!hunterList) return;
+      cancelAnimationFrame(staggerFrame);
+      staggerFrame = requestAnimationFrame(() => {
+        const listPage = hunterList.closest(".bestiary-hunter-list-page");
+        const legalNotice = cfg.legalNoticeLift ? document.querySelector(".krosmoz-legal-notice") : null;
+        const items = Array.from(hunterList.querySelectorAll(".bestiary-hunter-item"));
+        lockHunterTileScroll();
+        hunterList.style.removeProperty("margin-bottom");
+        listPage?.style.removeProperty("margin-bottom");
+        legalNotice?.style.removeProperty("margin-top");
+        items.forEach((item) => {
+          item.classList.remove("is-staggered-row");
+          item.style.removeProperty("--tile-row-y");
+          item.style.removeProperty("--tile-row-x");
+          item.style.removeProperty("--tile-grid-column");
+          item.style.removeProperty("--tile-grid-row");
+          delete item.dataset.staggerRow;
+        });
+        if (filteredEntries !== null) {
+          return;
+        }
+        if (!mobileMedia.matches) {
+          items.forEach((item, index) => {
+            const cycleIndex = index % 15;
+            const cycleRow = Math.floor(index / 15) * 2;
+            const isIndentedRow = cycleIndex >= 8;
+            const rowIndex = cycleRow + (isIndentedRow ? 2 : 1);
+            const columnIndex = isIndentedRow ? (cycleIndex - 8) * 2 + 2 : cycleIndex * 2 + 1;
+
+            item.style.setProperty("--tile-grid-column", `${columnIndex} / span 2`);
+            item.style.setProperty("--tile-grid-row", String(rowIndex));
+            item.style.setProperty("--tile-row-x", "0px");
+          });
+          return;
+        }
+        if (items.length < 2) return;
+
+        let currentTop = null;
+        let rowIndex = -1;
+        const rowPull = 44;
+        const rowCounts = [];
+        items.forEach((item) => {
+          const top = item.offsetTop;
+          if (currentTop === null || Math.abs(top - currentTop) > 4) {
+            currentTop = top;
+            rowIndex += 1;
+            rowCounts[rowIndex] = 0;
+          }
+          rowCounts[rowIndex] += 1;
+          item.dataset.staggerRow = String(rowIndex);
+          item.style.setProperty("--tile-row-y", `${rowIndex * -rowPull}px`);
+        });
+
+        if ((rowCounts[0] || 0) <= 1) return;
+        items.forEach((item) => {
+          const row = Number(item.dataset.staggerRow || 0);
+          item.classList.toggle("is-staggered-row", row % 2 === 1);
+        });
+
+        if (!cfg.legalNoticeLift) return;
+
+        const listRect = hunterList.getBoundingClientRect();
+        const lastVisualBottom = items.reduce((bottom, item) => {
+          return Math.max(bottom, item.getBoundingClientRect().bottom);
+        }, listRect.top);
+        const visualGap = Math.max(0, Math.ceil(listRect.bottom - lastVisualBottom));
+        if (visualGap) {
+          hunterList.style.marginBottom = `-${visualGap}px`;
+          listPage?.style.setProperty("margin-bottom", `-${visualGap}px`);
+        }
+
+        requestAnimationFrame(() => {
+          const refreshedLegalNotice = document.querySelector(".krosmoz-legal-notice");
+          if (!refreshedLegalNotice) return;
+
+          const refreshedLastVisualBottom = items.reduce((bottom, item) => {
+            return Math.max(bottom, item.getBoundingClientRect().bottom);
+          }, hunterList.getBoundingClientRect().top);
+          const legalTop = refreshedLegalNotice.getBoundingClientRect().top;
+          const desiredGap = 18;
+          const legalLift = Math.max(0, Math.ceil(legalTop - refreshedLastVisualBottom - desiredGap));
+
+          if (legalLift) {
+            refreshedLegalNotice.style.setProperty("margin-top", `-${legalLift}px`, "important");
+          }
+        });
+      });
+    };
+
+    const renderHunterPage = (nextSelectedIndex) => {
+      if (!hunterList) return;
+
+      document.body.classList.toggle("is-bestiary-searching", filteredEntries !== null);
+      const pageCount = getHunterPageCount();
+      hunterIndexPage = Math.min(Math.max(0, hunterIndexPage), pageCount - 1);
+      const start = hunterIndexPage * hunterPageSize;
+      const visibleEntries = getVisibleEntries().slice(start, start + hunterPageSize);
+
+      hunterList.innerHTML = "";
+      visibleEntries.forEach((entry) => {
+        const item = document.createElement("button");
+        item.className = "bestiary-hunter-item";
+        item.type = "button";
+        item.dataset.index = String(entry.index);
+        item.dataset.mode = entry.mode || selectedMode;
+        item.innerHTML = `
+        <span class="bestiary-hunter-tile-frame" aria-hidden="true"></span>
+        <span class="bestiary-hunter-tile-fill" aria-hidden="true"></span>
+        <span class="bestiary-hunter-medallion" data-creature="${entry.slug}"><img class="${entry.isFallbackImage ? "is-not-found" : ""}" src="${entry.imageSrc}" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.classList.add('is-not-found');this.src='/assets/artefacts/notfound.png'"></span>
+        <span class="bestiary-hunter-item-copy">
+          <strong>${entry.title}</strong>
+          <span class="bestiary-hunter-leader" aria-hidden="true"></span>
+          <span class="bestiary-hunter-page-number">${entry.number}</span>
+        </span>
+      `;
+        hunterList.appendChild(item);
+      });
+
+      updateHunterControls();
+      applyHunterStagger();
+
+      if (typeof nextSelectedIndex === "number") {
+        const selectedEntry = getVisibleEntries().find((entry) => entry.index === nextSelectedIndex) || entries[nextSelectedIndex];
+        setActiveHunterItem(nextSelectedIndex, selectedEntry?.mode || selectedMode);
+      }
+    };
+
+    const closeHunterDetail = () => {
+      hunter?.classList.remove("is-detail-open");
+    };
+
+    const popup = document.querySelector("[data-bestiary-hunter-popup]");
+    const popupImage = document.querySelector("[data-bestiary-hunter-popup-image]");
+    const popupEras = document.querySelector("[data-bestiary-hunter-popup-eras]");
+    const popupKicker = document.querySelector("[data-bestiary-hunter-popup-kicker]");
+    const popupTitle = document.querySelector("[data-bestiary-hunter-popup-title]");
+    const popupSummary = document.querySelector("[data-bestiary-hunter-popup-summary]");
+    const popupBackdrop = document.querySelector("[data-bestiary-hunter-popup-backdrop]");
+    const popupPrev = document.querySelector("[data-bestiary-hunter-popup-prev]");
+    const popupNext = document.querySelector("[data-bestiary-hunter-popup-next]");
+    const popupLocation = document.querySelector("[data-bestiary-hunter-popup-location]");
+    const popupEraText = document.querySelector("[data-bestiary-hunter-popup-era-text]");
+    const popupNature = document.querySelector("[data-bestiary-hunter-popup-nature]");
+    const popupCategory = document.querySelector("[data-bestiary-hunter-popup-category]");
+    const popupPanelTitle = document.querySelector("[data-bestiary-hunter-popup-panel-title]");
+    const popupCloseButtons = Array.from(document.querySelectorAll("button[data-bestiary-hunter-popup-close]"));
+    const popupCard = popup?.querySelector(".bestiary-hunter-popup-card");
+    const popupVarieties = document.querySelector("[data-bestiary-hunter-popup-varieties]");
+    const popupVarietiesOpen = document.querySelector("[data-bestiary-hunter-popup-varieties-open]");
+    const popupVarietiesBack = popupVarieties?.querySelector("[data-bestiary-varieties-back]");
+    const popupVarietiesTitle = popupVarieties?.querySelector("[data-bestiary-varieties-title]");
+    const popupVarietiesGrid = popupVarieties?.querySelector("[data-bestiary-varieties-grid]");
+    let currentVarieties = null;
+
+    const closeVarietiesView = () => {
+      if (!popupVarieties || !popupCard) return;
+      popupVarieties.hidden = true;
+      popupVarieties.setAttribute("aria-hidden", "true");
+      popupCard.classList.remove("is-varieties-open");
+    };
+
+    const openVarietiesView = () => {
+      if (!popupVarieties || !popupCard || !currentVarieties) return;
+      if (popupVarietiesTitle) popupVarietiesTitle.textContent = currentVarieties.title;
+      if (popupVarietiesGrid) {
+        popupVarietiesGrid.replaceChildren();
+        currentVarieties.items.forEach((item) => {
+          const itemElement = document.createElement("li");
+          itemElement.className = "bestiary-variety-item";
+          const image = document.createElement("img");
+          image.src = item.image;
+          image.alt = item.name;
+          image.loading = "lazy";
+          image.decoding = "async";
+          const label = document.createElement("span");
+          label.textContent = item.name;
+          itemElement.append(image, label);
+          popupVarietiesGrid.appendChild(itemElement);
+        });
+      }
+      popupCard.classList.add("is-varieties-open");
+      popupVarieties.hidden = false;
+      popupVarieties.removeAttribute("aria-hidden");
+      popupVarietiesBack?.focus();
+    };
+
+    const openBestiaryPopup = (entry) => {
+      if (!popup || !entry) return;
+      closeVarietiesView();
+      if (cfg.popup.varieties && popupVarietiesOpen) {
+        const varietiesItems = cfg.popup.varieties.getFor(entry);
+        const hasVarieties = Array.isArray(varietiesItems) && varietiesItems.length > 0;
+        currentVarieties = hasVarieties
+          ? { title: cfg.popup.varieties.title(entry), items: varietiesItems }
+          : null;
+        popupVarietiesOpen.hidden = !hasVarieties;
+      }
+      if (popupImage) {
+        popupImage.src = entry.imageSrc;
+        popupImage.alt = entry.imageAlt;
+      }
+      if (cfg.popup.eras && popupEras) {
+        popupEras.replaceChildren();
+        cfg.popup.eras.badges(entry.era).forEach((era) => {
+          const img = document.createElement("img");
+          img.src = cfg.popup.eras.images[era] || cfg.popup.eras.images.dofus;
+          img.alt = cfg.popup.eras.labels[era] || "";
+          img.title = cfg.popup.eras.labels[era] || "";
+          img.loading = "lazy";
+          img.decoding = "async";
+          popupEras.appendChild(img);
+        });
+      }
+      if (popupLocation) popupLocation.textContent = entry.location || "Monde des Douze";
+      if (popupKicker) popupKicker.textContent = entry.kicker;
+      if (popupTitle) popupTitle.textContent = entry.title;
+      if (cfg.popup.eras && popupEraText) {
+        const eras = cfg.popup.eras.badges(entry.era);
+        popupEraText.textContent =
+          eras.length === 2
+            ? "Ère des Dofus & de Wakfu"
+            : cfg.popup.eras.labels[eras[0]] || "Ère des Dofus";
+      }
+      if (popupPanelTitle) popupPanelTitle.textContent = cfg.popup.panelTitle(entry);
+      if (popupNature) popupNature.textContent = entry.kicker || "Artefact";
+      if (popupCategory) popupCategory.textContent = entry.category || "Relique";
+      if (popupSummary) {
+        popupSummary.replaceChildren();
+        const paragraphs = entry.popupParagraphs.length
+          ? entry.popupParagraphs
+          : entry.compactParagraphs.length
+            ? entry.compactParagraphs
+            : [entry.kicker].filter(Boolean);
+        paragraphs.forEach((text) => {
+          const paragraph = document.createElement("p");
+          paragraph.textContent = text;
+          popupSummary.appendChild(paragraph);
+        });
+      }
+      popup.hidden = false;
+      popup.removeAttribute("aria-hidden");
+      popup.removeAttribute("inert");
+      popup.dataset.openedAt = String(Date.now());
+      document.body.classList.add("is-bestiary-popup-open");
+      if (cfg.popup.fitSummary) fitSummaryToBox(popupSummary);
+      if (popupPrev) popupPrev.disabled = selectedHunterIndex <= 0;
+      if (popupNext) popupNext.disabled = selectedHunterIndex >= entries.length - 1;
+      requestAnimationFrame(() => popupCloseButtons[0]?.focus());
+    };
+
+    const closeBestiaryPopup = () => {
+      if (!popup) return;
+      closeVarietiesView();
+      popup.hidden = true;
+      popup.setAttribute("aria-hidden", "true");
+      popup.setAttribute("inert", "");
+      document.body.classList.remove("is-bestiary-popup-open");
+    };
+
+    popupCloseButtons.forEach((button) => {
+      button.addEventListener("click", (event) => {
+        event.stopPropagation();
+        closeBestiaryPopup();
+      });
+    });
+
+    popupBackdrop?.addEventListener("click", (event) => {
+      if (event.target !== popupBackdrop) return;
+      const openedAt = Number(popup?.dataset.openedAt || 0);
+      if (Date.now() - openedAt < 400) return;
+      closeBestiaryPopup();
+    });
+
+    popupVarietiesOpen?.addEventListener("click", (event) => {
+      event.stopPropagation();
+      openVarietiesView();
+    });
+
+    popupVarietiesBack?.addEventListener("click", (event) => {
+      event.stopPropagation();
+      closeVarietiesView();
+    });
+
+    const openAdjacentEntry = (delta) => {
+      const target = Math.min(Math.max(0, selectedHunterIndex + delta), entries.length - 1);
+      if (target === selectedHunterIndex) return;
+      updateHunterDetail(target, { mode: selectedMode });
+      openBestiaryPopup(entries[target]);
+    };
+
+    popupPrev?.addEventListener("click", (event) => {
+      event.stopPropagation();
+      openAdjacentEntry(-1);
+    });
+
+    popupNext?.addEventListener("click", (event) => {
+      event.stopPropagation();
+      openAdjacentEntry(1);
+    });
+
+    const updateHunterDetail = (index, options = {}) => {
+      if (options.mode && options.mode !== selectedMode) {
+        applyModeEntries(options.mode, {
+          preserveFilterState: true,
+          light: true,
+          syncUrl: cfg.syncUrlOnDetailSwitch
+        });
+      }
+
+      const entry = entries[Math.min(Math.max(0, index), entries.length - 1)];
+      if (!entry || !hunterDetail) return;
+
+      selectedHunterIndex = entry.index;
+      const targetHunterPage = Math.floor(entry.index / hunterPageSize);
+      if (targetHunterPage !== hunterIndexPage || !hunterList?.children.length) {
+        hunterIndexPage = targetHunterPage;
+        renderHunterPage(entry.index);
+      }
+
+      if (hunterImage) {
+        hunterImage.src = entry.imageSrc;
+        hunterImage.alt = entry.imageAlt;
+        hunterImage.dataset.creature = entry.slug;
+      }
+      if (hunterNumber) hunterNumber.textContent = `Page ${entry.number}`;
+      if (hunterTitle) hunterTitle.textContent = entry.title;
+      if (hunterKicker) hunterKicker.textContent = entry.kicker;
+      if (hunterNature) hunterNature.textContent = entry.kicker || cfg.natureFallback;
+      const panelSide = options.side || (entry.index % 2 === 0 ? "left" : "right");
+      hunterDetail.classList.toggle("is-copy-left", panelSide === "left");
+      hunterDetail.classList.toggle("is-copy-right", panelSide !== "left");
+      if (hunterSummary) {
+        hunterSummary.replaceChildren();
+        const paragraphs = entry.compactParagraphs.length ? entry.compactParagraphs : [entry.kicker].filter(Boolean);
+        paragraphs.forEach((text) => {
+          const paragraph = document.createElement("p");
+          paragraph.textContent = text;
+          hunterSummary.appendChild(paragraph);
+        });
+      }
+      hunterDetail.scrollTop = 0;
+      if (hunterSummary) hunterSummary.scrollTop = 0;
+      setActiveHunterItem(entry.index, entry.mode || selectedMode);
+      if (options.open) {
+        hunter?.classList.add("is-detail-open");
+      }
+    };
+
+    const renderSpread = () => {
+      pages.forEach((page, index) => {
+        const side = index === spreadStart ? "left" : index === spreadStart + 1 ? "right" : "";
+        page.hidden = !side;
+        page.classList.toggle("is-focused", side === focusedSide);
+
+        if (side) {
+          page.dataset.bestiaryPage = side;
+        } else {
+          page.removeAttribute("data-bestiary-page");
+        }
+      });
+
+      spread.classList.toggle("is-focused-left", focusedSide === "left");
+      spread.classList.toggle("is-focused-right", focusedSide === "right");
+    };
+
+    const setFilterLabel = (label) => {
+      if (filterLabel) filterLabel.textContent = label || "Toutes";
+    };
+
+    const setActiveFilterItem = (value) => {
+      filterMenu?.querySelectorAll(".bestiary-filter-item").forEach((item) => {
+        const isActive = item.dataset.value === value;
+        item.classList.toggle("active", isActive);
+        item.setAttribute("aria-pressed", String(isActive));
+      });
+    };
+
+    const updateCount = (text) => {
+      if (filterCount) filterCount.textContent = text || "";
+    };
+
+    const resetFilterState = () => {
+      if (cfg.search.raceSafe) searchRequestId += 1;
+      searchInputs.forEach((input) => {
+        input.value = "";
+      });
+      filteredEntries = null;
+      document.body.classList.remove("is-bestiary-searching");
+      setFilterLabel("Toutes");
+      setActiveFilterItem("");
+      updateCount("");
+    };
+
+    const focusSide = (side) => {
+      focusedSide = side === "right" ? "right" : "left";
+      renderSpread();
+    };
+
+    const showEntry = (index, options = {}) => {
+      const targetIndex = Math.min(Math.max(0, index), pages.length - 1);
+      spreadStart = clampSpreadStart(targetIndex);
+      focusedSide = targetIndex === spreadStart ? "left" : "right";
+      renderSpread();
+      updateHunterDetail(targetIndex);
+
+      if (!options.keepFilterLabel) {
+        const entry = entries[targetIndex];
+        setFilterLabel(entry?.title || "Toutes");
+        setActiveFilterItem(String(targetIndex));
+      }
+    };
+
+    const turnSpread = (side) => {
+      if (window.matchMedia("(max-width: 920px)").matches) {
+        const currentIndex = spreadStart + (focusedSide === "right" ? 1 : 0);
+        const direction = side === "right" ? 1 : -1;
+        showEntry(currentIndex + direction, { keepFilterLabel: true });
+        return;
+      }
+
+      const maxStart = getMaxSpreadStart();
+
+      if (side === "right" && spreadStart < maxStart) {
+        spreadStart += 1;
+        focusedSide = "right";
+        renderSpread();
+        return;
+      }
+
+      if (side === "left" && spreadStart > 0) {
+        spreadStart -= 1;
+        focusedSide = "left";
+        renderSpread();
+        return;
+      }
+
+      focusSide(side);
+    };
+
+    const closeFilterMenu = () => {
+      filter?.classList.remove("is-open");
+      filterToggle?.setAttribute("aria-expanded", "false");
+    };
+
+    const openFilterMenu = () => {
+      filter?.classList.add("is-open");
+      filterToggle?.setAttribute("aria-expanded", "true");
+    };
+
+    const populateFilterMenu = () => {
+      if (!filterMenu) return;
+
+      filterMenu.innerHTML = "";
+
+      const createItem = (label, value) => {
+        const item = document.createElement("button");
+        item.className = "bestiary-filter-item";
+        item.type = "button";
+        item.role = "menuitem";
+        item.dataset.value = value;
+        item.textContent = label;
+        return item;
+      };
+
+      filterMenu.appendChild(createItem("Toutes", ""));
+      entries.forEach((entry) => {
+        filterMenu.appendChild(createItem(entry.title, String(entry.index)));
+      });
+
+      setActiveFilterItem("");
+    };
+
+    const populateHunterList = () => {
+      if (!hunterList) return;
+
+      renderHunterPage();
+      closeHunterDetail();
+    };
+
+    const applySearch = async () => {
+      const requestId = cfg.search.raceSafe ? ++searchRequestId : 0;
+      const query = normalize(searchInput?.value || "");
+
+      if (!query) {
+        filteredEntries = null;
+        hunterIndexPage = 0;
+        document.body.classList.remove("is-bestiary-searching");
+        setFilterLabel("Toutes");
+        setActiveFilterItem("");
+        updateCount("");
+        renderHunterPage();
+        if (cfg.search.showFirstMatch) {
+          showEntry(0, { keepFilterLabel: true });
+        } else {
+          closeHunterDetail();
+        }
+        return;
+      }
+
+      let allModeData;
+      if (cfg.search.loadAllModes) {
+        allModeData = await Promise.all(
+          cfg.modes.map((mode) => loadModeData(mode))
+        ).catch(() => [modeEntries.get(selectedMode)]);
+        if (requestId !== searchRequestId) return;
+      } else {
+        allModeData = Array.from(modeEntries.values());
+      }
+
+      const matches = allModeData
+        .filter(Boolean)
+        .flatMap((modeData) => modeData.entries)
+        .filter((entry) => entry[cfg.search.field].includes(query));
+
+      if (!matches.length) {
+        filteredEntries = [];
+        hunterIndexPage = 0;
+        setFilterLabel("Toutes");
+        setActiveFilterItem("");
+        updateCount("Aucun resultat");
+        renderHunterPage();
+        closeHunterDetail();
+        return;
+      }
+
+      filteredEntries = matches;
+      hunterIndexPage = 0;
+
+      if (cfg.search.showFirstMatch) {
+        const firstMatch = matches[0];
+        renderHunterPage(firstMatch.index);
+        updateHunterDetail(firstMatch.index, { mode: firstMatch.mode });
+        updateCount(cfg.search.resultLabel(matches.length));
+      } else {
+        setFilterLabel("Toutes");
+        setActiveFilterItem("");
+        updateCount(cfg.search.resultLabel(matches.length));
+        renderHunterPage();
+        closeHunterDetail();
+      }
+    };
+
+    const syncSearchInputs = (source) => {
+      const value = source?.value || "";
+      searchInputs.forEach((input) => {
+        if (input !== source) {
+          input.value = value;
+        }
+      });
+    };
+
+    const FLIP_CLASSES = [
+      "is-bestiary-tab-transitioning",
+      "is-bestiary-game-switching",
+      "is-bestiary-flipping-to-dofus",
+      "is-bestiary-flipping-to-wakfu",
+      "is-bestiary-flip-out",
+      "is-bestiary-flip-in-prep",
+      "is-bestiary-flip-in"
+    ];
+
+    const setupTabTransition = () => {
+      const tabs = modeOptionLinks;
+      if (!tabs.length || !hunterList) return;
+
+      const finishTransition = () => {
+        document.body.classList.remove(...FLIP_CLASSES);
+        isModeSwitching = false;
+        applyHunterStagger();
+      };
+
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", async (event) => {
+          const targetUrl = tab.getAttribute("href");
+          if (!targetUrl) return;
+
+          event.preventDefault();
+          const nextMode = cfg.getModeFromLink(tab);
+          if (isModeSwitching || document.body.classList.contains("is-bestiary-tab-transitioning")) return;
+          if (nextMode === selectedMode) {
+            syncModeUrl(selectedMode);
+            return;
+          }
+
+          closeBestiaryPopup();
+          closeHunterDetail();
+          closeFilterMenu();
+
+          if (cfg.transition.async) {
+            tab.setAttribute("aria-busy", "true");
+            isModeSwitching = true;
+            try {
+              await loadModeData(nextMode);
+            } catch (error) {
+              isModeSwitching = false;
+              window.location.href = targetUrl;
+              return;
+            } finally {
+              tab.removeAttribute("aria-busy");
+            }
+          }
+
+          if (cfg.transitionBgUrl && typeof CascadeTransition !== "undefined") {
+            isModeSwitching = true;
+            CascadeTransition.run({
+              bgImageUrl: cfg.transitionBgUrl,
+              applySwap: () => {
+                applyModeEntries(nextMode, { syncUrl: true });
+              },
+              done: () => {
+                isModeSwitching = false;
+                applyHunterStagger();
+              }
+            });
+            return;
+          }
+
+          const flipTarget = cfg.transition.flipTarget ? cfg.transition.flipTarget(nextMode) : "";
+          const extra = flipTarget ? ["is-bestiary-game-switching", `is-bestiary-flipping-to-${flipTarget}`] : [];
+          isModeSwitching = true;
+
+          if (flipTarget) {
+            Array.from(hunterList.querySelectorAll(".bestiary-hunter-item")).forEach((item) => {
+              item.style.setProperty("--tab-flip-delay", "0ms");
+            });
+          }
+
+          document.body.classList.remove(...FLIP_CLASSES);
+          void document.body.offsetWidth;
+          document.body.classList.add("is-bestiary-tab-transitioning", ...extra, "is-bestiary-flip-out");
+
+          if (!flipTarget) {
+            window.setTimeout(finishTransition, cfg.transition.inDelay);
+          }
+
+          window.setTimeout(() => {
+            document.body.classList.remove("is-bestiary-flip-out");
+            document.body.classList.add("is-bestiary-flip-in-prep");
+            requestAnimationFrame(() => {
+              applyModeEntries(nextMode, { syncUrl: true });
+              if (flipTarget) {
+                Array.from(hunterList.querySelectorAll(".bestiary-hunter-item")).forEach((item) => {
+                  item.style.setProperty("--tab-flip-delay", "0ms");
+                });
+              }
+              requestAnimationFrame(() => {
+                if (flipTarget) {
+                  document.body.classList.remove(
+                    "is-bestiary-game-switching",
+                    "is-bestiary-flipping-to-dofus",
+                    "is-bestiary-flipping-to-wakfu",
+                    "is-bestiary-flip-in"
+                  );
+                  document.body.classList.remove("is-bestiary-flip-in-prep");
+                  document.body.classList.add(
+                    "is-bestiary-game-switching",
+                    flipTarget === "wakfu" ? "is-bestiary-flipping-to-dofus" : "is-bestiary-flipping-to-wakfu",
+                    "is-bestiary-flip-in"
+                  );
+                  window.setTimeout(finishTransition, cfg.transition.inDelay);
+                } else {
+                  document.body.classList.remove("is-bestiary-flip-in-prep");
+                  document.body.classList.add("is-bestiary-flip-in");
+                }
+              });
+            });
+          }, cfg.transition.outDelay);
+        });
+      });
+    };
+
+    turnButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        resetFilterState();
+        turnSpread(button.dataset.bestiaryTurn);
+      });
+    });
+
+    window.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowLeft") {
+        resetFilterState();
+        turnSpread("left");
+      } else if (event.key === "ArrowRight") {
+        resetFilterState();
+        turnSpread("right");
+      }
+    });
+
+    const openEntryBySlug = async (slug) => {
+      const targetSlug = normalize(slug).replace(/\s+/g, "-");
+      if (!targetSlug) return;
+
+      const findEntry = (mode) => {
+        const modeData = modeEntries.get(mode);
+        return modeData?.entries?.find((entry) => entry.slug === targetSlug) || null;
+      };
+
+      let entry = findEntry(selectedMode);
+      let entryMode = selectedMode;
+
+      if (!entry) {
+        for (const mode of cfg.modes || []) {
+          if (mode === selectedMode) continue;
+          let candidate = findEntry(mode);
+          if (!candidate) {
+            try {
+              await loadModeData(mode);
+              candidate = findEntry(mode);
+            } catch {
+              candidate = null;
+            }
+          }
+          if (candidate) {
+            entry = candidate;
+            entryMode = mode;
+            break;
+          }
+        }
+      }
+
+      if (!entry) return;
+
+      if (entryMode !== selectedMode) {
+        applyModeEntries(entryMode, { syncUrl: false });
+      }
+
+      updateHunterDetail(entry.index, { mode: entryMode, side: entry.index % 2 === 0 ? "left" : "right" });
+      openBestiaryPopup(entry);
+    };
+
+    const initialHashMode = cfg.modeFromHash ? cfg.modeFromHash(window.location.hash) : "";
+
+    if (initialHashMode && initialHashMode !== selectedMode) {
+      loadModeData(initialHashMode)
+        .then(() => applyModeEntries(initialHashMode, { syncUrl: true }))
+        .catch(() => {
+          populateFilterMenu();
+          populateHunterList();
+          setActiveModeTab();
+        });
+    } else {
+      populateFilterMenu();
+      populateHunterList();
+      setActiveModeTab();
+    }
+    setupTabTransition();
+
+    const initialSlug = (() => {
+      const hash = window.location.hash || "";
+      if (!hash || initialHashMode) return "";
+      return decodeURIComponent(hash.slice(1)).trim();
+    })();
+    if (initialSlug) openEntryBySlug(initialSlug);
+
+    window.addEventListener("hashchange", () => {
+      const hash = window.location.hash || "";
+      const hashMode = cfg.modeFromHash ? cfg.modeFromHash(hash) : "";
+
+      closeBestiaryPopup();
+
+      if (hashMode) {
+        if (hashMode === selectedMode) return;
+        loadModeData(hashMode)
+          .then(() => applyModeEntries(hashMode, { syncUrl: false }))
+          .catch(() => {});
+        return;
+      }
+
+      const slug = decodeURIComponent(hash.slice(1)).trim();
+      if (slug) openEntryBySlug(slug);
+    });
+
+    if (filterToggle && filter) {
+      filterToggle.addEventListener("click", (event) => {
+        event.preventDefault();
+        if (filter.classList.contains("is-open")) {
+          closeFilterMenu();
+        } else {
+          openFilterMenu();
+        }
+      });
+    }
+
+    filterMenu?.addEventListener("click", (event) => {
+      const item = event.target.closest(".bestiary-filter-item");
+      if (!item) return;
+
+      const value = item.dataset.value || "";
+      searchInputs.forEach((input) => {
+        input.value = "";
+      });
+      updateCount("");
+
+      if (!value) {
+        setFilterLabel("Toutes");
+        setActiveFilterItem("");
+        showEntry(0, { keepFilterLabel: true });
+      } else {
+        showEntry(Number(value));
+      }
+
+      closeFilterMenu();
+    });
+
+    hunterList?.addEventListener("click", (event) => {
+      const item = event.target.closest(".bestiary-hunter-item");
+      if (!item) return;
+      const itemCenter = item.getBoundingClientRect().left + item.getBoundingClientRect().width / 2;
+      const side = itemCenter > window.innerWidth / 2 ? "left" : "right";
+      closeHunterDetail();
+      updateHunterDetail(Number(item.dataset.index || 0), { mode: item.dataset.mode, side });
+      openBestiaryPopup(entries[selectedHunterIndex]);
+    });
+
+    hunterClose?.addEventListener("click", closeHunterDetail);
+
+    hunterPrev?.addEventListener("click", () => {
+      if (hunterIndexPage <= 0) return;
+      hunterIndexPage -= 1;
+      const nextIndex = hunterIndexPage * hunterPageSize;
+      renderHunterPage(nextIndex);
+      updateHunterDetail(nextIndex);
+    });
+
+    hunterNext?.addEventListener("click", () => {
+      if (hunterIndexPage >= getHunterPageCount() - 1) return;
+      hunterIndexPage += 1;
+      const nextIndex = hunterIndexPage * hunterPageSize;
+      renderHunterPage(nextIndex);
+      updateHunterDetail(nextIndex);
+    });
+
+    hunterOpen?.addEventListener("click", (event) => {
+      event.preventDefault();
+    });
+
+    searchInputs.forEach((input) => {
+      input.addEventListener("input", (event) => {
+        syncSearchInputs(event.currentTarget);
+        applySearch();
+      });
+    });
+
+    document.addEventListener("click", (event) => {
+      if (!event.target.closest("[data-bestiary-filter]")) closeFilterMenu();
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        if (popupVarieties && !popupVarieties.hidden) {
+          closeVarietiesView();
+        } else {
+          closeBestiaryPopup();
+          closeHunterDetail();
+          closeFilterMenu();
+        }
+        return;
+      }
+      if (!popup?.hidden && (event.key === "ArrowLeft" || event.key === "ArrowRight")) {
+        event.preventDefault();
+        openAdjacentEntry(event.key === "ArrowLeft" ? -1 : 1);
+      }
+    });
+
+    window.addEventListener("resize", applyHunterStagger);
+    window.addEventListener("load", () => {
+      lockHunterTileScroll();
+      applyHunterStagger();
+    });
+
+    renderSpread();
+    syncLayoutMode();
+    applyRandomModeTabImages();
+    cfg.modes.forEach((mode) => {
+      if (!modeEntries.has(mode)) {
+        loadModeData(mode)
+          .then(() => applyRandomModeTabImage(mode))
+          .catch(() => {});
+      }
+    });
+    setTimeout(() => {
+      lockHunterTileScroll();
+      applyHunterStagger();
+    }, 0);
+    mobileMedia.addEventListener("change", syncLayoutMode);
+  };
+})();

@@ -1,0 +1,43 @@
+/* Splash Dle : styles du mode quotidien. */
+.splash-dle-page .splash-main{width:min(900px,calc(100% - 2rem));}
+.splash-dle-page .dle-intro{max-width:760px;margin-inline:auto;text-align:center;}
+.splash-topline{display:flex;align-items:center;justify-content:flex-start;}
+.splash-kicker{margin:0 0 .25rem;color:var(--gold-light);font:700 .66rem/1.2 "Cinzel",serif;letter-spacing:.16em;text-transform:uppercase;}
+.splash-game{width:min(720px,100%);margin:1.8rem auto 0;padding:clamp(.85rem,2vw,1.25rem);border:1px solid rgba(232,201,122,.34);background:linear-gradient(145deg,rgba(14,15,23,.96),rgba(6,7,12,.96));box-shadow:0 30px 90px rgba(0,0,0,.55);}
+.splash-frame{position:relative;width:100%;aspect-ratio:16/10;overflow:hidden;border:1px solid rgba(232,201,122,.28);background:#090a10;isolation:isolate;}
+.splash-frame>img{width:100%;height:100%;object-fit:cover;transition:opacity .22s ease,filter .35s ease;filter:saturate(.92) contrast(1.05);}
+.splash-vignette{position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 80px 20px rgba(0,0,0,.45);background:linear-gradient(180deg,rgba(0,0,0,.08),transparent 60%,rgba(0,0,0,.24));}
+.splash-level{position:absolute;right:.7rem;bottom:.65rem;padding:.32rem .55rem;border:1px solid rgba(232,201,122,.28);background:rgba(5,6,10,.76);color:#f7e8bd;font:700 .62rem/1 "Cinzel",serif;letter-spacing:.1em;text-transform:uppercase;backdrop-filter:blur(5px);}
+.splash-hint{margin:.8rem 0 0;text-align:center;color:var(--text-muted);font-style:italic;}
+.splash-search{margin:1rem 0 0;padding:0;border:0;background:none;box-shadow:none;}
+.splash-search>label{text-align:center;}
+.splash-dle-page .dle-suggestions{top:auto;bottom:calc(100% + 1px);max-height:260px;box-shadow:0 -24px 62px rgba(0,0,0,.48);}
+.splash-dle-page .dle-suggestion{grid-template-columns:minmax(0,1fr);padding:.42rem .65rem;}
+.splash-attempts{width:min(720px,100%);margin:1rem auto 0;}
+.splash-guesses{display:grid;gap:.5rem;}
+.splash-guess{display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:.75rem;padding:.5rem .7rem;border:1px solid rgba(232,201,122,.18);background:rgba(8,9,15,.82);animation:splash-in .25s ease both;}
+.splash-guess img{width:44px;height:44px;object-fit:cover;border:1px solid rgba(232,201,122,.2);}
+.splash-guess strong{color:#fff7df;font-family:"Cinzel",serif;font-size:.82rem;}
+.splash-guess span{font-family:"Cinzel",serif;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;}
+.splash-guess.is-wrong span{color:#e58c83}
+.splash-guess.is-correct span{color:#73d8b5}
+.splash-dle-page .dle-found-today{margin-top:1rem}
+.splash-dle-page .dle-yesterday-character{text-align:center;}
+.splash-win-image{width:min(300px,100%);height:180px;object-fit:cover;}
+
+@keyframes splash-in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+
+@media(max-width:640px){
+  .splash-dle-page .splash-main{width:min(100% - 1rem,900px)}
+  .splash-game{padding:.6rem}
+  .splash-frame{aspect-ratio:4/3}
+  .splash-search .dle-search-line{gap:.55rem}
+  .splash-guess{grid-template-columns:38px minmax(0,1fr) auto;padding:.45rem}
+  .splash-guess img{width:38px;height:38px}
+  .splash-guess strong{font-size:.72rem}
+  .splash-guess span{font-size:.58rem}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .splash-frame>img,.splash-guess{transition:none;animation:none}
+}

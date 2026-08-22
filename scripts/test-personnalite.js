@@ -66,7 +66,7 @@ const characters = [
     archetype: 'Le survivant au cœur tendre',
     href: '../personnages/ruel-stroud',
     image: '../../assets/personnages/cartes/ruel-stroud.webp',
-    traits: ['Enutrof', 'Instinct', 'Attachement'],
+    traits: ['Énutrof', 'Instinct', 'Attachement'],
     vector: { cœur: 3, action: 2, sagesse: 3, ambition: 3, ombre: 1, mystere: 0, liberte: 4, devoir: 2, chaos: 1, lien: 3 },
     text: "Vous avez le sens du réel, parfois rude, souvent drôle malgré vous. Comme Ruel, vous savez survivre, négocier, râler, puis rester quand cela compte vraiment."
   },
@@ -404,7 +404,7 @@ characters.push(
     archetype: 'Le foyer qui tient bon',
     href: '../personnages/alibert',
     image: '../../assets/personnages/cartes/alibert.webp',
-    traits: ['Enutrof', 'Tendresse', 'Accueil'],
+    traits: ['Énutrof', 'Tendresse', 'Accueil'],
     vector: { cœur: 5, action: 2, sagesse: 4, ambition: 1, ombre: 0, mystere: 0, liberte: 2, devoir: 4, chaos: 0, lien: 5 },
     text: "Vous êtes de ceux qui rendent le monde habitable. Comme Alibert, votre grandeur se voit dans les gestes simples, la fidélité et cette chaleur qui donne aux autres un endroit où revenir."
   },
@@ -414,7 +414,7 @@ characters.push(
     archetype: "L'amour devenu manque",
     href: '../personnages/arpagone',
     image: '../../assets/personnages/cartes/arpagone.webp',
-    traits: ['Enutrof', 'Blessure', 'Attachement'],
+    traits: ['Énutrof', 'Blessure', 'Attachement'],
     vector: { cœur: 4, action: 2, sagesse: 3, ambition: 4, ombre: 3, mystere: 2, liberte: 1, devoir: 2, chaos: 3, lien: 4 },
     text: "Vous aimez fort, parfois au point de garder les cicatrices ouvertes. Comme Arpagone, vous pouvez transformer une perte en moteur, quitte à marcher longtemps avec elle."
   },
@@ -474,7 +474,7 @@ characters.push(
     archetype: 'La foi qui complote',
     href: '../personnages/echo',
     image: '../../assets/personnages/cartes/echo.webp',
-    traits: ['Eniripsa', 'Secret', 'Idéal'],
+    traits: ['Éniripsa', 'Secret', 'Idéal'],
     vector: { cœur: 3, action: 2, sagesse: 4, ambition: 5, ombre: 4, mystere: 5, liberte: 2, devoir: 4, chaos: 3, lien: 3 },
     text: "Vous savez attendre, soigner, convaincre et dissimuler. Comme Echo, vous pouvez servir une cause avec douceur en surface et une stratégie redoutable en dessous."
   },
@@ -1019,16 +1019,6 @@ characters.push(
     text: "Vous aimez que la force ait du style. Comme Khan Karkass, vous transformez l'affrontement en scène, avec une énergie qui veut être vue autant que ressentie."
   },
   {
-    id: 'lance-originelle',
-    name: 'Lance Originelle',
-    archetype: 'Le serment premier',
-    href: '../personnages/lance-originelle',
-    image: '../../assets/personnages/cartes/lance-originelle.webp',
-    traits: ['Relique', 'Devoir', 'Origine'],
-    vector: { cœur: 2, action: 4, sagesse: 5, ambition: 2, ombre: 1, mystere: 5, liberte: 0, devoir: 5, chaos: 1, lien: 3 },
-    text: "Vous êtes attiré par ce qui fonde les choses. Comme la Lance Originelle, vous représentez la promesse ancienne, la ligne tenue et la puissance qui ne sert qu'un sens précis."
-  },
-  {
     id: 'maude',
     name: 'Maude',
     archetype: 'La curiosité lumineuse',
@@ -1521,8 +1511,12 @@ const shareModal = document.querySelector('[data-share-modal]');
 const closeShareModalButtons = document.querySelectorAll('[data-close-share-modal]');
 const generatedShareImage = document.querySelector('[data-generated-share-image]');
 const shareXButton = document.querySelector('[data-share-x]');
+const shareDiscordButton = document.querySelector('[data-share-discord]');
 const downloadShareCardButton = document.querySelector('[data-download-share-card]');
 const shareModalStatus = document.querySelector('[data-share-modal-status]');
+const howtoOpenButtons = document.querySelectorAll('[data-howto-open]');
+const howtoModal = document.querySelector('[data-howto-modal]');
+const howtoCloseButtons = document.querySelectorAll('[data-howto-close]');
 
 let questionIndex = 0;
 let playerVector = createEmptyVector();
@@ -2361,6 +2355,25 @@ function renderResultFromRoute() {
   return true;
 }
 
+function openHowto() {
+  if (!howtoModal) {
+    return;
+  }
+  howtoModal.hidden = false;
+  document.body.classList.add('howto-open');
+}
+
+function closeHowto() {
+  if (!howtoModal) {
+    return;
+  }
+  howtoModal.hidden = true;
+  document.body.classList.remove('howto-open');
+}
+
+howtoOpenButtons.forEach((button) => button.addEventListener('click', openHowto));
+howtoCloseButtons.forEach((button) => button.addEventListener('click', closeHowto));
+
 startButton.addEventListener('click', startTest);
 resetButtons.forEach((button) => button.addEventListener('click', resetTest));
 previousQuestionButton.addEventListener('click', goToPreviousQuestion);
@@ -2375,8 +2388,17 @@ downloadShareCardButton.addEventListener('click', async () => {
   }
 });
 shareXButton.addEventListener('click', shareOnX);
+if (shareDiscordButton) {
+  shareDiscordButton.addEventListener('click', shareOnDiscord);
+}
 document.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape' && shareModal && !shareModal.hidden) {
+  if (event.key !== 'Escape') {
+    return;
+  }
+  if (howtoModal && !howtoModal.hidden) {
+    closeHowto();
+  }
+  if (shareModal && !shareModal.hidden) {
     closeShareModal();
   }
 });

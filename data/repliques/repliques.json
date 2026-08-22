@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "q001",
+    "character": "Tristepin",
+    "slug": "tristepin",
+    "aliases": [
+      "Tristepin"
+    ],
+    "quote": "Je ne meurs pas… je rentre dans la légende.",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/S01E25_TRISTEPIN_01.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 25,
+    "timestampStart": "18:44",
+    "timestampEnd": "18:48",
+    "availableFrom": "2026-01-01"
+  },
+  {
+    "id": "q002",
+    "character": "Nox",
+    "slug": "nox",
+    "aliases": [
+      "Nox"
+    ],
+    "quote": "20 minutes… Tout ce Wakfu dépensé pour faire un bond de 20 minutes dans le temps.",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/S01E26_NOX_01.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 26,
+    "timestampStart": "16:23",
+    "timestampEnd": "16:27",
+    "availableFrom": "2026-01-01"
+  },
+  {
+    "id": "q003",
+    "character": "Dieu Enutrof",
+    "slug": "dieu-enutrof",
+    "aliases": [
+      "Dieu Enutrof",
+      "Dieu Énutrof",
+      "Énutrof"
+    ],
+    "quote": "Deux fois zéro, ça fait toujours zéro. Tu peux toujours courir, vieille carne.",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/S01E17_DIEU-ENUTROF_01.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 16,
+    "timestampStart": "12:58",
+    "timestampEnd": "13:04",
+    "availableFrom": "2026-01-01"
+  },
+  {
+    "id": "q004",
+    "character": "Amalia",
+    "slug": "amalia-sheran-sharm",
+    "aliases": [
+      "Amalia",
+      "Amalia Sheran Sharm"
+    ],
+    "quote": "Je suis là et je resterai toujours là pour toi parce que tu es mon ami, mais ne compte pas sur moi pour t’aider à poursuivre des chimères.",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/S02E01_AMALIA-SHERAN-SHARM_01.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 1,
+    "timestampStart": "08:19",
+    "timestampEnd": "08:26",
+    "availableFrom": "2026-01-01"
+  },
+  {
+    "id": "q005",
+    "character": "Smisse",
+    "slug": "remington-smisse",
+    "aliases": [
+      "Smisse",
+      "Remington Smisse",
+      "Remington"
+    ],
+    "quote": "Il n’y a que deux manières de t’en sortir : la bonne, en douceur et sans casse, ou la mienne, avec douleur en masse.",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/S02E01_REMINGTON-SMISSE_01.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 1,
+    "timestampStart": "12:51",
+    "timestampEnd": "12:57",
+    "availableFrom": "2026-01-01"
+  },
+  {
+    "id": "q006",
+    "character": "Qilby",
+    "slug": "qilby",
+    "aliases": [
+      "Qilby"
+    ],
+    "quote": "Ensuite, je te laisserai passer quelques milliers d’années ici. Tu verras, on finit par devenir complètement fou.",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/S02E25_QILBY_01.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 25,
+    "timestampStart": "22:55",
+    "timestampEnd": "23:02",
+    "availableFrom": "2026-01-01"
+  },
+  {
+    "id": "q007",
+    "character": "Rubilax",
+    "slug": "rubilax",
+    "aliases": [
+      "Rubilax"
+    ],
+    "quote": "Silence ! Ou je vous jette tous au fond de la mer !",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/S02E02_RUBILAX_01.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 2,
+    "timestampStart": "18:47",
+    "timestampEnd": "18:52",
+    "availableFrom": "2026-01-01"
+  },
+  {
+    "id": "q008",
+    "character": "Grougaloragran",
+    "slug": "grougaloragran",
+    "aliases": [
+      "Grougaloragran"
+    ],
+    "quote": "Ceux qui vivent dans la haine disparaissent dans la haine.",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/S02E17_GROUGALORAGRAN_01.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 17,
+    "timestampStart": "13:35",
+    "timestampEnd": "13:40",
+    "availableFrom": "2026-01-01"
+  },
+  {
+    "id": "q009",
+    "character": "Corbeau Noir",
+    "slug": "kabrok",
+    "aliases": [
+      "Corbeau Noir",
+      "Kabrok"
+    ],
+    "quote": "Je suis un aventurier, pas un marchand.",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/S01E03_KABROK_01.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 3,
+    "timestampStart": "16:55",
+    "timestampEnd": "17:00",
+    "availableFrom": "2026-01-01"
+  },
+  {
+    "id": "q010",
+    "character": "Yugo",
+    "slug": "yugo",
+    "aliases": [
+      "Yugo"
+    ],
+    "quote": "Et pour cela, vous avez déclenché une guerre ! Vous avez envoyé votre peuple au massacre !",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/S02E25_YUGO_01.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 26,
+    "timestampStart": "15:59",
+    "timestampEnd": "16:05",
+    "availableFrom": "2026-01-01"
+  },
+  {
+    "id": "q011",
+    "character": "Alibert",
+    "slug": "alibert",
+    "aliases": [
+      "Alibert"
+    ],
+    "quote": "Bah ça alors, il suffisait juste de raccrocher ma pelle pour enfin trouver mon fabuleux trésor.",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/S01E01_ALIBERT_01.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 1,
+    "timestampStart": "09:43",
+    "timestampEnd": "09:54",
+    "availableFrom": "2026-08-14"
+  },
+  {
+    "id": "q012",
+    "character": "Rubilax",
+    "slug": "rubilax",
+    "aliases": [
+      "Rubilax"
+    ],
+    "quote": "On a autre chose à faire, le carnage, c’est l’heure du carnage !",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/S01E01_RUBILAX_01.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 1,
+    "timestampStart": "18:27",
+    "timestampEnd": "18:33",
+    "availableFrom": "2026-08-14"
+  },
+  {
+    "id": "q013",
+    "character": "Chêne Mou",
+    "slug": "chene-mou",
+    "aliases": [
+      "Chêne Mou"
+    ],
+    "quote": "Des machines sont venues, elles ont brûlé mon cœur et volé la sève de mes petits frères.",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/S01E02_CHENE-MOU_01.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 2,
+    "timestampStart": "15:04",
+    "timestampEnd": "15:11",
+    "availableFrom": "2026-08-14"
+  },
+  {
+    "id": "q014",
+    "character": "Miranda",
+    "slug": "miranda",
+    "aliases": [
+      "Miranda"
+    ],
+    "quote": "Je croyais que tu avais arrêté de collectionner, que l’aventure, c’était moi maintenant.",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/S01E03_MIRANDA_01.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 3,
+    "timestampStart": "21:09",
+    "timestampEnd": "21:13",
+    "availableFrom": "2026-08-14"
+  },
+  {
+    "id": "q015",
+    "character": "Miss Moche",
+    "slug": "les-miss-moches",
+    "aliases": [
+      "Miss Moche",
+      "Les Miss Moches"
+    ],
+    "quote": "Partez, preux chevalier, ne vous souciez pas de nous. Je préfère vous inspirer du dégoût par mon apparence plutôt que par la noirceur de mon âme.",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/S01E04_MISS-MOCHE_01.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 4,
+    "timestampStart": "20:25",
+    "timestampEnd": "20:34",
+    "availableFrom": "2026-08-14"
+  },
+  {
+    "id": "q016",
+    "character": "Évangelyne",
+    "slug": "evangelyne",
+    "aliases": [
+      "Évangelyne",
+      "Evangelyne"
+    ],
+    "quote": "Alors tu vas rire… Du coup, je lui ai dit ce que je pensais vraiment : qu’elle ressemblait à un bouftou.",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/S01E06_EVANGELYNE_01.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 6,
+    "timestampStart": "01:33",
+    "timestampEnd": "01:38",
+    "availableFrom": "2026-08-14"
+  },
+  {
+    "id": "q017",
+    "character": "Ombrage",
+    "slug": "ombrage",
+    "aliases": [
+      "Ombrage"
+    ],
+    "quote": "Cet imbécile est tombé amoureux de moi, sa solitude a causé sa perte.",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/S01E06_OMBRAGE_01.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 6,
+    "timestampStart": "16:55",
+    "timestampEnd": "17:00",
+    "availableFrom": "2026-08-14"
+  },
+  {
+    "id": "q018",
+    "character": "Vampyro",
+    "slug": "vampyro",
+    "aliases": [
+      "Vampyro"
+    ],
+    "quote": "Dis-moi, mon amour, que peuvent-ils faire contre tant de puissance ? Je me le demande.",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/S01E06_VAMPYRO_01.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 6,
+    "timestampStart": "18:20",
+    "timestampEnd": "18:28",
+    "availableFrom": "2026-08-14"
+  },
+  {
+    "id": "q019",
+    "character": "Xav le Boulanger",
+    "slug": "xav-le-boulanger",
+    "aliases": [
+      "Xav le Boulanger"
+    ],
+    "quote": "Les odeurs font comme une mélodie et quand elles te donnent la chair de poule, tu sais que c’est le moment.",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/S01E08_XAV-LE-BOULANGER_01.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 8,
+    "timestampStart": "18:30",
+    "timestampEnd": "18:37",
+    "availableFrom": "2026-08-14"
+  },
+  {
+    "id": "q020",
+    "character": "Kriss la Krass",
+    "slug": "kriss-la-krass",
+    "aliases": [
+      "Kriss la Krass"
+    ],
+    "quote": "C’est pas bon ça, pas bon du tout. Il faut que je trouve un truc, sinon mon public va décrocher. À vaincre sans péril, on triomphe sans gloire.",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/S01E12_KRISS-LA-KRASS_01.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 12,
+    "timestampStart": "04:11",
+    "timestampEnd": "04:18",
+    "availableFrom": "2026-08-14"
+  },
+  {
+    "id": "q021",
+    "character": "Ruel",
+    "slug": "ruel-stroud",
+    "aliases": [
+      "Ruel",
+      "Ruel Stroud"
+    ],
+    "quote": "Ah oui, c’était quoi déjà ? Sois le feu et la terre, l’eau…",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/q021.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 9,
+    "timestampStart": "11:43",
+    "timestampEnd": "11:48",
+    "availableFrom": "2026-01-01"
+  },
+  {
+    "id": "q022",
+    "character": "Grufon",
+    "slug": "gruffon",
+    "aliases": [
+      "Grufon",
+      "Gruffon"
+    ],
+    "quote": "Là où la terrifiante Ombrage et le puissant Rubilax ont tous deux échoué",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/q022.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 13,
+    "timestampStart": "18:30",
+    "timestampEnd": "18:34",
+    "availableFrom": "2026-01-01"
+  },
+  {
+    "id": "q023",
+    "character": "Adamaï",
+    "slug": "adamai",
+    "aliases": [
+      "Adamaï"
+    ],
+    "quote": "Retrouver ta famille, comme c’est sympathique. Pas de panique, je m’explique.",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/q023.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 15,
+    "timestampStart": "08:53",
+    "timestampEnd": "08:57",
+    "availableFrom": "2026-01-01"
+  },
+  {
+    "id": "q024",
+    "character": "Ruel",
+    "slug": "ruel-stroud",
+    "aliases": [
+      "Ruel",
+      "Ruel Stroud"
+    ],
+    "quote": "Vous savez, de nos jours, c’est tellement plus pratique de payer par carte, faut pas se priver.",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/q024.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 18,
+    "timestampStart": "09:55",
+    "timestampEnd": "10:00",
+    "availableFrom": "2026-01-01"
+  },
+  {
+    "id": "q025",
+    "character": "Prince Armand",
+    "slug": "armant-sheran-sharm",
+    "aliases": [
+      "Armand",
+      "Prince Armand",
+      "Armant Sheran Sharm"
+    ],
+    "quote": "Oh, quelle déception. Et moi qui pensais que les chevaliers Iop se comportaient toujours avec courtoisie.",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/q025.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 19,
+    "timestampStart": "12:47",
+    "timestampEnd": "12:53",
+    "availableFrom": "2026-01-01"
+  },
+  {
+    "id": "q026",
+    "character": "Goultard",
+    "slug": "goultard",
+    "aliases": [
+      "Goultard"
+    ],
+    "quote": "Le fait que tu sois bête, c’est ça qui te rend digne d’être mon disciple.",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/q026.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 22,
+    "timestampStart": "11:03",
+    "timestampEnd": "11:07",
+    "availableFrom": "2026-01-01"
+  },
+  {
+    "id": "q027",
+    "character": "Nox",
+    "slug": "nox",
+    "aliases": [
+      "Nox"
+    ],
+    "quote": "Par […], le dragonnet revient tout seul se jeter dans la gueule du Meulou. C’est vraiment la cerise sur le gâteau.",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/q027.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 24,
+    "timestampStart": "07:06",
+    "timestampEnd": "07:13",
+    "availableFrom": "2026-01-01"
+  },
+  {
+    "id": "q028",
+    "character": "Roi Sadida",
+    "slug": "roi-sheran-sharm",
+    "aliases": [
+      "Roi Sadida",
+      "Roi Sheran Sharm"
+    ],
+    "quote": "Hâtez-vous, guerrier ! Votre princesse se bat pour nous et elle ne tiendra pas éternellement. Il n’y a pas une minute à perdre. Sus à l’ennemi !",
+    "hint": "Wakfu — Saison 1",
+    "audio": "/assets/audio/repliques/q028.ogg",
+    "series": "Wakfu",
+    "season": 1,
+    "media": "Saison 1",
+    "episode": 25,
+    "timestampStart": "11:57",
+    "timestampEnd": "12:06",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q029",
+    "character": "Rushu",
+    "slug": "rushu",
+    "aliases": [
+      "Rushu"
+    ],
+    "quote": "Rubi l’abruti, tu as quelque peu changé, non ? Que me vaut ce déplaisir ?",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/q029.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 4,
+    "timestampStart": "08:29",
+    "timestampEnd": "08:35",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q030",
+    "character": "Qilby",
+    "slug": "qilby",
+    "aliases": [
+      "Qilby"
+    ],
+    "quote": "Déesse… il y a si longtemps. Combien de temps a passé ?",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/q030.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 6,
+    "timestampStart": "11:59",
+    "timestampEnd": "12:03",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q031",
+    "character": "Moumoune",
+    "slug": "moumoune-stroud",
+    "aliases": [
+      "Moumoune",
+      "Moumoune Stroud"
+    ],
+    "quote": "Ah, mon brave petit, tu as toujours eu le kama sur la main. Ta mère serait fière de toi si elle te voyait.",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/q031.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 7,
+    "timestampStart": "13:07",
+    "timestampEnd": "13:14",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q032",
+    "character": "Chevalier Justice",
+    "slug": "chevalier-justice",
+    "aliases": [
+      "Chevalier Justice"
+    ],
+    "quote": "C’est moi le gentil, tu as vu la taille de mon armure ?",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/q032.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 8,
+    "timestampStart": "09:02",
+    "timestampEnd": "09:05",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q033",
+    "character": "Anathar",
+    "slug": "anathar",
+    "aliases": [
+      "Anathar"
+    ],
+    "quote": "Merci, votre crevure malsaine. Vous remplissez mon cœur d’une fierté écœurante.",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/q033.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 9,
+    "timestampStart": "07:07",
+    "timestampEnd": "07:12",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q034",
+    "character": "Evangelyne (homme)",
+    "slug": "evangelyne",
+    "aliases": [
+      "Évangelyne",
+      "Evangelyne"
+    ],
+    "quote": "Mais non, gros bêta ! L’effet de la potion ne dure que 24 heures, et puis il y a un antidote, il suffit que je prononce un certain mot pour que l’effet cesse.",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/q034.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 11,
+    "timestampStart": "12:44",
+    "timestampEnd": "12:52",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q035",
+    "character": "Prince de Brâkmar",
+    "slug": "prince-de-brakmar",
+    "aliases": [
+      "Prince de Brâkmar"
+    ],
+    "quote": "Le Meuporg… Comment ? Mais ce monstre est en vie ?",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/q035.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 12,
+    "timestampStart": "06:03",
+    "timestampEnd": "06:07",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q036",
+    "character": "Maude",
+    "slug": "maude",
+    "aliases": [
+      "Maude"
+    ],
+    "quote": "Si tu arrives à penser comme une boufballe, alors elle t’obéira.",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/q036.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 12,
+    "timestampStart": "01:27",
+    "timestampEnd": "01:30",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q037",
+    "character": "Pandiego de la Vega",
+    "slug": "pandiego-de-la-vega",
+    "aliases": [
+      "Pandiego de la Vega"
+    ],
+    "quote": "Répartition des tâches : moi, je m’occupe de la recharge ! Et vous, vous pompez !",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/q037.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 13,
+    "timestampStart": "17:21",
+    "timestampEnd": "17:29",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q038",
+    "character": "Wa Wabbit",
+    "slug": "wa-wabbit",
+    "aliases": [
+      "Wa Wabbit"
+    ],
+    "quote": "Mais je l’ai fait par un architecte. Que voulez-vous, je délègue, je suis un monarque moderne, moi.",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/q038.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 15,
+    "timestampStart": "09:19",
+    "timestampEnd": "09:23",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q039",
+    "character": "Bordegann",
+    "slug": "bordegann",
+    "aliases": [
+      "Bordegann"
+    ],
+    "quote": "Et je ne laisserai personne boire l’eau de cette fontaine.",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/q039.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 16,
+    "timestampStart": "04:38",
+    "timestampEnd": "04:42",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q040",
+    "character": "Cléophée",
+    "slug": "cleophee",
+    "aliases": [
+      "Cléophée"
+    ],
+    "quote": "Ouais, et moi j’offre le dessert façon Crâ !",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/q040.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 18,
+    "timestampStart": "06:22",
+    "timestampEnd": "06:24",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q041",
+    "character": "Élaine et Encre Noire",
+    "slug": "elaine-encre-noir",
+    "aliases": [
+      "Élaine et Encre Noire",
+      "Elaine & Encre noir"
+    ],
+    "quote": "Ça va, mis à part certains qui m’ont pris pour une fillette… Mwaaaa ! Mais je crois qu’ils ont retenu la leçon.",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/q041.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 19,
+    "timestampStart": "12:04",
+    "timestampEnd": "12:09",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q042",
+    "character": "Prince Adal",
+    "slug": "prince-adale",
+    "aliases": [
+      "Prince Adal",
+      "Prince Adale"
+    ],
+    "quote": "Peut-être, mais tant que c’est moi qui dirige cette flotte, c’est moi qui décide de qui vit et qui meurt.",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/q042.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 23,
+    "timestampStart": "10:47",
+    "timestampEnd": "10:52",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q043",
+    "character": "Phaéris",
+    "slug": "phaeris",
+    "aliases": [
+      "Phaéris",
+      "Phaeris le puissant"
+    ],
+    "quote": "La folie et la cupidité de ce monde sont sans limites.",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/q043.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 23,
+    "timestampStart": "14:55",
+    "timestampEnd": "14:59",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q044",
+    "character": "Frida Mofette",
+    "slug": "frida-mofette",
+    "aliases": [
+      "Frida Mofette"
+    ],
+    "quote": "Venez voir maman, je vais vous shushuter.",
+    "hint": "Wakfu — Saison 2",
+    "audio": "/assets/audio/repliques/q044.ogg",
+    "series": "Wakfu",
+    "season": 2,
+    "media": "Saison 2",
+    "episode": 25,
+    "timestampStart": "01:13",
+    "timestampEnd": "01:16",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q045",
+    "character": "Élely",
+    "slug": "elely-de-percedal",
+    "aliases": [
+      "Élely",
+      "Elely de Percedal"
+    ],
+    "quote": "Mais là, faudrait que je t’utilise un peu. Faudrait que tu me rendes très, très, très, très forte pour mon premier combat.",
+    "hint": "Wakfu — OAV : La Quête des six Dofus Éliatropes",
+    "audio": "/assets/audio/repliques/q045.ogg",
+    "series": "Wakfu",
+    "season": null,
+    "media": "OAV",
+    "episode": 1,
+    "timestampStart": "30:56",
+    "timestampEnd": "31:00",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q046",
+    "character": "Comte Harebourg",
+    "slug": "comte-harebourg",
+    "aliases": [
+      "Comte Harebourg"
+    ],
+    "quote": "Loin des grandes nations qui nous manipulent, loin des dieux qui n’entendent plus nos prières depuis longtemps, nous serons rois et reines d’une nouvelle génération.",
+    "hint": "Wakfu — OAV : La Quête des six Dofus Éliatropes",
+    "audio": "/assets/audio/repliques/q046.ogg",
+    "series": "Wakfu",
+    "season": null,
+    "media": "OAV",
+    "episode": 1,
+    "timestampStart": "24:49",
+    "timestampEnd": "24:57",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q047",
+    "character": "Ush",
+    "slug": "ush-galesh",
+    "aliases": [
+      "Ush",
+      "Ush Galesh"
+    ],
+    "quote": "Je n’éprouve aucune fierté à avoir le même père que vous, ce dieu stupide qui ne s’est jamais soucié que de lui.",
+    "hint": "Wakfu — OAV : La Quête des six Dofus Éliatropes",
+    "audio": "/assets/audio/repliques/q047.ogg",
+    "series": "Wakfu",
+    "season": null,
+    "media": "OAV",
+    "episode": 2,
+    "timestampStart": "20:12",
+    "timestampEnd": "20:19",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q048",
+    "character": "Atcham",
+    "slug": "atcham-crepin",
+    "aliases": [
+      "Atcham",
+      "Atcham Crépin"
+    ],
+    "quote": "Ah, ça y est, nous y voilà. Encore un de ses jeux crétins dont il a le secret.",
+    "hint": "Wakfu — OAV : La Quête des six Dofus Éliatropes",
+    "audio": "/assets/audio/repliques/q048.ogg",
+    "series": "Wakfu",
+    "season": null,
+    "media": "OAV",
+    "episode": 2,
+    "timestampStart": "20:51",
+    "timestampEnd": "20:57",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q049",
+    "character": "Otomaï",
+    "slug": "otomai",
+    "aliases": [
+      "Otomaï"
+    ],
+    "quote": "J’ai vécu sans lui pendant trop longtemps, créant l’un des pires cataclysmes que le monde ait connus. Croyez-moi, je ne commettrai pas deux fois la même erreur.",
+    "hint": "Wakfu — OAV : La Quête des six Dofus Éliatropes",
+    "audio": "/assets/audio/repliques/q049.ogg",
+    "series": "Wakfu",
+    "season": null,
+    "media": "OAV",
+    "episode": 3,
+    "timestampStart": "40:30",
+    "timestampEnd": "40:38",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q050",
+    "character": "Poo",
+    "slug": "poo",
+    "aliases": [
+      "Poo"
+    ],
+    "quote": "Ha ha ha ! Petite, à chaque fois que tu me manqueras de respect, tu prendras une fessée.",
+    "hint": "Wakfu — Saison 3",
+    "audio": "/assets/audio/repliques/q050.ogg",
+    "series": "Wakfu",
+    "season": 3,
+    "media": "Saison 3",
+    "episode": 2,
+    "timestampStart": "08:40",
+    "timestampEnd": "08:45",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q051",
+    "character": "Coqueline",
+    "slug": "coqueline",
+    "aliases": [
+      "Coqueline"
+    ],
+    "quote": "Je déteste la violence, surtout celle infligée aux animaux. J’ai hâte que nous changions les choses.",
+    "hint": "Wakfu — Saison 3",
+    "audio": "/assets/audio/repliques/q051.ogg",
+    "series": "Wakfu",
+    "season": 3,
+    "media": "Saison 3",
+    "episode": 4,
+    "timestampStart": "18:55",
+    "timestampEnd": "19:05",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q052",
+    "character": "Dark Vlad",
+    "slug": "dark-vlad",
+    "aliases": [
+      "Dark Vlad"
+    ],
+    "quote": "Super papounet est debout ! On va pouvoir continuer à jouer !",
+    "hint": "Wakfu — Saison 3",
+    "audio": "/assets/audio/repliques/q052.ogg",
+    "series": "Wakfu",
+    "season": 3,
+    "media": "Saison 3",
+    "episode": 5,
+    "timestampStart": "01:57",
+    "timestampEnd": "02:02",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q053",
+    "character": "Bump",
+    "slug": "bump",
+    "aliases": [
+      "Bump"
+    ],
+    "quote": "Tout le monde a une culotte, et ça tombe bien pour vous, c’est ce que je veux !",
+    "hint": "Wakfu — Saison 3",
+    "audio": "/assets/audio/repliques/q053.ogg",
+    "series": "Wakfu",
+    "season": 3,
+    "media": "Saison 3",
+    "episode": 7,
+    "timestampStart": "05:15",
+    "timestampEnd": "05:22",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q054",
+    "character": "Arpagone",
+    "slug": "arpagone",
+    "aliases": [
+      "Arpagone"
+    ],
+    "quote": "L’éternité nous appartiendra, l’éternité ainsi que tous les trésors du monde.",
+    "hint": "Wakfu — Saison 3",
+    "audio": "/assets/audio/repliques/q054.ogg",
+    "series": "Wakfu",
+    "season": 3,
+    "media": "Saison 3",
+    "episode": 8,
+    "timestampStart": "22:10",
+    "timestampEnd": "22:15",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q055",
+    "character": "Toxine",
+    "slug": "toxine",
+    "aliases": [
+      "Toxine"
+    ],
+    "quote": "Mais dis-moi, mon beau dragon, je suppose que dans ta liste, c’est moi la psychopathe ?",
+    "hint": "Wakfu — Saison 3",
+    "audio": "/assets/audio/repliques/q055.ogg",
+    "series": "Wakfu",
+    "season": 3,
+    "media": "Saison 3",
+    "episode": 9,
+    "timestampStart": "02:39",
+    "timestampEnd": "02:45",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q056",
+    "character": "Dathura",
+    "slug": "dathura",
+    "aliases": [
+      "Dathura"
+    ],
+    "quote": "Il y a bien longtemps que je n’en fais plus partie. Cela m’étonne que tu connaisses mon nom.",
+    "hint": "Wakfu — Saison 3",
+    "audio": "/assets/audio/repliques/q056.ogg",
+    "series": "Wakfu",
+    "season": 3,
+    "media": "Saison 3",
+    "episode": 9,
+    "timestampStart": "15:09",
+    "timestampEnd": "15:15",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q057",
+    "character": "Sifo",
+    "slug": "sipho",
+    "aliases": [
+      "Sifo",
+      "Sipho"
+    ],
+    "quote": "Il nous a tous sauvés. Avant qu’il ne vienne nous chercher, nous n’étions rien, et il s’apprête à faire de nous les nouveaux dieux.",
+    "hint": "Wakfu — Saison 3",
+    "audio": "/assets/audio/repliques/q057.ogg",
+    "series": "Wakfu",
+    "season": 3,
+    "media": "Saison 3",
+    "episode": 10,
+    "timestampStart": "20:12",
+    "timestampEnd": "20:24",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q058",
+    "character": "Echo",
+    "slug": "echo",
+    "aliases": [
+      "Echo",
+      "Dame Echo"
+    ],
+    "quote": "J’ai bu tes paroles et adhéré à ta cause, mais le pire, c’est que j’ai cru que tu m’aimais.",
+    "hint": "Wakfu — Saison 3",
+    "audio": "/assets/audio/repliques/q058.ogg",
+    "series": "Wakfu",
+    "season": 3,
+    "media": "Saison 3",
+    "episode": 12,
+    "timestampStart": "06:50",
+    "timestampEnd": "06:57",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q059",
+    "character": "Oropo",
+    "slug": "oropo",
+    "aliases": [
+      "Oropo"
+    ],
+    "quote": "Mais sache que, de tous les maux, tu es le pire. Que tes intentions soient bonnes n’y change rien.",
+    "hint": "Wakfu — Saison 3",
+    "audio": "/assets/audio/repliques/q059.ogg",
+    "series": "Wakfu",
+    "season": 3,
+    "media": "Saison 3",
+    "episode": 12,
+    "timestampStart": "10:20",
+    "timestampEnd": "10:23",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q060",
+    "character": "Rasha",
+    "slug": "rasha",
+    "aliases": [
+      "Rasha"
+    ],
+    "quote": "J’ai bien conscience que mon apparence n’est pas des plus effrayantes, aussi je compenserai en étant d’une infinie cruauté.",
+    "hint": "Wakfu — Saison 4",
+    "audio": "/assets/audio/repliques/q060.ogg",
+    "series": "Wakfu",
+    "season": 4,
+    "media": "Saison 4",
+    "episode": 1,
+    "timestampStart": "15:55",
+    "timestampEnd": "16:04",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q061",
+    "character": "Déesse Éliatrope",
+    "slug": "grande-deesse-eliatrope",
+    "aliases": [
+      "Déesse Éliatrope",
+      "La Déesse Éliatrope"
+    ],
+    "quote": "Toi, je vois que tu n’es plus le même. Par amour pour […], je ferai donc comme si nous n’avions pas de passif.",
+    "hint": "Wakfu — Saison 4",
+    "audio": "/assets/audio/repliques/q061.ogg",
+    "series": "Wakfu",
+    "season": 4,
+    "media": "Saison 4",
+    "episode": 2,
+    "timestampStart": "05:32",
+    "timestampEnd": "05:39",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q062",
+    "character": "Nora",
+    "slug": "nora",
+    "aliases": [
+      "Nora"
+    ],
+    "quote": "Je comprends pourquoi vous vous entendez bien avec la princesse des plantes. Vous préférez fuir vos devoirs et parcourir le monde.",
+    "hint": "Wakfu — Saison 4",
+    "audio": "/assets/audio/repliques/q062.ogg",
+    "series": "Wakfu",
+    "season": 4,
+    "media": "Saison 4",
+    "episode": 2,
+    "timestampStart": "17:32",
+    "timestampEnd": "17:38",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q063",
+    "character": "Aurora",
+    "slug": "aurora",
+    "aliases": [
+      "Aurora"
+    ],
+    "quote": "Qui aurait cru que ce mariage arrangé soit le symbole de tant d’amour ?",
+    "hint": "Wakfu — Saison 4",
+    "audio": "/assets/audio/repliques/q063.ogg",
+    "series": "Wakfu",
+    "season": 4,
+    "media": "Saison 4",
+    "episode": 3,
+    "timestampStart": "01:49",
+    "timestampEnd": "01:53",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q064",
+    "character": "Joris",
+    "slug": "joris-jurgen",
+    "aliases": [
+      "Joris",
+      "Joris Jurgen"
+    ],
+    "quote": "Vous êtes nombreux à me connaître, et vous savez que je ne suis plus tout jeune. Et pourtant, du haut de mon grand âge, c’est la première fois de ma vie que je vois un tel rassemblement.",
+    "hint": "Wakfu — Saison 4",
+    "audio": "/assets/audio/repliques/q064.ogg",
+    "series": "Wakfu",
+    "season": 4,
+    "media": "Saison 4",
+    "episode": 4,
+    "timestampStart": "09:30",
+    "timestampEnd": "09:38",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q065",
+    "character": "Reine de Bonta",
+    "slug": "reines-de-bonta",
+    "aliases": [
+      "Reine de Bonta",
+      "Reines de Bonta"
+    ],
+    "quote": "Cela fait des siècles que nous nous passons de vos bons conseils, et vous voudriez nous imposer vos horreurs ?",
+    "hint": "Wakfu — Saison 4",
+    "audio": "/assets/audio/repliques/q065.ogg",
+    "series": "Wakfu",
+    "season": 4,
+    "media": "Saison 4",
+    "episode": 4,
+    "timestampStart": "15:05",
+    "timestampEnd": "15:10",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q066",
+    "character": "Madagaskan",
+    "slug": "madagaskan",
+    "aliases": [
+      "Madagaskan"
+    ],
+    "quote": "Notre réputation est devenue telle que seuls les rois étaient capables de se payer nos services.",
+    "hint": "Wakfu — Saison 4",
+    "audio": "/assets/audio/repliques/q066.ogg",
+    "series": "Wakfu",
+    "season": 4,
+    "media": "Saison 4",
+    "episode": 7,
+    "timestampStart": "02:29",
+    "timestampEnd": "02:35",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q067",
+    "character": "Flopin",
+    "slug": "flopin-de-percedal",
+    "aliases": [
+      "Flopin",
+      "Flopin de Percedal"
+    ],
+    "quote": "Mais je me sens différent. J’ai comme un vide en moi. Au milieu de vous tous qui êtes si exceptionnels, j’arrive pas à trouver ma place.",
+    "hint": "Wakfu — Saison 4",
+    "audio": "/assets/audio/repliques/q067.ogg",
+    "series": "Wakfu",
+    "season": 4,
+    "media": "Saison 4",
+    "episode": 8,
+    "timestampStart": "01:50",
+    "timestampEnd": "01:58",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q068",
+    "character": "Toross Mordal",
+    "slug": "toross-mordal",
+    "aliases": [
+      "Toross Mordal"
+    ],
+    "quote": "Alors, qu’avons-nous là ? En entrée, une petite salade…",
+    "hint": "Wakfu — Saison 4",
+    "audio": "/assets/audio/repliques/q068.ogg",
+    "series": "Wakfu",
+    "season": 4,
+    "media": "Saison 4",
+    "episode": 8,
+    "timestampStart": "15:10",
+    "timestampEnd": "15:17",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q069",
+    "character": "Efrim",
+    "slug": "efrim",
+    "aliases": [
+      "Efrim"
+    ],
+    "quote": "Sa force est aussi sa malédiction. Il s’ennuie, ça le rend incontrôlable, mais croyez-moi, c’est le plus dangereux de tous.",
+    "hint": "Wakfu — Saison 4",
+    "audio": "/assets/audio/repliques/q069.ogg",
+    "series": "Wakfu",
+    "season": 4,
+    "media": "Saison 4",
+    "episode": 9,
+    "timestampStart": "11:13",
+    "timestampEnd": "11:33",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q070",
+    "character": "Nora",
+    "slug": "nora",
+    "aliases": [
+      "Nora"
+    ],
+    "quote": "Vous ne pouvez pas… Pitié, ne me rendez pas responsable de la fin du monde.",
+    "hint": "Wakfu — Saison 4",
+    "audio": "/assets/audio/repliques/q070.ogg",
+    "series": "Wakfu",
+    "season": 4,
+    "media": "Saison 4",
+    "episode": 10,
+    "timestampStart": "07:10",
+    "timestampEnd": "07:15",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q071",
+    "character": "Armand",
+    "slug": "armant-sheran-sharm",
+    "aliases": [
+      "Armand",
+      "Prince Armand",
+      "Armant Sheran Sharm"
+    ],
+    "quote": "Je crois que j’aurai eu le règne le plus court de notre histoire.",
+    "hint": "Wakfu — Saison 4",
+    "audio": "/assets/audio/repliques/q071.ogg",
+    "series": "Wakfu",
+    "season": 4,
+    "media": "Saison 4",
+    "episode": 12,
+    "timestampStart": "19:11",
+    "timestampEnd": "19:14",
+    "availableFrom": "2026-08-19"
+  },
+  {
+    "id": "q072",
+    "character": "Oropo",
+    "slug": "oropo",
+    "aliases": [
+      "Oropo"
+    ],
+    "quote": "Un mal nécessaire pour affaiblir ceux qui nous dirigent.",
+    "hint": "Wakfu — Saison 3",
+    "audio": "/assets/audio/repliques/q072.ogg",
+    "series": "Wakfu",
+    "season": 3,
+    "media": "Saison 3",
+    "episode": 12,
+    "timestampStart": "10:20",
+    "timestampEnd": "10:23",
+    "availableFrom": "2026-08-19"
+  }
+]

@@ -6,8 +6,15 @@
 */
 
 body.groupes-index-page::before {
-  background: url('../../assets/groupes/groupes-background-mechasmes-desature.webp') center / cover no-repeat;
-  opacity: 0.16;
+  background:
+    linear-gradient(180deg, rgba(2, 3, 8, 0.8), rgba(2, 3, 8, 0.88)),
+    radial-gradient(circle at 50% 18%, rgba(0, 0, 0, 0.22), transparent 28rem),
+    url('../../assets/groupes/groupes-background-mechasmes-desature.webp') center / cover no-repeat;
+  opacity: 0.46;
+}
+
+body.groupes-index-page .group-tools {
+  grid-template-columns: minmax(220px, 1fr) minmax(110px, 150px) minmax(110px, 150px) minmax(110px, 150px) minmax(135px, 180px);
 }
 
 .group-filter-button {
@@ -38,19 +45,8 @@ body.groupes-index-page::before {
   outline-offset: 2px;
 }
 
-.groupes-index-page .region-tools {
-  grid-template-columns: minmax(220px, 1fr) auto auto auto auto;
-}
-
-.groupes-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 300px));
-  justify-content: center;
-  gap: clamp(0.7rem, 1.4vw, 1.05rem);
-}
-
 .group-card {
-  min-height: 390px;
+  min-height: 0;
 }
 
 .group-card img {
@@ -147,6 +143,18 @@ body.groupes-index-page::before {
   text-transform: uppercase;
 }
 
+body.groupes-index-page .group-card .character-card-copy {
+  grid-template-rows: auto auto;
+}
+
+body.groupes-index-page .group-card .character-card-copy span {
+  order: 2;
+}
+
+body.groupes-index-page .group-card .character-card-copy strong {
+  order: 1;
+}
+
 body.group-detail-page .region-hero::before {
   filter: saturate(1.02) contrast(1.04);
 }
@@ -186,16 +194,16 @@ body.group-biography-page .region-detail-panel > .back-link {
 }
 
 @media (max-width: 760px) {
-  .groupes-index-page .region-tools {
+  body.groupes-index-page .group-tools {
     grid-template-columns: 1fr 1fr;
   }
 
-  .groupes-index-page .region-search {
+  body.groupes-index-page .group-search {
     grid-column: 1 / -1;
   }
 
   .group-filter-button,
-  .groupes-index-page .region-sort-button {
+  .groupes-index-page .group-sort-button {
     width: 100%;
     min-height: 44px;
     border: 1px solid rgba(201,168,76,0.16);
@@ -205,7 +213,7 @@ body.group-biography-page .region-detail-panel > .back-link {
 }
 
 @media (max-width: 420px) {
-  .groupes-index-page .region-tools {
+  body.groupes-index-page .group-tools {
     grid-template-columns: 1fr;
   }
 }

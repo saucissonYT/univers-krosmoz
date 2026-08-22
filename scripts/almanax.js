@@ -15,17 +15,17 @@
   }
 
   const months = [
-    { name: 'Javian', protector: 'Jiva', slug: 'jiva', image: 'JIVA.webp' },
-    { name: 'Flovor', protector: 'Silvosse', slug: 'silvosse', image: 'SILVOSSE.webp' },
-    { name: 'Martalo', protector: 'Ulgrude', slug: 'ulgrude', image: 'ULGRUDE.webp' },
-    { name: 'Aperirel', protector: 'Silouate', slug: 'silouate', image: 'SILOUATE.webp' },
-    { name: 'Maisial', protector: 'Rosal', slug: 'rosal', image: 'ROSAL.webp' },
-    { name: 'Juinssidor', protector: 'Sumens', slug: 'sumens', image: 'SUMENS.webp' },
-    { name: 'Joullier', protector: 'Hécate', slug: 'hecate', image: 'HECATE.webp' },
-    { name: 'Fraouctor', protector: 'Pouchecot', slug: 'pouchecot', image: 'POUCHECOT.webp' },
-    { name: 'Septange', protector: 'Raval', slug: 'raval', image: 'RAVAL.webp' },
-    { name: 'Octolliard', protector: 'Maïmane', slug: 'maimane', image: 'MAIMANE.webp' },
-    { name: 'Novamaire', protector: 'Brumaire', slug: 'brumaire', image: 'BRUMAIRE.webp' },
+    { name: 'Javian', protector: 'Jiva', slug: 'jiva', image: 'cartes/jiva.webp' },
+    { name: 'Flovor', protector: 'Silvosse', slug: 'silvosse', image: 'cartes/silvosse.webp' },
+    { name: 'Martalo', protector: 'Ulgrude', slug: 'ulgrude', image: 'cartes/ulgrude.webp' },
+    { name: 'Aperirel', protector: 'Silouate', slug: 'silouate', image: 'cartes/silouate.webp' },
+    { name: 'Maisial', protector: 'Rosal', slug: 'rosal', image: 'cartes/rosal.webp' },
+    { name: 'Juinssidor', protector: 'Sumens', slug: 'sumens', image: 'cartes/sumens.webp' },
+    { name: 'Joullier', protector: 'Hécate', slug: 'hecate', image: 'cartes/hecate.webp' },
+    { name: 'Fraouctor', protector: 'Pouchecot', slug: 'pouchecot', image: 'cartes/pouchecot.webp' },
+    { name: 'Septange', protector: 'Raval', slug: 'raval', image: 'cartes/raval.webp' },
+    { name: 'Octolliard', protector: 'Maïmane', slug: 'maimane', image: 'cartes/maimane.webp' },
+    { name: 'Novamaire', protector: 'Brumaire', slug: 'brumaire', image: 'cartes/brumaire.webp' },
     { name: 'Descendre', protector: 'Djaul', slug: 'djaul', image: 'DJAUL-2026.webp' }
   ];
 
@@ -37,13 +37,7 @@
     return { ...entry, month };
   };
 
-  const escapeHtml = (value) => String(value || '').replace(/[&<>"']/g, (character) => ({
-    '&': '&amp;',
-    '<': '&lt;',
-    '>': '&gt;',
-    '"': '&quot;',
-    "'": '&#39;'
-  }[character]));
+  const escapeHtml = (value) => window.KROSMOZ?.helpers?.escapeHtml?.(value) ?? String(value || '');
 
   const cleanEnding = (value) => String(value || '').trim().replace(/(?:\.{3}|…)$/, '.');
 

@@ -8,6 +8,8 @@
 const storySections = Array.from(document.querySelectorAll('[data-story-era]'));
 const compassLinks = Array.from(document.querySelectorAll('[data-compass-era]'));
 const backToTop = document.querySelector('.back-to-top');
+const eventSearch = document.querySelector('#story-event-search');
+const eventOptions = document.querySelector('#story-event-options');
 
 let currentEra = '';
 let syncPending = false;
@@ -59,6 +61,77 @@ window.addEventListener('load', syncReadingState);
 if (backToTop) {
   backToTop.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}
+
+function normalizeStoryValue(value) {
+  return String(value || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[’']/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLocaleLowerCase('fr-FR');
+}
+
+function buildEventTargets() {
+  return Array.from(document.querySelectorAll('.story-chapter h2, .story-event-continuation h3'))
+    .map((title) => {
+      const target = title.closest('.story-chapter, .story-event-continuation');
+      const label = title.textContent.trim();
+
+      return target && label ? {
+        label,
+        key: normalizeStoryValue(label),
+        target
+      } : null;
+    })
+    .filter(Boolean);
+}
+
+if (eventSearch && eventOptions) {
+  const eventTargets = buildEventTargets();
+
+  eventOptions.replaceChildren(...eventTargets.map((eventTarget) => {
+    const option = document.createElement('option');
+    option.value = eventTarget.label;
+    return option;
+  }));
+
+  const scrollToEvent = (target) => {
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
+  const findEventTarget = (value, allowPartial = false) => {
+    const searchKey = normalizeStoryValue(value);
+
+    if (!searchKey) {
+      return null;
+    }
+
+    return eventTargets.find((eventTarget) => eventTarget.key === searchKey)
+      || (allowPartial ? eventTargets.find((eventTarget) => eventTarget.key.includes(searchKey)) : null);
+  };
+
+  eventSearch.addEventListener('change', () => {
+    const eventTarget = findEventTarget(eventSearch.value, true);
+
+    if (eventTarget) {
+      scrollToEvent(eventTarget.target);
+    }
+  });
+
+  eventSearch.addEventListener('keydown', (event) => {
+    if (event.key !== 'Enter') {
+      return;
+    }
+
+    const eventTarget = findEventTarget(eventSearch.value, true);
+
+    if (eventTarget) {
+      event.preventDefault();
+      scrollToEvent(eventTarget.target);
+    }
   });
 }
 

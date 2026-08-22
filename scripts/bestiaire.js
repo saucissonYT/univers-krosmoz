@@ -6,461 +6,209 @@
 */
 
 (function () {
-  const spread = document.querySelector("[data-bestiary-spread]");
-  if (!spread) return;
+  const LOCATION_KEYWORDS = [
+    "Plaines d'Amakna",
+    "Forêt d'Amakna",
+    "Montagne des Craqueleurs",
+    "Montagne des Bworks",
+    "Montagne de la Gragne",
+    "Massif de Cania",
+    "Pics de Cania",
+    "Plaines de Cania",
+    "Village de Gisgoul",
+    "Île de Moon",
+    "Île des Wabbits",
+    "Île d'Otomaï",
+    "Île de Groblak",
+    "Île des Poissons-Lunes",
+    "Île de la Valmeuse",
+    "Île de Sakaï",
+    "Marais d'Ah Min",
+    "Marais des Limbes",
+    "Vallée de GreenGrove",
+    "Abysses de Sufokia",
+    "Monde des Douze",
+    "Amakna",
+    "Astrub",
+    "Bonta",
+    "Brâkmar",
+    "Sufokia",
+    "Tainéla",
+    "Frigost",
+    "Saharach",
+    "Pandala",
+    "Cania",
+    "Gisgoul",
+    "Otomaï",
+    "Ombrage",
+    "Ladrône",
+    "Trouée d'Eni",
+    "Donjon",
+    "Cavernes",
+    "Caverne",
+    "Grotte",
+    "Grottes",
+    "Souterrains",
+    "Mines",
+    "Marais",
+    "Cimetière",
+    "Cimetières",
+    "Tourbière",
+    "Désert",
+    "Plaines",
+    "Plaine",
+    "Forêt",
+    "Forêts",
+    "Campagnes",
+    "Champs",
+    "Montagne",
+    "Village",
+    "Villages",
+    "Rivage",
+    "Rivages",
+    "Côtes",
+    "Littoral",
+    "Lac",
+    "Rivière",
+    "Abysses",
+    "Océan",
+    "Vallée",
+    "Égouts"
+  ];
 
-  let pages = Array.from(spread.querySelectorAll("[data-bestiary-page]"));
-  const turnButtons = Array.from(spread.querySelectorAll("[data-bestiary-turn]"));
-  const searchInputs = Array.from(document.querySelectorAll("[data-bestiary-search]"));
-  const searchInput = searchInputs.find((input) => input.closest(".bestiary-book-search")) || searchInputs[0] || null;
-  const filter = document.querySelector("[data-bestiary-filter]");
-  const filterToggle = filter?.querySelector(".bestiary-filter-toggle");
-  const filterLabel = filterToggle?.querySelector("strong");
-  const filterMenu = filter?.querySelector(".bestiary-filter-menu");
-  const filterCount = document.querySelector("[data-bestiary-filter-count]");
-  const hunter = document.querySelector("[data-bestiary-hunter]");
-  const hunterList = document.querySelector("[data-bestiary-hunter-list]");
-  const hunterDetail = document.querySelector("[data-bestiary-hunter-detail]");
-  const hunterImage = document.querySelector("[data-bestiary-hunter-image]");
-  const hunterNumber = document.querySelector("[data-bestiary-hunter-number]");
-  const hunterTitle = document.querySelector("[data-bestiary-hunter-title]");
-  const hunterKicker = document.querySelector("[data-bestiary-hunter-kicker]");
-  const hunterNature = document.querySelector("[data-bestiary-hunter-nature]");
-  const hunterSummary = document.querySelector("[data-bestiary-hunter-summary]");
-  const hunterOpen = document.querySelector("[data-bestiary-hunter-open]");
-  const hunterPrev = document.querySelector("[data-bestiary-hunter-prev]");
-  const hunterNext = document.querySelector("[data-bestiary-hunter-next]");
-  const hunterPageLabel = document.querySelector("[data-bestiary-hunter-page-label]");
-  const parchmentUrl = "/assets/bestiaire/parcho-page-v1.webp?v=20260605-single";
-  const hunterPageSize = 5;
-  const mobileMedia = window.matchMedia("(max-width: 920px)");
-  let spreadStart = 0;
-  let focusedSide = "left";
-  let selectedHunterIndex = 0;
-  let hunterIndexPage = 0;
+  const GENERIC_LOCATION = "Monde des Douze";
 
-  pages.forEach((page) => {
-    page.style.setProperty("--bestiary-parchment", `url("${parchmentUrl}")`);
-  });
+  const getEntryLocation = (page) => {
+    const explicit = page.dataset.bestiaryLocation?.trim();
+    if (explicit) return explicit;
 
-  const getMaxSpreadStart = () => Math.max(0, pages.length - 2);
-  const clampSpreadStart = (index) => Math.min(Math.max(0, index), getMaxSpreadStart());
+    const text = page.textContent ? page.textContent.replace(/\s+/g, " ") : "";
+    if (!text) return GENERIC_LOCATION;
 
-  const normalize = (value) => (value || "")
-    .toString()
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, " ")
-    .trim();
+    const keywords = [...LOCATION_KEYWORDS].sort((a, b) => b.length - a.length);
+    const sentences = text.split(/(?<=[.!?…])\s+/).map((sentence) => sentence.trim()).filter(Boolean);
 
-  const getEntrySlug = (value) => normalize(value).replace(/\s+/g, "-");
-
-  const toRoman = (value) => {
-    const numerals = [
-      ["M", 1000],
-      ["CM", 900],
-      ["D", 500],
-      ["CD", 400],
-      ["C", 100],
-      ["XC", 90],
-      ["L", 50],
-      ["XL", 40],
-      ["X", 10],
-      ["IX", 9],
-      ["V", 5],
-      ["IV", 4],
-      ["I", 1]
-    ];
-    let remaining = value;
-    let result = "";
-    numerals.forEach(([symbol, number]) => {
-      while (remaining >= number) {
-        result += symbol;
-        remaining -= number;
+    let generic = "";
+    for (const sentence of sentences) {
+      const matches = [];
+      for (const keyword of keywords) {
+        if (keyword === GENERIC_LOCATION) continue;
+        if (matches.some((match) => match.includes(keyword))) continue;
+        const pattern = new RegExp(`\\b${keyword.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i");
+        if (pattern.test(sentence)) {
+          matches.push(keyword);
+          if (matches.length >= 2) break;
+        }
       }
-    });
-    return result;
-  };
-
-  const entries = pages.map((page, index) => {
-    const title = page.querySelector("h2")?.textContent?.trim() || `Fiche ${index + 1}`;
-    const kicker = page.querySelector(".bestiary-kicker")?.textContent?.trim() || "";
-    const image = page.querySelector(".bestiary-illustration img");
-    const paragraphs = Array.from(page.querySelectorAll(".bestiary-scroll p"))
-      .map((paragraph) => paragraph.textContent?.trim())
-      .filter(Boolean);
-    return {
-      index,
-      page,
-      title,
-      kicker,
-      number: "",
-      imageSrc: image?.getAttribute("src") || "",
-      imageAlt: image?.getAttribute("alt") || title,
-      paragraphs,
-      slug: getEntrySlug(title),
-      search: normalize(`${title} ${kicker} ${page.textContent || ""}`)
-    };
-  }).sort((a, b) => a.title.localeCompare(b.title, "fr", { sensitivity: "base" }));
-
-  entries.forEach((entry, index) => {
-    entry.index = index;
-    entry.number = toRoman(index + 1);
-    entry.page.querySelector(".bestiary-page-number")?.replaceChildren(document.createTextNode(entry.number));
-  });
-
-  pages = entries.map((entry) => entry.page);
-
-  const syncLayoutMode = () => {
-    const isMobile = mobileMedia.matches;
-    if (hunter) hunter.hidden = isMobile;
-    spread.hidden = !isMobile;
-    spread.setAttribute("aria-hidden", String(!isMobile));
-    if (isMobile) {
-      spread.removeAttribute("inert");
-      renderSpread();
-    } else {
-      spread.setAttribute("inert", "");
-    }
-  };
-
-  const setActiveHunterItem = (index) => {
-    hunterList?.querySelectorAll(".bestiary-hunter-item").forEach((item) => {
-      const isActive = Number(item.dataset.index) === index;
-      item.classList.toggle("active", isActive);
-      item.setAttribute("aria-pressed", String(isActive));
-    });
-  };
-
-  const getHunterPageCount = () => Math.max(1, Math.ceil(entries.length / hunterPageSize));
-
-  const updateHunterControls = () => {
-    const pageCount = getHunterPageCount();
-    if (hunterPageLabel) hunterPageLabel.textContent = `${hunterIndexPage + 1} / ${pageCount}`;
-    if (hunterPrev) hunterPrev.disabled = hunterIndexPage === 0;
-    if (hunterNext) hunterNext.disabled = hunterIndexPage >= pageCount - 1;
-  };
-
-  const renderHunterPage = (nextSelectedIndex) => {
-    if (!hunterList) return;
-
-    const pageCount = getHunterPageCount();
-    hunterIndexPage = Math.min(Math.max(0, hunterIndexPage), pageCount - 1);
-    const start = hunterIndexPage * hunterPageSize;
-    const visibleEntries = entries.slice(start, start + hunterPageSize);
-
-    hunterList.innerHTML = "";
-    visibleEntries.forEach((entry) => {
-      const item = document.createElement("button");
-      item.className = "bestiary-hunter-item";
-      item.type = "button";
-      item.dataset.index = String(entry.index);
-      item.innerHTML = `
-        <span class="bestiary-hunter-medallion" data-creature="${entry.slug}"><img src="${entry.imageSrc}" alt="" loading="lazy" decoding="async"></span>
-        <span class="bestiary-hunter-item-copy">
-          <strong>${entry.title}</strong>
-          <span class="bestiary-hunter-leader" aria-hidden="true"></span>
-          <span class="bestiary-hunter-page-number">${entry.number}</span>
-        </span>
-      `;
-      hunterList.appendChild(item);
-    });
-
-    updateHunterControls();
-
-    if (typeof nextSelectedIndex === "number") {
-      setActiveHunterItem(nextSelectedIndex);
-    }
-  };
-
-  const updateHunterDetail = (index) => {
-    const entry = entries[Math.min(Math.max(0, index), entries.length - 1)];
-    if (!entry || !hunterDetail) return;
-
-    selectedHunterIndex = entry.index;
-    const targetHunterPage = Math.floor(entry.index / hunterPageSize);
-    if (targetHunterPage !== hunterIndexPage || !hunterList?.children.length) {
-      hunterIndexPage = targetHunterPage;
-      renderHunterPage(entry.index);
-    }
-
-    if (hunterImage) {
-      hunterImage.src = entry.imageSrc;
-      hunterImage.alt = entry.imageAlt;
-      hunterImage.dataset.creature = entry.slug;
-    }
-    if (hunterNumber) hunterNumber.textContent = `Page ${entry.number}`;
-    if (hunterTitle) hunterTitle.textContent = entry.title;
-    if (hunterKicker) hunterKicker.textContent = entry.kicker;
-    if (hunterNature) hunterNature.textContent = entry.kicker || "Creature du Monde des Douze";
-    if (hunterSummary) {
-      hunterSummary.replaceChildren();
-      const paragraphs = entry.paragraphs.length ? entry.paragraphs : [entry.kicker].filter(Boolean);
-      paragraphs.forEach((text) => {
-        const paragraph = document.createElement("p");
-        paragraph.textContent = text;
-        hunterSummary.appendChild(paragraph);
-      });
-    }
-    hunterDetail.scrollTop = 0;
-    setActiveHunterItem(entry.index);
-  };
-
-  const renderSpread = () => {
-    pages.forEach((page, index) => {
-      const side = index === spreadStart ? "left" : index === spreadStart + 1 ? "right" : "";
-      page.hidden = !side;
-      page.classList.toggle("is-focused", side === focusedSide);
-
-      if (side) {
-        page.dataset.bestiaryPage = side;
-      } else {
-        page.removeAttribute("data-bestiary-page");
+      if (matches.length) {
+        return matches[0] + (matches[1] ? `, ${matches[1]}` : "");
       }
-    });
-
-    spread.classList.toggle("is-focused-left", focusedSide === "left");
-    spread.classList.toggle("is-focused-right", focusedSide === "right");
-  };
-
-  const setFilterLabel = (label) => {
-    if (filterLabel) filterLabel.textContent = label || "Toutes";
-  };
-
-  const setActiveFilterItem = (value) => {
-    filterMenu?.querySelectorAll(".bestiary-filter-item").forEach((item) => {
-      const isActive = item.dataset.value === value;
-      item.classList.toggle("active", isActive);
-      item.setAttribute("aria-pressed", String(isActive));
-    });
-  };
-
-  const updateCount = (text) => {
-    if (filterCount) filterCount.textContent = text || "";
-  };
-
-  const resetFilterState = () => {
-    searchInputs.forEach((input) => {
-      input.value = "";
-    });
-    setFilterLabel("Toutes");
-    setActiveFilterItem("");
-    updateCount("");
-  };
-
-  const focusSide = (side) => {
-    focusedSide = side === "right" ? "right" : "left";
-    renderSpread();
-  };
-
-  const showEntry = (index, options = {}) => {
-    const targetIndex = Math.min(Math.max(0, index), pages.length - 1);
-    spreadStart = clampSpreadStart(targetIndex);
-    focusedSide = targetIndex === spreadStart ? "left" : "right";
-    renderSpread();
-    updateHunterDetail(targetIndex);
-
-    if (!options.keepFilterLabel) {
-      const entry = entries[targetIndex];
-      setFilterLabel(entry?.title || "Toutes");
-      setActiveFilterItem(String(targetIndex));
-    }
-  };
-
-  const turnSpread = (side) => {
-    if (window.matchMedia("(max-width: 920px)").matches) {
-      const currentIndex = spreadStart + (focusedSide === "right" ? 1 : 0);
-      const direction = side === "right" ? 1 : -1;
-      showEntry(currentIndex + direction, { keepFilterLabel: true });
-      return;
-    }
-
-    const maxStart = getMaxSpreadStart();
-
-    if (side === "right" && spreadStart < maxStart) {
-      spreadStart += 1;
-      focusedSide = "right";
-      renderSpread();
-      return;
-    }
-
-    if (side === "left" && spreadStart > 0) {
-      spreadStart -= 1;
-      focusedSide = "left";
-      renderSpread();
-      return;
-    }
-
-    focusSide(side);
-  };
-
-  const closeFilterMenu = () => {
-    filter?.classList.remove("is-open");
-    filterToggle?.setAttribute("aria-expanded", "false");
-  };
-
-  const openFilterMenu = () => {
-    filter?.classList.add("is-open");
-    filterToggle?.setAttribute("aria-expanded", "true");
-  };
-
-  const populateFilterMenu = () => {
-    if (!filterMenu) return;
-
-    filterMenu.innerHTML = "";
-
-    const createItem = (label, value) => {
-      const item = document.createElement("button");
-      item.className = "bestiary-filter-item";
-      item.type = "button";
-      item.role = "menuitem";
-      item.dataset.value = value;
-      item.textContent = label;
-      return item;
-    };
-
-    filterMenu.appendChild(createItem("Toutes", ""));
-    entries.forEach((entry) => {
-      filterMenu.appendChild(createItem(entry.title, String(entry.index)));
-    });
-
-    setActiveFilterItem("");
-  };
-
-  const populateHunterList = () => {
-    if (!hunterList) return;
-
-    renderHunterPage(0);
-    updateHunterDetail(0);
-  };
-
-  const applySearch = () => {
-    const query = normalize(searchInput?.value || "");
-
-    if (!query) {
-      setFilterLabel("Toutes");
-      setActiveFilterItem("");
-      updateCount("");
-      showEntry(0, { keepFilterLabel: true });
-      return;
-    }
-
-    const matches = entries.filter((entry) => entry.search.includes(query));
-
-    if (!matches.length) {
-      updateCount("Aucun resultat");
-      return;
-    }
-
-    const firstMatch = matches[0];
-    showEntry(firstMatch.index);
-    updateCount(matches.length === 1 ? "1 fiche" : `${matches.length} fiches`);
-  };
-
-  const syncSearchInputs = (source) => {
-    const value = source?.value || "";
-    searchInputs.forEach((input) => {
-      if (input !== source) {
-        input.value = value;
+      if (!generic && new RegExp(`\\b${GENERIC_LOCATION}\\b`, "i").test(sentence)) {
+        generic = GENERIC_LOCATION;
       }
-    });
+    }
+
+    return generic || GENERIC_LOCATION;
   };
 
-  turnButtons.forEach((button) => {
-    button.addEventListener("click", () => {
-      resetFilterState();
-      turnSpread(button.dataset.bestiaryTurn);
-    });
-  });
-
-  window.addEventListener("keydown", (event) => {
-    if (event.key === "ArrowLeft") {
-      resetFilterState();
-      turnSpread("left");
-    } else if (event.key === "ArrowRight") {
-      resetFilterState();
-      turnSpread("right");
+  const FAMILY_VARIETIES = {
+    abraknyde: {
+      title: "Les Abraknydes",
+      items: [
+        { name: "Abrasif le décapant", image: "/assets/bestiaire/varietes/abrasif-le-decapant.png" },
+        { name: "Abribus le Protecteur", image: "/assets/bestiaire/varietes/abribus-le-protecteur.png" },
+        { name: "Abraknyde Dominant", image: "/assets/bestiaire/varietes/abraknyde-dominant.png" },
+        { name: "Abraknyde Ancestral", image: "/assets/bestiaire/varietes/abraknyde-ancestral.png" },
+        { name: "Abragland", image: "/assets/bestiaire/varietes/abragland.png" },
+        { name: "Tronknyde Sombre", image: "/assets/bestiaire/varietes/tronknyde-sombre.png" },
+        { name: "Abraknyde Sombre", image: "/assets/bestiaire/varietes/abraknyde-sombre.png" },
+        { name: "Abraknyde Sombre Dominant", image: "/assets/bestiaire/varietes/abraknyde-sombre-dominant.png" }
+      ]
+    },
+    arakne: {
+      title: "Les Araknes",
+      items: [
+        { name: "Petite Arakne", image: "/assets/bestiaire/varietes/petite-arakne.png" },
+        { name: "Arakne Poilue", image: "/assets/bestiaire/varietes/arakne-poilue.png" },
+        { name: "Abrakne Kadabrakne la Magicienne", image: "/assets/bestiaire/varietes/abrakne-kadabrakne-la-magicienne.png" },
+        { name: "Arakne Dominant", image: "/assets/bestiaire/varietes/arakne-dominant.png" },
+        { name: "Arakne Majeur", image: "/assets/bestiaire/varietes/arakne-majeur.png" },
+        { name: "Arakne Majeur Dofus", image: "/assets/bestiaire/varietes/arakne-majeur-dofus.png" },
+        { name: "Araknotron", image: "/assets/bestiaire/varietes/araknotron.png" },
+        { name: "Arakne Dofus", image: "/assets/bestiaire/varietes/arakne-dofus.png" },
+        { name: "Arapex", image: "/assets/bestiaire/varietes/arapex.png" },
+        { name: "Arakmutée", image: "/assets/bestiaire/varietes/arakmutee.png" },
+        { name: "Arakne Céleste", image: "/assets/bestiaire/varietes/arakne-celeste.png" },
+        { name: "Araknelle", image: "/assets/bestiaire/varietes/araknelle.png" }
+      ]
     }
-  });
+  };
 
-  populateFilterMenu();
-  populateHunterList();
-
-  if (filterToggle && filter) {
-    filterToggle.addEventListener("click", (event) => {
-      event.preventDefault();
-      if (filter.classList.contains("is-open")) {
-        closeFilterMenu();
-      } else {
-        openFilterMenu();
+  window.KROSMOZ.bestiaryEngine({
+    modes: ["monsters", "boss"],
+    getInitialMode: (hunter) => (hunter?.dataset.bestiaryMode === "boss" ? "boss" : "monsters"),
+    initialModeData: (allPages, initialMode) => [{ mode: initialMode, pages: allPages }],
+    modeUrl: (mode) => `/_internal/pages/bestiaire/${mode === "boss" ? "boss" : "bestiaire"}.html`,
+    modeFromHash: (hash) => (hash === "#boss" ? "boss" : ""),
+    urlHash: (mode) => (mode === "boss" ? "#boss" : ""),
+    getModeFromLink: (link) => (/(?:boss\.html|#boss)(?:$|[?#])/.test(link.getAttribute("href") || "") ? "boss" : "monsters"),
+    modeLabels: {
+      monsters: {
+        list: "Index des creatures",
+        previous: "Monstres precedents",
+        next: "Monstres suivants"
+      },
+      boss: {
+        list: "Index des boss",
+        previous: "Boss precedents",
+        next: "Boss suivants"
       }
-    });
-  }
-
-  filterMenu?.addEventListener("click", (event) => {
-    const item = event.target.closest(".bestiary-filter-item");
-    if (!item) return;
-
-    const value = item.dataset.value || "";
-    searchInputs.forEach((input) => {
-      input.value = "";
-    });
-    updateCount("");
-
-    if (!value) {
-      setFilterLabel("Toutes");
-      setActiveFilterItem("");
-      showEntry(0, { keepFilterLabel: true });
-    } else {
-      showEntry(Number(value));
-    }
-
-    closeFilterMenu();
+    },
+    gridLabel: "Retour a la grille du bestiaire",
+    natureFallback: "Creature du Monde des Douze",
+    entryExtra: ({ page, mode }) => ({
+      era: page.dataset.bestiaryEra || "dofus",
+      location: getEntryLocation(page),
+      family: page.dataset.bestiaryFamily || ""
+    }),
+    popup: {
+      eras: {
+        images: {
+          dofus: "/assets/bestiaire/era-dofus.webp",
+          wakfu: "/assets/bestiaire/era-wakfu.webp"
+        },
+        labels: {
+          dofus: "Ère des Dofus",
+          wakfu: "Ère de Wakfu"
+        },
+        badges: (era) => {
+          if (era === "both") return ["dofus", "wakfu"];
+          return [era || "dofus"];
+        }
+      },
+      varieties: {
+        title: (entry) => FAMILY_VARIETIES[entry.family]?.title || "Variétés",
+        getFor: (entry) => FAMILY_VARIETIES[entry.family]?.items || null
+      },
+      panelTitle: (entry) => (entry.mode === "boss" ? "Fiche boss" : "Fiche monstre"),
+      fitSummary: true
+    },
+    search: {
+      loadAllModes: true,
+      field: "titleSearch",
+      raceSafe: true,
+      showFirstMatch: false,
+      resultLabel: (count) => (count === 0 ? "Aucun resultat" : count === 1 ? "1 resultat" : `${count} resultats`)
+    },
+    transition: {
+      async: true,
+      flipTarget: (mode) => (mode === "boss" ? "wakfu" : "dofus"),
+      outDelay: 420,
+      inDelay: 420
+    },
+    transitionBgUrl: new URL("../../assets/bestiaire/backgrounds/bg-bestiaire.webp", location.href).href,
+    syncLayoutOnModeSwitch: true,
+    syncUrlOnDetailSwitch: true,
+    legalNoticeLift: true
   });
-
-  hunterList?.addEventListener("click", (event) => {
-    const item = event.target.closest(".bestiary-hunter-item");
-    if (!item) return;
-    updateHunterDetail(Number(item.dataset.index || 0));
-  });
-
-  hunterPrev?.addEventListener("click", () => {
-    if (hunterIndexPage <= 0) return;
-    hunterIndexPage -= 1;
-    const nextIndex = hunterIndexPage * hunterPageSize;
-    renderHunterPage(nextIndex);
-    updateHunterDetail(nextIndex);
-  });
-
-  hunterNext?.addEventListener("click", () => {
-    if (hunterIndexPage >= getHunterPageCount() - 1) return;
-    hunterIndexPage += 1;
-    const nextIndex = hunterIndexPage * hunterPageSize;
-    renderHunterPage(nextIndex);
-    updateHunterDetail(nextIndex);
-  });
-
-  hunterOpen?.addEventListener("click", (event) => {
-    event.preventDefault();
-  });
-
-  searchInputs.forEach((input) => {
-    input.addEventListener("input", (event) => {
-      syncSearchInputs(event.currentTarget);
-      applySearch();
-    });
-  });
-
-  document.addEventListener("click", (event) => {
-    if (!event.target.closest("[data-bestiary-filter]")) closeFilterMenu();
-  });
-
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") closeFilterMenu();
-  });
-
-  renderSpread();
-  syncLayoutMode();
-  mobileMedia.addEventListener("change", syncLayoutMode);
 })();

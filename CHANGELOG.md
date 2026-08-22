@@ -1,5 +1,11 @@
 petit changelog pour expliquer les modifications du site et les corrections :
 
+20/08/2026
+
+- Ajout de 42 nouvelles fiches personnages : Bowisse, Brouce Boulgoure, Brumen Tinctorias, Captain Amakna, Crocoburio, Croulaklakoss, Danathor, Dodge, Draconiros, Draegnerys, Dramak, Drill, Fallanster, Galanthe, Gargandyas, Gargoylone, Gresgaoulian, Hazieff Taroun, Hel Munster, Helioboros, Henual, Hogmeiser, Kanigroula, Khelebragon, Kouto Smisse, Léthaline Sigisbul, Lotie, Major Qiu, Mica, Minuit, Nogord l'Ézarélé, Nomekop, Ouronigride, Padgref Demoël, Spiritia, Tal Kasha, Théodoran Ax, Tylezia, Tyzerion, Vargass, Vil Smisse, Volkaragnar.
+- Ajout des visuels associés (hero et cartes) dans assets/personnages/.
+- Mise à jour de l'index des personnages, de la navigation, de la recherche, de la galerie, du sitemap et des redirections.
+- Harmonisation de la couleur de la navbar de la page Bestiaire avec celle de l'index et des autres pages.
 
 08/07/2026
 
