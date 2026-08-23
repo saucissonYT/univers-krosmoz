@@ -31,7 +31,12 @@ import {
   redirectPermanent,
   redirectWwwToCanonicalHost
 } from "./lib/server/redirects.mjs";
-import { handleSplashDleCatalog, handleKrosmozFightingAssetSave } from "./lib/server/splash.mjs";
+import {
+  handleKrosmozFightingAssetSave,
+  handleSplashDleCatalog,
+  handleSplashDleToday,
+  handleSplashDleTodayImage
+} from "./lib/server/splash.mjs";
 import {
   handleContact,
   handleDleWins,
@@ -158,6 +163,16 @@ const server = createServer(async (request, response) => {
 
     if ((request.method === "GET" || request.method === "POST") && url.pathname === "/api/dle-wins") {
       await handleDleWins(request, response, url);
+      return;
+    }
+
+    if (url.pathname === "/api/splash-dle-today/image") {
+      await handleSplashDleTodayImage(request, response);
+      return;
+    }
+
+    if (url.pathname === "/api/splash-dle-today") {
+      await handleSplashDleToday(request, response);
       return;
     }
 

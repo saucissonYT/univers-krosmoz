@@ -1,48 +1,22 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Citation Dle | Univers Krosmoz</title>
-<meta name="description" content="Devinez chaque jour quel personnage du Krosmoz a prononcé la citation mystère.">
-<link rel="canonical" href="https://univers-krosmoz.fr/citation-dle">
-<meta property="og:locale" content="fr_FR">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Univers Krosmoz">
-<meta property="og:title" content="Citation Dle | Univers Krosmoz">
-<meta property="og:description" content="Devinez chaque jour quel personnage du Krosmoz a prononcé la citation mystère.">
-<meta property="og:url" content="https://univers-krosmoz.fr/citation-dle">
-<meta property="og:image" content="https://univers-krosmoz.fr/assets/jeux/dle.webp">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Citation Dle | Univers Krosmoz">
-<meta name="twitter:description" content="Devinez chaque jour quel personnage du Krosmoz a prononcé la citation mystère.">
-<meta name="twitter:image" content="https://univers-krosmoz.fr/assets/jeux/dle.webp">
-
-<link rel="icon" href="../../favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
-<link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../../assets/fonts/fonts.css?v=5dd475fbfa">
 
 <link rel="stylesheet" href="../../styles/common.css?v=8fb96787a3">
-<link rel="stylesheet" href="../../styles/legal-notice.css?v=f8b829299c">
-<link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=e2ed4ca0ed">
-<link rel="stylesheet" href="../../styles/jeux/citation-dle.css?v=f0c166c2d9">
+<link rel="stylesheet" href="../../styles/legal-notice.css?v=aa6ec723e0">
+<link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=sharev3">
+<link rel="stylesheet" href="../../styles/jeux/citation-dle.css?v=897d10f44e">
 
 <script src="../../scripts/site-common.js?v=040d987118" defer></script>
 <script src="../../data/search/search-data.js?v=110d1ba2bb" defer></script>
-</head>
-
-<body class="dle-body citation-dle-page">
-<header data-site-header></header>
-
-<main class="dle-main">
-  <section class="dle-intro" aria-labelledby="dle-title">
-    <a class="dle-back" href="/hub-dle">← Retour au hub Dle</a>
-    <h1 id="dle-title">Citation</h1>
-    <p class="dle-description">
       Devinez le personnage mystère du jour à partir d'une citation du Krosmoz.
     </p>
+
+  <section class="citation-test-tools" aria-label="Outils de test">
+    <button id="citation-test-toggle" class="citation-test-toggle" type="button" aria-expanded="false" aria-controls="citation-test-panel">
+      Mode test Citation-DLE
+    </button>
+
+    <div id="citation-test-panel" class="citation-test-panel" hidden>
+    </div>
+  </section>
 
     <article class="citation-card" aria-labelledby="citation-title">
       <span class="citation-mark citation-mark--open" aria-hidden="true">“</span>
@@ -101,146 +75,31 @@
     La citation d'hier était de :
     <a id="dle-yesterday-character" href="#">--</a>
   </p>
-  <section class="citation-test-tools" aria-label="Outils de test">
-    <button id="citation-test-toggle" class="citation-test-toggle" type="button" aria-expanded="false" aria-controls="citation-test-panel">
-      Mode test des répliques
-    </button>
 
-    <div id="citation-test-panel" class="citation-test-panel" hidden>
-      <div class="citation-test-head">
-        <div>
-          <p class="citation-test-kicker">Mode vérification</p>
-          <h2>Simulation Citation-DLE</h2>
-        </div>
-        <strong id="citation-test-count">0 réplique</strong>
-      </div>
-      <p class="citation-test-note">Cette simulation est indépendante de la partie du jour. Les répliques sont parcourues dans un ordre mélangé pour faciliter la vérification, mais la grille ci-dessous reste toujours dans l’ordre. L’indice média et l’audio sont disponibles immédiatement après un clic. Aucun ID technique, épisode, timecode ou nom de fichier ne révèle la réponse.</p>
-
-      <div class="citation-test-nav">
-        <button id="citation-test-prev" type="button">← Précédente</button>
-        <span id="citation-test-position">Réplique 1 / 1</span>
-        <button id="citation-test-random" type="button">Aléatoire</button>
-        <button id="citation-test-next" type="button">Suivante →</button>
-      </div>
-
-      <article class="citation-test-sim" aria-labelledby="citation-test-title">
-        <p id="citation-test-id" class="citation-test-id">q---</p>
-        <h3 id="citation-test-title">Citation à tester</h3>
-        <blockquote id="citation-test-quote">Chargement…</blockquote>
-        <p id="citation-test-source" class="citation-test-meta"></p>
-
-        <div class="citation-test-clues">
-          <button id="citation-test-hint-button" type="button">Afficher l’indice média</button>
-          <button id="citation-test-audio-button" type="button">Écouter l’audio</button>
-        </div>
-        <div id="citation-test-hint" class="citation-test-hint-box" hidden></div>
-        <div id="citation-test-audio-box" class="citation-test-audio-box" hidden>
-          <audio id="citation-test-audio" controls preload="none"></audio>
-          <p id="citation-test-audio-status" class="citation-test-audio-status"></p>
-        </div>
-
-        <div class="citation-test-search">
-          <label for="citation-test-search">Chercher un personnage</label>
-          <div class="citation-test-search-line">
-            <div class="citation-test-search-input">
-              <input id="citation-test-search" type="search" placeholder="Yugo, Nox, Joris..." autocomplete="off" aria-autocomplete="list" aria-controls="citation-test-suggestions">
-              <div id="citation-test-suggestions" class="dle-suggestions" role="listbox"></div>
-            </div>
-            <button id="citation-test-guess" type="button">Valider</button>
-          </div>
-          <p id="citation-test-message" class="citation-test-message" aria-live="polite"></p>
-        </div>
-      </article>
-
-      <section class="citation-test-review" aria-labelledby="citation-test-review-title">
-        <div class="citation-test-review-head">
-          <div>
-            <p class="citation-test-kicker">Suivi de vérification</p>
-            <h3 id="citation-test-review-title">État des 72 répliques</h3>
-          </div>
-          <strong id="citation-test-review-progress">0 / 0 vérifiées</strong>
-        </div>
-
-        <div class="citation-test-verdicts" aria-label="Valider la réplique courante">
-          <button id="citation-test-mark-good" class="citation-test-verdict citation-test-verdict-good" type="button">✓ Audio et données OK</button>
-          <button id="citation-test-mark-bad" class="citation-test-verdict citation-test-verdict-bad" type="button">✕ Problème à corriger</button>
-          <button id="citation-test-reset-review" class="citation-test-reset-review" type="button">Réinitialiser le suivi</button>
-        </div>
-
-        <div id="citation-test-grid" class="citation-test-grid" aria-label="Toutes les répliques à vérifier"></div>
-      </section>
-    </div>
-  </section>
 
 </main>
 
 <div id="dle-win-modal" class="dle-win-modal" hidden>
-  <div class="dle-win-backdrop"></div>
-
-  <div class="dle-win-card" role="dialog" aria-modal="true" aria-labelledby="dle-win-title">
-    <p id="dle-win-kicker" class="dle-win-kicker">Personnage trouvé</p>
-
-    <img id="dle-win-image" class="dle-win-image" src="" alt="" width="150" height="150">
-
-    <h2 id="dle-win-title">Bravo !</h2>
-
-    <p id="dle-win-name" class="dle-win-name"></p>
-    <p id="dle-win-attempts" class="dle-win-attempts"></p>
-    <dl id="dle-win-stats" class="dle-win-stats" aria-label="Statistiques"></dl>
-
-    <blockquote id="dle-win-quote" class="citation-win-quote"></blockquote>
-    <p id="dle-win-source" class="citation-win-source"></p>
-    <audio id="dle-win-audio" class="citation-win-audio" controls preload="metadata"></audio>
-
-    <p class="dle-win-text">
-      Vous avez trouvé le personnage de la citation du jour.<br>
-      Revenez demain pour une nouvelle citation !
-    </p>
-
-    <div class="dle-next-countdown" aria-label="Compte à rebours avant la prochaine citation">
-      <span>La prochaine citation est dans</span>
-      <strong id="dle-next-countdown">-- h -- min -- s</strong>
-    </div>
-
-    <div class="dle-win-actions">
-      <button id="dle-win-share" class="dle-win-share" type="button">
-        Partager
-      </button>
-
-      <a id="dle-win-link" class="dle-win-link" href="#">
-        Voir sa fiche
-      </a>
-
-      <button id="dle-win-close" class="dle-win-close" type="button">
-        Fermer
-      </button>
-    </div>
-
-    <p id="dle-share-status" class="dle-share-status" aria-live="polite"></p>
-  </div>
-</div>
-
-<div id="dle-share-modal" class="dle-share-modal" hidden>
-  <div class="dle-share-backdrop" data-close-dle-share></div>
   <section class="dle-share-panel" role="dialog" aria-modal="true" aria-labelledby="dle-share-title">
     <button class="dle-share-close" type="button" data-close-dle-share aria-label="Fermer">×</button>
     <p class="dle-share-kicker">Fiche de résultat</p>
-    <h2 id="dle-share-title">Partager mon résultat</h2>
+    <h2 id="dle-share-title">Résultat du jour</h2>
 
     <div class="dle-share-card-frame">
-      <img id="dle-generated-share-image" src="../../assets/logo-krosmoz.webp" alt="Fiche de résultat générée" decoding="async" width="478" height="524">
+      <img id="dle-generated-share-image" alt="Fiche de résultat générée" decoding="async" width="478" height="524">
     </div>
 
     <div class="dle-share-actions">
-      <button id="dle-download-share-card" type="button">Télécharger l’image</button>
+      <button id="dle-copy-share-text" type="button">Copier</button>
+      <button id="dle-native-share" type="button">Partager</button>
     </div>
 
     <p id="dle-share-modal-status" class="dle-share-modal-status" aria-live="polite"></p>
   </section>
 </div>
 
-<script src="../../scripts/dle-engine.js?v=9bafaa052d" defer></script>
-<script type="module" src="../../scripts/citation-dle.js?v=133a55484d"></script>
-<script src="../../scripts/legal-notice.js?v=905dfcb26a"></script>
+<script src="../../scripts/dle-engine.js?v=sharev3" defer></script>
+<script type="module" src="../../scripts/citation-dle.js?v=sharev3"></script>
+<script src="../../scripts/legal-notice.js"></script>
 </body>
-</html>
+</html>

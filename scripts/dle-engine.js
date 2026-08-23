@@ -343,6 +343,18 @@
     }
   };
 
+  const challengeNumber = (key, firstDay = "2026-08-22") => {
+    const parse = (value) => {
+      const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(value || ""));
+      if (!match) return null;
+      return Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3]));
+    };
+    const current = parse(key);
+    const start = parse(firstDay);
+    if (current === null || start === null) return 1;
+    return Math.max(1, Math.floor((current - start) / 86400000) + 1);
+  };
+
   const createShareModal = ({ createShareCard, shareText, downloadName, elements }) => {
     const {
       shareModal,
@@ -350,42 +362,66 @@
       generatedShareImage,
       shareStatus,
       downloadShareCardButton,
+      copyShareTextButton,
+      nativeShareButton,
       closeShareButtons
     } = elements;
     let generatedShareBlob = null;
     let generatedShareUrl = "";
 
+    const setStatus = (message) => {
+      if (shareStatus) shareStatus.textContent = message;
+      if (shareModalStatus) shareModalStatus.textContent = message;
+    };
+
     const reset = () => {
-      if (generatedShareUrl) {
-        URL.revokeObjectURL(generatedShareUrl);
-      }
+      if (generatedShareUrl) URL.revokeObjectURL(generatedShareUrl);
       generatedShareBlob = null;
       generatedShareUrl = "";
+      if (generatedShareImage) {
+        generatedShareImage.removeAttribute("src");
+        generatedShareImage.classList.remove("is-ready");
+      }
+    };
+
+    const waitForPreview = async () => {
+      if (!generatedShareImage?.src) return;
+      try {
+        if (generatedShareImage.decode) await generatedShareImage.decode();
+        else if (!generatedShareImage.complete) await new Promise((resolve) => {
+          generatedShareImage.addEventListener("load", resolve, { once: true });
+          generatedShareImage.addEventListener("error", resolve, { once: true });
+        });
+      } catch {}
+      generatedShareImage.classList.add("is-ready");
     };
 
     const ensureShareCard = async () => {
       if (generatedShareBlob && generatedShareUrl) return generatedShareBlob;
-      if (shareModalStatus) shareModalStatus.textContent = "Création de la fiche...";
-
+      setStatus("Préparation de la fiche…");
       try {
         generatedShareBlob = await createShareCard();
         if (!generatedShareBlob) throw new Error("empty_share_card");
         generatedShareUrl = URL.createObjectURL(generatedShareBlob);
-        if (generatedShareImage) generatedShareImage.src = generatedShareUrl;
-        if (shareModalStatus) shareModalStatus.textContent = "Fiche prête.";
+        if (generatedShareImage) {
+          generatedShareImage.classList.remove("is-ready");
+          generatedShareImage.src = generatedShareUrl;
+          await waitForPreview();
+        }
+        setStatus("");
         return generatedShareBlob;
       } catch {
-        if (shareModalStatus) shareModalStatus.textContent = "La fiche n’a pas pu être générée.";
+        setStatus("La fiche n’a pas pu être générée.");
         return null;
       }
     };
 
     const openShareModal = async () => {
       if (!shareModal) return;
+      const blob = await ensureShareCard();
+      if (!blob) return;
       shareModal.hidden = false;
       document.body.classList.add("dle-share-modal-open");
-      if (shareModalStatus) shareModalStatus.textContent = "Création de la fiche...";
-      await ensureShareCard();
       shareModal.querySelector("button")?.focus();
     };
 
@@ -405,36 +441,31 @@
       URL.revokeObjectURL(url);
     };
 
-    const copyShareText = async () => {
+    const copyTextFallback = async () => {
+      try {
+        await navigator.clipboard.writeText(shareText());
+        setStatus("Résumé copié.");
+        return true;
+      } catch {
+        setStatus("Impossible de copier le résultat.");
+        return false;
+      }
+    };
+
+    const copyShareText = async () => copyTextFallback();
+
+    const nativeShare = async () => {
       const text = shareText();
       if (navigator.share) {
         try {
           await navigator.share({ text });
-          if (shareStatus) shareStatus.textContent = "Résultat partagé.";
-          return;
+          setStatus("Résultat partagé.");
+          return true;
         } catch (error) {
-          if (error?.name === "AbortError") return;
+          if (error?.name === "AbortError") return false;
         }
       }
-
-      try {
-        if (navigator.clipboard) {
-          await navigator.clipboard.writeText(text);
-        } else {
-          const textarea = document.createElement("textarea");
-          textarea.value = text;
-          textarea.setAttribute("readonly", "");
-          textarea.style.position = "fixed";
-          textarea.style.top = "-999px";
-          document.body.append(textarea);
-          textarea.select();
-          document.execCommand("copy");
-          textarea.remove();
-        }
-        if (shareStatus) shareStatus.textContent = "Résultat copié.";
-      } catch {
-        if (shareStatus) shareStatus.textContent = "Impossible de copier le résultat.";
-      }
+      return copyTextFallback();
     };
 
     const bind = () => {
@@ -443,24 +474,19 @@
         const blob = await ensureShareCard();
         if (blob) {
           downloadShareCard();
-          if (shareModalStatus) shareModalStatus.textContent = "Fiche téléchargée.";
+          setStatus("Image téléchargée.");
         }
       });
+      copyShareTextButton?.addEventListener("click", copyShareText);
+      nativeShareButton?.addEventListener("click", nativeShare);
       document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape" && shareModal && !shareModal.hidden) {
-          closeShareModal();
-        }
+        if (event.key === "Escape" && shareModal && !shareModal.hidden) closeShareModal();
       });
     };
 
     return {
-      reset,
-      ensureShareCard,
-      openShareModal,
-      closeShareModal,
-      downloadShareCard,
-      copyShareText,
-      bind
+      reset, ensureShareCard, openShareModal, closeShareModal, downloadShareCard,
+      copyShareText, nativeShare, bind
     };
   };
 
@@ -513,6 +539,7 @@
     characterIndexForDay,
     simpleDayIndex,
     createCountdown,
+    challengeNumber,
     createWins,
     createStats,
     createShareModal,

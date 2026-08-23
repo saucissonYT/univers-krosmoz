@@ -2,7 +2,7 @@ body.citation-dle-page::before {
   background:
     linear-gradient(90deg, rgba(6,7,13,.94), rgba(6,7,13,.56) 48%, rgba(6,7,13,.94)),
     linear-gradient(180deg, rgba(6,7,13,.18), #07070e 92%),
-    url('../../assets/regions/bilbyza/bilbyza.webp') center 86% / cover no-repeat;
+    url('../../assets/jeux/assets-dle/citation-bilbyza.webp') center 86% / cover no-repeat;
 }
 
 .citation-dle-page .dle-intro {
@@ -513,4 +513,32 @@ body.citation-dle-page::before {
   .citation-test-grid {
     grid-template-columns: repeat(5, minmax(0, 1fr));
   }
+}
+
+/* Accès visible au mode test sans alourdir la partie quotidienne. */
+.citation-dle-page .citation-test-tools {
+  margin: 1rem auto 1.35rem;
+}
+
+.citation-dle-page .citation-test-toggle {
+  position: relative;
+  border-color: rgba(46, 207, 176, .48);
+  background: linear-gradient(135deg, rgba(46,207,176,.10), rgba(232,201,122,.06));
+  box-shadow: 0 0 20px rgba(46,207,176,.08);
+}
+
+.citation-dle-page .citation-test-toggle::before {
+  content: "✦";
+  margin-right: .5rem;
+  color: var(--wakfu-teal);
+}
+
+/* Keep the character suggestions above the footer when the list reaches the bottom of the page. */
+.citation-dle-page .dle-search-input,
+.citation-dle-page .citation-test-search-input {
+  z-index: 1350;
+}
+
+.citation-dle-page .dle-suggestions {
+  z-index: 1351;
 }

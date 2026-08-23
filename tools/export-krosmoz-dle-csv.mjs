@@ -9,7 +9,6 @@ const columns = [
   "classe",
   "role",
   "groupe",
-  "origine",
   "univers",
   "region",
   "image",

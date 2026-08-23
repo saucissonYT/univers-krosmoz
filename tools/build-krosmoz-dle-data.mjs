@@ -5,6 +5,11 @@ const root = process.cwd();
 const charactersDir = path.join(root, "pages", "personnages");
 const outputFile = path.join(root, "data", "krosmoz-dle.json");
 
+const existingCharacters = fs.existsSync(outputFile)
+  ? JSON.parse(fs.readFileSync(outputFile, "utf8"))
+  : [];
+const existingBySlug = new Map(existingCharacters.map((character) => [character.slug, character]));
+
 const fixMojibake = (value = "") => {
   if (!/[ÃÂ]/.test(value)) return value;
 
@@ -90,17 +95,20 @@ for (const file of files) {
     }
   }
 
+  const slug = path.basename(file, ".html");
+  const existing = existingBySlug.get(slug) || {};
+
   characters.push({
-    slug: path.basename(file, ".html"),
+    slug,
     nom,
     image,
-    lien: `/pages/personnages/${path.basename(file, ".html")}`,
-    sexe: "Inconnu",
+    lien: `/pages/personnages/${slug}`,
+    sexe: normalizeUnknown(existing.sexe),
     classe: normalizeUnknown(info["classe"]),
     role: normalizeUnknown(info["rôle"] ?? info["role"]),
     groupe: splitMulti(info["groupe"]),
-    origine: "Inconnu",
-    univers: splitMulti(info["univers"])
+    univers: splitMulti(info["univers"]),
+    region: Array.isArray(existing.region) ? existing.region : []
   });
 }
 
@@ -109,15 +117,19 @@ characters.sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
 fs.mkdirSync(path.dirname(outputFile), { recursive: true });
 fs.writeFileSync(outputFile, JSON.stringify(characters, null, 2) + "\n", "utf8");
 
+const withSex = characters.filter((c) => c.sexe !== "Inconnu").length;
 const withClass = characters.filter((c) => c.classe !== "Inconnu").length;
 const withRole = characters.filter((c) => c.role !== "Inconnu").length;
 const withGroup = characters.filter((c) => c.groupe.length).length;
 const withUniverse = characters.filter((c) => c.univers.length).length;
+const withRegion = characters.filter((c) => c.region.length).length;
 
 console.log(`Krosmoz Dle : ${characters.length} personnages générés.`);
+console.log(`Sexe : ${withSex}/${characters.length}`);
 console.log(`Classe : ${withClass}/${characters.length}`);
 console.log(`Rôle : ${withRole}/${characters.length}`);
 console.log(`Groupe : ${withGroup}/${characters.length}`);
 console.log(`Univers : ${withUniverse}/${characters.length}`);
+console.log(`Région : ${withRegion}/${characters.length}`);
 console.log(`Fichier : ${path.relative(root, outputFile)}`);
 

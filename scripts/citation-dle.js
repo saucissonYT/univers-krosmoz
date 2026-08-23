@@ -65,6 +65,8 @@ const shareModal = document.querySelector("#dle-share-modal");
 const closeShareButtons = document.querySelectorAll("[data-close-dle-share]");
 const generatedShareImage = document.querySelector("#dle-generated-share-image");
 const downloadShareCardButton = document.querySelector("#dle-download-share-card");
+const copyShareTextButton = document.querySelector("#dle-copy-share-text");
+const nativeShareButton = document.querySelector("#dle-native-share");
 const shareModalStatus = document.querySelector("#dle-share-modal-status");
 
 let questions = [];
@@ -490,109 +492,27 @@ function closeWin() {
   win.close();
 }
 
-const shareText = () => [
-  `Citation Dle ${dayKey()}`,
-  target ? `Personnage trouvé : ${targetCharacter().name}` : "",
-  `Tentatives : ${guessedSlugs.size}`,
-  "",
-  `"${target?.quote || ""}"`,
-  "",
-  window.location.href.split("#")[0]
-].join("\n");
+const shareText = () => {
+  const attempts = guessedSlugs.size;
+  const number = engine.challengeNumber(dayKey());
+  return `KrosmozDLE #${number} — Citation : ${attempts} essai${attempts > 1 ? "s" : ""}\nunivers-krosmoz.fr`;
+};
 
 async function createShareCard() {
-  if (document.fonts?.ready) {
-    await document.fonts.ready;
-  }
-
-  const canvas = document.createElement("canvas");
-  canvas.width = 1200;
-  canvas.height = 630;
-  const context = canvas.getContext("2d");
-  const character = targetCharacter();
-  const logo = await engine.canvas.loadShareImage("../../assets/logo-krosmoz.webp").catch(() => null);
-  const background = await engine.canvas.loadShareImage("../../assets/jeux/assets-dle/krosmoz-dle-background.webp").catch(() => null);
-  const characterImage = await engine.canvas.loadShareImage(character.image).catch(() => null);
-
-  if (background) {
-    engine.canvas.drawCoverImage(context, background, 0, 0, canvas.width, canvas.height);
-  } else {
-    context.fillStyle = "#07070e";
-    context.fillRect(0, 0, canvas.width, canvas.height);
-  }
-
-  context.fillStyle = "rgba(3,4,8,0.78)";
-  context.fillRect(0, 0, canvas.width, canvas.height);
-
-  engine.canvas.roundedPath(context, 54, 54, 1092, 522, 18);
-  const gradient = context.createLinearGradient(54, 54, 1146, 576);
-  gradient.addColorStop(0, "#080811");
-  gradient.addColorStop(0.55, "#0c1517");
-  gradient.addColorStop(1, "#12100b");
-  context.fillStyle = gradient;
-  context.fill();
-  context.strokeStyle = "rgba(232,201,122,0.42)";
-  context.lineWidth = 2;
-  context.stroke();
-
-  context.fillStyle = "#e8c97a";
-  context.font = "700 23px Cinzel, Georgia, serif";
-  context.fillText("FICHE DE RÉSULTAT", 94, 112);
-
-  context.fillStyle = "#fff7df";
-  context.font = "700 68px Cinzel Decorative, Cinzel, Georgia, serif";
-  context.fillText("CITATION DLE", 94, 185);
-
-  context.fillStyle = "#2ecfb0";
-  context.font = "700 24px Cinzel, Georgia, serif";
-  context.fillText(`TROUVÉ EN ${guessedSlugs.size} TENTATIVE${guessedSlugs.size > 1 ? "S" : ""}`, 94, 224);
-
-  context.save();
-  engine.canvas.roundedPath(context, 94, 264, 250, 250, 12);
-  context.clip();
-  if (characterImage) {
-    engine.canvas.drawCoverImage(context, characterImage, 94, 264, 250, 250);
-  } else {
-    context.fillStyle = "rgba(255,247,223,0.055)";
-    context.fillRect(94, 264, 250, 250);
-  }
-  context.restore();
-  context.strokeStyle = "rgba(232,201,122,0.52)";
-  engine.canvas.roundedPath(context, 94, 264, 250, 250, 12);
-  context.stroke();
-
-  context.fillStyle = "#fff7df";
-  context.font = "700 42px Cinzel Decorative, Cinzel, Georgia, serif";
-  context.fillText(character.name.toUpperCase(), 390, 306);
-
-  context.fillStyle = "rgba(245,234,216,0.78)";
-  context.font = "28px IM Fell English, Georgia, serif";
-  const lines = engine.canvas.getCanvasTextLines(context, `“${target.quote}”`, 680, 4);
-  lines.forEach((line, index) => {
-    context.fillText(line, 390, 370 + index * 38);
-  });
-
-  context.fillStyle = "#e8c97a";
-  context.font = "700 18px Cinzel, Georgia, serif";
-  context.fillText(sourceText(target).toUpperCase(), 390, 542);
-
-  const siteLabel = "univers-krosmoz.fr";
-  context.font = "700 21px Cinzel, Georgia, serif";
-  const logoSize = 24;
-  if (logo) {
-    context.save();
-    context.beginPath();
-    context.arc(94 + logoSize / 2, 548 - logoSize / 2 + 3, logoSize / 2, 0, Math.PI * 2);
-    context.clip();
-    engine.canvas.drawCoverImage(context, logo, 94, 548 - logoSize + 3, logoSize, logoSize);
-    context.restore();
-  }
-  context.fillStyle = "#e8c97a";
-  context.fillText(siteLabel, 94 + logoSize + 10, 548);
-
-  return new Promise((resolve) => {
-    canvas.toBlob((blob) => resolve(blob), "image/png", 0.95);
-  });
+  if (document.fonts?.ready) await document.fonts.ready;
+  const canvas = document.createElement("canvas"); canvas.width = 1200; canvas.height = 630;
+  const context = canvas.getContext("2d"); const attempts = guessedSlugs.size; const number = engine.challengeNumber(dayKey());
+  const background = await engine.canvas.loadShareImage("/assets/jeux/assets-dle/citation-bilbyza.webp").catch(() => null);
+  context.fillStyle = "#07070e"; context.fillRect(0, 0, canvas.width, canvas.height);
+  if (background) engine.canvas.drawCoverImage(context, background, 0, 0, canvas.width, canvas.height);
+  context.fillStyle = "rgba(3,4,8,.84)"; context.fillRect(0, 0, canvas.width, canvas.height);
+  engine.canvas.roundedPath(context, 58, 48, 1084, 534, 18); context.fillStyle = "rgba(7,8,14,.72)"; context.fill(); context.strokeStyle = "rgba(232,201,122,.55)"; context.lineWidth = 2; context.stroke();
+  context.fillStyle = "#e8c97a"; context.font = "700 20px Cinzel, Georgia, serif"; context.fillText(`KROSMOZDLE #${number}`, 96, 118);
+  context.fillStyle = "#fff7df"; context.font = "700 68px Cinzel Decorative, Cinzel, Georgia, serif"; context.fillText("CITATION", 96, 220);
+  context.fillStyle = "#2ecfb0"; context.font = "700 34px Cinzel, Georgia, serif"; context.fillText(`TROUVÉ EN ${attempts} ESSAI${attempts > 1 ? "S" : ""}`, 96, 292);
+  context.fillStyle = "rgba(245,234,216,.62)"; context.font = "24px IM Fell English, Georgia, serif"; context.fillText("Défi quotidien du Krosmoz", 96, 390);
+  context.fillStyle = "#e8c97a"; context.font = "700 20px Cinzel, Georgia, serif"; context.fillText("univers-krosmoz.fr", 96, 548);
+  return new Promise((resolve) => canvas.toBlob(resolve, "image/png", .95));
 }
 
 const share = engine.createShareModal({
@@ -605,15 +525,14 @@ const share = engine.createShareModal({
     generatedShareImage,
     shareStatus,
     downloadShareCardButton,
+    copyShareTextButton,
+    nativeShareButton,
     closeShareButtons
   }
 });
 const win = engine.createWinModal({ winModal, winClose, countdown, share });
 
-winShare?.addEventListener("click", async () => {
-  await share.copyShareText();
-  await share.openShareModal();
-});
+winShare?.addEventListener("click", () => share.openShareModal());
 resultButton?.addEventListener("click", () => {
   if (target) showWin(targetCharacter(), latestWinStats || stats.computedStats());
 });

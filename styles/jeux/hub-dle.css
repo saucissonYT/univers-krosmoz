@@ -174,12 +174,12 @@ a.dle-hub-mode:focus-visible {
 
 
 .dle-hub-mode-splash .dle-hub-mode-media {
-  background-image: url("../../assets/personnages/YUGO.webp");
+  background-image: url("../../assets/jeux/assets-dle/splash-chronologies.webp");
   background-position: center 38%;
 }
 
 .dle-hub-mode-citation .dle-hub-mode-media {
-  background-image: url("../../assets/regions/bilbyza/bilbyza.webp");
+  background-image: url("../../assets/jeux/assets-dle/citation-bilbyza.webp");
   background-position: center 86%;
 }
 
@@ -446,3 +446,132 @@ body.howto-open {
   transform: translateY(-1px);
   outline: none;
 }
+
+/* Éclat Wakfu après réussite du défi quotidien. */
+.dle-hub-mode.is-wakfu-complete {
+  border-color: rgba(46, 207, 176, .78);
+  box-shadow:
+    0 28px 76px rgba(0, 0, 0, .44),
+    0 0 0 1px rgba(232, 201, 122, .18),
+    0 0 34px rgba(46, 207, 176, .22);
+}
+
+.dle-hub-mode.is-wakfu-complete::before {
+  content: "";
+  position: absolute;
+  inset: -55% -35%;
+  z-index: 3;
+  pointer-events: none;
+  background: linear-gradient(112deg, transparent 38%, rgba(255,255,255,.04) 44%, rgba(46,207,176,.34) 49%, rgba(232,201,122,.30) 52%, rgba(255,255,255,.06) 56%, transparent 62%);
+  transform: translateX(-70%) rotate(2deg);
+  animation: dle-wakfu-shine 4.8s ease-in-out infinite;
+  mix-blend-mode: screen;
+}
+
+.dle-hub-success-badge {
+  position: absolute;
+  top: .9rem;
+  right: .9rem;
+  z-index: 4;
+  padding: .38rem .58rem;
+  border: 1px solid rgba(46, 207, 176, .62);
+  background: rgba(4, 18, 18, .86);
+  color: #d9fff5;
+  font-family: "Cinzel", serif;
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  box-shadow: 0 0 18px rgba(46,207,176,.18);
+}
+
+@keyframes dle-wakfu-shine {
+  0%, 58% { transform: translateX(-72%) rotate(2deg); opacity: 0; }
+  64% { opacity: .9; }
+  78% { transform: translateX(72%) rotate(2deg); opacity: .8; }
+  84%, 100% { transform: translateX(72%) rotate(2deg); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dle-hub-mode.is-wakfu-complete::before { animation: none; opacity: .16; transform: none; }
+}
+
+/* Aura Wakfu renforcée : visible même sur les illustrations très sombres. */
+.dle-hub-mode.is-wakfu-complete {
+  position: relative;
+  border-color: rgba(47, 238, 222, .95);
+  box-shadow:
+    0 28px 76px rgba(0, 0, 0, .44),
+    0 0 0 1px rgba(151, 255, 244, .34),
+    0 0 20px rgba(49, 232, 219, .42),
+    0 0 52px rgba(22, 184, 226, .34),
+    inset 0 0 34px rgba(38, 225, 207, .08);
+}
+
+.dle-hub-mode.is-wakfu-complete::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  z-index: 2;
+  pointer-events: none;
+  border: 1px solid rgba(123, 255, 242, .72);
+  box-shadow:
+    0 0 12px rgba(83, 255, 238, .70),
+    0 0 28px rgba(21, 193, 240, .46),
+    inset 0 0 20px rgba(71, 255, 234, .12);
+  animation: dle-wakfu-aura-pulse 2.4s ease-in-out infinite;
+}
+
+.dle-hub-mode.is-wakfu-complete .dle-hub-mode-kicker,
+.dle-hub-mode.is-wakfu-complete em {
+  color: #8fffee;
+  text-shadow: 0 0 12px rgba(69, 255, 235, .58);
+}
+
+@keyframes dle-wakfu-aura-pulse {
+  0%, 100% { opacity: .62; filter: brightness(.92); }
+  50% { opacity: 1; filter: brightness(1.22); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dle-hub-mode.is-wakfu-complete::after { animation: none; opacity: .8; }
+}
+
+
+/* Partage global 4/4 */
+.dle-hub-global-share { width:min(680px,100%); margin:1.2rem auto 0; padding:1rem 1.2rem; border:1px solid rgba(232,201,122,.28); background:rgba(8,9,15,.72); text-align:center; }
+.dle-hub-global-share[hidden], .dle-hub-share-modal[hidden] { display:none; }
+.dle-hub-global-share p { margin:0 0 .75rem; color:#efe4d1; font-family:"Crimson Text",Georgia,serif; font-size:1.05rem; }
+.dle-hub-global-share button, .dle-hub-share-actions button { min-height:42px; border:1px solid rgba(232,201,122,.4); background:rgba(10,11,18,.92); color:#e8c97a; font-family:"Cinzel",serif; font-weight:700; letter-spacing:.08em; text-transform:uppercase; cursor:pointer; }
+.dle-hub-global-share button { padding:.7rem 1rem; }
+.dle-hub-share-modal { position:fixed; inset:0; z-index:10020; display:grid; place-items:center; padding:1rem; }
+.dle-hub-share-backdrop { position:absolute; inset:0; background:rgba(3,4,8,.86); backdrop-filter:blur(7px); }
+.dle-hub-share-panel { position:relative; z-index:1; width:min(620px,100%); max-height:calc(100vh - 2rem); overflow:auto; padding:1.35rem; border:1px solid rgba(232,201,122,.38); background:linear-gradient(145deg,rgba(15,16,25,.99),rgba(7,8,14,.99)); text-align:center; }
+.dle-hub-share-close { position:absolute; top:.7rem; right:.7rem; width:40px; height:40px; border:1px solid rgba(232,201,122,.28); background:rgba(8,9,15,.8); color:#fff7df; font-size:1.35rem; cursor:pointer; }
+.dle-hub-share-kicker { margin:0; color:#2ecfb0; font-family:"Cinzel",serif; font-size:.72rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; }
+.dle-hub-share-panel h2 { margin:.45rem 0 1rem; color:#fff7df; font-family:"Cinzel Decorative","Cinzel",serif; }
+.dle-hub-share-card-frame { padding:.45rem; border:1px solid rgba(232,201,122,.22); background:#05060a; }
+.dle-hub-share-card-frame img { display:block; width:100%; height:auto; }
+.dle-hub-share-actions { display:grid; grid-template-columns:repeat(3,1fr); gap:.55rem; margin-top:.9rem; }
+.dle-hub-share-actions button { padding:.65rem .55rem; }
+.dle-hub-share-panel [data-dle-global-share-status] { min-height:1.2em; margin:.7rem 0 0; color:rgba(245,234,216,.65); font-size:.85rem; }
+body.dle-hub-share-open { overflow:hidden; }
+@media (max-width:620px) { .dle-hub-share-actions { grid-template-columns:1fr; } }
+
+/* Partage global KrosmozDLE V2 */
+.dle-hub-share-panel { width:min(1000px,100%); text-align:left; }
+.dle-hub-share-panel h2 { font-size:clamp(1.45rem,3vw,2rem); margin:.35rem 3rem .85rem 0; }
+.dle-hub-share-card-frame { position:relative; aspect-ratio:1200/630; padding:.45rem; background:linear-gradient(135deg,#070811,#0a1519); }
+.dle-hub-share-card-frame img { width:100%; height:100%; object-fit:contain; opacity:0; transition:opacity .12s ease-out; }
+.dle-hub-share-card-frame img.is-ready { opacity:1; }
+.dle-hub-share-actions button:first-child { border-color:rgba(46,207,176,.42); }
+.dle-hub-share-panel [data-dle-global-share-status]:empty { min-height:0; margin-top:0; }
+@media (prefers-reduced-motion:reduce) { .dle-hub-share-card-frame img { transition:none; } }
+
+
+/* Partage global KrosmozDLE V3 */
+.dle-hub-share-panel { background:linear-gradient(145deg,rgba(13,14,23,.99),rgba(5,14,17,.99)); }
+.dle-hub-share-actions { grid-template-columns:repeat(2,minmax(0,1fr)); max-width:660px; margin-left:auto; margin-right:auto; }
+.dle-hub-share-card-frame { border-color:rgba(232,201,122,.30); box-shadow:inset 0 0 0 1px rgba(46,207,176,.025),0 12px 34px rgba(0,0,0,.28); }
+@media (max-width:620px) { .dle-hub-share-actions { grid-template-columns:1fr; } }

@@ -4,18 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Quizdle | Univers Krosmoz</title>
-<meta name="description" content="Répondez chaque jour à une question sur le Krosmoz. La même pour tout le monde !">
+<meta name="description" content="Choisissez chaque jour un défi facile, moyen ou difficile sur le Krosmoz.">
 <link rel="canonical" href="https://univers-krosmoz.fr/quiz-dle">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Univers Krosmoz">
 <meta property="og:title" content="Quizdle | Univers Krosmoz">
-<meta property="og:description" content="Répondez chaque jour à une question sur le Krosmoz. La même pour tout le monde !">
+<meta property="og:description" content="Trois défis quotidiens sur le Krosmoz : facile, moyen et difficile.">
 <meta property="og:url" content="https://univers-krosmoz.fr/quiz-dle">
 <meta property="og:image" content="https://univers-krosmoz.fr/assets/jeux/quizz.webp">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Quizdle | Univers Krosmoz">
-<meta name="twitter:description" content="Répondez chaque jour à une question sur le Krosmoz. La même pour tout le monde !">
+<meta name="twitter:description" content="Trois défis quotidiens sur le Krosmoz : facile, moyen et difficile.">
 <meta name="twitter:image" content="https://univers-krosmoz.fr/assets/jeux/quizz.webp">
 
 <link rel="icon" href="../../favicon.ico" sizes="any">
@@ -24,9 +24,9 @@
 <link rel="stylesheet" href="../../assets/fonts/fonts.css?v=5dd475fbfa">
 
 <link rel="stylesheet" href="../../styles/common.css?v=8fb96787a3">
-<link rel="stylesheet" href="../../styles/legal-notice.css?v=f8b829299c">
-<link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=e2ed4ca0ed">
-<link rel="stylesheet" href="../../styles/jeux/quiz-dle.css?v=cf5ea89fca">
+<link rel="stylesheet" href="../../styles/legal-notice.css?v=aa6ec723e0">
+<link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=sharev3">
+<link rel="stylesheet" href="../../styles/jeux/quiz-dle.css?v=36bfc0e858">
 <script src="../../scripts/site-common.js?v=040d987118" defer></script>
 </head>
 
@@ -37,53 +37,175 @@
   <section class="dle-intro" aria-labelledby="quiz-dle-title">
     <a class="dle-back" href="/hub-dle">← Retour au hub Dle</a>
     <h1 id="quiz-dle-title">Quizdle</h1>
-    <p class="dle-description">
-      Répondez chaque jour à une question sur le Krosmoz. La même pour tout le monde !
-    </p>
+    <p class="dle-description">Trois questions par jour. Choisissez votre difficulté et testez vos connaissances du Krosmoz !</p>
   </section>
 
   <div class="quiz-dle-found" aria-live="polite">
     <strong data-found-count>-- personnes ont déjà joué aujourd'hui !</strong>
   </div>
 
-  <h2 class="quiz-dle-question" data-question-title></h2>
-
-  <section class="quiz-dle-panel" data-quiz-panel hidden aria-live="polite">
-    <div class="quiz-dle-answers" data-answer-list></div>
-    <div class="quiz-dle-feedback" data-feedback hidden>
-      <strong data-feedback-title></strong>
-      <p data-feedback-text></p>
+  <section class="quiz-dle-difficulty" data-difficulty-panel aria-labelledby="quiz-difficulty-title">
+    <div class="quiz-dle-difficulty-heading">
+      <p class="dle-kicker">Défis du jour</p>
+      <h2 id="quiz-difficulty-title">Choisissez votre difficulté</h2>
+      <p>Une question différente est tirée chaque jour dans chaque niveau. Vous pouvez jouer les trois.</p>
     </div>
-    <div class="quiz-dle-actions">
-      <button class="dle-button quiz-dle-next" type="button" data-next-question disabled>Question suivante</button>
+
+    <div class="quiz-dle-difficulty-grid">
+      <button class="quiz-dle-difficulty-card is-easy" type="button" data-difficulty-choice="facile">
+        <span class="quiz-dle-difficulty-art" aria-hidden="true"></span>
+        <span class="quiz-dle-difficulty-rune" aria-hidden="true">I</span>
+        <span class="quiz-dle-difficulty-kicker">Question du jour</span>
+        <strong>Facile</strong>
+        <span class="quiz-dle-difficulty-copy">Les grands repères du Krosmoz.</span>
+        <em data-difficulty-status="facile">À jouer</em>
+      </button>
+
+      <button class="quiz-dle-difficulty-card is-medium" type="button" data-difficulty-choice="moyen">
+        <span class="quiz-dle-difficulty-art" aria-hidden="true"></span>
+        <span class="quiz-dle-difficulty-rune" aria-hidden="true">II</span>
+        <span class="quiz-dle-difficulty-kicker">Question du jour</span>
+        <strong>Moyen</strong>
+        <span class="quiz-dle-difficulty-copy">Pour les aventuriers bien renseignés.</span>
+        <em data-difficulty-status="moyen">À jouer</em>
+      </button>
+
+      <button class="quiz-dle-difficulty-card is-hard" type="button" data-difficulty-choice="difficile">
+        <span class="quiz-dle-difficulty-art" aria-hidden="true"></span>
+        <span class="quiz-dle-difficulty-rune" aria-hidden="true">III</span>
+        <span class="quiz-dle-difficulty-kicker">Question du jour</span>
+        <strong>Difficile</strong>
+        <span class="quiz-dle-difficulty-copy">Le défi des gardiens du savoir.</span>
+        <em data-difficulty-status="difficile">À jouer</em>
+      </button>
+    </div>
+
+    <div class="quiz-dle-summary-share" data-quiz-summary-share hidden>
+      <span>Les trois défis du jour ont été joués.</span>
+      <button class="dle-button" type="button" data-open-quiz-summary-share>Partager mon résultat</button>
+    </div>
+  </section>
+
+  <section class="quiz-dle-game" data-quiz-game hidden aria-live="polite">
+    <div class="quiz-dle-game-head">
+      <button class="quiz-dle-back-difficulties" type="button" data-back-difficulties>← Difficultés</button>
+      <div class="quiz-dle-game-meta">
+        <span data-game-difficulty></span>
+        <span data-game-category></span>
+      </div>
+    </div>
+
+    <h2 class="quiz-dle-question" data-question-title></h2>
+
+    <div class="quiz-dle-panel" data-quiz-panel>
+      <div class="quiz-dle-answers" data-answer-list></div>
+      <div class="quiz-dle-feedback" data-feedback hidden>
+        <strong data-feedback-title></strong>
+        <p data-feedback-text></p>
+        <a class="quiz-dle-source-link" data-feedback-source href="#" hidden>Voir la source</a>
+      </div>
     </div>
   </section>
 
   <p class="dle-yesterday-character quiz-dle-countdown">
-    Le prochain quiz est dans
+    Les prochains défis arrivent dans
     <strong data-next-countdown>-- h -- min -- s</strong>
   </p>
+
+  <section class="quiz-dle-test-shell" aria-labelledby="quiz-test-title">
+    <button class="dle-button quiz-dle-test-toggle" type="button" data-quiz-test-toggle aria-expanded="false">Mode test des questions</button>
+
+    <div class="quiz-dle-test-panel" data-quiz-test-panel hidden>
+      <div class="quiz-dle-test-head">
+        <div>
+          <p class="dle-kicker">Mode vérification</p>
+          <h2 id="quiz-test-title">Vérification Quizdle</h2>
+        </div>
+        <strong data-quiz-test-count>0 question</strong>
+      </div>
+      <p class="quiz-dle-test-note">Ce mode est indépendant des défis quotidiens. Les questions sont parcourues dans un ordre mélangé, tandis que la grille reste classée de q001 à q219. Les carrés verts et rouges sont réinitialisés au rechargement.</p>
+
+      <div class="quiz-dle-test-nav">
+        <button type="button" data-quiz-test-prev>← Précédente</button>
+        <span data-quiz-test-position>Question 1 / 1</span>
+        <button type="button" data-quiz-test-random>Aléatoire</button>
+        <button type="button" data-quiz-test-next>Suivante →</button>
+      </div>
+
+      <article class="quiz-dle-test-card">
+        <div class="quiz-dle-test-meta">
+          <strong data-quiz-test-id>q---</strong>
+          <span data-quiz-test-category></span>
+          <span data-quiz-test-difficulty></span>
+        </div>
+        <h3 data-quiz-test-question>Chargement…</h3>
+        <div class="quiz-dle-test-answers" data-quiz-test-answers></div>
+        <div class="quiz-dle-test-feedback" data-quiz-test-feedback hidden>
+          <strong data-quiz-test-feedback-title></strong>
+          <p data-quiz-test-feedback-text></p>
+        </div>
+        <a class="quiz-dle-source-link quiz-dle-test-source" data-quiz-test-source href="#">Voir la source</a>
+      </article>
+
+      <section class="quiz-dle-test-review" aria-labelledby="quiz-test-review-title">
+        <div class="quiz-dle-test-review-head">
+          <div>
+            <p class="dle-kicker">Suivi de vérification</p>
+            <h3 id="quiz-test-review-title">État de toutes les questions</h3>
+          </div>
+          <strong data-quiz-test-review-progress>0 / 0 vérifiée</strong>
+        </div>
+        <div class="quiz-dle-test-verdicts">
+          <button class="quiz-dle-test-verdict quiz-dle-test-verdict-good" type="button" data-quiz-test-mark-good>✓ Question OK</button>
+          <button class="quiz-dle-test-verdict quiz-dle-test-verdict-bad" type="button" data-quiz-test-mark-bad>✕ Problème à corriger</button>
+          <button class="quiz-dle-test-reset" type="button" data-quiz-test-reset>Réinitialiser le suivi</button>
+        </div>
+        <div class="quiz-dle-test-grid" data-quiz-test-grid aria-label="Toutes les questions à vérifier"></div>
+      </section>
+    </div>
+  </section>
 </main>
 
 <div class="quiz-dle-result-modal" data-quiz-result hidden>
   <div class="quiz-dle-result-backdrop" data-close-quiz-result></div>
   <section class="quiz-dle-result-panel" role="dialog" aria-modal="true" aria-labelledby="quiz-dle-result-title">
     <button class="quiz-dle-result-close" type="button" data-close-quiz-result aria-label="Fermer le résultat">×</button>
-    <p class="dle-kicker">Résultat du jour</p>
-    <h2 id="quiz-dle-result-title" data-result-title></h2>
-    <p data-result-copy></p>
-    <div class="quiz-dle-result-score" data-result-score></div>
-    <div class="quiz-dle-result-breakdown" data-result-breakdown></div>
+    <p class="quiz-dle-result-kicker" data-result-kicker>Défi du jour</p>
+    <div class="quiz-dle-result-seal" data-result-seal aria-hidden="true">✓</div>
+    <h2 id="quiz-dle-result-title" data-result-title>Bonne réponse !</h2>
+    <p class="quiz-dle-result-answer" data-result-answer></p>
+    <p class="quiz-dle-result-explanation" data-result-explanation></p>
+    <div class="quiz-dle-next-countdown">
+      <span>Les prochains défis arrivent dans</span>
+      <strong data-result-countdown>-- h -- min -- s</strong>
+    </div>
     <div class="quiz-dle-result-actions">
-      <button type="button" data-copy-result>Copier le résultat</button>
-      <button type="button" data-download-result>Télécharger l'image</button>
+      <button type="button" data-open-quiz-share>Partager</button>
+      <a class="quiz-dle-result-source" data-result-source href="#" hidden>Voir la source</a>
+      <button type="button" data-close-quiz-result>Fermer</button>
     </div>
     <p class="quiz-dle-result-note" data-card-status aria-live="polite"></p>
   </section>
 </div>
 
-<script src="../../scripts/quiz-dle.js?v=a01ab171c0"></script>
-<script src="../../scripts/legal-notice.js?v=905dfcb26a"></script>
+<div id="dle-share-modal" class="dle-share-modal" hidden>
+  <div class="dle-share-backdrop" data-close-dle-share></div>
+  <section class="dle-share-panel" role="dialog" aria-modal="true" aria-labelledby="dle-share-title">
+    <button class="dle-share-close" type="button" data-close-dle-share aria-label="Fermer">×</button>
+    <p class="dle-share-kicker">Fiche de résultat</p>
+    <h2 id="dle-share-title">Résultat du jour</h2>
+    <div class="dle-share-card-frame"><img id="dle-generated-share-image" alt="Fiche de résultat générée" decoding="async" width="478" height="524"></div>
+    <div class="dle-share-actions">
+      <button id="dle-copy-share-text" type="button">Copier</button>
+      <button id="dle-native-share" type="button">Partager</button>
+    </div>
+    <p id="dle-share-modal-status" class="dle-share-modal-status" aria-live="polite"></p>
+  </section>
+</div>
+
+<script src="../../scripts/dle-engine.js?v=sharev3" defer></script>
+<script src="../../scripts/quiz-dle.js?v=sharev3" defer></script>
+<script src="../../scripts/legal-notice.js"></script>
 <!-- Site développé par phomsay pour zaki. Contact Discord : @phomsay671. Dev web : phomsay. Admin : sauci. Recherche et édition : Zaki & B. -->
 </body>
-</html>
+</html>
