@@ -6,6 +6,33 @@
 */
 
 (function () {
+  const initBackToTop = () => {
+    let backToTop = document.querySelector(".back-to-top");
+    if (!backToTop) {
+      backToTop = document.createElement("button");
+      backToTop.className = "back-to-top";
+      backToTop.type = "button";
+      backToTop.setAttribute("aria-label", "Revenir en haut de la page");
+      backToTop.title = "Revenir en haut";
+
+      const label = document.createElement("span");
+      label.setAttribute("aria-hidden", "true");
+      label.textContent = "↑";
+      backToTop.append(label);
+      document.body.append(backToTop);
+    }
+
+    const syncBackToTop = () => {
+      backToTop.classList.toggle("is-visible", window.scrollY > 420);
+    };
+
+    window.addEventListener("scroll", syncBackToTop, { passive: true });
+    backToTop.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    syncBackToTop();
+  };
+
   const LOCATION_KEYWORDS = [
     "Plaines d'Amakna",
     "Forêt d'Amakna",
@@ -211,4 +238,6 @@
     syncUrlOnDetailSwitch: true,
     legalNoticeLift: true
   });
+
+  initBackToTop();
 })();

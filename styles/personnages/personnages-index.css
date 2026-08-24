@@ -54,6 +54,10 @@ body.characters-index-page .characters-heading h1 {
   text-align: center;
 }
 
+body.characters-index-page .characters-title-mobile {
+  display: none;
+}
+
 body.characters-index-page .characters-heading {
   width: min(92%, 980px);
   max-width: none;
@@ -501,6 +505,14 @@ body.characters-index-page .character-card:focus-visible .character-card-copy st
   body.characters-index-page .characters-heading h1 {
     font-size: clamp(1.08rem, 5vw, 1.42rem);
     letter-spacing: 0.34em;
+  }
+
+  body.characters-index-page .characters-title-desktop {
+    display: none;
+  }
+
+  body.characters-index-page .characters-title-mobile {
+    display: inline;
   }
 
   body.characters-index-page .characters-grid {

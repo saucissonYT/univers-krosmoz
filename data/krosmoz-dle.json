@@ -4284,5 +4284,25 @@
       "Planète Éliatrope",
       "Royaume Sadida"
     ]
+  },
+  {
+    "slug": "savara",
+    "nom": "Savara",
+    "image": "/assets/personnages/cartes/savara.webp",
+    "lien": "/pages/personnages/savara",
+    "sexe": "Femme",
+    "classe": "IOP",
+    "role": "Championne descendante de Iop",
+    "groupe": [
+      "Descendants de Iop",
+      "Héros"
+    ],
+    "univers": [
+      "Waven",
+      "Bestiale"
+    ],
+    "region": [
+      "Dimension Iop"
+    ]
   }
 ]

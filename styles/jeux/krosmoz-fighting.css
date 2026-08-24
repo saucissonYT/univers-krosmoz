@@ -464,14 +464,13 @@ body.kf-howto-open {
 }
 
 .kf-trophy-head {
-  position: sticky;
-  top: 0;
+  position: relative;
   z-index: 4;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
-  margin: -1.5rem -1.5rem 0.75rem;
+  margin: -1.5rem -1.5rem 1.35rem;
   padding: 1rem 1rem 0.65rem 1.5rem;
   background: linear-gradient(180deg, rgba(17, 20, 30, 0.98), rgba(17, 20, 30, 0.86));
   border-bottom: 1px solid rgba(215, 181, 108, 0.18);
@@ -486,6 +485,7 @@ body.kf-howto-open {
   color: #fff7df;
   font-family: "Cinzel Decorative", "Cinzel", serif;
   font-size: clamp(1.4rem, 3vw, 2rem);
+  line-height: 1.16;
 }
 
 .kf-trophy-close {
@@ -550,78 +550,10 @@ body.kf-howto-open {
   box-shadow: 0 0 0 2px rgba(240, 216, 146, 0.22);
 }
 
-.kf-trophy-stats {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.65rem;
-  margin-bottom: 1rem;
-}
-
-.kf-trophy-stat-card,
-.kf-trophy-stat-wide {
-  min-width: 0;
-  border: 1px solid rgba(240, 216, 146, 0.18);
-  background: rgba(4, 6, 12, 0.45);
-}
-
-.kf-trophy-stat-card {
-  display: grid;
-  gap: 0.25rem;
-  padding: 0.65rem 0.75rem;
-}
-
-.kf-trophy-stat-card span,
-.kf-trophy-stat-wide h3 {
-  margin: 0;
-  color: var(--kf-muted);
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
-.kf-trophy-stat-card strong {
-  color: #fff7df;
-  font-family: "Cinzel Decorative", "Cinzel", serif;
-  font-size: 1.25rem;
-}
-
-.kf-trophy-stat-wide {
-  grid-column: span 3;
-  padding: 0.75rem;
-}
-
-.kf-trophy-stat-list {
-  display: grid;
-  gap: 0.35rem;
-  margin: 0.55rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.kf-trophy-stat-list li {
-  display: flex;
-  justify-content: space-between;
-  gap: 0.75rem;
-  color: var(--kf-text);
-  font-family: "Crimson Text", Georgia, serif;
-  font-size: 0.98rem;
-}
-
-.kf-trophy-stat-list span {
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.kf-trophy-stat-list strong,
-.kf-trophy-stat-empty,
 .kf-trophy-empty {
   color: var(--kf-gold-soft);
 }
 
-.kf-trophy-stat-empty,
 .kf-trophy-empty {
   margin: 0;
   font-family: "Crimson Text", Georgia, serif;
@@ -5072,9 +5004,8 @@ body.kf-trophy-open {
   }
 
   .kf-trophy-head {
-    margin: 1.45rem 0 0.85rem;
+    margin: 0 0 1.1rem;
     padding: 0.45rem 0 0.55rem;
-    top: 2.3rem;
     background: linear-gradient(180deg, rgba(17, 20, 30, 0.98), rgba(17, 20, 30, 0.92));
   }
 
@@ -5082,13 +5013,8 @@ body.kf-trophy-open {
     padding-right: 0;
   }
 
-  .kf-trophy-tools,
-  .kf-trophy-stats {
+  .kf-trophy-tools {
     grid-template-columns: 1fr;
-  }
-
-  .kf-trophy-stat-wide {
-    grid-column: auto;
   }
 
   .kf-howto-step {

@@ -507,8 +507,8 @@ body.games-page .krosmoz-legal-notice {
 }
 
 .game-card-dle .game-card-media {
-  background-image: url('../../assets/jeux/dle.webp');
-  background-position: center;
+  background-image: url('../../assets/jeux/assets-dle/splash-chronologies.webp');
+  background-position: center 38%;
 }
 
 .game-card-fighting .game-card-media {

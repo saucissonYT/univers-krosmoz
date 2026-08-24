@@ -3,9 +3,9 @@ import { KF_COMBATANTS } from "../../data/krosmoz-fighting/combatants.js";
 import { KF_LOCATIONS } from "../../data/krosmoz-fighting/locations.js";
 import { advanceAfterBattle, createNewGame, ensureBattleResult, isGameInProgress, normalizeGameStatus, PICK_STEPS, rerollOffers, selectOffer } from "./engine/game-state.js";
 import { calculateTeamProfile } from "./engine/scoring.js";
-import { clearGame, loadChampions, loadGame, loadServerProgress, loadServerStats, saveChampions, saveGame, saveServerProgress } from "./engine/storage.js";
+import { clearGame, loadChampions, loadGame, loadServerProgress, saveChampions, saveGame, saveServerProgress } from "./engine/storage.js?v=38efde6155";
 import { describeToken, describeTokenBrief } from "./engine/synergies.js";
-import { renderTrophyGallery, renderTrophyStats } from "./trophy-gallery.js";
+import { renderTrophyGallery } from "./trophy-gallery.js?v=c40f0e2d7b";
 
 const data = {
   combatants: KF_COMBATANTS,
@@ -32,8 +32,7 @@ const els = {
   trophySearch: document.querySelector("[data-kf-trophy-search]"),
   trophyFilter: document.querySelector("[data-kf-trophy-filter]"),
   trophyGrid: document.querySelector("[data-kf-trophy-grid]"),
-  trophyCounter: document.querySelector("[data-kf-trophy-counter]"),
-  trophyStats: document.querySelector("[data-kf-trophy-stats]")
+  trophyCounter: document.querySelector("[data-kf-trophy-counter]")
 };
 
 let game = null;
@@ -42,8 +41,7 @@ let draftSelection = null;
 let rerollAnimation = false;
 let stepTransition = false;
 let champions = loadChampions();
-let trophyStats = null;
-let trophyState = { filter: "all", search: "" };
+let trophyState = { filter: "won", search: "" };
 const synergyRoleSet = new Set(["degats", "resistance", "entrave", "aide", "tempo"]);
 const TEAM_COLLAPSED_KEY = "univers-krosmoz:krosmoz-fighting:team-collapsed";
 const FOCUSABLE_SELECTOR = [
@@ -717,17 +715,11 @@ function refreshTrophyView() {
     champions,
     state: trophyState
   });
-  renderTrophyStats(els.trophyStats, trophyStats);
 }
 
-async function openTrophyModal() {
+function openTrophyModal() {
   refreshTrophyView();
   openDialog(els.trophyModal, "kf-trophy-open", "[data-kf-trophy-close]");
-  const stats = await loadServerStats();
-  if (stats) {
-    trophyStats = stats;
-    refreshTrophyView();
-  }
 }
 
 function closeTrophyModal() {

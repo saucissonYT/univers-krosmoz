@@ -460,7 +460,7 @@ body.region-overview-page .region-detail-panel .character-overview-kicker {
 
 .region-characters-section {
   width: min(1280px, calc(100vw - 2rem));
-  margin-top: clamp(3rem, 6vw, 4.8rem);
+  margin-top: clamp(4.1rem, 7vw, 6.2rem);
   margin-left: 50%;
   text-align: center;
   transform: translateX(-50%);
@@ -678,7 +678,7 @@ body.region-overview-page .region-characters-section {
   grid-row: 2;
   padding: clamp(2rem, 4vw, 3.2rem) clamp(1.4rem, 2.2vw, 2.2rem);
   width: min(780px, 100%);
-  margin: 0 auto;
+  margin: clamp(1.8rem, 3vw, 2.7rem) auto 0;
 }
 
 body.region-overview-page .region-overview-summary {
@@ -1230,7 +1230,7 @@ body.region-overview-page .region-overview-copy p a:focus-visible {
   color: inherit !important;
 }
 
-/* Pages biographie région/groupe : gap zéro entre le lien retour et les suggestions */
+/* Pages biographie région/groupe : espace entre le lien retour et les suggestions */
 body.region-biography-page .region-detail-panel > .back-link,
 body.group-biography-page .region-detail-panel > .back-link {
   margin-top: 0;
@@ -1252,7 +1252,7 @@ body.group-biography-page .page-like-total {
 
 body.region-biography-page .region-suggestions-section,
 body.group-biography-page .region-suggestions-section {
-  margin-top: 0;
+  margin-top: clamp(3rem, 5vw, 4.4rem);
 }
 
 /* ================================================================
@@ -1268,7 +1268,7 @@ body.group-biography-page .work-related-panel {
   position: relative;
   left: 50%;
   width: min(1280px, calc(100vw - 2rem));
-  margin: 0;
+  margin: clamp(3.2rem, 5.4vw, 4.8rem) 0 0;
   padding: 0;
   border: 0;
   background: transparent;
@@ -1309,6 +1309,7 @@ body.group-biography-page .work-related-card {
   background: transparent;
   color: #f6f2e7;
   text-align: center;
+  text-decoration: none;
   transition: filter 0.24s ease;
 }
 
@@ -1425,25 +1426,27 @@ body.group-biography-page .work-related-card-copy {
 body.region-biography-page .work-related-card-copy strong,
 body.group-biography-page .work-related-card-copy strong {
   max-width: 100%;
-  color: var(--gold);
+  color: #d8b16a;
   font-family: 'Cinzel Decorative', 'Cinzel', serif;
-  font-size: clamp(0.88rem, 1.15vw, 1.06rem);
-  font-weight: 700;
+  font-size: clamp(0.82rem, 1vw, 1rem);
+  font-weight: 600;
   font-style: normal;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.06em;
   line-height: 1.15;
   overflow-wrap: anywhere;
+  text-decoration: none;
   text-transform: uppercase;
 }
 
 body.region-biography-page .work-related-card-copy span,
 body.group-biography-page .work-related-card-copy span {
-  color: rgba(255,247,223,0.82);
+  color: #bfffe9;
   font-family: 'Cinzel Decorative', 'Cinzel', serif;
-  font-size: clamp(0.66rem, 0.85vw, 0.76rem);
+  font-size: 0.68rem;
   font-style: normal;
-  letter-spacing: 0.08em;
-  line-height: 1.2;
+  letter-spacing: 0.06em;
+  line-height: 1.15;
+  text-decoration: none;
   text-transform: uppercase;
 }
 

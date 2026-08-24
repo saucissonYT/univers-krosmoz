@@ -121,12 +121,18 @@
     const visibleGrid = document.querySelector('[data-works-grid]:not([hidden])');
     if (!visibleGrid) return;
     const cards = Array.from(visibleGrid.querySelectorAll('.work-card'));
+    const compareTitles = (first, second) => (first.dataset.workTitle || '').localeCompare(second.dataset.workTitle || '', 'fr', {
+      sensitivity: 'base',
+      ignorePunctuation: true
+    });
+    const cardPopularity = (card) => Number.parseInt(card.dataset.popularityCount || '0', 10) || 0;
+
     cards.sort((first, second) => {
       if (sortMode === 'az') {
-        return (first.dataset.workTitle || '').localeCompare(second.dataset.workTitle || '', 'fr', {
-          sensitivity: 'base',
-          ignorePunctuation: true
-        });
+        return compareTitles(first, second);
+      }
+      if (sortMode === 'trend') {
+        return cardPopularity(second) - cardPopularity(first) || compareTitles(first, second);
       }
       return Number(first.dataset.originalOrder || 0) - Number(second.dataset.originalOrder || 0);
     });
@@ -134,11 +140,11 @@
   };
 
   const updateSortButtons = () => {
-    const azSortButton = document.querySelector('[data-works-sort="az"]');
-    if (azSortButton) {
-      azSortButton.classList.toggle('is-active', sortMode === 'az');
-      azSortButton.setAttribute('aria-pressed', String(sortMode === 'az'));
-    }
+    document.querySelectorAll('[data-works-sort]').forEach((button) => {
+      const isActive = button.dataset.worksSort === sortMode;
+      button.classList.toggle('is-active', isActive);
+      button.setAttribute('aria-pressed', String(isActive));
+    });
   };
 
   /* ─── Recherche par nom d'œuvre (comme Bestiaire / Personnages) ─── */
@@ -233,14 +239,17 @@
     // Recherche par nom d'œuvre
     const searchInput = document.getElementById('works-search');
     if (searchInput) searchInput.addEventListener('input', applySearch);
-    const azSortButton = document.querySelector('[data-works-sort="az"]');
-    if (azSortButton) {
-      azSortButton.addEventListener('click', () => {
-        sortMode = sortMode === 'az' ? 'initial' : 'az';
+    document.querySelectorAll('[data-works-sort]').forEach((button) => {
+      button.addEventListener('click', () => {
+        const nextSortMode = button.dataset.worksSort || 'initial';
+        sortMode = sortMode === nextSortMode ? 'initial' : nextSortMode;
         updateSortButtons();
         applySearch();
       });
-    }
+    });
+    window.addEventListener('krosmoz:page-like-counts-ready', () => {
+      if (sortMode === 'trend') applySearch();
+    });
   };
 
   // Lancer l'init

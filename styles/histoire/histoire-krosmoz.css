@@ -384,7 +384,7 @@ body[data-era="waven"] .story-bg-waven {
 
 .story-chapter {
   min-height: 145vh;
-  width: min(1320px, calc(100% - 3rem));
+  width: min(1240px, calc(100% - clamp(4rem, 7vw, 7rem)));
   display: grid;
   grid-template-columns: minmax(320px, 420px) minmax(0, 700px) minmax(80px, 1fr);
   justify-content: center;
@@ -927,7 +927,7 @@ body[data-era="waven"] .story-bg-waven {
   }
 
   .story-chapter {
-    width: min(100% - 1.3rem, 1180px);
+    width: min(calc(100% - clamp(3rem, 8vw, 4.8rem)), 1120px);
   }
 
   .story-chapter {
@@ -953,6 +953,19 @@ body[data-era="waven"] .story-bg-waven {
   .chapter-body {
     gap: 1.2rem;
     text-align: left;
+  }
+
+  .story-chapter-krosmoz .chapter-head,
+  .story-chapter-krosmoz .chapter-body {
+    text-align: center;
+  }
+
+  .story-chapter-krosmoz .chapter-head {
+    justify-items: center;
+  }
+
+  .story-chapter-krosmoz .chapter-head p:last-child::after {
+    background: linear-gradient(to right, transparent, rgba(201,168,76,0.58), transparent);
   }
 
   .chapter-head h2 {

@@ -3,7 +3,6 @@ export const KF_VERSION = 1;
 export const KF_CHAMPIONS_KEY = "univers-krosmoz:krosmoz-fighting:champions:v1";
 export const KF_PLAYER_KEY = "univers-krosmoz:krosmoz-fighting:player:v1";
 const KF_PROGRESS_API = "/api/krosmoz-fighting-progress";
-const KF_STATS_API = "/api/krosmoz-fighting-stats";
 
 function createPlayerId() {
   const bytes = new Uint8Array(16);
@@ -87,18 +86,6 @@ export async function saveServerProgress(game, champions) {
         champions: Array.isArray(champions) ? champions : []
       })
     });
-    if (!response.ok) return null;
-    const payload = await response.json();
-    return payload?.ok ? payload : null;
-  } catch {
-    return null;
-  }
-}
-
-export async function loadServerStats() {
-  if (typeof fetch === "undefined") return null;
-  try {
-    const response = await fetch(KF_STATS_API, { cache: "no-store" });
     if (!response.ok) return null;
     const payload = await response.json();
     return payload?.ok ? payload : null;

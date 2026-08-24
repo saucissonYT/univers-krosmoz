@@ -13,10 +13,12 @@ const levelEl = $("#splash-level");
 const guessesEl = $("#splash-guesses");
 const foundCountEl = $("#dle-found-count");
 const yesterdayLink = $("#dle-yesterday-character");
+const resultButton = $("#dle-result-button");
 const winModal = $("#dle-win-modal");
 const winImage = $("#dle-win-image");
 const winName = $("#dle-win-name");
 const winAttempts = $("#dle-win-attempts");
+const winStats = $("#dle-win-stats");
 const winLink = $("#dle-win-link");
 const winClose = $("#dle-win-close");
 const nextCountdown = $("#dle-next-countdown");
@@ -27,6 +29,7 @@ let target = null;
 let targetCharacter = null;
 let selectedSlug = null;
 let guessedSlugs = [];
+let latestWinStats = null;
 
 const engine = window.KROSMOZ.dleEngine;
 const dayKey = window.KROSMOZ.helpers.dayKey;
@@ -35,6 +38,13 @@ const normalize = engine.normalize;
 const characterIndexForDay = engine.simpleDayIndex;
 const countdown = engine.createCountdown(nextCountdown);
 const wins = engine.createWins({ gameKey: DLE_GAME_KEY, foundCountEl, voterKey: "krosmoz-dle:fr:voter" });
+const stats = engine.createStats({
+  prefix: STORAGE_PREFIX,
+  statsVersion: "v2",
+  bestLabel: "Meilleur score",
+  getTargetSlug: () => targetCharacter?.slug || "",
+  getDayExtra: () => ({})
+});
 const win = engine.createWinModal({ winModal, winClose, countdown });
 const storageKey = () => `${STORAGE_PREFIX}:${dayKey()}`;
 const getCharacter = slug => characters.find(character => character.slug === slug) || null;
@@ -49,11 +59,19 @@ function sendWin() {
   return wins.sendWin(targetCharacter.slug, guessedSlugs.length);
 }
 
+function setSplashImage(src) {
+  imageEl.classList.remove("is-loaded");
+  const reveal = () => imageEl.classList.add("is-loaded");
+  imageEl.addEventListener("load", reveal, { once: true });
+  imageEl.src = src;
+  if (imageEl.complete && imageEl.naturalWidth > 0) reveal();
+}
+
 function updateZoom(forcedStep = null) {
   const step = forcedStep === null
     ? Math.min(guessedSlugs.length, SPLASH_LEVEL_COUNT - 1)
     : Math.max(0, Math.min(SPLASH_LEVEL_COUNT - 1, forcedStep));
-  imageEl.src = target.levelImages[step];
+  setSplashImage(target.levelImages[step]);
   levelEl.textContent = `Zoom ${step + 1} / ${SPLASH_LEVEL_COUNT}`;
 }
 
@@ -113,15 +131,21 @@ function renderSuggestions(query) {
   suggestionsEl.classList.toggle("open", matches.length > 0);
 }
 
-function showWin() {
+function enableResultButton(statsData = stats.computedStats()) {
+  latestWinStats = statsData;
+  if (resultButton) resultButton.hidden = false;
+}
+
+function showWin(statsData = latestWinStats || stats.computedStats()) {
   if (!targetCharacter) return;
   win.show(() => {
-    imageEl.src = target.levelImages[SPLASH_LEVEL_COUNT - 1];
+    setSplashImage(target.levelImages[SPLASH_LEVEL_COUNT - 1]);
     levelEl.textContent = "Image révélée";
     winImage.src = target.levelImages[SPLASH_LEVEL_COUNT - 1];
     winImage.alt = targetCharacter.nom;
     winName.textContent = targetCharacter.nom;
     winAttempts.textContent = `${guessedSlugs.length} tentative${guessedSlugs.length > 1 ? "s" : ""}`;
+    stats.renderStatsList(winStats, statsData);
     winLink.href = targetCharacter.lien || "#";
     countdown.start();
   });
@@ -146,6 +170,7 @@ function submitGuess() {
   }
 
   guessedSlugs.push(character.slug);
+  stats.recordPlayed();
   const correct = character.slug === targetCharacter.slug;
   renderGuess(character, correct);
   selectedSlug = null;
@@ -158,8 +183,11 @@ function submitGuess() {
     saveState(true);
     searchInput.disabled = true;
     guessButton.disabled = true;
+    const recordedStats = stats.recordWin(guessedSlugs.length);
+    const statsData = stats.computedStats(recordedStats);
+    enableResultButton(statsData);
     sendWin();
-    showWin();
+    showWin(statsData);
   } else {
     messageEl.textContent = "Raté — l'image vient de dézoomer un peu.";
     saveState(false);
@@ -180,7 +208,16 @@ function loadState() {
       searchInput.disabled = true;
       guessButton.disabled = true;
       messageEl.textContent = `Déjà trouvé aujourd'hui : ${targetCharacter.nom}.`;
-      imageEl.src = target.levelImages[SPLASH_LEVEL_COUNT - 1];
+      setSplashImage(target.levelImages[SPLASH_LEVEL_COUNT - 1]);
+      levelEl.textContent = "Image révélée";
+
+      // Compatibilité avec les victoires enregistrées avant l'ajout des stats Splash.
+      const storedStats = stats.loadStats();
+      const todayStats = storedStats.days?.[dayKey()];
+      const statsData = todayStats?.won
+        ? stats.computedStats(storedStats)
+        : stats.computedStats(stats.recordWin(guessedSlugs.length));
+      enableResultButton(statsData);
       saveState(true);
     }
   } catch {
@@ -202,8 +239,7 @@ async function init() {
     target = playable[characterIndexForDay(dayKey(), playable.length)];
     targetCharacter = getCharacter(target.characterSlug);
 
-    imageEl.src = target.levelImages[0];
-    imageEl.addEventListener("load", () => imageEl.classList.add("is-loaded"), { once: true });
+    setSplashImage(target.levelImages[0]);
 
     const yesterday = playable[characterIndexForDay(previousDayKey(dayKey()), playable.length)];
     const yesterdayCharacter = getCharacter(yesterday.characterSlug);
@@ -230,5 +266,7 @@ async function init() {
     messageEl.textContent = "Impossible de charger le Splash Dle.";
   }
 }
+
+resultButton?.addEventListener("click", () => showWin());
 
 init();

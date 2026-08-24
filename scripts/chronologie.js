@@ -384,8 +384,8 @@ events.splice(0, events.length, ...[
     preview: "Qilby provoque le retour des Méchasmes, les enfants sont envoyés dans Emrub et Nora ravage le monde.",
     details: ["La vieille chronologie situe ces événements vers -10 000.", "Orgonax attaque la civilisation éliatrope.", "Les enfants sont envoyés dans Emrub.", "Nora déclenche finalement l'explosion qui ravage le monde."],
     href: "../histoire/histoire-premiere-guerre-eliatrope-mechasme",
-    image: "../../assets/histoire/illustrations/premiere-guerre-eliatrope-mechasme.webp",
-    alt: "Guerre entre Éliatropes et Méchasmes",
+    image: "../../assets/personnages/ORGONAX.webp",
+    alt: "Orgonax",
     major: true
   },
   {
@@ -428,8 +428,8 @@ events.splice(0, events.length, ...[
     preview: "Le Monde des Dix devient le Monde des Onze lorsque Sacrieur est reconnue parmi les grandes divinités.",
     details: ["Son culte se développe durant la crise provoquée par Djaul.", "Son entrée au Panthéon transforme le Monde des Dix en Monde des Onze."],
     href: "../histoire/histoire-monde-des-10-devient-monde-des-12",
-    image: "../../assets/histoire/illustrations/monde-des-10-devient-monde-des-12.webp",
-    alt: "Les grandes divinités du Monde des Douze",
+    image: "../../assets/personnages/deesse-sacrieur.webp",
+    alt: "Déesse Sacrieur",
     major: true
   },
   {
@@ -439,8 +439,8 @@ events.splice(0, events.length, ...[
     preview: "Pandawa devient la douzième grande divinité et le Monde des Onze devient le Monde des Douze.",
     details: ["Son culte devient suffisamment important pour rejoindre l'Inglorium.", "Son arrivée rétablit l'équilibre des Feux Draconiques."],
     href: "../histoire/histoire-monde-des-10-devient-monde-des-12",
-    image: "../../assets/histoire/illustrations/monde-des-10-devient-monde-des-12.webp",
-    alt: "Les grandes divinités du Monde des Douze",
+    image: "../../assets/personnages/deesse-panda.webp",
+    alt: "Déesse Pandawa",
     major: true
   },
   {
@@ -450,8 +450,9 @@ events.splice(0, events.length, ...[
     preview: "Djaul fonde officiellement Brâkmar en l’honneur de Rushu.",
     details: ["La cité devient le grand foyer de l'influence démoniaque sur le Monde des Douze."],
     href: "../histoire/histoire-aurore-pourpre",
-    image: "../../assets/histoire/illustrations/aurore-pourpre.webp",
-    alt: "Bonta et Brâkmar",
+    image: "../../assets/groupes/brakmariens/brakmariens.webp",
+    alt: "Brâkmar",
+    timelineCropX: "100%",
     major: true
   },
   {
@@ -461,8 +462,9 @@ events.splice(0, events.length, ...[
     preview: "Jiva, Menalt et Pouchecot fondent Bonta pour s’opposer à l’influence de Brâkmar.",
     details: ["Bonta devient la cité opposée à Brâkmar dans l'équilibre politique et spirituel du Monde des Douze."],
     href: "../histoire/histoire-aurore-pourpre",
-    image: "../../assets/histoire/illustrations/aurore-pourpre.webp",
-    alt: "Bonta et Brâkmar",
+    image: "../../assets/groupes/bontariens/bontariens.webp",
+    alt: "Bonta",
+    timelineCropX: "100%",
     major: true
   },
   {
@@ -494,8 +496,9 @@ events.splice(0, events.length, ...[
     preview: "Ogrest rassemble les six Dofus Primordiaux, prélude immédiat au Chaos.",
     details: ["La réunion des six œufs élève Ogrest à une puissance capable de défier les plus grandes forces du monde.", "Cet événement précède directement le cataclysme de l'an 789."],
     href: "../histoire/histoire-chaos-ogrest",
-    image: "../../assets/histoire/illustrations/chaos-ogrest.webp",
-    alt: "Ogrest au milieu d'une tempête",
+    image: "../../assets/histoire/illustrations/ogrest-six-dofus.webp",
+    alt: "Ogrest réunissant les six Dofus",
+    timelineCropX: "100%",
     major: true
   },
   {
@@ -527,8 +530,8 @@ events.splice(0, events.length, ...[
     preview: "Chibi et Grougaloragran renaissent, Qilby est libéré et les enfants d’Emrub sont découverts.",
     details: ["Yugo découvre l'existence des enfants éliatropes préservés dans Emrub.", "Qilby révèle une partie de la vérité sur l'ancien peuple."],
     href: "../histoire/histoire-retour-des-eliatropes",
-    image: "../../assets/histoire/illustrations/retour-des-eliatropes.webp",
-    alt: "Yugo utilisant un portail de Wakfu",
+    image: "../../assets/oeuvres/wakfu-saison-2.webp",
+    alt: "Wakfu saison 2",
     major: true
   },
   {
@@ -695,7 +698,8 @@ function getHistoryCard(event) {
     return {
       href: event.href,
       image: event.image || ERA_FALLBACK_IMAGES[event.era] || '../../assets/chronologie/bg-wakfu.webp',
-      alt: event.alt || event.title
+      alt: event.alt || event.title,
+      timelineCropX: event.timelineCropX || ''
     };
   }
 
@@ -812,7 +816,9 @@ window.KROSMOZ.timelineEngine({
 
       if (historyCard) {
         return {
-          html: `<a class="timeline-content" href="${escapeHtml(historyCard.href)}" aria-label="Ouvrir la fiche Histoire : ${escapeHtml(ev.title)}">${innerHtml}</a>`
+          html: `<div class="timeline-content">${innerHtml}</div>`,
+          href: historyCard.href,
+          ariaLabel: `Ouvrir la fiche Histoire : ${ev.title}`
         };
       }
 
@@ -821,9 +827,10 @@ window.KROSMOZ.timelineEngine({
 
     // Mode vertical classique (frise gauche/droite).
     const isOdd = eventIndex % 2 === 0;
+    const historyMediaStyle = historyCard?.timelineCropX ? ` style="object-position: ${escapeHtml(historyCard.timelineCropX)} 50%;"` : '';
     const historyMediaHtml = historyCard ? `
       <div class="event-history-media" aria-hidden="true">
-        <img src="${escapeHtml(historyCard.image)}" alt="" loading="lazy" decoding="async">
+        <img src="${escapeHtml(historyCard.image)}" alt="" loading="lazy" decoding="async"${historyMediaStyle}>
       </div>` : '';
 
     // Le contenu est créé ici car les événements viennent de données locales, pas du HTML statique.

@@ -1548,6 +1548,6 @@ main {
 
 @media (max-width: 720px) {
   .krosmoz-timeline .timeline-card {
-    height: 232px;
+    height: clamp(312px, 82vw, 374px);
   }
 }

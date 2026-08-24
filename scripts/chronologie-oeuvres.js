@@ -857,10 +857,12 @@ if (worksTimeline) {
           <p>${escapeHtml(work.preview)}</p>`;
 
         if (url) {
-          const attrs = isInternalCard
-            ? ` href="${url}" aria-label="Ouvrir la fiche : ${escapeHtml(work.title)}"`
-            : ` href="${url}" target="_blank" rel="noopener noreferrer"`;
-          return { html: `<a class="timeline-content"${attrs}>${innerHtml}</a>` };
+          return {
+            html: `<div class="timeline-content">${innerHtml}</div>`,
+            href: url,
+            ariaLabel: `Ouvrir la fiche : ${work.title}`,
+            external: !isInternalCard
+          };
         }
 
         return { html: `<div class="timeline-content">${innerHtml}</div>` };

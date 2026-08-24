@@ -1,4 +1,4 @@
-﻿const DATA_URL = "../../data/krosmoz-dle.json";
+const DATA_URL = "../../data/krosmoz-dle.json";
 const UNKNOWN = "Inconnu";
 const STORAGE_PREFIX = "krosmoz-dle:fr";
 const DLE_GAME_KEY = "classique";
@@ -463,26 +463,56 @@ function renderGuess(character, persist = true) {
   row.appendChild(withRevealDelay(makeCell(displayValue(character.groupe), statusFor(character.groupe, target.groupe, true)), 1));
   row.appendChild(withRevealDelay(makeCell(displayValue(character.region), statusFor(character.region, target.region, true)), 1.5));
   row.appendChild(withRevealDelay(makeCell(displayValue(character.univers), statusFor(character.univers, target.univers, true)), 2));
-  row.appendChild(withRevealDelay(makeResultCell(character.slug === target.slug), 2.5));
+  const resultCell = withRevealDelay(makeResultCell(character.slug === target.slug), 2.5);
+  row.appendChild(resultCell);
 
   guessesEl.prepend(row);
 
   if (persist) saveState();
 
   if (character.slug === target.slug) {
-    const recordedStats = stats.recordWin(guessedSlugs.size);
-    const statsData = stats.computedStats(recordedStats);
-    wins.sendWin(character.slug, guessedSlugs.size);
-    messageEl.textContent = "Trouvé ! Le personnage du jour était : ";
-    const targetLink = document.createElement("a");
-    targetLink.href = target.lien || "#";
-    targetLink.textContent = target.nom;
-    messageEl.append(targetLink, ".");
-    enableResultButton(character, statsData);
-    showWin(character, statsData);
     searchInput.disabled = true;
     guessButton.disabled = true;
     suggestionsEl.classList.remove("open");
+
+    const renderSolvedState = (statsData) => {
+      messageEl.textContent = "Trouvé ! Le personnage du jour était : ";
+      const targetLink = document.createElement("a");
+      targetLink.href = target.lien || "#";
+      targetLink.textContent = target.nom;
+      messageEl.append(targetLink, ".");
+      enableResultButton(character, statsData);
+    };
+
+    // Une partie restaurée est déjà enregistrée : ne renvoie pas la victoire.
+    if (!persist) {
+      renderSolvedState(stats.computedStats());
+      return;
+    }
+
+    const recordedStats = stats.recordWin(guessedSlugs.size);
+    const statsData = stats.computedStats(recordedStats);
+    wins.sendWin(character.slug, guessedSlugs.size);
+
+    const revealWin = () => {
+      renderSolvedState(statsData);
+      showWin(character, statsData);
+    };
+
+    // Attend la fin de la dernière animation verte avant la modale.
+    const animation = getComputedStyle(resultCell).animationName;
+    if (animation === "none") {
+      revealWin();
+    } else {
+      let revealed = false;
+      const finishReveal = () => {
+        if (revealed) return;
+        revealed = true;
+        revealWin();
+      };
+      resultCell.addEventListener("animationend", finishReveal, { once: true });
+      window.setTimeout(finishReveal, 3600);
+    }
   } else {
     messageEl.textContent = "";
   }

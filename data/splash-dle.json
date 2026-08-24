@@ -1760,9 +1760,9 @@
     "isNew": false
   },
   {
-    "id": "lotie",
+    "id": "mica",
     "image": "/assets/personnages/cartes/mica.webp",
-    "characterSlug": "lotie",
+    "characterSlug": "mica",
     "status": "actif",
     "focusX": 57.26,
     "focusY": 48.95,
@@ -1998,5 +1998,41 @@
     "focusY": 61.2,
     "focusDone": true,
     "isNew": false
+  },
+  {
+    "id": "amayiro",
+    "image": "/assets/personnages/cartes/amayiro.webp",
+    "characterSlug": "amayiro",
+    "status": "actif"
+  },
+  {
+    "id": "efrim",
+    "image": "/assets/personnages/cartes/efrim.webp",
+    "characterSlug": "efrim",
+    "status": "actif"
+  },
+  {
+    "id": "grany-smisse",
+    "image": "/assets/personnages/cartes/grany-smisse.webp",
+    "characterSlug": "grany-smisse",
+    "status": "actif"
+  },
+  {
+    "id": "lethaline-sigisbul",
+    "image": "/assets/personnages/cartes/lethaline-sigisbul.webp",
+    "characterSlug": "lethaline-sigisbul",
+    "status": "actif"
+  },
+  {
+    "id": "oto-mustam",
+    "image": "/assets/personnages/cartes/oto-mustam.webp",
+    "characterSlug": "oto-mustam",
+    "status": "actif"
+  },
+  {
+    "id": "savara",
+    "image": "/assets/personnages/cartes/savara.webp",
+    "characterSlug": "savara",
+    "status": "actif"
   }
 ]

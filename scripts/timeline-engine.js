@@ -209,19 +209,34 @@
         // Rendu personnalisé éventuel (liens, badges…). En mode horizontal,
         // renderCard doit renvoyer le bloc .timeline-content complet (wrapper compris).
         const card = cfg.renderCard(item, idx, { shouldAutoExpand: filter !== "all", escapeHtml, layout: cfg.layout });
+        let cardTag = "div";
+        let cardAttrs = "";
         if (card && card.html) {
           contentHtml = card.html;
+        }
+        if (card && card.href) {
+          cardTag = "a";
+          cardAttrs = ` href="${escapeHtml(card.href)}"`;
+          if (card.ariaLabel) {
+            cardAttrs += ` aria-label="${escapeHtml(card.ariaLabel)}"`;
+          }
+          if (card.external) {
+            cardAttrs += ` target="_blank" rel="noopener noreferrer"`;
+          }
+        }
+        if (item.timelineCropX) {
+          cardAttrs += ` style="--tl-crop-x: ${escapeHtml(item.timelineCropX)}"`;
         }
 
         const el = document.createElement("div");
         el.className = "timeline-item";
         el.innerHTML =
           `<div class="timeline-date">${escapeHtml(item.date || "")}</div>` +
-          `<div class="timeline-card">` +
+          `<${cardTag} class="timeline-card"${cardAttrs}>` +
             (imageUrl ? `<img src="${escapeHtml(imageUrl)}" alt="" loading="lazy" decoding="async">` : "") +
             `<div class="timeline-overlay"></div>` +
             contentHtml +
-          `</div>` +
+          `</${cardTag}>` +
           `<div class="timeline-node"></div>`;
 
         track.appendChild(el);
@@ -234,6 +249,13 @@
         empty.className = "timeline-empty";
         empty.textContent = `Aucun résultat ne correspond à « ${currentSearch} ».`;
         scroll.appendChild(empty);
+      }
+
+      if (idx > 0) {
+        const endStop = document.createElement("div");
+        endStop.className = "timeline-end-stop";
+        endStop.setAttribute("aria-hidden", "true");
+        track.appendChild(endStop);
       }
 
       scroll.appendChild(track);

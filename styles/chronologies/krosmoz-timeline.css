@@ -640,6 +640,12 @@ body {
   padding-bottom: 38px;
 }
 
+.timeline-end-stop {
+  flex: 0 0 clamp(170px, 24vw, 360px);
+  min-width: clamp(170px, 24vw, 360px);
+  pointer-events: none;
+}
+
 
 /* DATE : centrée sous la carte, au niveau du losange sur la ligne */
 
@@ -668,6 +674,7 @@ body {
 
 .timeline-card {
   position: relative;
+  display: block;
 
   height: 338px;
 
@@ -682,6 +689,13 @@ body {
     transform 0.35s ease,
     border-color 0.35s ease,
     box-shadow 0.35s ease;
+}
+
+a.timeline-card,
+a.timeline-card:hover,
+a.timeline-card:focus-visible {
+  color: inherit;
+  text-decoration: none;
 }
 
 .timeline-card::after {
@@ -1039,10 +1053,9 @@ a.timeline-content:focus-visible {
 @media (max-width: 768px) {
 
   .krosmoz-timeline {
-    display: flex;
-    min-height: calc(100svh - 236px);
-    flex-direction: column;
-    padding: 18px 0 10px;
+    display: block;
+    min-height: auto;
+    padding: 20px 0 28px;
   }
 
   .timeline-header {
@@ -1079,9 +1092,11 @@ a.timeline-content:focus-visible {
 
   .timeline-scroll {
     padding:
-      6px 16px
-      18px;
-    transform: translateY(8px);
+      8px max(22px, calc((100vw - min(320px, calc(100vw - 48px))) / 2))
+      10px;
+    scroll-padding-inline: max(22px, calc((100vw - min(320px, calc(100vw - 48px))) / 2));
+    scroll-snap-type: x mandatory;
+    transform: none;
   }
 
   .timeline-scrollbar {
@@ -1089,9 +1104,9 @@ a.timeline-content:focus-visible {
     --tl-h: 40px;
     --tl-line-top: 20px;
 
-    margin-top: auto;
+    margin-top: 16px;
     margin-bottom: 0;
-    transform: translateY(-44px);
+    transform: none;
   }
 
   .tl-logo {
@@ -1109,28 +1124,34 @@ a.timeline-content:focus-visible {
   }
 
   .timeline-track {
-    gap: 12px;
+    gap: 16px;
   }
 
   .timeline-item {
-    flex-basis: 218px;
-    padding-bottom: 32px;
+    flex-basis: min(320px, calc(100vw - 48px));
+    padding-bottom: 36px;
+    scroll-snap-align: center;
+  }
+
+  .timeline-end-stop {
+    flex-basis: clamp(96px, 28vw, 148px);
+    min-width: clamp(96px, 28vw, 148px);
   }
 
   .timeline-track::after {
-    transform: translateY(12px);
+    transform: translateY(10px);
   }
 
   .timeline-date {
-    transform: translate(-50%, 12px);
+    transform: translate(-50%, 10px);
   }
 
   .timeline-node {
-    transform: translate(-50%, 12px) rotate(45deg);
+    transform: translate(-50%, 10px) rotate(45deg);
   }
 
   .timeline-card {
-    height: 232px;
+    height: clamp(312px, 82vw, 374px);
   }
 
   .timeline-content {
@@ -1140,13 +1161,17 @@ a.timeline-content:focus-visible {
   }
 
   .timeline-content h3 {
-    font-size: 13px;
+    font-size: clamp(1rem, 4.8vw, 1.22rem);
     line-height: 1.18;
   }
 
   .timeline-content p {
-    font-size: 9.5px;
-    line-height: 1.35;
+    display: -webkit-box;
+    overflow: hidden;
+    font-size: clamp(0.76rem, 3.4vw, 0.92rem);
+    line-height: 1.38;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
   }
 
   body > .krosmoz-legal-notice {

@@ -1,5 +1,39 @@
 petit changelog pour expliquer les modifications du site et les corrections :
 
+25/08/2026 — Ajustements des jeux, chronologies et pages d'index
+
+### Jeux et DLE
+
+- Ajout de Savara dans les données du Krosmoz DLE classique.
+- Ajout de nouveaux personnages jouables dans Splash DLE : Amayiro, Efrim, Grany Smisse, Léthaline Sigisbul, Oto Mustam et Savara.
+- Correction de l'entrée Splash DLE de Mica et ajout des séries d'images de niveaux pour les nouveaux personnages.
+- Ajout d'un bouton Résultat et des statistiques de victoire dans la modale Splash DLE.
+- Amélioration du chargement des images Splash DLE pour éviter les transitions visuelles brusques.
+- Correction du Krosmoz DLE classique : une victoire restaurée depuis le stockage local ne renvoie plus une nouvelle victoire serveur.
+- Décalage de l'affichage de la modale de victoire Krosmoz DLE jusqu'à la fin de l'animation de révélation.
+- Mise à jour de la carte Krosmoz Fighting sur la page Jeux avec une description plus complète.
+- Simplification de la galerie de trophées Krosmoz Fighting : affichage par défaut des victoires, filtres allégés et retrait des stats globales serveur.
+- Suppression de l'API et du stockage SQLite des statistiques globales Krosmoz Fighting devenus inutilisés.
+
+### Chronologies, oeuvres et histoire
+
+- Amélioration des cartes de chronologie : la carte entière devient cliquable, avec prise en charge des liens internes et externes.
+- Ajout d'un espace de fin sur la frise horizontale pour améliorer le dernier arrêt de défilement.
+- Ajustement responsive des chronologies sur mobile : cartes plus hautes, snap horizontal et textes mieux contraints.
+- Remplacement de plusieurs visuels de la chronologie historique par des images plus précises, dont Orgonax, Sacrieur, Pandawa, Bonta, Brâkmar, Ogrest et Wakfu saison 2.
+- Ajout d'un visuel dédié à Ogrest réunissant les six Dofus.
+- Ajout du tri par tendance sur l'index des oeuvres, en complément du tri A-Z.
+- Ajustement du style des compteurs de popularité sur les cartes d'oeuvres, personnages et régions.
+- Ajustement de la mise en page mobile de la page Histoire.
+
+### Navigation et interface
+
+- Ajout d'un bouton de retour en haut sur l'index Personnages/Groupes et sur le Bestiaire.
+- Adaptation du titre de l'index Personnages : "Figures du Krosmoz" sur desktop et "Figures" sur mobile.
+- Ajustement des espacements et textes des cartes liées sur les pages personnages, groupes et régions.
+- Correction de plusieurs espacements autour des suggestions et panneaux liés sur les biographies.
+- Mise à jour des cache-busters CSS et JS sur les pages concernées.
+
 24/08/2026 — Mise à jour globale du site, des contenus et de l'infrastructure
 
 ### Contenus, pages et navigation

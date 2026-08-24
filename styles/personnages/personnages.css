@@ -1371,7 +1371,7 @@ body.character-biography-page .related-panel {
   position: relative;
   left: 50%;
   width: min(1280px, calc(100vw - clamp(2rem, 7vw, 6rem)));
-  margin: clamp(4.5rem, 7vw, 6rem) 0 0;
+  margin: clamp(5.6rem, 8vw, 7.2rem) 0 0;
   padding: 0;
   border: 0;
   background: transparent;
@@ -1512,18 +1512,18 @@ body.character-biography-page .related-card-copy {
 
 body.character-biography-page .related-card-copy strong {
   max-width: 100%;
-  color: var(--gold);
-  font-size: clamp(0.88rem, 1.15vw, 1.06rem);
-  letter-spacing: 0.04em;
+  color: #d8b16a;
+  font-size: clamp(0.82rem, 1vw, 1rem);
+  letter-spacing: 0.06em;
   line-height: 1.15;
   overflow-wrap: anywhere;
 }
 
 body.character-biography-page .related-card-copy span {
-  color: rgba(255,247,223,0.82);
-  font-size: clamp(0.66rem, 0.85vw, 0.76rem);
-  letter-spacing: 0.08em;
-  line-height: 1.2;
+  color: #bfffe9;
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  line-height: 1.15;
 }
 
 body.character-biography-page .related-card:nth-child(n+5) {
@@ -2527,7 +2527,7 @@ body.character-biography-page .related-card:nth-child(n+5) {
   grid-column: 1 / -1;
   grid-row: auto;
   width: min(1680px, calc(100vw - 2rem));
-  margin: clamp(5rem, 8vw, 7rem) 0 0;
+  margin: clamp(6rem, 9vw, 8.2rem) 0 0;
   padding: 0;
   border: 0;
   background: transparent;
@@ -2669,18 +2669,18 @@ body.character-biography-page .related-card:nth-child(n+5) {
 
 .character-main > .related-panel .related-card-copy strong {
   max-width: 100%;
-  color: var(--gold);
-  font-size: clamp(0.88rem, 1.15vw, 1.06rem);
-  letter-spacing: 0.04em;
+  color: #d8b16a;
+  font-size: clamp(0.82rem, 1vw, 1rem);
+  letter-spacing: 0.06em;
   line-height: 1.15;
   overflow-wrap: anywhere;
 }
 
 .character-main > .related-panel .related-card-copy span {
-  color: rgba(255,247,223,0.82);
-  font-size: clamp(0.66rem, 0.85vw, 0.76rem);
-  letter-spacing: 0.08em;
-  line-height: 1.2;
+  color: #bfffe9;
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  line-height: 1.15;
 }
 
 .character-main > .related-panel .related-card:nth-child(n+5) {

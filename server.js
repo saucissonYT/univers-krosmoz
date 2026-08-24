@@ -27,8 +27,10 @@ import {
 import {
   cleanRouteFiles,
   cleanRouteRedirects,
+  findQueryRedirect,
   findLegacyRedirect,
   findPrettyRedirect,
+  getCanonicalRedirectSearch,
   redirectPermanent,
   redirectWwwToCanonicalHost
 } from "./lib/server/redirects.mjs";
@@ -41,7 +43,6 @@ import {
   handleContact,
   handleDleWins,
   handleKrosmozFightingProgress,
-  handleKrosmozFightingStats,
   handlePageLikeCounts,
   handlePageLikes,
   handleTrendingGet,
@@ -59,21 +60,28 @@ import { logger } from "./lib/server/logger.mjs";
 async function serveStatic(request, response) {
   const url = new URL(request.url || "/", "http://localhost");
   const pathname = decodeURIComponent(url.pathname);
+  const redirectSearch = getCanonicalRedirectSearch(url.searchParams);
   const cleanRouteRedirect = cleanRouteRedirects.get(pathname);
   if (cleanRouteRedirect) {
-    redirectPermanent(request, response, `${cleanRouteRedirect}${url.search}`);
+    redirectPermanent(request, response, `${cleanRouteRedirect}${redirectSearch}`);
     return;
   }
 
   const legacyRedirect = findLegacyRedirect(pathname);
   if (legacyRedirect) {
-    redirectPermanent(request, response, `${legacyRedirect}${url.search}`);
+    redirectPermanent(request, response, `${legacyRedirect}${redirectSearch}`);
     return;
   }
 
   const prettyRedirect = findPrettyRedirect(pathname);
   if (prettyRedirect) {
-    redirectPermanent(request, response, `${prettyRedirect}${url.search}`);
+    redirectPermanent(request, response, `${prettyRedirect}${redirectSearch}`);
+    return;
+  }
+
+  const queryRedirect = findQueryRedirect(pathname, url.searchParams);
+  if (queryRedirect) {
+    redirectPermanent(request, response, queryRedirect);
     return;
   }
 
@@ -185,11 +193,6 @@ const server = createServer(async (request, response) => {
 
     if ((request.method === "GET" || request.method === "POST") && url.pathname === "/api/krosmoz-fighting-progress") {
       await handleKrosmozFightingProgress(request, response, url);
-      return;
-    }
-
-    if (request.method === "GET" && url.pathname === "/api/krosmoz-fighting-stats") {
-      await handleKrosmozFightingStats(request, response, url);
       return;
     }
 

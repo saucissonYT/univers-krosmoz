@@ -350,6 +350,85 @@ body.bestiary-index-page .krosmoz-legal-notice a {
   pointer-events: auto;
 }
 
+body.bestiary-index-page .back-to-top {
+  position: fixed;
+  right: clamp(1rem, 3vw, 2rem);
+  bottom: clamp(1rem, 3vw, 2rem);
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 64px;
+  border: 0;
+  background: transparent;
+  color: var(--gold-light, #e8c97a);
+  font-size: 0;
+  line-height: 1;
+  box-shadow: none;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(12px);
+  transition: opacity 0.22s ease, transform 0.22s ease, color 0.22s ease, text-shadow 0.22s ease;
+  cursor: pointer;
+}
+
+body.bestiary-index-page .back-to-top span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  color: transparent;
+}
+
+body.bestiary-index-page .back-to-top::before,
+body.bestiary-index-page .back-to-top::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 1;
+  width: clamp(18px, 2vw, 24px);
+  height: clamp(18px, 2vw, 24px);
+  border-top: 4px solid currentColor;
+  border-left: 4px solid currentColor;
+  background: transparent;
+  pointer-events: none;
+  filter:
+    drop-shadow(0 0 8px rgba(232, 201, 122, 0.45))
+    drop-shadow(0 5px 14px rgba(0, 0, 0, 0.65));
+  transition: filter 0.22s ease;
+}
+
+body.bestiary-index-page .back-to-top::before {
+  transform: translate(-50%, -76%) rotate(45deg);
+}
+
+body.bestiary-index-page .back-to-top::after {
+  opacity: 0.42;
+  transform: translate(-50%, -18%) rotate(45deg) scale(0.72);
+}
+
+body.bestiary-index-page .back-to-top.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+body.bestiary-index-page .back-to-top:hover,
+body.bestiary-index-page .back-to-top:focus-visible {
+  color: #fff7df;
+  text-shadow: 0 0 16px rgba(232, 201, 122, 0.46), 0 0 26px rgba(46, 207, 176, 0.16);
+  transform: translateY(0) scale(1.1);
+  outline: none;
+}
+
+body.bestiary-index-page .back-to-top:hover::before,
+body.bestiary-index-page .back-to-top:hover::after,
+body.bestiary-index-page .back-to-top:focus-visible::before,
+body.bestiary-index-page .back-to-top:focus-visible::after {
+  filter: drop-shadow(0 0 8px rgba(255, 247, 223, 0.46));
+}
+
 .bestiary-index-page {
   --bestiary-page-image-filter: saturate(0.86) contrast(1.03) brightness(1.02);
   --bestiary-page-image-opacity: 0.88;
