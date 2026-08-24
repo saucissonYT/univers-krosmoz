@@ -117,8 +117,8 @@ body.about-page::after {
 .about-zaki-card img {
   display: block;
   width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: contain;
+  height: auto;
+  aspect-ratio: auto;
   padding: clamp(1rem, 4vw, 2rem);
   background: radial-gradient(circle at 50% 36%, rgba(46,207,176,0.14), transparent 58%);
 }
@@ -267,6 +267,19 @@ body.about-page::after {
 .source-card a:hover,
 .source-card a:focus-visible {
   color: var(--gold-light);
+}
+
+body.about-page .krosmoz-legal-notice {
+  position: relative;
+  z-index: 2;
+  color: rgba(255,255,255,0.9);
+  text-shadow:
+    0 1px 3px rgba(0,0,0,0.9),
+    0 0 14px rgba(0,0,0,0.72);
+}
+
+body.about-page .krosmoz-about-link {
+  color: rgba(255,255,255,0.92);
 }
 
 .about-page .back-to-top {

@@ -21,15 +21,16 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
 <link rel="stylesheet" href="../../assets/fonts/fonts.css?v=5dd475fbfa">
-<link rel="stylesheet" href="../../styles/common.css?v=8fb96787a3">
-<link rel="stylesheet" href="../../styles/legal-notice.css?v=f8b829299c">
-<link rel="stylesheet" href="../../styles/personnages/personnages-tabs.css?v=843c4e14ad">
-<link rel="stylesheet" href="../../styles/chronologies/oeuvres.css?v=ddd306cfd9">
-<script src="../../scripts/site-common.js?v=040d987118" defer></script>
-<script src="../../scripts/timeline-engine.js?v=3e3db5f431" defer></script>
-<script src="../../scripts/chronologie-oeuvres.js?v=7cf102b416" defer></script>
+<link rel="stylesheet" href="../../styles/common.css?v=361998a06e">
+<link rel="stylesheet" href="../../styles/legal-notice.css?v=def8a411b6">
+<link rel="stylesheet" href="../../styles/personnages/personnages-tabs.css?v=a813253059">
+<link rel="stylesheet" href="../../styles/chronologies/oeuvres.css?v=8b3ccd4175">
+<script src="../../scripts/site-common.js?v=e58388e7e3" defer></script>
+<script src="../../scripts/timeline-engine.js?v=20260824-wheel-down-right" defer></script>
+<script src="../../scripts/chronologie-oeuvres.js?v=20260824-crops-autoload" defer></script>
+<script src="../../data/oeuvres/works-crops.js?v=20260824-crops-ready-event" defer></script>
 <script src="../../scripts/cascade-transition.js?v=8933839088" defer></script>
-<script src="../../scripts/oeuvres-tabs.js?v=7aefaeaaae" defer></script>
+<script src="../../scripts/oeuvres-tabs.js?v=3ad078bdea" defer></script>
 </head>
 <body class="works-showcase-page oeuvres-index-page">
 <header data-site-header></header>
@@ -40,6 +41,8 @@
       <span>Rechercher</span>
       <input id="works-search" type="search" placeholder="Nom de l'œuvre" autocomplete="off">
     </label>
+    <button class="works-sort-button works-az-sort-button" type="button" data-works-sort="az" aria-pressed="false">A-Z</button>
+    <button class="works-sort-button works-popularity-sort-button" type="button" data-works-sort="popularity" aria-pressed="false">Popularité</button>
   </div>
 </div>
 
@@ -83,6 +86,6 @@
 <button class="back-to-top" type="button" aria-label="Revenir en haut de la page" title="Revenir en haut">
   <span aria-hidden="true">↑</span>
 </button>
-<script src="../../scripts/legal-notice.js?v=905dfcb26a"></script>
+<script src="../../scripts/legal-notice.js?v=465a186842"></script>
 </body>
 </html>

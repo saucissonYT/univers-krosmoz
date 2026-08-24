@@ -273,40 +273,12 @@
   const shareModalStatus = document.querySelector("#dle-share-modal-status");
   const cardStatus = document.querySelector("[data-card-status]");
 
-  const testToggle = document.querySelector("[data-quiz-test-toggle]");
-  const testPanel = document.querySelector("[data-quiz-test-panel]");
-  const testCount = document.querySelector("[data-quiz-test-count]");
-  const testPosition = document.querySelector("[data-quiz-test-position]");
-  const testPrev = document.querySelector("[data-quiz-test-prev]");
-  const testRandom = document.querySelector("[data-quiz-test-random]");
-  const testNext = document.querySelector("[data-quiz-test-next]");
-  const testId = document.querySelector("[data-quiz-test-id]");
-  const testCategory = document.querySelector("[data-quiz-test-category]");
-  const testDifficulty = document.querySelector("[data-quiz-test-difficulty]");
-  const testQuestionTitle = document.querySelector("[data-quiz-test-question]");
-  const testAnswers = document.querySelector("[data-quiz-test-answers]");
-  const testFeedback = document.querySelector("[data-quiz-test-feedback]");
-  const testFeedbackTitle = document.querySelector("[data-quiz-test-feedback-title]");
-  const testFeedbackText = document.querySelector("[data-quiz-test-feedback-text]");
-  const testSource = document.querySelector("[data-quiz-test-source]");
-  const testMarkGood = document.querySelector("[data-quiz-test-mark-good]");
-  const testMarkBad = document.querySelector("[data-quiz-test-mark-bad]");
-  const testReset = document.querySelector("[data-quiz-test-reset]");
-  const testGrid = document.querySelector("[data-quiz-test-grid]");
-  const testReviewProgress = document.querySelector("[data-quiz-test-review-progress]");
-
   let questions = [];
   let challenges = {};
   let currentDifficulty = "";
   let currentQuestion = null;
   let currentAnswered = false;
   let currentResult = null;
-  let testIndex = 0;
-  let testOrder = [];
-  let testOrderPosition = 0;
-  let testReview = {};
-  let testAnswered = false;
-  let testInitialized = false;
   const dayKey = getParisDayKey();
 
   const show = (element, visible) => { if (element) element.hidden = !visible; };
@@ -549,146 +521,6 @@
   share.bind();
   summaryShareButton?.addEventListener("click", () => share.openShareModal());
 
-  // ---- mode test ----
-  const currentTestQuestion = () => questions[testIndex] || null;
-  const testReviewKey = (question, index) => question?.id || `question-${index + 1}`;
-
-  const initializeTestMode = () => {
-    if (testInitialized || !questions.length) return;
-    testOrder = randomShuffle(Array.from({ length: questions.length }, (_, index) => index));
-    testOrderPosition = 0;
-    testIndex = testOrder[0] ?? 0;
-    testReview = {};
-    testInitialized = true;
-  };
-
-  const syncTestOrderPosition = (index) => {
-    const found = testOrder.indexOf(index);
-    if (found >= 0) testOrderPosition = found;
-  };
-
-  const renderTestGrid = () => {
-    if (!testGrid) return;
-    testGrid.replaceChildren();
-    let reviewed = 0;
-    questions.forEach((question, index) => {
-      const status = testReview[testReviewKey(question, index)];
-      if (status === "good" || status === "bad") reviewed += 1;
-      const button = document.createElement("button");
-      button.type = "button";
-      button.className = "quiz-dle-test-grid-item";
-      if (status === "good") button.classList.add("is-good");
-      if (status === "bad") button.classList.add("is-bad");
-      if (index === testIndex) button.classList.add("is-current");
-      button.setAttribute("aria-label", `${question.id} : ${status === "good" ? "validée" : status === "bad" ? "problème signalé" : "non vérifiée"}`);
-      const number = document.createElement("strong");
-      number.textContent = question.id.replace(/^q/i, "");
-      const state = document.createElement("span");
-      state.textContent = status === "good" ? "✓" : status === "bad" ? "✕" : "·";
-      button.append(number, state);
-      button.addEventListener("click", () => {
-        testIndex = index;
-        syncTestOrderPosition(index);
-        renderTestQuestion();
-      });
-      testGrid.append(button);
-    });
-    if (testReviewProgress) testReviewProgress.textContent = `${reviewed} / ${questions.length} vérifiée${reviewed > 1 ? "s" : ""}`;
-  };
-
-  const renderTestQuestion = () => {
-    const question = currentTestQuestion();
-    if (!question) return;
-    testAnswered = false;
-    if (testCount) testCount.textContent = `${questions.length} questions`;
-    if (testPosition) testPosition.textContent = `Question ${testOrderPosition + 1} / ${questions.length}`;
-    if (testId) testId.textContent = question.id;
-    if (testCategory) testCategory.textContent = question.category;
-    if (testDifficulty) {
-      testDifficulty.textContent = difficultyName(question.difficulty);
-      testDifficulty.dataset.level = question.difficulty;
-    }
-    if (testQuestionTitle) testQuestionTitle.textContent = question.question;
-    if (testFeedback) testFeedback.hidden = true;
-    if (testFeedbackTitle) testFeedbackTitle.textContent = "";
-    if (testFeedbackText) testFeedbackText.textContent = "";
-    setSourceLink(testSource, question.source);
-
-    if (testAnswers) {
-      testAnswers.replaceChildren();
-      question.answers.forEach((answer, index) => {
-        const button = document.createElement("button");
-        button.type = "button";
-        button.className = "quiz-dle-answer quiz-dle-test-answer";
-        button.dataset.correct = String(index === question.correct);
-        button.innerHTML = "<span></span><strong></strong>";
-        button.querySelector("span").textContent = String.fromCharCode(65 + index);
-        button.querySelector("strong").textContent = answer;
-        button.addEventListener("click", () => selectTestAnswer(button, index === question.correct));
-        testAnswers.append(button);
-      });
-    }
-    renderTestGrid();
-  };
-
-  const selectTestAnswer = (button, isCorrect) => {
-    if (testAnswered) return;
-    testAnswered = true;
-    const question = currentTestQuestion();
-    if (!question) return;
-    [...testAnswers.querySelectorAll("button")].forEach((answerButton) => {
-      answerButton.disabled = true;
-      const correct = answerButton.dataset.correct === "true";
-      answerButton.classList.toggle("is-correct", correct);
-      answerButton.classList.toggle("is-wrong", answerButton === button && !correct);
-    });
-    testFeedbackTitle.textContent = isCorrect ? "Bonne réponse" : `Réponse correcte : ${question.answers[question.correct]}`;
-    testFeedbackText.textContent = question.explanation;
-    testFeedback.hidden = false;
-  };
-
-  const setTestFromOrder = (position) => {
-    if (!testOrder.length) return;
-    testOrderPosition = (position + testOrder.length) % testOrder.length;
-    testIndex = testOrder[testOrderPosition];
-    renderTestQuestion();
-  };
-
-  const showRandomTestQuestion = () => {
-    if (questions.length < 2) return;
-    let nextIndex = testIndex;
-    while (nextIndex === testIndex) nextIndex = Math.floor(Math.random() * questions.length);
-    testIndex = nextIndex;
-    syncTestOrderPosition(nextIndex);
-    renderTestQuestion();
-  };
-
-  const markTestQuestion = (status) => {
-    const question = currentTestQuestion();
-    if (!question) return;
-    testReview[testReviewKey(question, testIndex)] = status;
-    renderTestGrid();
-  };
-
-  const resetTestReview = () => {
-    if (!window.confirm("Réinitialiser tous les carrés verts et rouges du mode test ?")) return;
-    testReview = {};
-    renderTestGrid();
-  };
-
-  const toggleTestMode = () => {
-    if (!testPanel || !testToggle) return;
-    initializeTestMode();
-    const opening = testPanel.hidden;
-    testPanel.hidden = !opening;
-    testToggle.setAttribute("aria-expanded", String(opening));
-    testToggle.textContent = opening ? "Masquer le mode test" : "Mode test des questions";
-    if (opening) {
-      renderTestQuestion();
-      testPanel.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-  };
-
   // ---- initialisation ----
   try {
     questions = uniqueQuestions(await loadQuestions());
@@ -706,14 +538,6 @@
   backDifficulties?.addEventListener("click", showDifficultyChoice);
   closeResultButtons.forEach((button) => button.addEventListener("click", closeResultModal));
   openShareButton?.addEventListener("click", () => share.openShareModal());
-
-  testToggle?.addEventListener("click", toggleTestMode);
-  testPrev?.addEventListener("click", () => setTestFromOrder(testOrderPosition - 1));
-  testNext?.addEventListener("click", () => setTestFromOrder(testOrderPosition + 1));
-  testRandom?.addEventListener("click", showRandomTestQuestion);
-  testMarkGood?.addEventListener("click", () => markTestQuestion("good"));
-  testMarkBad?.addEventListener("click", () => markTestQuestion("bad"));
-  testReset?.addEventListener("click", resetTestReview);
 
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && resultModal && !resultModal.hidden) closeResultModal();

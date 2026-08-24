@@ -572,47 +572,8 @@ header {
   text-underline-offset: 0.18em;
 }
 
-@media (min-width: 981px) and (max-width: 1320px) {
-  .site-topbar {
-    gap: 0.75rem;
-    padding: 0.82rem 1rem;
-  }
 
-  .brand {
-    gap: 0.6rem;
-    font-size: 0.88rem;
-  }
-
-  .brand img {
-    width: 32px;
-    height: 32px;
-  }
-
-  .nav-link {
-    padding: 0.66rem 0.52rem;
-    font-size: 0.68rem;
-    letter-spacing: 0.05em;
-  }
-
-  .krosmoz-top-social-links {
-    gap: 0.3rem;
-  }
-
-  .krosmoz-social-link {
-    width: 30px;
-    height: 30px;
-  }
-
-  .krosmoz-almanax-link {
-    padding-inline: 0.12rem;
-  }
-
-  .krosmoz-almanax-label {
-    display: none;
-  }
-}
-
-@media (min-width: 981px) {
+@media (min-width: 1321px) {
   header,
   .site-topbar {
     border-bottom-color: transparent !important;
@@ -693,7 +654,7 @@ header {
 }
 
 /* ---- Navbar mobile : implémentation unique (site-common.js + common.css) ---- */
-@media (min-width: 721px) {
+@media (min-width: 1321px) {
   header.krosmoz-mobile-nav-shell {
     min-height: 0 !important;
   }
@@ -794,7 +755,7 @@ header {
   }
 }
 
-@media (max-width: 720px) {
+@media (max-width: 1320px) {
   .site-topbar {
     display: grid !important;
     grid-template-columns: auto auto auto auto !important;
@@ -1170,7 +1131,7 @@ header {
   margin-right: -0.4em;
 }
 
-@media (min-width: 981px) {
+@media (min-width: 1321px) {
   header,
   .site-topbar {
     border-top-color: transparent !important;

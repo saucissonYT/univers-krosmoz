@@ -21,12 +21,12 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
 <link rel="stylesheet" href="../../assets/fonts/fonts.css?v=5dd475fbfa">
-<link rel="stylesheet" href="/styles/common.css?v=8fb96787a3">
-<link rel="stylesheet" href="/styles/legal-notice.css?v=f8b829299c">
-<link rel="stylesheet" href="/styles/jeux/krosmoz-fighting.css?v=4457ea38d4">
+<link rel="stylesheet" href="/styles/common.css?v=361998a06e">
+<link rel="stylesheet" href="/styles/legal-notice.css?v=def8a411b6">
+<link rel="stylesheet" href="/styles/jeux/krosmoz-fighting.css?v=fae5b4d462">
 <script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"WebPage","name":"Krosmoz Fighting | Univers Krosmoz","headline":"Krosmoz Fighting | Univers Krosmoz","description":"Krosmoz Fighting, jeu de combat de l'Univers Krosmoz.","url":"https://univers-krosmoz.fr/krosmoz-fighting","image":"https://univers-krosmoz.fr/assets/jeux/krosmoz-fighting.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"}}</script>
-<script src="/scripts/site-common.js?v=040d987118" defer></script>
-<script type="module" src="/scripts/krosmoz-fighting/krosmoz-fighting.js?v=b0c71c1265"></script>
+<script src="/scripts/site-common.js?v=e58388e7e3" defer></script>
+<script type="module" src="/scripts/krosmoz-fighting/krosmoz-fighting.js?v=4d77e1da79"></script>
 </head>
 <body class="krosmoz-fighting-page">
 <header data-site-header></header>
@@ -48,7 +48,7 @@
     </div>
   </section>
 
-  <section class="kf-game-modal" data-kf-modal hidden aria-label="Krosmoz Fighting">
+  <section class="kf-game-modal" data-kf-modal hidden role="dialog" aria-modal="true" aria-label="Krosmoz Fighting" tabindex="-1">
     <button class="kf-modal-close" type="button" data-kf-close aria-label="Fermer">×</button>
 
     <div class="kf-modal-content">
@@ -128,6 +128,29 @@
       </div>
       <h2 id="kf-trophy-title">Personnages victorieux</h2>
       <p class="kf-trophy-counter" data-kf-trophy-counter></p>
+      <div class="kf-trophy-tools">
+        <label class="kf-trophy-search">
+          <span>Rechercher</span>
+          <input type="search" data-kf-trophy-search placeholder="Nom, tier..." autocomplete="off">
+        </label>
+        <label class="kf-trophy-filter">
+          <span>Filtrer</span>
+          <select data-kf-trophy-filter>
+            <option value="all">Tous</option>
+            <option value="won">Gagnés</option>
+            <option value="missing">À faire</option>
+            <option value="tier:SSS">Tier SSS</option>
+            <option value="tier:SS">Tier SS</option>
+            <option value="tier:S">Tier S</option>
+            <option value="tier:A">Tier A</option>
+            <option value="tier:B">Tier B</option>
+            <option value="tier:C">Tier C</option>
+            <option value="tier:D">Tier D</option>
+            <option value="tier:E">Tier E</option>
+          </select>
+        </label>
+      </div>
+      <section class="kf-trophy-stats" data-kf-trophy-stats aria-label="Stats globales Krosmoz Fighting"></section>
       <div class="kf-trophy-grid" data-kf-trophy-grid></div>
     </div>
   </section>

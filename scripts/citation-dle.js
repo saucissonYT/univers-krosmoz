@@ -21,31 +21,6 @@ const foundCountEl = document.querySelector("#dle-found-count");
 const wrongGuessesEl = document.querySelector("#wrong-guesses");
 const yesterdayCharacterLink = document.querySelector("#dle-yesterday-character");
 const resultButton = document.querySelector("#dle-result-button");
-const testToggle = document.querySelector("#citation-test-toggle");
-const testPanel = document.querySelector("#citation-test-panel");
-const testCount = document.querySelector("#citation-test-count");
-const testPrev = document.querySelector("#citation-test-prev");
-const testNext = document.querySelector("#citation-test-next");
-const testRandom = document.querySelector("#citation-test-random");
-const testPosition = document.querySelector("#citation-test-position");
-const testId = document.querySelector("#citation-test-id");
-const testQuote = document.querySelector("#citation-test-quote");
-const testSource = document.querySelector("#citation-test-source");
-const testHintButton = document.querySelector("#citation-test-hint-button");
-const testAudioButton = document.querySelector("#citation-test-audio-button");
-const testHint = document.querySelector("#citation-test-hint");
-const testAudioBox = document.querySelector("#citation-test-audio-box");
-const testAudio = document.querySelector("#citation-test-audio");
-const testAudioStatus = document.querySelector("#citation-test-audio-status");
-const testSearch = document.querySelector("#citation-test-search");
-const testSuggestions = document.querySelector("#citation-test-suggestions");
-const testGuess = document.querySelector("#citation-test-guess");
-const testMessage = document.querySelector("#citation-test-message");
-const testGrid = document.querySelector("#citation-test-grid");
-const testReviewProgress = document.querySelector("#citation-test-review-progress");
-const testMarkGood = document.querySelector("#citation-test-mark-good");
-const testMarkBad = document.querySelector("#citation-test-mark-bad");
-const testResetReview = document.querySelector("#citation-test-reset-review");
 
 const winModal = document.querySelector("#dle-win-modal");
 const winKicker = document.querySelector("#dle-win-kicker");
@@ -65,8 +40,6 @@ const shareModal = document.querySelector("#dle-share-modal");
 const closeShareButtons = document.querySelectorAll("[data-close-dle-share]");
 const generatedShareImage = document.querySelector("#dle-generated-share-image");
 const downloadShareCardButton = document.querySelector("#dle-download-share-card");
-const copyShareTextButton = document.querySelector("#dle-copy-share-text");
-const nativeShareButton = document.querySelector("#dle-native-share");
 const shareModalStatus = document.querySelector("#dle-share-modal-status");
 
 let questions = [];
@@ -78,15 +51,6 @@ let hintUsed = false;
 let audioUsed = false;
 let finished = false;
 let latestWinStats = null;
-let testIndex = 0;
-let testSelectedSlug = "";
-let testGuessedSlugs = new Set();
-let testHintUsed = false;
-let testAudioUsed = false;
-let testOrder = [];
-let testOrderPosition = 0;
-let testReview = {};
-const TEST_REVIEW_STORAGE_KEY = `${STORAGE_PREFIX}:test-review:v1`;
 
 const engine = window.KROSMOZ.dleEngine;
 const dayKey = window.KROSMOZ.helpers.dayKey;
@@ -492,27 +456,109 @@ function closeWin() {
   win.close();
 }
 
-const shareText = () => {
-  const attempts = guessedSlugs.size;
-  const number = engine.challengeNumber(dayKey());
-  return `KrosmozDLE #${number} — Citation : ${attempts} essai${attempts > 1 ? "s" : ""}\nunivers-krosmoz.fr`;
-};
+const shareText = () => [
+  `Citation Dle ${dayKey()}`,
+  target ? `Personnage trouvé : ${targetCharacter().name}` : "",
+  `Tentatives : ${guessedSlugs.size}`,
+  "",
+  `"${target?.quote || ""}"`,
+  "",
+  window.location.href.split("#")[0]
+].join("\n");
 
 async function createShareCard() {
-  if (document.fonts?.ready) await document.fonts.ready;
-  const canvas = document.createElement("canvas"); canvas.width = 1200; canvas.height = 630;
-  const context = canvas.getContext("2d"); const attempts = guessedSlugs.size; const number = engine.challengeNumber(dayKey());
-  const background = await engine.canvas.loadShareImage("/assets/jeux/assets-dle/citation-bilbyza.webp").catch(() => null);
-  context.fillStyle = "#07070e"; context.fillRect(0, 0, canvas.width, canvas.height);
-  if (background) engine.canvas.drawCoverImage(context, background, 0, 0, canvas.width, canvas.height);
-  context.fillStyle = "rgba(3,4,8,.84)"; context.fillRect(0, 0, canvas.width, canvas.height);
-  engine.canvas.roundedPath(context, 58, 48, 1084, 534, 18); context.fillStyle = "rgba(7,8,14,.72)"; context.fill(); context.strokeStyle = "rgba(232,201,122,.55)"; context.lineWidth = 2; context.stroke();
-  context.fillStyle = "#e8c97a"; context.font = "700 20px Cinzel, Georgia, serif"; context.fillText(`KROSMOZDLE #${number}`, 96, 118);
-  context.fillStyle = "#fff7df"; context.font = "700 68px Cinzel Decorative, Cinzel, Georgia, serif"; context.fillText("CITATION", 96, 220);
-  context.fillStyle = "#2ecfb0"; context.font = "700 34px Cinzel, Georgia, serif"; context.fillText(`TROUVÉ EN ${attempts} ESSAI${attempts > 1 ? "S" : ""}`, 96, 292);
-  context.fillStyle = "rgba(245,234,216,.62)"; context.font = "24px IM Fell English, Georgia, serif"; context.fillText("Défi quotidien du Krosmoz", 96, 390);
-  context.fillStyle = "#e8c97a"; context.font = "700 20px Cinzel, Georgia, serif"; context.fillText("univers-krosmoz.fr", 96, 548);
-  return new Promise((resolve) => canvas.toBlob(resolve, "image/png", .95));
+  if (document.fonts?.ready) {
+    await document.fonts.ready;
+  }
+
+  const canvas = document.createElement("canvas");
+  canvas.width = 1200;
+  canvas.height = 630;
+  const context = canvas.getContext("2d");
+  const character = targetCharacter();
+  const logo = await engine.canvas.loadShareImage("../../assets/logo-krosmoz.webp").catch(() => null);
+  const background = await engine.canvas.loadShareImage("../../assets/jeux/assets-dle/krosmoz-dle-background.webp").catch(() => null);
+  const characterImage = await engine.canvas.loadShareImage(character.image).catch(() => null);
+
+  if (background) {
+    engine.canvas.drawCoverImage(context, background, 0, 0, canvas.width, canvas.height);
+  } else {
+    context.fillStyle = "#07070e";
+    context.fillRect(0, 0, canvas.width, canvas.height);
+  }
+
+  context.fillStyle = "rgba(3,4,8,0.78)";
+  context.fillRect(0, 0, canvas.width, canvas.height);
+
+  engine.canvas.roundedPath(context, 54, 54, 1092, 522, 18);
+  const gradient = context.createLinearGradient(54, 54, 1146, 576);
+  gradient.addColorStop(0, "#080811");
+  gradient.addColorStop(0.55, "#0c1517");
+  gradient.addColorStop(1, "#12100b");
+  context.fillStyle = gradient;
+  context.fill();
+  context.strokeStyle = "rgba(232,201,122,0.42)";
+  context.lineWidth = 2;
+  context.stroke();
+
+  context.fillStyle = "#e8c97a";
+  context.font = "700 23px Cinzel, Georgia, serif";
+  context.fillText("FICHE DE RÉSULTAT", 94, 112);
+
+  context.fillStyle = "#fff7df";
+  context.font = "700 68px Cinzel Decorative, Cinzel, Georgia, serif";
+  context.fillText("CITATION DLE", 94, 185);
+
+  context.fillStyle = "#2ecfb0";
+  context.font = "700 24px Cinzel, Georgia, serif";
+  context.fillText(`TROUVÉ EN ${guessedSlugs.size} TENTATIVE${guessedSlugs.size > 1 ? "S" : ""}`, 94, 224);
+
+  context.save();
+  engine.canvas.roundedPath(context, 94, 264, 250, 250, 12);
+  context.clip();
+  if (characterImage) {
+    engine.canvas.drawCoverImage(context, characterImage, 94, 264, 250, 250);
+  } else {
+    context.fillStyle = "rgba(255,247,223,0.055)";
+    context.fillRect(94, 264, 250, 250);
+  }
+  context.restore();
+  context.strokeStyle = "rgba(232,201,122,0.52)";
+  engine.canvas.roundedPath(context, 94, 264, 250, 250, 12);
+  context.stroke();
+
+  context.fillStyle = "#fff7df";
+  context.font = "700 42px Cinzel Decorative, Cinzel, Georgia, serif";
+  context.fillText(character.name.toUpperCase(), 390, 306);
+
+  context.fillStyle = "rgba(245,234,216,0.78)";
+  context.font = "28px IM Fell English, Georgia, serif";
+  const lines = engine.canvas.getCanvasTextLines(context, `“${target.quote}”`, 680, 4);
+  lines.forEach((line, index) => {
+    context.fillText(line, 390, 370 + index * 38);
+  });
+
+  context.fillStyle = "#e8c97a";
+  context.font = "700 18px Cinzel, Georgia, serif";
+  context.fillText(sourceText(target).toUpperCase(), 390, 542);
+
+  const siteLabel = "univers-krosmoz.fr";
+  context.font = "700 21px Cinzel, Georgia, serif";
+  const logoSize = 24;
+  if (logo) {
+    context.save();
+    context.beginPath();
+    context.arc(94 + logoSize / 2, 548 - logoSize / 2 + 3, logoSize / 2, 0, Math.PI * 2);
+    context.clip();
+    engine.canvas.drawCoverImage(context, logo, 94, 548 - logoSize + 3, logoSize, logoSize);
+    context.restore();
+  }
+  context.fillStyle = "#e8c97a";
+  context.fillText(siteLabel, 94 + logoSize + 10, 548);
+
+  return new Promise((resolve) => {
+    canvas.toBlob((blob) => resolve(blob), "image/png", 0.95);
+  });
 }
 
 const share = engine.createShareModal({
@@ -525,276 +571,20 @@ const share = engine.createShareModal({
     generatedShareImage,
     shareStatus,
     downloadShareCardButton,
-    copyShareTextButton,
-    nativeShareButton,
     closeShareButtons
   }
 });
 const win = engine.createWinModal({ winModal, winClose, countdown, share });
 
-winShare?.addEventListener("click", () => share.openShareModal());
+winShare?.addEventListener("click", async () => {
+  await share.copyShareText();
+  await share.openShareModal();
+});
 resultButton?.addEventListener("click", () => {
   if (target) showWin(targetCharacter(), latestWinStats || stats.computedStats());
 });
 win.bind();
 share.bind();
-
-function testQuestion() {
-  return questions[testIndex] || null;
-}
-
-function shuffledTestOrder(length) {
-  const order = Array.from({ length }, (_, index) => index);
-  for (let i = order.length - 1; i > 0; i -= 1) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [order[i], order[j]] = [order[j], order[i]];
-  }
-  return order;
-}
-
-function loadTestReview() {
-  testReview = {};
-  try {
-    localStorage.removeItem(TEST_REVIEW_STORAGE_KEY);
-  } catch {}
-}
-
-function saveTestReview() {
-  // Le suivi du mode test reste volontairement limité à la session courante.
-}
-
-function questionReviewKey(question, index) {
-  return question?.id || `question-${index + 1}`;
-}
-
-function renderTestReviewGrid() {
-  if (!testGrid) return;
-  testGrid.innerHTML = "";
-
-  let reviewed = 0;
-  questions.forEach((question, index) => {
-    const key = questionReviewKey(question, index);
-    const status = testReview[key];
-    if (status === "good" || status === "bad") reviewed += 1;
-
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "citation-test-grid-item";
-    if (status === "good") button.classList.add("is-good");
-    if (status === "bad") button.classList.add("is-bad");
-    if (index === testIndex) button.classList.add("is-current");
-    button.setAttribute("aria-label", `Tester la réplique ${index + 1}${status === "good" ? ", validée" : status === "bad" ? ", problème signalé" : ""}`);
-    button.setAttribute("aria-pressed", String(index === testIndex));
-
-    const number = document.createElement("strong");
-    number.textContent = String(index + 1).padStart(2, "0");
-    const state = document.createElement("span");
-    state.textContent = status === "good" ? "✓" : status === "bad" ? "✕" : "·";
-    button.append(number, state);
-    button.addEventListener("click", () => setTestIndex(index, { syncOrder: true }));
-    testGrid.append(button);
-  });
-
-  if (testReviewProgress) {
-    testReviewProgress.textContent = `${reviewed} / ${questions.length} vérifiée${reviewed > 1 ? "s" : ""}`;
-  }
-}
-
-function markCurrentTestQuestion(status) {
-  const question = testQuestion();
-  if (!question) return;
-  testReview[questionReviewKey(question, testIndex)] = status;
-  saveTestReview();
-  renderTestReviewGrid();
-}
-
-function resetTestReview() {
-  if (!window.confirm("Réinitialiser tous les carrés verts et rouges du mode test ?")) return;
-  testReview = {};
-  saveTestReview();
-  renderTestReviewGrid();
-}
-
-function updateTestClueAvailability() {
-  if (testHintButton) {
-    testHintButton.disabled = testHintUsed;
-    testHintButton.textContent = testHintUsed ? "Indice média affiché" : "Afficher l’indice média";
-  }
-
-  if (testAudioButton) {
-    testAudioButton.disabled = testAudioUsed;
-    testAudioButton.textContent = testAudioUsed ? "Audio lancé" : "Écouter l’audio";
-  }
-}
-
-function clearTestAttempt() {
-  testSelectedSlug = "";
-  testGuessedSlugs = new Set();
-  testHintUsed = false;
-  testAudioUsed = false;
-  if (testSearch) testSearch.value = "";
-  if (testSuggestions) {
-    testSuggestions.innerHTML = "";
-    testSuggestions.classList.remove("open");
-  }
-  if (testMessage) {
-    testMessage.textContent = "";
-    testMessage.classList.remove("is-correct");
-  }
-  if (testHint) testHint.hidden = true;
-  if (testAudioBox) testAudioBox.hidden = true;
-  if (testAudio) {
-    testAudio.pause();
-    testAudio.removeAttribute("src");
-    testAudio.load();
-  }
-  if (testAudioStatus) testAudioStatus.textContent = "";
-  updateTestClueAvailability();
-}
-
-function renderTestQuestion() {
-  const question = testQuestion();
-  if (!question) return;
-  clearTestAttempt();
-
-  if (testCount) testCount.textContent = `${questions.length} réplique${questions.length > 1 ? "s" : ""}`;
-  if (testPosition) testPosition.textContent = `Test ${testOrderPosition + 1} / ${questions.length}`;
-  if (testId) testId.textContent = `Réplique ${String(testIndex + 1).padStart(2, "0")}`;
-  if (testQuote) testQuote.textContent = `“${question.quote || ""}”`;
-  if (testSource) testSource.textContent = "Indice et audio disponibles au clic · aucune information technique affichée.";
-  renderTestReviewGrid();
-}
-
-function setTestIndex(nextIndex, { syncOrder = false } = {}) {
-  if (!questions.length) return;
-  testIndex = (nextIndex + questions.length) % questions.length;
-  if (syncOrder) {
-    const position = testOrder.indexOf(testIndex);
-    if (position >= 0) testOrderPosition = position;
-  }
-  renderTestQuestion();
-}
-
-function moveInTestOrder(delta) {
-  if (!testOrder.length) return;
-  testOrderPosition = (testOrderPosition + delta + testOrder.length) % testOrder.length;
-  setTestIndex(testOrder[testOrderPosition]);
-}
-
-function renderTestSuggestions(query) {
-  if (!testSuggestions) return;
-  const q = normalize(query);
-  if (!q) {
-    testSuggestions.innerHTML = "";
-    testSuggestions.classList.remove("open");
-    return;
-  }
-
-  const matches = characters
-    .filter((character) => normalize(character.name).includes(q))
-    .slice(0, 8);
-
-  testSuggestions.innerHTML = "";
-  for (const character of matches) {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "dle-suggestion";
-    button.setAttribute("role", "option");
-
-    const image = document.createElement("img");
-    image.src = portraitForSlug(character.slug);
-    image.alt = "";
-    image.loading = "lazy";
-
-    const text = document.createElement("span");
-    const name = document.createElement("strong");
-    name.textContent = character.name;
-    const type = document.createElement("small");
-    type.textContent = "Personnage";
-    text.append(name, type);
-    button.append(image, text);
-
-    button.addEventListener("click", () => {
-      testSelectedSlug = character.slug;
-      testSearch.value = character.name;
-      testSuggestions.classList.remove("open");
-      testSearch.focus();
-    });
-    testSuggestions.append(button);
-  }
-  testSuggestions.classList.toggle("open", matches.length > 0);
-}
-
-function submitTestGuess() {
-  const question = testQuestion();
-  if (!question || !testSearch || !testMessage) return;
-  const typed = normalize(testSearch.value);
-  let character = testSelectedSlug ? characters.find((item) => item.slug === testSelectedSlug) : null;
-  if (!character || normalize(character.name) !== typed) {
-    character = characters.find((item) => normalize(item.name) === typed);
-  }
-  if (!character) {
-    testMessage.textContent = "Choisis un personnage dans la liste.";
-    testMessage.classList.remove("is-correct");
-    return;
-  }
-
-  const correct = character.slug === question.slug || (question.aliases || []).some((alias) => normalize(alias) === normalize(character.name));
-  if (correct) {
-    testMessage.textContent = "Trouvé ! Bonne réponse.";
-    testMessage.classList.add("is-correct");
-  } else {
-    testGuessedSlugs.add(character.slug);
-    testMessage.textContent = `${character.name} : ce n'est pas la bonne réponse.`;
-    testMessage.classList.remove("is-correct");
-    updateTestClueAvailability();
-  }
-  testSelectedSlug = "";
-  testSearch.value = "";
-  testSuggestions?.classList.remove("open");
-}
-
-function showTestHint() {
-  const question = testQuestion();
-  if (!question || !testHint || testHintUsed) return;
-  testHintUsed = true;
-  testHint.textContent = question.hint || "Média non renseigné.";
-  testHint.hidden = false;
-  updateTestClueAvailability();
-}
-
-async function playTestAudio() {
-  const question = testQuestion();
-  if (!question || !testAudio || !testAudioBox || testAudioUsed) return;
-  testAudioUsed = true;
-  testAudioBox.hidden = false;
-  testAudio.src = question.audio || "";
-  if (testAudioStatus) testAudioStatus.textContent = question.audio ? "Audio de la réplique débloqué." : "Audio indisponible pour cette réplique.";
-  updateTestClueAvailability();
-  if (!question.audio) return;
-  try {
-    await testAudio.play();
-  } catch {
-    if (testAudioStatus) testAudioStatus.textContent = "Audio débloqué, mais la lecture automatique est bloquée ou le fichier est introuvable.";
-  }
-}
-
-function toggleTestPanel() {
-  if (!testPanel || !testToggle) return;
-  const opening = testPanel.hidden;
-  testPanel.hidden = !opening;
-  testToggle.setAttribute("aria-expanded", String(opening));
-  testToggle.textContent = opening ? "Masquer le mode test" : "Mode test des répliques";
-  if (opening) {
-    if (!testOrder.length) {
-      testOrder = shuffledTestOrder(questions.length);
-      testOrderPosition = 0;
-      testIndex = testOrder[0] || 0;
-    }
-    renderTestQuestion();
-    testPanel.scrollIntoView({ behavior: "smooth", block: "start" });
-  }
-}
 
 async function init() {
   try {
@@ -825,42 +615,10 @@ async function init() {
     guessButton.addEventListener("click", submitGuess);
     hintButton.addEventListener("click", revealHint);
     audioButton.addEventListener("click", revealAudioHint);
-    loadTestReview();
-    testOrder = shuffledTestOrder(questions.length);
-    testOrderPosition = 0;
-    testIndex = testOrder[0] || 0;
-    renderTestReviewGrid();
-
-    testToggle?.addEventListener("click", toggleTestPanel);
-    testPrev?.addEventListener("click", () => moveInTestOrder(-1));
-    testNext?.addEventListener("click", () => moveInTestOrder(1));
-    testRandom?.addEventListener("click", () => {
-      if (questions.length < 2) return renderTestQuestion();
-      let next = testIndex;
-      while (next === testIndex) next = Math.floor(Math.random() * questions.length);
-      setTestIndex(next, { syncOrder: true });
-    });
-    testMarkGood?.addEventListener("click", () => markCurrentTestQuestion("good"));
-    testMarkBad?.addEventListener("click", () => markCurrentTestQuestion("bad"));
-    testResetReview?.addEventListener("click", resetTestReview);
-    testHintButton?.addEventListener("click", showTestHint);
-    testAudioButton?.addEventListener("click", playTestAudio);
-    testGuess?.addEventListener("click", submitTestGuess);
-    testSearch?.addEventListener("input", () => {
-      testSelectedSlug = "";
-      renderTestSuggestions(testSearch.value);
-    });
-    testSearch?.addEventListener("keydown", (event) => {
-      if (event.key === "Enter") submitTestGuess();
-      if (event.key === "Escape") testSuggestions?.classList.remove("open");
-    });
 
     document.addEventListener("click", (event) => {
       if (!event.target.closest(".dle-search-input")) {
         suggestionsEl.classList.remove("open");
-      }
-      if (!event.target.closest(".citation-test-search-input")) {
-        testSuggestions?.classList.remove("open");
       }
     });
 

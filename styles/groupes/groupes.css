@@ -159,6 +159,51 @@ body.group-detail-page .region-hero::before {
   filter: saturate(1.02) contrast(1.04);
 }
 
+body.group-biography-page .region-hero::after {
+  opacity: calc(0.68 + (var(--region-bio-fade, 0) * 0.32));
+  background:
+    radial-gradient(ellipse at 50% 58%, rgba(2, 3, 8, 0.78) 0%, rgba(2, 3, 8, 0.58) 34%, rgba(2, 3, 8, 0.28) 58%, transparent 78%),
+    linear-gradient(180deg, rgba(6, 6, 14, 0.34), rgba(6, 6, 14, 0.42) 44%, rgba(6, 6, 14, 0.96)),
+    linear-gradient(90deg, rgba(6, 6, 14, 0.74), rgba(6, 6, 14, 0.2) 50%, rgba(6, 6, 14, 0.74));
+}
+
+body.group-biography-page .region-hero-content {
+  isolation: isolate;
+}
+
+body.group-biography-page .region-hero-content::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: -1;
+  width: min(1120px, 96vw);
+  height: clamp(220px, 30vh, 360px);
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.42) 42%, transparent 74%);
+  filter: blur(12px);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+}
+
+body.group-biography-page .region-hero .region-hero-name {
+  max-width: min(1120px, calc(100vw - 7rem));
+  margin-inline: auto;
+  white-space: normal;
+  text-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.98),
+    0 18px 58px rgba(0, 0, 0, 0.96),
+    0 0 8px rgba(0, 0, 0, 0.92),
+    0 0 24px rgba(201, 168, 76, 0.24);
+}
+
+body.group-biography-page .region-hero .region-hero-subtitle,
+body.group-biography-page .region-hero-rule .region-scroll-indicator {
+  text-shadow:
+    0 6px 18px rgba(0, 0, 0, 0.98),
+    0 14px 34px rgba(0, 0, 0, 0.88);
+}
+
 body.group-biography-page .region-detail-panel {
   width: min(1040px, 100%);
   margin: 0 auto;
@@ -198,6 +243,13 @@ body.group-biography-page .region-detail-panel > .back-link {
     grid-template-columns: 1fr 1fr;
   }
 
+  body.group-biography-page .region-hero .region-hero-name {
+    max-width: calc(100vw - 6rem);
+    font-size: 2.15rem;
+    line-height: 1.08;
+    letter-spacing: 0.04em;
+  }
+
   body.groupes-index-page .group-search {
     grid-column: 1 / -1;
   }
@@ -215,5 +267,10 @@ body.group-biography-page .region-detail-panel > .back-link {
 @media (max-width: 420px) {
   body.groupes-index-page .group-tools {
     grid-template-columns: 1fr;
+  }
+
+  body.group-biography-page .region-hero .region-hero-name {
+    max-width: calc(100vw - 2rem);
+    font-size: 1.72rem;
   }
 }

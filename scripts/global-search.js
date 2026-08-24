@@ -34,11 +34,32 @@
       keywords: "origines âge primitif dofus wakfu waven chaos ogrest histoire"
     },
     {
-      title: "Origines",
+      title: "Naissance du Krosmoz",
       type: "Histoire",
       href: "pages/histoire/histoire-origines",
       summary: "Naissance du Krosmoz, pacte des Dieux, exil de la Grande Déesse et chute de l’ancienne civilisation éliatrope.",
-      keywords: "origines krosmoz grand dragon grande déesse éliatrope stasis wakfu méchasmes qilby orgonax"
+      keywords: "naissance du krosmoz origines âge primitif grand dragon grande déesse éliatrope stasis wakfu méchasmes qilby orgonax"
+    },
+    {
+      title: "Bannissement de la Grande Déesse",
+      type: "Histoire",
+      href: "pages/histoire/histoire-bannissement-grande-deesse",
+      summary: "Condamnation de la Grande Déesse Éliatrope, captivité dans le Nécromonde et conséquences pour les Nécromes.",
+      keywords: "bannissement grande déesse éliatrope necromonde toross mordal nécromes wakfu nora efrim"
+    },
+    {
+      title: "La Seconde Danse : Naissance des Éliatropes",
+      type: "Histoire",
+      href: "pages/histoire/histoire-seconde-danse-naissance-eliatropes",
+      summary: "Union de la Grande Déesse Éliatrope et du Grand Dragon, à l’origine des six Dofus Éliatropes.",
+      keywords: "seconde danse naissance éliatropes dofus eliatropes yugo adamai chibi grougaloragran mina phaeris qilby shinonome glip balthazar nora efrim"
+    },
+    {
+      title: "Guerre Mechasme Eliatrope",
+      type: "Histoire",
+      href: "pages/histoire/histoire-premiere-guerre-eliatrope-mechasme",
+      summary: "Guerres entre Éliatropes et Méchasmes, autour de Qilby, Orgonax, l’Éliacube, le Zinit, Emrub et Nora.",
+      keywords: "guerre mechasme eliatrope méchasme éliatrope qilby orgonax eliacube zinit emrub nora efrim balthazar yugo"
     },
     {
       title: "Âge des Dofus",
@@ -48,18 +69,95 @@
       keywords: "dofus monde des douze bonta brakmar amakna sufokia"
     },
     {
+      title: "La grande Horloge de Xélor",
+      type: "Histoire",
+      href: "pages/histoire/histoire-grande-horloge-xelor",
+      summary: "Création de l’Horloge Divine, an 0 du calendrier et organisation du temps par Xélor.",
+      keywords: "grande horloge xelor xélor horloge divine an 0 dofus primordiaux rushu djaul descendre merydes calendrier"
+    },
+    {
+      title: "Le monde des 10 devient le monde des 12",
+      type: "Histoire",
+      href: "pages/histoire/histoire-monde-des-10-devient-monde-des-12",
+      summary: "Ascension de Sacrieur puis de Pandawa, transformant le Monde des Dix en Monde des Douze.",
+      keywords: "monde des 10 monde des 12 monde des dix monde des douze sacrieur pandawa inglorium rushu djaul solar"
+    },
+    {
+      title: "Jour Maudit",
+      type: "Histoire",
+      href: "pages/histoire/histoire-jour-maudit",
+      summary: "Le 1er Septange 634, les sages d’Amakna découvrent la disparition des six Dofus Primordiaux.",
+      keywords: "jour maudit dofus primordiaux amakna bolgrot dark vlad minotot dragon cochon chene mou septange 634"
+    },
+    {
+      title: "Bolgrot, premier détenteur des 6 Dofus",
+      type: "Histoire",
+      href: "pages/histoire/histoire-bolgrot-premier-detenteur-6-dofus",
+      summary: "Bolgrot réunit les six Dofus Primordiaux avant son combat fatal contre Rykke Errel en l’an 130.",
+      keywords: "bolgrot premier detenteur 6 dofus six dofus ryekke errel rykke helsephine aguabrial djaul ereziah amakna"
+    },
+    {
       title: "Chaos d'Ogrest",
       type: "Histoire",
       href: "pages/histoire/histoire-chaos-ogrest",
-      summary: "Cataclysme provoque par Ogrest et bouleversements majeurs du Monde des Douze.",
-      keywords: "ogrest chaos dathura mont zinit dofus"
+      summary: "Cataclysme de l’an 789 provoqué par Ogrest, les six Dofus Primordiaux et les eaux du Mont Zinit.",
+      keywords: "chaos ogrest dathura mont zinit dofus primordiaux an 789 wakfu cataclysme eaux"
     },
     {
       title: "Ère du Wakfu",
       type: "Histoire",
       href: "pages/histoire/histoire-ere-du-wakfu",
-      summary: "Periode de la Confrerie du Tofu et des aventures de Yugo.",
+      summary: "Période de la Confrérie du Tofu et des aventures de Yugo.",
       keywords: "wakfu yugo confrérie tofu éliatrope nox qilby"
+    },
+    {
+      title: "Retour des Éliatropes",
+      type: "Histoire",
+      href: "pages/histoire/histoire-retour-des-eliatropes",
+      summary: "Yugo découvre ses origines, retrouve Adamaï et révèle l’existence des enfants éliatropes d’Emrub.",
+      keywords: "retour des eliatropes éliatropes yugo adamai nox qilby emrub balthazar confrerie tofu wakfu"
+    },
+    {
+      title: "Naissance des Éliotropes",
+      type: "Histoire",
+      href: "pages/histoire/histoire-naissance-des-eliotropes",
+      summary: "Yugo utilise les six Dofus Éliatropes contre Ogrest et crée accidentellement le peuple des Éliotropes.",
+      keywords: "naissance des eliotropes éliotropes yugo ogrest dofus eliatropes mont zinit oropo paradoxe temporel wakfu"
+    },
+    {
+      title: "Fin du Chaos d'Ogrest",
+      type: "Histoire",
+      href: "pages/histoire/histoire-fin-du-chaos-ogrest",
+      summary: "Yugo, Tristepin et Otomaï mettent fin au Chaos d’Ogrest en séparant l’ogre des six Dofus Primordiaux.",
+      keywords: "fin chaos ogrest yugo tristepin otomai dofus primordiaux mont zinit shukrute royaume sadida wakfu"
+    },
+    {
+      title: "Oropo, le dernier Éliotrope",
+      type: "Histoire",
+      href: "pages/histoire/histoire-oropo-dernier-eliotrope",
+      summary: "Dernier Éliotrope, Oropo fonde la Fratrie des Oubliés et tente de renverser les Dieux.",
+      keywords: "oropo dernier eliotrope éliotrope yugo fratrie oublies echo adamai nox ogrest hyperzaap inglorium wakfu"
+    },
+    {
+      title: "Invasion des Nécromes",
+      type: "Histoire",
+      href: "pages/histoire/histoire-invasion-des-necromes",
+      summary: "Toross Mordal ouvre les portails du Nécromonde et lance son armée contre le Royaume Sadida.",
+      keywords: "invasion necromes nécromes toross mordal nora efrim yugo qilby lokus eliasphere royaume sadida wakfu"
+    },
+    {
+      title: "Le retour du Comte Harebourg et l'Éliacube",
+      type: "Histoire",
+      href: "pages/histoire/histoire-retour-comte-harebourg-eliacube",
+      summary: "Harebourg revient fusionné avec l’Éliacube et relance les ambitions de Frigost.",
+      keywords: "retour comte harebourg eliacube éliacube frigost yugo amalia odessa crocro wakfu"
+    },
+    {
+      title: "La Grande Vague",
+      type: "Histoire",
+      href: "pages/histoire/histoire-la-grande-vague",
+      summary: "Une immense montée des eaux engloutit le Monde des Douze et ouvre la voie à l’Ère de Waven.",
+      keywords: "grande vague waven monde apres monde des douze yugo grougalorasalar dofus source astrub havres cataclysme"
     },
     {
       title: "Ère du Waven",
@@ -496,7 +594,7 @@
       }
 
       const script = document.createElement("script");
-      script.src = new URL("data/search/search-data.js?v=110d1ba2bb", siteRoot).href;
+      script.src = new URL("data/search/search-data.js?v=af85348cd0", siteRoot).href;
       script.dataset.krosmozSearchData = "true";
       script.addEventListener("load", waitForData, { once: true });
       script.addEventListener("error", resolve, { once: true });

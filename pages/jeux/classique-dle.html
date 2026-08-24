@@ -1,24 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krosmoz classique | Univers Krosmoz</title>
+<meta name="description" content="Devinez chaque jour un personnage du Krosmoz grâce à ses caractéristiques.">
 
-<link rel="stylesheet" href="../../styles/common.css?v=8fb96787a3">
-<link rel="stylesheet" href="../../styles/legal-notice.css?v=aa6ec723e0">
-<link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=sharev3">
-<script src="../../scripts/site-common.js?v=040d987118" defer></script>
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css?v=5dd475fbfa">
+
+<link rel="stylesheet" href="../../styles/common.css?v=361998a06e">
+<link rel="stylesheet" href="../../styles/legal-notice.css?v=def8a411b6">
+<link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=e2ed4ca0ed">
+<script src="../../scripts/site-common.js?v=e58388e7e3" defer></script>
 </head>
 
 <body class="dle-body classique-dle-page">
 <header data-site-header></header>
 
 <main class="dle-main">
+  <section class="dle-intro" aria-labelledby="dle-title">
+    <a class="dle-back" href="/hub-dle">← Retour au hub Dle</a>
+    <h1 id="dle-title">Classique</h1>
+    <p class="dle-description">
+      Devinez le personnage mystère du jour à l'aide de ses caractéristiques.
+    </p>
+
+    <div class="dle-search">
+      <label for="character-search">Chercher un personnage</label>
+      <div class="dle-search-line">
+        <div class="dle-search-input">
+          <input id="character-search" type="search" placeholder="Yugo, Nox, Joris..." autocomplete="off">
+          <div id="suggestions" class="dle-suggestions" role="listbox"></div>
+        </div>
+        <button id="guess-button" type="button">Valider</button>
+      </div>
+      <p id="dle-message" class="dle-message" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <div class="dle-result-button-wrap">
+    <button id="dle-result-button" class="dle-result-button" type="button" hidden>Résultat</button>
+  </div>
+
+  <div class="dle-found-today" aria-live="polite">
+    <strong id="dle-found-count">-- personnes ont déjà trouvé aujourd'hui !</strong>
+  </div>
+
+  <section class="dle-game" aria-label="Partie">
+    <div class="dle-legend">
+      <span><i class="legend-box correct"></i>Exact</span>
+      <span><i class="legend-box partial"></i>Partiel</span>
+      <span><i class="legend-box wrong"></i>Faux</span>
+    </div>
+
+    <div class="dle-board-scroll">
+      <div class="dle-board">
+        <div class="dle-head">
+          <span>Personnage</span>
+          <span>Sexe</span>
+          <span>Classe</span>
+          <span>Affiliation</span>
+          <span>Région</span>
+          <span>Univers</span>
+          <span>Résultat</span>
+        </div>
+        <div id="guesses" class="dle-guesses"></div>
+      </div>
+    </div>
+
+    <div id="dle-empty" class="dle-empty">
+      Commencez par choisir un personnage.
+    </div>
+  </section>
+
+  <p class="dle-yesterday-character">
+    Le personnage d'hier était :
+    <a id="dle-yesterday-character" href="#">--</a>
+  </p>
+</main>
+
+<div id="dle-win-modal" class="dle-win-modal" hidden>
+  <div class="dle-win-backdrop"></div>
+
+  <div class="dle-win-card" role="dialog" aria-modal="true" aria-labelledby="dle-win-title">
+    <p class="dle-win-kicker">Personnage trouvé</p>
+
+    <img id="dle-win-image" class="dle-win-image" src="" alt="" width="150" height="150">
+
+    <h2 id="dle-win-title">Bravo !</h2>
+
+    <p id="dle-win-name" class="dle-win-name"></p>
+    <p id="dle-win-attempts" class="dle-win-attempts"></p>
+    <dl id="dle-win-stats" class="dle-win-stats" aria-label="Statistiques"></dl>
+
+    <p class="dle-win-text">
+      Vous avez trouvé le personnage mystère du jour.<br>
+      Revenez demain pour un nouveau personnage !
+    </p>
+
+    <div class="dle-next-countdown" aria-label="Compte à rebours avant le prochain personnage">
+      <span>Le prochain personnage est dans</span>
+      <strong id="dle-next-countdown">-- h -- min -- s</strong>
+    </div>
+
+    <div class="dle-win-actions">
+      <button id="dle-win-share" class="dle-win-share" type="button">
+        Partager
+      </button>
+
+      <a id="dle-win-link" class="dle-win-link" href="#">
+        Voir sa fiche
+      </a>
+
+      <button id="dle-win-close" class="dle-win-close" type="button">
+        Fermer
+      </button>
+    </div>
+
+    <p id="dle-share-status" class="dle-share-status" aria-live="polite"></p>
+  </div>
+</div>
+
+<div id="dle-share-modal" class="dle-share-modal" hidden>
+  <div class="dle-share-backdrop" data-close-dle-share></div>
   <section class="dle-share-panel" role="dialog" aria-modal="true" aria-labelledby="dle-share-title">
     <button class="dle-share-close" type="button" data-close-dle-share aria-label="Fermer">×</button>
     <p class="dle-share-kicker">Fiche de résultat</p>
-    <h2 id="dle-share-title">Résultat du jour</h2>
+    <h2 id="dle-share-title">Partager mon résultat</h2>
 
     <div class="dle-share-card-frame">
-      <img id="dle-generated-share-image" alt="Fiche de résultat générée" decoding="async" width="478" height="524">
+      <img id="dle-generated-share-image" src="../../assets/logo-krosmoz.webp" alt="Fiche de résultat générée" decoding="async" width="478" height="524">
     </div>
 
     <div class="dle-share-actions">
+      <button id="dle-download-share-card" type="button">Télécharger l'image</button>
       <button id="dle-copy-share-text" type="button">Copier</button>
       <button id="dle-native-share" type="button">Partager</button>
     </div>
@@ -26,8 +144,8 @@
     <p id="dle-share-modal-status" class="dle-share-modal-status" aria-live="polite"></p>
   </section>
 </div>
-<script src="../../scripts/dle-engine.js?v=sharev3" defer></script>
-<script type="module" src="../../scripts/krosmoz-dle.js?v=sharev3"></script>
-<script src="../../scripts/legal-notice.js?v=bb46417071"></script>
+<script src="../../scripts/dle-engine.js?v=9bafaa052d" defer></script>
+<script type="module" src="../../scripts/krosmoz-dle.js?v=2c1839d64d"></script>
+<script src="../../scripts/legal-notice.js?v=465a186842"></script>
 </body>
-</html>
+</html>

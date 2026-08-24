@@ -446,6 +446,7 @@ body::after {
 
 .share-preview img {
   width: 100%;
+  height: auto;
   aspect-ratio: 3 / 4;
   display: block;
   object-fit: cover;
@@ -580,6 +581,7 @@ body.is-share-modal-open {
 
 .share-card-frame img {
   width: 100%;
+  height: auto;
   display: block;
   aspect-ratio: 1200 / 630;
   object-fit: contain;

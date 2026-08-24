@@ -1,11 +1,48 @@
 petit changelog pour expliquer les modifications du site et les corrections :
 
-20/08/2026
+24/08/2026 — Mise à jour globale du site, des contenus et de l'infrastructure
 
-- Ajout de 42 nouvelles fiches personnages : Bowisse, Brouce Boulgoure, Brumen Tinctorias, Captain Amakna, Crocoburio, Croulaklakoss, Danathor, Dodge, Draconiros, Draegnerys, Dramak, Drill, Fallanster, Galanthe, Gargandyas, Gargoylone, Gresgaoulian, Hazieff Taroun, Hel Munster, Helioboros, Henual, Hogmeiser, Kanigroula, Khelebragon, Kouto Smisse, Léthaline Sigisbul, Lotie, Major Qiu, Mica, Minuit, Nogord l'Ézarélé, Nomekop, Ouronigride, Padgref Demoël, Spiritia, Tal Kasha, Théodoran Ax, Tylezia, Tyzerion, Vargass, Vil Smisse, Volkaragnar.
-- Ajout des visuels associés (hero et cartes) dans assets/personnages/.
-- Mise à jour de l'index des personnages, de la navigation, de la recherche, de la galerie, du sitemap et des redirections.
-- Harmonisation de la couleur de la navbar de la page Bestiaire avec celle de l'index et des autres pages.
+### Contenus, pages et navigation
+
+- Ajout et enrichissement de nombreuses pages d'histoire, d'oeuvres, de groupes, de personnages et de régions.
+- Ajout des pages dédiées aux Démons et aux Dieux dans la section Groupes, avec leurs biographies et visuels.
+- Ajout de nouvelles pages d'histoire liées aux oeuvres, mangas, webtoons, épisodes Ogrest, Wakfu MMO, Wakfu manga et Wakfu les Gardiens.
+- Ajout de 42 fiches personnages : Bowisse, Brouce Boulgoure, Brumen Tinctorias, Captain Amakna, Crocoburio, Croulaklakoss, Danathor, Dodge, Draconiros, Draegnerys, Dramak, Drill, Fallanster, Galanthe, Gargandyas, Gargoylone, Gresgaoulian, Hazieff Taroun, Hel Munster, Helioboros, Henual, Hogmeiser, Kanigroula, Khelebragon, Kouto Smisse, Léthaline Sigisbul, Lotie, Major Qiu, Mica, Minuit, Nogord l'Ézarélé, Nomekop, Ouronigride, Padgref Demoël, Spiritia, Tal Kasha, Théodoran Ax, Tylezia, Tyzerion, Vargass, Vil Smisse et Volkaragnar.
+- Mise à jour des index, biographies, liens internes, redirections, recherche globale, galerie et sitemap.
+- Ajout de suggestions de biographies et amélioration des données de navigation des pages personnages, groupes, régions et oeuvres.
+
+### Assets, images et données
+
+- Ajout massif de nouveaux visuels WebP pour les personnages, groupes, régions, oeuvres, webtoons et pages d'histoire.
+- Ajout de crops desktop et mobile pour les cartes de personnages, groupes et régions.
+- Optimisation, remplacement et normalisation de nombreux visuels existants, dont les images du bestiaire, des oeuvres et des pages d'histoire.
+- Suppression d'anciens assets devenus inutiles, notamment certains visuels d'oeuvres remplacés.
+- Mise à jour des données de recherche, des données d'oeuvres et des données de crops.
+- Réparation et normalisation des références d'images dans les pages HTML, les styles, les scripts et les fichiers de données.
+
+### Architecture, serveur et performances
+
+- Refonte du serveur monolithique en modules dédiés : configuration, routes, stockage SQLite, redirections, compression, rate limiting, splash DLE et tendances.
+- Réduction de `server.js` à un point d'entrée plus léger et centralisation de la logique serveur dans `lib/`.
+- Migration vers une base SQLite unifiée pour les likes et les victoires DLE, avec données locales ignorées par Git.
+- Ajout d'un logger structuré JSON configurable avec `LOG_LEVEL`.
+- Ajout de la compression Brotli/gzip, des ETags, des réponses `304 Not Modified` et du cache immutable pour les ressources statiques.
+- Ajout du versionnement des CSS et JS locaux par hash de contenu.
+
+### Interface, responsive et jeux
+
+- Amélioration des pages Personnages, Régions, Groupes, Histoire, Chronologies, Oeuvres, Galerie, Bestiaire, Lexique, Contact et À propos.
+- Mise à jour des expériences DLE, Splash DLE, Quiz DLE, Citation DLE et Krosmoz Fighting.
+- Ajout de la galerie de trophées Krosmoz Fighting et amélioration du stockage local du jeu.
+- Harmonisation de plusieurs styles, états responsive, popups, cartes, listes, détails et modes de recherche.
+- Suppression de l'ancien fichier `styles/personnages/personnages-crops.css`, remplacé par les nouvelles données et règles de crops.
+
+### Contrôles automatisés
+
+- Ajout et mise à jour des outils de contrôle d'assets, versionnement, export et génération des données Krosmoz DLE.
+- Ajout de scripts npm pour vérifier les références d'assets et tester Krosmoz Fighting.
+- Vérification finale : aucune référence d'asset cassée sur 14 211 références analysées.
+- Vérification finale : tests Krosmoz Fighting OK.
 
 08/07/2026
 
@@ -35,7 +72,7 @@ petit changelog pour expliquer les modifications du site et les corrections :
 - chargement différé des images du bestiaire
 - suppresion d'images non utilisées
 - suppresion de doublons d'images
-- nettoyage de fichiers sources
+- nettoyage de fichiers sources&
 - suppresion d'anciens parchemins et variantes inutiles
 - correction de texte mal encodé
 - ajouts d'éléments visuels dans la page d'accueil

@@ -12,6 +12,7 @@ import { createServer } from "node:http";
 import { host, port, root } from "./lib/server/config.mjs";
 import {
   createETag,
+  getSecurityHeaders,
   getStaticCacheHeaders,
   isInsideRoot,
   isNotModifiedSince,
@@ -34,12 +35,13 @@ import {
 import {
   handleKrosmozFightingAssetSave,
   handleSplashDleCatalog,
-  handleSplashDleToday,
   handleSplashDleTodayImage
 } from "./lib/server/splash.mjs";
 import {
   handleContact,
   handleDleWins,
+  handleKrosmozFightingProgress,
+  handleKrosmozFightingStats,
   handlePageLikes,
   handleTrendingGet,
   handleTrendingVisit,
@@ -86,14 +88,20 @@ async function serveStatic(request, response) {
   const filePath = existsSync(directFilePath) ? directFilePath : htmlFilePath;
 
   if (!isInsideRoot(filePath) || !existsSync(filePath)) {
-    response.writeHead(404, { "content-type": "text/plain; charset=utf-8" });
+    response.writeHead(404, {
+      "content-type": "text/plain; charset=utf-8",
+      ...getSecurityHeaders("asset", request)
+    });
     response.end("Not found");
     return;
   }
 
   const fileStat = statSync(filePath);
   if (!fileStat.isFile()) {
-    response.writeHead(404, { "content-type": "text/plain; charset=utf-8" });
+    response.writeHead(404, {
+      "content-type": "text/plain; charset=utf-8",
+      ...getSecurityHeaders("asset", request)
+    });
     response.end("Not found");
     return;
   }
@@ -102,12 +110,14 @@ async function serveStatic(request, response) {
   const etag = createETag(fileStat);
   const lastModified = fileStat.mtime.toUTCString();
   const cacheHeaders = getStaticCacheHeaders(extension, request, url);
+  const securityHeaders = getSecurityHeaders(extension === ".html" || extension === "" ? "html" : "asset", request);
 
   // Revalidation conditionnelle : 304 si le client possède déjà la version à jour.
   if (request.headers["if-none-match"] === etag || isNotModifiedSince(request, fileStat)) {
     response.writeHead(304, {
       etag,
       "last-modified": lastModified,
+      ...securityHeaders,
       ...cacheHeaders
     });
     response.end();
@@ -115,6 +125,7 @@ async function serveStatic(request, response) {
   }
 
   const headers = {
+    ...securityHeaders,
     ...cacheHeaders,
     "content-type": mimeTypes[extension] || "application/octet-stream",
     etag,
@@ -166,13 +177,18 @@ const server = createServer(async (request, response) => {
       return;
     }
 
-    if (url.pathname === "/api/splash-dle-today/image") {
-      await handleSplashDleTodayImage(request, response);
+    if ((request.method === "GET" || request.method === "POST") && url.pathname === "/api/krosmoz-fighting-progress") {
+      await handleKrosmozFightingProgress(request, response, url);
       return;
     }
 
-    if (url.pathname === "/api/splash-dle-today") {
-      await handleSplashDleToday(request, response);
+    if (request.method === "GET" && url.pathname === "/api/krosmoz-fighting-stats") {
+      await handleKrosmozFightingStats(request, response, url);
+      return;
+    }
+
+    if (url.pathname === "/api/splash-dle-today/image") {
+      await handleSplashDleTodayImage(request, response);
       return;
     }
 
@@ -191,7 +207,7 @@ const server = createServer(async (request, response) => {
       return;
     }
 
-    if (request.method === "GET" && (url.pathname === "/api/trending" || url.pathname === "/api/trending/debug")) {
+    if (request.method === "GET" && url.pathname === "/api/trending") {
       await handleTrendingGet(request, response, url);
       return;
     }
@@ -201,7 +217,10 @@ const server = createServer(async (request, response) => {
       return;
     }
 
-    response.writeHead(405, { "content-type": "text/plain; charset=utf-8" });
+    response.writeHead(405, {
+      "content-type": "text/plain; charset=utf-8",
+      ...getSecurityHeaders("asset", request)
+    });
     response.end("Method not allowed");
   } catch (error) {
     logger.error("Erreur HTTP inattendue.", {

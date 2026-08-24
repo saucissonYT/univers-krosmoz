@@ -52,7 +52,7 @@ body.region-biography-page::before {
 
 body.region-overview-page .region-hero {
   min-height: 78vh;
-  --region-hero-content-shift: clamp(11rem, 25vh, 17rem);
+  --region-hero-content-shift: clamp(6.8rem, 14vh, 9.6rem);
 }
 
 .region-hero::before,
@@ -410,6 +410,10 @@ body.region-biography-page .region-hero-rule .region-scroll-indicator::after {
   text-align: center;
 }
 
+body.region-overview-page .region-detail-panel .character-overview-kicker {
+  color: #e8c97a;
+}
+
 .region-illustration {
   margin: 2.2rem 0 2.4rem;
   border: 1px solid rgba(232, 201, 122, 0.28);
@@ -670,9 +674,11 @@ body.region-overview-page .region-characters-section {
 }
 
 body.region-overview-page .region-characters-section {
-  grid-column: 1;
-  grid-row: 1;
-  padding: clamp(1.4rem, 2vw, 2rem) clamp(1.4rem, 2.2vw, 2.2rem);
+  grid-column: 1 / -1;
+  grid-row: 2;
+  padding: clamp(2rem, 4vw, 3.2rem) clamp(1.4rem, 2.2vw, 2.2rem);
+  width: min(780px, 100%);
+  margin: 0 auto;
 }
 
 body.region-overview-page .region-overview-summary {
@@ -683,24 +689,7 @@ body.region-overview-page .region-overview-summary {
 
 body.region-overview-page .region-characters-section::before,
 body.region-overview-page .region-characters-section::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  display: block;
-  width: 1px;
-  border: 0;
-  pointer-events: none;
-}
-
-body.region-overview-page .region-characters-section::before {
-  left: 0;
-  background: linear-gradient(180deg, transparent, rgba(201,168,76,0.44) 16%, rgba(201,168,76,0.18) 84%, transparent);
-}
-
-body.region-overview-page .region-characters-section::after {
-  right: 0;
-  background: linear-gradient(180deg, transparent, rgba(201,168,76,0.24) 18%, rgba(201,168,76,0.1) 82%, transparent);
+  display: none;
 }
 
 body.region-overview-page .region-overview-summary::before {
@@ -727,21 +716,39 @@ body.region-overview-page .region-characters-section h2 {
 
 body.region-overview-page .region-characters-grid {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: clamp(1.85rem, 3.4vw, 3rem);
-  margin: 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.4rem, 3.5vw, 2.6rem);
+  justify-items: center;
+  max-width: 480px;
+  margin: 0 auto;
 }
 
 body.region-overview-page .region-character-card {
+  position: relative;
   display: grid;
   justify-items: center;
+  gap: 1rem;
+  width: 100%;
+  max-width: 220px;
   min-width: 0;
-  max-width: none;
   min-height: 0;
+  height: auto;
   border: 0;
   background: transparent;
   box-shadow: none;
+  overflow: visible;
   text-align: center;
+  color: #f6f2e7;
+  text-decoration: none;
+}
+
+body.region-overview-page .region-character-card:hover,
+body.region-overview-page .region-character-card:focus-visible {
+  border-color: transparent;
+  background: transparent;
+  outline: none;
+  transform: none;
+  filter: brightness(1.08);
 }
 
 body.region-overview-page .region-character-card[hidden] {
@@ -750,15 +757,101 @@ body.region-overview-page .region-character-card[hidden] {
 
 body.region-overview-page .region-character-card img {
   position: relative;
-  width: clamp(96px, 7.8vw, 128px);
-  height: clamp(96px, 7.8vw, 128px);
-  inset: auto;
+  z-index: 1;
+  order: -1;
+  grid-row: 1;
+  width: clamp(120px, 14vw, 160px);
+  height: clamp(120px, 14vw, 160px);
+  inset: auto !important;
+  top: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  left: auto !important;
   object-fit: cover;
+  object-position: center center;
   border-radius: 50%;
-  border: 1px solid rgba(201, 168, 76, 0.22);
-  filter: saturate(0.94) brightness(0.82);
-  box-shadow: 0 18px 44px rgba(0,0,0,0.32);
+  border: 1px solid rgba(232,201,122,0.18);
+  background: #05070b;
+  filter: none;
+  box-shadow:
+    0 18px 42px rgba(0,0,0,0.42),
+    inset 0 0 0 4px rgba(8,8,16,0.78);
+  transition: border-color 0.24s ease, box-shadow 0.24s ease, filter 0.24s ease, transform 0.24s ease;
   transform: none !important;
+}
+
+/* Character ring wrapper — centres le hover overlay sur l'image */
+body.region-overview-page .region-character-card .character-card-ring {
+  position: relative;
+  display: block;
+  width: clamp(120px, 14vw, 160px);
+  height: clamp(120px, 14vw, 160px);
+  border-radius: 50%;
+  overflow: visible;
+}
+
+/* Hover ring overlay */
+body.region-overview-page .region-character-card .character-card-ring::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 2;
+  width: calc(100% + 18px);
+  height: calc(100% + 18px);
+  border: 1px solid rgba(201,168,76,0.56);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 50% 48%, rgba(0,0,0,0.18), rgba(0,0,0,0.62) 64%, rgba(0,0,0,0.82) 100%);
+  box-shadow:
+    inset 0 0 0 clamp(10px, 1.2vw, 16px) rgba(8,8,16,0.52),
+    0 0 28px rgba(0,0,0,0.36);
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.9);
+  transition: opacity 0.24s ease, transform 0.24s ease;
+}
+
+body.region-overview-page .region-character-card .character-card-ring::after {
+  content: 'Explorer';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 3;
+  color: var(--gold-light, #c9a84c);
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+  font-size: clamp(0.82rem, 1vw, 1rem);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.92);
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.94);
+  transition: opacity 0.24s ease, transform 0.24s ease;
+}
+
+body.region-overview-page .region-character-card:hover .character-card-ring::before,
+body.region-overview-page .region-character-card:focus-visible .character-card-ring::before {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+body.region-overview-page .region-character-card:hover .character-card-ring::after,
+body.region-overview-page .region-character-card:focus-visible .character-card-ring::after {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+body.region-overview-page .region-character-card:hover img,
+body.region-overview-page .region-character-card:focus-visible img {
+  border-color: rgba(232,201,122,0.56);
+  filter: grayscale(1) brightness(0.36) contrast(1.08);
+  transform: translateY(-4px);
+  box-shadow:
+    0 20px 50px rgba(0,0,0,0.5),
+    0 0 28px rgba(232,201,122,0.12),
+    inset 0 0 0 4px rgba(8,8,16,0.68);
 }
 
 body.region-overview-page .region-character-card .character-card-shade {
@@ -767,12 +860,17 @@ body.region-overview-page .region-character-card .character-card-shade {
 
 body.region-overview-page .region-character-card .character-card-copy {
   position: relative;
+  display: grid;
+  justify-items: center;
+  order: 0;
+  grid-row: 2;
   left: auto;
   right: auto;
   bottom: auto;
+  inset: auto;
   min-height: 0;
-  gap: 0.35rem;
-  padding: 0.75rem 0 0;
+  gap: 0.42rem;
+  padding: 0;
   border-top: 0;
   background: transparent;
   text-align: center;
@@ -794,7 +892,7 @@ body.region-overview-page .region-character-card .character-card-copy span {
   letter-spacing: 0.06em;
 }
 
-body.region-overview-page .region-suggestions-section {
+body.region-overview-page .region-suggestions-section, body.region-biography-page .region-suggestions-section, body.group-biography-page .region-suggestions-section {
   grid-column: 1 / -1;
   width: min(1120px, 100%);
   margin: clamp(2.4rem, 4vw, 3.4rem) auto 0;
@@ -803,7 +901,7 @@ body.region-overview-page .region-suggestions-section {
   text-align: center;
 }
 
-body.region-overview-page .region-suggestions-section h2 {
+body.region-overview-page .region-suggestions-section h2, body.region-biography-page .region-suggestions-section h2, body.group-biography-page .region-suggestions-section h2 {
   position: relative;
   display: grid;
   grid-template-columns: 1fr auto 1fr;
@@ -821,20 +919,63 @@ body.region-overview-page .region-suggestions-section h2 {
 }
 
 body.region-overview-page .region-suggestions-section h2::before,
-body.region-overview-page .region-suggestions-section h2::after {
+body.region-overview-page .region-suggestions-section h2::after,
+body.region-biography-page .region-suggestions-section h2::before,
+body.region-biography-page .region-suggestions-section h2::after,
+body.group-biography-page .region-suggestions-section h2::before,
+body.group-biography-page .region-suggestions-section h2::after {
   content: '';
   height: 1px;
   background: linear-gradient(90deg, transparent, rgba(201,168,76,0.52), transparent);
   box-shadow: 0 0 14px rgba(201,168,76,0.14);
 }
 
-body.region-overview-page .region-suggestions-grid {
+body.region-overview-page .region-suggestions-grid, body.region-biography-page .region-suggestions-grid, body.group-biography-page .region-suggestions-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(1.2rem, 3vw, 2.2rem);
+  max-width: 960px;
+  margin: 0 auto;
 }
 
-body.region-overview-page .region-suggestion-card {
+/* Desktop : 4 suggestions visibles (2×2) — pas de masquage */
+
+/* Tablette : 3 suggestions max (2 col × 2 rows, 4e masquée) */
+@media (max-width: 900px) {
+  body.region-overview-page .region-suggestion-card:nth-child(n+4),
+  body.group-overview-page .region-suggestion-card:nth-child(n+4),
+  body.region-biography-page .region-suggestion-card:nth-child(n+4),
+  body.group-biography-page .region-suggestion-card:nth-child(n+4) {
+    display: none;
+  }
+}
+
+/* Mobile : 2 suggestions max (1 col × 2 rows, 3e et 4e masquées) */
+@media (max-width: 640px) {
+  body.region-overview-page .region-suggestions-grid,
+  body.group-overview-page .region-suggestions-grid,
+  body.region-biography-page .region-suggestions-grid,
+  body.group-biography-page .region-suggestions-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+  }
+
+  body.region-overview-page .region-suggestion-card:nth-child(-n+2),
+  body.group-overview-page .region-suggestion-card:nth-child(-n+2),
+  body.region-biography-page .region-suggestion-card:nth-child(-n+2),
+  body.group-biography-page .region-suggestion-card:nth-child(-n+2) {
+    display: block;
+  }
+
+  body.region-overview-page .region-suggestion-card:nth-child(n+3),
+  body.group-overview-page .region-suggestion-card:nth-child(n+3),
+  body.region-biography-page .region-suggestion-card:nth-child(n+3),
+  body.group-biography-page .region-suggestion-card:nth-child(n+3) {
+    display: none;
+  }
+}
+
+body.region-overview-page .region-suggestion-card, body.region-biography-page .region-suggestion-card, body.group-biography-page .region-suggestion-card {
   position: relative;
   display: block;
   aspect-ratio: 16 / 9;
@@ -850,7 +991,7 @@ body.region-overview-page .region-suggestion-card {
   transition: border-color 0.24s ease, box-shadow 0.24s ease, transform 0.24s ease;
 }
 
-body.region-overview-page .region-suggestion-card img {
+body.region-overview-page .region-suggestion-card, body.region-biography-page .region-suggestion-card, body.group-biography-page .region-suggestion-card img {
   display: block;
   width: 100%;
   height: 100%;
@@ -861,7 +1002,7 @@ body.region-overview-page .region-suggestion-card img {
   transition: filter 0.28s ease, transform 0.28s ease;
 }
 
-body.region-overview-page .region-suggestion-card::before {
+body.region-overview-page .region-suggestion-card::before, body.region-biography-page .region-suggestion-card::before, body.group-biography-page .region-suggestion-card::before {
   content: '';
   position: absolute;
   inset: 0;
@@ -873,7 +1014,7 @@ body.region-overview-page .region-suggestion-card::before {
   transition: background 0.24s ease;
 }
 
-body.region-overview-page .region-suggestion-card::after {
+body.region-overview-page .region-suggestion-card::after, body.region-biography-page .region-suggestion-card::after, body.group-biography-page .region-suggestion-card::after {
   content: 'Explorer';
   position: absolute;
   inset: 0;
@@ -893,7 +1034,7 @@ body.region-overview-page .region-suggestion-card::after {
   pointer-events: none;
 }
 
-body.region-overview-page .region-suggestion-card .character-cross-group-copy {
+body.region-overview-page .region-suggestion-card .character-cross-group-copy, body.region-biography-page .region-suggestion-card .character-cross-group-copy, body.group-biography-page .region-suggestion-card .character-cross-group-copy {
   position: absolute;
   left: 0;
   right: 0;
@@ -908,7 +1049,7 @@ body.region-overview-page .region-suggestion-card .character-cross-group-copy {
   transition: opacity 0.2s ease, transform 0.22s ease;
 }
 
-body.region-overview-page .region-suggestion-card .character-cross-group-copy strong {
+body.region-overview-page .region-suggestion-card .character-cross-group-copy, body.region-biography-page .region-suggestion-card .character-cross-group-copy, body.group-biography-page .region-suggestion-card .character-cross-group-copy strong {
   color: var(--gold);
   font-family: 'Cinzel', serif;
   font-size: clamp(0.82rem, 1vw, 1rem);
@@ -918,8 +1059,8 @@ body.region-overview-page .region-suggestion-card .character-cross-group-copy st
   text-transform: uppercase;
 }
 
-body.region-overview-page .region-suggestion-card:hover,
-body.region-overview-page .region-suggestion-card:focus-visible {
+body.region-overview-page .region-suggestion-card:hover, body.region-biography-page .region-suggestion-card:hover, body.group-biography-page .region-suggestion-card:hover,
+body.region-overview-page .region-suggestion-card:focus-visible, body.region-biography-page .region-suggestion-card:focus-visible, body.group-biography-page .region-suggestion-card:focus-visible {
   border-color: rgba(255,226,150,0.86);
   box-shadow:
     0 34px 86px rgba(0,0,0,0.48),
@@ -929,25 +1070,25 @@ body.region-overview-page .region-suggestion-card:focus-visible {
   transform: translateY(-8px) scale(1.035);
 }
 
-body.region-overview-page .region-suggestion-card:hover img,
-body.region-overview-page .region-suggestion-card:focus-visible img {
+body.region-overview-page .region-suggestion-card:hover img, body.region-biography-page .region-suggestion-card:hover img, body.group-biography-page .region-suggestion-card:hover img,
+body.region-overview-page .region-suggestion-card:focus-visible, body.region-biography-page .region-suggestion-card:focus-visible, body.group-biography-page .region-suggestion-card:focus-visible img {
   filter: saturate(1.08) contrast(1.07);
   transform: scale(1.09);
 }
 
-body.region-overview-page .region-suggestion-card:hover::before,
-body.region-overview-page .region-suggestion-card:focus-visible::before {
+body.region-overview-page .region-suggestion-card:hover::before, body.region-biography-page .region-suggestion-card:hover::before, body.group-biography-page .region-suggestion-card:hover::before,
+body.region-overview-page .region-suggestion-card:focus-visible, body.region-biography-page .region-suggestion-card:focus-visible, body.group-biography-page .region-suggestion-card:focus-visible::before {
   background: rgba(0,0,0,0.58);
 }
 
-body.region-overview-page .region-suggestion-card:hover::after,
-body.region-overview-page .region-suggestion-card:focus-visible::after {
+body.region-overview-page .region-suggestion-card:hover::after, body.region-biography-page .region-suggestion-card:hover::after, body.group-biography-page .region-suggestion-card:hover::after,
+body.region-overview-page .region-suggestion-card:focus-visible, body.region-biography-page .region-suggestion-card:focus-visible, body.group-biography-page .region-suggestion-card:focus-visible::after {
   opacity: 1;
   transform: scale(1);
 }
 
-body.region-overview-page .region-suggestion-card:hover .character-cross-group-copy,
-body.region-overview-page .region-suggestion-card:focus-visible .character-cross-group-copy {
+body.region-overview-page .region-suggestion-card:hover .character-cross-group-copy, body.region-biography-page .region-suggestion-card:hover .character-cross-group-copy, body.group-biography-page .region-suggestion-card:hover .character-cross-group-copy,
+body.region-overview-page .region-suggestion-card:focus-visible, body.region-biography-page .region-suggestion-card:focus-visible, body.group-biography-page .region-suggestion-card:focus-visible .character-cross-group-copy {
   opacity: 0.28;
   transform: translateY(0.35rem);
 }
@@ -987,6 +1128,16 @@ body.region-biography-page .region-detail-main > .krosmoz-legal-notice {
     min-height: 70vh;
   }
 
+  .region-hero .region-hero-name {
+    max-width: min(100%, calc(100vw - 2.25rem));
+    font-size: 2.35rem;
+    line-height: 1.08;
+    letter-spacing: 0.045em;
+    white-space: normal;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+
   .region-hero-nav {
     top: auto;
     bottom: 1.2rem;
@@ -1023,6 +1174,13 @@ body.region-biography-page .region-detail-main > .krosmoz-legal-notice {
   .region-character-card {
     flex-basis: min(100%, 230px);
     max-width: 230px;
+  }
+}
+
+@media (max-width: 390px) {
+  .region-hero .region-hero-name {
+    font-size: 2.05rem;
+    letter-spacing: 0.035em;
   }
 }
 
@@ -1070,4 +1228,406 @@ body.region-overview-page .region-overview-copy p a:visited,
 body.region-overview-page .region-overview-copy p a:hover,
 body.region-overview-page .region-overview-copy p a:focus-visible {
   color: inherit !important;
+}
+
+/* Pages biographie région/groupe : gap zéro entre le lien retour et les suggestions */
+body.region-biography-page .region-detail-panel > .back-link,
+body.group-biography-page .region-detail-panel > .back-link {
+  margin-top: 0;
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+  font-style: normal;
+}
+
+body.region-biography-page .page-like-button,
+body.group-biography-page .page-like-button {
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+  font-style: normal;
+}
+
+body.region-biography-page .page-like-total,
+body.group-biography-page .page-like-total {
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+  font-style: normal;
+}
+
+body.region-biography-page .region-suggestions-section,
+body.group-biography-page .region-suggestions-section {
+  margin-top: 0;
+}
+
+/* ================================================================
+   Pages biographie région/groupe : avatars circulaires + cartes cross
+   Strictement identique au layout immersif des pages histoire œuvres.
+   ================================================================ */
+
+/* --- work-related-panel (avatars circulaires) --- */
+body.region-biography-page .work-related-panel,
+body.group-biography-page .work-related-panel {
+  --work-related-avatar-size: clamp(124px, 13vw, 158px);
+  --work-related-hover-size: calc(var(--work-related-avatar-size) + clamp(24px, 3vw, 38px));
+  position: relative;
+  left: 50%;
+  width: min(1280px, calc(100vw - 2rem));
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+  transform: translateX(-50%);
+}
+
+body.region-biography-page .work-related-title,
+body.group-biography-page .work-related-title {
+  display: none;
+}
+
+body.region-biography-page .work-related-list,
+body.group-biography-page .work-related-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(2.2rem, 5vw, 5rem);
+  align-items: start;
+  justify-content: center;
+  justify-items: center;
+  width: min(100%, 1120px);
+  margin: 0 auto;
+}
+
+body.region-biography-page .work-related-card,
+body.group-biography-page .work-related-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  gap: 1.35rem;
+  width: max(var(--work-related-hover-size), clamp(164px, 15vw, 190px));
+  min-height: 0;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  background: transparent;
+  color: #f6f2e7;
+  text-align: center;
+  transition: filter 0.24s ease;
+}
+
+body.region-biography-page .work-related-card::before,
+body.group-biography-page .work-related-card::before {
+  content: '';
+  position: absolute;
+  top: calc((var(--work-related-avatar-size) - var(--work-related-hover-size)) / 2);
+  left: 50%;
+  z-index: 2;
+  width: var(--work-related-hover-size);
+  height: var(--work-related-hover-size);
+  border: 1px solid rgba(201,168,76,0.56);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 50% 48%, rgba(0,0,0,0.18), rgba(0,0,0,0.62) 64%, rgba(0,0,0,0.82) 100%);
+  box-shadow:
+    inset 0 0 0 clamp(10px, 1.2vw, 16px) rgba(8,8,16,0.52),
+    0 0 28px rgba(0,0,0,0.36);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-50%) scale(0.9);
+  transition: opacity 0.22s ease, transform 0.22s ease;
+}
+
+body.region-biography-page .work-related-card::after,
+body.group-biography-page .work-related-card::after {
+  content: 'Explorer';
+  position: absolute;
+  top: calc(var(--work-related-avatar-size) / 2);
+  left: 50%;
+  z-index: 3;
+  color: var(--gold-light);
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+  font-size: clamp(0.82rem, 1vw, 1rem);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-transform: uppercase;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.92);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%) scale(0.94);
+  transition: opacity 0.22s ease, transform 0.22s ease;
+}
+
+body.region-biography-page .work-related-card:hover::before,
+body.region-biography-page .work-related-card:focus-visible::before,
+body.group-biography-page .work-related-card:hover::before,
+body.group-biography-page .work-related-card:focus-visible::before {
+  opacity: 1;
+  transform: translate(-50%, -4px) scale(1);
+}
+
+body.region-biography-page .work-related-card:hover::after,
+body.region-biography-page .work-related-card:focus-visible::after,
+body.group-biography-page .work-related-card:hover::after,
+body.group-biography-page .work-related-card:focus-visible::after {
+  opacity: 1;
+  transform: translate(-50%, calc(-50% - 4px)) scale(1);
+}
+
+body.region-biography-page .work-related-card img,
+body.group-biography-page .work-related-card img {
+  position: relative;
+  z-index: 1;
+  width: var(--work-related-avatar-size);
+  height: var(--work-related-avatar-size);
+  overflow: hidden;
+  border: 1px solid rgba(232,201,122,0.18);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center center;
+  background: #05070b;
+  box-shadow:
+    0 18px 42px rgba(0,0,0,0.42),
+    inset 0 0 0 4px rgba(8,8,16,0.78);
+  transition: border-color 0.24s ease, box-shadow 0.24s ease, filter 0.24s ease, transform 0.24s ease;
+}
+
+body.region-biography-page .work-related-card:hover,
+body.region-biography-page .work-related-card:focus-visible,
+body.group-biography-page .work-related-card:hover,
+body.group-biography-page .work-related-card:focus-visible {
+  border-color: transparent;
+  background: transparent;
+  outline: none;
+  transform: none;
+  filter: brightness(1.08);
+}
+
+body.region-biography-page .work-related-card:hover img,
+body.region-biography-page .work-related-card:focus-visible img,
+body.group-biography-page .work-related-card:hover img,
+body.group-biography-page .work-related-card:focus-visible img {
+  border-color: rgba(232,201,122,0.56);
+  filter: grayscale(1) brightness(0.36) contrast(1.08);
+  transform: translateY(-4px);
+  box-shadow:
+    0 20px 50px rgba(0,0,0,0.5),
+    0 0 28px rgba(232,201,122,0.12),
+    inset 0 0 0 4px rgba(8,8,16,0.68);
+}
+
+body.region-biography-page .work-related-card-copy,
+body.group-biography-page .work-related-card-copy {
+  display: grid;
+  justify-items: center;
+  gap: 0.42rem;
+  min-width: 0;
+  padding: 0;
+}
+
+body.region-biography-page .work-related-card-copy strong,
+body.group-biography-page .work-related-card-copy strong {
+  max-width: 100%;
+  color: var(--gold);
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+  font-size: clamp(0.88rem, 1.15vw, 1.06rem);
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0.04em;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  text-transform: uppercase;
+}
+
+body.region-biography-page .work-related-card-copy span,
+body.group-biography-page .work-related-card-copy span {
+  color: rgba(255,247,223,0.82);
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+  font-size: clamp(0.66rem, 0.85vw, 0.76rem);
+  font-style: normal;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+/* Limites responsive : même logique que les pages œuvres */
+body.region-biography-page .work-related-card:nth-child(n+5),
+body.group-biography-page .work-related-card:nth-child(n+5) {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  body.region-biography-page .work-related-card:nth-child(-n+3),
+  body.group-biography-page .work-related-card:nth-child(-n+3) {
+    display: grid;
+  }
+  body.region-biography-page .work-related-card:nth-child(n+4),
+  body.group-biography-page .work-related-card:nth-child(n+4) {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  body.region-biography-page .work-related-list,
+  body.group-biography-page .work-related-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  body.region-biography-page .work-related-card:nth-child(-n+2),
+  body.group-biography-page .work-related-card:nth-child(-n+2) {
+    display: grid;
+  }
+  body.region-biography-page .work-related-card:nth-child(n+3),
+  body.group-biography-page .work-related-card:nth-child(n+3) {
+    display: none;
+  }
+}
+
+@media (max-width: 390px) {
+  body.region-biography-page .work-related-list,
+  body.group-biography-page .work-related-list {
+    grid-template-columns: 1fr;
+  }
+  body.region-biography-page .work-related-card:nth-child(-n+1),
+  body.group-biography-page .work-related-card:nth-child(-n+1) {
+    display: grid;
+  }
+  body.region-biography-page .work-related-card:nth-child(n+2),
+  body.group-biography-page .work-related-card:nth-child(n+2) {
+    display: none;
+  }
+}
+
+/* --- work-cross-era-panel (cartes rectangulaires) — strictement identique aux pages œuvres --- */
+body.region-biography-page .work-cross-era-panel,
+body.group-biography-page .work-cross-era-panel {
+  grid-column: 1 / -1;
+  margin-top: clamp(3rem, 5vw, 4.5rem);
+  padding-top: 1.8rem;
+  border-top: 1px solid rgba(201,168,76,0.18);
+}
+
+body.region-biography-page .work-cross-era-title,
+body.group-biography-page .work-cross-era-title {
+  margin-bottom: 1.1rem;
+  color: #fff7df;
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+  font-size: 0.76rem;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 0.18em;
+  line-height: 1.35;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+body.region-biography-page .work-cross-era-list,
+body.group-biography-page .work-cross-era-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+body.region-biography-page .work-cross-era-card,
+body.group-biography-page .work-cross-era-card {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  align-items: center;
+  gap: 0.8rem;
+  min-height: 78px;
+  overflow: hidden;
+  border: 1px solid rgba(201,168,76,0.15);
+  border-radius: 4px;
+  background: rgba(255,255,255,0.035);
+  color: var(--text-main);
+  text-decoration: none;
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+
+body.region-biography-page .work-cross-era-card:hover,
+body.region-biography-page .work-cross-era-card:focus-visible,
+body.group-biography-page .work-cross-era-card:hover,
+body.group-biography-page .work-cross-era-card:focus-visible {
+  border-color: rgba(232,201,122,0.48);
+  background: rgba(201,168,76,0.09);
+  outline: none;
+  transform: translateY(-2px);
+}
+
+body.region-biography-page .work-cross-era-card img,
+body.group-biography-page .work-cross-era-card img {
+  width: 64px;
+  height: 78px;
+  object-fit: cover;
+  object-position: center center;
+}
+
+body.region-biography-page .work-cross-era-copy,
+body.group-biography-page .work-cross-era-copy {
+  display: grid;
+  gap: 0.2rem;
+  min-width: 0;
+  padding-right: 0.65rem;
+}
+
+body.region-biography-page .work-cross-era-copy strong,
+body.group-biography-page .work-cross-era-copy strong {
+  overflow-wrap: anywhere;
+  color: var(--gold-light);
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 0.08em;
+  line-height: 1.25;
+  text-transform: uppercase;
+}
+
+body.region-biography-page .work-cross-era-copy span,
+body.group-biography-page .work-cross-era-copy span {
+  color: #f6f2e7;
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+  font-size: 0.56rem;
+  font-style: normal;
+  letter-spacing: 0.12em;
+  line-height: 1.25;
+  text-transform: uppercase;
+}
+
+/* Limites responsive cross-era : identique aux pages œuvres */
+body.region-biography-page .work-cross-era-card:nth-child(n+3),
+body.group-biography-page .work-cross-era-card:nth-child(n+3) {
+  display: none;
+}
+
+@media (min-width: 641px) and (max-width: 900px) {
+  body.region-biography-page .work-cross-era-card:nth-child(-n+3),
+  body.group-biography-page .work-cross-era-card:nth-child(-n+3) {
+    display: grid;
+  }
+  body.region-biography-page .work-cross-era-card:nth-child(n+4),
+  body.group-biography-page .work-cross-era-card:nth-child(n+4) {
+    display: none;
+  }
+}
+
+@media (min-width: 901px) {
+  body.region-biography-page .work-cross-era-card:nth-child(-n+4),
+  body.group-biography-page .work-cross-era-card:nth-child(-n+4) {
+    display: grid;
+  }
+}
+
+@media (max-width: 640px) {
+  body.region-biography-page .work-cross-era-list,
+  body.group-biography-page .work-cross-era-list {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+  }
+  body.region-biography-page .work-cross-era-card:nth-child(-n+2),
+  body.group-biography-page .work-cross-era-card:nth-child(-n+2) {
+    display: grid;
+  }
+  body.region-biography-page .work-cross-era-card:nth-child(n+3),
+  body.group-biography-page .work-cross-era-card:nth-child(n+3) {
+    display: none;
+  }
 }

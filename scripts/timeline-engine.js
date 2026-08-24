@@ -70,12 +70,12 @@
     }
 
     // Active le bon fond visuel selon l'ère sélectionnée.
-    function setActiveBackground(filter) {
+    function setActiveBackground(filter, root = document) {
       const bgMap = {
-        primitif: document.getElementById("bg-primitif"),
-        dofus: document.getElementById("bg-dofus"),
-        wakfu: document.getElementById("bg-wakfu"),
-        waven: document.getElementById("bg-waven")
+        primitif: root.querySelector(".bg-primitif"),
+        dofus: root.querySelector(".bg-dofus"),
+        wakfu: root.querySelector(".bg-wakfu"),
+        waven: root.querySelector(".bg-waven")
       };
 
       Object.values(bgMap).forEach((bg) => { if (bg) bg.classList.remove("active"); });
@@ -290,6 +290,7 @@
       // Segments pointillés par ère, proportionnels au nombre d'événements.
       const counts = {};
       visibleEras.forEach((era) => { counts[era] = (counts[era] || 0) + 1; });
+      scroll.dataset.krosmozEraCounts = JSON.stringify(counts);
       bar.querySelector(".timeline-scrollbar-line").innerHTML =
         Object.keys(counts)
           .map((era) => `<span class="tl-seg tl-seg-${era}" style="flex:${counts[era]} 1 0"></span>`)
@@ -317,6 +318,13 @@
       const cursor = bar.querySelector(".timeline-cursor");
       const lineWidth = () => bar.clientWidth;
       const cursorWidth = () => cursor.offsetWidth;
+      const isDesktopTimeline = () => window.matchMedia("(min-width: 769px)").matches;
+      const activeTimelineByMode = () => {
+        const modeContainerId = document.body.dataset.chronologieMode === "oeuvres" ? "works-timeline" : "timeline";
+        return document.getElementById(modeContainerId)?.querySelector(".krosmoz-timeline")
+          || Array.from(document.querySelectorAll(".krosmoz-timeline"))
+            .find((el) => !el.closest("[hidden]") && window.getComputedStyle(el).display !== "none");
+      };
 
       // Positionne le marcheur sur la barre en proportion du scroll.
       const update = () => {
@@ -347,12 +355,49 @@
           }
           acc += counts[k] / totalItems;
         }
-        setActiveBackground(era);
+        setActiveBackground(era, tl);
       };
+
+      const updateVisibleTimelineEraBg = () => {
+        const activeTimeline = activeTimelineByMode();
+        const activeScroll = activeTimeline?.querySelector(".timeline-scroll");
+        if (!activeTimeline || !activeScroll) return;
+
+        let activeCounts = {};
+        try {
+          activeCounts = JSON.parse(activeScroll.dataset.krosmozEraCounts || "{}");
+        } catch (err) {
+          activeCounts = {};
+        }
+
+        const activeKeys = Object.keys(activeCounts);
+        const activeTotal = activeKeys.reduce((sum, key) => sum + activeCounts[key], 0);
+        if (!activeKeys.length || activeTotal <= 0) return;
+
+        const maxScroll = activeScroll.scrollWidth - activeScroll.clientWidth;
+        const progress = maxScroll > 0 ? activeScroll.scrollLeft / maxScroll : 0;
+        let acc = 0;
+        let era = activeKeys[0];
+
+        for (const key of activeKeys) {
+          if (progress <= acc + activeCounts[key] / activeTotal) {
+            era = key;
+            break;
+          }
+          acc += activeCounts[key] / activeTotal;
+        }
+
+        setActiveBackground(era, activeTimeline);
+      };
+      window.__krosmozUpdateVisibleTimelineEraBg = updateVisibleTimelineEraBg;
 
       scroll.addEventListener("scroll", updateEraBg, { passive: true });
       window.addEventListener("resize", updateEraBg);
       updateEraBg();
+      scroll._krosmozTimelineUpdate = () => {
+        update();
+        updateEraBg();
+      };
 
       // Saisir le personnage — ou cliquer n'importe où sur la barre —
       // déplace la frise : le curseur suit le pointeur.
@@ -393,6 +438,48 @@
 
       bar.addEventListener("pointerup", stopDrag);
       bar.addEventListener("pointercancel", stopDrag);
+
+      // Sur desktop, la page est fixe : la molette sert donc à avancer dans
+      // la frise visible, même quand HISTOIRE et ŒUVRES cohabitent dans le DOM.
+      window.__krosmozScrollVisibleTimelineBy = (delta, deltaMode = 0) => {
+        if (!isDesktopTimeline()) return false;
+
+        const activeTimeline = activeTimelineByMode();
+        const activeScroll = activeTimeline?.querySelector(".timeline-scroll");
+        if (!activeScroll) return false;
+
+        const maxScroll = activeScroll.scrollWidth - activeScroll.clientWidth;
+        if (maxScroll <= 0) return false;
+
+        const unit = deltaMode === 1 ? 36 : deltaMode === 2 ? activeScroll.clientWidth : 1;
+        const currentLeft = activeScroll.scrollLeft;
+        let nextLeft = Math.max(0, Math.min(maxScroll, currentLeft + delta * unit));
+
+        if (nextLeft === currentLeft && delta !== 0) {
+          nextLeft = Math.max(0, Math.min(maxScroll, currentLeft - delta * unit));
+        }
+
+        if (nextLeft === currentLeft) return false;
+
+        activeScroll.scrollLeft = nextLeft;
+        if (typeof activeScroll._krosmozTimelineUpdate === "function") {
+          activeScroll._krosmozTimelineUpdate();
+        } else {
+          updateVisibleTimelineEraBg();
+        }
+        return true;
+      };
+
+      if (!window.__krosmozTimelineWheelBound) {
+        window.__krosmozTimelineWheelBound = true;
+        window.addEventListener("wheel", (e) => {
+          const dominantDelta = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+          if (typeof window.__krosmozScrollVisibleTimelineBy === "function"
+            && window.__krosmozScrollVisibleTimelineBy(dominantDelta, e.deltaMode)) {
+            e.preventDefault();
+          }
+        }, { passive: false });
+      }
 
       update();
     }
@@ -477,6 +564,15 @@
       } else {
         buildVerticalTimeline(filter);
       }
+
+      tl.dispatchEvent(new CustomEvent("krosmoz:timeline-rendered", {
+        bubbles: true,
+        detail: {
+          containerId: cfg.containerId,
+          filter,
+          layout: cfg.layout
+        }
+      }));
     }
 
     // Synchronise l'état visuel des boutons avec le filtre actuellement appliqué.

@@ -23,11 +23,13 @@
       initialFilter: "all",
       filterAllValue: "all",
       resetSearchOnFilter: false,
+      popularitySortSelector: "",
       // Hooks optionnels propres à chaque page.
       getCardFilterTokens: (card) => [],
       matchesFilter: (card, filter, query) => filter === cfg.filterAllValue || cfg.getCardFilterTokens(card).includes(filter),
       getSearchHaystack: (card) => cfg.getCardName(card),
       sortInitialKey: (card) => Number(card.dataset.originalOrder),
+      getPopularity: (card) => Number(card.dataset.popularityHearts || 0),
       buildGrid: null,          // (cards) => void — prépare le DOM (sections, données)
       redistribute: null,       // (cards) => void — répartit les cartes dans le DOM
       onSearchChange: null,     // (query, visibleCount) => void
@@ -38,6 +40,7 @@
 
     const searchInput = document.getElementById(cfg.searchId);
     const sortButton = document.querySelector(cfg.sortSelector);
+    const popularitySortButton = cfg.popularitySortSelector ? document.querySelector(cfg.popularitySortSelector) : null;
     const filterButtons = Array.from(document.querySelectorAll(cfg.filterSelector));
     const grid = document.querySelector(cfg.gridSelector);
     const emptyMessage = cfg.emptyMessageSelector ? document.querySelector(cfg.emptyMessageSelector) : null;
@@ -45,7 +48,7 @@
     if (!searchInput || !sortButton || !grid) return;
 
     const cards = Array.from(grid.querySelectorAll(cfg.cardSelector));
-    let isSortedAz = false;
+    let sortMode = "initial";
     let activeFilter = cfg.initialFilter;
 
     cards.forEach((card, index) => {
@@ -74,14 +77,23 @@
       if (cfg.onSearchChange) cfg.onSearchChange(query, visibleCount);
 
       const sortedCards = [...cards].sort((first, second) => {
-        if (!isSortedAz) {
-          return cfg.sortInitialKey(first) - cfg.sortInitialKey(second);
+        if (sortMode === "az") {
+          return cfg.getCardName(first).localeCompare(cfg.getCardName(second), "fr", {
+            sensitivity: "base",
+            ignorePunctuation: true,
+          });
         }
 
-        return cfg.getCardName(first).localeCompare(cfg.getCardName(second), "fr", {
-          sensitivity: "base",
-          ignorePunctuation: true,
-        });
+        if (sortMode === "popularity") {
+          const popularityDelta = cfg.getPopularity(second) - cfg.getPopularity(first);
+          if (popularityDelta !== 0) return popularityDelta;
+          return cfg.getCardName(first).localeCompare(cfg.getCardName(second), "fr", {
+            sensitivity: "base",
+            ignorePunctuation: true,
+          });
+        }
+
+        return cfg.sortInitialKey(first) - cfg.sortInitialKey(second);
       });
 
       if (cfg.redistribute) {
@@ -122,12 +134,26 @@
 
     searchInput.addEventListener("input", refresh);
     sortButton.addEventListener("click", () => {
-      isSortedAz = true;
-      sortButton.classList.add("is-active");
-      sortButton.setAttribute("aria-pressed", "true");
+      sortMode = sortMode === "az" ? "initial" : "az";
+      sortButton.classList.toggle("is-active", sortMode === "az");
+      sortButton.setAttribute("aria-pressed", String(sortMode === "az"));
+      if (popularitySortButton) {
+        popularitySortButton.classList.remove("is-active");
+        popularitySortButton.setAttribute("aria-pressed", "false");
+      }
       refresh();
     });
     sortButton.setAttribute("aria-pressed", "false");
+    if (popularitySortButton) {
+      popularitySortButton.addEventListener("click", () => {
+        sortMode = sortMode === "popularity" ? "initial" : "popularity";
+        popularitySortButton.classList.toggle("is-active", sortMode === "popularity");
+        popularitySortButton.setAttribute("aria-pressed", String(sortMode === "popularity"));
+        sortButton.classList.remove("is-active");
+        sortButton.setAttribute("aria-pressed", "false");
+        refresh();
+      });
+    }
 
     filterButtons.forEach((button) => {
       button.setAttribute("aria-pressed", button.dataset[cfg.filterDatasetKey] === activeFilter ? "true" : "false");

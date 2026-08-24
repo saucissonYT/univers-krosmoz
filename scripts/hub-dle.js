@@ -1,4 +1,4 @@
-(() => {
+(async () => {
   "use strict";
 
   const helpers = window.KROSMOZ?.helpers;
@@ -23,7 +23,7 @@
     splash() {
       const state = readJson(`krosmoz-dle:splash:fr:${day}`);
       const guesses = Array.isArray(state?.guesses) ? state.guesses : [];
-      return { complete: Boolean(state?.won), attempts: guesses.length };
+      return { complete: false, won: Boolean(state?.won), attempts: guesses.length, guesses, targetSlug: state?.targetSlug || "" };
     },
     quiz() {
       const statuses = {};
@@ -36,6 +36,38 @@
   };
 
   const states = Object.fromEntries(Object.entries(gameState).map(([key, getter]) => [key, getter()]));
+
+  const resolveSplashCompletion = async () => {
+    const splash = states.splash;
+    if (!splash?.won || !engine?.simpleDayIndex) return;
+
+    try {
+      const response = await fetch("/api/splash-dle-catalog", { cache: "no-store" });
+      if (!response.ok) return;
+
+      const catalog = await response.json();
+      const splashes = Array.isArray(catalog.splashes) ? catalog.splashes : [];
+      const playable = splashes.filter((entry) =>
+        entry?.characterSlug &&
+        entry.status !== "inactif" &&
+        Array.isArray(entry.levelImages) &&
+        entry.levelImages.length === 10
+      );
+      if (!playable.length) return;
+
+      const target = playable[engine.simpleDayIndex(day, playable.length)];
+      splash.complete = Boolean(
+        target?.characterSlug &&
+        splash.targetSlug === target.characterSlug &&
+        splash.guesses.includes(target.characterSlug)
+      );
+    } catch {
+      splash.complete = false;
+    }
+  };
+
+  await resolveSplashCompletion();
+
   document.querySelectorAll("[data-dle-game]").forEach((card) => {
     const complete = Boolean(states[card.dataset.dleGame]?.complete);
     card.classList.toggle("is-wakfu-complete", complete);

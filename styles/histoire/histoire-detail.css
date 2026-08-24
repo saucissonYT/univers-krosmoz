@@ -50,9 +50,9 @@ body::before {
 .history-detail-hero {
   position: relative;
   z-index: 1;
-  min-height: 72vh;
+  min-height: 78vh;
   display: grid;
-  align-items: end;
+  place-items: center;
   overflow: hidden;
   border-bottom: 1px solid rgba(201,168,76,0.16);
   background: #080810;
@@ -76,48 +76,107 @@ body::before {
 
 .history-detail-hero::after {
   background:
-    linear-gradient(to bottom, rgba(8,8,16,0.08), rgba(8,8,16,0.38) 44%, rgba(8,8,16,0.98) 100%),
-    linear-gradient(to right, rgba(8,8,16,0.92), rgba(8,8,16,0.38) 45%, rgba(8,8,16,0.82));
+    radial-gradient(circle at 50% 42%, rgba(201,168,76,0.18), transparent 30%),
+    linear-gradient(to bottom, rgba(8,8,16,0.72) 0%, rgba(8,8,16,0.88) 42%, #080810 78%),
+    linear-gradient(to right, rgba(8,8,16,0.68) 0%, transparent 18%, transparent 82%, rgba(8,8,16,0.68) 100%);
 }
 
 .history-detail-hero-content {
   position: relative;
   z-index: 2;
-  width: min(1120px, calc(100% - 2rem));
+  width: min(1280px, calc(100% - 2rem));
   margin: 0 auto;
-  padding: clamp(5rem, 11vw, 8rem) 0 clamp(3rem, 8vw, 5rem);
+  padding: 8rem 0 5rem;
+  transform: translateY(14rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
 }
 
+/* L'eyebrow est supprimé du HTML — gardé pour compatibilité. */
 .history-eyebrow {
-  color: var(--gold-light);
-  font-family: 'Cinzel Decorative', 'Cinzel', serif;
-  font-size: 0.72rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
+  display: none;
 }
 
-.history-detail-hero h1 {
+.history-detail-hero h1,
+.history-detail-hero .hero-name {
   max-width: 960px;
-  margin-top: 0.7rem;
+  margin-top: 0;
   color: #fff7df;
   font-family: 'Cinzel Decorative', 'Cinzel', serif;
-  font-size: clamp(2.5rem, 8vw, 6.2rem);
+  font-size: clamp(2.2rem, 5vw, 5.2rem);
   font-weight: 700;
-  line-height: 0.96;
-  letter-spacing: 0;
-  text-shadow: 0 14px 42px rgba(0,0,0,0.9), 0 0 26px rgba(201,168,76,0.18);
+  line-height: 1.02;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: center;
+  text-shadow: 0 10px 34px rgba(0, 0, 0, 0.72), 0 0 18px rgba(201,168,76,0.16);
 }
 
-.history-detail-lead {
-  width: min(780px, 100%);
+.history-detail-hero .hero-subtitle {
+  max-width: 980px;
   margin-top: 1.2rem;
-  color: #f3ead8;
-  font-family: 'Cinzel', Georgia, serif;
-  font-size: clamp(0.92rem, 1.35vw, 1.08rem);
-  font-style: italic;
+  color: var(--gold-light);
+  font-family: 'Cinzel', serif;
+  font-size: clamp(0.78rem, 1.3vw, 0.98rem);
+  font-style: normal;
   font-weight: 400;
+  letter-spacing: 0.16em;
   line-height: 1.7;
-  text-shadow: 0 6px 24px rgba(0,0,0,0.92);
+  text-transform: uppercase;
+  text-shadow: 0 8px 22px rgba(0, 0, 0, 0.9);
+}
+
+/* Ancien lead — conservé pour les pages non migrées. */
+.history-detail-lead {
+  max-width: 980px;
+  margin-top: 1.2rem;
+  color: var(--gold-light);
+  font-family: 'Cinzel', serif;
+  font-size: clamp(0.78rem, 1.3vw, 0.98rem);
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  line-height: 1.7;
+  text-transform: uppercase;
+  text-shadow: 0 5px 20px rgba(0,0,0,0.9);
+}
+
+.history-detail-hero .hero-rule {
+  width: min(720px, 82%);
+  height: 1px;
+  margin: 1.85rem auto 0;
+  background: linear-gradient(to right, transparent, rgba(201,168,76,0.84), transparent);
+  position: relative;
+}
+
+.history-detail-hero .hero-rule::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: clamp(42px, 4vw, 52px);
+  height: clamp(42px, 4vw, 52px);
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(46,207,176,0.42) 0%, rgba(46,207,176,0.18) 38%, transparent 72%);
+  filter: blur(4px);
+}
+
+.history-detail-hero .hero-rule::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: clamp(34px, 3.2vw, 42px);
+  height: clamp(34px, 3.2vw, 42px);
+  padding: 0;
+  transform: translate(-50%, -50%);
+  background: url('../../assets/personnages/ELIACUBE.webp') center / contain no-repeat;
+  filter:
+    drop-shadow(0 0 10px rgba(46,207,176,0.62))
+    drop-shadow(0 0 18px rgba(46,207,176,0.26));
 }
 
 /* Mise en page principale: texte long a gauche, repère rapide a droite. */
@@ -189,17 +248,19 @@ body::before {
 }
 
 .history-detail-panel p {
-  margin-bottom: 1.2rem;
+  margin-bottom: 1.25rem;
   color: #d7ccba;
+  font-size: clamp(1.35rem, 2.15vw, 1.72rem);
+  line-height: 1.95;
   text-align: justify;
 }
 
 .history-detail-panel > p:first-of-type::first-letter {
   float: left;
-  padding: 0.1rem 0.55rem 0.08rem 0;
+  padding: 0.08rem 0.55rem 0.08rem 0;
   color: var(--gold-light);
   font-family: 'Cinzel Decorative', 'Cinzel', serif;
-  font-size: 4.4rem;
+  font-size: 5.2rem;
   line-height: 0.82;
   text-shadow: 0 0 16px rgba(232,201,122,0.34);
 }
@@ -260,6 +321,7 @@ body::before {
 .history-script-illustration img {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 9;
   object-fit: contain;
   background: rgba(5,6,14,0.82);
@@ -415,10 +477,7 @@ body::before {
 }
 
 .work-related-panel {
-  grid-column: 1;
-  align-self: start;
-  position: sticky;
-  top: 5.8rem;
+  grid-column: 1 / -1;
   padding: 1.05rem;
 }
 
@@ -496,6 +555,118 @@ body::before {
   line-height: 1.25;
 }
 
+/* Panneau cross-ère : 2 œuvres aléatoires d'autres époques, comme le cross-group des personnages. */
+.work-cross-era-panel {
+  grid-column: 1 / -1;
+  margin-top: clamp(3rem, 5vw, 4.5rem);
+  padding-top: 1.8rem;
+  border-top: 1px solid rgba(201,168,76,0.18);
+}
+
+.work-cross-era-title {
+  margin-bottom: 1.1rem;
+  color: #fff7df;
+  font-family: 'Cinzel', serif;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  line-height: 1.35;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.work-cross-era-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* Desktop : 4 suggestions visibles (2×2) — pas de masquage */
+
+.work-cross-era-card {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  align-items: center;
+  gap: 0.8rem;
+  min-height: 78px;
+  overflow: hidden;
+  border: 1px solid rgba(201,168,76,0.15);
+  border-radius: 4px;
+  background: rgba(255,255,255,0.035);
+  color: var(--text-main);
+  text-decoration: none;
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+
+.work-cross-era-card:hover,
+.work-cross-era-card:focus-visible {
+  border-color: rgba(232,201,122,0.48);
+  background: rgba(201,168,76,0.09);
+  outline: none;
+  transform: translateY(-2px);
+}
+
+.work-cross-era-card img {
+  width: 64px;
+  height: 78px;
+  object-fit: cover;
+  object-position: center center;
+}
+
+.work-cross-era-copy {
+  display: grid;
+  gap: 0.2rem;
+  min-width: 0;
+  padding-right: 0.65rem;
+}
+
+.work-cross-era-copy strong,
+.work-cross-era-copy span {
+  font-family: 'Cinzel', serif;
+  text-transform: uppercase;
+}
+
+.work-cross-era-copy strong {
+  overflow-wrap: anywhere;
+  color: var(--gold-light);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.25;
+}
+
+.work-cross-era-copy span {
+  color: #f6f2e7;
+  font-size: 0.58rem;
+  letter-spacing: 0.12em;
+  line-height: 1.25;
+}
+
+@media (max-width: 900px) {
+  /* Tablette : 3 suggestions max (2 col × 2 rows, 4e masquée) */
+  .work-cross-era-card:nth-child(n+4) {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  /* Mobile : 2 suggestions max (1 col × 2 rows, 3e et 4e masquées) */
+  .work-cross-era-list {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+  }
+
+  .work-cross-era-card:nth-child(-n+2) {
+    display: grid;
+  }
+
+  .work-cross-era-card:nth-child(n+3) {
+    display: none;
+  }
+}
+
 .history-info-title {
   margin-bottom: 1.2rem;
   color: #fff7df;
@@ -570,6 +741,11 @@ body::before {
   .history-detail-side,
   .work-related-panel {
     position: static;
+  }
+
+  body.history-immersive-page .work-related-panel {
+    left: auto;
+    transform: none;
   }
 
   .work-related-list {
@@ -701,7 +877,7 @@ body::before {
   display: none;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 1320px) {
   .site-topbar {
     display: grid !important;
     grid-template-columns: minmax(0, 1fr) auto;
@@ -895,7 +1071,7 @@ body::before {
 /* mobile-nav:end */
 
 /* mobile-menu-icon:start */
-@media (max-width: 720px) {
+@media (max-width: 1320px) {
   .mobile-nav-icon,
   .mobile-nav-icon::before,
   .mobile-nav-icon::after {
@@ -988,30 +1164,81 @@ body.history-immersive-page .history-detail-hero-content {
   padding: clamp(6rem, 14vh, 9rem) 0;
   text-align: center;
   opacity: var(--history-bio-content-opacity, 1);
-  transform: translateY(clamp(4rem, 11vh, 6.5rem));
+  transform: translateY(clamp(5.5rem, 15vh, 8.5rem));
+  isolation: isolate;
   will-change: opacity;
   transition: opacity 0.08s linear;
 }
 
+body.incarnam-externam-page.history-immersive-page .history-detail-hero-content::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  top: 50%;
+  width: min(1040px, 94vw);
+  height: clamp(250px, 34vh, 390px);
+  border-radius: 50%;
+  background:
+    radial-gradient(ellipse at center,
+      rgba(2, 5, 12, 0.82) 0%,
+      rgba(4, 8, 18, 0.68) 42%,
+      rgba(4, 8, 18, 0.36) 68%,
+      transparent 100%);
+  filter: blur(18px);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
 body.history-immersive-page .history-eyebrow,
 body.history-immersive-page .history-detail-lead,
-body.history-immersive-page .history-detail-hero h1 {
+body.history-immersive-page .hero-subtitle,
+body.history-immersive-page .history-detail-hero h1,
+body.history-immersive-page .history-detail-hero .hero-name {
   margin-left: auto;
   margin-right: auto;
 }
 
-body.history-immersive-page .history-detail-hero h1 {
+body.history-immersive-page .history-detail-hero h1,
+body.history-immersive-page .history-detail-hero .hero-name {
   max-width: none;
 }
 
-body.history-immersive-page .history-detail-hero h1::after {
-  content: '';
-  display: block;
+/* En mode immersif, la hero-rule remplace le h1::after. */
+body.history-immersive-page .history-detail-hero .hero-rule {
   width: min(680px, 72vw);
   height: 1px;
   margin: clamp(1.1rem, 2vw, 1.45rem) auto 0;
   background: linear-gradient(90deg, transparent, rgba(201,168,76,0.24), rgba(46,207,176,0.52), rgba(201,168,76,0.24), transparent);
   box-shadow: 0 0 20px rgba(46,207,176,0.1);
+}
+
+body.history-immersive-page .history-detail-hero .hero-rule::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: clamp(42px, 4vw, 52px);
+  height: clamp(42px, 4vw, 52px);
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(46,207,176,0.42) 0%, rgba(46,207,176,0.18) 38%, transparent 72%);
+  filter: blur(4px);
+}
+
+body.history-immersive-page .history-detail-hero .hero-rule::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: clamp(34px, 3.2vw, 42px);
+  height: clamp(34px, 3.2vw, 42px);
+  padding: 0;
+  transform: translate(-50%, -50%);
+  background: url('../../assets/personnages/ELIACUBE.webp') center / contain no-repeat;
+  filter:
+    drop-shadow(0 0 10px rgba(46,207,176,0.62))
+    drop-shadow(0 0 18px rgba(46,207,176,0.26));
 }
 
 .history-scroll-indicator {
@@ -1060,7 +1287,7 @@ body.history-immersive-page .history-detail-main {
   z-index: 3;
   width: 100%;
   margin: 0;
-  padding: clamp(2.8rem, 7vh, 4.8rem) max(1rem, calc((100vw - 920px) / 2)) 1.5rem;
+  padding: clamp(1rem, 2vh, 1.8rem) max(1rem, calc((100vw - 920px) / 2)) 1rem;
   display: block;
   background: #080810;
   box-shadow: 0 -1px 0 #080810;
@@ -1071,7 +1298,7 @@ body.history-immersive-page .history-detail-main::before {
 }
 
 body.history-immersive-page .history-detail-panel {
-  width: min(920px, 100%);
+  width: min(100%, 1040px);
   margin: 0 auto;
 }
 
@@ -1111,7 +1338,7 @@ body.history-immersive-page .history-back-link {
   display: flex;
   justify-content: center;
   width: fit-content;
-  margin: 3rem auto 0;
+  margin: 0 auto;
 }
 
 body.history-immersive-page .work-related-panel {
@@ -1120,7 +1347,7 @@ body.history-immersive-page .work-related-panel {
   position: relative;
   left: 50%;
   width: min(1280px, calc(100vw - 2rem));
-  margin: clamp(2.1rem, 4.6vw, 3.4rem) 0 0;
+  margin: 0;
   padding: 0;
   border: 0;
   background: transparent;
@@ -1406,6 +1633,15 @@ body.history-immersive-page .history-detail-main > .krosmoz-contribution-link {
 
   body.history-immersive-page .work-related-card:nth-child(n+2) {
     display: none;
+  }
+}
+
+/* Mobile : neutraliser le centrage transform du panneau related immersif */
+@media (max-width: 900px) {
+  body.history-immersive-page .work-related-panel {
+    position: static;
+    left: auto;
+    transform: none;
   }
 }
 

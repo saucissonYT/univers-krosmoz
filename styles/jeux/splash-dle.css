@@ -1,28 +1,17 @@
 /* Splash Dle : styles du mode quotidien. */
-body.splash-dle-page::before {
-  background:
-    linear-gradient(90deg, rgba(6,7,13,.94), rgba(6,7,13,.57) 48%, rgba(6,7,13,.94)),
-    linear-gradient(180deg, rgba(6,7,13,.20), #07070e 90%),
-    url('../../assets/jeux/assets-dle/splash-chronologies.webp') center 46% / cover no-repeat;
-}
-
 .splash-dle-page .splash-main{width:min(900px,calc(100% - 2rem));}
 .splash-dle-page .dle-intro{max-width:760px;margin-inline:auto;text-align:center;}
 .splash-topline{display:flex;align-items:center;justify-content:flex-start;}
 .splash-kicker{margin:0 0 .25rem;color:var(--gold-light);font:700 .66rem/1.2 "Cinzel",serif;letter-spacing:.16em;text-transform:uppercase;}
 .splash-game{width:min(720px,100%);margin:1.8rem auto 0;padding:clamp(.85rem,2vw,1.25rem);border:1px solid rgba(232,201,122,.34);background:linear-gradient(145deg,rgba(14,15,23,.96),rgba(6,7,12,.96));box-shadow:0 30px 90px rgba(0,0,0,.55);}
 .splash-frame{position:relative;width:100%;aspect-ratio:16/10;overflow:hidden;border:1px solid rgba(232,201,122,.28);background:#090a10;isolation:isolate;}
-.splash-image-fallback{position:absolute;inset:0;z-index:0;display:grid;place-items:center;background:radial-gradient(circle at 50% 48%,rgba(53,151,151,.16),transparent 30%),linear-gradient(145deg,#0d1118,#07080d 68%);opacity:0;transition:opacity .12s ease;pointer-events:none;}
-.splash-image-fallback span{width:42px;height:42px;border:1px solid rgba(126,232,218,.24);border-radius:50%;box-shadow:0 0 24px rgba(74,211,201,.12),inset 0 0 18px rgba(74,211,201,.06);}
-.splash-frame.is-image-pending .splash-image-fallback{opacity:1;}
-.splash-frame>img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;transition:filter .35s ease,opacity .12s ease;filter:saturate(.92) contrast(1.05);opacity:1;}
-.splash-frame.is-image-pending>img{opacity:0;}
-.splash-vignette{position:absolute;z-index:2;inset:0;pointer-events:none;box-shadow:inset 0 0 80px 20px rgba(0,0,0,.45);background:linear-gradient(180deg,rgba(0,0,0,.08),transparent 60%,rgba(0,0,0,.24));}
-.splash-level{position:absolute;z-index:3;right:.7rem;bottom:.65rem;padding:.32rem .55rem;border:1px solid rgba(232,201,122,.28);background:rgba(5,6,10,.76);color:#f7e8bd;font:700 .62rem/1 "Cinzel",serif;letter-spacing:.1em;text-transform:uppercase;backdrop-filter:blur(5px);}
+.splash-frame>img{width:100%;height:100%;object-fit:cover;transition:opacity .22s ease,filter .35s ease;filter:saturate(.92) contrast(1.05);}
+.splash-vignette{position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 80px 20px rgba(0,0,0,.45);background:linear-gradient(180deg,rgba(0,0,0,.08),transparent 60%,rgba(0,0,0,.24));}
+.splash-level{position:absolute;right:.7rem;bottom:.65rem;padding:.32rem .55rem;border:1px solid rgba(232,201,122,.28);background:rgba(5,6,10,.76);color:#f7e8bd;font:700 .62rem/1 "Cinzel",serif;letter-spacing:.1em;text-transform:uppercase;backdrop-filter:blur(5px);}
 .splash-hint{margin:.8rem 0 0;text-align:center;color:var(--text-muted);font-style:italic;}
 .splash-search{margin:1rem 0 0;padding:0;border:0;background:none;box-shadow:none;}
 .splash-search>label{text-align:center;}
-.splash-dle-page .dle-suggestions{top:calc(100% + 1px);bottom:auto;max-height:min(240px,30vh);box-shadow:0 24px 62px rgba(0,0,0,.48);}
+.splash-dle-page .dle-suggestions{top:auto;bottom:calc(100% + 1px);max-height:260px;box-shadow:0 -24px 62px rgba(0,0,0,.48);}
 .splash-dle-page .dle-suggestion{grid-template-columns:minmax(0,1fr);padding:.42rem .65rem;}
 .splash-attempts{width:min(720px,100%);margin:1rem auto 0;}
 .splash-guesses{display:grid;gap:.5rem;}
@@ -43,7 +32,6 @@ body.splash-dle-page::before {
   .splash-game{padding:.6rem}
   .splash-frame{aspect-ratio:4/3}
   .splash-search .dle-search-line{gap:.55rem}
-  .splash-dle-page .dle-suggestions{max-height:min(210px,28vh)}
   .splash-guess{grid-template-columns:38px minmax(0,1fr) auto;padding:.45rem}
   .splash-guess img{width:38px;height:38px}
   .splash-guess strong{font-size:.72rem}
@@ -51,53 +39,5 @@ body.splash-dle-page::before {
 }
 
 @media(prefers-reduced-motion:reduce){
-  .splash-frame>img,.splash-image-fallback,.splash-guess{transition:none;animation:none}
+  .splash-frame>img,.splash-guess{transition:none;animation:none}
 }
-
-/* ----- Mode test Splash Dle ----- */
-.splash-test-launch{display:flex;justify-content:center;margin:1.4rem auto .5rem}
-.splash-test-toggle{min-width:240px}
-.splash-test-panel{width:min(1050px,100%);margin:1.2rem auto 2.5rem;padding:1rem;border:1px solid rgba(232,201,122,.32);background:rgba(5,7,13,.92);box-shadow:0 26px 80px rgba(0,0,0,.44)}
-.splash-test-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;margin-bottom:1rem}
-.splash-test-kicker{margin:0;color:#7ee8da;font:700 .62rem/1.2 "Cinzel",serif;letter-spacing:.15em;text-transform:uppercase}
-.splash-test-heading h2{margin:.2rem 0;color:#fff3d2;font:700 1.2rem/1.2 "Cinzel",serif}
-.splash-test-heading p{margin:.35rem 0 0;color:var(--text-muted)}
-.splash-test-reset,.splash-test-toolbar button,.splash-test-zoom button,.splash-test-verdict button{border:1px solid rgba(232,201,122,.35);background:#0c0e16;color:#f4ddb0;font:700 .66rem/1 "Cinzel",serif;letter-spacing:.07em;text-transform:uppercase;cursor:pointer}
-.splash-test-reset{padding:.65rem .8rem;white-space:nowrap}
-.splash-test-toolbar,.splash-test-zoom,.splash-test-verdict{display:flex;justify-content:center;gap:.55rem;flex-wrap:wrap;margin:.8rem 0}
-.splash-test-toolbar button,.splash-test-zoom button,.splash-test-verdict button{padding:.72rem .9rem}
-.splash-test-card{width:min(720px,100%);margin:0 auto;padding:.75rem;border:1px solid rgba(232,201,122,.22);background:rgba(9,10,17,.9)}
-.splash-test-meta{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;align-items:center;gap:.7rem;margin-bottom:.65rem;color:#fff1cb;font-family:"Cinzel",serif}
-.splash-test-meta strong{color:#7ee8da}.splash-test-meta a{color:#e8c97a}
-.splash-test-new-badge{padding:.28rem .45rem;border:1px solid rgba(232,201,122,.7);background:rgba(232,201,122,.13);color:#ffe29a;font:700 .56rem/1 "Cinzel",serif;letter-spacing:.1em;text-transform:uppercase}
-.splash-test-preview{position:relative;aspect-ratio:16/10;overflow:hidden;border:1px solid rgba(232,201,122,.25);background:#07080d}
-.splash-test-preview img{width:100%;height:100%;object-fit:cover}
-.splash-test-preview span{position:absolute;right:.55rem;bottom:.55rem;padding:.3rem .5rem;background:rgba(4,5,9,.82);border:1px solid rgba(232,201,122,.3);color:#fff1cb;font:700 .6rem/1 "Cinzel",serif;text-transform:uppercase}
-.splash-test-verdict .is-ok{border-color:rgba(91,219,173,.55);color:#83e8c2}.splash-test-verdict .is-bad{border-color:rgba(232,104,104,.55);color:#ef9999}
-.splash-test-progress{text-align:center;color:#d9c394;font-family:"Cinzel",serif}
-.splash-test-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:.35rem;margin-top:.8rem}
-.splash-test-cell{min-height:42px;padding:.25rem;border:1px solid rgba(232,201,122,.22);background:#0a0c13;color:#d6c6a1;font:700 .58rem/1.1 "Cinzel",serif;cursor:pointer;overflow:hidden;text-overflow:ellipsis}
-.splash-test-cell.is-current{outline:2px solid #7ee8da;outline-offset:1px}.splash-test-cell.is-ok{background:rgba(35,125,91,.52);border-color:#63d9ad;color:#effff8}.splash-test-cell.is-bad{background:rgba(133,47,47,.55);border-color:#df7777;color:#fff1f1}
-.splash-test-cell.is-new{position:relative;border-color:#e8c97a;box-shadow:inset 0 0 0 1px rgba(232,201,122,.22)}
-.splash-test-cell.is-new::after{content:"";position:absolute;right:3px;top:3px;width:6px;height:6px;border-radius:50%;background:#ffe29a;box-shadow:0 0 8px rgba(255,226,154,.85)}
-.splash-test-cell.is-new.is-ok::after,.splash-test-cell.is-new.is-bad::after{opacity:.7}
-@media(max-width:640px){.splash-test-heading{display:block}.splash-test-reset{margin-top:.8rem}.splash-test-meta{grid-template-columns:1fr;text-align:center}.splash-test-new-badge{justify-self:center}.splash-test-grid{grid-template-columns:repeat(auto-fill,minmax(40px,1fr))}}
-
-/* Réglage interactif du point de focus en mode test. */
-.splash-test-preview canvas{display:block;width:100%;height:100%;object-fit:cover;background:#07080d}
-.splash-test-focus{margin:1rem 0;padding:.8rem;border:1px solid rgba(126,232,218,.28);background:rgba(7,12,18,.82)}
-.splash-test-focus-copy{display:grid;gap:.2rem;margin-bottom:.7rem;text-align:center}
-.splash-test-focus-copy strong{color:#8df0e2;font:700 .72rem/1.2 "Cinzel",serif;letter-spacing:.08em;text-transform:uppercase}
-.splash-test-focus-copy span{color:var(--text-muted);font-size:.88rem}
-.splash-test-focus-editor{position:relative;width:min(620px,100%);aspect-ratio:16/9;margin:0 auto;overflow:hidden;border:1px solid rgba(232,201,122,.3);background:#06070b;cursor:crosshair;touch-action:none;user-select:none}
-.splash-test-focus-editor img{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
-.splash-test-focus-cursor{position:absolute;left:50%;top:50%;width:30px;height:30px;border:2px solid #7ee8da;border-radius:50%;background:rgba(2,12,16,.26);box-shadow:0 0 0 2px rgba(0,0,0,.72),0 0 18px rgba(73,238,222,.95);transform:translate(-50%,-50%);pointer-events:none}
-.splash-test-focus-cursor::before,.splash-test-focus-cursor::after{content:"";position:absolute;left:50%;top:50%;background:#7ee8da;box-shadow:0 0 8px rgba(126,232,218,.8);transform:translate(-50%,-50%)}
-.splash-test-focus-cursor::before{width:42px;height:1px}.splash-test-focus-cursor::after{width:1px;height:42px}
-.splash-test-focus-controls{display:flex;align-items:center;justify-content:center;gap:.55rem;flex-wrap:wrap;margin:.7rem 0 0}
-.splash-test-focus-controls span{min-width:180px;color:#d9c394;font:700 .62rem/1.2 "Cinzel",serif;text-align:center}
-.splash-test-focus-controls button{padding:.65rem .8rem;border:1px solid rgba(232,201,122,.35);background:#0c0e16;color:#f4ddb0;font:700 .62rem/1 "Cinzel",serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
-.splash-test-focus-controls .is-save{border-color:rgba(91,219,173,.58);color:#8af0c8}
-.splash-test-focus-status{min-height:1.2em;margin:.55rem 0 0;text-align:center;color:var(--text-muted);font-size:.86rem}
-.splash-test-focus-status.is-working{color:#d9c394}.splash-test-focus-status.is-saved{color:#83e8c2}.splash-test-focus-status.is-error{color:#ef9999}
-.splash-test-cell.has-focus-save{box-shadow:inset 0 -3px 0 #e8c97a}

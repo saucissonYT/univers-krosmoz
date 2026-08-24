@@ -8,6 +8,13 @@
 window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "A",
+    "title": "Abraknelle",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "L'Abraknelle est une imposante créature vivant dans le Donjon des Abraknes, au cœur de la Forêt d'Astrub. Elle règne sur ce repaire où se côtoient Araknes et Abraknydes."
+  },
+  {
+    "letter": "A",
     "title": "Abraknyde",
     "category": "monstres",
     "type": "Monstres",
@@ -19,6 +26,20 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "L'Abraknyde Ancestral est le gardien du Domaine Ancestral et l'un des plus anciens habitants de la forêt des Abraknydes. Considéré comme le plus vieux magicien de la forêt, il possède une connaissance immense des lieux et de leurs secrets."
+  },
+  {
+    "letter": "A",
+    "title": "Abysses de Sufokia",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Sous le Palais de Sufokia s'étendent les Abysses de Sufokia, un immense territoire englouti dissimulé dans les profondeurs de la Mer d'Asse. Longtemps inaccessibles aux habitants du Monde des Douze, ces fonds marins abritent des cités englouties, des créatures abyssales et les vestiges de l'ancienne civilisation steamer."
+  },
+  {
+    "letter": "A",
+    "title": "Agonie la Déterrée",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Agonie la Déterrée est une puissante nécromancienne qui règne au sommet de la Tour Minérale. Elle est notamment connue pour être la mère de Raval, Protecteur du mois de Septange, et pour ses recherches autour de la nécromancie."
   },
   {
     "letter": "A",
@@ -50,10 +71,24 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "A",
+    "title": "Arbre des Vagabonds",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Perdu au cœur de l'Éther se dresse l'Arbre des Vagabonds, un immense Kaliptus servant de refuge et de point de repos aux voyageurs parcourant les dimensions et les routes du Krosmoz."
+  },
+  {
+    "letter": "A",
     "title": "Archipel de Valonia",
     "category": "lieux",
     "type": "Lieux",
     "description": "Ensemble d’îles né de la destruction de l’ancienne Valonia après la chute d’une gigantesque lance céleste. Berceau des premiers Forgelances et marqué par les prophéties de l’Éliocalypse, l’archipel abrite notamment Albuera, devenue l’un des principaux bastions du Serment."
+  },
+  {
+    "letter": "A",
+    "title": "Archipel de Vulkania",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "L'Archipel de Vulkania est une destination exotique ouverte uniquement durant la période estivale, entre Joullier et Fraouctor, sous la supervision de l'Agence Touriste. Cet archipel volcanique est réputé pour ses plages tropicales, ses installations scientifiques et ses zones sauvages dominées par une intense activité volcanique."
   },
   {
     "letter": "A",
@@ -127,10 +162,10 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "B",
-    "title": "Blanc",
+    "title": "Rat blanc",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Blanc est le gardien des Égouts de Bonta et l'un des plus célèbres représentants du peuple des rats."
+    "description": "Le Rat blanc est le gardien des Égouts de Bonta et l'un des plus célèbres représentants du peuple des rats."
   },
   {
     "letter": "B",
@@ -159,6 +194,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "lieux",
     "type": "Lieux",
     "description": "Grande cité blanche du Monde des Douze, réputée pour son attachement à la justice, à l’ordre et à la lumière. Centre politique et militaire majeur, elle s’oppose depuis des siècles à Brâkmar tout en demeurant un symbole d’espoir et de prospérité pour de nombreux Douziens."
+  },
+  {
+    "letter": "B",
+    "title": "Bontariens",
+    "category": "peuples",
+    "type": "Peuples",
+    "description": "Les Bontariens sont les habitants de Bonta, la cité blanche du Monde des Douze. Fondée par Jiva, Ménalt et Pouchecot après la défaite des forces démoniaques de Rushu, Bonta s'est construite autour d'un idéal de justice, d'ordre et de protection des peuples."
   },
   {
     "letter": "B",
@@ -211,6 +253,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "B",
+    "title": "Brakmariens",
+    "category": "peuples",
+    "type": "Peuples",
+    "description": "Les Brakmariens sont les habitants de Brâkmar, la cité pourpre fondée par Djaul et Brumaire au cours de l'invasion démoniaque menée par Rushu. Héritiers d'une nation née dans le feu de la guerre, ils ont développé une société où la puissance, l'ambition et la domination occupent une place centrale."
+  },
+  {
+    "letter": "B",
     "title": "Brikolereux",
     "category": "monstres",
     "type": "Monstres",
@@ -243,6 +292,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "Créatures végétales vivant dans les régions arides et désertiques du Monde des Douze, notamment à Saharach. Recouverts d’épines et parfaitement adaptés aux climats extrêmes, ils attaquent quiconque s’aventure sur leur territoire. Malgré leur apparence immobile, les Cacterres peuvent se révéler particulièrement résistants et dangereux lorsqu’ils surgissent du sable."
+  },
+  {
+    "letter": "C",
+    "title": "Cavaliers de l'Éliocalypse",
+    "category": "entites",
+    "type": "Entités",
+    "description": "Les Cavaliers de l'Éliocalypse ne sont pas de simples conquérants venus imposer leur loi au Monde des Douze : ils incarnent ses faiblesses, ses peurs et ses pulsions les plus sombres. Guerre, Misère, Corruption et Servitude existaient presque avant d'avoir un visage, comme quatre consciences anciennes nourries par les souffrances, les ambitions et l'égoïsme des Douziens."
   },
   {
     "letter": "C",
@@ -330,6 +386,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "C",
+    "title": "Confrérie du Tofu",
+    "category": "peuples",
+    "type": "Peuples",
+    "description": "La Confrérie du Tofu est un groupe d'aventuriers légendaires parcourant le Monde des Douze durant l'ère du Wakfu. Réunie autour de Yugo, elle rassemble plusieurs héros issus de peuples différents qui jouent un rôle décisif dans les grands bouleversements du Krosmoz."
+  },
+  {
+    "letter": "C",
     "title": "Corailleur Magistral",
     "category": "monstres",
     "type": "Monstres",
@@ -400,10 +463,24 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "C",
+    "title": "Crocuzko",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Crocuzko est une île énigmatique absente des cartes amaknéennes, dont l'existence relève autant de la légende que du mystère. Selon les récits, elle ne pourrait être atteinte qu'au moyen de portails magiques ou par d'étranges voyages à travers le temps."
+  },
+  {
+    "letter": "C",
     "title": "Crustorail",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Crustorails sont des créatures que l'on rencontre sur la plage de corail de l'île d'Otomaï."
+  },
+  {
+    "letter": "C",
+    "title": "Cwabe Royal",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Cwabe Royal est le souverain du Château des Cwabes, situé au nord de la Dune Kane, à Sufokia. Entouré de ses congénères, il domine cette population de crustacés et constitue le principal danger du château."
   },
   {
     "letter": "D",
@@ -432,6 +509,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "lieux",
     "type": "Lieux",
     "description": "Labyrinthe inquiétant dissimulé au cœur de la Forêt Maléfique, réputé pour ses chemins trompeurs et ses créatures corrompues. Dominé par le légendaire Dark Vlad, ce lieu demeure l’un des territoires les plus dangereux et redoutés des terres amaknéennes."
+  },
+  {
+    "letter": "D",
+    "title": "Dimension Obscure",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "La Dimension Obscure est une dimension plongée dans une obscurité permanente, située en marge du Monde des Douze. Cet univers hostile fut choisi comme lieu d'exil par l'alchimiste Ereziah Melkewel afin d'y enfermer sa création : Ombre, une entité jugée bien trop dangereuse pour le reste du Krosmoz."
   },
   {
     "letter": "D",
@@ -596,6 +680,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "D",
+    "title": "Dragœufs",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Créature draconique mystérieuse vivant principalement sur la Presqu’île des Dragœufs. Liés aux Dofus et aux anciens pouvoirs d’Osamodas, les dragœufs sont réputés pour leur agressivité, leur puissance élémentaire et les légendes entourant la naissance du Dofus Vulbis."
+  },
+  {
+    "letter": "D",
     "title": "Dragon Cochon",
     "category": "monstres",
     "type": "Monstres",
@@ -603,10 +694,10 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "D",
-    "title": "Dragœufs",
-    "category": "monstres",
-    "type": "Monstres",
-    "description": "Créature draconique mystérieuse vivant principalement sur la Presqu’île des Dragœufs. Liés aux Dofus et aux anciens pouvoirs d’Osamodas, les dragœufs sont réputés pour leur agressivité, leur puissance élémentaire et les légendes entourant la naissance du Dofus Vulbis."
+    "title": "Dragons",
+    "category": "entites",
+    "type": "Entités",
+    "description": "Les dragons comptent parmi les créatures les plus anciennes et les plus puissantes du Krosmoz. Leur histoire remonte aux origines mêmes de l'univers, lorsque le Grand Dragon, incarnation du Feu Noir ou de la Stasis, s'unit à la Grande Déesse Éliatrope."
   },
   {
     "letter": "E",
@@ -617,10 +708,24 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "E",
+    "title": "Écaflipus",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Perdue quelque part dans les hauteurs de l'Inglorium se trouve Écaflipus, le royaume chaotique et imprévisible du Dieu Écaflip. À l'image de son créateur, la dimension entière semble guidée par la chance, les caprices et le jeu."
+  },
+  {
+    "letter": "E",
     "title": "El Piko",
     "category": "monstres",
     "type": "Monstres",
     "description": "El Piko est le gardien de la Caverne d'El Piko et le chef des Cacterres, un peuple autochtone du désert de Saharach."
+  },
+  {
+    "letter": "E",
+    "title": "El Pochito",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "El Pochito est un puissant Trool connu comme le champion de l'Académie Trool. Véritable combattant vedette, il s'est forgé une certaine popularité grâce à ses exploits, au point que ses équipements sont devenus étroitement associés à sa réputation."
   },
   {
     "letter": "E",
@@ -673,6 +778,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "E",
+    "title": "Énutrosor",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Au cœur des Dimensions Divines se cache Énutrosor, l'immense royaume du Dieu Énutrof. Véritable coffre-fort céleste, cette dimension déborde d'or, de kamas et de pierres précieuses à perte de vue, où les montagnes sont faites de richesses et les aventuriers avancent sur des mers d'or étincelantes."
+  },
+  {
+    "letter": "E",
     "title": "Épaves Silencieuses",
     "category": "lieux",
     "type": "Lieux",
@@ -691,6 +803,27 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "lieux",
     "type": "Lieux",
     "description": "Île maudite associée à un trésor légendaire convoité depuis des générations. Terre de tragédies, d’éruptions et de tromperies, elle est gardée par Cire Momore, une entité spirituelle condamnant quiconque cherche à s’emparer de son trésor."
+  },
+  {
+    "letter": "E",
+    "title": "Éther",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Entre le Plan Astral et le Plan Matériel s'étend l'Éther, aussi appelé le Plan Éthéré. Cet espace mystérieux agit comme une zone de transition où certaines forces du Krosmoz semblent naturellement chercher leur équilibre."
+  },
+  {
+    "letter": "E",
+    "title": "Excarnus",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Excarnus est une immense créature spectrale appartenant à la famille des Bouftous. Considéré comme un Boss Ultime, il règne dans son antre et combat entouré de son troupeau, dont il tire une partie de sa puissance."
+  },
+  {
+    "letter": "E",
+    "title": "Externam",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Aux frontières les plus sombres du Krosmoz se trouve Externam, le plan où sont envoyées les âmes ayant achevé leur cycle de réincarnation. Contrairement à Incarnam, qui marque le commencement d'une existence, Externam représente la destination finale des âmes expulsées définitivement du cycle de la vie."
   },
   {
     "letter": "F",
@@ -729,10 +862,24 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "F",
+    "title": "Foul Moon",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Foul Moon est une créature divine qui règne sur l'Île de Moon. Autrefois maître des Kannibouls, il fait partie des Boss Ultimes les plus redoutables du Monde des Douze."
+  },
+  {
+    "letter": "F",
     "title": "Founoroshi",
     "category": "monstres",
     "type": "Monstres",
     "description": "Founoroshi est le gardien de la Fabrique des Foux d'Artifice de Feudala et le chef des Firefoux. Rusé et imprévisible, il s'est emparé de l'atelier de fabrication des célèbres feux d'artifice pandaliens afin de participer à sa manière aux célébrations de Feudala."
+  },
+  {
+    "letter": "F",
+    "title": "Fratrie des Oubliés",
+    "category": "peuples",
+    "type": "Peuples",
+    "description": "La Fratrie des Oubliés est une organisation secrète réunissant des demi-dieux, des enfants de dragons et des êtres abandonnés par les divinités du Krosmoz. Derrière l'image bienveillante d'Echo, véritable visage public du groupe, se cache en réalité Oropo, cerveau de la Fratrie."
   },
   {
     "letter": "F",
@@ -754,6 +901,20 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "Créatures fongiques vivant dans les cavernes humides et les forêts sombres du Monde des Douze comme dans les environs de Brakmar avec le célèbre Ougah ou encore à Saharach avec Télob. Reliés à un immense réseau de spores et de champignons, ils prolifèrent rapidement et contaminent leur environnement au fil du temps."
+  },
+  {
+    "letter": "G",
+    "title": "Gankr",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Gankr est le mystérieux chef du Culte d'Ogrest, une organisation qui s'oppose régulièrement aux aventuriers durant la Quête des Nations. À la tête de plusieurs groupes de sbires, il cherche notamment à s'emparer des précieux artefacts découverts au cours de cette aventure."
+  },
+  {
+    "letter": "G",
+    "title": "Gardiens des Mois",
+    "category": "entites",
+    "type": "Entités",
+    "description": "Les Protecteurs des Mois, aussi appelés Gardiens des Mois, sont des entités liées à l'Horloge Divine. Chacun veille sur un mois de l'année et influence le climat, les saisons ainsi que l'écoulement du temps sur le Monde des Douze."
   },
   {
     "letter": "G",
@@ -820,6 +981,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "G",
+    "title": "Goël le Golem",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Goël le Golem est une imposante créature appartenant aux Marteaux-Aigris, un clan installé dans les cavernes d'Ereboria. Il constitue le boss de leur donjon et l'un des adversaires les plus redoutables de cette partie de l'île."
+  },
+  {
+    "letter": "G",
     "title": "Goules",
     "category": "monstres",
     "type": "Monstres",
@@ -847,6 +1015,20 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Grunob est le directeur et fondateur de l'Akadémie des Gobs, une école créée dans le but d'offrir une éducation aux jeunes Gobelins du campement."
   },
   {
+    "letter": "G",
+    "title": "Guilde des Murmures",
+    "category": "peuples",
+    "type": "Peuples",
+    "description": "La Guilde des Murmures est une organisation familiale regroupant certains des assassins les plus redoutés du Monde des Douze. Réputée pour son efficacité, sa discrétion et son taux de réussite exceptionnel, elle est devenue au fil des générations une référence dans l'art de l'assassinat ciblé."
+  },
+  {
+    "letter": "H",
+    "title": "Hormonde",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Dissimulé hors du temps et du monde matériel, Hormonde est une dimension parallèle créée par le Dieu Xélor afin d'y enfermer les terribles Démons des Heures. Ces créatures, capables de manipuler le temps lui-même, avaient autrefois plongé le Monde des Douze dans le chaos en abusant de leurs pouvoirs."
+  },
+  {
     "letter": "H",
     "title": "Huppermage",
     "category": "peuples",
@@ -859,6 +1041,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "lieux",
     "type": "Lieux",
     "description": "Territoire isolé de l'ère wakfu, imprégné de mysticisme et hanté par les conséquences d’anciennes trahisons. Dominée par la mystérieuse Nonne du Sliptorium, l’île abrite des moines au dialecte singulier ainsi que le Vignoble Ignoble exploité par les Viticultistes de Sydonia."
+  },
+  {
+    "letter": "I",
+    "title": "Île d’Otomaï",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Île tropicale découverte par Otomaï, devenue un immense centre de recherches consacré à l’alchimie, aux mutations et aux sciences naturelles. Entre jungles, marécages et ruines d’une ancienne civilisation, l’île conserve encore de nombreux mystères enfouis sous ses laboratoires et vestiges oubliés."
   },
   {
     "letter": "I",
@@ -911,17 +1100,17 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "I",
-    "title": "Île d’Otomaï",
-    "category": "lieux",
-    "type": "Lieux",
-    "description": "Île tropicale découverte par Otomaï, devenue un immense centre de recherches consacré à l’alchimie, aux mutations et aux sciences naturelles. Entre jungles, marécages et ruines d’une ancienne civilisation, l’île conserve encore de nombreux mystères enfouis sous ses laboratoires et vestiges oubliés."
-  },
-  {
-    "letter": "I",
     "title": "Île Sberg",
     "category": "lieux",
     "type": "Lieux",
     "description": "Contrée glaciale correspondant aux vestiges de l’ancienne Frigost, redécouverte par Steven Bill Sberg. Entre banquises, villages ensevelis et ruines du château du Comte Harebourg, l’île demeure un territoire hostile marqué par les traces du sort lancé par Djaul."
+  },
+  {
+    "letter": "I",
+    "title": "Incarnam",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Suspendu au-dessus du Monde des Douze se trouve Incarnam, le plan spirituel où les âmes viennent s'incarner ou se réincarner avant de rejoindre le monde matériel. Qu'il s'agisse d'aventuriers, de Bouftous, de Chachas ou d'autres créatures, tous les êtres envoyés depuis Incarnam possèdent une origine divine et sont directement guidés par leur dieu protecteur."
   },
   {
     "letter": "I",
@@ -988,10 +1177,24 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "K",
+    "title": "Kralaboss",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Kralaboss est une imposante créature marine qui règne sur le Donjon Mollusky, situé sur la Plage Sauvage du Mont Zinit. Entouré de Kralamours, de Dark Moules et de Kaskargos, il domine cet étrange écosystème de mollusques."
+  },
+  {
+    "letter": "K",
     "title": "Kroapules",
     "category": "monstres",
     "type": "Monstres",
     "description": "Créature thérianthrope entre le corbac et l'humain, ils vivent dans les sommets des landes de Kelba. Ils vivent en société tribale et n'hésitent pas à attaquer les convois de marchands passant sur leur territoire."
+  },
+  {
+    "letter": "K",
+    "title": "Krosmoz",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Le Krosmoz est l'univers dans lequel évoluent le Monde des Douze, les Éliatropes, les dieux, les Shushus et l'ensemble des grandes civilisations. Selon les récits les plus anciens, le Krosmoz serait né de la première danse entre la Grande Déesse Éliatrope et le Grand Dragon, donnant naissance au tout premier Dofus et à la création même de l'existence."
   },
   {
     "letter": "K",
@@ -1044,6 +1247,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "M",
+    "title": "Magmog",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Magmog le Boufrog est une gigantesque créature de feu vivant dans un antre situé au cœur du volcan qui surplombe Brâkmar. Considéré comme l'un des Boss Ultimes du Monde des Douze, il représente une menace capable de mettre à l'épreuve les aventuriers les plus aguerris."
+  },
+  {
+    "letter": "M",
     "title": "Maître Pandore",
     "category": "monstres",
     "type": "Monstres",
@@ -1093,6 +1303,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "M",
+    "title": "Mer d'Asse",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Les profondeurs de la Mer d'Asse abritent les abysses de Sufokia ainsi que le temple Éliotrope, vestige d'un passé lointain."
+  },
+  {
+    "letter": "M",
     "title": "Méryde",
     "category": "entites",
     "type": "Entités",
@@ -1111,6 +1328,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Milimulous sont des créatures qui peuplent principalement les forêts d'Astrub et d'Amakna."
+  },
+  {
+    "letter": "M",
+    "title": "Milkar",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Milkar le Meulou est une gigantesque créature lupine qui rôde dans la Clairière des Mulous, au nord du Royaume Sadida. Classé parmi les Boss Ultimes, il compte parmi les Meulous les plus redoutables du Monde des Douze."
   },
   {
     "letter": "M",
@@ -1135,10 +1359,31 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "M",
+    "title": "Monde des Douze",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Parmi toutes les planètes du Krosmoz, aucune n'a autant marqué l'histoire que le Monde des Douze. Gouvernée par les douze dieux du panthéon, cette terre immense et fertile est devenue le foyer d'innombrables peuples, royaumes et civilisations ayant façonné l'histoire du monde au fil des siècles."
+  },
+  {
+    "letter": "M",
     "title": "Mont Zinit",
     "category": "lieux",
     "type": "Lieux",
     "description": "Plus haut sommet du Monde des Douze et le lieu où Ogrest pleure depuis des siècles après la trahison de Dathura, provoquant le Chaos d’Ogrest. À proximité de son sommet repose également le légendaire Vaisseau Zinit, ancien vestige de la civilisation éliatrope."
+  },
+  {
+    "letter": "M",
+    "title": "Montagnes des Koalaks",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Au cœur du continent amaknéen s'élèvent les Montagnes des Koalaks, une vaste région sauvage principalement habitée par les Koalaks. Réputées pour leurs reliefs abrupts, leurs vallées isolées et leurs immenses forêts de Kaliptus, ces montagnes comptent parmi les territoires les plus atypiques du Monde des Douze."
+  },
+  {
+    "letter": "M",
+    "title": "Moogrr Royale",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "La Moogrr Royale est une imposante créature qui règne sur le Papaturage Royal, situé dans les Champs qui Chantent d'Amakna. Entourée de nombreuses Moogrr, elle constitue la principale menace de ce vaste troupeau."
   },
   {
     "letter": "M",
@@ -1176,6 +1421,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Créatures emblématiques du Monde des Douze frappées par la malédiction de la mulanthropie, transformant peu à peu leur nature en celle de bêtes féroces. Installés dans les Hauts des Hurlements, au nord des landes de Sidimote, leurs cris résonnent jusque dans Brâkmar et nourrissent de nombreuses légendes terrifiantes. Souvent utilisés dans les contes pour effrayer les enfants, les Mulous incarnent l’une des menaces sauvages les plus redoutées du Krosmoz."
   },
   {
+    "letter": "M",
+    "title": "Multiman",
+    "category": "peuples",
+    "type": "Peuples",
+    "description": "Les Multiman sont de puissants justiciers créés par Ereziah Melkewel afin de restaurer l'harmonie du Monde des Douze après la naissance de Bolgrot."
+  },
+  {
     "letter": "N",
     "title": "Nagate",
     "category": "monstres",
@@ -1188,6 +1440,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "peuples",
     "type": "Peuples",
     "description": "Peuple d'un monde maudit par Toross Mordal dû à l'utilisation des Dofus primordiaux du nécromonde, capables de consumer le Wakfu et de transformer les êtres vivants en entités mortes-vivantes. Apparues comme une menace majeure du Krosmoz, elles incarnent une force destructrice opposée à l’équilibre naturel du cycle de la vie."
+  },
+  {
+    "letter": "N",
+    "title": "Nécromonde",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Le Nécromonde est une planète située dans les confins les plus reculés du Krosmoz, au cœur d'une galaxie entièrement vidée de son Wakfu. Monde mourant baigné dans une éternelle pénombre, il est gouverné par le redoutable Toross Mordal et peuplé des Nécromes, des créatures condamnées à se nourrir du Wakfu des êtres vivants pour survivre."
   },
   {
     "letter": "N",
@@ -1226,10 +1485,24 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "N",
-    "title": "Noir",
+    "title": "Nogord l'Ézarélé",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Noir est le gardien des Égouts de Brakmar et le chef des rats de la cité sombre. Ancien élevé de Sphincter Cell, il combattit autrefois aux côtés de son maître lors de la lutte contre Ali Grothor."
+    "description": "Nogord l'Ézarélé est un puissant dragon prismatique installé dans l'Inglorium. Boss Ultime de WAKFU, il maîtrise parfaitement les quatre éléments, une particularité qui constitue le cœur même de sa puissance et de son style de combat."
+  },
+  {
+    "letter": "N",
+    "title": "Rat noir",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Rat noir est le gardien des Égouts de Brakmar et le chef des rats de la cité sombre. Ancien élevé de Sphincter Cell, il combattit autrefois aux côtés de son maître lors de la lutte contre Ali Grothor."
+  },
+  {
+    "letter": "N",
+    "title": "Nonne",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "La Nonne est le fantôme qui règne d'une poigne de fer sur le Sliptorium, au cœur de l'Île aux Moines. Autrefois liée à Dhan Sominik Kraust, elle vivait avec lui une idylle jusqu'au jour où elle le surprit avec une jeune bibliothécaire."
   },
   {
     "letter": "O",
@@ -1268,10 +1541,24 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "O",
+    "title": "Ordre du Cœur Vaillant",
+    "category": "peuples",
+    "type": "Peuples",
+    "description": "L'Ordre du Cœur Vaillant est un ancien ordre de chevalerie fondé peu après l'édification des temples des dieux. Craignant l'influence grandissante de Djaul et de Rushu, Xélor créa cette organisation pour défendre les croyances divines et les grandes voies du Monde des Douze."
+  },
+  {
+    "letter": "O",
     "title": "Osamodas",
     "category": "peuples",
     "type": "Peuples",
     "description": "Disciples du dieu Osamodas, maître des créatures et de la vie animale. Capables d’invoquer, de contrôler ou de renforcer de nombreuses bêtes du Monde des Douze, ils entretiennent un lien spirituel profond avec la faune et les dragons."
+  },
+  {
+    "letter": "O",
+    "title": "Osavora",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Osavora est une mystérieuse dimension liée au Dieu Osamodas, située sur le dos de Gargandyas, une gigantesque créature récupérée par le dieu des bêtes. Longtemps restée inconnue du reste du Monde des Douze, cette terre sauvage ne fut réellement découverte qu'en l'an 655 grâce aux Voyageurs Dimensionnels, qui réussirent à ouvrir un portail vers cette contrée hostile et primitive."
   },
   {
     "letter": "O",
@@ -1380,6 +1667,27 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "P",
+    "title": "Plaines de Cania",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Les Plaines de Cania constituent l'un des plus vastes territoires du Monde des Douze. Situées au sud de Bonta, à l'ouest d'Astrub et au nord des Landes de Sidimote, elles regroupent d'immenses plaines, des massifs rocheux, des villages isolés et de nombreuses zones sauvages."
+  },
+  {
+    "letter": "P",
+    "title": "Plan Matériel",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Le Plan Matériel représente l'immense espace physique du Krosmoz, composé d'une infinité de galaxies, de systèmes solaires et de planètes. C'est au sein de ce plan que se trouvent les mondes habités, les civilisations et la majorité des aventures prenant place dans le Krosmoz."
+  },
+  {
+    "letter": "P",
+    "title": "Plante Carnivore",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "La Plante Carnivore est une gigantesque créature végétale qui règne sur les Champs Pourchan, en Amakna. Boss de cette zone envahie par une flore particulièrement agressive, elle constitue la principale menace pour les aventuriers qui s'y aventurent."
+  },
+  {
+    "letter": "P",
     "title": "Plasmogrine",
     "category": "objets",
     "type": "Objets",
@@ -1415,6 +1723,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "P",
+    "title": "Poupées de Sadida",
+    "category": "entites",
+    "type": "Entités",
+    "description": "Les Poupées de Sadida sont des créatures magiques animées par le pouvoir du dieu Sadida. Elles se divisent en deux catégories : les poupées communes utilisées par les Sadidas lors de leurs combats et rituels, et les Poupées Divines, créées directement par la divinité au commencement de l'Âge des Dofus."
+  },
+  {
+    "letter": "P",
     "title": "Prespic",
     "category": "monstres",
     "type": "Monstres",
@@ -1426,6 +1741,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Protozorreur est le gardien du Ventre de la Baleine sur Frigost. Il est considéré comme le chef des Krobes, d'étranges macro-organismes ayant contamine la baleine Kidibom avant de se répandre dans la région du Roc des Salbatroces."
+  },
+  {
+    "letter": "P",
+    "title": "Pyramide Ocre",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "La Pyramide Ocre est une immense structure mystique dérivant dans l'Éther. Elle fut construite par Prosperus Elementor afin d'y sceller une Particule de Vide."
   },
   {
     "letter": "R",
@@ -1461,6 +1783,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "La reine Nyee est la souveraine des Arak-Hai et la gardienne de leur repaire au cœur de la forêt des Abraknydes. Pourtant, rien ne la destinait à un tel rôle."
+  },
+  {
+    "letter": "R",
+    "title": "Reine Slek",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "La Reine Slek est une imposante créature vivant dans la Caverne des Slekymoses, sur le Mont Zinit. Véritable pondeuse, elle constitue une apparition particulièrement rare, une Reine Slek ne semblant émerger que toutes les quelques décennies."
   },
   {
     "letter": "R",
@@ -1618,6 +1947,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "S",
+    "title": "Serre d'Acier",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Serre d'Acier est un redoutable combattant des Pics de Kelba et l'un des Boss Ultimes de WAKFU. Disciple de Korvus, l'ancien Corbeau Noir, il s'est imposé comme le grand rival du nouveau Corbeau Noir."
+  },
+  {
+    "letter": "S",
     "title": "Shin Larve",
     "category": "monstres",
     "type": "Monstres",
@@ -1629,6 +1965,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Shogun Tofugawa est le gardien de la tombe qui porte son nom, mais également l'un des nombreux esprits condamnés à errer sur l'île de Grobe."
+  },
+  {
+    "letter": "S",
+    "title": "Shukrute",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Aux confins du Plan Inférieur du Krosmoz s'étend Shukrute, une dimension chaotique et infernale gouvernée par Rushu. Monde de destruction, de souffrance et de folie, la Shukrute est le foyer des Shushus et des plus anciennes entités démoniaques du Krosmoz."
   },
   {
     "letter": "S",
@@ -1664,6 +2007,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "peuples",
     "type": "Peuples",
     "description": "Disciples du dieu Sram, maîtres de la discrétion, des pièges et de l’assassinat. Manipulateurs et imprévisibles, ils privilégient les attaques furtives, les poisons et la ruse pour éliminer leurs adversaires dans l’ombre."
+  },
+  {
+    "letter": "S",
+    "title": "Srambad",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Dans les profondeurs de l'Inglorium se cache Srambad, la cité du mal associée au Dieu Sram. Véritable royaume des criminels, assassins et conspirateurs, Srambad est une dimension où la trahison et le meurtre font partie intégrante de la vie quotidienne."
   },
   {
     "letter": "S",
@@ -1758,6 +2108,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "V",
+    "title": "Veuve Noire",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "La Veuve Noire est une redoutable Arakne qui règne sur le Donjon Arakne. Maîtresse des toiles et du venin, elle attire ses victimes avant de les emprisonner progressivement dans un cocon."
+  },
+  {
+    "letter": "V",
     "title": "Village des Éleveurs",
     "category": "lieux",
     "type": "Lieux",
@@ -1783,6 +2140,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "Puissantes montures créées par le dragon Volkaragnar afin de prouver aux Nimbos que la monture du roi Dazak n’avait rien d’unique. Il existe plusieurs formes sauvages réparties à travers le Krosmoz, comme les Volkornes Indigo de Frigost, Orchidée de Pandala, Ébène des dimensions divines ou Pourpre d’Otomaï. Leur apparition provoqua la colère du roi Dazak, furieux de voir sa monture légendaire devenir aussi répandue qu’une simple Dragodinde."
+  },
+  {
+    "letter": "V",
+    "title": "Voyageurs Dimensionnels",
+    "category": "peuples",
+    "type": "Peuples",
+    "description": "L'Ordre des Voyageurs Dimensionnels est une organisation d'explorateurs, de chercheurs et de technomages dirigée par l'Explorancienne, pionnière des portails vers les Dimensions Divines."
   },
   {
     "letter": "V",
@@ -1818,6 +2182,20 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "peuples",
     "type": "Peuples",
     "description": "Disciples du dieu Xélor, maîtres du temps, des mécanismes et du savoir ancien. Capables de manipuler les instants, de ralentir leurs ennemis ou d’accélérer leurs alliés, ils consacrent leur existence à l’étude des horloges, du Wakfu et des mystères temporels."
+  },
+  {
+    "letter": "X",
+    "title": "Xélorium",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Perdu hors du temps au cœur des Dimensions Divines, Xélorium est le royaume du Dieu Xélor. Contrairement aux autres dimensions, le Xélorium ne suit pas un unique cours temporel mais se divise en trois époques distinctes accessibles grâce aux mystérieuses montres des Archiducs : les Chemins d'Hier, les Jours Présents et les Lendemains Incertains."
+  },
+  {
+    "letter": "Y",
+    "title": "Yech'Ti'Wawa",
+    "category": "monstres",
+    "type": "Monstres",
+    "description": "Le Yech'Ti'Wawa est une mystérieuse créature vivant sur l'Île de Sberg, au cœur du Village Enseveli. Sa légende se transmet depuis des générations, bien que rares soient les aventuriers ayant réellement pu l'approcher."
   },
   {
     "letter": "Z",

@@ -575,6 +575,7 @@ body[data-era="waven"] .story-bg-waven {
 .story-illustration img {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 10;
   object-fit: cover;
   filter: saturate(0.94) contrast(1.06) brightness(0.9);
@@ -667,6 +668,7 @@ body[data-era="waven"] .story-bg-waven {
 .story-event-illustration img {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 9;
   object-fit: cover;
   filter: saturate(0.94) contrast(1.06) brightness(0.9);
@@ -844,7 +846,7 @@ body[data-era="waven"] .story-bg-waven {
   }
 }
 
-@media (max-width: 720px) {
+@media (max-width: 1320px) {
   .site-topbar {
     display: grid !important;
     grid-template-columns: minmax(0, 1fr) auto;

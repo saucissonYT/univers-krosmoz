@@ -10,8 +10,8 @@
 (function () {
   const sharedScript = document.currentScript;
   const rootUrl = sharedScript ? new URL("../", sharedScript.src) : new URL("./", window.location.href);
-  const globalSearchUrl = sharedScript ? new URL("global-search.js?v=bee9167d3c", sharedScript.src).href : "";
-  const searchDataUrl = sharedScript ? new URL("../data/search/search-data.js?v=110d1ba2bb", sharedScript.src).href : "";
+  const globalSearchUrl = sharedScript ? new URL("global-search.js?v=e7a7cc9ce8", sharedScript.src).href : "";
+  const searchDataUrl = sharedScript ? new URL("../data/search/search-data.js?v=af85348cd0", sharedScript.src).href : "";
   const mobileMapLockQuery = "(max-width: 1024px), (pointer: coarse) and (max-width: 1180px)";
 
   const isMobileMapLocked = () => window.matchMedia(mobileMapLockQuery).matches;
@@ -248,17 +248,11 @@
     const link = createContributionLink();
 
     if (path.includes("/pages/personnages/") && page !== "personnages") {
-      const isFullBiography = new URLSearchParams(window.location.search).get("bio") === "complete";
-      if (!isFullBiography) {
-        const infoPanel = document.querySelector(".info-panel");
-        if (infoPanel) {
-          infoPanel.append(link);
-          return;
-        }
-      }
-
       const characterMain = document.querySelector(".character-main");
       if (characterMain) {
+        // Les panneaux de recommandations sont ajoutés dynamiquement dans
+        // characterMain : les actions doivent rester dans cette même zone,
+        // après les images et avant le footer.
         characterMain.append(link);
       }
       return;
@@ -419,6 +413,72 @@
   const mountNotice = () => {
     const existingNotice = document.querySelector(".krosmoz-legal-notice");
 
+    const notice = existingNotice || document.createElement("div");
+    if (!existingNotice) {
+      notice.className = "krosmoz-legal-notice";
+      notice.setAttribute("aria-label", noticeLines.join(" "));
+    }
+
+    if (document.querySelector(".map-section")) {
+      document.body.classList.add("krosmoz-map-page");
+    }
+
+    if (document.querySelector(".character-main")) {
+      document.body.classList.add("krosmoz-character-detail-page");
+    }
+
+    if (document.querySelector(".region-detail-main")) {
+      document.body.classList.add("krosmoz-region-detail-page");
+    }
+
+    if (document.querySelector(".history-detail-main")) {
+      document.body.classList.add("krosmoz-history-detail-page");
+    }
+
+    const pagePath = window.location.pathname.toLowerCase();
+    const isChronologyPage = pagePath.includes("/pages/chronologies/")
+      || pagePath.includes("/chronologies/")
+      || document.body.hasAttribute("data-chronologie-mode")
+      || document.body.classList.contains("oeuvres-index-page")
+      || document.body.classList.contains("oeuvre-detail-page");
+
+    if (isChronologyPage) {
+      document.body.classList.add("krosmoz-chronology-page");
+    }
+
+    const text = document.createElement("div");
+    text.className = "krosmoz-legal-text";
+    text.style.setProperty("text-transform", "none", "important");
+    text.style.setProperty("font-family", '\"Crimson Text\", Georgia, serif', "important");
+    text.style.setProperty("font-style", "normal", "important");
+    text.style.setProperty("font-variant", "normal", "important");
+    text.style.setProperty("letter-spacing", "0", "important");
+
+    noticeLines.forEach((line, index) => {
+      if (index > 0) {
+        text.append(document.createElement("br"));
+      }
+      const lineText = document.createElement("span");
+      lineText.style.setProperty("text-transform", "none", "important");
+      lineText.style.setProperty("font-family", '\"Crimson Text\", Georgia, serif', "important");
+      lineText.style.setProperty("font-style", "normal", "important");
+      lineText.style.setProperty("font-variant", "normal", "important");
+      lineText.style.setProperty("letter-spacing", "0", "important");
+      lineText.textContent = line;
+      text.append(lineText);
+    });
+
+    const aboutLinks = document.createElement("div");
+    aboutLinks.className = "krosmoz-legal-links";
+    aboutLinks.style.setProperty("text-transform", "none", "important");
+
+    const aboutLink = document.createElement("a");
+    aboutLink.className = "krosmoz-about-link";
+    aboutLink.href = "/pages/about/a-propos";
+    aboutLink.setAttribute("aria-label", "À propos du site et sources");
+    aboutLink.style.setProperty("text-transform", "none", "important");
+    aboutLink.innerHTML = '<span class="krosmoz-about-icon" aria-hidden="true"></span><span>À propos</span>';
+    aboutLinks.append(aboutLink);
 
     const topbar = document.querySelector(".site-topbar");
     const mediaMenu = topbar ? Array.from(topbar.querySelectorAll(".nav-dropdown")).find((dropdown) => {
@@ -481,6 +541,12 @@
     updateMobileMapLock();
     loadGlobalSearch();
 
+    if (document.body.classList.contains("krosmoz-chronology-page")) {
+      existingNotice?.remove();
+      window.dispatchEvent(new Event("resize"));
+      return;
+    }
+
     if (!existingNotice) {
       notice.append(text, aboutLinks);
 
@@ -490,6 +556,27 @@
         historyDetailMain.after(notice);
       } else if (noticeTarget) {
         noticeTarget.append(notice);
+
+        // Les panneaux des fiches personnages sont ajoutés après le chargement
+        // initial (les données viennent de character-links.json). Maintenir le
+        // footer en dernière position évite qu'il se retrouve avant ces panneaux.
+        if (noticeTarget.matches(".character-main")) {
+          const keepCharacterEndingLast = () => {
+            const actions = noticeTarget.querySelector(":scope > .krosmoz-page-actions");
+            const noticeIsMounted = notice.parentElement === noticeTarget;
+            if (actions && noticeIsMounted && (actions.nextElementSibling !== notice || noticeTarget.lastElementChild !== notice)) {
+              noticeTarget.append(actions, notice);
+              return;
+            }
+            if (noticeIsMounted && noticeTarget.lastElementChild !== notice) {
+              noticeTarget.append(notice);
+            }
+          };
+          keepCharacterEndingLast();
+          const noticePositionObserver = new MutationObserver(keepCharacterEndingLast);
+          noticePositionObserver.observe(noticeTarget, { childList: true });
+          window.addEventListener("pagehide", () => noticePositionObserver.disconnect(), { once: true });
+        }
       } else {
         document.body.append(notice);
       }

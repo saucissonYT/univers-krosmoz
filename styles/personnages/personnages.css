@@ -367,6 +367,10 @@ body.character-shinonome .character-hero-bg {
   background-image: url('../../assets/personnages/SHINONOME.webp');
   background-position: 50% center;
 }
+body.character-savara .character-hero-bg {
+  background-image: url('../../assets/personnages/cartes/savara.webp');
+  background-position: 50% center;
+}
 body.character-dark-vlad .character-hero-bg {
   background-image: url('../../assets/personnages/dark-vlad.webp');
   background-position: 50% center;
@@ -770,6 +774,10 @@ body.character-dieu-osamodas .character-hero-bg {
   justify-content: center;
   text-align: center;
 }
+
+body.character-overview-page .character-hero-content {
+  transform: translateY(clamp(6.8rem, 14vh, 9.6rem));
+}
 .character-hero-nav {
   position: absolute;
   top: 50%;
@@ -911,17 +919,6 @@ body.character-dieu-osamodas .character-hero-bg {
   letter-spacing: 0.22em;
   text-transform: uppercase;
   text-shadow: 0 4px 20px rgba(0,0,0,0.9);
-}
-body.character-overview-page .character-hero .hero-name,
-body.character-overview-page .character-hero .hero-subtitle,
-body.character-overview-page .character-hero .hero-rule,
-body.region-overview-page .region-hero .hero-name,
-body.region-overview-page .region-hero .hero-subtitle,
-body.region-overview-page .region-hero .region-hero-rule,
-body.group-overview-page .region-hero .hero-name,
-body.group-overview-page .region-hero .hero-subtitle,
-body.group-overview-page .region-hero .region-hero-rule {
-  display: none !important;
 }
 .hero-name {
   color: #fff7df;
@@ -1148,12 +1145,17 @@ body.character-overview-page .character-overview-summary::before {
 }
 
 .character-overview-kicker {
-  margin: 0 0 0.85rem;
-  color: rgba(232, 201, 122, 0.84);
+  margin: 0 0 clamp(1.05rem, 1.8vw, 1.45rem);
+  color: #e8c97a;
   font-family: 'Cinzel', serif;
-  font-size: 0.76rem;
-  letter-spacing: 0.24em;
+  font-size: clamp(1.08rem, 1.7vw, 1.42rem);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: 0.34em;
   text-transform: uppercase;
+  text-shadow:
+    0 5px 20px rgba(0, 0, 0, 0.9),
+    0 0 18px rgba(201, 168, 76, 0.18);
 }
 
 .character-overview-summary h2 {
@@ -1811,6 +1813,7 @@ body.character-biography-page .related-card:nth-child(n+5) {
   position: sticky;
   top: 5.8rem;
   padding: 1.4rem;
+  text-align: center;
 }
 .info-title {
   margin-bottom: 1.2rem;
@@ -1823,6 +1826,7 @@ body.character-biography-page .related-card:nth-child(n+5) {
 .info-block {
   padding: 1rem 0;
   border-top: 1px solid rgba(201,168,76,0.14);
+  text-align: center;
 }
 .info-label {
   margin-bottom: 0.25rem;
@@ -1838,6 +1842,7 @@ body.character-biography-page .related-card:nth-child(n+5) {
   font-size: 0.78rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+  text-align: center;
 }
 .characters-index {
   position: relative;
@@ -2097,159 +2102,149 @@ body.character-biography-page .related-card:nth-child(n+5) {
   transform: scale(1.04);
   transition: transform 0.34s ease, filter 0.34s ease;
 }
-.character-card[href$="/grand-dragon"] img { object-position: 78% center; }
+
 .character-card[href$="/rasha"] img { object-position: 50% center; }
-.character-card[href$="/aurora"] img { object-position: 50% center; }
-.character-card[href$="/amayiro"] img { object-position: 36% center; transform: scale(1); }
-.character-card[href$="/ilyzaelle"] img { object-position: 42% center; transform: scale(1); }
-.character-card[href$="/az"] img { object-position: 53% 62%; transform: scale(1.08); }
+
+
+
+
 .character-card[href$="/corbeau-noir"] img { object-position: 50% center; }
 .character-card[href$="/miranda"] img { object-position: 50% center; }
-.character-card[href$="/missiz-frizz"] img { object-position: 44% center; }
-.character-card[href$="/kriss-la-krass"] img { object-position: center center; }
-.character-card[href$="/maude"] img { object-position: center center; }
-.character-card[href$="/meriana"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/anathar"] img { object-position: center center; transform: scale(1); }
-.character-card[href$="/ombrage"] img { object-position: 50% center; }
-.character-card[href$="/oto-mustam"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/vampyro"] img { object-position: 60% center; transform: scale(1); }
+
+
+
+
+
+
+
+
 .character-card[href$="/chene-mou"] img { object-position: 50% center; }
-.character-card[href$="/prince-adale"] img { object-position: 58% center; transform: scale(1); }
+
 .character-card[href$="/les-miss-moches"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/xav-le-boulanger"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/jiva"] img { object-position: 50% center; }
-.character-card[href$="/moon"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/wa-wabbit"] img { object-position: center center; }
-.character-card[href$="/yopo"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/igole"] img { object-position: center center; }
-.character-card[href$="/remington-smisse"] img { object-position: 58% center; }
-.character-card[href$="/grany-smisse"] img { object-position: 30% center; }
-.character-card[href$="/dragon-cochon"] img { object-position: 34% center; transform: scale(1); }
-.character-card[href$="/ecaron"] img { object-position: center center; transform: scale(1); }
+
+
+
+
+
+
+
+
+
+
 .character-card[href$="/moumoune-stroud"] img { object-position: 50% center; }
-.character-card[href$="/monsieur-m"] img { object-position: center center; }
-.character-card[href$="/razortemps"] img { object-position: center center; transform: scale(1); }
-.character-card[href$="/reine-des-voleurs"] img { object-position: 74% center; transform: scale(1); }
-.character-card[href$="/tristepin"] img { object-position: 52% center; }
-.character-card[href$="/dieu-iop"] img { object-position: 30% center; }
-.character-card[href$="/rubilax"] img { object-position: center center; }
-.character-card[href$="/djaul"] img { object-position: 47% center; transform: scale(1); }
-.character-card[href$="/brumaire"] img { object-position: 76% center; transform: scale(1); }
-.character-card[href$="/hecate"] img { object-position: 42% center; transform: scale(1); }
-.character-card[href$="/hell-mina"] img { object-position: 52% center; transform: scale(1); }
-.character-card[href$="/maimane"] img { object-position: 39% center; transform: scale(1); }
-.character-card[href$="/maminala"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/rushu"] img { object-position: center center; }
-.character-card[href$="/goultard"] img { object-position: 51% center; }
-.character-card[href$="/deesse-cra"] img { object-position: 24% center; }
-.character-card[href$="/flopin-de-percedal"] img { object-position: center center; transform: scale(1); }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .character-card[href$="/frida-mofette"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/ganymede"] img { object-position: 56% center; transform: scale(1); }
-.character-card[href$="/gein"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/madagaskan"] img { object-position: center center; }
-.character-card[href$="/cleophee"] img { object-position: center center; }
-.character-card[href$="/elely-de-percedal"] img {
-  object-position: 45% center;
-  transform: scale(1.04);
-}
-.character-card[href$="/pin-de-percedal"] img { object-position: 18% center; }
-.character-card[href$="/evangelyne"] img { object-position: 22% center; }
-.character-card[href$="/ruel-stroud"] img { object-position: 40% center; }
+
+
+
+
+
+
+
+
 .character-card[href$="/alibert"] img { object-position: 58% center; }
-.character-card[href$="/efrim"] img { object-position: center center; }
-.character-card[href$="/ereziah-melkewel"] img { object-position: 78% center; }
-.character-card[href$="/amalia-sheran-sharm"] img { object-position: 34% center; }
+
+
+
 .character-card[href$="/armant-sheran-sharm"] img { object-position: center center; }
-.character-card[href$="/arpagone"] img { object-position: 28% center; }
-.character-card[href$="/comte-harebourg"] img { object-position: 50% center; }
-.character-card[href$="/phaeris"] img { object-position: 50% center; }
-.character-card[href$="/glip"] img { object-position: 50% center; }
-.character-card[href$="/coqueline"] img { object-position: 50% center; }
+
+
+
+
+
 .character-card[href$="/kali"] img { object-position: 50% center; }
-.character-card[href$="/shinonome"] img { object-position: 50% center; }
-.character-card[href$="/dark-vlad"] img { object-position: 36% center; }
-.character-card[href$="/echo"] img { object-position: 50% center; }
-.character-card[href$="/bump"] img { object-position: 50% center; }
+
+
+
+
 .character-card[href$="/orgonax"] img { object-position: 50% center; }
-.character-card[href$="/sipho"] img { object-position: 50% center; }
-.character-card[href$="/ush-galesh"] img { object-position: 50% 18%; transform: scale(1); }
-.character-card[href$="/maskemane"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/balthazar"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/bethel-akarna"] img { object-position: 50% center; transform: scale(1); }
+
+
+
+
+
 .character-card[href$="/nimoda"] img { object-position: 50% center; }
-.character-card[href$="/nileza"] img { object-position: 72% center; }
-.character-card[href$="/yrehn"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/karn"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/elante"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/reines-de-bonta"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/prince-de-brakmar"] img { object-position: 50% center; transform: scale(1); }
+
+
+
+
+
+
 .character-card[href$="/rotalstrom"] img { object-position: 50% center; }
-.character-card[href$="/lokus"] img { object-position: 50% center; }
-.character-card[href$="/bakara-jurgen"] img { object-position: 50% center; }
-.character-card[href$="/jahash-jurgen"] img { object-position: 50% center; transform: scale(1); }
+
+
+
 .character-card[href$="/julith-abigor"] img { object-position: 50% center; transform: scale(1.02); }
-.character-card[href$="/lilotte"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/khan-karkass"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/klime"] img { object-position: 70% center; transform: scale(1); }
-.character-card[href$="/bolgrot"] img {
-  object-position: 18% 35%;
-  transform: scale(1.78);
-  transform-origin: 18% 35%;
-}
+
+
+
+
 .character-card[href$="/luis"] img { object-position: 50% center; }
-.character-card[href$="/atcham-crepin"] img { object-position: 23% center; }
+
 .character-card[href$="/belladone"] img { object-position: 47% 34%; }
 .character-card[href$="/chevalier-justice"] img { object-position: 34% center; }
-.character-card[href$="/roi-osamodas"] img { object-position: 42% center; }
+
 .character-card[href$="/roi-sheran-sharm"] img { object-position: center center; }
-.character-card[href$="/grande-deesse-eliatrope"] img { object-position: 50% center; }
-.character-card[href$="/ibago"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/lacrima"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/ladysally"] img { object-position: 50% center; transform: scale(1); }
+
+
+
+
 .character-card[href$="/lophapharo"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/yugo"] img { object-position: center center; }
-.character-card[href$="/adamai"] img { object-position: 50% 24%; transform: scale(1); }
-.character-card[href$="/grougaloragran"] img { object-position: 34% center; }
-.character-card[href$="/gruffon"] img { object-position: 60% center; transform: scale(0.96); }
-.character-card[href$="/ignemikhal"] img { object-position: center center; }
-.character-card[href$="/imagirorukam"] img { object-position: 22% center; transform: scale(1); }
-.character-card[href$="/pandiego-de-la-vega"] img { object-position: 48% center; }
-.character-card[href$="/aguabrial"] img { object-position: 75% center; }
-.character-card[href$="/grougalorasalar"] img { object-position: 16% center; }
-.character-card[href$="/dardondakal"] img { object-position: 70% center; }
-.character-card[href$="/dathura"] img { object-position: 70% center; }
-.character-card[href$="/pepavara"] img { object-position: 50% center; transform: scale(1); }
-.character-card[href$="/razeriane"] img { object-position: 48% 62%; transform: scale(1.28); }
-.character-card[href$="/bellodana"] img { object-position: 78% 62%; transform: scale(1.28); }
-.character-card[href$="/ogrest"] img { object-position: center 16%; transform: scale(1); }
-.character-card[href$="/toross-mordal"] img { object-position: 62% center; }
-.character-card[href$="/terrakourial"] img { object-position: 62% center; }
-.character-card[href$="/sylargh"] img { object-position: 76% center; transform: scale(1); }
-.character-card[href$="/aerafal"] img { object-position: center center; transform: scale(1); }
-.character-card[href$="/joris-jurgen"] img { object-position: 58% 32%; }
-.character-card[href$="/kerubim-crepin"] img { object-position: center center; }
-.character-card[href$="/lancedur"] img { object-position: 56% 34%; transform: scale(1); }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .character-card[href$="/chibi"] img { object-position: 56% center; }
 .character-card[href$="/cire-momore"] img { object-position: 50% 34%; }
-.character-card[href$="/nox"] img {
-  object-position: center center;
-  transform: translateY(-4%) scale(1.04);
-}
-.character-card[href$="/nora"] img { object-position: center center; }
-.character-card[href$="/qilby"] img { object-position: 48% center; }
-.character-card[href$="/oropo"] img { object-position: center center; transform: scale(1); }
-.character-card[href$="/agard"] img { object-position: center center; transform: scale(1); }
-.character-card[href$="/atone"] img { object-position: center center; transform: scale(1); }
+
+
+
+
+
+
 .character-card[href$="/biste"] img { object-position: center center; transform: scale(1); }
-.character-card[href$="/bouillon"] img { object-position: center center; transform: scale(1); }
+
 .character-card[href$="/cadence"] img { object-position: center center; transform: scale(1); }
 .character-card[href$="/chaille"] img { object-position: center center; transform: scale(1); }
-.character-card[href$="/desperia"] img { object-position: center center; transform: scale(1); }
+
 .character-card[href$="/mouche"] img { object-position: center center; transform: scale(1); }
-.character-card[href$="/ripulse"] img { object-position: center center; transform: scale(1); }
-.character-card[href$="/sidaire"] img { object-position: center center; transform: scale(1); }
-.character-card[href$="/elaine-encre-noir"] img { object-position: 23% center; transform: scale(1); }
-.character-card[href$="/percimol"] img { object-position: center center; }
+
+
+
+
 .character-card[href$="/grougaloragran"] .character-card-copy strong {
   font-size: clamp(0.68rem, 0.86vw, 0.84rem);
   letter-spacing: 0.08em;
@@ -2446,10 +2441,19 @@ body.character-biography-page .related-card:nth-child(n+5) {
   .chronologies-grid { grid-template-columns: 1fr; }
   .character-card { min-height: 430px; }
 }
-@media (max-width: 720px) {
+@media (max-width: 1320px) {
   .site-topbar { align-items: flex-start; flex-direction: column; gap: 0.65rem; }
   .character-hero { min-height: 70vh; }
   .character-hero-bg { background-position: center bottom; }
+  .hero-name {
+    max-width: min(100%, calc(100vw - 2.25rem));
+    font-size: 2.35rem;
+    line-height: 1.08;
+    letter-spacing: 0.045em;
+    white-space: normal;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
   .related-list { grid-template-columns: 1fr; }
   body.character-biography-page .related-card:nth-child(-n+2) { display: grid; }
   body.character-biography-page .related-card:nth-child(n+3) { display: none; }
@@ -2501,6 +2505,11 @@ body.character-biography-page .related-card:nth-child(n+5) {
 }
 
 @media (max-width: 390px) {
+  .hero-name {
+    font-size: 2.05rem;
+    letter-spacing: 0.035em;
+  }
+
   body.character-biography-page .related-card:nth-child(-n+1) {
     display: grid;
   }
@@ -2946,11 +2955,12 @@ body.character-overview-page .info-block::before {
   content: '';
   position: absolute;
   top: 0;
-  left: 0;
+  left: 50%;
   width: min(100%, 240px);
   height: 1px;
+  transform: translateX(-50%);
   background:
-    linear-gradient(90deg, rgba(201,168,76,0.38), rgba(201,168,76,0.08) 62%, transparent);
+    linear-gradient(90deg, transparent, rgba(201,168,76,0.38), transparent);
 }
 
 body.character-overview-page .info-label {
@@ -3350,24 +3360,16 @@ body.character-medoroziam .character-hero-bg {
 }
 
 /* Corrections ciblees des cartes apres ajout des nouveaux personnages. */
-.character-card[href$="/katar"] img {
-  object-position: 72% 18% !important;
-  transform-origin: 72% 18% !important;
-  transform: scale(1.04) !important;
-}
 
-.character-card[href$="/medoroziam"] img {
-  object-position: 22% 22% !important;
-  transform-origin: 22% 22% !important;
-  transform: scale(1.42) !important;
-}
+
+
 
 /* mobile-nav:start */
 .mobile-nav-toggle {
   display: none;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 1320px) {
   .site-topbar {
     display: grid !important;
     grid-template-columns: minmax(0, 1fr) auto;
@@ -4299,10 +4301,10 @@ body.character-lethaline-sigisbul .character-hero-bg {
 /* p2-search-only:start */
 body.characters-index-page.p2-page .character-tools {
   display: grid !important;
-  grid-template-columns: minmax(0, 1fr) !important;
+  grid-template-columns: minmax(220px, 1fr) auto auto !important;
   width: min(1220px, calc(100% - 2rem)) !important;
   min-height: 76px;
-  gap: 0 !important;
+  gap: clamp(0.65rem, 1.4vw, 1.1rem) !important;
   margin: 0 auto !important;
   padding: 0.7rem 0 !important;
   border: 0 !important;
@@ -4348,6 +4350,13 @@ body.characters-index-page.p2-page .character-search:focus-within {
   box-shadow: none !important;
 }
 
+body.characters-index-page.p2-page .p2-sort-button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  justify-self: end !important;
+}
+
 body.characters-index-page.p2-page .character-filters,
 body.characters-index-page.p2-page .p2-group-filters,
 body.characters-index-page.p2-page .p2-count {
@@ -4362,6 +4371,8 @@ body.characters-index-page.p2-page .character-card[hidden] {
   body.characters-index-page.p2-page .character-tools {
     width: min(100% - 1rem, 560px) !important;
     min-height: 0;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 0.55rem !important;
     padding: 0.8rem 0 !important;
   }
 
@@ -4373,6 +4384,11 @@ body.characters-index-page.p2-page .character-card[hidden] {
   body.characters-index-page.p2-page .character-search input {
     font-size: 0.76rem;
     letter-spacing: 0.22em;
+  }
+
+  body.characters-index-page.p2-page .p2-sort-button {
+    width: 100% !important;
+    justify-self: stretch !important;
   }
 }
 /* p2-search-only:end */

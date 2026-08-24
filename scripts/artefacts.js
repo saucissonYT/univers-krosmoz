@@ -26,6 +26,10 @@
     "objets/sceau-fulgurant.webp": "20260822-wakfu-objets"
   };
 
+  const IMAGE_PATH_OVERRIDES = {
+    "souvenir de dathura": "objets/dathura-souvenir.webp"
+  };
+
   const normalize = (value) => String(value || "")
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
@@ -36,8 +40,9 @@
   const canonicalName = (value) => normalize(value).replace(/^(?:le|la|les|l)\s+/, "");
   const localImagePath = (item) => {
     const category = item?.type === "a" ? "reliques" : "objets";
-    const slug = canonicalName(item?.name).replace(/\s+/g, "-");
-    const path = `${category}/${slug}.webp`;
+    const normalizedName = canonicalName(item?.name);
+    const slug = normalizedName.replace(/\s+/g, "-");
+    const path = IMAGE_PATH_OVERRIDES[normalizedName] || `${category}/${slug}.webp`;
     const version = IMAGE_VERSIONS[path];
     return `../../assets/artefacts/${path}${version ? `?v=${version}` : ""}`;
   };

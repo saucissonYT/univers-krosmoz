@@ -1118,7 +1118,7 @@ main {
   display: none;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 1320px) {
   .site-topbar {
     display: grid !important;
     grid-template-columns: minmax(0, 1fr) auto;
@@ -1312,7 +1312,7 @@ main {
 /* mobile-nav:end */
 
 /* mobile-menu-icon:start */
-@media (max-width: 720px) {
+@media (max-width: 1320px) {
   .mobile-nav-icon,
   .mobile-nav-icon::before,
   .mobile-nav-icon::after {
@@ -1533,5 +1533,21 @@ main {
   .chronology-switch-cube img,
   .chronology-switch-cube img.chronology-switch-transition {
     width: 96px !important;
+  }
+}
+
+/* ========================================
+   CADRAGE RESPONSIVE DES VISUELS ŒUVRES (FRISE)
+   Même système que l'index Œuvres : données dans data/oeuvres/works-crops.js
+   ======================================== */
+.krosmoz-timeline .timeline-card img {
+  object-position: var(--tl-crop-x, 50%) 50%;
+  translate: 0 var(--tl-crop-pan-y, 0%);
+  scale: var(--tl-crop-scale, 1);
+}
+
+@media (max-width: 720px) {
+  .krosmoz-timeline .timeline-card {
+    height: 232px;
   }
 }

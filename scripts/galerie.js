@@ -292,7 +292,8 @@
 
       return cards.map((card) => {
         const image = card.querySelector("img");
-        const source = normalizeGalleryPath(image?.getAttribute("src") || "");
+        // data-src = image originale conservée (le src peut pointer vers les crops générés)
+        const source = normalizeGalleryPath(image?.getAttribute("data-src") || image?.getAttribute("src") || "");
 
         if (!source.startsWith("assets/personnages/cartes/")) {
           return null;

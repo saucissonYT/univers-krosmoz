@@ -1,6 +1,8 @@
 https://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /index.html / 301
+/about/a-propos /pages/about/a-propos 301
+/about/a-propos.html /pages/about/a-propos 301
 /pages/about/a-propos.html /pages/about/a-propos 301
 /pages/chronologies/chronologie-historique.html /pages/chronologies/chronologie-historique 301
 /pages/chronologies/chronologie-oeuvres.html /pages/chronologies/chronologie-oeuvres 301
@@ -48,6 +50,8 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/groupes/mechasmes.html /pages/groupes/mechasmes 301
 /pages/groupes/necromes-biographie.html /pages/groupes/necromes-biographie 301
 /pages/groupes/necromes.html /pages/groupes/necromes 301
+/pages/groupes/cavaliers-eliocalypse-biographie.html /pages/groupes/cavaliers-eliocalypse-biographie 301
+/pages/groupes/cavaliers-eliocalypse.html /pages/groupes/cavaliers-eliocalypse 301
 /pages/groupes/roublards-biographie.html /pages/groupes/roublards-biographie 301
 /pages/groupes/roublards.html /pages/groupes/roublards 301
 /pages/groupes/sacrieurs-biographie.html /pages/groupes/sacrieurs-biographie 301
@@ -83,6 +87,7 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/groupes/groupes.html /personnages#groupes 301
 /pages/histoire/bestiale.html /pages/histoire/bestiale 301
 /pages/histoire/cire-momore.html /pages/histoire/cire-momore 301
+/pages/histoire/corbeau-noir.html /pages/histoire/corbeau-noir 301
 /pages/histoire/dofus-aux-tresors-kerubim.html /pages/histoire/dofus-aux-tresors-kerubim 301
 /pages/histoire/dofus-le-film.html /pages/histoire/dofus-le-film 301
 /pages/histoire/goultard-le-barbare.html /pages/histoire/goultard-le-barbare 301
@@ -98,11 +103,16 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/histoire/histoire-origines.html /pages/histoire/histoire-origines 301
 /pages/histoire/hyrkul-le-tendancieux.html /pages/histoire/hyrkul-le-tendancieux 301
 /pages/histoire/island-of-wakfu.html /pages/histoire/island-of-wakfu 301
+/pages/histoire/justice.html /pages/histoire/justice 301
 /pages/histoire/kerubim.html /pages/histoire/kerubim 301
 /pages/histoire/lancedur.html /pages/histoire/lancedur 301
+/pages/histoire/maskemane.html /pages/histoire/maskemane 301
 /pages/histoire/noximilien-horloger.html /pages/histoire/noximilien-horloger 301
 /pages/histoire/ogrest-la-legende.html /pages/histoire/ogrest-la-legende 301
+/pages/histoire/remington.html /pages/histoire/remington 301
 /pages/histoire/savara.html /pages/histoire/savara 301
+/pages/histoire/tangomango.html /pages/histoire/tangomango 301
+/pages/histoire/wakfu-la-grande-vague.html /pages/histoire/wakfu-la-grande-vague 301
 /pages/histoire/wakfu-oav-livre-1.html /pages/histoire/wakfu-oav-livre-1 301
 /pages/histoire/wakfu-oav-livre-2.html /pages/histoire/wakfu-oav-livre-2 301
 /pages/histoire/wakfu-oav-livre-3.html /pages/histoire/wakfu-oav-livre-3 301
@@ -121,9 +131,6 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/jeux/classique-dle.html /pages/jeux/classique-dle 301
 /pages/jeux/citation-dle.html /citation-dle 301
 /pages/jeux/splash-dle.html /splash-dle 301
-/quiz-dle.html /quiz-dle 301
-/jeux/quiz-dle.html /quiz-dle 301
-/pages/jeux/quiz-dle.html /quiz-dle 301
 /pages/jeux/repliques.html /citation-dle 301
 /pages/jeux/krosmoz-dle.html /classique-dle 301
 /pages/jeux/quiz-krosmoz.html /pages/jeux/quiz-krosmoz 301
@@ -335,6 +342,7 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/personnages/ruel-stroud.html /pages/personnages/ruel-stroud 301
 /pages/personnages/rushu.html /pages/personnages/rushu 301
 /pages/personnages/rosal.html /pages/personnages/rosal 301
+/pages/personnages/savara.html /pages/personnages/savara 301
 /pages/personnages/shinonome.html /pages/personnages/shinonome 301
 /pages/personnages/sidaire.html /pages/personnages/sidaire 301
 /pages/personnages/silouate.html /pages/personnages/silouate 301
@@ -488,6 +496,7 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/contact/contact /contact 301
 /pages/histoire/bestiale /pages/histoire/bestiale.html 200
 /pages/histoire/cire-momore /pages/histoire/cire-momore.html 200
+/pages/histoire/corbeau-noir /pages/histoire/corbeau-noir.html 200
 /pages/histoire/dofus-aux-tresors-kerubim /pages/histoire/dofus-aux-tresors-kerubim.html 200
 /pages/histoire/dofus-le-film /pages/histoire/dofus-le-film.html 200
 /pages/histoire/goultard-le-barbare /pages/histoire/goultard-le-barbare.html 200
@@ -503,11 +512,16 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/histoire/histoire-origines /pages/histoire/histoire-origines.html 200
 /pages/histoire/hyrkul-le-tendancieux /pages/histoire/hyrkul-le-tendancieux.html 200
 /pages/histoire/island-of-wakfu /pages/histoire/island-of-wakfu.html 200
+/pages/histoire/justice /pages/histoire/justice.html 200
 /pages/histoire/kerubim /pages/histoire/kerubim.html 200
 /pages/histoire/lancedur /pages/histoire/lancedur.html 200
+/pages/histoire/maskemane /pages/histoire/maskemane.html 200
 /pages/histoire/noximilien-horloger /pages/histoire/noximilien-horloger.html 200
 /pages/histoire/ogrest-la-legende /pages/histoire/ogrest-la-legende.html 200
+/pages/histoire/remington /pages/histoire/remington.html 200
 /pages/histoire/savara /pages/histoire/savara.html 200
+/pages/histoire/tangomango /pages/histoire/tangomango.html 200
+/pages/histoire/wakfu-la-grande-vague /pages/histoire/wakfu-la-grande-vague.html 200
 /pages/histoire/wakfu-oav-livre-1 /pages/histoire/wakfu-oav-livre-1.html 200
 /pages/histoire/wakfu-oav-livre-2 /pages/histoire/wakfu-oav-livre-2.html 200
 /pages/histoire/wakfu-oav-livre-3 /pages/histoire/wakfu-oav-livre-3.html 200
@@ -528,8 +542,6 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/jeux/classique-dle /pages/jeux/classique-dle.html 200
 /pages/jeux/citation-dle /citation-dle 301
 /pages/jeux/splash-dle /splash-dle 301
-/jeux/quiz-dle /quiz-dle 301
-/pages/jeux/quiz-dle /quiz-dle 301
 /pages/personnages/bowisse /pages/personnages/bowisse.html 200
 /pages/personnages/brouce-boulgoure /pages/personnages/brouce-boulgoure.html 200
 /pages/jeux/repliques /citation-dle 301
@@ -755,6 +767,7 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/personnages/ruel-stroud /pages/personnages/ruel-stroud.html 200
 /pages/personnages/rushu /pages/personnages/rushu.html 200
 /pages/personnages/rosal /pages/personnages/rosal.html 200
+/pages/personnages/savara /pages/personnages/savara.html 200
 /pages/personnages/shinonome /pages/personnages/shinonome.html 200
 /pages/personnages/sidaire /pages/personnages/sidaire.html 200
 /pages/personnages/silouate /pages/personnages/silouate.html 200
@@ -818,6 +831,8 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/groupes/mechasmes /pages/groupes/mechasmes.html 200
 /pages/groupes/necromes-biographie /pages/groupes/necromes-biographie.html 200
 /pages/groupes/necromes /pages/groupes/necromes.html 200
+/pages/groupes/cavaliers-eliocalypse-biographie /pages/groupes/cavaliers-eliocalypse-biographie.html 200
+/pages/groupes/cavaliers-eliocalypse /pages/groupes/cavaliers-eliocalypse.html 200
 /pages/groupes/roublards-biographie /pages/groupes/roublards-biographie.html 200
 /pages/groupes/roublards /pages/groupes/roublards.html 200
 /pages/groupes/sacrieurs-biographie /pages/groupes/sacrieurs-biographie.html 200
@@ -1047,6 +1062,8 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /mechasmes-biographie.html /pages/groupes/mechasmes-biographie 301
 /necromes.html /pages/groupes/necromes 301
 /necromes-biographie.html /pages/groupes/necromes-biographie 301
+/cavaliers-eliocalypse.html /pages/groupes/cavaliers-eliocalypse 301
+/cavaliers-eliocalypse-biographie.html /pages/groupes/cavaliers-eliocalypse-biographie 301
 /roublards.html /pages/groupes/roublards 301
 /roublards-biographie.html /pages/groupes/roublards-biographie 301
 /sacrieurs.html /pages/groupes/sacrieurs 301
@@ -1159,7 +1176,6 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /splash-dle.html /splash-dle 301
 /hazieff-taroun.html /pages/personnages/hazieff-taroun 301
 /splash-dle /pages/jeux/splash-dle.html 200
-/quiz-dle /pages/jeux/quiz-dle.html 200
 /hel-munster.html /pages/personnages/hel-munster 301
 /helioboros.html /pages/personnages/helioboros 301
 /repliques.html /citation-dle 301

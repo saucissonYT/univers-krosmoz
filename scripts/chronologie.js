@@ -310,6 +310,328 @@ const events = [
   }
 ];
 
+events.splice(0, events.length, ...[
+  {
+    era: "primitif",
+    date: "Origines",
+    title: "Naissance du Krosmoz",
+    preview: "La première danse de la Grande Déesse Éliatrope et du Grand Dragon donne naissance au Krosmoz.",
+    details: ["Premier grand événement de la chronologie.", "La Grande Déesse Éliatrope et le Grand Dragon créent le Krosmoz lors de leur première danse.", "Cet événement précède la mise en place d'Incarnam, d'Externam et des grands plans associés au cycle des âmes."],
+    href: "../histoire/histoire-origines",
+    image: "../../assets/histoire/illustrations/age-primitif-illu.webp",
+    alt: "Naissance du Krosmoz",
+    major: true
+  },
+  {
+    era: "primitif",
+    date: "Âge primordial",
+    title: "Incarnam et Externam",
+    preview: "Deux plans placés aux extrémités du cycle des âmes, sans datation connue pour leur mise en place.",
+    details: ["Aucune année connue pour leur mise en place.", "Prysmaradoth et Thanatena sont associés à leurs extrémités respectives."],
+    href: "../histoire/histoire-incarnam-externam",
+    image: "../../assets/histoire/illustrations/incarnam-externam.webp",
+    alt: "Incarnam et Externam",
+    major: true
+  },
+  {
+    era: "primitif",
+    date: "Âge primordial",
+    title: "Naissance du Nécromonde",
+    preview: "Toross Mordal réunit les six Dofus de son monde et transforme sa planète ravagée en Nécromonde.",
+    details: ["Date inconnue.", "Toross Mordal abuse des six Dofus de son monde.", "Sa planète et ses habitants deviennent les Nécromes, des millénaires avant l'invasion du Monde des Douze."],
+    href: "../histoire/histoire-necromonde",
+    image: "../../assets/regions/necromonde/necromonde.webp",
+    alt: "Paysage du Nécromonde",
+    major: true
+  },
+  {
+    era: "primitif",
+    date: "Âge primordial",
+    title: "Seconde Danse, naissance des Éliatropes",
+    preview: "La Grande Déesse Éliatrope et le Grand Dragon donnent naissance aux six Dofus Éliatropes.",
+    details: ["Aucune année canonique connue.", "L'événement appartient aux temps primordiaux du Krosmoz.", "Les six Premiers-Nés et leurs jumeaux dragons sont issus de cette union."],
+    href: "../histoire/histoire-seconde-danse-naissance-eliatropes",
+    image: "../../assets/histoire/illustrations/seconde-danse-naissance-eliatropes.webp",
+    alt: "Naissance des Éliatropes",
+    major: true
+  },
+  {
+    era: "primitif",
+    date: "Âge primordial",
+    title: "Bannissement de la Grande Déesse Éliatrope",
+    preview: "La Grande Déesse est condamnée par les Dieux et enfermée dans le Nécromonde.",
+    details: ["Aucune date précise.", "Le bannissement intervient après l'apparition de ses enfants.", "Il précède la quête de Nora et Efrim pour retrouver leur mère."],
+    href: "../histoire/histoire-bannissement-grande-deesse",
+    image: "../../assets/histoire/illustrations/bannissement-grande-deesse.webp",
+    alt: "Bannissement de la Grande Déesse Éliatrope",
+    major: true
+  },
+  {
+    era: "primitif",
+    date: "≈ -10 200",
+    title: "Première guerre Éliatropes-Méchasmes",
+    preview: "La guerre née autour d’Orgonax et de l’Éliacube force les Éliatropes à fuir à bord du Zinit.",
+    details: ["Ancienne datation de référence.", "La guerre commence autour de -10 201.", "L'exode à bord du Zinit est placé vers -10 200.", "Cette datation reste approximative depuis les nouvelles clarifications sur Qilby et Orgonax."],
+    href: "../histoire/histoire-premiere-guerre-eliatrope-mechasme",
+    image: "../../assets/histoire/illustrations/premiere-guerre-eliatrope-mechasme.webp",
+    alt: "Guerre entre Éliatropes et Méchasmes",
+    major: true
+  },
+  {
+    era: "primitif",
+    date: "≈ -10 000",
+    title: "Seconde guerre Éliatropes-Méchasmes",
+    preview: "Qilby provoque le retour des Méchasmes, les enfants sont envoyés dans Emrub et Nora ravage le monde.",
+    details: ["La vieille chronologie situe ces événements vers -10 000.", "Orgonax attaque la civilisation éliatrope.", "Les enfants sont envoyés dans Emrub.", "Nora déclenche finalement l'explosion qui ravage le monde."],
+    href: "../histoire/histoire-premiere-guerre-eliatrope-mechasme",
+    image: "../../assets/histoire/illustrations/premiere-guerre-eliatrope-mechasme.webp",
+    alt: "Guerre entre Éliatropes et Méchasmes",
+    major: true
+  },
+  {
+    era: "dofus",
+    date: "Âge 0",
+    title: "La Source, renaissance du futur Monde des Douze",
+    preview: "Osamodas découvre le monde ravagé et les Dieux utilisent six Dofus pour y faire germer la vie.",
+    details: ["Repère retenu pour la version récente du lore suivie par le site.", "L'ancienne chronologie plaçait cette renaissance vers -8 000.", "Les six Dofus Primordiaux sont réunis dans la Source."],
+    href: "../histoire/histoire-la-source",
+    image: "../../assets/histoire/illustrations/la-source.webp",
+    alt: "Les six Dofus Primordiaux",
+    major: true
+  },
+  {
+    era: "dofus",
+    date: "Âge 0",
+    title: "Grande Horloge de Xélor",
+    preview: "Xélor organise le temps à partir du rythme des Dofus Primordiaux.",
+    details: ["L'ancienne chronologie faisait de sa création l'an 0.", "Avec la nouvelle place donnée à la Source dans l'Âge 0, la date est indiquée comme indéterminée dans cette frise."],
+    href: "../histoire/histoire-grande-horloge-xelor",
+    image: "../../assets/histoire/illustrations/grande-horloge-xelor.webp",
+    alt: "Grande Horloge de Xélor",
+    major: true
+  },
+  {
+    era: "dofus",
+    date: "An 10",
+    title: "Naissance de Bolgrot",
+    preview: "Bolgrot naît en Descendre de l’an 10 à la suite du piège de Djaul impliquant Aguabrial.",
+    details: ["Djaul manipule Aguabrial par l'intermédiaire d'une Ondine.", "Le Dofus éclot et donne naissance à Bolgrot."],
+    href: "../histoire/histoire-bolgrot-premier-detenteur-6-dofus",
+    image: "../../assets/histoire/illustrations/bolgrot-premier-detenteur-6-dofus.webp",
+    alt: "Bolgrot affrontant Rykke Errel",
+    major: true
+  },
+  {
+    era: "dofus",
+    date: "1er Flovor 11",
+    title: "Sacrieur rejoint l'Inglorium",
+    preview: "Le Monde des Dix devient le Monde des Onze lorsque Sacrieur est reconnue parmi les grandes divinités.",
+    details: ["Son culte se développe durant la crise provoquée par Djaul.", "Son entrée au Panthéon transforme le Monde des Dix en Monde des Onze."],
+    href: "../histoire/histoire-monde-des-10-devient-monde-des-12",
+    image: "../../assets/histoire/illustrations/monde-des-10-devient-monde-des-12.webp",
+    alt: "Les grandes divinités du Monde des Douze",
+    major: true
+  },
+  {
+    era: "dofus",
+    date: "17 Martalo 12",
+    title: "Pandawa rejoint l'Inglorium",
+    preview: "Pandawa devient la douzième grande divinité et le Monde des Onze devient le Monde des Douze.",
+    details: ["Son culte devient suffisamment important pour rejoindre l'Inglorium.", "Son arrivée rétablit l'équilibre des Feux Draconiques."],
+    href: "../histoire/histoire-monde-des-10-devient-monde-des-12",
+    image: "../../assets/histoire/illustrations/monde-des-10-devient-monde-des-12.webp",
+    alt: "Les grandes divinités du Monde des Douze",
+    major: true
+  },
+  {
+    era: "dofus",
+    date: "12 Septange 24",
+    title: "Naissance de Brâkmar",
+    preview: "Djaul fonde officiellement Brâkmar en l’honneur de Rushu.",
+    details: ["La cité devient le grand foyer de l'influence démoniaque sur le Monde des Douze."],
+    href: "../histoire/histoire-aurore-pourpre",
+    image: "../../assets/histoire/illustrations/aurore-pourpre.webp",
+    alt: "Bonta et Brâkmar",
+    major: true
+  },
+  {
+    era: "dofus",
+    date: "3 Fraouctor 25",
+    title: "Naissance de Bonta",
+    preview: "Jiva, Menalt et Pouchecot fondent Bonta pour s’opposer à l’influence de Brâkmar.",
+    details: ["Bonta devient la cité opposée à Brâkmar dans l'équilibre politique et spirituel du Monde des Douze."],
+    href: "../histoire/histoire-aurore-pourpre",
+    image: "../../assets/histoire/illustrations/aurore-pourpre.webp",
+    alt: "Bonta et Brâkmar",
+    major: true
+  },
+  {
+    era: "dofus",
+    date: "An 130",
+    title: "Chute de Bolgrot",
+    preview: "Rykke Errel tue Bolgrot et les six Dofus Primordiaux sont découverts dans le corps du Dragon.",
+    details: ["Rykke Errel meurt lui aussi à l'issue du combat.", "Les six Dofus Primordiaux sont ensuite séparés et confiés à des gardiens."],
+    href: "../histoire/histoire-bolgrot-premier-detenteur-6-dofus",
+    image: "../../assets/histoire/illustrations/bolgrot-premier-detenteur-6-dofus.webp",
+    alt: "Bolgrot affrontant Rykke Errel",
+    major: true
+  },
+  {
+    era: "dofus",
+    date: "1er Septange 634",
+    title: "Jour Maudit",
+    preview: "Les sages découvrent la disparition des six Dofus Primordiaux.",
+    details: ["Date canonique précise.", "Les six œufs ne sont plus sous la garde de leurs protecteurs.", "La grande chasse aux Dofus commence."],
+    href: "../histoire/histoire-jour-maudit",
+    image: "../../assets/histoire/illustrations/jour-maudit.webp",
+    alt: "Nuit sur le Monde des Douze",
+    major: true
+  },
+  {
+    era: "dofus",
+    date: "An 788",
+    title: "Ogrest réunit les six Dofus Primordiaux",
+    preview: "Ogrest rassemble les six Dofus Primordiaux, prélude immédiat au Chaos.",
+    details: ["La réunion des six œufs élève Ogrest à une puissance capable de défier les plus grandes forces du monde.", "Cet événement précède directement le cataclysme de l'an 789."],
+    href: "../histoire/histoire-chaos-ogrest",
+    image: "../../assets/histoire/illustrations/chaos-ogrest.webp",
+    alt: "Ogrest au milieu d'une tempête",
+    major: true
+  },
+  {
+    era: "dofus",
+    date: "An 789",
+    title: "Chaos d'Ogrest",
+    preview: "Dathura disparaît, Ogrest se réfugie au sommet du Zinit et ses larmes engloutissent le monde.",
+    details: ["Le Chaos marque la fin de l'Âge des Dofus.", "Il ouvre l'Ère du Wakfu."],
+    href: "../histoire/histoire-chaos-ogrest",
+    image: "../../assets/histoire/illustrations/chaos-ogrest.webp",
+    alt: "Ogrest au milieu d'une tempête",
+    major: true
+  },
+  {
+    era: "wakfu",
+    date: "An 981",
+    title: "Retour des Éliatropes, saison 1",
+    preview: "Yugo découvre ses origines, rencontre Adamaï et affronte Nox.",
+    details: ["Début de l'épopée de Yugo.", "La saison révèle son lien avec les Éliatropes et son frère dragon Adamaï."],
+    href: "../histoire/histoire-retour-des-eliatropes",
+    image: "../../assets/histoire/illustrations/retour-des-eliatropes.webp",
+    alt: "Yugo utilisant un portail de Wakfu",
+    major: true
+  },
+  {
+    era: "wakfu",
+    date: "An 982",
+    title: "Retour des Éliatropes, saison 2",
+    preview: "Chibi et Grougaloragran renaissent, Qilby est libéré et les enfants d’Emrub sont découverts.",
+    details: ["Yugo découvre l'existence des enfants éliatropes préservés dans Emrub.", "Qilby révèle une partie de la vérité sur l'ancien peuple."],
+    href: "../histoire/histoire-retour-des-eliatropes",
+    image: "../../assets/histoire/illustrations/retour-des-eliatropes.webp",
+    alt: "Yugo utilisant un portail de Wakfu",
+    major: true
+  },
+  {
+    era: "wakfu",
+    date: "≈ 988-989",
+    title: "Fin du Chaos d'Ogrest",
+    preview: "Yugo, Tristepin et Otomaï affrontent Ogrest au sommet du Zinit et mettent fin au Chaos.",
+    details: ["La chronologie disponible hésite encore entre 988 et 989.", "Otomaï libère Ogrest de l'influence des Dofus Primordiaux.", "Yugo détourne le Zinit vers la Shukrute."],
+    href: "../histoire/histoire-fin-du-chaos-ogrest",
+    image: "../../assets/histoire/illustrations/fin-du-chaos-ogrest.webp",
+    alt: "Ogrest redevenu petit devant les Dofus",
+    major: true
+  },
+  {
+    era: "wakfu",
+    date: "≈ 988-989",
+    title: "Naissance des Éliotropes",
+    preview: "Yugo utilise les six Dofus Éliatropes contre Ogrest et crée accidentellement les Éliotropes.",
+    details: ["Les Éliotropes sont projetés dans le passé.", "Ils existent historiquement avant leur propre création."],
+    href: "../histoire/histoire-naissance-des-eliotropes",
+    image: "../../assets/histoire/illustrations/naissance-des-eliotropes.webp",
+    alt: "Éliotropes lumineux autour de Yugo",
+    major: true
+  },
+  {
+    era: "wakfu",
+    date: "An 991",
+    title: "Oropo, dernier Éliotrope démasqué",
+    preview: "L’identité d’Oropo est révélée et sa dimension s’effondre.",
+    details: ["Événements de la saison 3.", "Oropo révèle qu'il est le dernier Éliotrope.", "La dimension d'Oropo est détruite."],
+    href: "../histoire/histoire-oropo-dernier-eliotrope",
+    image: "../../assets/histoire/illustrations/oropo-dernier-eliotrope.webp",
+    alt: "Oropo entouré d'énergie turquoise",
+    major: true
+  },
+  {
+    era: "wakfu",
+    date: "An 991",
+    title: "Invasion des Nécromes",
+    preview: "Toross Mordal mène l’invasion du Monde des Douze et la bataille du Royaume Sadida éclate.",
+    details: ["Événements de la saison 4.", "La Grande Déesse revient.", "Toross exploite le lien entre Nora et Efrim.", "Sadidas et Éliatropes combattent ensemble."],
+    href: "../histoire/histoire-invasion-des-necromes",
+    image: "../../assets/histoire/illustrations/invasion-des-necromes.webp",
+    alt: "Armée de Nécromes",
+    major: true
+  },
+  {
+    era: "wakfu",
+    date: "≈ 991",
+    title: "Retour du Comte Harebourg, saison 5",
+    preview: "Harebourg revient fusionné avec l’Éliacube et Frigost reprend une campagne de conquête.",
+    details: ["La saison 5 se déroule après l'invasion des Nécromes et avant le manga La Grande Vague.", "Son année exacte n'est pas encore officiellement fixée.", "France Télévisions confirme la continuité et le retour d'Harebourg fusionné avec l'Éliacube."],
+    href: "../histoire/histoire-retour-comte-harebourg-eliacube",
+    image: "../../assets/histoire/illustrations/retour-comte-harebourg-eliacube.webp",
+    alt: "Le Comte Harebourg baigné dans une énergie bleue",
+    major: true
+  },
+  {
+    era: "wakfu",
+    date: "≈ 991-992",
+    title: "Wakfu, La Grande Vague",
+    preview: "Le manga débute après la saison 5 et prépare les tensions menant au futur cataclysme.",
+    details: ["Il s'agit ici de l'histoire du manga, pas encore du cataclysme du même nom.", "L'année précise n'est pas encore verrouillée."],
+    href: "../histoire/wakfu-la-grande-vague",
+    image: "../../assets/oeuvres/wakfu-grande-vague-showcase.webp",
+    alt: "Wakfu La Grande Vague",
+    major: true
+  },
+  {
+    era: "waven",
+    date: "≈ An 1000",
+    title: "La Grande Vague, le cataclysme",
+    preview: "La montée des eaux engloutit une nouvelle partie du Monde des Douze et ouvre le Monde d’Après.",
+    details: ["Meilleure datation actuelle.", "Waven se déroule en 1010 et un repère en jeu situe la Grande Vague dix ans auparavant.", "La cause exacte du cataclysme reste inconnue."],
+    href: "../histoire/histoire-la-grande-vague",
+    image: "../../assets/histoire/illustrations/la-grande-vague.webp",
+    alt: "Immense vague dominant une cité",
+    major: true
+  },
+  {
+    era: "waven",
+    date: "An 1010",
+    title: "Ère de Waven",
+    preview: "Le jeu situe explicitement son époque en 1010, dans le monde submergé issu de la Grande Vague.",
+    details: ["Le Monde des Douze est largement submergé.", "Les survivants vivent dans un monde d'îles, de Havres et de territoires reconstruits."],
+    href: "../histoire/histoire-ere-du-waven",
+    image: "../../assets/histoire/illustrations/waven-illu.webp",
+    alt: "Illustration de l'Ère de Waven",
+    major: true
+  },
+  {
+    era: "waven",
+    date: "Ère du Waven",
+    title: "L'Ère de la Piraterie",
+    preview: "Les survivants explorent les mers et les ruines englouties dans un monde devenu archipel.",
+    details: ["Les anciennes routes terrestres ont disparu.", "La navigation, les refuges et l'exploration façonnent le Monde d'Après."],
+    href: "../histoire/histoire-ere-piraterie",
+    image: "../../assets/histoire/illustrations/ere-piraterie.webp",
+    alt: "Navire traversant des ruines englouties",
+    major: true
+  }
+]);
+
 // Cartes « fiche Histoire » liées à certains événements de la frise.
 const historyCards = [
   {
@@ -369,6 +691,14 @@ const historyCards = [
 ];
 
 function getHistoryCard(event) {
+  if (event.href) {
+    return {
+      href: event.href,
+      image: event.image || ERA_FALLBACK_IMAGES[event.era] || '../../assets/chronologie/bg-wakfu.webp',
+      alt: event.alt || event.title
+    };
+  }
+
   const title = normalizeText(event.title);
   return historyCards.find(card => card.match(title)) || null;
 }
@@ -393,7 +723,7 @@ const EVENT_IMAGES = {
   'Naissance du Nécromonde': '../../assets/regions/necromonde/necromonde.webp',
   'Renaissance du Monde': '../../assets/histoire/illustrations/age-primitif-illu.webp',
   'Ère Mythique — Peuplement & Légendes': '../../assets/histoire/illustrations/age-primitif-illu.webp',
-  "Création du Temps — L'Horloge Divine": '../../assets/histoire/illustrations/dofus-illu.webp',
+  "Création du Temps — L'Horloge Divine": '../../assets/personnages/dieu-xelor.webp',
   'Manigances de Djaul': '../../assets/histoire/illustrations/aurore-pourpre.webp',
   'Grandes Guerres & Âge des Héros': '../../assets/histoire/illustrations/dofus-illu.webp',
   'Royaumes & Désastres': '../../assets/histoire/illustrations/dofus-illu.webp',
@@ -406,16 +736,16 @@ const EVENT_IMAGES = {
   'Retour des Éliatropes & Confrérie du Tofu': '../../assets/histoire/illustrations/wakfu-illu.webp',
   'Mont Zinit & Dimensions': '../../assets/histoire/illustrations/wakfu-illu.webp',
   'Un Jour Sans Fin': '../../assets/histoire/illustrations/wakfu-illu.webp',
-  'Saisons 1 & 2 de Wakfu': '../../assets/histoire/illustrations/wakfu-illu.webp',
-  'OAV Wakfu — Yugo Dieu': '../../assets/histoire/illustrations/wakfu-illu.webp',
-  'Saison 3 — Guerre contre la Fratrie': '../../assets/histoire/illustrations/wakfu-illu.webp',
-  'Retour de la Grande Déesse Éliatrope': '../../assets/histoire/illustrations/wakfu-illu.webp',
-  "Saison 4 — L'Invasion des Nécromes": '../../assets/histoire/illustrations/wakfu-illu.webp',
-  "Saison 5 — La Revanche du Comte Harebourg": '../../assets/histoire/illustrations/wakfu-illu.webp',
-  'Wakfu — La Grande Vague': '../../assets/histoire/illustrations/la-source.webp',
-  'Évènements du MMO Waven': '../../assets/histoire/illustrations/waven-illu.webp',
-  'Lancedur — Fin de la Malédiction': '../../assets/histoire/illustrations/waven-illu.webp',
-  "Bestiale : Yrehn et l'élante": '../../assets/histoire/illustrations/waven-illu.webp',
+  'Saisons 1 & 2 de Wakfu': '../../assets/oeuvres/wakfu-saison-2.webp',
+  'OAV Wakfu — Yugo Dieu': '../../assets/oeuvres/wakfu-oav-livre-1.webp',
+  'Saison 3 — Guerre contre la Fratrie': '../../assets/oeuvres/wakfu-saison-3.webp',
+  'Retour de la Grande Déesse Éliatrope': '../../assets/personnages/grande-deesse.webp',
+  "Saison 4 — L'Invasion des Nécromes": '../../assets/oeuvres/wakfu-saison-4.webp',
+  "Saison 5 — La Revanche du Comte Harebourg": '../../assets/oeuvres/wakfu-saison-5.webp',
+  'Wakfu — La Grande Vague': '../../assets/oeuvres/wakfu-grande-vague-showcase.webp',
+  'Évènements du MMO Waven': '../../assets/oeuvres/waven-jeu.webp',
+  'Lancedur — Fin de la Malédiction': '../../assets/oeuvres/lancedur.webp',
+  "Bestiale : Yrehn et l'élante": '../../assets/oeuvres/bestiale.webp',
   "L'Ère de la Piraterie": '../../assets/histoire/illustrations/ere-piraterie.webp',
   'Coming Soon…': '../../assets/histoire/illustrations/waven-illu.webp'
 };

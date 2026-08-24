@@ -24,7 +24,7 @@ const works = [
     href: '../histoire/island-of-wakfu',
     image: '../../assets/oeuvres/island-of-wakfu.webp',
     linkLabel: 'Fiche',
-    preview: 'Jeu situe aux origines du Krosmoz.',
+    preview: 'Un jeu situé 10 000 ans avant l\'ère des Douze, explorant les origines du peuple Éliatrope et les prémices du Krosmoz.',
     details: ['Fiche accessible depuis la chronologie des œuvres.'],
     major: true
   },
@@ -36,7 +36,7 @@ const works = [
     href: '../histoire/goultard-le-barbare',
     image: '../../assets/personnages/GOULTARD.webp',
     linkLabel: 'Fiche',
-    preview: 'Récit animé placé dans les premiers grands mythes du Krosmoz.',
+    preview: 'La chute d\'un guerrier Iop légendaire. Possédé par Médoroziam après le massacre de sa famille, Goultard devient Dark Vlad.',
     details: ['Lien associé à l’icône écran avec symbole play.'],
     major: true
   },
@@ -49,7 +49,7 @@ const works = [
     href: '../histoire/hyrkul-le-tendancieux',
     image: '../../assets/personnages/HYRKUL.webp',
     linkLabel: 'Fiche',
-    preview: 'Récit webtoon autour de la légende d’Hyrkul.',
+    preview: 'Lukryh, rejeté par les siens, trouve refuge à Brâkmar où il devient le champion d\'une cité impitoyable pendant la Guerre des Cités.',
     details: ['Fiche dédiée à Hyrkul le Tendancieux.']
   },
   {
@@ -60,7 +60,7 @@ const works = [
     href: '../histoire/cire-momore',
     image: '../../assets/personnages/cire-momore.webp',
     linkLabel: 'Fiche',
-    preview: 'Récit webtoon consacré à la malédiction de Cire Momore.',
+    preview: 'Gustav Bauer, peintre de la reine Éphèdre, tombe amoureux de sa fille Lysmée. Leur amour interdit conduit à la naissance du gardien maudit Cire Momore.',
     details: ['Fiche dédiée à Cire Momore.']
   },
   {
@@ -68,8 +68,11 @@ const works = [
     date: 'Premiers récits Dofus',
     title: 'Dofus Monster - Le Dragon Cochon',
     type: 'Webtoon',
+    href: '../histoire/dofus-monster-dragon-cochon',
+    linkLabel: 'Fiche',
     linkType: 'webtoon',
-    preview: 'Episode Dofus Monster centre sur le Dragon Cochon.',
+    image: '../../assets/oeuvres/dofus-monster-dragon-cochon.webp',
+    preview: 'Le Dragon Cochon protège les siens en créant un refuge souterrain, mais l\'arrivée d\'un jeune Sacrieur transforme l\'asile en tragédie.',
     details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
   {
@@ -77,8 +80,11 @@ const works = [
     date: 'Premiers récits Dofus',
     title: 'Dofus Monster - Sphincter Cell',
     type: 'Webtoon',
+    href: '../histoire/dofus-monster-sphincter-cell',
+    linkLabel: 'Fiche',
     linkType: 'webtoon',
-    preview: 'Episode Dofus Monster centre sur Sphincter Cell.',
+    image: '../../assets/oeuvres/dofus-monster-sphincter-cell.webp',
+    preview: 'Sphincter Cell se rebelle contre Ali Grothor, tyran des égouts de Bonta. Sa quête pour libérer les rats le mènera jusqu\'aux Lunettes Trois Dés.',
     details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
   {
@@ -89,16 +95,31 @@ const works = [
     href: '../histoire/kerubim',
     image: '../../assets/oeuvres/kerubim.webp',
     linkLabel: 'Fiche',
-    preview: 'Récit webtoon dédié à Kérubim Crépin.',
+    preview: 'Kérubim Crépin infiltre Lombrocorp pour une mission périlleuse, mettant à l\'épreuve son expérience d\'aventurier légendaire d\'Astrub.',
     details: ['Fiche dédiée à Kérubim.']
+  },
+  {
+    era: 'dofus',
+    date: 'Premiers récits Dofus',
+    title: 'Dofus Monster - Le Chêne Mou',
+    type: 'Webtoon',
+    href: '../histoire/dofus-monster-chene-mou',
+    linkLabel: 'Fiche',
+    linkType: 'webtoon',
+    image: '../../assets/oeuvres/dofus-monster-chene-mou.webp',
+    preview: 'Un arbre se déracine pour sauver une enfant en danger, mais un Rubis Fertile le consume et le transforme en gardien immortel de la forêt d\'Amakna.',
+    details: ['Lien associé à l\'icône smartphone avec point blanc.']
   },
   {
     era: 'dofus',
     date: 'Premiers récits Dofus',
     title: 'Dofus Monster - Le Chevalier Noir',
     type: 'Webtoon',
+    href: '../histoire/dofus-monster-chevalier-noir',
+    linkLabel: 'Fiche',
     linkType: 'webtoon',
-    preview: 'Episode Dofus Monster autour du Chevalier Noir.',
+    image: '../../assets/oeuvres/dofus-monster-chevalier-noir.webp',
+    preview: 'Cinq frères adoptés, des Tourmenteurs forgés par leur père. La chute d\'une famille qui transforma Ténèbre en Chevalier Noir.',
     details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
   {
@@ -106,81 +127,107 @@ const works = [
     date: 'Âge des Dofus',
     title: 'Dofus Monster - Nomekop',
     type: 'Webtoon',
+    href: '../histoire/dofus-monster-nomekop',
+    linkLabel: 'Fiche',
     linkType: 'webtoon',
-    preview: 'Episode Dofus Monster centre sur Nomekop.',
+    image: '../../assets/oeuvres/webtoons/dofus-monster-nomekop.webp',
+    preview: 'Un jeune Ecaflip prêt à tout pour gagner le cœur de sa bien-aimée, une compétition truquée, deux ans de captivité et la naissance du chef des Bandits de Cania.',
     details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
   {
     era: 'dofus',
     date: 'Âge des Dofus',
     title: 'Ogrest - Épisodes 1 à 8',
+    href: '../histoire/ogrest-episodes-1-a-8',
+    linkLabel: 'Fiche',
     type: 'Webtoon',
     linkType: 'webtoon',
-    preview: 'Premiers episodes webtoon autour d Ogrest.',
+    image: '../../assets/oeuvres/webtoons/ogrest-tome-1.webp',
+    preview: 'Le premier contact d\'Ogrest avec un Dofus Primordial, l\'amour pour Dathura, et le début d\'une chute orchestrée par la Fratrie des Oubliés.',
     details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
   {
     era: 'dofus',
     date: 'Âge des Dofus',
     title: 'Dofus Arena',
-    type: 'Webtoon',
+    type: 'Game',
     linkType: 'webtoon',
-    preview: 'Œuvre dérivée de lu{2019}univers DOFUS Arena.',
-    details: ['Lien associé à l’icône smartphone avec point blanc.']
+    href: '../histoire/dofus-arena',
+    image: '../../assets/oeuvres/webtoons/dofus-arena.webp',
+    linkLabel: 'Fiche',
+    preview: "L'histoire des Démons des Heures, de l'Hormonde et des arènes intemporelles.",
+    details: ['Fiche dédiée à Dofus Arena.']
+  },
+  {
+    era: 'dofus',
+    date: 'Âge des Dofus',
+    title: 'Krosmaga',
+    type: 'Game',
+    linkType: 'webtoon',
+    href: '../histoire/krosmaga',
+    image: '../../assets/oeuvres/krosmaga.webp',
+    linkLabel: 'Fiche',
+    preview: "Le jeu divin imaginé par Ecaflip où les dieux s'affrontent à travers les légendes du Krosmoz.",
+    details: ['Fiche dédiée à Krosmaga.']
   },
   {
     era: 'dofus',
     date: 'Âge des Dofus',
     title: 'Dofus Monster - Zatoishwan',
+    href: '../histoire/dofus-monster-zatoishwan',
+    linkLabel: 'Fiche',
     type: 'Webtoon',
     linkType: 'webtoon',
-    preview: 'Episode Dofus Monster centre sur Zatoishwan.',
+    image: '../../assets/oeuvres/webtoons/dofus-monster-zatoishwan.webp',
+    preview: 'Dans l\'Hormonde, dimension intemporelle gouvernée par les Démons des Heures, des guerriers de toutes les époques s\'affrontent sans fin.',
     details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
   {
     era: 'dofus',
     date: 'Âge des Dofus',
     title: 'Dofus Monster - Brumen Tinctorias',
+    href: '../histoire/dofus-monster-brumen-tinctorias',
+    linkLabel: 'Fiche',
     type: 'Webtoon',
     linkType: 'webtoon',
-    preview: 'Episode Dofus Monster centre sur Brumen Tinctorias.',
+    image: '../../assets/oeuvres/dofus-monster-brumen-tinctorias.webp',
+    preview: 'Brumen Tinctorias, guérisseur de génie, est prêt à tout pour ressusciter celle qu\'il aimait, quitte à devenir l\'un des criminels les plus recherchés des Landes de Sidimote.',
     details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
   {
     era: 'dofus',
     date: 'Âge des Dofus',
     title: 'Dofus Pets',
-    type: 'Webtoon',
-    linkType: 'webtoon',
-    preview: 'Œuvre liée aux familiers de lu{2019}univers DOFUS.',
+    href: '../histoire/dofus-pets',
+    linkLabel: 'Fiche',
+    type: 'Game',
+    linkType: 'game',
+    image: '../../assets/oeuvres/dofus-pets.webp',
+    preview: 'Le jeu mobile dédié aux familiers de l\'univers DOFUS, mêlant collection, élevage et combats dans des arènes colorées.\'univers DOFUS.',
     details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
   {
     era: 'dofus',
     date: 'Âge des Dofus',
     title: 'Dofus Monster - Firefoux',
+    href: '../histoire/dofus-monster-firefoux',
+    linkLabel: 'Fiche',
     type: 'Webtoon',
     linkType: 'webtoon',
-    preview: 'Episode Dofus Monster centre sur Firefoux.',
+    image: '../../assets/oeuvres/webtoons/dofus-monster-firefoux.webp',
+    preview: 'Deux frères manipulés par un père paranoïaque et un fantôme vengeur. Bob refuse de devenir l\'instrument d\'une guerre qu\'il n\'a pas choisie.',
     details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
   {
     era: 'dofus',
     date: 'Âge des Dofus',
     title: 'Dofus - Manga',
+    href: '../histoire/dofus-manga',
+    linkLabel: 'Fiche',
     type: 'Manga',
     linkType: 'webtoon',
-    preview: 'Manga DOFUS ajouté dans la chronologie des œuvres.',
+    preview: 'Arty, un jeune berger Féca qui ignore être un dragon né du Dofus Pourpre, est entraîné dans une guerre qui embrasera Bonta, Brâkmar et le panthéon.',
     details: ['Lien associé aux supports de lecture.']
-  },
-  {
-    era: 'dofus',
-    date: 'Âge des Dofus',
-    title: 'Dofus',
-    type: 'Webtoon',
-    linkType: 'webtoon',
-    preview: 'Adaptation ou récit DOFUS signalé par l’icône webtoon.',
-    details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
   {
     era: 'dofus',
@@ -190,7 +237,7 @@ const works = [
     href: '../histoire/dofus-aux-tresors-kerubim',
     image: '../../assets/oeuvres/dofus-aux-tresors-kerubim.webp',
     linkLabel: 'Fiche',
-    preview: 'Série animée autour des souvenirs, trésors et aventures de Kérubim.',
+    preview: 'Kerubim Crépin, vieil Ecaflip installé à Astrub avec Joris, raconte ses souvenirs d\'aventures à travers les objets de sa boutique.',
     details: ['Fiche dédiée à Aux trésors de Kérubim.']
   },
   {
@@ -201,7 +248,7 @@ const works = [
     href: '../histoire/dofus-le-film',
     image: '../../assets/oeuvres/dofus-le-film.webp',
     linkLabel: 'Fiche',
-    preview: 'Film DOFUS autour de Joris, Julith et la cité de Bonta.',
+    preview: 'L\'histoire de Joris et la découverte de ses véritables origines. Entre le Dofus Ébène, Julith, Jahash et la cité de Bonta.',
     details: ['Fiche dédiée à Dofus le film.']
   },
   {
@@ -212,7 +259,7 @@ const works = [
     href: '../histoire/welsh-shedar',
     image: '../../assets/oeuvres/welsh-shedar.webp',
     linkLabel: 'Fiche',
-    preview: 'Œuvre à venir autour de Welsh, Shedar et Zabelle Sheran Sharm.',
+    preview: 'Une prophétie ancienne, une reine tyrannique, un dragon noir et un jeune cuisinier lié au destin du Monde des Douze.',
     details: ['Fiche dédiée à Welsh & Shedar.']
   },
   {
@@ -220,6 +267,8 @@ const works = [
     date: 'Âge des Dofus',
     title: 'Dofus',
     type: 'Game',
+    href: '../histoire/dofus-mmo',
+    linkLabel: 'Fiche',
     linkType: 'launcher',
     preview: "Le MMORPG DOFUS, point d'entrée majeur de l'Âge des Dofus.",
     details: ['Lien associé à l’icône game.'],
@@ -229,9 +278,12 @@ const works = [
     era: 'dofus',
     date: 'Âge des Dofus',
     title: 'La BD officielle du film DOFUS - Julith & Jahash 1/2',
+    href: '../histoire/julith-jahash-bd',
+    linkLabel: 'Fiche',
     type: 'Webtoon',
     linkType: 'webtoon',
-    preview: 'Récit lié au film DOFUS : Livre 1 - Julith.',
+    image: '../../assets/oeuvres/webtoons/dofus-bd-julith-jahash.webp',
+    preview: 'Le MMORPG fondateur du Krosmoz, où des millions d\'aventuriers parcourent le Monde des Douze en quête des légendaires Dofus.',
     details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
   {
@@ -240,7 +292,8 @@ const works = [
     title: 'Les Dessous de Dofus',
     type: 'Webtoon',
     linkType: 'webtoon',
-    preview: 'Œuvre dérivée explorant les coulisses et récits de DOFUS.',
+    image: '../../assets/oeuvres/webtoons/les-dessous-de-dofus.webp',
+    preview: 'Une plongée dans les secrets de création de l\'univers DOFUS, dévoilant coulisses, concepts et récits jamais racontés.',
     details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
   {
@@ -248,8 +301,11 @@ const works = [
     date: 'Âge des Dofus',
     title: 'Dofus Monster - Moon',
     type: 'Webtoon',
+    href: '../histoire/dofus-monster-moon',
+    linkLabel: 'Fiche',
     linkType: 'webtoon',
-    preview: 'Episode Dofus Monster centre sur Moon.',
+    image: '../../assets/oeuvres/webtoons/dofus-monster-moon.webp',
+    preview: 'Un jeune singe insouciant, un marteau magique volé, une prophétie absurde et la naissance involontaire du souverain de l\'île de Moon.',
     details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
   {
@@ -258,7 +314,8 @@ const works = [
     title: 'Pandala',
     type: 'Webtoon',
     linkType: 'webtoon',
-    preview: 'Récit webtoon autour de Pandala.',
+    image: '../../assets/oeuvres/webtoons/pandala.webp',
+    preview: 'Bienvenue à Pandala, l\'île des Pandawas, où traditions ancestrales, vapeurs d\'alcool et maladresses explosives rythment le quotidien.',
     details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
   {
@@ -266,8 +323,11 @@ const works = [
     date: 'Âge des Dofus',
     title: 'Dofus Monster - Wa Wabbit',
     type: 'Webtoon',
+    href: '../histoire/dofus-monster-wa-wabbit',
+    linkLabel: 'Fiche',
     linkType: 'webtoon',
-    preview: 'Episode Dofus Monster centre sur le Wa Wabbit.',
+    image: '../../assets/oeuvres/webtoons/dofus-monster-wa-wabbit.webp',
+    preview: 'Bouwfe, un Wabbit ambitieux, détourne une prophétie pour prendre le pouvoir. Meurtre, trahison et tyrannie sur l\'île aux Wabbits.',
     details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
   {
@@ -275,17 +335,23 @@ const works = [
     date: 'Âge des Dofus',
     title: 'Dofus Monster - Koulosse',
     type: 'Webtoon',
+    href: '../histoire/dofus-monster-koulosse',
+    linkLabel: 'Fiche',
     linkType: 'webtoon',
-    preview: 'Episode Dofus Monster centre sur Koulosse.',
+    image: '../../assets/oeuvres/webtoons/dofus-monster-koulosse.webp',
+    preview: 'Un mensonge devenu légende : un Koalak fusionné avec un Craqueleur donne naissance au gardien terrifiant de la Montagne des Koalaks.',
     details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
   {
     era: 'dofus',
     date: 'Transition vers le Wakfu',
     title: 'Ogrest - Épisodes 9 à 24',
+    href: '../histoire/ogrest-episodes-9-a-24',
+    linkLabel: 'Fiche',
     type: 'Webtoon',
     linkType: 'webtoon',
-    preview: 'Suite des episodes webtoon autour d Ogrest.',
+    image: '../../assets/oeuvres/webtoons/ogrest-tome-2.webp',
+    preview: 'La disparition de Dathura pousse Ogrest à quitter son île. Seul à Bonta, il découvre un monde qu\'il ne connaît pas.',
     details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
   {
@@ -294,7 +360,7 @@ const works = [
     title: 'One More Gate: A Wakfu Legend',
     type: 'Game',
     linkType: 'launcher',
-    preview: 'Jeu situé dans les légendes du Krosmoz.',
+    preview: 'Un jeu de deck-building roguelite explorant les légendes du Krosmoz aux côtés de héros emblématiques de la saga WAKFU.',
     details: ['Lien associé à l’icône game.'],
     major: true
   },
@@ -313,9 +379,12 @@ const works = [
     era: 'dofus',
     date: 'Transition vers le Wakfu',
     title: 'Ogrest - Épisodes 25 à 35',
+    href: '../histoire/ogrest-episodes-25-a-35',
+    linkLabel: 'Fiche',
     type: 'Webtoon',
     linkType: 'webtoon',
-    preview: 'Derniere partie DOFUS des episodes webtoon autour d Ogrest.',
+    image: '../../assets/oeuvres/webtoons/ogrest-tome-3.webp',
+    preview: 'Le tournoi de Frigost : Ogrest devient le champion de Ramona face à la Fratrie, sans comprendre qu\'il accomplit leur plan.',
     details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
 
@@ -323,18 +392,24 @@ const works = [
     era: 'wakfu',
     date: 'Debut de l ère Wakfu',
     title: 'Ogrest - Épisodes 36 à 43',
+    href: '../histoire/ogrest-episodes-36-a-43',
+    linkLabel: 'Fiche',
     type: 'Webtoon',
     linkType: 'webtoon',
-    preview: 'Épisodes webtoon places apres le Chaos d Ogrest.',
+    image: '../../assets/oeuvres/webtoons/ogrest-tome-4.webp',
+    preview: 'Après 123 ans dans la glace, Ogrest se réveille dans un monde qui le considère comme un monstre. Récupérant les Dofus un par un, il prépare sans le savoir le Chaos.',
     details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
   {
     era: 'wakfu',
     date: 'Debut de l ère Wakfu',
     title: 'Ogrest - Épisodes 44 à 52',
+    href: '../histoire/ogrest-episodes-44-a-52',
+    linkLabel: 'Fiche',
     type: 'Webtoon',
     linkType: 'webtoon',
-    preview: 'Suite des episodes webtoon places apres le Chaos d Ogrest.',
+    image: '../../assets/oeuvres/webtoons/ogrest-tome-5.webp',
+    preview: 'Les six Dofus Primordiaux sont réunis. Ogrest affronte les dieux, Dathura est perdue, et le Chaos qui redessinera le monde commence.',
     details: ['Même lien que Ogrest - Épisodes 36 à 43.']
   },
   {
@@ -342,26 +417,32 @@ const works = [
     date: 'Debut de l ère Wakfu',
     title: 'Le Corbeau Noir',
     type: 'Webtoon',
-    linkType: 'webtoon',
-    preview: 'Récit webtoon autour du Corbeau Noir.',
-    details: ['Lien associé à l’icône smartphone avec point blanc.']
+    href: '../histoire/corbeau-noir',
+    image: '../../assets/oeuvres/webtoons/le-corbeau-noir.webp',
+    linkLabel: 'Fiche',
+    preview: 'Kabrok, aventurier vieillissant, voit sa vie basculer quand Korvus, le premier Corbeau Noir, réapparaît pour un ultime duel.',
+    details: ['Fiche dédiée à Le Corbeau Noir.']
   },
   {
     era: 'wakfu',
     date: 'Debut de l ère Wakfu',
     title: 'Justice',
     type: 'Webtoon',
-    linkType: 'webtoon',
-    preview: 'Récit webtoon autour de Justice.',
-    details: ['Lien associé à l’icône smartphone avec point blanc.']
+    href: '../histoire/justice',
+    image: '../../assets/oeuvres/webtoons/justice.webp',
+    linkLabel: 'Fiche',
+    preview: 'Junior, fils du Chevalier Justice, cherche l\'attention d\'un père toujours absent, jusqu\'au jour où il doit lui sauver la vie.',
+    details: ['Fiche dédiée à Justice.']
   },
   {
     era: 'wakfu',
     date: 'Ère du Wakfu',
     title: 'Wakfu',
     type: 'Game',
+    href: '../histoire/wakfu-mmo',
+    linkLabel: 'Fiche',
     linkType: 'launcher',
-    preview: 'Le MMORPG WAKFU œuvre la chronologie interactive de l ère Wakfu.',
+    preview: 'Le MMORPG qui prolonge l\'histoire de la série animée, dans un Monde des Douze marqué par le Chaos d\'Ogrest.',
     details: ['Lien associé à l’icône game.'],
     major: true
   },
@@ -370,18 +451,22 @@ const works = [
     date: 'Ère du Wakfu',
     title: 'Remington',
     type: 'Webtoon',
-    linkType: 'webtoon',
-    preview: 'Récit webtoon dédié à Remington.',
-    details: ['Lien associé à l’icône smartphone avec point blanc.']
+    href: '../histoire/remington',
+    image: '../../assets/oeuvres/webtoons/remington.webp',
+    linkLabel: 'Fiche',
+    preview: 'Remington et Grany Smisse, deux frères roublards, affrontent Ush Galesh et partent en quête d\'une malédiction.',
+    details: ['Fiche dédiée à Remington.']
   },
   {
     era: 'wakfu',
     date: 'Ère du Wakfu',
     title: 'Maskemane',
     type: 'Webtoon',
-    linkType: 'webtoon',
-    preview: 'Récit webtoon dédié à Maskemane.',
-    details: ['Lien associé à l’icône smartphone avec point blanc.']
+    href: '../histoire/maskemane',
+    image: '../../assets/oeuvres/webtoons/maskemane.webp',
+    linkLabel: 'Fiche',
+    preview: 'Le dernier survivant d\'un clan de Zobals massacrés, Maskemane protège trois masques sacrés face à Kouto Smisse.',
+    details: ['Fiche dédiée à Maskemane.']
   },
   {
     era: 'wakfu',
@@ -391,7 +476,7 @@ const works = [
     href: '../histoire/ogrest-la-legende',
     image: '../../assets/oeuvres/ogrest-la-legende.webp',
     linkLabel: 'Fiche',
-    preview: 'Spécial animé consacré aux origines tragiques d’Ogrest.',
+    preview: 'Alibert raconte à Yugo et Az les origines bouleversantes de l\'ogre dont les larmes changeront le monde à jamais.',
     details: ['Fiche dédiée à Ogrest la Légende.']
   },
   {
@@ -402,7 +487,7 @@ const works = [
     href: '../histoire/wakfu-saison-1',
     image: '../../assets/oeuvres/wakfu-saison-1.webp',
     linkLabel: 'Fiche',
-    preview: 'Première saison de la série animée WAKFU.',
+    preview: 'Yugo découvre ses pouvoirs d\'Éliatrope et forme la Confrérie du Tofu pour affronter Nox, un Xélor prêt à tout pour remonter le temps.',
     details: ['Fiche dédiée à la première saison de Wakfu.']
   },
   {
@@ -410,7 +495,10 @@ const works = [
     date: 'Ère du Wakfu',
     title: 'Wakfu les Gardiens',
     type: 'Game',
-    preview: 'Jeu WAKFU place apres la saison 1.',
+    href: '../histoire/wakfu-gardiens-1',
+    linkLabel: 'Fiche',
+    image: '../../assets/oeuvres/webtoons/wakfu-les-gardiens.webp',
+    preview: 'Jeu d\'action se déroulant après la saison 1, où les joueurs protègent le Monde des Douze en incarnant des Gardiens.',
     details: ['Game. Aucun lien spécifique demande.']
   },
   {
@@ -418,9 +506,11 @@ const works = [
     date: 'Ère du Wakfu',
     title: 'Tangomango',
     type: 'Webtoon',
-    linkType: 'webtoon',
-    preview: 'Récit webtoon signalé dans la frise officielle.',
-    details: ['Lien associé à l’icône smartphone avec point blanc.']
+    href: '../histoire/tangomango',
+    image: '../../assets/oeuvres/webtoons/tangomango.webp',
+    linkLabel: 'Fiche',
+    preview: 'Elaine et Encre Noire, deux rêveurs pirates, découvrent que leur épave renferme le secret d\'un Vovodoun.',
+    details: ['Fiche dédiée à Tangomango.']
   },
   {
     era: 'wakfu',
@@ -428,7 +518,7 @@ const works = [
     title: 'Mini Wakfu',
     type: 'Série / film',
     linkType: 'launcher',
-    preview: 'Format animé court rattaché à WAKFU.',
+    preview: 'Format animé court dans l\'univers décalé de WAKFU, mettant en scène les héros de la Confrérie dans des situations absurdes et comiques.',
     details: ['Lien associé à l’icône écran avec symbole play.']
   },
   {
@@ -439,7 +529,7 @@ const works = [
     href: '../histoire/wakfu-saison-2',
     image: '../../assets/oeuvres/wakfu-saison-2.webp',
     linkLabel: 'Fiche',
-    preview: 'Deuxième saison de la série animée WAKFU.',
+    preview: 'Yugo rencontre Qilby et découvre les secrets enfouis des Éliatropes, entre mémoire absolue, dragons primitifs et trahisons.',
     details: ['Fiche dédiée à la deuxième saison de Wakfu.']
   },
   {
@@ -450,7 +540,7 @@ const works = [
     href: '../histoire/wakfu-oav-livre-1',
     image: '../../assets/oeuvres/wakfu-oav-livre-1.webp',
     linkLabel: 'Fiche',
-    preview: 'Premier livre OAV WAKFU autour du Trône de Glace et des Dofus Éliatropes.',
+    preview: 'Le Trône de Glace : Amalia doit épouser le Comte Harebourg pour sauver son peuple, tandis que Yugo affronte ses sentiments et la montée des eaux.',
     details: ['Fiche dédiée à Wakfu OAV Livre 1.']
   },
   {
@@ -459,9 +549,9 @@ const works = [
     title: 'Wakfu - Livre 2',
     type: 'Série / film',
     href: '../histoire/wakfu-oav-livre-2',
-    image: '../../assets/oeuvres/wakfu-oav-livre-1.webp',
+    image: '../../assets/oeuvres/wakfu-oav-livre-2-showcase.webp',
     linkLabel: 'Fiche',
-    preview: 'Deuxième livre OAV WAKFU consacré à Ush et à la Dimension Écaflip.',
+    preview: 'Ush et la Dimension Écaflip : la Confrérie du Tofu poursuit la quête des six Dofus Éliatropes dans les méandres du dieu du hasard.',
     details: ['Fiche dédiée à Wakfu OAV Livre 2.']
   },
   {
@@ -470,9 +560,9 @@ const works = [
     title: 'Wakfu - Livre 3',
     type: 'Série / film',
     href: '../histoire/wakfu-oav-livre-3',
-    image: '../../assets/oeuvres/wakfu-oav-livre-1.webp',
+    image: '../../assets/oeuvres/wakfu-oav-livre-3-showcase.webp',
     linkLabel: 'Fiche',
-    preview: 'Troisième livre OAV WAKFU consacré au dénouement face à Ogrest.',
+    preview: 'Le dénouement au Mont Zinit : l\'affrontement final contre Ogrest pour mettre fin au Chaos qui noie le Monde des Douze.',
     details: ['Fiche dédiée à Wakfu OAV Livre 3.']
   },
   {
@@ -480,26 +570,22 @@ const works = [
     date: 'Ère du Wakfu',
     title: 'Wakfu les Gardiens 2',
     type: 'Game',
-    preview: 'Jeu WAKFU place apres la saison 2.',
+    href: '../histoire/wakfu-gardiens-2',
+    linkLabel: 'Fiche',
+    image: '../../assets/oeuvres/webtoons/wakfu-les-gardiens-2.webp',
+    preview: 'Suite du jeu d\'action placé après la saison 2, avec de nouveaux Gardiens et de nouvelles menaces à affronter.',
     details: ['Game. Aucun lien spécifique demande.']
   },
   {
     era: 'wakfu',
     date: 'Ère du Wakfu',
     title: 'Wakfu - Manga',
+    href: '../histoire/wakfu-manga',
+    linkLabel: 'Fiche',
     type: 'Manga',
     linkType: 'webtoon',
     preview: 'Manga WAKFU ajouté dans la chronologie des œuvres.',
     details: ['Lien associé aux supports de lecture.']
-  },
-  {
-    era: 'wakfu',
-    date: 'Ère du Wakfu',
-    title: 'Wakfu',
-    type: 'Webtoon',
-    linkType: 'webtoon',
-    preview: 'Récit WAKFU signalé par l’icône webtoon.',
-    details: ['Lien associé à l’icône smartphone avec point blanc.']
   },
   {
     era: 'wakfu',
@@ -509,7 +595,7 @@ const works = [
     href: '../histoire/wakfu-saison-3',
     image: '../../assets/oeuvres/wakfu-saison-3.webp',
     linkLabel: 'Fiche',
-    preview: 'Troisième saison de la série animée WAKFU.',
+    preview: 'Yugo fait face à Oropo et à la Fratrie des Oubliés, une saison qui interroge le poids des héros, leurs erreurs et leurs choix.',
     details: ['Fiche dédiée à la troisième saison de Wakfu.'],
     major: true
   },
@@ -532,7 +618,7 @@ const works = [
     href: '../histoire/wakfu-saison-4',
     image: '../../assets/oeuvres/wakfu-saison-4.webp',
     linkLabel: 'Fiche',
-    preview: 'Suite animée de WAKFU ajoutée en fin d’ère Wakfu.',
+    preview: 'L\'Ingloriom est en ruines, les dieux ont disparu, et les Nécromes menacent de consumer tout le Wakfu du Monde des Douze.',
     details: ['Fiche dédiée à la quatrième saison de Wakfu.'],
     major: true
   },
@@ -544,7 +630,7 @@ const works = [
     href: '../histoire/wakfu-saison-5',
     image: '../../assets/oeuvres/wakfu-saison-5.webp',
     linkLabel: 'Fiche',
-    preview: 'Cinquieme saison annoncee de WAKFU.',
+    preview: 'Yugo, Amalia et la Confrérie du Tofu affrontent le Comte Harebourg dans une ultime épreuve au cœur du Royaume Sadida.',
     details: ['Fiche dédiée à la cinquième saison de Wakfu.'],
     major: true
   },
@@ -553,9 +639,10 @@ const works = [
     date: 'Fin de l ère Wakfu',
     title: 'Wakfu - La Grande Vague',
     type: 'Webtoon',
-    linkType: 'webtoon',
-    preview: 'Récit webtoon placé après les grands événements de WAKFU.',
-    details: ['Lien demande vers Allskreen.'],
+    href: '../histoire/wakfu-la-grande-vague',
+    linkLabel: 'Fiche',
+    preview: 'Yugo et Amalia, désormais souverains, doivent faire face à Grougalorasalar et à la puissance démesurée des Dofus.',
+    details: ['Fiche dédiée à Wakfu - La Grande Vague.'],
     major: true
   },
   {
@@ -810,3 +897,123 @@ if (worksTimeline) {
     }
   });
 }
+
+// ─── Cadrage responsive des visuels (copié de l'index Œuvres) ───
+// Les fiches de la frise chronologique utilisent les mêmes données de
+// cadrage que l'index Œuvres pour un rendu visuel cohérent.
+(function applyTimelineCrops() {
+  let resizeFrame = 0;
+  let cropScriptRequested = false;
+
+  function getCropData(work) {
+    const store = window.KROSMOZ_WORK_CROPS;
+    return store && store.works ? store.works[work.slug] : null;
+  }
+
+  function pickTier(cropEntry) {
+    if (!cropEntry) return null;
+    const w = window.innerWidth;
+    if (w <= 720) return cropEntry.mobile || cropEntry.default || null;
+    if (w <= 900) return cropEntry.tablet || cropEntry.default || null;
+    if (w <= 1599) return cropEntry.desktop || cropEntry.default || null;
+    return cropEntry.wide || cropEntry.default || null;
+  }
+
+  function computeVars(crop) {
+    const x = Number.isFinite(Number(crop.x)) ? Number(crop.x) : 50;
+    const y = Number.isFinite(Number(crop.y)) ? Number(crop.y) : 50;
+    const scale = Number.isFinite(Number(crop.scale)) ? Number(crop.scale) : 1;
+    const safeY = Math.max(0, Math.min(100, y));
+    const minScaleForY = 1 + (Math.abs(safeY - 50) / 50) * 0.30;
+    const safeScale = Math.max(minScaleForY, Math.max(1, Math.min(1.3, scale)));
+    return { x: Math.max(0, Math.min(100, x)), y: safeY, scale: safeScale, panY: (50 - safeY) * (safeScale - 1) };
+  }
+
+  function applyCrop(card, work) {
+    const entry = getCropData(work);
+    if (!entry) return;
+    const crop = pickTier(entry);
+    if (!crop) return;
+    const v = computeVars(crop);
+    card.style.setProperty('--tl-crop-x', v.x + '%');
+    card.style.setProperty('--tl-crop-y', v.y + '%');
+    card.style.setProperty('--tl-crop-scale', String(v.scale));
+    card.style.setProperty('--tl-crop-pan-y', v.panY + '%');
+  }
+
+  function applyAll() {
+    var tl = document.getElementById('works-timeline');
+    if (!tl) return;
+    if (!window.KROSMOZ_WORK_CROPS || !window.KROSMOZ_WORK_CROPS.works) return;
+    tl.querySelectorAll('.timeline-card').forEach((card) => {
+      const img = card.querySelector('img[src]');
+      if (!img) return;
+      const src = img.getAttribute('src') || '';
+      const work = works.find((w) => w.image && src.includes(w.image.split('/').pop()));
+      if (work) applyCrop(card, work);
+    });
+  }
+
+  function requestApplyAll() {
+    if (resizeFrame) return;
+    resizeFrame = window.requestAnimationFrame(() => {
+      resizeFrame = 0;
+      applyAll();
+    });
+  }
+
+  function ensureCropDataScript() {
+    if (cropScriptRequested || (window.KROSMOZ_WORK_CROPS && window.KROSMOZ_WORK_CROPS.works)) {
+      return;
+    }
+
+    if (document.querySelector('script[src*="works-crops.js"]')) {
+      cropScriptRequested = true;
+      return;
+    }
+
+    const currentScript = Array.from(document.scripts).find((script) => (
+      script.src && script.src.includes('/scripts/chronologie-oeuvres.js')
+    ));
+    let src = '../../data/oeuvres/works-crops.js?v=20260824-crops-autoload';
+
+    if (currentScript && currentScript.src) {
+      try {
+        const url = new URL(currentScript.src);
+        url.pathname = url.pathname.replace('/scripts/chronologie-oeuvres.js', '/data/oeuvres/works-crops.js');
+        url.search = '?v=20260824-crops-autoload';
+        src = url.href;
+      } catch (err) {
+        /* URL relative ou environnement restreint : on garde le chemin local. */
+      }
+    }
+
+    const script = document.createElement('script');
+    script.src = src;
+    script.defer = true;
+    document.head.appendChild(script);
+    cropScriptRequested = true;
+  }
+
+  function applyWhenCropDataIsReady() {
+    if (window.KROSMOZ_WORK_CROPS && window.KROSMOZ_WORK_CROPS.works) {
+      requestApplyAll();
+      return;
+    }
+
+    window.addEventListener('krosmoz:work-crops-ready', requestApplyAll, { once: true });
+    ensureCropDataScript();
+  }
+
+  // Appliquer au premier rendu, puis à chaque reconstruction de la frise
+  // (recherche, filtre, bascule de mode).
+  applyWhenCropDataIsReady();
+  document.addEventListener('krosmoz:timeline-rendered', (e) => {
+    if (e.detail && e.detail.containerId === 'works-timeline') {
+      applyWhenCropDataIsReady();
+    }
+  });
+
+  window.addEventListener('resize', requestApplyAll);
+  window.addEventListener('load', requestApplyAll);
+}());

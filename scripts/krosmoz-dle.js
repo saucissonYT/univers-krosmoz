@@ -31,8 +31,6 @@ const shareModal = document.querySelector("#dle-share-modal");
 const closeShareButtons = document.querySelectorAll("[data-close-dle-share]");
 const generatedShareImage = document.querySelector("#dle-generated-share-image");
 const downloadShareCardButton = document.querySelector("#dle-download-share-card");
-const copyShareTextButton = document.querySelector("#dle-copy-share-text");
-const nativeShareButton = document.querySelector("#dle-native-share");
 const shareModalStatus = document.querySelector("#dle-share-modal-status");
 
 let characters = [];
@@ -191,73 +189,220 @@ const guessStatuses = (character) => [
   statusFor(character.univers, target.univers, true)
 ];
 
+const statusSquare = (status) => {
+  if (status === "correct") return "🟩";
+  if (status === "partial") return "🟧";
+  return "🟥";
+};
+
 const shareText = () => {
   const attempts = guessedSlugs.size;
-  const number = engine.challengeNumber(dayKey());
-  const symbols = { correct: "●", partial: "◐", wrong: "○" };
   const rows = [...guessedSlugs]
-    .reverse()
     .map((slug) => characters.find((character) => character.slug === slug))
     .filter(Boolean)
-    .map((character) => guessStatuses(character).map((status) => symbols[status] || symbols.wrong).join(" "));
+    .map((character) => guessStatuses(character).map(statusSquare).join(""))
+    .join("\n");
+
   return [
-    `KrosmozDLE #${number} — Classique`,
-    `${attempts} essai${attempts > 1 ? "s" : ""}`,
+    `Krosmoz classique ${dayKey()}`,
+    target ? `Personnage trouvé : ${target.nom}` : "",
+    `Trouvé en ${attempts} tentative${attempts > 1 ? "s" : ""}`,
     "",
-    ...rows,
+    rows,
     "",
-    "● exact · ◐ partiel · ○ faux",
-    "univers-krosmoz.fr"
+    window.location.href.split("#")[0]
   ].join("\n");
 };
 
-function drawShareGrid(context, x, y, width, height) {
-  const allRows = [...guessedSlugs]
+function drawShareGrid(context) {
+  const rows = [...guessedSlugs]
     .map((slug) => characters.find((character) => character.slug === slug))
-    .filter(Boolean);
-  const rows = allRows.slice(-30).reverse();
-  const colors = { correct: "#3a8665", partial: "#b47a31", wrong: "#8a4149" };
-  const columns = 5;
-  const gap = rows.length > 18 ? 3 : 6;
-  const cell = Math.max(9, Math.min(27, Math.floor(Math.min(
-    (width - gap * (columns - 1)) / columns,
-    (height - gap * Math.max(0, rows.length - 1)) / Math.max(1, rows.length)
-  ))));
-  const gridWidth = columns * cell + gap * (columns - 1);
-  const gridHeight = rows.length * cell + gap * Math.max(0, rows.length - 1);
-  const gridX = x + Math.max(0, (width - gridWidth) / 2);
-  const gridY = y + Math.max(0, (height - gridHeight) / 2);
+    .filter(Boolean)
+    .slice(-9);
+  const colors = {
+    correct: "#2f7558",
+    partial: "#9b692d",
+    wrong: "#783941"
+  };
+  const labels = ["Sexe", "Classe", "Affiliation", "Région", "Univers"];
+  const startX = 104;
+  const startY = 275;
+  const cell = 36;
+  const gap = 10;
+
+  context.fillStyle = "#e8c97a";
+  context.font = "700 18px Cinzel, Georgia, serif";
+  context.fillText("GRILLE D'INDICES", startX, 236);
+
+  context.fillStyle = "rgba(245,234,216,0.64)";
+  context.font = "700 12px Cinzel, Georgia, serif";
+  labels.forEach((label, index) => {
+    context.save();
+    context.translate(startX + index * (cell + gap) + cell / 2, 260);
+    context.rotate(-Math.PI / 5);
+    context.textAlign = "center";
+    context.fillText(label.toUpperCase(), 0, 0);
+    context.restore();
+  });
+
   rows.forEach((character, rowIndex) => {
     guessStatuses(character).forEach((status, colIndex) => {
-      const px = gridX + colIndex * (cell + gap);
-      const py = gridY + rowIndex * (cell + gap);
+      const x = startX + colIndex * (cell + gap);
+      const y = startY + rowIndex * (cell + 8);
       context.fillStyle = colors[status] || colors.wrong;
-      engine.canvas.roundedPath(context, px, py, cell, cell, Math.max(2, cell * .12));
+      engine.canvas.roundedPath(context, x, y, cell, cell, 4);
       context.fill();
-      context.strokeStyle = "rgba(255,247,223,.18)";
-      context.lineWidth = 1;
+      context.strokeStyle = "rgba(255,247,223,0.22)";
       context.stroke();
     });
+  });
+
+  if (rows.length === 0) {
+    context.fillStyle = "rgba(245,234,216,0.72)";
+    context.font = "20px Crimson Text, Georgia, serif";
+    context.fillText("Aucune tentative à afficher.", startX, startY + 16);
+  }
+}
+
+function drawCharacterInfo(context, character, image) {
+  const portraitX = 104;
+  const portraitY = 236;
+  const portraitSize = 250;
+
+  context.save();
+  engine.canvas.roundedPath(context, portraitX, portraitY, portraitSize, portraitSize, 12);
+  context.clip();
+  if (image) {
+    engine.canvas.drawCoverImage(context, image, portraitX, portraitY, portraitSize, portraitSize);
+  } else {
+    context.fillStyle = "rgba(255,247,223,0.055)";
+    context.fillRect(portraitX, portraitY, portraitSize, portraitSize);
+  }
+  context.restore();
+
+  context.strokeStyle = "rgba(232,201,122,0.52)";
+  context.lineWidth = 2;
+  engine.canvas.roundedPath(context, portraitX, portraitY, portraitSize, portraitSize, 12);
+  context.stroke();
+
+  const panelX = 408;
+  const panelY = 214;
+  const panelWidth = 660;
+  const panelHeight = 296;
+  engine.canvas.roundedPath(context, panelX, panelY, panelWidth, panelHeight, 14);
+  context.fillStyle = "rgba(8,8,16,0.74)";
+  context.fill();
+  context.strokeStyle = "rgba(46,207,176,0.22)";
+  context.stroke();
+
+  context.fillStyle = "#fff7df";
+  const name = character.nom.toUpperCase();
+  const nameSize = engine.canvas.fitCanvasFont(context, name, 590, 58, 34, "Cinzel Decorative, Cinzel, Georgia, serif");
+  context.font = `700 ${nameSize}px Cinzel Decorative, Cinzel, Georgia, serif`;
+  context.fillText(name, panelX + 34, panelY + 72);
+
+  const infoItems = [
+    ["Sexe", displayValue(character.sexe)],
+    ["Classe", displayValue(character.classe)],
+    ["Affiliation", displayValue(character.groupe)],
+    ["Région", displayValue(character.region)],
+    ["Univers", displayValue(character.univers)]
+  ];
+
+  infoItems.forEach(([label, value], index) => {
+    const x = panelX + 34 + (index % 2) * 310;
+    const y = panelY + 128 + Math.floor(index / 2) * 58;
+    context.fillStyle = "rgba(245,234,216,0.62)";
+    context.font = "700 14px Cinzel, Georgia, serif";
+    context.fillText(label.toUpperCase(), x, y);
+    context.fillStyle = "#fff7df";
+    context.font = "700 18px Cinzel, Georgia, serif";
+    engine.canvas.drawCanvasTextLines(context, engine.canvas.getCanvasTextLines(context, value, 260, 2), x, y + 24, 20);
   });
 }
 
 async function createShareCard() {
-  if (document.fonts?.ready) await document.fonts.ready;
-  const canvas = document.createElement("canvas"); canvas.width = 1200; canvas.height = 630;
-  const context = canvas.getContext("2d"); const attempts = guessedSlugs.size; const number = engine.challengeNumber(dayKey());
-  const background = await engine.canvas.loadShareImage("/assets/jeux/assets-dle/classique.webp").catch(() => null);
-  context.fillStyle = "#07070e"; context.fillRect(0, 0, canvas.width, canvas.height);
-  if (background) engine.canvas.drawCoverImage(context, background, 0, 0, canvas.width, canvas.height);
-  context.fillStyle = "rgba(3,4,8,.84)"; context.fillRect(0, 0, canvas.width, canvas.height);
-  engine.canvas.roundedPath(context, 58, 48, 1084, 534, 18); context.fillStyle = "rgba(7,8,14,.78)"; context.fill();
-  context.strokeStyle = "rgba(232,201,122,.55)"; context.lineWidth = 2; context.stroke();
-  context.fillStyle = "#e8c97a"; context.font = "700 20px Cinzel, Georgia, serif"; context.fillText(`KROSMOZDLE #${number}`, 96, 112);
-  context.fillStyle = "#fff7df"; context.font = "700 58px Cinzel Decorative, Cinzel, Georgia, serif"; context.fillText("CLASSIQUE", 96, 190);
-  context.fillStyle = "#2ecfb0"; context.font = "700 30px Cinzel, Georgia, serif"; context.fillText(`TROUVÉ EN ${attempts} ESSAI${attempts > 1 ? "S" : ""}`, 96, 248);
-  engine.canvas.roundedPath(context, 655, 82, 450, 438, 14); context.fillStyle = "rgba(2,3,7,.42)"; context.fill(); context.strokeStyle = "rgba(232,201,122,.20)"; context.stroke();
-  drawShareGrid(context, 690, 108, 380, 386);
-  context.fillStyle = "#e8c97a"; context.font = "700 20px Cinzel, Georgia, serif"; context.fillText("univers-krosmoz.fr", 96, 548);
-  return new Promise((resolve) => canvas.toBlob(resolve, "image/png", .95));
+  if (document.fonts?.ready) {
+    await document.fonts.ready;
+  }
+
+  const canvas = document.createElement("canvas");
+  canvas.width = 1200;
+  canvas.height = 630;
+  const context = canvas.getContext("2d");
+  const attempts = guessedSlugs.size;
+  const logo = await engine.canvas.loadShareImage("../../assets/logo-krosmoz.webp").catch(() => null);
+  const background = await engine.canvas.loadShareImage("../../assets/regions/krosmoz/krosmoz.webp").catch(() => null);
+  const characterImage = target ? await engine.canvas.loadShareImage(target.image).catch(() => null) : null;
+
+  if (background) {
+    engine.canvas.drawCoverImage(context, background, 0, 0, canvas.width, canvas.height);
+  } else {
+    context.fillStyle = "#07070e";
+    context.fillRect(0, 0, canvas.width, canvas.height);
+  }
+
+  context.fillStyle = "rgba(3,4,8,0.78)";
+  context.fillRect(0, 0, canvas.width, canvas.height);
+
+  const cardX = 54;
+  const cardY = 54;
+  const cardWidth = 1092;
+  const cardHeight = 522;
+  const gradient = context.createLinearGradient(cardX, cardY, cardX + cardWidth, cardY + cardHeight);
+  gradient.addColorStop(0, "#080811");
+  gradient.addColorStop(0.55, "#0c1517");
+  gradient.addColorStop(1, "#12100b");
+
+  engine.canvas.roundedPath(context, cardX, cardY, cardWidth, cardHeight, 18);
+  context.fillStyle = gradient;
+  context.fill();
+  context.strokeStyle = "rgba(232,201,122,0.42)";
+  context.lineWidth = 2;
+  context.stroke();
+
+  context.fillStyle = "#e8c97a";
+  context.font = "700 23px Cinzel, Georgia, serif";
+  context.fillText("FICHE DE RÉSULTAT", 94, 112);
+
+  context.fillStyle = "#fff7df";
+  engine.canvas.fitCanvasFont(context, "KROSMOZ DLE", 650, 72, 48, "Cinzel Decorative, Cinzel, Georgia, serif");
+  context.fillText("KROSMOZ DLE", 94, 185);
+
+  context.fillStyle = "#2ecfb0";
+  context.font = "700 24px Cinzel, Georgia, serif";
+  context.fillText(`TROUVÉ EN ${attempts} TENTATIVE${attempts > 1 ? "S" : ""}`, 94, 224);
+
+  if (target) {
+    drawCharacterInfo(context, target, characterImage);
+  }
+
+  const siteLabel = "univers-krosmoz.fr";
+  context.font = "700 21px Cinzel, Georgia, serif";
+  const siteWidth = context.measureText(siteLabel).width;
+  const logoSize = 24;
+  const siteX = 94;
+  const siteY = 542;
+  if (logo) {
+    context.save();
+    context.beginPath();
+    context.arc(siteX + logoSize / 2, siteY - logoSize / 2 + 3, logoSize / 2, 0, Math.PI * 2);
+    context.clip();
+    engine.canvas.drawCoverImage(context, logo, siteX, siteY - logoSize + 3, logoSize, logoSize);
+    context.restore();
+  }
+  context.fillStyle = "#e8c97a";
+  context.fillText(siteLabel, siteX + logoSize + 10, siteY);
+
+  context.strokeStyle = "rgba(232,201,122,0.42)";
+  context.beginPath();
+  context.moveTo(siteX + logoSize + siteWidth + 34, siteY - 8);
+  context.lineTo(1065, siteY - 8);
+  context.stroke();
+
+  return new Promise((resolve) => {
+    canvas.toBlob((blob) => resolve(blob), "image/png", 0.95);
+  });
 }
 
 const share = engine.createShareModal({
@@ -270,8 +415,6 @@ const share = engine.createShareModal({
     generatedShareImage,
     shareStatus,
     downloadShareCardButton,
-    copyShareTextButton,
-    nativeShareButton,
     closeShareButtons
   }
 });
@@ -320,56 +463,26 @@ function renderGuess(character, persist = true) {
   row.appendChild(withRevealDelay(makeCell(displayValue(character.groupe), statusFor(character.groupe, target.groupe, true)), 1));
   row.appendChild(withRevealDelay(makeCell(displayValue(character.region), statusFor(character.region, target.region, true)), 1.5));
   row.appendChild(withRevealDelay(makeCell(displayValue(character.univers), statusFor(character.univers, target.univers, true)), 2));
-  const resultCell = withRevealDelay(makeResultCell(character.slug === target.slug), 2.5);
-  row.appendChild(resultCell);
+  row.appendChild(withRevealDelay(makeResultCell(character.slug === target.slug), 2.5));
 
   guessesEl.prepend(row);
 
   if (persist) saveState();
 
   if (character.slug === target.slug) {
-    searchInput.disabled = true;
-    guessButton.disabled = true;
-    suggestionsEl.classList.remove("open");
-
-    const renderSolvedState = (statsData) => {
-      messageEl.textContent = "Trouvé ! Le personnage du jour était : ";
-      const targetLink = document.createElement("a");
-      targetLink.href = target.lien || "#";
-      targetLink.textContent = target.nom;
-      messageEl.append(targetLink, ".");
-      enableResultButton(character, statsData);
-    };
-
-    // Une partie restaurée est déjà enregistrée : on réaffiche seulement
-    // son état et le bouton Résultat, sans renvoyer la victoire ni rouvrir la modale.
-    if (!persist) {
-      renderSolvedState(stats.computedStats());
-      return;
-    }
-
     const recordedStats = stats.recordWin(guessedSlugs.size);
     const statsData = stats.computedStats(recordedStats);
     wins.sendWin(character.slug, guessedSlugs.size);
-
-    const revealWin = () => {
-      renderSolvedState(statsData);
-      showWin(character, statsData);
-    };
-
-    const animation = getComputedStyle(resultCell).animationName;
-    if (animation === "none") {
-      revealWin();
-    } else {
-      let revealed = false;
-      const finishReveal = () => {
-        if (revealed) return;
-        revealed = true;
-        revealWin();
-      };
-      resultCell.addEventListener("animationend", finishReveal, { once: true });
-      window.setTimeout(finishReveal, 3600);
-    }
+    messageEl.textContent = "Trouvé ! Le personnage du jour était : ";
+    const targetLink = document.createElement("a");
+    targetLink.href = target.lien || "#";
+    targetLink.textContent = target.nom;
+    messageEl.append(targetLink, ".");
+    enableResultButton(character, statsData);
+    showWin(character, statsData);
+    searchInput.disabled = true;
+    guessButton.disabled = true;
+    suggestionsEl.classList.remove("open");
   } else {
     messageEl.textContent = "";
   }

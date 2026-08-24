@@ -8,29 +8,29 @@ import { ELITE_SLOT_PROBABILITY, isTopTier } from "./tiers.js";
 export const STAGE_CONFIG = {
   qualification: {
     label: "Qualification",
-    scoreOffset: -10,
-    floor: 85,
+    scoreOffset: -14,
+    floor: 80,
     counterWeight: 0,
     candidateCount: 350
   },
   quarterfinal: {
     label: "Quart de finale",
-    scoreOffset: -6,
-    floor: 90,
+    scoreOffset: -9,
+    floor: 86,
     counterWeight: 0.1,
     candidateCount: 450
   },
   semifinal: {
     label: "Demi-finale",
-    scoreOffset: 0,
-    floor: 95,
+    scoreOffset: -4,
+    floor: 92,
     counterWeight: 0.25,
     candidateCount: 550
   },
   final: {
     label: "Finale",
-    scoreOffset: 4,
-    floor: 107,
+    scoreOffset: 0,
+    floor: 99,
     counterWeight: 0.4,
     candidateCount: 650
   }

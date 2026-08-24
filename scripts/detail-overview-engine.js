@@ -23,10 +23,14 @@
       shuffleSuggestions: true,
       suggestionsTitle: "Explorer d'autres éléments",
       suggestionsId: "element-suggestions-title",
-      indexHref: "index",
-      indexLabel: "Retour à l'index",
+      suggestionsLimit: 4,
+      indexHref: "index",      indexLabel: "Retour à l'index",
       ...config
     };
+
+    // Exposer les items pour biography-suggestions.js
+    if (cfg.directorySegment === 'regions') window.KROSMOZ.regionItems = cfg.items;
+    if (cfg.directorySegment === 'groupes') window.KROSMOZ.groupItems = cfg.items;
 
     const body = document.body;
     if (!body.classList.contains(cfg.pageClass)) return;
@@ -35,7 +39,6 @@
     if (!article || article.querySelector(".region-overview-summary")) return;
 
     const title = document.querySelector(".region-hero-name")?.textContent?.trim() || cfg.fallbackTitle;
-    const subtitle = document.querySelector(".region-hero-subtitle")?.textContent?.trim() || "";
     const pathname = window.location.pathname;
     const currentSlug = (pathname.split("/").pop() || "").replace(/\.html$/, "");
     const isDirectoryPage = pathname.includes(`/pages/${cfg.directorySegment}/`);
@@ -50,7 +53,39 @@
 
     const memberGrid = article.querySelector(".region-characters-grid");
     if (memberGrid) {
+      // Supprimer les éléments orphelins (<strong>, <span>) éjectés par les <a> imbriqués
+      Array.from(memberGrid.children).forEach((child) => {
+        if (child.tagName === "STRONG" || child.tagName === "SPAN") {
+          child.remove();
+        }
+      });
       const cards = Array.from(memberGrid.querySelectorAll(".region-character-card"));
+      // Reconstruire proprement chaque carte — supprime les anciens styles
+      // personnages.css (position:absolute, min-height, etc.) et crée une
+      // structure propre : <a> > img + copy, sans <a> imbriqué.
+      cards.forEach((card) => {
+        var img = card.querySelector("img");
+        var href = card.getAttribute("href") || "#";
+        var name = (img && img.alt && img.alt.trim()) || "";
+        if (!name) {
+          name = href.split("/").pop().replace(/-/g, " ");
+        }
+        var classLabel = card.dataset.classLabel || "";
+        var imgSrc = img ? img.getAttribute("src") : "";
+        var imgAlt = img ? (img.alt || name) : name;
+        // Retirer la classe character-card (empêche le CSS de base personnages.css
+        // de s'appliquer : position:absolute, min-height:360px, etc.)
+        card.classList.remove('character-card');
+        // Reconstruire le innerHTML complet (img d'abord, puis copy)
+        card.innerHTML =
+          '<span class="character-card-ring">' +
+            '<img src="' + (imgSrc || '') + '" alt="' + imgAlt + '" loading="lazy" decoding="async">' +
+          '</span>' +
+          '<span class="character-card-copy">' +
+            '<strong>' + name + '</strong>' +
+            (classLabel ? '<span>' + classLabel + '</span>' : '') +
+          '</span>';
+      });
       const shuffledCards = cards
         .map((card) => ({ card, seed: Math.random() }))
         .sort((first, second) => first.seed - second.seed)
@@ -67,19 +102,8 @@
 
     const kicker = document.createElement("p");
     kicker.className = "character-overview-kicker";
-    kicker.textContent = "Biographie";
+    kicker.textContent = "RÉSUMÉ";
     summary.appendChild(kicker);
-
-    const heading = document.createElement("h2");
-    heading.textContent = title;
-    summary.appendChild(heading);
-
-    if (subtitle) {
-      const role = document.createElement("p");
-      role.className = "character-overview-role";
-      role.textContent = subtitle;
-      summary.appendChild(role);
-    }
 
     const copy = document.createElement("div");
     copy.className = "region-overview-copy";
@@ -139,7 +163,7 @@
         suggestionItems = suggestionItems.sort(() => Math.random() - 0.5);
       }
       suggestionItems
-        .slice(0, 2)
+        .slice(0, Number(cfg.suggestionsLimit || 4))
         .forEach((item) => {
           const link = document.createElement("a");
           link.className = "character-cross-group-card region-suggestion-card";

@@ -43,6 +43,8 @@
   // Applique l'état visuel du mode courant : conteneur visible, placeholder
   // de recherche, tuile hexagonale active.
   const applyMode = (mode) => {
+    body.dataset.chronologieMode = mode;
+
     Object.keys(MODES).forEach((m) => {
       const el = document.getElementById(MODES[m].containerId);
       if (el) el.hidden = m !== mode;
@@ -56,18 +58,24 @@
   };
 
   // Étend le fond d'ère (l'ambiance qui change selon l'ère de la position
-  // courante) depuis le haut de la frise jusqu'au bas des mentions légales,
-  // pour un rendu continu en bas de page. Recalculé à chaque bascule de
-  // mode, redimensionnement et fin de chargement.
+  // courante) depuis le haut de la frise jusqu'au bas réel de la page. Quand
+  // les mentions légales existent, elles servent de repère; sur /chronologies/
+  // elles sont masquées, donc on retombe sur le bas du document/viewport.
   const extendEraBackground = () => {
     const legal = document.querySelector('.krosmoz-legal-notice');
-    if (!legal) return;
     const visibleTl = Array.from(document.querySelectorAll('.krosmoz-timeline'))
       .find((el) => el.offsetParent !== null);
     if (!visibleTl) return;
 
     const top = visibleTl.getBoundingClientRect().top + window.scrollY;
-    const end = legal.getBoundingClientRect().bottom + window.scrollY;
+    const fallbackEnd = Math.max(
+      document.documentElement.scrollHeight || 0,
+      document.body.scrollHeight || 0,
+      window.scrollY + window.innerHeight
+    );
+    const end = legal
+      ? legal.getBoundingClientRect().bottom + window.scrollY
+      : fallbackEnd;
     const height = Math.max(0, end - top);
 
     document.querySelectorAll('.timeline-era-bg').forEach((bg) => {

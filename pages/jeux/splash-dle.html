@@ -1,15 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Splash Dle | Univers Krosmoz</title>
+<meta name="description" content="Devinez chaque jour un personnage du Krosmoz à partir d'une image progressivement dézoomée.">
 <link rel="icon" href="../../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
 <link rel="preload" as="image" href="/api/splash-dle-today/image" fetchpriority="high">
 <link rel="stylesheet" href="../../assets/fonts/fonts.css?v=5dd475fbfa">
-<link rel="stylesheet" href="../../styles/common.css?v=8fb96787a3">
-<link rel="stylesheet" href="../../styles/legal-notice.css?v=aa6ec723e0">
-<link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=sharev3">
-<link rel="stylesheet" href="../../styles/jeux/splash-dle.css?v=6d9c1b4f20">
-<script src="../../scripts/site-common.js?v=040d987118" defer></script>
+<link rel="stylesheet" href="../../styles/common.css?v=361998a06e">
+<link rel="stylesheet" href="../../styles/legal-notice.css?v=def8a411b6">
+<link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=e2ed4ca0ed">
+<link rel="stylesheet" href="../../styles/jeux/splash-dle.css?v=68e8d01b3f">
+<script src="../../scripts/site-common.js?v=e58388e7e3" defer></script>
 </head>
 <body class="dle-body splash-dle-page">
+<header data-site-header></header>
+<main class="dle-main splash-main">
+  <section class="dle-intro" aria-labelledby="dle-title">
+    <div class="splash-topline">
+      <a class="dle-back" href="/hub-dle">← Retour au hub Dle</a>
+    </div>
+    <p class="splash-kicker">Mode quotidien</p>
+    <h1 id="dle-title">Splash</h1>
+    <p class="dle-description">Devinez le personnage du jour grâce à son illustration. Chaque erreur dézoome un peu l'image.</p>
   </section>
 
   <section class="splash-game" aria-label="Splash du jour">
@@ -19,82 +35,33 @@
       <div class="splash-vignette" aria-hidden="true"></div>
       <span id="splash-level" class="splash-level">Zoom 1 / 10</span>
     </div>
-  </section>
+    <p id="splash-hint" class="splash-hint">Chaque mauvaise réponse révèle davantage l'illustration.</p>
 
-  <div class="dle-result-button-wrap">
-    <button id="dle-result-button" class="dle-result-button" type="button" hidden>Résultat</button>
-  </div>
+    <div class="dle-search splash-search">
+      <label for="character-search">Quel est ce personnage ?</label>
+      <div class="dle-search-line">
+        <div class="dle-search-input">
+          <input id="character-search" type="search" placeholder="Yugo, Nox, Joris..." autocomplete="off" aria-autocomplete="list" aria-controls="suggestions">
+          <div id="suggestions" class="dle-suggestions" role="listbox"></div>
+        </div>
+        <button id="guess-button" type="button">Valider</button>
+      </div>
+      <p id="dle-message" class="dle-message" aria-live="polite"></p>
+    </div>
+  </section>
 
   <div class="dle-found-today" aria-live="polite"><strong id="dle-found-count">-- personnes ont déjà trouvé aujourd'hui !</strong></div>
   <section class="splash-attempts" aria-label="Tentatives"><div id="splash-guesses" class="splash-guesses"></div></section>
   <p class="dle-yesterday-character">Le personnage d'hier était : <a id="dle-yesterday-character" href="#">--</a></p>
-
-  <section class="splash-test-launch" aria-label="Outils de test">
-    <button class="dle-button splash-test-toggle" type="button" data-splash-test-toggle aria-expanded="false">Mode test des Splash</button>
-  </section>
-
-  <section class="splash-test-panel" data-splash-test-panel hidden aria-label="Mode test des Splash">
-    <div class="splash-test-heading">
-      <div>
-        <p class="splash-test-kicker">Validation locale</p>
-        <h2>Mode test des Splash</h2>
-        <p>Parcours toutes les images sans modifier la partie quotidienne. La grille reste rangée par personnage.</p>
-      </div>
-      <button class="splash-test-reset" type="button" data-splash-test-reset>Réinitialiser les couleurs</button>
-    </div>
-
-    <div class="splash-test-toolbar">
-      <button type="button" data-splash-test-prev>← Précédent</button>
-      <button type="button" data-splash-test-random>Aléatoire</button>
-      <button type="button" data-splash-test-next>Suivant →</button>
-    </div>
-
-    <article class="splash-test-card">
-      <div class="splash-test-meta">
-        <strong data-splash-test-index>-- / --</strong>
-        <span data-splash-test-name>--</span>
-        <span class="splash-test-new-badge" data-splash-test-new hidden>Nouveau</span>
-        <a data-splash-test-link href="#">Voir la fiche</a>
-      </div>
-      <div class="splash-test-preview">
-        <canvas data-splash-test-canvas width="768" height="768" aria-label="Aperçu du cadrage Splash"></canvas>
-        <span data-splash-test-level>Zoom 1 / 10</span>
-      </div>
-
-      <section class="splash-test-focus" aria-label="Réglage du cadrage du Splash">
-        <div class="splash-test-focus-copy">
-          <strong>Point de départ du zoom</strong>
-          <span>Clique ou fais glisser le curseur. L'aperçu au-dessus se met à jour immédiatement.</span>
-        </div>
-        <div class="splash-test-focus-editor" data-splash-test-focus-editor>
-          <img data-splash-test-focus-image src="" alt="Image source pour régler le cadrage">
-          <span class="splash-test-focus-cursor" data-splash-test-focus-cursor aria-hidden="true"></span>
-        </div>
-        <div class="splash-test-focus-controls">
-          <span data-splash-test-focus-values>X 50.00 % · Y 50.00 %</span>
-          <button type="button" data-splash-test-focus-origin>Position d'origine</button>
-          <button type="button" class="is-save" data-splash-test-focus-save>Enregistrer ce cadrage</button>
-          <button type="button" data-splash-test-focus-copy>Copier les cadrages modifiés</button>
-        </div>
-        <p class="splash-test-focus-status" data-splash-test-focus-status aria-live="polite"></p>
-      </section>
-
-      <div class="splash-test-zoom">
-        <button type="button" data-splash-test-zoom-prev>− Zoom</button>
-        <button type="button" data-splash-test-zoom-next>+ Dézoom</button>
-      </div>
-      <div class="splash-test-verdict">
-        <button type="button" class="is-ok" data-splash-test-ok>✓ Tout est bon</button>
-        <button type="button" class="is-bad" data-splash-test-bad>✕ À corriger</button>
-      </div>
-    </article>
-
-    <p class="splash-test-progress" data-splash-test-progress>0 / 0 vérifiés</p>
-    <div class="splash-test-grid" data-splash-test-grid></div>
-  </section>
 </main>
 
 <div id="dle-win-modal" class="dle-win-modal" hidden>
+  <div class="dle-win-backdrop"></div>
+  <div class="dle-win-card" role="dialog" aria-modal="true" aria-labelledby="dle-win-title">
+    <p class="dle-win-kicker">Splash trouvé</p>
+    <img id="dle-win-image" class="dle-win-image splash-win-image" src="" alt="" width="150" height="150">
+    <h2 id="dle-win-title">Bravo !</h2>
+    <p id="dle-win-name" class="dle-win-name"></p>
     <p id="dle-win-attempts" class="dle-win-attempts"></p>
     <p class="dle-win-text">Vous avez trouvé le personnage du Splash du jour.<br>Revenez demain pour une nouvelle image !</p>
     <div class="dle-next-countdown"><span>Le prochain Splash est dans</span><strong id="dle-next-countdown">-- h -- min -- s</strong></div>
@@ -112,17 +79,18 @@
   <section class="dle-share-panel" role="dialog" aria-modal="true" aria-labelledby="dle-share-title">
     <button class="dle-share-close" type="button" data-close-dle-share aria-label="Fermer">×</button>
     <p class="dle-share-kicker">Fiche de résultat</p>
-    <h2 id="dle-share-title">Résultat du jour</h2>
-    <div class="dle-share-card-frame"><img id="dle-generated-share-image" alt="Fiche de résultat générée" decoding="async" width="478" height="524"></div>
+    <h2 id="dle-share-title">Partager mon résultat</h2>
+    <div class="dle-share-card-frame"><img id="dle-generated-share-image" src="../../assets/logo-krosmoz.webp" alt="Fiche de résultat générée" decoding="async" width="478" height="524"></div>
     <div class="dle-share-actions">
+      <button id="dle-download-share-card" type="button">Télécharger l'image</button>
       <button id="dle-copy-share-text" type="button">Copier</button>
       <button id="dle-native-share" type="button">Partager</button>
     </div>
     <p id="dle-share-modal-status" class="dle-share-modal-status" aria-live="polite"></p>
   </section>
 </div>
-<script src="../../scripts/dle-engine.js?v=sharev3" defer></script>
-<script type="module" src="../../scripts/splash-dle.js?v=sharev3"></script>
-<script src="../../scripts/legal-notice.js"></script>
+<script src="../../scripts/dle-engine.js?v=9bafaa052d" defer></script>
+<script type="module" src="../../scripts/splash-dle.js?v=e74ac28911"></script>
+<script src="../../scripts/legal-notice.js?v=465a186842"></script>
 </body>
-</html>
+</html>

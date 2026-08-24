@@ -350,6 +350,34 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Les Crâs cras biographie Les Crâs"
   },
   {
+    "title": "Les Démons",
+    "type": "Groupe",
+    "href": "pages/groupes/demons",
+    "summary": "Les Démons comptent parmi les plus anciennes puissances du Krosmoz, associées aux origines de la Shukrute, à Rushu et aux Dix Démons.",
+    "keywords": "Les Démons demons démons dix demons shukrute rushu medoroziam médoroziam rasha shushus méchasmes pacte dieux"
+  },
+  {
+    "title": "Les Démons",
+    "type": "Groupe",
+    "href": "pages/groupes/demons-biographie",
+    "summary": "Biographie complète des Démons, puissances anciennes du Krosmoz liées à la Shukrute, à Rushu et aux origines du monde démoniaque.",
+    "keywords": "Les Démons demons biographie dix demons démons shukrute rushu rasha médoroziam dieux méchasmes shushus"
+  },
+  {
+    "title": "Les Dieux",
+    "type": "Groupe",
+    "href": "pages/groupes/dieux",
+    "summary": "Les Dieux comptent parmi les plus anciennes puissances du Krosmoz, liées à l’Inglorium, aux cultes mortels et au Monde des Douze.",
+    "keywords": "Les Dieux dieux inglorium panthéon pantheon monde des douze feca fecas osamodas enutrof sram xelor ecaflip eniripsa iop cra cras sadida sacrieur pandawa demons démons méchasmes"
+  },
+  {
+    "title": "Les Dieux",
+    "type": "Groupe",
+    "href": "pages/groupes/dieux-biographie",
+    "summary": "Biographie complète des Dieux du Krosmoz, puissances de l’Inglorium, protecteurs de peuples et acteurs majeurs de l’histoire cosmique.",
+    "keywords": "Les Dieux dieux biographie dix dieux douze dieux inglorium monde des douze feca osamodas enutrof sram xelor ecaflip eniripsa iop cra sadida sacrieur pandawa demons mechasmes"
+  },
+  {
     "title": "Les Dragons",
     "type": "Groupe",
     "href": "pages/groupes/dragons",
@@ -360,8 +388,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Les Dragons",
     "type": "Groupe",
     "href": "pages/groupes/dragons-biographie",
-    "summary": "Biographie complète des dragons du Krosmoz, du Grand Dragon aux dragons Éliatropes, dragons d'Osamodas, Dofus et Dragons Primordiaux.",
-    "keywords": "Les Dragons dragons biographie Les Dragons"
+    "summary": "Biographie complète des Dragons Primordiaux, liés aux six Dofus, à la Source, à Ogrest et aux nouveaux mystères du Monde des Douze.",
+    "keywords": "Les Dragons dragons biographie dragons primordiaux dofus primordiaux source aerafal aguabrial ignemikhal terrakourial dardondakal grougalorasalar ogrest yugo grougalorasalar"
   },
   {
     "title": "Les Écaflips",
@@ -507,15 +535,29 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Les Méchasmes",
     "type": "Groupe",
     "href": "pages/groupes/mechasmes",
-    "summary": "Les Méchasmes sont d'anciennes entités du Krosmoz, gardiennes de l'équilibre cosmique et maîtresses du Wakfu comme de la Stasis.",
-    "keywords": "Les Méchasmes mechasmes Les Méchasmes Membres de ce groupe orgonax jeune mechasme eliacube eliatropes Méchasme Méchasmes Dofus lokus mechasme temple eliatrope eliasphere Méchasme Méchasmes Wakfu la série"
+    "summary": "Les Méchasmes sont le premier peuple connu de l'Œuf-Univers, des êtres mécaniques liés à Orgonax, Lokus, l'Éliacube et l'Éliasphère.",
+    "keywords": "Les Méchasmes mechasmes premier peuple oeuf univers orgonax lokus eliacube eliasphere eliatropes qilby nora zinit emrub stasis wakfu"
   },
   {
     "title": "Les Méchasmes",
     "type": "Groupe",
     "href": "pages/groupes/mechasmes-biographie",
-    "summary": "Biographie complète des Méchasmes, anciennes entités du Krosmoz liées au Wakfu, à la Stasis, aux Éliatropes et à l'Éliasphère.",
-    "keywords": "Les Méchasmes mechasmes biographie Les Méchasmes"
+    "summary": "Biographie complète des Méchasmes, premier peuple connu de l'Œuf-Univers, lié à Orgonax, Lokus, l'Éliacube et l'Éliasphère.",
+    "keywords": "Les Méchasmes mechasmes biographie premier peuple oeuf univers orgonax lokus eliacube eliasphere eliatropes qilby nora zinit emrub"
+  },
+  {
+    "title": "Les 4 Cavaliers de l'Eliocalypse",
+    "type": "Groupe",
+    "href": "pages/groupes/cavaliers-eliocalypse",
+    "summary": "Les 4 Cavaliers de l'Eliocalypse incarnent Guerre, Misère, Corruption et Servitude, quatre fléaux nés du Cauchemar des Ravageurs.",
+    "keywords": "Les 4 Cavaliers de l'Eliocalypse cavaliers eliocalypse guerre misere corruption servitude fleaux cauchemar ravageurs pierre tourmentee helzbeth entropix tourment waven"
+  },
+  {
+    "title": "Les 4 Cavaliers de l'Eliocalypse",
+    "type": "Groupe",
+    "href": "pages/groupes/cavaliers-eliocalypse-biographie",
+    "summary": "Biographie complète des 4 Cavaliers de l'Eliocalypse, fléaux nés du Cauchemar des Ravageurs et liés par la Pierre Tourmentée.",
+    "keywords": "Les 4 Cavaliers de l'Eliocalypse cavaliers eliocalypse biographie guerre misere corruption servitude"
   },
   {
     "title": "Les Mérydes",
@@ -798,6 +840,13 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Islands of Wakfu island of wakfu Islands of Wakfu Repère"
   },
   {
+    "title": "Justice",
+    "type": "Histoire",
+    "href": "pages/histoire/justice",
+    "summary": "Découvrez Justice, webtoon racontant comment Junior, fils du Chevalier Justice, sauve son père et devient digne d'un héritage de cinquante générations.",
+    "keywords": "Justice justice Chevalier Justice Junior Repère"
+  },
+  {
     "title": "Kérubim",
     "type": "Histoire",
     "href": "pages/histoire/kerubim",
@@ -812,11 +861,11 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "L'Âge des Dofus histoire age des dofus L'Âge des Dofus Repère"
   },
   {
-    "title": "L'Âge primitif",
+    "title": "Naissance du Krosmoz",
     "type": "Histoire",
     "href": "pages/histoire/histoire-origines",
     "summary": "Naissance du Krosmoz, pacte des Dieux, exil de la Grande Déesse et chute de l’ancienne civilisation éliatrope.",
-    "keywords": "L'Âge primitif histoire origines Krosmoz Wakfu Stasis Méchasmes Qilby Orgonax Grande Déesse Éliatrope Repère"
+    "keywords": "Naissance du Krosmoz histoire origines âge primitif Krosmoz Wakfu Stasis Méchasmes Qilby Orgonax Grande Déesse Éliatrope Repère"
   },
   {
     "title": "L'Ère de la Piraterie",
@@ -850,8 +899,36 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "La Source",
     "type": "Histoire",
     "href": "pages/histoire/histoire-la-source",
-    "summary": "Découvrez La Source, lieu originel du Monde des Douze lié aux Dofus Primordiaux, aux Dragons Primordiaux et aux mystères de l'Ère du Wakfu.",
-    "keywords": "La Source histoire la source La Source Repère"
+    "summary": "Découvrez La Source, lieu où les Dieux réunissent les six Dofus Primordiaux pour rendre la vie au futur Monde des Douze.",
+    "keywords": "La Source histoire la source Âge des Dofus Dofus Primordiaux Osamodas Monde des Douze Wakfu renaissance planète morte Repère"
+  },
+  {
+    "title": "La grande Horloge de Xélor",
+    "type": "Histoire",
+    "href": "pages/histoire/histoire-grande-horloge-xelor",
+    "summary": "Découvrez la Grande Horloge de Xélor, l’Horloge Divine réglée sur les pulsations des six Dofus Primordiaux et fondatrice de l’an 0.",
+    "keywords": "La grande Horloge de Xélor histoire grande horloge xelor xélor Horloge Divine an 0 Dofus Primordiaux Rushu Djaul Descendre Mérydes calendrier saisons Repère"
+  },
+  {
+    "title": "Le monde des 10 devient le monde des 12",
+    "type": "Histoire",
+    "href": "pages/histoire/histoire-monde-des-10-devient-monde-des-12",
+    "summary": "Découvrez comment le Monde des Dix devient le Monde des Douze avec l’ascension de Sacrieur puis de Pandawa au Panthéon de l’Inglorium.",
+    "keywords": "Le monde des 10 devient le monde des 12 histoire Monde des Dix Monde des Onze Monde des Douze Sacrieur Pandawa Inglorium Rushu Djaul Solar Feux Draconiques Panthéon Repère"
+  },
+  {
+    "title": "Jour Maudit",
+    "type": "Histoire",
+    "href": "pages/histoire/histoire-jour-maudit",
+    "summary": "Découvrez le Jour Maudit, le 1er Septange 634, lorsque les sages d’Amakna découvrent la disparition des six Dofus Primordiaux.",
+    "keywords": "Jour Maudit histoire 1er Septange 634 Dofus Primordiaux Amakna Bolgrot Dark Vlad Minotot Dragon Cochon Chêne Mou Dofus Émeraude Pourpre Turquoise Repère"
+  },
+  {
+    "title": "Bolgrot, premier détenteur des 6 Dofus",
+    "type": "Histoire",
+    "href": "pages/histoire/histoire-bolgrot-premier-detenteur-6-dofus",
+    "summary": "Découvrez Bolgrot, premier être connu à avoir réuni les six Dofus Primordiaux, et le combat fatal contre Rykke Errel en l’an 130.",
+    "keywords": "Bolgrot premier détenteur des 6 Dofus histoire Bolgrot Rykke Errel Helséphine Aguabrial Djaul Ereziah Melkewel Dofus Primordiaux Amakna an 130 Repère"
   },
   {
     "title": "Lancedur",
@@ -864,8 +941,85 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Le Chaos d'Ogrest",
     "type": "Histoire",
     "href": "pages/histoire/histoire-chaos-ogrest",
-    "summary": "Suivez les grands événements du Krosmoz, des origines aux ères de Dofus, Wakfu et Waven.",
-    "keywords": "Le Chaos d'Ogrest histoire chaos ogrest Le Chaos d'Ogrest Ce qu'il faut comprendre Moments clefs Repère"
+    "summary": "Découvrez le Chaos d’Ogrest, cataclysme de l’an 789 provoqué par la réunion des six Dofus Primordiaux et les larmes d’Ogrest au sommet du Zinit.",
+    "keywords": "Le Chaos d'Ogrest histoire chaos ogrest Ogrest Dathura Dofus Primordiaux Mont Zinit an 789 Ère du Wakfu cataclysme eaux Fratrie des Oubliés Repère"
+  },
+  {
+    "title": "Retour des Éliatropes",
+    "type": "Histoire",
+    "href": "pages/histoire/histoire-retour-des-eliatropes",
+    "summary": "Découvrez le retour des Éliatropes durant l’Ère du Wakfu, de la réincarnation de Yugo et Adamaï à la découverte d’Emrub.",
+    "keywords": "Retour des Éliatropes histoire retour eliatropes éliatropes Yugo Adamaï Nox Qilby Emrub Balthazar Confrérie du Tofu Wakfu Repère"
+  },
+  {
+    "title": "Naissance des Éliotropes",
+    "type": "Histoire",
+    "href": "pages/histoire/histoire-naissance-des-eliotropes",
+    "summary": "Découvrez la naissance des Éliotropes, peuple créé accidentellement par Yugo lors de son affrontement contre Ogrest au sommet du Mont Zinit.",
+    "keywords": "Naissance des Éliotropes histoire eliotropes éliotropes Yugo Ogrest Dofus Éliatropes Mont Zinit Oropo Atone Bouillon Desperia Ripulse Sidaire Wakfu paradoxe temporel Repère"
+  },
+  {
+    "title": "Fin du Chaos d'Ogrest",
+    "type": "Histoire",
+    "href": "pages/histoire/histoire-fin-du-chaos-ogrest",
+    "summary": "Découvrez la fin du Chaos d’Ogrest en l’an 988, lorsque Yugo, Tristepin et Otomaï séparent Ogrest des six Dofus Primordiaux.",
+    "keywords": "Fin du Chaos d'Ogrest histoire chaos Ogrest an 988 Yugo Tristepin Otomaï Mont Zinit Dofus Primordiaux Dofus Éliatropes Royaume Sadida Shukrute Goultard Wakfu Repère"
+  },
+  {
+    "title": "Oropo, le dernier Éliotrope",
+    "type": "Histoire",
+    "href": "pages/histoire/histoire-oropo-dernier-eliotrope",
+    "summary": "Découvrez Oropo, dernier survivant des Éliotropes, fondateur de la Fratrie des Oubliés et adversaire de Yugo.",
+    "keywords": "Oropo dernier Éliotrope histoire eliotrope éliotrope Yugo Fratrie des Oubliés Echo Adamaï Nox Ogrest Dathura Éliacube Hyperzaap Inglorium Dofus Éliatropes Wakfu Repère"
+  },
+  {
+    "title": "Invasion des Nécromes",
+    "type": "Histoire",
+    "href": "pages/histoire/histoire-invasion-des-necromes",
+    "summary": "Découvrez l’invasion des Nécromes, l’offensive de Toross Mordal contre le Royaume Sadida et la fermeture des portails du Nécromonde.",
+    "keywords": "Invasion des Nécromes histoire necromes nécromes Toross Mordal Nora Efrim Yugo Qilby Lokus Éliasphère Royaume Sadida Arbre de Vie Nécromonde Wakfu Repère"
+  },
+  {
+    "title": "Le retour du Comte Harebourg et l'Éliacube",
+    "type": "Histoire",
+    "href": "pages/histoire/histoire-retour-comte-harebourg-eliacube",
+    "summary": "Découvrez le retour du Comte Harebourg, sa fusion avec l’Éliacube, la montée en puissance de Frigost et la menace pesant sur Yugo et Amalia.",
+    "keywords": "Retour du Comte Harebourg Éliacube histoire comte harebourg eliacube éliacube Frigost Yugo Amalia Odessa Crocro roi Iz Royaume Sadida Xélor Nox Oropo Wakfu Repère"
+  },
+  {
+    "title": "La Grande Vague",
+    "type": "Histoire",
+    "href": "pages/histoire/histoire-la-grande-vague",
+    "summary": "Découvrez la Grande Vague, le cataclysme qui engloutit une nouvelle partie du Monde des Douze et ouvre la voie à l’Ère de Waven.",
+    "keywords": "La Grande Vague histoire grande vague Waven Monde d'Après Monde des Douze Yugo Grougalorasalar Dofus Primordiaux Dofus Éliatropes Éliasphère Source Astrub Havres Îles cataclysme Repère"
+  },
+  {
+    "title": "Le Corbeau Noir",
+    "type": "Histoire",
+    "href": "pages/histoire/corbeau-noir",
+    "summary": "Découvrez Le Corbeau Noir, webtoon retraçant la rivalité entre Kabrok et Korvus, la naissance de la légende du bandit de Kelba et son héritage.",
+    "keywords": "Le Corbeau Noir corbeau noir Le Corbeau Noir Repère"
+  },
+  {
+    "title": "Bannissement de la Grande Déesse",
+    "type": "Histoire",
+    "href": "pages/histoire/histoire-bannissement-grande-deesse",
+    "summary": "Découvrez le bannissement de la Grande Déesse Éliatrope, sa condamnation par les Dieux, sa captivité dans le Nécromonde et ses conséquences.",
+    "keywords": "Bannissement de la Grande Déesse histoire bannissement grande deesse eliatrope éliatrope Nécromonde Toross Mordal Nécromes Wakfu Nora Efrim Repère"
+  },
+  {
+    "title": "La Seconde Danse : Naissance des Éliatropes",
+    "type": "Histoire",
+    "href": "pages/histoire/histoire-seconde-danse-naissance-eliatropes",
+    "summary": "Découvrez la Seconde Danse, l’union de la Grande Déesse Éliatrope et du Grand Dragon ayant donné naissance aux six Dofus Éliatropes.",
+    "keywords": "La Seconde Danse Naissance des Éliatropes histoire seconde danse naissance eliatropes Dofus Éliatropes Yugo Adamaï Chibi Grougaloragran Mina Phaéris Qilby Shinonomé Glip Balthazar Nora Efrim Grande Déesse Grand Dragon Repère"
+  },
+  {
+    "title": "Guerre Mechasme Eliatrope",
+    "type": "Histoire",
+    "href": "pages/histoire/histoire-premiere-guerre-eliatrope-mechasme",
+    "summary": "Découvrez les guerres entre les Éliatropes et les Méchasmes, de Qilby et du cœur d’Orgonax jusqu’à l’exode du Zinit, Emrub et l’explosion de Nora.",
+    "keywords": "Guerre Mechasme Eliatrope histoire guerre mechasme eliatrope méchasme éliatrope Qilby Orgonax Éliacube Zinit Emrub Nora Efrim Balthazar Yugo Éliatropes Méchasmes Repère"
   },
   {
     "title": "Le Nécromonde",
@@ -887,6 +1041,13 @@ window.KROSMOZ_SEARCH_DATA = [
     "href": "pages/personnages/major-qiu",
     "summary": "Inconnue - Figurants - Dofus",
     "keywords": "Major Qiu Pionnier des Voyageurs Dimensionnels Inconnue Figurants Dofus Découvrez le Major Qiu, spécialiste des passages dimensionnels de l'Ordre des Voyageurs Dimensionnels et inventeur technomagique."
+  },
+  {
+    "title": "Maskemane",
+    "type": "Histoire",
+    "href": "pages/histoire/maskemane",
+    "summary": "Découvrez Maskemane, webtoon suivant le dernier survivant d'un clan de Zobals massacrés, sa vengeance contre Kouto Smisse et la renaissance de son peuple.",
+    "keywords": "Maskemane maskemane Zobal Masques Primordiaux Kouto Smisse Repère"
   },
   {
     "title": "Mica",
@@ -945,6 +1106,13 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Padgref Demoël Le Sacrieur invaincu Sacrieur Ennemis Dofus Découvrez Padgref Demoël, puissant Sacrieur resté invaincu, criminel recherché dans les Plaines de Cania puis prisonnier d'Astrub."
   },
   {
+    "title": "Remington",
+    "type": "Histoire",
+    "href": "pages/histoire/remington",
+    "summary": "Découvrez Remington, webtoon retraçant les aventures de Remington et Grany Smisse, deux frères roublards lancés dans une quête pour briser une malédiction.",
+    "keywords": "Remington remington Grany Smisse Ush Galesh Roublard Repère"
+  },
+  {
     "title": "Savara",
     "type": "Histoire",
     "href": "pages/histoire/savara",
@@ -964,6 +1132,13 @@ window.KROSMOZ_SEARCH_DATA = [
     "href": "pages/personnages/tal-kasha",
     "summary": "Ouginak - Ennemis - Dofus",
     "keywords": "Tal Kasha Reine des Maudits Ouginak Ennemis Dofus Découvrez Tal Kasha, Ouginak chef des rebelles de la Cité du Sablier, devenue reine des Maudits de la pyramide de Saharach."
+  },
+  {
+    "title": "Tangomango",
+    "type": "Histoire",
+    "href": "pages/histoire/tangomango",
+    "summary": "Découvrez Tangomango, webtoon suivant Elaine et Encre Noire, deux pirates rêvant de découvrir les mers, et la révélation du véritable secret de leur navire.",
+    "keywords": "Tangomango tangomango Elaine Encre Noire Vovodoun Pirates Repère"
   },
   {
     "title": "Théodoran Ax",
@@ -1006,6 +1181,13 @@ window.KROSMOZ_SEARCH_DATA = [
     "href": "pages/personnages/volkaragnar",
     "summary": "Dragon - Mythe & légende - Dofus",
     "keywords": "Volkaragnar Forgeron dragon de Sidimote Dragon Mythe & légende Dofus Découvrez Volkaragnar, dragon forgeron des Landes de Sidimote, créateur de Crocobur et pondeur du Dofus Forgelave."
+  },
+  {
+    "title": "Wakfu - La Grande Vague",
+    "type": "Histoire",
+    "href": "pages/histoire/wakfu-la-grande-vague",
+    "summary": "Découvrez Wakfu - La Grande Vague, la suite de l'histoire de Yugo et Amalia, confrontés à Grougalorasalar et à la menace d'un pouvoir devenu trop grand.",
+    "keywords": "Wakfu - La Grande Vague wakfu la grande vague Yugo Amalia Grougalorasalar Repère"
   },
   {
     "title": "Wakfu - Saison 1",
@@ -1522,8 +1704,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Dieu Sadida",
     "type": "Personnage",
     "href": "pages/personnages/dieu-sadida",
-    "summary": "Découvrez Dieu Sadida, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Dieu Sadida dieu sadida Dieu Sadida Fiche personnage"
+    "summary": "Découvrez Dieu Sadida, divinité des plantes, créateur des Poupées Divines et figure majeure liée à la Source, aux Dofus et à Ogrest.",
+    "keywords": "Dieu Sadida dieu sadida plantes forêts vie végétale source dofus primordiaux poupées divines dathura lacrima cornu mollu ogrest"
   },
   {
     "title": "Dieu Sram",
@@ -2308,6 +2490,13 @@ window.KROSMOZ_SEARCH_DATA = [
     "href": "pages/personnages/rushu",
     "summary": "Découvrez Rushu, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
     "keywords": "Rushu rushu Rushu Fiche personnage"
+  },
+  {
+    "title": "Savara",
+    "type": "Personnage",
+    "href": "pages/personnages/savara",
+    "summary": "Savara est une puissante guerrière Iop, descendante du dieu Iop et élève de Karn, qui s’impose parmi les nouvelles championnes de Iop.",
+    "keywords": "Savara savara Iop descendante dieu Iop élève Karn championne festival Grand Batailleur Tim Bonk Dualine Fiche personnage"
   },
   {
     "title": "Shinonomé",

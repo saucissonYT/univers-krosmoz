@@ -53,7 +53,7 @@ body.regions-index-page .characters-rule::after {
   width: min(1220px, calc(100% - 2rem));
   min-height: 76px;
   display: grid;
-  grid-template-columns: minmax(220px, 1fr);
+  grid-template-columns: minmax(220px, 1fr) auto auto;
   align-items: center;
   gap: clamp(0.65rem, 1.4vw, 1.1rem);
   margin: 0 auto;
@@ -115,7 +115,9 @@ body.regions-index-page .characters-rule::after {
 }
 
 .region-sort-button {
-  display: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   margin: 0;
   min-height: 44px;
   padding: 0.55rem 0.72rem;
@@ -141,6 +143,27 @@ body.regions-index-page .characters-rule::after {
 .region-sort-button:focus-visible {
   outline: 1px solid rgba(232, 201, 122, 0.45);
   outline-offset: 2px;
+}
+
+.regions-index-page .popularity-heart-badge {
+  position: absolute;
+  top: 0.55rem;
+  right: 0.55rem;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 0.32rem 0.48rem;
+  border: 1px solid rgba(255, 77, 105, 0.34);
+  background: rgba(6, 6, 12, 0.72);
+  color: #ffd6dd;
+  font-family: 'Cinzel', serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-shadow: 0 0 10px rgba(255, 77, 105, 0.34);
+  pointer-events: none;
 }
 
 .regions-index {
@@ -309,13 +332,15 @@ body.regions-index-page .characters-rule::after {
 }
 
 .region-category-tab:hover::before,
-.region-category-tab:focus-visible::before {
+.region-category-tab:focus-visible::before,
+.region-category-tab.is-active::before {
   opacity: 0.62;
   transform: scale(1);
 }
 
 .region-category-tab:hover::after,
-.region-category-tab:focus-visible::after {
+.region-category-tab:focus-visible::after,
+.region-category-tab.is-active::after {
   opacity: 0.82;
 }
 
@@ -448,7 +473,8 @@ body.regions-index-page .characters-rule::after {
 }
 
 .region-category-tab:hover .region-category-tab-frame,
-.region-category-tab:focus-visible .region-category-tab-frame {
+.region-category-tab:focus-visible .region-category-tab-frame,
+.region-category-tab.is-active .region-category-tab-frame {
   filter:
     drop-shadow(0 0 10px rgba(122, 234, 255, 0.42))
     drop-shadow(0 0 22px rgba(221, 176, 255, 0.34))
@@ -572,7 +598,8 @@ body.regions-index-page .characters-rule::after {
   }
 
   .region-category-tab:hover .region-category-tab-frame,
-  .region-category-tab:focus-visible .region-category-tab-frame {
+  .region-category-tab:focus-visible .region-category-tab-frame,
+  .region-category-tab.is-active .region-category-tab-frame {
     filter:
       drop-shadow(0 0 12px rgba(122, 234, 255, 0.5))
       drop-shadow(0 0 26px rgba(221, 176, 255, 0.38))
@@ -814,6 +841,14 @@ body.regions-index-page .krosmoz-legal-notice {
     justify-self: stretch;
     border: 1px solid rgba(201,168,76,0.16);
     background: rgba(6,6,12,0.42);
+  }
+
+  .regions-index-page .popularity-heart-badge {
+    top: 0.42rem;
+    right: 0.5rem;
+    min-height: 24px;
+    padding: 0.25rem 0.38rem;
+    font-size: 0.64rem;
   }
 
   .regions-index {

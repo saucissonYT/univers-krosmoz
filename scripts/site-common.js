@@ -22,14 +22,14 @@
     { label: "Régions", href: "pages/regions", match: "/pages/regions" },
     { label: "Bestiaire", href: "bestiaire", match: "/bestiaire" },
     { label: "Artefacts", href: "artefacts", match: ["/artefacts", "/pages/artefacts/"] },
-    { label: "Lexique", href: "pages/lexique", match: "/pages/lexique" },
+    { label: "Chronologie", href: "pages/chronologies/chronologie-historique", match: "/pages/chronologies/chronologie-historique" },
     {
       label: "Autres",
       items: [
-        { label: "Chronologie", href: "pages/chronologies/chronologie-historique" },
+        { label: "Lexique", href: "pages/lexique" },
         { label: "Jeux", href: "jeux" }
       ],
-      match: ["/pages/chronologies/chronologie-historique", "/jeux", "/pages/jeux/"]
+      match: ["/pages/lexique", "/jeux", "/pages/jeux/"]
     },
     { label: "Contactez-nous", href: "contact", match: ["/contact", "/pages/contact/"] }
   ];
@@ -233,7 +233,7 @@
     const style = document.createElement("style");
     style.dataset.mobileDropdownNav = "true";
     style.textContent = `
-      @media (max-width: 720px) {
+      @media (max-width: 1320px) {
         .site-topbar {
           overflow: visible !important;
         }
@@ -820,7 +820,7 @@
 
       toggle.dataset.mobileNavReady = "true";
 
-      const mobileQuery = window.matchMedia("(max-width: 720px)");
+      const mobileQuery = window.matchMedia("(max-width: 1320px)");
       const header = topbar.closest("header");
       let lastScrollY = window.scrollY || 0;
       let scrollFrame = 0;

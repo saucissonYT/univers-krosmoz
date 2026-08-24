@@ -151,6 +151,7 @@
   border-color: var(--kf-gold-soft);
   background: linear-gradient(180deg, rgba(215, 181, 108, 0.34), rgba(95, 65, 25, 0.42));
   outline: none;
+  box-shadow: 0 0 0 2px rgba(240, 216, 146, 0.22);
   transform: translateY(-1px);
 }
 
@@ -305,7 +306,11 @@
 }
 
 .kf-modal-close:hover,
-.kf-modal-close:focus-visible {
+.kf-modal-close:focus-visible,
+.kf-howto-close:hover,
+.kf-howto-close:focus-visible,
+.kf-trophy-close:hover,
+.kf-trophy-close:focus-visible {
   border-color: var(--kf-gold-soft);
   background: rgba(215, 181, 108, 0.16);
   color: #fff;
@@ -366,12 +371,6 @@
   cursor: pointer;
   font-size: 1.5rem;
   line-height: 1;
-}
-
-.kf-howto-close:hover,
-.kf-howto-close:focus-visible {
-  border-color: var(--kf-gold-soft);
-  outline: none;
 }
 
 .kf-howto-body {
@@ -460,12 +459,8 @@ body.kf-howto-open {
   border: 1px solid var(--kf-line);
   background: var(--kf-panel-strong);
   box-shadow: 0 24px 80px rgba(0, 0, 0, 0.52);
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-}
-
-.kf-trophy-panel::-webkit-scrollbar {
-  display: none;
+  scrollbar-color: rgba(240, 216, 146, 0.55) rgba(4, 6, 12, 0.4);
+  scrollbar-width: thin;
 }
 
 .kf-trophy-head {
@@ -505,18 +500,132 @@ body.kf-howto-open {
   line-height: 1;
 }
 
-.kf-trophy-close:hover,
-.kf-trophy-close:focus-visible {
-  border-color: var(--kf-gold-soft);
-  outline: none;
-}
-
 .kf-trophy-counter {
   margin: 0 0 1rem;
   color: var(--kf-gold-soft);
   font-family: "Crimson Text", Georgia, serif;
   font-size: 1.1rem;
   font-style: italic;
+}
+
+.kf-trophy-tools {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(130px, 190px);
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+
+.kf-trophy-search,
+.kf-trophy-filter {
+  display: grid;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.kf-trophy-search span,
+.kf-trophy-filter span {
+  color: var(--kf-muted);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.kf-trophy-search input,
+.kf-trophy-filter select {
+  width: 100%;
+  min-height: 42px;
+  min-width: 0;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid rgba(240, 216, 146, 0.32);
+  background: rgba(4, 6, 12, 0.66);
+  color: #fff7df;
+  font: inherit;
+}
+
+.kf-trophy-search input:focus-visible,
+.kf-trophy-filter select:focus-visible {
+  border-color: var(--kf-gold-soft);
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(240, 216, 146, 0.22);
+}
+
+.kf-trophy-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+
+.kf-trophy-stat-card,
+.kf-trophy-stat-wide {
+  min-width: 0;
+  border: 1px solid rgba(240, 216, 146, 0.18);
+  background: rgba(4, 6, 12, 0.45);
+}
+
+.kf-trophy-stat-card {
+  display: grid;
+  gap: 0.25rem;
+  padding: 0.65rem 0.75rem;
+}
+
+.kf-trophy-stat-card span,
+.kf-trophy-stat-wide h3 {
+  margin: 0;
+  color: var(--kf-muted);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.kf-trophy-stat-card strong {
+  color: #fff7df;
+  font-family: "Cinzel Decorative", "Cinzel", serif;
+  font-size: 1.25rem;
+}
+
+.kf-trophy-stat-wide {
+  grid-column: span 3;
+  padding: 0.75rem;
+}
+
+.kf-trophy-stat-list {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0.55rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kf-trophy-stat-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  color: var(--kf-text);
+  font-family: "Crimson Text", Georgia, serif;
+  font-size: 0.98rem;
+}
+
+.kf-trophy-stat-list span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.kf-trophy-stat-list strong,
+.kf-trophy-stat-empty,
+.kf-trophy-empty {
+  color: var(--kf-gold-soft);
+}
+
+.kf-trophy-stat-empty,
+.kf-trophy-empty {
+  margin: 0;
+  font-family: "Crimson Text", Georgia, serif;
+  font-size: 1rem;
 }
 
 .kf-trophy-grid {
@@ -573,12 +682,21 @@ body.kf-howto-open {
   font-size: 0.62rem;
   font-weight: 700;
   letter-spacing: 0.03em;
+  line-height: 1.15;
   text-align: center;
   text-transform: uppercase;
+  overflow-wrap: anywhere;
   opacity: 0;
   transform: translateY(4px);
   transition: opacity 0.16s ease, transform 0.16s ease;
   pointer-events: none;
+}
+
+.kf-trophy-name small {
+  display: block;
+  margin-top: 0.1rem;
+  color: var(--kf-gold-soft);
+  font-size: 0.58rem;
 }
 
 .kf-trophy-fig:hover .kf-trophy-name,
@@ -3188,13 +3306,16 @@ body.kf-trophy-open {
 
 .kf-champion-screen {
   position: relative;
-  min-height: 100%;
+  height: 100%;
+  max-height: 100%;
   min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1.1rem;
-  padding: clamp(1rem, 3vw, 2rem);
+  justify-content: space-between;
+  gap: clamp(0.45rem, 1.2vh, 0.9rem);
+  padding: clamp(0.7rem, 1.4vw, 1.15rem) clamp(3.5rem, 4.8vw, 5.25rem) clamp(0.75rem, 1.6vw, 1.2rem);
+  overflow: hidden;
   text-align: center;
   isolation: isolate;
 }
@@ -3213,19 +3334,19 @@ body.kf-trophy-open {
 .kf-champion-head {
   display: grid;
   justify-items: center;
-  gap: 0.25rem;
-  margin-top: auto;
+  gap: 0.12rem;
 }
 
 .kf-champion-screen .kf-battle-actions {
-  margin-bottom: auto;
+  flex: 0 0 auto;
+  margin-top: 0.1rem;
 }
 
 .kf-champion-title {
   margin: 0;
   color: #fff7df;
   font-family: "Cinzel Decorative", "Cinzel", serif;
-  font-size: clamp(3rem, 11vw, 6.5rem);
+  font-size: clamp(3rem, 9vw, 5.4rem);
   line-height: 0.92;
   text-transform: uppercase;
   text-shadow:
@@ -3239,7 +3360,7 @@ body.kf-trophy-open {
   margin: 0;
   color: var(--kf-gold-soft);
   font-family: "Cinzel Decorative", "Cinzel", serif;
-  font-size: clamp(1.1rem, 3vw, 1.9rem);
+  font-size: clamp(0.95rem, 2.4vw, 1.45rem);
   letter-spacing: 0.22em;
   text-transform: uppercase;
   animation: kf-dive-content 0.6s ease 0.2s both;
@@ -3247,18 +3368,20 @@ body.kf-trophy-open {
 
 .kf-champion-team {
   display: grid;
-  gap: 0.8rem;
+  gap: clamp(0.35rem, 1vh, 0.65rem);
   width: 100%;
-  max-width: 760px;
+  max-width: min(1440px, calc(100vw - 8rem));
+  min-height: 0;
 }
 
 .kf-champion-podium {
   display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.15fr) minmax(0, 0.9fr);
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.15fr) minmax(0, 0.95fr);
   align-items: end;
-  gap: clamp(0.5rem, 1.5vw, 1rem);
+  gap: clamp(0.8rem, 2vw, 2rem);
   width: 100%;
-  max-width: 720px;
+  max-width: 100%;
+  min-height: 0;
   margin-inline: auto;
 }
 
@@ -3282,24 +3405,36 @@ body.kf-trophy-open {
 .kf-podium-portrait {
   position: relative;
   width: 100%;
-  height: clamp(140px, 26vh, 240px);
+  height: clamp(220px, 38vh, 430px);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
   overflow: hidden;
-  border: 1px solid rgba(240, 216, 146, 0.35);
-  background: rgba(0, 0, 0, 0.32);
+  border: 0;
+  background: transparent;
+  box-shadow: none;
 }
 
 .kf-podium-step--1 .kf-podium-portrait {
-  height: clamp(160px, 30vh, 280px);
-  box-shadow: 0 0 26px rgba(240, 216, 146, 0.3), inset 0 0 16px rgba(240, 216, 146, 0.1);
-  animation: kf-podium-glow 2.6s ease-in-out var(--kf-podium-delay, 0.3s) infinite;
+  height: clamp(260px, 44vh, 500px);
 }
 
 .kf-podium-portrait img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center top;
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  border: 2px solid rgba(240, 216, 146, 0.78);
+  object-fit: contain;
+  object-position: center;
   filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.55));
+  box-shadow: 0 0 0 1px rgba(115, 87, 35, 0.5), 0 18px 38px rgba(0, 0, 0, 0.22);
+}
+
+.kf-podium-step--1 .kf-podium-portrait img {
+  border-color: rgba(255, 230, 153, 0.95);
+  box-shadow: 0 0 0 1px rgba(148, 112, 39, 0.58), 0 0 28px rgba(240, 216, 146, 0.22), 0 20px 46px rgba(0, 0, 0, 0.26);
 }
 
 .kf-podium-block {
@@ -3317,16 +3452,16 @@ body.kf-trophy-open {
 }
 
 .kf-podium-step--1 .kf-podium-block {
-  height: 92px;
+  height: clamp(62px, 8vh, 86px);
   font-size: 1.5rem;
 }
 
 .kf-podium-step--2 .kf-podium-block {
-  height: 66px;
+  height: clamp(48px, 6vh, 66px);
 }
 
 .kf-podium-step--3 .kf-podium-block {
-  height: 48px;
+  height: clamp(42px, 5vh, 56px);
 }
 
 .kf-podium-crown {
@@ -3401,29 +3536,75 @@ body.kf-trophy-open {
 .kf-champion-meta {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 0.5rem;
+  gap: 0.45rem;
   width: 100%;
-  max-width: 560px;
+  max-width: min(820px, 100%);
   margin-inline: auto;
-}
-
-.kf-champion-parcours {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.5rem;
 }
 
 .kf-champion-score {
   margin: 0;
   color: var(--kf-text);
   font-family: "Crimson Text", Georgia, serif;
-  font-size: 1.1rem;
+  font-size: clamp(0.9rem, 2vh, 1.05rem);
 }
 
 .kf-champion-score b {
   color: var(--kf-teal);
   font-weight: 700;
+}
+
+.kf-game-modal.is-champion {
+  padding: 0;
+  overflow: hidden;
+}
+
+.kf-game-modal.is-champion .kf-modal-content,
+.kf-game-modal.is-champion .kf-board,
+.kf-game-modal.is-champion .kf-main-panel {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.kf-game-modal.is-champion .kf-board {
+  display: block;
+}
+
+.kf-game-modal.is-champion .kf-team-panel {
+  display: none;
+}
+
+@media (max-height: 820px) and (min-width: 769px) {
+  .kf-game-modal.is-champion .kf-champion-title {
+    font-size: clamp(2.7rem, 8vw, 4.6rem);
+  }
+
+  .kf-game-modal.is-champion .kf-champion-subtitle {
+    font-size: clamp(0.82rem, 2vw, 1.15rem);
+  }
+
+  .kf-game-modal.is-champion .kf-podium-portrait {
+    height: clamp(170px, 34vh, 330px);
+  }
+
+  .kf-game-modal.is-champion .kf-podium-step--1 .kf-podium-portrait {
+    height: clamp(210px, 39vh, 380px);
+  }
+
+  .kf-game-modal.is-champion .kf-podium-step--1 .kf-podium-block {
+    height: clamp(54px, 7vh, 68px);
+  }
+
+  .kf-game-modal.is-champion .kf-podium-step--2 .kf-podium-block {
+    height: clamp(44px, 5.6vh, 54px);
+  }
+
+  .kf-game-modal.is-champion .kf-podium-step--3 .kf-podium-block {
+    height: clamp(36px, 4.8vh, 46px);
+  }
 }
 
 @keyframes kf-champion-halo {
@@ -3479,11 +3660,11 @@ body.kf-trophy-open {
   }
 
   .kf-podium-portrait {
-    height: clamp(110px, 30vw, 150px);
+    height: clamp(150px, 30vw, 230px);
   }
 
   .kf-podium-step--1 .kf-podium-portrait {
-    height: clamp(130px, 34vw, 170px);
+    height: clamp(180px, 34vw, 270px);
   }
 
   .kf-podium-step--1 .kf-podium-block {
@@ -4011,10 +4192,13 @@ body.kf-trophy-open {
   transition: 0.15s ease;
 }
 
-.fighter-btn:hover {
+.fighter-btn:hover,
+.fighter-btn:focus-visible {
   transform: translateY(-1px);
   border-color: var(--fighter-gold-light);
   background: #102832;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(226, 193, 115, 0.25);
 }
 
 .fighter-btn--next {
@@ -4667,9 +4851,59 @@ body.kf-trophy-open {
     overflow-y: auto;
   }
 
+  .kf-game-modal.is-champion {
+    padding: 0;
+    overflow: hidden;
+  }
+
   .kf-game-modal.is-battle .kf-modal-content {
     min-height: auto;
     padding-top: 3.15rem;
+  }
+
+  .kf-game-modal.is-champion .kf-modal-content {
+    min-height: 100svh;
+    padding-top: 0;
+  }
+
+  .kf-game-modal.is-champion .kf-main-panel {
+    height: 100svh;
+    overflow: hidden;
+  }
+
+  .kf-game-modal.is-champion .kf-champion-screen {
+    min-height: 100svh;
+    padding: 3.05rem 0.65rem 0.65rem;
+    gap: 0.35rem;
+  }
+
+  .kf-game-modal.is-champion .kf-champion-title {
+    font-size: clamp(2rem, 14vw, 3.5rem);
+  }
+
+  .kf-game-modal.is-champion .kf-champion-subtitle {
+    font-size: clamp(0.72rem, 4vw, 1rem);
+  }
+
+  .kf-game-modal.is-champion .kf-champion-team {
+    max-width: 100%;
+  }
+
+  .kf-game-modal.is-champion .kf-champion-podium {
+    gap: clamp(0.35rem, 2vw, 0.65rem);
+  }
+
+  .kf-game-modal.is-champion .kf-podium-portrait {
+    height: clamp(118px, 24vh, 210px);
+  }
+
+  .kf-game-modal.is-champion .kf-podium-step--1 .kf-podium-portrait {
+    height: clamp(138px, 28vh, 240px);
+  }
+
+  .kf-game-modal.is-champion .kf-champion-meta {
+    grid-template-columns: 1fr;
+    max-width: min(100%, 360px);
   }
 
   .fighter-screen {
@@ -4846,6 +5080,15 @@ body.kf-trophy-open {
 
   .kf-trophy-panel h2 {
     padding-right: 0;
+  }
+
+  .kf-trophy-tools,
+  .kf-trophy-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .kf-trophy-stat-wide {
+    grid-column: auto;
   }
 
   .kf-howto-step {

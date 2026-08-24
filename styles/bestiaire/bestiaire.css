@@ -13,43 +13,6 @@ html:has(> body.bestiary-index-page) {
   overflow-y: auto;
 }
 
-body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-list {
-  display: flex !important;
-  flex-wrap: wrap !important;
-  justify-content: center !important;
-  justify-items: center !important;
-  align-content: flex-start !important;
-  gap: clamp(0.45rem, 0.9vw, 0.85rem) clamp(0.65rem, 1.2vw, 1rem) !important;
-  width: min(100%, calc(8 * var(--desktop-bestiary-tile-size, 9.5rem) + 7rem)) !important;
-  margin-right: auto !important;
-  margin-left: auto !important;
-}
-
-body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-item,
-body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-item.is-staggered-row,
-body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-item:nth-child(n) {
-  flex: 0 0 var(--desktop-bestiary-tile-size, 9.5rem) !important;
-  grid-column: auto !important;
-  grid-row: auto !important;
-  transform: none !important;
-}
-
-@media (max-width: 920px) {
-  body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-list {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    width: min(100%, calc(3 * var(--mobile-tile-size, 6.2rem) + 2rem)) !important;
-    margin-right: auto !important;
-    margin-left: auto !important;
-  }
-
-  body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-item,
-  body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-item.is-staggered-row,
-  body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-item:nth-child(n) {
-    flex-basis: var(--mobile-tile-size, 6.2rem) !important;
-  }
-}
-
 body.bestiary-index-page {
   position: relative;
   width: 100%;
@@ -60,7 +23,7 @@ body.bestiary-index-page {
   overflow-y: auto;
   background:
     linear-gradient(180deg, rgba(8, 7, 5, 0.9), rgba(8, 7, 5, 0.95)),
-    url("../../assets/bestiaire/backgrounds/bg-bestiaire.webp?v=20260820-bg2") center center / cover fixed no-repeat,
+    url("../../assets/bestiaire/backgrounds/bg-bestiaire.webp?v=53690c31e9") center center / cover fixed no-repeat,
     #090807;
   color: #2a190d;
 }
@@ -637,7 +600,6 @@ body.bestiary-index-page .krosmoz-legal-notice a {
   display: block;
   object-fit: contain;
 }
-
 .bestiary-book-search {
   top: 3.8%;
   left: 48.5%;
@@ -820,17 +782,39 @@ body.bestiary-index-page .krosmoz-legal-notice a {
 }
 
 .bestiary-hunter-medallion[data-creature="malter"] img {
-  width: 88%;
-  height: 88%;
-  object-fit: cover;
-  object-position: 40% 100%;
-  transform: translateY(-16%);
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  aspect-ratio: 1 / 1 !important;
+  object-fit: cover !important;
+  object-position: 50% 12% !important;
 }
 
 .bestiary-hunter-medallion[data-creature="centoror"] img {
   width: 64%;
   height: 64%;
   transform: translateY(2%);
+}
+
+/* Le Rakoopeur est une illustration pleine longueur : on garde la boite carree
+   pour que la tuile montre le personnage en entier. */
+.bestiary-hunter-medallion[data-creature="rakoopeur"] img {
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  aspect-ratio: 1 / 1 !important;
+  object-fit: cover !important;
+  object-position: 50% 12% !important;
+}
+
+/* L'Obsidiantre est reduit dans la tuile pour laisser respirer la vignette. */
+body.bestiary-index-page .bestiary-hunter-medallion[data-creature="obsidiantre"] img {
+  width: 78% !important;
+  height: auto !important;
+  max-width: 78% !important;
+  max-height: none !important;
 }
 
 .bestiary-hunter-item-copy {
@@ -1904,7 +1888,7 @@ body.bestiary-index-page .krosmoz-legal-notice a {
   body.bestiary-index-page {
     background:
       linear-gradient(180deg, rgba(5, 7, 15, 0.88), rgba(5, 7, 15, 0.95)),
-      url("../../assets/bestiaire/backgrounds/bg-bestiaire.webp?v=20260820-bg2") center center / cover fixed no-repeat,
+      url("../../assets/bestiaire/backgrounds/bg-bestiaire.webp?v=53690c31e9") center center / cover fixed no-repeat,
       #080810;
     color: #f7efd9;
   }
@@ -2763,7 +2747,7 @@ body.bestiary-index-page .bestiary-hunter-list::-webkit-scrollbar {
   body.bestiary-index-page {
     background:
       linear-gradient(180deg, rgba(4, 7, 16, 0.88), rgba(4, 7, 16, 0.95)),
-      url("../../assets/bestiaire/backgrounds/bg-bestiaire.webp?v=20260820-bg2") center top / cover fixed no-repeat,
+      url("../../assets/bestiaire/backgrounds/bg-bestiaire.webp?v=53690c31e9") center top / cover fixed no-repeat,
       #050914 !important;
     color: #f7efd9;
   }
@@ -4172,13 +4156,15 @@ body.bestiary-index-page .bestiary-side-tab-icon::after {
 }
 
 body.bestiary-index-page .bestiary-side-tab-link:hover .bestiary-side-tab-icon::before,
-body.bestiary-index-page .bestiary-side-tab-link:focus-visible .bestiary-side-tab-icon::before {
+body.bestiary-index-page .bestiary-side-tab-link:focus-visible .bestiary-side-tab-icon::before,
+body.bestiary-index-page .bestiary-side-tab-link.is-active .bestiary-side-tab-icon::before {
   opacity: 0.62 !important;
   transform: scale(1) !important;
 }
 
 body.bestiary-index-page .bestiary-side-tab-link:hover .bestiary-side-tab-icon::after,
-body.bestiary-index-page .bestiary-side-tab-link:focus-visible .bestiary-side-tab-icon::after {
+body.bestiary-index-page .bestiary-side-tab-link:focus-visible .bestiary-side-tab-icon::after,
+body.bestiary-index-page .bestiary-side-tab-link.is-active .bestiary-side-tab-icon::after {
   opacity: 0.82 !important;
 }
 
@@ -4546,7 +4532,7 @@ body.is-bestiary-popup-open {
   border-radius: 10px;
   background:
     linear-gradient(90deg, rgba(6, 8, 16, 0.98) 0%, rgba(9, 12, 22, 0.95) 45%, rgba(13, 16, 28, 0.92) 100%),
-    url("../../assets/bestiaire/backgrounds/bg-bestiaire.webp?v=20260820-bg2") center / cover no-repeat;
+    url("../../assets/bestiaire/backgrounds/bg-bestiaire.webp?v=53690c31e9") center / cover no-repeat;
   box-shadow:
     0 22px 55px rgba(0, 0, 0, 0.6),
     0 0 0 1px rgba(0, 0, 0, 0.5);
@@ -4647,21 +4633,30 @@ body.is-bestiary-popup-open {
 .bestiary-hunter-popup-portrait {
   position: relative;
   margin: 0;
-  min-height: clamp(180px, 30vh, 250px);
-  display: grid;
-  place-items: center;
+  height: clamp(180px, 30vh, 250px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
   padding: 0.6rem 0 0.9rem;
   pointer-events: none;
   user-select: none;
 }
 
 .bestiary-hunter-popup-portrait img[data-bestiary-hunter-popup-image] {
-  max-width: 100%;
-  max-height: 100%;
   width: auto;
   height: auto;
+  max-width: 100%;
+  max-height: 100%;
   object-fit: contain;
   filter: drop-shadow(0 10px 22px rgba(0, 0, 0, 0.55));
+}
+
+/* Le Centoror est une illustration verticale : sa fiche doit rester aeree. */
+.bestiary-hunter-popup-portrait img[data-bestiary-hunter-popup-image][src$="centoror.webp"] {
+  width: min(137px, 50%);
+  height: auto;
+  max-width: min(137px, 50%);
+  max-height: none;
 }
 
 .bestiary-hunter-popup-eras {
@@ -5005,7 +5000,7 @@ body.is-bestiary-popup-open {
     background:
       linear-gradient(90deg, rgba(6, 8, 16, 0.98) 0%, rgba(9, 12, 22, 0.96) 45%, rgba(13, 16, 28, 0.93) 100%),
       radial-gradient(circle at 78% 18%, rgba(73, 112, 138, 0.2), transparent 46%),
-      url("../../assets/bestiaire/backgrounds/bg-bestiaire.webp?v=20260820-bg2") center / cover no-repeat;
+      url("../../assets/bestiaire/backgrounds/bg-bestiaire.webp?v=53690c31e9") center / cover no-repeat;
   }
 
   .bestiary-hunter-popup-copy {
@@ -5105,7 +5100,7 @@ body.is-bestiary-popup-open {
   }
 
   .bestiary-hunter-popup-portrait {
-    min-height: clamp(130px, 28vh, 190px);
+    height: clamp(150px, 27vh, 200px);
     padding: 0.4rem 0 0.6rem;
   }
 
@@ -5171,10 +5166,75 @@ body.is-bestiary-popup-open {
   }
 }
 
+/* =====================================================================
+   MODE RECHERCHE DU BESTIAIRE (is-bestiary-searching)
+   ---------------------------------------------------------------------
+   Quand on filtre (recherche ou catégorie), le rail en grille hexagonale
+   passe en flex-wrap : les tuiles se resserrent sur la largeur utile au
+   lieu d'occuper tout l'index.
+
+   Pourquoi des `!important` ici, sur mobile ET desktop ?
+   Les layouts « modernes » (mobile : bloc max-width:920px ; desktop :
+   bloc min-width:921px qui définit --desktop-bestiary-track-size) sont
+   écrivent display:grid / width / margin / grid-column en `!important`
+   APRÈS l'ancien bloc de recherche. Pour les battre à armes égales, le
+   mode recherche doit employer `!important` lui aussi — et être placé
+   en fin de fichier pour gagner le dernier mot.
+   ===================================================================== */
+
+@media (min-width: 921px) {
+  body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-list {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-content: flex-start !important;
+    gap: clamp(0.45rem, 0.9vw, 0.85rem) clamp(0.65rem, 1.2vw, 1rem) !important;
+    width: min(100%, calc(8 * var(--desktop-bestiary-tile-size, 9.5rem) + 7rem)) !important;
+    margin-right: auto !important;
+    margin-left: auto !important;
+    padding: 0 0 3rem !important;
+  }
+
+  body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-item {
+    flex: 0 0 var(--desktop-bestiary-tile-size, 9.5rem) !important;
+    grid-column: auto !important;
+    grid-row: auto !important;
+    transform: none !important;
+  }
+}
+
+@media (max-width: 920px) {
+  body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-list {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-content: flex-start !important;
+    gap: clamp(0.45rem, 0.9vw, 0.85rem) clamp(0.65rem, 1.2vw, 1rem) !important;
+    width: min(100%, calc(3 * var(--mobile-tile-size, 6.2rem) + 2rem)) !important;
+    margin-right: auto !important;
+    margin-left: auto !important;
+  }
+
+  body.bestiary-index-page.is-bestiary-searching .bestiary-hunter-item {
+    flex: 0 0 var(--mobile-tile-size, 6.2rem) !important;
+    grid-column: auto !important;
+    grid-row: auto !important;
+  }
+}
+
 /* ===== Style de page extrait des <style> inline (2026-08-22) ===== */
-body.bestiary-index-page {
+body.artefacts-page {
   background:
     linear-gradient(180deg, rgba(8, 7, 5, 0.56), rgba(8, 7, 5, 0.69)),
     url("../../assets/artefacts/background-artefacts-desature.webp?v=20260814-background") center center / cover fixed no-repeat,
     #090807;
+}
+
+/* Le Chacha doit rester plus discret dans sa fiche monstre. */
+.bestiary-hunter-popup-portrait img[data-bestiary-hunter-popup-image][src$="chacha-cadre.webp"] {
+  width: 50%;
+  height: 50%;
+  max-width: 50%;
+  max-height: 50%;
+  object-fit: contain;
 }

@@ -3,8 +3,9 @@ import { KF_COMBATANTS } from "../../data/krosmoz-fighting/combatants.js";
 import { KF_LOCATIONS } from "../../data/krosmoz-fighting/locations.js";
 import { advanceAfterBattle, createNewGame, ensureBattleResult, isGameInProgress, normalizeGameStatus, PICK_STEPS, rerollOffers, selectOffer } from "./engine/game-state.js";
 import { calculateTeamProfile } from "./engine/scoring.js";
-import { clearGame, loadChampions, loadGame, saveChampions, saveGame } from "./engine/storage.js";
+import { clearGame, loadChampions, loadGame, loadServerProgress, loadServerStats, saveChampions, saveGame, saveServerProgress } from "./engine/storage.js";
 import { describeToken, describeTokenBrief } from "./engine/synergies.js";
+import { renderTrophyGallery, renderTrophyStats } from "./trophy-gallery.js";
 
 const data = {
   combatants: KF_COMBATANTS,
@@ -28,8 +29,11 @@ const els = {
   howtoModal: document.querySelector("[data-kf-howto-modal]"),
   trophy: document.querySelector("[data-kf-trophy]"),
   trophyModal: document.querySelector("[data-kf-trophy-modal]"),
+  trophySearch: document.querySelector("[data-kf-trophy-search]"),
+  trophyFilter: document.querySelector("[data-kf-trophy-filter]"),
   trophyGrid: document.querySelector("[data-kf-trophy-grid]"),
-  trophyCounter: document.querySelector("[data-kf-trophy-counter]")
+  trophyCounter: document.querySelector("[data-kf-trophy-counter]"),
+  trophyStats: document.querySelector("[data-kf-trophy-stats]")
 };
 
 let game = null;
@@ -38,8 +42,21 @@ let draftSelection = null;
 let rerollAnimation = false;
 let stepTransition = false;
 let champions = loadChampions();
+let trophyStats = null;
+let trophyState = { filter: "all", search: "" };
 const synergyRoleSet = new Set(["degats", "resistance", "entrave", "aide", "tempo"]);
 const TEAM_COLLAPSED_KEY = "univers-krosmoz:krosmoz-fighting:team-collapsed";
+const FOCUSABLE_SELECTOR = [
+  "a[href]",
+  "button:not([disabled])",
+  "input:not([disabled])",
+  "select:not([disabled])",
+  "textarea:not([disabled])",
+  "[tabindex]:not([tabindex='-1'])"
+].join(",");
+let activeDialog = null;
+let focusReturnTarget = null;
+let serverSaveTimer = 0;
 
 function applyTeamCollapsed(collapsed) {
   els.teamPanel?.classList.toggle("is-collapsed", collapsed);
@@ -63,6 +80,79 @@ function readTeamCollapsed() {
   } catch {
     return false;
   }
+}
+
+function focusableElements(root) {
+  if (!root) return [];
+  return [...root.querySelectorAll(FOCUSABLE_SELECTOR)].filter((element) => {
+    if (element.hidden || element.getAttribute("aria-hidden") === "true") return false;
+    return element.getClientRects().length > 0;
+  });
+}
+
+function focusDialog(dialog, selector = "") {
+  const preferred = selector ? dialog?.querySelector(selector) : null;
+  const target = preferred || focusableElements(dialog)[0] || dialog;
+  target?.focus({ preventScroll: true });
+}
+
+function openDialog(dialog, bodyClass, focusSelector = "") {
+  if (!dialog) return;
+  focusReturnTarget = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+  activeDialog = dialog;
+  dialog.hidden = false;
+  document.body.classList.add(bodyClass);
+  window.requestAnimationFrame(() => focusDialog(dialog, focusSelector));
+}
+
+function closeDialog(dialog, bodyClass) {
+  if (!dialog) return;
+  dialog.hidden = true;
+  document.body.classList.remove(bodyClass);
+  if (activeDialog === dialog) activeDialog = null;
+  if (focusReturnTarget?.isConnected) focusReturnTarget.focus({ preventScroll: true });
+  focusReturnTarget = null;
+}
+
+function trapDialogFocus(event) {
+  if (event.key !== "Tab" || !activeDialog || activeDialog.hidden) return;
+  const focusables = focusableElements(activeDialog);
+  if (!focusables.length) {
+    event.preventDefault();
+    activeDialog.focus({ preventScroll: true });
+    return;
+  }
+
+  const first = focusables[0];
+  const last = focusables.at(-1);
+  if (event.shiftKey && document.activeElement === first) {
+    event.preventDefault();
+    last.focus({ preventScroll: true });
+  } else if (!event.shiftKey && document.activeElement === last) {
+    event.preventDefault();
+    first.focus({ preventScroll: true });
+  }
+}
+
+function queueServerProgressSave() {
+  if (typeof window === "undefined") return;
+  window.clearTimeout(serverSaveTimer);
+  const gameSnapshot = game ? structuredClone(game) : null;
+  const championSnapshot = [...champions];
+  serverSaveTimer = window.setTimeout(() => {
+    saveServerProgress(gameSnapshot, championSnapshot);
+  }, 300);
+}
+
+function persistProgress() {
+  if (game) saveGame(game);
+  else clearGame();
+  queueServerProgressSave();
+}
+
+function persistChampions() {
+  saveChampions(champions);
+  queueServerProgressSave();
 }
 
 function escapeHtml(value) {
@@ -566,9 +656,9 @@ function revealBattleOutcome(view, winner, instantBar = false) {
 }
 
 function openGameModal() {
-  els.modal.hidden = false;
+  openDialog(els.modal, "kf-modal-open", "[data-kf-close]");
   els.modal.classList.remove("is-opening");
-  document.body.classList.add("kf-modal-open", "kf-modal-entering");
+  document.body.classList.add("kf-modal-entering");
   window.requestAnimationFrame(() => {
     els.modal.classList.add("is-opening");
   });
@@ -582,27 +672,25 @@ function closeGameModal() {
   clearAnimationTimers();
   clearConfetti();
   els.modal.classList.remove("is-opening");
-  els.modal.hidden = true;
   document.body.classList.remove("kf-modal-open", "kf-modal-entering");
+  closeDialog(els.modal, "kf-modal-open");
   updateContinueButton();
 }
 
 function resetToHome() {
-  clearGame();
   draftSelection = null;
   stepTransition = false;
   game = null;
+  persistProgress();
   closeGameModal();
 }
 
 function openHowtoModal() {
-  els.howtoModal.hidden = false;
-  document.body.classList.add("kf-howto-open");
+  openDialog(els.howtoModal, "kf-howto-open", "[data-kf-howto-close]");
 }
 
 function closeHowtoModal() {
-  els.howtoModal.hidden = true;
-  document.body.classList.remove("kf-howto-open");
+  closeDialog(els.howtoModal, "kf-howto-open");
 }
 
 function recordVictoryWithTeam() {
@@ -618,45 +706,37 @@ function recordVictoryWithTeam() {
   });
   if (!changed) return;
   champions = [...set];
-  saveChampions(champions);
+  persistChampions();
 }
 
-function trophyPortrait(item) {
-  const square = item?.id ? `/assets/jeux/assets-fighter/combat-1x1/${item.id}.webp` : "";
-  const fallback = fighterImagePath(item, "combatant");
-  return `<img src="${escapeHtml(square || fallback)}" alt="${escapeHtml(item.name)}" loading="lazy" onerror="this.onerror=null;this.src='${escapeHtml(fallback)}'">`;
+function refreshTrophyView() {
+  renderTrophyGallery({
+    grid: els.trophyGrid,
+    counter: els.trophyCounter,
+    roster: data.combatants,
+    champions,
+    state: trophyState
+  });
+  renderTrophyStats(els.trophyStats, trophyStats);
 }
 
-function renderTrophyGallery() {
-  const roster = data.combatants.filter((item) => item.enabled !== false);
-  const won = new Set(champions);
-  const wonCount = roster.filter((item) => won.has(item.id)).length;
-  els.trophyCounter.textContent = `Tu as été victorieux avec ${wonCount} / ${roster.length} personnages !`;
-  els.trophyGrid.innerHTML = roster.map((item) => {
-    const isWon = won.has(item.id);
-    return `
-      <figure class="kf-trophy-fig${isWon ? " is-won" : ""}" title="${escapeHtml(item.name)}">
-        ${trophyPortrait(item)}
-        <figcaption class="kf-trophy-name">${escapeHtml(item.name)}</figcaption>
-      </figure>
-    `;
-  }).join("");
-}
-
-function openTrophyModal() {
-  renderTrophyGallery();
-  els.trophyModal.hidden = false;
-  document.body.classList.add("kf-trophy-open");
+async function openTrophyModal() {
+  refreshTrophyView();
+  openDialog(els.trophyModal, "kf-trophy-open", "[data-kf-trophy-close]");
+  const stats = await loadServerStats();
+  if (stats) {
+    trophyStats = stats;
+    refreshTrophyView();
+  }
 }
 
 function closeTrophyModal() {
-  els.trophyModal.hidden = true;
-  document.body.classList.remove("kf-trophy-open");
+  closeDialog(els.trophyModal, "kf-trophy-open");
 }
 
 function renderBattle() {
   game = ensureBattleResult(game, game.currentStage);
-  saveGame(game);
+  if (game.status !== "champion") persistProgress();
   const battle = game.battleResults[game.currentStage];
   const { enemy, result } = battle;
   const playerScore = result.playerScore;
@@ -843,10 +923,14 @@ function summaryText() {
     ...game.playerTeam.combatants.map((item) => `- ${item.name}`),
     "",
     `Lieu : ${game.playerTeam.location.name}`,
-    `Artefact : ${game.playerTeam.artifact.name}`,
-    "",
-    ...game.battleResults.map((battle) => `${battle.label} ${battle.result.winner === "player" ? "OK" : "KO"}`)
+    `Artefact : ${game.playerTeam.artifact.name}`
   ];
+  if (game.status !== "champion") {
+    lines.push(
+      "",
+      ...game.battleResults.map((battle) => `${battle.label} ${battle.result.winner === "player" ? "OK" : "KO"}`)
+    );
+  }
   return lines.join("\n");
 }
 
@@ -856,12 +940,13 @@ function podiumFighter(item, place, delay) {
   const crown = place === 1
     ? `<span class="kf-podium-crown" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.6 7.6 12 12 5.2 16.4 12 21 9.6 19.3 19H4.7L3 9.6Z"></path><path d="M5.5 22h13"></path><circle cx="12" cy="8.3" r="1" fill="currentColor" stroke="none"></circle></svg></span>`
     : "";
+  const imageSource = item?.image || fighterImagePath(item, "combatant");
   return `
     <div class="kf-podium-step kf-podium-step--${place}" style="--kf-podium-delay:${delay}s">
       <figure class="kf-podium-fighter">
         ${crown}
         <span class="kf-fighter-aura" aria-hidden="true"></span>
-        <span class="kf-podium-portrait">${imageMarkup(item)}</span>
+        <span class="kf-podium-portrait"><img src="${escapeHtml(imageSource)}" alt="" onerror="this.onerror=null;this.src='${escapeHtml(fighterImagePath(item, "combatant"))}'"></span>
         <figcaption class="kf-fighter-caption"><strong>${escapeHtml(item.name)}</strong></figcaption>
       </figure>
       <span class="kf-podium-block" aria-hidden="true">${place}</span>
@@ -896,9 +981,6 @@ function renderChampionScreen() {
           ${fieldItem("Artefact", team.artifact, "player")}
         </div>
       </section>
-      <section class="kf-champion-parcours" aria-label="Parcours du tournoi">
-        ${game.battleResults.map((battle) => `<div class="kf-stage-pill is-win"><span>${escapeHtml(battle.label)}</span><strong>OK</strong></div>`).join("")}
-      </section>
       <p class="kf-champion-score">Score de la composition : <b>${finalProfile.intrinsicScore.toFixed(1)}</b></p>
       <div class="kf-battle-actions">
         <button class="kf-button kf-button-ghost" type="button" data-kf-copy>Copier le résumé</button>
@@ -921,6 +1003,7 @@ function renderResult() {
 function render() {
   renderTeam();
   els.modal.classList.toggle("is-battle", game.phase === "battle");
+  els.modal.classList.toggle("is-champion", game.phase === "result" && game.status === "champion");
   if (game.phase === "draft") {
     applyTeamCollapsed(readTeamCollapsed());
   } else {
@@ -934,11 +1017,10 @@ function render() {
 function startNewGame() {
   clearAnimationTimers();
   clearConfetti();
-  clearGame();
   draftSelection = null;
   stepTransition = false;
   game = createNewGame({ data });
-  saveGame(game);
+  persistProgress();
   els.resume.hidden = true;
   openGameModal();
   render();
@@ -965,6 +1047,31 @@ function resumeGame() {
   startNewGame();
 }
 
+async function hydrateServerProgress() {
+  const progress = await loadServerProgress();
+  if (!progress) return;
+
+  const beforeChampions = champions.length;
+  if (Array.isArray(progress.champions) && progress.champions.length) {
+    champions = [...new Set([...champions, ...progress.champions])];
+    saveChampions(champions);
+  }
+
+  const remoteGame = normalizeGameStatus(progress.game);
+  if (!hasInProgressSave() && isGameInProgress(remoteGame)) {
+    game = remoteGame;
+    saveGame(remoteGame);
+  }
+
+  if (hasInProgressSave() && !isGameInProgress(remoteGame)) {
+    game = normalizeGameStatus(loadGame());
+  }
+
+  if (champions.length !== beforeChampions || champions.length !== (progress.champions || []).length || (game && !isGameInProgress(remoteGame))) {
+    queueServerProgressSave();
+  }
+}
+
 function bindEvents() {
   document.addEventListener("click", async (event) => {
     const pick = event.target.closest("[data-kf-pick]");
@@ -980,7 +1087,7 @@ function bindEvents() {
       game = selectOffer(game, draftSelection, data);
       draftSelection = null;
       stepTransition = game.phase === "draft";
-      saveGame(game);
+      persistProgress();
       render();
       return;
     }
@@ -989,7 +1096,7 @@ function bindEvents() {
       rerollAnimation = true;
       game = rerollOffers(game, data);
       draftSelection = null;
-      saveGame(game);
+      persistProgress();
       render();
       return;
     }
@@ -1003,7 +1110,7 @@ function bindEvents() {
       // Seule la victoire en finale compte pour le Panthéon.
       if (game.currentStage === 3) recordVictoryWithTeam();
       game = advanceAfterBattle(game);
-      saveGame(game);
+      persistProgress();
       render();
       return;
     }
@@ -1040,10 +1147,11 @@ function bindEvents() {
   });
 
   document.addEventListener("keydown", (event) => {
+    trapDialogFocus(event);
     if (event.key !== "Escape") return;
     if (!els.howtoModal.hidden) closeHowtoModal();
-    if (!els.trophyModal.hidden) closeTrophyModal();
-    if (!els.modal.hidden) closeGameModal();
+    else if (!els.trophyModal.hidden) closeTrophyModal();
+    else if (!els.modal.hidden) closeGameModal();
   });
 
   els.resumeContinue?.addEventListener("click", resumeGame);
@@ -1051,12 +1159,21 @@ function bindEvents() {
   els.teamToggle?.addEventListener("click", () => {
     setTeamCollapsed(!els.teamPanel.classList.contains("is-collapsed"));
   });
+  els.trophySearch?.addEventListener("input", () => {
+    trophyState = { ...trophyState, search: els.trophySearch.value };
+    refreshTrophyView();
+  });
+  els.trophyFilter?.addEventListener("change", () => {
+    trophyState = { ...trophyState, filter: els.trophyFilter.value };
+    refreshTrophyView();
+  });
   els.closeButtons.forEach((button) => button.addEventListener("click", closeGameModal));
   els.newButtons.forEach((button) => button.addEventListener("click", startNewGame));
 }
 
-function init() {
+async function init() {
   bindEvents();
+  await hydrateServerProgress();
   updateContinueButton();
 }
 

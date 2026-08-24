@@ -86,10 +86,28 @@
   const tierByRegion = new Map(regionTiers.flatMap((tier) => tier.regions.map((region) => [region, tier.id])));
   const orderByRegion = new Map(regionTiers.flatMap((tier) => tier.regions.map((region, index) => [region, index])));
   let tierElements = new Map();
+  const simulatedHeartsFor = (key) => {
+    let hash = 2166136261;
+    for (const char of String(key || "")) {
+      hash ^= char.charCodeAt(0);
+      hash = Math.imul(hash, 16777619);
+    }
+    return 35 + (Math.abs(hash) % 965);
+  };
+
+  const ensurePopularityBadge = (card, hearts) => {
+    if (card.querySelector(".popularity-heart-badge")) return;
+    const badge = document.createElement("span");
+    badge.className = "popularity-heart-badge";
+    badge.setAttribute("aria-label", `${hearts} coeurs reçus`);
+    badge.textContent = `♥ ${hearts}`;
+    card.append(badge);
+  };
 
   window.KROSMOZ.gridIndexEngine({
     searchId: "region-search",
     sortSelector: "[data-region-sort='az']",
+    popularitySortSelector: "[data-region-sort='popularity']",
     filterSelector: "[data-region-tier-filter]",
     filterDatasetKey: "regionTierFilter",
     gridSelector: ".regions-grid",
@@ -103,8 +121,11 @@
       cards.forEach((card) => {
         const href = String(card.getAttribute("href") || "");
         const regionKey = href.split("/").filter(Boolean).pop() || href;
+        const hearts = simulatedHeartsFor(`region:${regionKey}`);
         card.dataset.regionTier = tierByRegion.get(regionKey) || "monde";
         card.dataset.regionOrder = String(orderByRegion.get(regionKey) ?? Number(card.dataset.originalOrder));
+        card.dataset.popularityHearts = String(hearts);
+        ensurePopularityBadge(card, hearts);
       });
 
       const tierFilterButtons = Array.from(document.querySelectorAll("[data-region-tier-filter]"));

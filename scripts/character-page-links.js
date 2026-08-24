@@ -51,22 +51,14 @@
     document.body.classList.toggle('character-biography-page', isFullBio);
     document.body.classList.toggle('character-overview-page', !isFullBio);
     if (!isFullBio && !bio.querySelector('.character-overview-summary')) {
-      const name = document.querySelector('.hero-name')?.textContent?.trim() || document.title.replace(/\s*\|.*$/, '');
-      const role = document.querySelector('.hero-subtitle')?.textContent?.trim() || 'Personnage du Krosmoz';
       const firstParagraph = bioText.querySelector('p');
       const intro = summarizeBio(firstParagraph?.textContent || '');
       const overview = document.createElement('section');
       overview.className = 'character-overview-summary';
-      overview.setAttribute('aria-labelledby', 'character-overview-title');
+      overview.setAttribute('aria-label', 'Résumé de la biographie');
       const kicker = document.createElement('p');
       kicker.className = 'character-overview-kicker';
-      kicker.textContent = 'Biographie';
-      const title = document.createElement('h2');
-      title.id = 'character-overview-title';
-      title.textContent = name;
-      const subtitle = document.createElement('p');
-      subtitle.className = 'character-overview-role';
-      subtitle.textContent = role;
+      kicker.textContent = 'RÉSUMÉ';
       const summary = document.createElement('p');
       summary.className = 'character-overview-copy';
       summary.textContent = intro;
@@ -74,7 +66,7 @@
       cta.className = 'character-biography-link';
       cta.href = window.location.pathname.split('/').pop() + '?bio=complete';
       cta.textContent = 'Lire la biographie';
-      overview.append(kicker, title, subtitle, summary, cta);
+      overview.append(kicker, summary, cta);
       bio.insertBefore(overview, bioText);
     }
     const backLink = bio.querySelector('.back-link');

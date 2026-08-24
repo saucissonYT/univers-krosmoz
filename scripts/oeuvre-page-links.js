@@ -15,6 +15,17 @@
     { title: 'Aux trésors de Kérubim', href: 'dofus-aux-tresors-kerubim', image: '../../assets/oeuvres/dofus-aux-tresors-kerubim.webp', type: 'Série / film', era: 'dofus' },
     { title: 'Dofus le film', href: 'dofus-le-film', image: '../../assets/oeuvres/dofus-le-film.webp', type: 'Série / film', era: 'dofus' },
     { title: 'Welsh & Shedar', href: 'welsh-shedar', image: '../../assets/oeuvres/welsh-shedar.webp', type: 'Soon', era: 'dofus' },
+    { title: 'Dofus Monster - Le Dragon Cochon', href: 'dofus-monster-dragon-cochon', image: '../../assets/oeuvres/dofus-monster-dragon-cochon.webp', type: 'Webtoon', era: 'dofus' },
+    { title: 'Dofus Monster - Sphincter Cell', href: 'dofus-monster-sphincter-cell', image: '../../assets/oeuvres/dofus-monster-sphincter-cell.webp', type: 'Webtoon', era: 'dofus' },
+    { title: 'Dofus Monster - Le Chêne Mou', href: 'dofus-monster-chene-mou', image: '../../assets/oeuvres/dofus-monster-chene-mou.webp', type: 'Webtoon', era: 'dofus' },
+    { title: 'Dofus Monster - Le Chevalier Noir', href: 'dofus-monster-chevalier-noir', image: '../../assets/oeuvres/dofus-monster-chevalier-noir.webp', type: 'Webtoon', era: 'dofus' },
+    { title: 'Dofus Monster - Nomekop', href: 'dofus-monster-nomekop', image: '../../assets/oeuvres/webtoons/dofus-monster-nomekop.webp', type: 'Webtoon', era: 'dofus' },
+    { title: 'Dofus Monster - Moon', href: 'dofus-monster-moon', image: '../../assets/oeuvres/webtoons/dofus-monster-moon.webp', type: 'Webtoon', era: 'dofus' },
+    { title: 'Dofus Monster - Wa Wabbit', href: 'dofus-monster-wa-wabbit', image: '../../assets/oeuvres/webtoons/dofus-monster-wa-wabbit.webp', type: 'Webtoon', era: 'dofus' },
+    { title: 'Dofus Monster - Koulosse', href: 'dofus-monster-koulosse', image: '../../assets/oeuvres/webtoons/dofus-monster-koulosse.webp', type: 'Webtoon', era: 'dofus' },
+    { title: 'Dofus Arena', href: 'dofus-arena', image: '../../assets/oeuvres/webtoons/dofus-arena.webp', type: 'Game', era: 'dofus' },
+    { title: 'Krosmaga', href: 'krosmaga', image: '../../assets/oeuvres/krosmaga.webp', type: 'Game', era: 'dofus' },
+    { title: 'Dofus Pets', href: 'dofus-pets', image: '../../assets/oeuvres/dofus-pets.webp', type: 'Game', era: 'dofus' },
     { title: "Wakfu - Noximilien l'Horloger", href: 'noximilien-horloger', image: '../../assets/oeuvres/noximilien-horloger.webp', type: 'Série / film', era: 'dofus' },
     { title: 'Ogrest la Légende', href: 'ogrest-la-legende', image: '../../assets/oeuvres/ogrest-la-legende.webp', type: 'Série / film', era: 'wakfu' },
     { title: 'Wakfu - Saison 1', href: 'wakfu-saison-1', image: '../../assets/oeuvres/wakfu-saison-1.webp', type: 'Série / film', era: 'wakfu' },
@@ -26,6 +37,12 @@
     { title: "Wakfu OAV Oropo : Bataille pour l'Éliacube", href: 'wakfu-oav-oropo', image: '../../assets/oeuvres/wakfu-oav-oropo.webp', type: 'Série / film', era: 'wakfu' },
     { title: 'Wakfu - Saison 4', href: 'wakfu-saison-4', image: '../../assets/oeuvres/wakfu-saison-4.webp', type: 'Série / film', era: 'wakfu' },
     { title: 'Wakfu - Saison 5', href: 'wakfu-saison-5', image: '../../assets/oeuvres/wakfu-saison-5.webp', type: 'Série / film', era: 'wakfu' },
+    { title: 'Wakfu - La Grande Vague', href: 'wakfu-la-grande-vague', image: '../../assets/oeuvres/wakfu-grande-vague-showcase.webp', type: 'Webtoon', era: 'wakfu' },
+    { title: 'Le Corbeau Noir', href: 'corbeau-noir', image: '../../assets/oeuvres/webtoons/le-corbeau-noir.webp', type: 'Webtoon', era: 'wakfu' },
+    { title: 'Justice', href: 'justice', image: '../../assets/oeuvres/webtoons/justice.webp', type: 'Webtoon', era: 'wakfu' },
+    { title: 'Remington', href: 'remington', image: '../../assets/oeuvres/webtoons/remington.webp', type: 'Webtoon', era: 'wakfu' },
+    { title: 'Maskemane', href: 'maskemane', image: '../../assets/oeuvres/webtoons/maskemane.webp', type: 'Webtoon', era: 'wakfu' },
+    { title: 'Tangomango', href: 'tangomango', image: '../../assets/oeuvres/webtoons/tangomango.webp', type: 'Webtoon', era: 'wakfu' },
     { title: 'Waven', href: 'waven-jeu', image: '../../assets/oeuvres/waven-jeu.webp', type: 'MMO', era: 'waven' },
     { title: 'Lancedur', href: 'lancedur', image: '../../assets/oeuvres/lancedur.webp', type: 'Série / film', era: 'waven' },
     { title: 'Bestiale', href: 'bestiale', image: '../../assets/oeuvres/bestiale.webp', type: 'Série / film', era: 'waven' },
@@ -49,10 +66,13 @@
     const current = works.find((work) => work.href.toLowerCase() === currentHref());
     if (!current) return;
 
-    const related = works
+    const sameEra = works
       .filter((work) => work.href !== current.href && work.era === current.era)
-      .sort((a, b) => a.title.localeCompare(b.title, 'fr', { sensitivity: 'base' }))
-      .slice(0, 8);
+      .sort((a, b) => a.title.localeCompare(b.title, 'fr', { sensitivity: 'base' }));
+    const otherEra = works
+      .filter((work) => work.href !== current.href && work.era !== current.era)
+      .sort((a, b) => a.title.localeCompare(b.title, 'fr', { sensitivity: 'base' }));
+    const related = [...sameEra, ...otherEra].slice(0, 4);
 
     if (!related.length) return;
 
@@ -96,12 +116,73 @@
     });
 
     aside.appendChild(list);
-    panel.insertAdjacentElement('afterend', aside);
+    main.appendChild(aside);
+  }
+
+  function createCrossEraPanel() {
+    const main = document.querySelector('.history-detail-main');
+    if (!main || main.querySelector('.work-cross-era-panel')) return;
+
+    const current = works.find((work) => work.href.toLowerCase() === currentHref());
+    if (!current) return;
+
+    const candidates = works.filter((work) => work.href !== current.href && work.era !== current.era);
+    if (candidates.length < 2) return;
+
+    const shuffled = candidates
+      .map((item) => ({ item, seed: Math.random() }))
+      .sort((a, b) => a.seed - b.seed)
+      .map(({ item }) => item);
+    const picks = shuffled.slice(0, 4);
+
+    const panel = document.createElement('section');
+    panel.className = 'work-cross-era-panel';
+    panel.setAttribute('aria-label', "Explorer d'autres ères");
+
+    const title = document.createElement('h2');
+    title.className = 'work-cross-era-title';
+    title.textContent = "Explorer d'autres ères";
+
+    const list = document.createElement('div');
+    list.className = 'work-cross-era-list';
+
+    picks.forEach((work) => {
+      const link = document.createElement('a');
+      link.className = 'work-cross-era-card';
+      link.href = work.href;
+
+      const image = document.createElement('img');
+      image.src = work.image;
+      image.alt = '';
+      image.loading = 'lazy';
+      image.decoding = 'async';
+
+      const copy = document.createElement('span');
+      copy.className = 'work-cross-era-copy';
+
+      const name = document.createElement('strong');
+      name.textContent = work.title;
+
+      const type = document.createElement('span');
+      type.textContent = work.type;
+
+      copy.append(name, type);
+      link.append(image, copy);
+      list.appendChild(link);
+    });
+
+    panel.append(title, list);
+    main.appendChild(panel);
+  }
+
+  function init() {
+    createSuggestions();
+    createCrossEraPanel();
   }
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', createSuggestions, { once: true });
+    document.addEventListener('DOMContentLoaded', init, { once: true });
   } else {
-    createSuggestions();
+    init();
   }
 })();
