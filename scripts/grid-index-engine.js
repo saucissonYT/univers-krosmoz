@@ -37,7 +37,8 @@
     cfg.getCardName = (card) => card.querySelector(cfg.cardNameSelector)?.textContent?.trim() || "";
 
     const searchInput = document.getElementById(cfg.searchId);
-    const sortButton = document.querySelector(cfg.sortSelector);
+    const sortButtons = Array.from(document.querySelectorAll(cfg.sortSelector));
+    const sortButton = sortButtons[0] || null;
     const filterButtons = Array.from(document.querySelectorAll(cfg.filterSelector));
     const grid = document.querySelector(cfg.gridSelector);
     const emptyMessage = cfg.emptyMessageSelector ? document.querySelector(cfg.emptyMessageSelector) : null;
@@ -80,6 +81,15 @@
             ignorePunctuation: true,
           });
         }
+        if (sortMode === "trend") {
+          const firstPopularity = Number.parseInt(first.dataset.popularityCount || "0", 10) || 0;
+          const secondPopularity = Number.parseInt(second.dataset.popularityCount || "0", 10) || 0;
+          return secondPopularity - firstPopularity
+            || cfg.getCardName(first).localeCompare(cfg.getCardName(second), "fr", {
+              sensitivity: "base",
+              ignorePunctuation: true,
+            });
+        }
 
         return cfg.sortInitialKey(first) - cfg.sortInitialKey(second);
       });
@@ -121,13 +131,29 @@
     };
 
     searchInput.addEventListener("input", refresh);
-    sortButton.addEventListener("click", () => {
-      sortMode = sortMode === "az" ? "initial" : "az";
-      sortButton.classList.toggle("is-active", sortMode === "az");
-      sortButton.setAttribute("aria-pressed", String(sortMode === "az"));
-      refresh();
+    const updateSortButtons = () => {
+      sortButtons.forEach((button) => {
+        const value = button.dataset.regionSort || button.dataset.sort || "";
+        const isActive = sortMode === value;
+        button.classList.toggle("is-active", isActive);
+        button.setAttribute("aria-pressed", String(isActive));
+      });
+    };
+
+    sortButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const value = button.dataset.regionSort || button.dataset.sort || "";
+        sortMode = sortMode === value ? "initial" : value;
+        updateSortButtons();
+        refresh();
+      });
+      button.setAttribute("aria-pressed", "false");
     });
-    sortButton.setAttribute("aria-pressed", "false");
+    window.addEventListener("krosmoz:page-like-counts-ready", () => {
+      if (sortMode === "trend") {
+        refresh();
+      }
+    });
 
     filterButtons.forEach((button) => {
       button.setAttribute("aria-pressed", button.dataset[cfg.filterDatasetKey] === activeFilter ? "true" : "false");

@@ -631,9 +631,14 @@
         const counts = payload && payload.counts ? payload.counts : {};
         entries.forEach(({ badge, page }) => {
           const count = Math.max(0, Number.parseInt(counts[page] || 0, 10) || 0);
+          const card = badge.closest(".character-card");
+          if (card) {
+            card.dataset.popularityCount = String(count);
+          }
           badge.textContent = `\u2665 ${count.toLocaleString("fr-FR")}`;
           badge.setAttribute("aria-label", `${count.toLocaleString("fr-FR")} ${count > 1 ? "coeurs reçus" : "coeur reçu"}`);
         });
+        window.dispatchEvent(new CustomEvent("krosmoz:page-like-counts-ready"));
       })
       .catch(() => {});
   };

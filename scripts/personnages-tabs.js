@@ -20,6 +20,7 @@
   const grids = Array.from(document.querySelectorAll("[data-p2-grid]"));
   const searchInput = document.getElementById("p2-search");
   const azSortButton = document.querySelector("[data-p2-sort='az']");
+  const trendSortButton = document.querySelector("[data-p2-sort='trend']");
   const emptyState = document.querySelector("[data-p2-empty]");
   if (!tabs.length || !grids.length || !searchInput || !emptyState) return;
 
@@ -61,6 +62,8 @@
     return title ? title.textContent.trim() : card.textContent.trim();
   };
 
+  const cardPopularity = (card) => Number.parseInt(card.dataset.popularityCount || "0", 10) || 0;
+
   const ensureOriginalOrder = () => {
     grids.forEach((grid) => {
       Array.from(grid.querySelectorAll(".character-card")).forEach((card, index) => {
@@ -91,6 +94,13 @@
           ignorePunctuation: true,
         });
       }
+      if (sortMode === "trend") {
+        return cardPopularity(second) - cardPopularity(first)
+          || cardSortName(first).localeCompare(cardSortName(second), "fr", {
+            sensitivity: "base",
+            ignorePunctuation: true,
+          });
+      }
       return Number(first.dataset.originalOrder || 0) - Number(second.dataset.originalOrder || 0);
     });
     grid.append(...cards);
@@ -100,6 +110,10 @@
     if (azSortButton) {
       azSortButton.classList.toggle("is-active", sortMode === "az");
       azSortButton.setAttribute("aria-pressed", String(sortMode === "az"));
+    }
+    if (trendSortButton) {
+      trendSortButton.classList.toggle("is-active", sortMode === "trend");
+      trendSortButton.setAttribute("aria-pressed", String(sortMode === "trend"));
     }
   };
 
@@ -254,6 +268,18 @@
       applySearch();
     });
   }
+  if (trendSortButton) {
+    trendSortButton.addEventListener("click", () => {
+      sortMode = sortMode === "trend" ? "initial" : "trend";
+      updateSortButtons();
+      applySearch();
+    });
+  }
+  window.addEventListener("krosmoz:page-like-counts-ready", () => {
+    if (sortMode === "trend") {
+      applySearch();
+    }
+  });
 
   window.addEventListener("hashchange", () => {
     const hashMode = window.location.hash.replace("#", "");

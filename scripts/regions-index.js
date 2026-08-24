@@ -98,7 +98,7 @@
 
   window.KROSMOZ.gridIndexEngine({
     searchId: "region-search",
-    sortSelector: "[data-region-sort='az']",
+    sortSelector: "[data-region-sort]",
     filterSelector: "[data-region-tier-filter]",
     filterDatasetKey: "regionTierFilter",
     gridSelector: ".regions-grid",
