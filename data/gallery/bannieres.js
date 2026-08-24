@@ -185,7 +185,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "Brouce Boulgoure",
         "href":  "brouce-boulgoure",
         "slug":  "brouce-boulgoure",
-        "path":  "assets/personnages/cartes/brouce-boulgoure.webp",
+        "path":  "assets/personnages/cartes/notfound.png",
         "category":  "personnages"
     },
     {

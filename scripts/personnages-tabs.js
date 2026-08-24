@@ -20,7 +20,6 @@
   const grids = Array.from(document.querySelectorAll("[data-p2-grid]"));
   const searchInput = document.getElementById("p2-search");
   const azSortButton = document.querySelector("[data-p2-sort='az']");
-  const popularitySortButton = document.querySelector("[data-p2-sort='popularity']");
   const emptyState = document.querySelector("[data-p2-empty]");
   if (!tabs.length || !grids.length || !searchInput || !emptyState) return;
 
@@ -41,15 +40,6 @@
 
   const gridForMode = (mode) => grids.find((grid) => grid.dataset.p2Grid === mode);
   const tabForMode = (mode) => tabs.find((tab) => tab.dataset.p2Mode === mode);
-  const simulatedHeartsFor = (key) => {
-    let hash = 2166136261;
-    for (const char of String(key || "")) {
-      hash ^= char.charCodeAt(0);
-      hash = Math.imul(hash, 16777619);
-    }
-    return 35 + (Math.abs(hash) % 965);
-  };
-
   const cardName = (card) => {
     const title = card.querySelector(".character-card-copy strong");
     return normalize(title ? title.textContent : card.textContent);
@@ -60,20 +50,15 @@
     return title ? title.textContent.trim() : card.textContent.trim();
   };
 
-  const ensurePopularityData = () => {
+  const ensureOriginalOrder = () => {
     grids.forEach((grid) => {
       Array.from(grid.querySelectorAll(".character-card")).forEach((card, index) => {
         card.dataset.originalOrder = card.dataset.originalOrder || String(index);
-        if (!card.dataset.popularityHearts) {
-          const key = card.getAttribute("href") || cardSortName(card) || index;
-          card.dataset.popularityHearts = String(simulatedHeartsFor(`${grid.dataset.p2Grid}:${key}`));
-        }
         if (!card.querySelector(".popularity-heart-badge")) {
-          const hearts = Number(card.dataset.popularityHearts || 0);
           const badge = document.createElement("span");
           badge.className = "popularity-heart-badge";
-          badge.setAttribute("aria-label", `${hearts} coeurs reçus`);
-          badge.textContent = `♥ ${hearts}`;
+          badge.setAttribute("aria-label", "Coeurs reçus");
+          badge.textContent = "♥";
           card.append(badge);
         }
       });
@@ -91,14 +76,6 @@
           ignorePunctuation: true,
         });
       }
-      if (sortMode === "popularity") {
-        const popularityDelta = Number(second.dataset.popularityHearts || 0) - Number(first.dataset.popularityHearts || 0);
-        if (popularityDelta !== 0) return popularityDelta;
-        return cardSortName(first).localeCompare(cardSortName(second), "fr", {
-          sensitivity: "base",
-          ignorePunctuation: true,
-        });
-      }
       return Number(first.dataset.originalOrder || 0) - Number(second.dataset.originalOrder || 0);
     });
     grid.append(...cards);
@@ -108,10 +85,6 @@
     if (azSortButton) {
       azSortButton.classList.toggle("is-active", sortMode === "az");
       azSortButton.setAttribute("aria-pressed", String(sortMode === "az"));
-    }
-    if (popularitySortButton) {
-      popularitySortButton.classList.toggle("is-active", sortMode === "popularity");
-      popularitySortButton.setAttribute("aria-pressed", String(sortMode === "popularity"));
     }
   };
 
@@ -266,13 +239,6 @@
       applySearch();
     });
   }
-  if (popularitySortButton) {
-    popularitySortButton.addEventListener("click", () => {
-      sortMode = sortMode === "popularity" ? "initial" : "popularity";
-      updateSortButtons();
-      applySearch();
-    });
-  }
 
   window.addEventListener("hashchange", () => {
     const hashMode = window.location.hash.replace("#", "");
@@ -280,7 +246,7 @@
     setMode(mode, { animate: false, updateHistory: false });
   });
 
-  ensurePopularityData();
+  ensureOriginalOrder();
 
   const initialMode = window.location.hash.replace("#", "");
   if (MODE_LABELS[initialMode]) {

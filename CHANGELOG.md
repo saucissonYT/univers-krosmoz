@@ -19,6 +19,7 @@ petit changelog pour expliquer les modifications du site et les corrections :
 - Suppression d'anciens assets devenus inutiles, notamment certains visuels d'oeuvres remplacés.
 - Mise à jour des données de recherche, des données d'oeuvres et des données de crops.
 - Réparation et normalisation des références d'images dans les pages HTML, les styles, les scripts et les fichiers de données.
+- Remplacement de la carte de Brouce Boulgoure par l'asset générique `notfound.png` dans les profils, données et aperçus liés.
 
 ### Architecture, serveur et performances
 
@@ -35,6 +36,7 @@ petit changelog pour expliquer les modifications du site et les corrections :
 - Mise à jour des expériences DLE, Splash DLE, Quiz DLE, Citation DLE et Krosmoz Fighting.
 - Ajout de la galerie de trophées Krosmoz Fighting et amélioration du stockage local du jeu.
 - Harmonisation de plusieurs styles, états responsive, popups, cartes, listes, détails et modes de recherche.
+- Retrait des nombres de coeurs simulés sur les cartes d'index, en conservant le badge coeur visuel sans valeur factice.
 - Suppression de l'ancien fichier `styles/personnages/personnages-crops.css`, remplacé par les nouvelles données et règles de crops.
 
 ### Contrôles automatisés

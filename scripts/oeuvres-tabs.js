@@ -17,16 +17,6 @@
   const PAGE_BG = '../../assets/oeuvres/oeuvres-bg.jpg';
   let sortMode = 'initial';
 
-  const simulatedHeartsFor = (key) => {
-    let hash = 2166136261;
-    for (const char of String(key || "")) {
-      hash ^= char.charCodeAt(0);
-      hash = Math.imul(hash, 16777619);
-    }
-    return 35 + (Math.abs(hash) % 965);
-  };
-
-
   /* ─── Cadrage responsive des visuels ─── */
   const applyCropVariables = (card, work) => {
     const store = window.KROSMOZ_WORK_CROPS;
@@ -65,7 +55,6 @@
     a.dataset.workType = work.type || '';
     a.dataset.workSlug = work.slug || '';
     a.dataset.originalOrder = String(work.__originalOrder || 0);
-    a.dataset.popularityHearts = String(simulatedHeartsFor('work:' + (work.slug || work.title || '')));
     applyCropVariables(a, work);
 
     const media = document.createElement('span');
@@ -100,9 +89,10 @@
 
     const badge = document.createElement('span');
     badge.className = 'popularity-heart-badge';
-    badge.setAttribute('aria-label', a.dataset.popularityHearts + ' coeurs reçus');
-    badge.textContent = '♥ ' + a.dataset.popularityHearts;
+    badge.setAttribute('aria-label', 'Coeurs reçus');
+    badge.textContent = '♥';
     a.append(badge);
+
     return a;
   };
 
@@ -130,14 +120,6 @@
           ignorePunctuation: true
         });
       }
-      if (sortMode === 'popularity') {
-        const popularityDelta = Number(second.dataset.popularityHearts || 0) - Number(first.dataset.popularityHearts || 0);
-        if (popularityDelta !== 0) return popularityDelta;
-        return (first.dataset.workTitle || '').localeCompare(second.dataset.workTitle || '', 'fr', {
-          sensitivity: 'base',
-          ignorePunctuation: true
-        });
-      }
       return Number(first.dataset.originalOrder || 0) - Number(second.dataset.originalOrder || 0);
     });
     visibleGrid.append(...cards);
@@ -145,14 +127,9 @@
 
   const updateSortButtons = () => {
     const azSortButton = document.querySelector('[data-works-sort="az"]');
-    const popularitySortButton = document.querySelector('[data-works-sort="popularity"]');
     if (azSortButton) {
       azSortButton.classList.toggle('is-active', sortMode === 'az');
       azSortButton.setAttribute('aria-pressed', String(sortMode === 'az'));
-    }
-    if (popularitySortButton) {
-      popularitySortButton.classList.toggle('is-active', sortMode === 'popularity');
-      popularitySortButton.setAttribute('aria-pressed', String(sortMode === 'popularity'));
     }
   };
 
@@ -249,17 +226,9 @@
     const searchInput = document.getElementById('works-search');
     if (searchInput) searchInput.addEventListener('input', applySearch);
     const azSortButton = document.querySelector('[data-works-sort="az"]');
-    const popularitySortButton = document.querySelector('[data-works-sort="popularity"]');
     if (azSortButton) {
       azSortButton.addEventListener('click', () => {
         sortMode = sortMode === 'az' ? 'initial' : 'az';
-        updateSortButtons();
-        applySearch();
-      });
-    }
-    if (popularitySortButton) {
-      popularitySortButton.addEventListener('click', () => {
-        sortMode = sortMode === 'popularity' ? 'initial' : 'popularity';
         updateSortButtons();
         applySearch();
       });
