@@ -91,8 +91,8 @@
     if (card.querySelector(".popularity-heart-badge")) return;
     const badge = document.createElement("span");
     badge.className = "popularity-heart-badge";
-    badge.setAttribute("aria-label", "Coeurs reçus");
-    badge.textContent = "♥";
+    badge.setAttribute("aria-label", "0 coeur reçu");
+    badge.textContent = "♥ 0";
     card.append(badge);
   };
 
@@ -115,6 +115,12 @@
         card.dataset.regionTier = tierByRegion.get(regionKey) || "monde";
         card.dataset.regionOrder = String(orderByRegion.get(regionKey) ?? Number(card.dataset.originalOrder));
         ensurePopularityBadge(card);
+      });
+      window.KROSMOZ?.hydratePageLikeBadges?.(cards, (card) => {
+        const pathname = new URL(card.getAttribute("href") || "", window.location.href).pathname
+          .replace(/\.html$/i, "")
+          .replace(/\/+$/g, "");
+        return /^\/pages\/regions\/[a-z0-9-]+$/i.test(pathname) ? `${pathname}-biographie` : "";
       });
 
       const tierFilterButtons = Array.from(document.querySelectorAll("[data-region-tier-filter]"));

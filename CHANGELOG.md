@@ -36,7 +36,7 @@ petit changelog pour expliquer les modifications du site et les corrections :
 - Mise à jour des expériences DLE, Splash DLE, Quiz DLE, Citation DLE et Krosmoz Fighting.
 - Ajout de la galerie de trophées Krosmoz Fighting et amélioration du stockage local du jeu.
 - Harmonisation de plusieurs styles, états responsive, popups, cartes, listes, détails et modes de recherche.
-- Retrait des nombres de coeurs simulés sur les cartes d'index, en conservant le badge coeur visuel sans valeur factice.
+- Remplacement des nombres de coeurs simulés sur les cartes d'index par les vrais compteurs enregistrés en base SQLite, avec maintien du compteur visible sur chaque carte.
 - Suppression de l'ancien fichier `styles/personnages/personnages-crops.css`, remplacé par les nouvelles données et règles de crops.
 
 ### Contrôles automatisés

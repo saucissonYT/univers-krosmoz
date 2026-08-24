@@ -40,6 +40,17 @@
 
   const gridForMode = (mode) => grids.find((grid) => grid.dataset.p2Grid === mode);
   const tabForMode = (mode) => tabs.find((tab) => tab.dataset.p2Mode === mode);
+  const pageLikePathForCard = (card) => {
+    const mode = card.closest("[data-p2-grid]")?.dataset.p2Grid || "";
+    const pathname = new URL(card.getAttribute("href") || "", window.location.href).pathname
+      .replace(/\.html$/i, "")
+      .replace(/\/+$/g, "");
+    if (!/^\/pages\/(?:personnages|groupes)\/[a-z0-9-]+$/i.test(pathname)) {
+      return "";
+    }
+    return mode === "groupes" ? `${pathname}-biographie` : pathname;
+  };
+
   const cardName = (card) => {
     const title = card.querySelector(".character-card-copy strong");
     return normalize(title ? title.textContent : card.textContent);
@@ -57,12 +68,16 @@
         if (!card.querySelector(".popularity-heart-badge")) {
           const badge = document.createElement("span");
           badge.className = "popularity-heart-badge";
-          badge.setAttribute("aria-label", "Coeurs reçus");
-          badge.textContent = "♥";
+          badge.setAttribute("aria-label", "0 coeur reçu");
+          badge.textContent = "♥ 0";
           card.append(badge);
         }
       });
     });
+    window.KROSMOZ?.hydratePageLikeBadges?.(
+      grids.flatMap((grid) => Array.from(grid.querySelectorAll(".character-card"))),
+      pageLikePathForCard
+    );
   };
 
   const applySort = () => {

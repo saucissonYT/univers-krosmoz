@@ -362,10 +362,17 @@
       generatedShareImage,
       shareStatus,
       downloadShareCardButton,
+      copyShareTextButton,
+      nativeShareButton,
       closeShareButtons
     } = elements;
     let generatedShareBlob = null;
     let generatedShareUrl = "";
+
+    const setStatus = (message) => {
+      if (shareStatus) shareStatus.textContent = message;
+      if (shareModalStatus) shareModalStatus.textContent = message;
+    };
 
     const reset = () => {
       if (generatedShareUrl) {
@@ -377,17 +384,17 @@
 
     const ensureShareCard = async () => {
       if (generatedShareBlob && generatedShareUrl) return generatedShareBlob;
-      if (shareModalStatus) shareModalStatus.textContent = "Création de la fiche...";
+      setStatus("Création de la fiche...");
 
       try {
         generatedShareBlob = await createShareCard();
         if (!generatedShareBlob) throw new Error("empty_share_card");
         generatedShareUrl = URL.createObjectURL(generatedShareBlob);
         if (generatedShareImage) generatedShareImage.src = generatedShareUrl;
-        if (shareModalStatus) shareModalStatus.textContent = "Fiche prête.";
+        setStatus("Fiche prête.");
         return generatedShareBlob;
       } catch {
-        if (shareModalStatus) shareModalStatus.textContent = "La fiche n’a pas pu être générée.";
+        setStatus("La fiche n’a pas pu être générée.");
         return null;
       }
     };
@@ -396,7 +403,7 @@
       if (!shareModal) return;
       shareModal.hidden = false;
       document.body.classList.add("dle-share-modal-open");
-      if (shareModalStatus) shareModalStatus.textContent = "Création de la fiche...";
+      setStatus("Création de la fiche...");
       await ensureShareCard();
       shareModal.querySelector("button")?.focus();
     };
@@ -418,18 +425,8 @@
     };
 
     const copyShareText = async () => {
-      const text = shareText();
-      if (navigator.share) {
-        try {
-          await navigator.share({ text });
-          if (shareStatus) shareStatus.textContent = "Résultat partagé.";
-          return;
-        } catch (error) {
-          if (error?.name === "AbortError") return;
-        }
-      }
-
       try {
+        const text = shareText();
         if (navigator.clipboard) {
           await navigator.clipboard.writeText(text);
         } else {
@@ -443,10 +440,26 @@
           document.execCommand("copy");
           textarea.remove();
         }
-        if (shareStatus) shareStatus.textContent = "Résultat copié.";
+        setStatus("Résultat copié.");
+        return true;
       } catch {
-        if (shareStatus) shareStatus.textContent = "Impossible de copier le résultat.";
+        setStatus("Impossible de copier le résultat.");
+        return false;
       }
+    };
+
+    const nativeShare = async () => {
+      const text = shareText();
+      if (navigator.share) {
+        try {
+          await navigator.share({ text });
+          setStatus("Résultat partagé.");
+          return true;
+        } catch (error) {
+          if (error?.name === "AbortError") return false;
+        }
+      }
+      return copyShareText();
     };
 
     const bind = () => {
@@ -455,9 +468,11 @@
         const blob = await ensureShareCard();
         if (blob) {
           downloadShareCard();
-          if (shareModalStatus) shareModalStatus.textContent = "Fiche téléchargée.";
+          setStatus("Fiche téléchargée.");
         }
       });
+      copyShareTextButton?.addEventListener("click", copyShareText);
+      nativeShareButton?.addEventListener("click", nativeShare);
       document.addEventListener("keydown", (event) => {
         if (event.key === "Escape" && shareModal && !shareModal.hidden) {
           closeShareModal();
@@ -472,6 +487,7 @@
       closeShareModal,
       downloadShareCard,
       copyShareText,
+      nativeShare,
       bind
     };
   };

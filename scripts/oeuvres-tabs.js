@@ -89,8 +89,8 @@
 
     const badge = document.createElement('span');
     badge.className = 'popularity-heart-badge';
-    badge.setAttribute('aria-label', 'Coeurs reçus');
-    badge.textContent = '♥';
+    badge.setAttribute('aria-label', '0 coeur reçu');
+    badge.textContent = '♥ 0';
     a.append(badge);
 
     return a;
@@ -107,6 +107,14 @@
         grid.append(buildCard(work));
       });
     });
+
+    window.KROSMOZ?.hydratePageLikeBadges?.(
+      document.querySelectorAll('.work-card'),
+      (card) => {
+        const slug = String(card.dataset.workSlug || '').trim().toLowerCase();
+        return /^[a-z0-9-]{1,80}$/.test(slug) ? `/pages/chronologies/oeuvre/${slug}` : '';
+      }
+    );
   };
 
   const sortVisibleGrid = () => {

@@ -602,6 +602,45 @@
     return { mode: "vote", page: path, panel };
   };
 
+  const hydratePageLikeBadges = (cards, resolvePage) => {
+    if (!cards || typeof resolvePage !== "function") {
+      return;
+    }
+
+    const entries = Array.from(cards)
+      .map((card) => {
+        const badge = card.querySelector(".popularity-heart-badge");
+        const page = resolvePage(card);
+        return badge && page ? { badge, page } : null;
+      })
+      .filter(Boolean);
+
+    const pages = [...new Set(entries.map((entry) => entry.page))];
+    if (!pages.length) {
+      return;
+    }
+
+    fetch("/api/page-like-counts", {
+      method: "POST",
+      cache: "no-store",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ pages })
+    })
+      .then((response) => (response.ok ? response.json() : Promise.reject(new Error("like_counts_failed"))))
+      .then((payload) => {
+        const counts = payload && payload.counts ? payload.counts : {};
+        entries.forEach(({ badge, page }) => {
+          const count = Math.max(0, Number.parseInt(counts[page] || 0, 10) || 0);
+          badge.textContent = `\u2665 ${count.toLocaleString("fr-FR")}`;
+          badge.setAttribute("aria-label", `${count.toLocaleString("fr-FR")} ${count > 1 ? "coeurs reçus" : "coeur reçu"}`);
+        });
+      })
+      .catch(() => {});
+  };
+
+  window.KROSMOZ = window.KROSMOZ || {};
+  window.KROSMOZ.hydratePageLikeBadges = hydratePageLikeBadges;
+
   const updatePageLikeView = (root, status, count) => {
     const button = root.querySelector("[data-page-like-button]");
     const buttonText = root.querySelector("[data-page-like-button-text]");

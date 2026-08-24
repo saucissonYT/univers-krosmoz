@@ -42,6 +42,7 @@ import {
   handleDleWins,
   handleKrosmozFightingProgress,
   handleKrosmozFightingStats,
+  handlePageLikeCounts,
   handlePageLikes,
   handleTrendingGet,
   handleTrendingVisit,
@@ -169,6 +170,11 @@ const server = createServer(async (request, response) => {
 
     if ((request.method === "GET" || request.method === "POST") && url.pathname === "/api/page-likes") {
       await handlePageLikes(request, response, url);
+      return;
+    }
+
+    if (request.method === "POST" && url.pathname === "/api/page-like-counts") {
+      await handlePageLikeCounts(request, response);
       return;
     }
 
