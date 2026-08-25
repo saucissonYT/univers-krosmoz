@@ -41,6 +41,7 @@ import {
 } from "./lib/server/splash.mjs";
 import {
   handleContact,
+  handleDleTarget,
   handleDleWins,
   handleKrosmozFightingProgress,
   handlePageLikeCounts,
@@ -188,6 +189,11 @@ const server = createServer(async (request, response) => {
 
     if ((request.method === "GET" || request.method === "POST") && url.pathname === "/api/dle-wins") {
       await handleDleWins(request, response, url);
+      return;
+    }
+
+    if (request.method === "GET" && url.pathname === "/api/dle-target") {
+      await handleDleTarget(request, response, url);
       return;
     }
 

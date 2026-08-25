@@ -1,4 +1,5 @@
 const DATA_URL = "../../data/krosmoz-dle.json";
+const TARGET_URL = "/api/dle-target";
 const UNKNOWN = "Inconnu";
 const STORAGE_PREFIX = "krosmoz-dle:fr";
 const DLE_GAME_KEY = "classique";
@@ -54,6 +55,7 @@ const stats = engine.createStats({
   getDayExtra: () => ({})
 });
 const { storageKey } = stats;
+const targetStorageKey = () => `${storageKey()}:target`;
 
 const asArray = (value) => Array.isArray(value) ? value : [value].filter(Boolean);
 
@@ -548,20 +550,83 @@ win.bind();
 share.bind();
 
 function saveState() {
-  localStorage.setItem(storageKey(), JSON.stringify([...guessedSlugs]));
+  localStorage.setItem(storageKey(), JSON.stringify({
+    target: target?.slug || "",
+    guesses: [...guessedSlugs]
+  }));
+  if (target?.slug) {
+    localStorage.setItem(targetStorageKey(), target.slug);
+  }
 }
 
 function loadState() {
   try {
     const saved = JSON.parse(localStorage.getItem(storageKey()) || "[]");
-    if (!Array.isArray(saved)) return;
-    for (const slug of saved) {
+    const guesses = Array.isArray(saved) ? saved : saved?.guesses;
+    if (!Array.isArray(guesses)) return;
+    if (!target && saved?.target) {
+      target = characters.find((character) => character.slug === saved.target) || null;
+    }
+    for (const slug of guesses) {
       const character = characters.find((c) => c.slug === slug);
       if (character) renderGuess(character, false);
     }
   } catch {
     localStorage.removeItem(storageKey());
+    localStorage.removeItem(targetStorageKey());
   }
+}
+
+function getSavedTarget() {
+  const savedTarget = localStorage.getItem(targetStorageKey());
+  if (savedTarget) {
+    const character = characters.find((entry) => entry.slug === savedTarget);
+    if (character) return character;
+  }
+
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey()) || "null");
+    if (saved && !Array.isArray(saved) && saved.target) {
+      const character = characters.find((entry) => entry.slug === saved.target);
+      if (character) return character;
+    }
+  } catch {
+    localStorage.removeItem(storageKey());
+  }
+
+  const savedStatsTarget = stats.loadStats()?.days?.[dayKey()]?.target;
+  if (savedStatsTarget) {
+    const character = characters.find((entry) => entry.slug === savedStatsTarget);
+    if (character) return character;
+  }
+
+  return null;
+}
+
+async function resolveDailyTarget(candidate) {
+  const savedTarget = getSavedTarget();
+  if (savedTarget) return savedTarget;
+
+  try {
+    const params = new URLSearchParams({
+      game: DLE_GAME_KEY,
+      candidate: candidate.slug
+    });
+    const response = await fetch(`${TARGET_URL}?${params.toString()}`, { cache: "no-store" });
+    if (!response.ok) throw new Error("dle_target_failed");
+
+    const data = await response.json();
+    const lockedTarget = characters.find((character) => character.slug === data?.target);
+    if (lockedTarget) {
+      localStorage.setItem(targetStorageKey(), lockedTarget.slug);
+      return lockedTarget;
+    }
+  } catch {
+    // Le mode statique doit rester jouable : on garde la cible calculée localement.
+  }
+
+  localStorage.setItem(targetStorageKey(), candidate.slug);
+  return candidate;
 }
 
 function submitGuess() {
@@ -601,7 +666,7 @@ async function init() {
     }
 
     characters.sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
-    target = characters[dailyIndex(characters.length)];
+    target = await resolveDailyTarget(characters[dailyIndex(characters.length)]);
     renderYesterdayCharacter();
     wins.refreshFoundCount();
 
