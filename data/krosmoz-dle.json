@@ -763,7 +763,8 @@
       "Fratrie"
     ],
     "univers": [
-      "Dofus"
+      "Dofus",
+      "Wakfu la série"
     ],
     "region": [
       "Nimotopia"
@@ -1296,7 +1297,8 @@
       "Figurants"
     ],
     "univers": [
-      "Wakfu la série"
+      "Wakfu la série",
+      "Dofus"
     ],
     "region": [
       "Amakna"
@@ -1332,7 +1334,7 @@
       "Protecteur"
     ],
     "univers": [
-      "Dofus"
+      "Wakfu la série"
     ],
     "region": [
       "Monts Kipik"
@@ -1643,7 +1645,8 @@
       "Famille Percedal"
     ],
     "univers": [
-      "Wakfu la série"
+      "Wakfu la série",
+      "Dofus"
     ],
     "region": [
       "Amakna"
@@ -2377,7 +2380,8 @@
       "Héros"
     ],
     "univers": [
-      "Lancedur"
+      "Lancedur",
+      "Wakfu la série"
     ],
     "region": [
       "Albuera"
@@ -2488,7 +2492,7 @@
       "Figurants"
     ],
     "univers": [
-      "Dofus"
+      "Wakfu la série"
     ],
     "region": [
       "Monts Kipik"
@@ -2525,7 +2529,10 @@
       "Shushu"
     ],
     "univers": [
-      "Dofus aux trésors de Kérubim"
+      "Dofus aux trésors de Kérubim",
+      "Dofus le film",
+      "Wakfu la série",
+      "Dofus"
     ],
     "region": [
       "Shukrute",
@@ -2711,7 +2718,7 @@
       "Figurants"
     ],
     "univers": [
-      "Dofus"
+      "Wakfu la série"
     ],
     "region": [
       "Monts Kipik"
@@ -2833,7 +2840,7 @@
     "nom": "Mouche",
     "image": "/assets/personnages/cartes/mouche.webp",
     "lien": "/pages/personnages/mouche",
-    "sexe": "Femme",
+    "sexe": "Homme",
     "classe": "CRA",
     "role": "Ses tirs font mouche",
     "groupe": [
@@ -3697,7 +3704,8 @@
       "Ennemis"
     ],
     "univers": [
-      "Wakfu la série"
+      "Wakfu la série",
+      "Dofus"
     ],
     "region": [
       "Shukrute"

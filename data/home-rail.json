@@ -1,35 +1,35 @@
 [
   {
     "href": "pages/personnages/adamai",
-    "image": "assets/personnages/cartes/adamai.webp",
+    "image": "assets/personnages/ADAMAI.webp",
     "alt": "Adamaï",
     "name": "Adamaï",
     "role": "DRAGON ÉLIATROPE"
   },
   {
     "href": "pages/personnages/aerafal",
-    "image": "assets/personnages/cartes/aerafal.webp",
+    "image": "assets/personnages/AERAFAL.webp",
     "alt": "Aerafal",
     "name": "Aerafal",
     "role": "DRAGON"
   },
   {
     "href": "pages/personnages/agard",
-    "image": "assets/personnages/cartes/agard.webp",
+    "image": "assets/personnages/AGARD.webp",
     "alt": "Agard",
     "name": "Agard",
     "role": "FORGELANCE"
   },
   {
     "href": "pages/personnages/aguabrial",
-    "image": "assets/personnages/cartes/aguabrial.webp",
+    "image": "assets/personnages/AGUABRIAL.webp",
     "alt": "Aguabrial",
     "name": "Aguabrial",
     "role": "DRAGON"
   },
   {
     "href": "pages/personnages/alibert",
-    "image": "assets/personnages/cartes/alibert.webp",
+    "image": "assets/personnages/ALIBERT.webp",
     "alt": "Alibert",
     "name": "Alibert",
     "role": "ÉNUTROF"
@@ -43,7 +43,7 @@
   },
   {
     "href": "pages/personnages/amalia-sheran-sharm",
-    "image": "assets/personnages/cartes/amalia-sheran-sharm.webp",
+    "image": "assets/personnages/AMALIA.webp",
     "alt": "Amalia Sheran Sharm",
     "name": "Amalia Sheran Sharm",
     "role": "SADIDA"
@@ -57,49 +57,49 @@
   },
   {
     "href": "pages/personnages/anathar",
-    "image": "assets/personnages/cartes/anathar.webp",
+    "image": "assets/personnages/ANATHAR.webp",
     "alt": "Anathar",
     "name": "Anathar",
     "role": "SHUSHU"
   },
   {
     "href": "pages/personnages/armant-sheran-sharm",
-    "image": "assets/personnages/cartes/armant-sheran-sharm.webp",
+    "image": "assets/personnages/ARMANT.webp",
     "alt": "Armant Sheran Sharm",
     "name": "Armant Sheran Sharm",
     "role": "SADIDA"
   },
   {
     "href": "pages/personnages/arpagone",
-    "image": "assets/personnages/cartes/arpagone.webp",
+    "image": "assets/personnages/ARPAGONE.webp",
     "alt": "Arpagone",
     "name": "Arpagone",
     "role": "ÉNUTROF"
   },
   {
     "href": "pages/personnages/arty",
-    "image": "assets/personnages/cartes/arty.webp",
+    "image": "assets/personnages/ARTY.webp",
     "alt": "Arty",
     "name": "Arty",
     "role": "FÉCA"
   },
   {
     "href": "pages/personnages/atcham-crepin",
-    "image": "assets/personnages/cartes/atcham-crepin.webp",
+    "image": "assets/personnages/ATCHAM.webp",
     "alt": "Atcham Crépin",
     "name": "Atcham Crépin",
     "role": "ÉCAFLIP"
   },
   {
     "href": "pages/personnages/atone",
-    "image": "assets/personnages/cartes/atone.webp",
+    "image": "assets/personnages/ATONE.webp",
     "alt": "Atone",
     "name": "Atone",
     "role": "ÉLIOTROPE"
   },
   {
     "href": "pages/personnages/aurora",
-    "image": "assets/personnages/cartes/aurora.webp",
+    "image": "assets/personnages/AURORA.webp",
     "alt": "Aurora",
     "name": "Aurora",
     "role": "OSAMODAS"
@@ -113,7 +113,7 @@
   },
   {
     "href": "pages/personnages/bakara-jurgen",
-    "image": "assets/personnages/cartes/bakara-jurgen.webp",
+    "image": "assets/personnages/bakara-jurgen.webp",
     "alt": "Bakara Jurgen",
     "name": "Bakara Jurgen",
     "role": "HUPPERMAGE"
@@ -134,7 +134,7 @@
   },
   {
     "href": "pages/personnages/belladone",
-    "image": "assets/personnages/cartes/belladone.webp",
+    "image": "assets/personnages/BELLADONE.webp",
     "alt": "Belladone",
     "name": "Belladone",
     "role": "ÉNIRIPSA"
@@ -155,28 +155,28 @@
   },
   {
     "href": "pages/personnages/biste",
-    "image": "assets/personnages/cartes/biste.webp",
+    "image": "assets/personnages/BISTE.webp",
     "alt": "Biste",
     "name": "Biste",
     "role": "IOP"
   },
   {
     "href": "pages/personnages/bolgrot",
-    "image": "assets/personnages/cartes/bolgrot.webp",
+    "image": "assets/personnages/BOLGROT.webp",
     "alt": "Bolgrot",
     "name": "Bolgrot",
     "role": "DRAGON"
   },
   {
     "href": "pages/personnages/bordegann",
-    "image": "assets/personnages/cartes/bordegann.webp",
+    "image": "assets/personnages/BORDEGANN.webp",
     "alt": "Bordegann",
     "name": "Bordegann",
     "role": "FORGELANCE"
   },
   {
     "href": "pages/personnages/bouillon",
-    "image": "assets/personnages/cartes/bouillon.webp",
+    "image": "assets/personnages/BOUILLON.webp",
     "alt": "Bouillon",
     "name": "Bouillon",
     "role": "ÉLIOTROPE"
@@ -211,14 +211,14 @@
   },
   {
     "href": "pages/personnages/bump",
-    "image": "assets/personnages/cartes/bump.webp",
+    "image": "assets/personnages/BUMP.webp",
     "alt": "Bump",
     "name": "Bump",
     "role": "FÉCA"
   },
   {
     "href": "pages/personnages/cadence",
-    "image": "assets/personnages/cartes/cadence.webp",
+    "image": "assets/personnages/CADENCE.webp",
     "alt": "Cadence",
     "name": "Cadence",
     "role": "XÉLOR"
@@ -232,70 +232,70 @@
   },
   {
     "href": "pages/personnages/chaille",
-    "image": "assets/personnages/cartes/chaille.webp",
+    "image": "assets/personnages/CHAILLE.webp",
     "alt": "Chaille",
     "name": "Chaille",
     "role": "OUGINAK"
   },
   {
     "href": "pages/personnages/chene-mou",
-    "image": "assets/personnages/cartes/chene-mou.webp",
+    "image": "assets/personnages/chene-mou.webp",
     "alt": "Chêne Mou",
     "name": "Chêne Mou",
     "role": "MONSTRE"
   },
   {
     "href": "pages/personnages/chevalier-justice",
-    "image": "assets/personnages/cartes/chevalier-justice.webp",
+    "image": "assets/personnages/chevalier-justice.webp",
     "alt": "Chevalier Justice",
     "name": "Chevalier Justice",
     "role": "IOP"
   },
   {
     "href": "pages/personnages/chibi",
-    "image": "assets/personnages/cartes/chibi.webp",
+    "image": "assets/personnages/CHIBI.webp",
     "alt": "Chibi",
     "name": "Chibi",
     "role": "ÉLIATROPE"
   },
   {
     "href": "pages/personnages/cire-momore",
-    "image": "assets/personnages/cartes/cire-momore.webp",
+    "image": "assets/personnages/cire-momore.webp",
     "alt": "Cire Momore",
     "name": "Cire Momore",
     "role": "MAUDIT"
   },
   {
     "href": "pages/personnages/cleophee",
-    "image": "assets/personnages/cartes/cleophee.webp",
+    "image": "assets/personnages/CLEOPHEE.webp",
     "alt": "Cléophée",
     "name": "Cléophée",
     "role": "CRA"
   },
   {
     "href": "pages/personnages/comte-harebourg",
-    "image": "assets/personnages/cartes/comte-harebourg.webp",
+    "image": "assets/personnages/comte-harebourg.webp",
     "alt": "Comte Harebourg",
     "name": "Comte Harebourg",
     "role": "XÉLOR"
   },
   {
     "href": "pages/personnages/coqueline",
-    "image": "assets/personnages/cartes/coqueline.webp",
+    "image": "assets/personnages/COQUELINE.webp",
     "alt": "Coqueline",
     "name": "Coqueline",
     "role": "OSAMODAS"
   },
   {
     "href": "pages/personnages/corbeau-noir",
-    "image": "assets/personnages/cartes/corbeau-noir.webp",
+    "image": "assets/personnages/corbeau-noir.webp",
     "alt": "Corbeau Noir",
     "name": "Corbeau Noir",
     "role": "OSAMODAS"
   },
   {
     "href": "pages/personnages/cornu-mollu",
-    "image": "assets/personnages/cartes/cornu-mollu.webp",
+    "image": "assets/personnages/cornu-mollu.webp",
     "alt": "Cornu Mollu",
     "name": "Cornu Mollu",
     "role": "SADIDA/IOP"
@@ -330,119 +330,119 @@
   },
   {
     "href": "pages/personnages/dardondakal",
-    "image": "assets/personnages/cartes/dardondakal.webp",
+    "image": "assets/personnages/DARDONDAKAL.webp",
     "alt": "Dardondakal",
     "name": "Dardondakal",
     "role": "DRAGON"
   },
   {
     "href": "pages/personnages/dark-vlad",
-    "image": "assets/personnages/cartes/dark-vlad.webp",
+    "image": "assets/personnages/dark-vlad.webp",
     "alt": "Dark Vlad",
     "name": "Dark Vlad",
     "role": "IOP"
   },
   {
     "href": "pages/personnages/dathura",
-    "image": "assets/personnages/cartes/dathura.webp",
+    "image": "assets/personnages/DATHURA.webp",
     "alt": "Dathura",
     "name": "Dathura",
     "role": "SADIDA"
   },
   {
     "href": "pages/personnages/deesse-cra",
-    "image": "assets/personnages/cartes/deesse-cra.webp",
+    "image": "assets/personnages/deesse-cra.webp",
     "alt": "Déesse Cra",
     "name": "Déesse Cra",
     "role": "CRA"
   },
   {
     "href": "pages/personnages/deesse-eniripsa",
-    "image": "assets/personnages/cartes/deesse-eniripsa.webp",
+    "image": "assets/personnages/deesse-eniripsa.webp",
     "alt": "Déesse Éniripsa",
     "name": "Déesse Éniripsa",
     "role": "ÉNIRIPSA"
   },
   {
     "href": "pages/personnages/deesse-feca",
-    "image": "assets/personnages/cartes/deesse-feca.webp",
+    "image": "assets/personnages/deesse-feca.webp",
     "alt": "Déesse Féca",
     "name": "Déesse Féca",
     "role": "FÉCA"
   },
   {
     "href": "pages/personnages/deesse-panda",
-    "image": "assets/personnages/cartes/deesse-panda.webp",
+    "image": "assets/personnages/deesse-panda.webp",
     "alt": "Déesse Panda",
     "name": "Déesse Panda",
     "role": "PANDAWA"
   },
   {
     "href": "pages/personnages/deesse-sacrieur",
-    "image": "assets/personnages/cartes/deesse-sacrieur.webp",
+    "image": "assets/personnages/deesse-sacrieur.webp",
     "alt": "Déesse Sacrieur",
     "name": "Déesse Sacrieur",
     "role": "SACRIEUR"
   },
   {
     "href": "pages/personnages/desperia",
-    "image": "assets/personnages/cartes/desperia.webp",
+    "image": "assets/personnages/DESPERIA.webp",
     "alt": "Desperia",
     "name": "Desperia",
     "role": "ÉLIOTROPE"
   },
   {
     "href": "pages/personnages/dieu-ecaflip",
-    "image": "assets/personnages/cartes/dieu-ecaflip.webp",
+    "image": "assets/personnages/dieu-ecaflip.webp",
     "alt": "Dieu Écaflip",
     "name": "Dieu Écaflip",
     "role": "ÉCAFLIP"
   },
   {
     "href": "pages/personnages/dieu-enutrof",
-    "image": "assets/personnages/cartes/dieu-enutrof.webp",
+    "image": "assets/personnages/dieu-enutrof.webp",
     "alt": "Dieu Énutrof",
     "name": "Dieu Énutrof",
     "role": "ÉNUTROF"
   },
   {
     "href": "pages/personnages/dieu-iop",
-    "image": "assets/personnages/cartes/dieu-iop.webp",
+    "image": "assets/personnages/dieu-iop.webp",
     "alt": "Dieu Iop",
     "name": "Dieu Iop",
     "role": "IOP"
   },
   {
     "href": "pages/personnages/dieu-osamodas",
-    "image": "assets/personnages/cartes/dieu-osamodas.webp",
+    "image": "assets/personnages/dieu-osamodas.webp",
     "alt": "Dieu Osamodas",
     "name": "Dieu Osamodas",
     "role": "OSAMODAS"
   },
   {
     "href": "pages/personnages/dieu-ouginak",
-    "image": "assets/personnages/cartes/dieu-ouginak.webp",
+    "image": "assets/personnages/dieu-ouginak.webp",
     "alt": "Dieu Ouginak",
     "name": "Dieu Ouginak",
     "role": "OUGINAK"
   },
   {
     "href": "pages/personnages/dieu-sadida",
-    "image": "assets/personnages/cartes/dieu-sadida.webp",
+    "image": "assets/personnages/dieu-sadida.webp",
     "alt": "Dieu Sadida",
     "name": "Dieu Sadida",
     "role": "SADIDA"
   },
   {
     "href": "pages/personnages/dieu-sram",
-    "image": "assets/personnages/cartes/dieu-sram.webp",
+    "image": "assets/personnages/dieu-sram.webp",
     "alt": "Dieu Sram",
     "name": "Dieu Sram",
     "role": "SRAM"
   },
   {
     "href": "pages/personnages/dieu-xelor",
-    "image": "assets/personnages/cartes/dieu-xelor.webp",
+    "image": "assets/personnages/dieu-xelor.webp",
     "alt": "Dieu Xélor",
     "name": "Dieu Xélor",
     "role": "XÉLOR"
@@ -477,7 +477,7 @@
   },
   {
     "href": "pages/personnages/dragon-cochon",
-    "image": "assets/personnages/cartes/dragon-cochon.webp",
+    "image": "assets/personnages/dragon-cochon.webp",
     "alt": "Dragon Cochon",
     "name": "Dragon Cochon",
     "role": "MONSTRE"
@@ -512,21 +512,21 @@
   },
   {
     "href": "pages/personnages/elaine-encre-noir",
-    "image": "assets/personnages/cartes/elaine-encre-noir.webp",
+    "image": "assets/personnages/elaine-encre-noir.webp",
     "alt": "Elaine & Encre noir",
     "name": "Elaine & Encre noir",
     "role": "ROUBLARD"
   },
   {
     "href": "pages/personnages/elante",
-    "image": "assets/personnages/cartes/elante.webp",
+    "image": "assets/personnages/ELANTE.webp",
     "alt": "Élante",
     "name": "Élante",
     "role": "MONSTRE"
   },
   {
     "href": "pages/personnages/elely-de-percedal",
-    "image": "assets/personnages/cartes/elely-de-percedal.webp",
+    "image": "assets/personnages/ELELY.webp",
     "alt": "Elely de Percedal",
     "name": "Elely de Percedal",
     "role": "IOP"
@@ -540,7 +540,7 @@
   },
   {
     "href": "pages/personnages/evangelyne",
-    "image": "assets/personnages/cartes/evangelyne.webp",
+    "image": "assets/personnages/EVA.webp",
     "alt": "Évangelyne",
     "name": "Évangelyne",
     "role": "CRA"
@@ -554,14 +554,14 @@
   },
   {
     "href": "pages/personnages/flopin-de-percedal",
-    "image": "assets/personnages/cartes/flopin-de-percedal.webp",
+    "image": "assets/personnages/FLOPIN.webp",
     "alt": "Flopin de Percedal",
     "name": "Flopin de Percedal",
     "role": "CRA"
   },
   {
     "href": "pages/personnages/frida-mofette",
-    "image": "assets/personnages/cartes/frida-mofette.webp",
+    "image": "assets/personnages/frida-mofette.webp",
     "alt": "Frida Mofette",
     "name": "Frida Mofette",
     "role": "STEAMER"
@@ -603,28 +603,28 @@
   },
   {
     "href": "pages/personnages/glip",
-    "image": "assets/personnages/cartes/glip.webp",
+    "image": "assets/personnages/GLIP.webp",
     "alt": "Glip",
     "name": "Glip",
     "role": "ÉLIATROPE"
   },
   {
     "href": "pages/personnages/goultard",
-    "image": "assets/personnages/cartes/goultard.webp",
+    "image": "assets/personnages/GOULTARD.webp",
     "alt": "Goultard",
     "name": "Goultard",
     "role": "IOP"
   },
   {
     "href": "pages/personnages/grand-dragon",
-    "image": "assets/personnages/cartes/grand-dragon.webp",
+    "image": "assets/personnages/grand-dragon.webp",
     "alt": "Grand Dragon",
     "name": "Grand Dragon",
     "role": "DRAGON"
   },
   {
     "href": "pages/personnages/grany-smisse",
-    "image": "assets/personnages/cartes/grany-smisse.webp",
+    "image": "assets/personnages/remington-grany-smisse.webp",
     "alt": "Grany Smisse",
     "name": "Grany Smisse",
     "role": "ROUBLARD"
@@ -638,21 +638,21 @@
   },
   {
     "href": "pages/personnages/grougaloragran",
-    "image": "assets/personnages/cartes/grougaloragran.webp",
+    "image": "assets/personnages/GROUGALORAGRAN.webp",
     "alt": "Grougaloragran",
     "name": "Grougaloragran",
     "role": "DRAGON ÉLIATROPE"
   },
   {
     "href": "pages/personnages/grougalorasalar",
-    "image": "assets/personnages/cartes/grougalorasalar.webp",
+    "image": "assets/personnages/GROUGALORASALAR.webp",
     "alt": "Grougalorasalar",
     "name": "Grougalorasalar",
     "role": "DRAGON"
   },
   {
     "href": "pages/personnages/gruffon",
-    "image": "assets/personnages/cartes/gruffon.webp",
+    "image": "assets/personnages/GRUFFON.webp",
     "alt": "Grufon",
     "name": "Grufon",
     "role": "SHUSHU"
@@ -708,7 +708,7 @@
   },
   {
     "href": "pages/personnages/hyrkul",
-    "image": "assets/personnages/cartes/hyrkul.webp",
+    "image": "assets/personnages/HYRKUL.webp",
     "alt": "Hyrkul",
     "name": "Hyrkul",
     "role": "FÉCA"
@@ -722,14 +722,14 @@
   },
   {
     "href": "pages/personnages/ignemikhal",
-    "image": "assets/personnages/cartes/ignemikhal.webp",
+    "image": "assets/personnages/IGNEMIKHAL.webp",
     "alt": "Ignemikhal",
     "name": "Ignemikhal",
     "role": "DRAGON"
   },
   {
     "href": "pages/personnages/igole",
-    "image": "assets/personnages/cartes/igole.webp",
+    "image": "assets/personnages/IGOLE.webp",
     "alt": "Igole",
     "name": "Igole",
     "role": "MONSTRE"
@@ -750,28 +750,28 @@
   },
   {
     "href": "pages/personnages/indie-delagrandaventure",
-    "image": "assets/personnages/cartes/indie-delagrandaventure.webp",
+    "image": "assets/personnages/indie-delagrandaventure.webp",
     "alt": "Indie Delagrandaventure",
     "name": "Indie Delagrandaventure",
     "role": "OUGINAK"
   },
   {
     "href": "pages/personnages/jahash-jurgen",
-    "image": "assets/personnages/cartes/jahash-jurgen.webp",
+    "image": "assets/personnages/jahash-jurgen.webp",
     "alt": "Jahash Jurgen",
     "name": "Jahash Jurgen",
     "role": "HUPPERMAGE"
   },
   {
     "href": "pages/personnages/jiva",
-    "image": "assets/personnages/cartes/jiva-carte-v2.webp",
+    "image": "assets/personnages/jiva-banniere.webp",
     "alt": "Jiva",
     "name": "Jiva",
     "role": "Gardien des mois"
   },
   {
     "href": "pages/personnages/joris-jurgen",
-    "image": "assets/personnages/cartes/joris-jurgen.webp",
+    "image": "assets/personnages/JORIS.webp",
     "alt": "Joris Jurgen",
     "name": "Joris Jurgen",
     "role": "Inconnu"
@@ -792,7 +792,7 @@
   },
   {
     "href": "pages/personnages/kali",
-    "image": "assets/personnages/cartes/kali.webp",
+    "image": "assets/personnages/KALI.webp",
     "alt": "Kali",
     "name": "Kali",
     "role": "SACRIEUR"
@@ -806,28 +806,28 @@
   },
   {
     "href": "pages/personnages/karn",
-    "image": "assets/personnages/cartes/karn.webp",
+    "image": "assets/personnages/KARN.webp",
     "alt": "Karn",
     "name": "Karn",
     "role": "IOP"
   },
   {
     "href": "pages/personnages/katar",
-    "image": "assets/personnages/cartes/katar.webp",
+    "image": "assets/personnages/KATAR.webp",
     "alt": "Katar",
     "name": "Katar",
     "role": "SACRIEUR"
   },
   {
     "href": "pages/personnages/kerubim-crepin",
-    "image": "assets/personnages/cartes/kerubim-crepin.webp",
+    "image": "assets/personnages/KERUBIM.webp",
     "alt": "Kérubim Crépin",
     "name": "Kérubim Crépin",
     "role": "ÉCAFLIP"
   },
   {
     "href": "pages/personnages/khan-karkass",
-    "image": "assets/personnages/cartes/khan-karkass.webp",
+    "image": "assets/personnages/khan-karkass.webp",
     "alt": "Khan Karkass",
     "name": "Khan Karkass",
     "role": "IOP"
@@ -855,14 +855,14 @@
   },
   {
     "href": "pages/personnages/kriss-la-krass",
-    "image": "assets/personnages/cartes/kriss-la-krass.webp",
+    "image": "assets/personnages/kriss-la-krass.webp",
     "alt": "Kriss la Krass",
     "name": "Kriss la Krass",
     "role": "SACRIEUR"
   },
   {
     "href": "pages/personnages/grande-deesse-eliatrope",
-    "image": "assets/personnages/cartes/grande-deesse-eliatrope.webp",
+    "image": "assets/personnages/grande-deesse.webp",
     "alt": "La Déesse Éliatrope",
     "name": "La Déesse Éliatrope",
     "role": "ÉLIATROPE"
@@ -883,14 +883,14 @@
   },
   {
     "href": "pages/personnages/lancedur",
-    "image": "assets/personnages/cartes/lancedur.webp",
+    "image": "assets/personnages/LANCEDUR.webp",
     "alt": "Lance Dur",
     "name": "Lance Dur",
     "role": "FORGELANCE"
   },
   {
     "href": "pages/personnages/les-miss-moches",
-    "image": "assets/personnages/cartes/les-miss-moches.webp",
+    "image": "assets/personnages/miss-moche.webp",
     "alt": "Les Miss Moches",
     "name": "Les Miss Moches",
     "role": "Inconnu"
@@ -904,14 +904,14 @@
   },
   {
     "href": "pages/personnages/lilotte",
-    "image": "assets/personnages/cartes/lilotte.webp",
+    "image": "assets/personnages/LILOTTE.webp",
     "alt": "Lilotte",
     "name": "Lilotte",
     "role": "OUGINAK"
   },
   {
     "href": "pages/personnages/lokus",
-    "image": "assets/personnages/cartes/lokus.webp",
+    "image": "assets/personnages/LOKUS.webp",
     "alt": "Lokus",
     "name": "Lokus",
     "role": "MECHASME"
@@ -932,21 +932,21 @@
   },
   {
     "href": "pages/personnages/lou",
-    "image": "assets/personnages/cartes/lou.webp",
+    "image": "assets/personnages/LOU.webp",
     "alt": "Lou",
     "name": "Lou",
     "role": "OUGINAK"
   },
   {
     "href": "pages/personnages/luis",
-    "image": "assets/personnages/cartes/luis.webp",
+    "image": "assets/personnages/LUIS.webp",
     "alt": "Luis",
     "name": "Luis",
     "role": "SHUSHU"
   },
   {
     "href": "pages/personnages/madagaskan",
-    "image": "assets/personnages/cartes/madagaskan.webp",
+    "image": "assets/personnages/MADAGASKAN.webp",
     "alt": "Madagaskan",
     "name": "Madagaskan",
     "role": "CRA"
@@ -974,21 +974,21 @@
   },
   {
     "href": "pages/personnages/maskemane",
-    "image": "assets/personnages/cartes/maskemane.webp",
+    "image": "assets/personnages/MASKEMANE.webp",
     "alt": "Maskemane",
     "name": "Maskemane",
     "role": "ZOBAL"
   },
   {
     "href": "pages/personnages/maude",
-    "image": "assets/personnages/cartes/maude.webp",
+    "image": "assets/personnages/MAUDE.webp",
     "alt": "Maude",
     "name": "Maude",
     "role": "SRAM"
   },
   {
     "href": "pages/personnages/medoroziam",
-    "image": "assets/personnages/cartes/medoroziam.webp",
+    "image": "assets/personnages/MEDOROZIAM.webp",
     "alt": "Médoroziam",
     "name": "Médoroziam",
     "role": "DÉMON"
@@ -1030,7 +1030,7 @@
   },
   {
     "href": "pages/personnages/miranda",
-    "image": "assets/personnages/cartes/miranda.webp",
+    "image": "assets/personnages/MIRANDA.webp",
     "alt": "Miranda",
     "name": "Miranda",
     "role": "ÉCAFLIP"
@@ -1051,14 +1051,14 @@
   },
   {
     "href": "pages/personnages/moon",
-    "image": "assets/personnages/cartes/moon.webp",
+    "image": "assets/personnages/MOON.webp",
     "alt": "Moon",
     "name": "Moon",
     "role": "MONSTRE"
   },
   {
     "href": "pages/personnages/mouche",
-    "image": "assets/personnages/cartes/mouche.webp",
+    "image": "assets/personnages/MOUCHE.webp",
     "alt": "Mouche",
     "name": "Mouche",
     "role": "CRA"
@@ -1079,7 +1079,7 @@
   },
   {
     "href": "pages/personnages/nimoda",
-    "image": "assets/personnages/cartes/nimoda.webp",
+    "image": "assets/personnages/NIMODA.webp",
     "alt": "Nimoda",
     "name": "Nimoda",
     "role": "OSAMODAS"
@@ -1107,21 +1107,21 @@
   },
   {
     "href": "pages/personnages/nox",
-    "image": "assets/personnages/cartes/nox.webp",
+    "image": "assets/personnages/NOX.webp",
     "alt": "Nox",
     "name": "Nox",
     "role": "XÉLOR"
   },
   {
     "href": "pages/personnages/ogrest",
-    "image": "assets/personnages/cartes/ogrest.webp",
+    "image": "assets/personnages/OGREST.webp",
     "alt": "Ogrest",
     "name": "Ogrest",
     "role": "OGRE"
   },
   {
     "href": "pages/personnages/ombrage",
-    "image": "assets/personnages/cartes/ombrage.webp",
+    "image": "assets/personnages/OMBRAGE.webp",
     "alt": "Ombrage",
     "name": "Ombrage",
     "role": "SHUSHU"
@@ -1135,14 +1135,14 @@
   },
   {
     "href": "pages/personnages/orgonax",
-    "image": "assets/personnages/cartes/orgonax.webp",
+    "image": "assets/personnages/ORGONAX.webp",
     "alt": "Orgonax",
     "name": "Orgonax",
     "role": "MECHASME"
   },
   {
     "href": "pages/personnages/oropo",
-    "image": "assets/personnages/cartes/oropo.webp",
+    "image": "assets/personnages/OROPO.webp",
     "alt": "Oropo",
     "name": "Oropo",
     "role": "ÉLIOTROPE"
@@ -1156,7 +1156,7 @@
   },
   {
     "href": "pages/personnages/otomai",
-    "image": "assets/personnages/cartes/otomai.webp",
+    "image": "assets/personnages/OTOMAI.webp",
     "alt": "Otomaï",
     "name": "Otomaï",
     "role": "FÉCA"
@@ -1177,14 +1177,14 @@
   },
   {
     "href": "pages/personnages/pandiego-de-la-vega",
-    "image": "assets/personnages/cartes/pandiego-de-la-vega.webp",
+    "image": "assets/personnages/pandiego-de-la-vega.webp",
     "alt": "Pandiego de la Vega",
     "name": "Pandiego de la Vega",
     "role": "PANDAWA"
   },
   {
     "href": "pages/personnages/pandora",
-    "image": "assets/personnages/cartes/pandora.webp",
+    "image": "assets/personnages/PANDORA.webp",
     "alt": "Pandora",
     "name": "Pandora",
     "role": "VOYAGEUR TEMPOREL"
@@ -1212,14 +1212,14 @@
   },
   {
     "href": "pages/personnages/pin-de-percedal",
-    "image": "assets/personnages/cartes/pin-de-percedal.webp",
+    "image": "assets/personnages/PIN.webp",
     "alt": "Pin de Percedal",
     "name": "Pin de Percedal",
     "role": "IOP"
   },
   {
     "href": "pages/personnages/poo",
-    "image": "assets/personnages/cartes/poo.webp",
+    "image": "assets/personnages/POO.webp",
     "alt": "Poo",
     "name": "Poo",
     "role": "PANDAWA"
@@ -1233,14 +1233,14 @@
   },
   {
     "href": "pages/personnages/prince-adale",
-    "image": "assets/personnages/cartes/prince-adale.webp",
+    "image": "assets/personnages/prince-adale.webp",
     "alt": "Prince Adale",
     "name": "Prince Adale",
     "role": "STEAMER"
   },
   {
     "href": "pages/personnages/prince-de-brakmar",
-    "image": "assets/personnages/cartes/prince-de-brakmar.webp",
+    "image": "assets/personnages/prince-de-brakmar.webp",
     "alt": "Prince de Brakmar",
     "name": "Prince de Brakmar",
     "role": "SRAM"
@@ -1261,14 +1261,14 @@
   },
   {
     "href": "pages/personnages/qilby",
-    "image": "assets/personnages/cartes/qilby.webp",
+    "image": "assets/personnages/QILBY.webp",
     "alt": "Qilby",
     "name": "Qilby",
     "role": "ÉLIATROPE"
   },
   {
     "href": "pages/personnages/rasha",
-    "image": "assets/personnages/cartes/rasha.webp",
+    "image": "assets/personnages/RASHA.webp",
     "alt": "Rasha",
     "name": "Rasha",
     "role": "DÉMON"
@@ -1296,7 +1296,7 @@
   },
   {
     "href": "pages/personnages/razortemps",
-    "image": "assets/personnages/cartes/razortemps.webp",
+    "image": "assets/personnages/RAZORTEMPS.webp",
     "alt": "Razortemps",
     "name": "Razortemps",
     "role": "Inconnu"
@@ -1310,21 +1310,21 @@
   },
   {
     "href": "pages/personnages/reines-de-bonta",
-    "image": "assets/personnages/cartes/reines-de-bonta.webp",
+    "image": "assets/personnages/reines-de-bonta.webp",
     "alt": "Reines de Bonta",
     "name": "Reines de Bonta",
     "role": "Inconnu"
   },
   {
     "href": "pages/personnages/remington-smisse",
-    "image": "assets/personnages/cartes/remington-smisse.webp",
+    "image": "assets/personnages/remington-grany-smisse.webp",
     "alt": "Remington Smisse",
     "name": "Remington Smisse",
     "role": "ROUBLARD"
   },
   {
     "href": "pages/personnages/ripulse",
-    "image": "assets/personnages/cartes/ripulse.webp",
+    "image": "assets/personnages/RIPULSE.webp",
     "alt": "Ripulse",
     "name": "Ripulse",
     "role": "ÉLIOTROPE"
@@ -1338,14 +1338,14 @@
   },
   {
     "href": "pages/personnages/roi-osamodas",
-    "image": "assets/personnages/cartes/roi-osamodas.webp",
+    "image": "assets/personnages/roi-osamodas.webp",
     "alt": "Roi Osamodas",
     "name": "Roi Osamodas",
     "role": "OSAMODAS"
   },
   {
     "href": "pages/personnages/roi-sheran-sharm",
-    "image": "assets/personnages/cartes/roi-sheran-sharm.webp",
+    "image": "assets/personnages/roi-sheran-sharm.webp",
     "alt": "Roi Sheran Sharm",
     "name": "Roi Sheran Sharm",
     "role": "SADIDA"
@@ -1359,42 +1359,42 @@
   },
   {
     "href": "pages/personnages/rotalstrom",
-    "image": "assets/personnages/cartes/rotalstrom.webp",
+    "image": "assets/personnages/ROTALSTROM.webp",
     "alt": "Rotalstrom",
     "name": "Rotalstrom",
     "role": "DRAGON"
   },
   {
     "href": "pages/personnages/rubilax",
-    "image": "assets/personnages/cartes/rubilax.webp",
+    "image": "assets/personnages/RUBILAX.webp",
     "alt": "Rubilax",
     "name": "Rubilax",
     "role": "SHUSHU"
   },
   {
     "href": "pages/personnages/ruel-stroud",
-    "image": "assets/personnages/cartes/ruel-stroud.webp",
+    "image": "assets/personnages/RUEL.webp",
     "alt": "Ruel Stroud",
     "name": "Ruel Stroud",
     "role": "ÉNUTROF"
   },
   {
     "href": "pages/personnages/rushu",
-    "image": "assets/personnages/cartes/rushu.webp",
+    "image": "assets/personnages/RUSHU.webp",
     "alt": "Rushu",
     "name": "Rushu",
     "role": "DÉMON"
   },
   {
     "href": "pages/personnages/shinonome",
-    "image": "assets/personnages/cartes/shinonome.webp",
+    "image": "assets/personnages/SHINONOME.webp",
     "alt": "Shinonomé",
     "name": "Shinonomé",
     "role": "DRAGON ÉLIATROPE"
   },
   {
     "href": "pages/personnages/sidaire",
-    "image": "assets/personnages/cartes/sidaire.webp",
+    "image": "assets/personnages/SIDAIRE.webp",
     "alt": "Sidaire",
     "name": "Sidaire",
     "role": "ÉLIOTROPE"
@@ -1415,14 +1415,14 @@
   },
   {
     "href": "pages/personnages/simone",
-    "image": "assets/personnages/cartes/simone.webp",
+    "image": "assets/personnages/SIMONE.webp",
     "alt": "Simone",
     "name": "Simone",
     "role": "OSAMODAS"
   },
   {
     "href": "pages/personnages/sipho",
-    "image": "assets/personnages/cartes/sipho.webp",
+    "image": "assets/personnages/SIPHO.webp",
     "alt": "Sipho",
     "name": "Sipho",
     "role": "DRAGON"
@@ -1464,7 +1464,7 @@
   },
   {
     "href": "pages/personnages/terrakourial",
-    "image": "assets/personnages/cartes/terrakourial.webp",
+    "image": "assets/personnages/TERRAKOURIAL.webp",
     "alt": "Terrakourial",
     "name": "Terrakourial",
     "role": "DRAGON"
@@ -1485,21 +1485,21 @@
   },
   {
     "href": "pages/personnages/toross-mordal",
-    "image": "assets/personnages/cartes/toross-mordal.webp",
+    "image": "assets/personnages/TOROSS.webp",
     "alt": "Toross Mordal",
     "name": "Toross Mordal",
     "role": "IOP"
   },
   {
     "href": "pages/personnages/toxine",
-    "image": "assets/personnages/cartes/toxine.webp",
+    "image": "assets/personnages/TOXINE.webp",
     "alt": "Toxine",
     "name": "Toxine",
     "role": "SRAM"
   },
   {
     "href": "pages/personnages/tristepin",
-    "image": "assets/personnages/cartes/tristepin.webp",
+    "image": "assets/personnages/TRISTEPIN.webp",
     "alt": "Tristepin de Percedal",
     "name": "Tristepin de Percedal",
     "role": "IOP"
@@ -1520,7 +1520,7 @@
   },
   {
     "href": "pages/personnages/uk-not-allag",
-    "image": "assets/personnages/cartes/uk-not-allag.webp",
+    "image": "assets/personnages/uk-not-allag.webp",
     "alt": "Uk’Not’Allag",
     "name": "Uk’Not’Allag",
     "role": "SHUSHU"
@@ -1534,14 +1534,14 @@
   },
   {
     "href": "pages/personnages/ush-galesh",
-    "image": "assets/personnages/cartes/ush-galesh.webp",
+    "image": "assets/personnages/ush-galesh.webp",
     "alt": "Ush Galesh",
     "name": "Ush Galesh",
     "role": "ÉCAFLIP"
   },
   {
     "href": "pages/personnages/vampyro",
-    "image": "assets/personnages/cartes/vampyro.webp",
+    "image": "assets/personnages/VAMPYRO.webp",
     "alt": "Vampyro",
     "name": "Vampyro",
     "role": "IOP"
@@ -1569,14 +1569,14 @@
   },
   {
     "href": "pages/personnages/wa-wabbit",
-    "image": "assets/personnages/cartes/wa-wabbit.webp",
+    "image": "assets/personnages/wa-wabbit.webp",
     "alt": "Wa Wabbit",
     "name": "Wa Wabbit",
     "role": "MONSTRE"
   },
   {
     "href": "pages/personnages/xav-le-boulanger",
-    "image": "assets/personnages/cartes/xav-le-boulanger.webp",
+    "image": "assets/personnages/xav-le-boulanger.webp",
     "alt": "Xav le Boulanger",
     "name": "Xav le Boulanger",
     "role": "Inconnu"
@@ -1590,14 +1590,14 @@
   },
   {
     "href": "pages/personnages/yrehn",
-    "image": "assets/personnages/cartes/yrehn.webp",
+    "image": "assets/personnages/YREHN.webp",
     "alt": "Yrehn",
     "name": "Yrehn",
     "role": "OSAMODAS"
   },
   {
     "href": "pages/personnages/yugo",
-    "image": "assets/personnages/cartes/yugo.webp",
+    "image": "assets/personnages/YUGO.webp",
     "alt": "Yugo",
     "name": "Yugo",
     "role": "ÉLIATROPE"
