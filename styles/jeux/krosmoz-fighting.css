@@ -1254,6 +1254,32 @@ body.kf-trophy-open {
   font-style: italic;
 }
 
+.kf-card-victory {
+  justify-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  min-height: 1.35rem;
+  padding: 0.16rem 0.48rem;
+  border: 1px solid rgba(240, 216, 146, 0.34);
+  background: rgba(5, 7, 12, 0.62);
+  color: var(--kf-gold-soft);
+  font-family: "Cinzel", serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1;
+  text-transform: uppercase;
+  box-shadow: 0 0 12px rgba(215, 181, 108, 0.18);
+}
+
+.kf-card-victory img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.7));
+}
+
 .kf-roles {
   display: flex;
   flex-wrap: wrap;

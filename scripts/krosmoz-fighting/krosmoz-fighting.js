@@ -41,7 +41,7 @@ let draftSelection = null;
 let rerollAnimation = false;
 let stepTransition = false;
 let champions = loadChampions();
-let trophyState = { filter: "won", search: "" };
+let trophyState = { filter: "all", search: "" };
 const synergyRoleSet = new Set(["degats", "resistance", "entrave", "aide", "tempo"]);
 const TEAM_COLLAPSED_KEY = "univers-krosmoz:krosmoz-fighting:team-collapsed";
 const FOCUSABLE_SELECTOR = [
@@ -239,12 +239,17 @@ function renderTeam() {
 
 function cardTemplate(item, type, selected = false) {
   const isCombatant = type === "combatant";
+  const hasVictory = isCombatant && champions.includes(item.id);
+  const victoryBadge = hasVictory
+    ? `<span class="kf-card-victory"><img src="/assets/jeux/assets-fighter/trophée.webp" alt="" aria-hidden="true" loading="lazy"><span>Victoire</span></span>`
+    : "";
   const ariaLabel = `Choisir ${item.name}`;
   const body = isCombatant
     ? `
         <strong class="kf-card-name">${escapeHtml(item.name)}</strong>
         <span class="kf-card-type">${escapeHtml(item.type)}</span>
         <span class="kf-roles">${compactTags(item)}</span>
+        ${victoryBadge}
       `
     : `
         <strong class="kf-card-name">${escapeHtml(item.name)}</strong>
