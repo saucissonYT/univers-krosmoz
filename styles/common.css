@@ -268,6 +268,7 @@ header {
 
 .nav-link {
   position: relative;
+  isolation: isolate;
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
@@ -285,9 +286,24 @@ header {
   transition: color 0.2s ease, text-shadow 0.2s ease;
 }
 
+.nav-link::before {
+  content: '';
+  position: absolute;
+  inset: 0.24rem 0.18rem;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse at center, rgba(255, 243, 176, 0.22), rgba(232, 201, 122, 0.12) 34%, transparent 72%);
+  filter: blur(6px);
+  opacity: 0;
+  transform: scaleX(0.72);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  pointer-events: none;
+}
+
 .nav-link::after {
   content: '';
   position: absolute;
+  z-index: 1;
   left: 0.85rem;
   right: 0.85rem;
   bottom: 0.38rem;
@@ -306,8 +322,16 @@ header {
 .nav-item:focus-within > .nav-link {
   color: #fff7df;
   text-shadow:
-    0 0 10px rgba(255, 243, 176, 0.3),
-    0 0 20px rgba(232, 201, 122, 0.22);
+    0 0 8px rgba(255, 243, 176, 0.48),
+    0 0 18px rgba(232, 201, 122, 0.36),
+    0 0 32px rgba(46, 207, 176, 0.14);
+}
+
+.nav-link:hover::before,
+.nav-link:focus-visible::before,
+.nav-item:focus-within > .nav-link::before {
+  opacity: 1;
+  transform: scaleX(1);
 }
 
 .nav-link:hover::after,

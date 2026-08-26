@@ -975,14 +975,14 @@ if (worksTimeline) {
     }
 
     const currentScript = Array.from(document.scripts).find((script) => (
-      script.src && script.src.includes('/scripts/chronologie-oeuvres.js?v=ef203a8141')
+      script.src && script.src.includes('/scripts/chronologie-oeuvres.js?v=3136f62d14')
     ));
     let src = '../../data/oeuvres/works-crops.js?v=20260824-crops-autoload';
 
     if (currentScript && currentScript.src) {
       try {
         const url = new URL(currentScript.src);
-        url.pathname = url.pathname.replace('/scripts/chronologie-oeuvres.js?v=ef203a8141', '/data/oeuvres/works-crops.js?v=0c45da80fc');
+        url.pathname = url.pathname.replace('/scripts/chronologie-oeuvres.js?v=3136f62d14', '/data/oeuvres/works-crops.js?v=0c45da80fc');
         url.search = '?v=20260824-crops-autoload';
         src = url.href;
       } catch (err) {
