@@ -568,7 +568,7 @@
         mode: "summary",
         page: path,
         panel,
-        biographyHref: `${characterMatch[1]}?bio=complete`
+        biographyHref: `${path}?bio=complete`
       };
     }
 

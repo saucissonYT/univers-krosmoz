@@ -811,6 +811,9 @@ function renderMeta(work) {
 const worksTimeline = document.getElementById('works-timeline');
 
 if (worksTimeline) {
+  const scriptAssetPath = '/scripts/chronologie-oeuvres' + '.js';
+  const cropsAssetPath = '/data/oeuvres/works-crops' + '.js';
+
   window.KROSMOZ.timelineEngine({
     containerId: 'works-timeline',
     layout: 'horizontal-scroll',
@@ -975,14 +978,14 @@ if (worksTimeline) {
     }
 
     const currentScript = Array.from(document.scripts).find((script) => (
-      script.src && script.src.includes('/scripts/chronologie-oeuvres.js?v=3136f62d14')
+      script.src && script.src.includes(scriptAssetPath)
     ));
-    let src = '../../data/oeuvres/works-crops.js?v=20260824-crops-autoload';
+    let src = '../../data/oeuvres/works-crops' + '.js?v=20260824-crops-autoload';
 
     if (currentScript && currentScript.src) {
       try {
         const url = new URL(currentScript.src);
-        url.pathname = url.pathname.replace('/scripts/chronologie-oeuvres.js?v=3136f62d14', '/data/oeuvres/works-crops.js?v=0c45da80fc');
+        url.pathname = url.pathname.replace(scriptAssetPath, cropsAssetPath);
         url.search = '?v=20260824-crops-autoload';
         src = url.href;
       } catch (err) {
