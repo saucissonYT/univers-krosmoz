@@ -10,8 +10,12 @@
     classique() {
       const stats = readJson("krosmoz-dle:fr:stats:v2");
       const won = Boolean(stats?.days?.[day]?.won);
-      const guesses = readJson(`krosmoz-dle:fr:${day}`);
-      return { complete: won, attempts: Array.isArray(guesses) ? guesses.length : 0, guesses: Array.isArray(guesses) ? guesses : [] };
+      const state = readJson(`krosmoz-dle:fr:${day}`);
+      const guesses = Array.isArray(state) ? state : Array.isArray(state?.guesses) ? state.guesses : [];
+      const targetSlug = state && !Array.isArray(state)
+        ? state.target || localStorage.getItem(`krosmoz-dle:fr:${day}:target`) || stats?.days?.[day]?.target || ""
+        : localStorage.getItem(`krosmoz-dle:fr:${day}:target`) || stats?.days?.[day]?.target || "";
+      return { complete: won, attempts: guesses.length, guesses, targetSlug };
     },
     citation() {
       const state = readJson(`citation-dle:fr:${day}`);
@@ -85,26 +89,17 @@
   const status = document.querySelector("[data-dle-global-share-status]");
   const openButton = document.querySelector("[data-dle-global-share-open]");
   const closeButtons = document.querySelectorAll("[data-dle-global-share-close]");
-  const copyButton = document.querySelector("[data-dle-global-copy]");
   const nativeButton = document.querySelector("[data-dle-global-native]");
-  const downloadButton = document.querySelector("[data-dle-global-download]");
   const number = engine.challengeNumber(day);
   let blob = null;
   let objectUrl = "";
 
-  const shareText = () => [
-    `KrosmozDLE #${number} — Résultats du jour`,
-    `Classique : ${states.classique.attempts} essai${states.classique.attempts > 1 ? "s" : ""}`,
-    `Citation : ${states.citation.attempts} essai${states.citation.attempts > 1 ? "s" : ""}`,
-    `Splash : ${states.splash.attempts} essai${states.splash.attempts > 1 ? "s" : ""}`,
-    `Quiz — Facile : ${states.quiz.statuses.facile} · Moyen : ${states.quiz.statuses.moyen} · Difficile : ${states.quiz.statuses.difficile}`,
-    "univers-krosmoz.fr"
-  ].join("\n");
-
   const loadClassicGrid = async () => {
     try {
       const response = await fetch("/data/krosmoz-dle.json"); if (!response.ok) return []; const characters = await response.json(); if (!Array.isArray(characters) || !characters.length) return [];
-      const target = characters[engine.characterIndexForDay(day, characters.length)]; const bySlug = new Map(characters.map((character) => [character.slug, character])); const normalize = engine.normalize; const asArray = (value) => Array.isArray(value) ? value : [value].filter(Boolean);
+      const bySlug = new Map(characters.map((character) => [character.slug, character]));
+      const target = bySlug.get(states.classique.targetSlug) || characters[engine.characterIndexForDay(day, characters.length)];
+      const normalize = engine.normalize; const asArray = (value) => Array.isArray(value) ? value : [value].filter(Boolean);
       const statusFor = (actual, expected, partial = false) => { const left = [...new Set(asArray(actual).map(normalize).filter(Boolean))]; const right = [...new Set(asArray(expected).map(normalize).filter(Boolean))]; if (left.length === right.length && left.every((value) => right.includes(value))) return "correct"; if (partial && left.some((value) => right.includes(value))) return "partial"; return "wrong"; };
       return states.classique.guesses.map((slug) => bySlug.get(slug)).filter(Boolean).map((character) => [statusFor(character.sexe, target.sexe), statusFor(character.classe, target.classe), statusFor(character.groupe, target.groupe, true), statusFor(character.region, target.region, true), statusFor(character.univers, target.univers, true)]);
     } catch { return []; }
@@ -128,11 +123,27 @@
     blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/png", .95)); if (objectUrl) URL.revokeObjectURL(objectUrl); objectUrl = URL.createObjectURL(blob); if (image) { image.classList.remove("is-ready"); image.src = objectUrl; try { if (image.decode) await image.decode(); } catch {} image.classList.add("is-ready"); } return blob;
   };
 
-  const copyText = async () => { try { await navigator.clipboard.writeText(shareText()); status.textContent = "Résultat copié."; return true; } catch { status.textContent = "Impossible de copier le résultat."; return false; } };
+  const copyImage = async () => {
+    const card = await createCard();
+    if (!card || !navigator.clipboard?.write || typeof ClipboardItem !== "function") {
+      status.textContent = "Copie d'image indisponible sur ce navigateur.";
+      return false;
+    }
+    try {
+      await navigator.clipboard.write([
+        new ClipboardItem({ [card.type || "image/png"]: card })
+      ]);
+      status.textContent = "Image copiée dans le presse-papiers.";
+      return true;
+    } catch {
+      status.textContent = "Impossible de copier l'image.";
+      return false;
+    }
+  };
   const open = async () => { status.textContent = "Préparation du résultat…"; const card = await createCard(); if (!card) { status.textContent = "Le résultat n’a pas pu être généré."; return; } modal.hidden = false; document.body.classList.add("dle-hub-share-open"); status.textContent = ""; modal.querySelector("button")?.focus(); };
   const close = () => { modal.hidden = true; document.body.classList.remove("dle-hub-share-open"); };
-  openButton?.addEventListener("click", open); closeButtons.forEach((button) => button.addEventListener("click", close)); copyButton?.addEventListener("click", copyText);
-  nativeButton?.addEventListener("click", async () => { if (navigator.share) { try { await navigator.share({ text: shareText() }); return; } catch (error) { if (error?.name === "AbortError") return; } } await copyText(); });
+  openButton?.addEventListener("click", open); closeButtons.forEach((button) => button.addEventListener("click", close));
+  nativeButton?.addEventListener("click", copyImage);
   document.addEventListener("keydown", (event) => { if (event.key === "Escape" && modal && !modal.hidden) close(); });
 
 })();

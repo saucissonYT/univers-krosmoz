@@ -654,17 +654,15 @@ body.howto-open {
 
 .dle-hub-share-actions {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 320px);
+  justify-content: center;
   gap: .55rem;
   max-width: 660px;
   margin: .9rem auto 0;
 }
 
-.dle-hub-share-actions button:first-child {
-  border-color: rgba(46,207,176,.42);
-}
-
 .dle-hub-share-actions button {
+  border-color: rgba(46,207,176,.42);
   padding: .65rem .55rem;
 }
 
