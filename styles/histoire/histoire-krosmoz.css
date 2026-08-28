@@ -499,6 +499,33 @@ body[data-era="waven"] .story-bg-waven {
   margin: 0;
 }
 
+.chapter-body-title {
+  position: relative;
+  margin: 0 0 clamp(0.9rem, 2vw, 1.4rem);
+  padding-bottom: 1.1rem;
+  color: #fff7df;
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+  font-size: clamp(1.7rem, 2.7vw, 2.45rem);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1.05;
+  text-transform: uppercase;
+  text-shadow:
+    0 12px 36px rgba(0,0,0,0.9),
+    0 0 26px rgba(var(--era-rgb),0.16);
+}
+
+.chapter-body-title::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: min(300px, 70%);
+  height: 1px;
+  transform: translateX(-50%);
+  background: linear-gradient(to right, transparent, rgba(201,168,76,0.8), transparent);
+}
+
 .chapter-head p a,
 .chapter-body p a,
 .story-event-continuation p a,
@@ -514,7 +541,7 @@ body[data-era="waven"] .story-bg-waven {
   color: inherit !important;
 }
 
-.chapter-body p:first-child::first-letter {
+.chapter-body p:first-of-type::first-letter {
   margin-right: 0.04em;
   color: var(--era-accent);
   font-family: 'Cinzel Decorative', 'Cinzel', serif;
@@ -977,7 +1004,7 @@ body[data-era="waven"] .story-bg-waven {
     font-size: 1.05rem;
   }
 
-  .chapter-body p:first-child::first-letter {
+  .chapter-body p:first-of-type::first-letter {
     float: none;
     margin-right: 0.04em;
     color: var(--era-accent);

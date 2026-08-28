@@ -1,0 +1,647 @@
+[hidden] { display: none !important; }
+
+body.explorer-page {
+  min-height: 100vh;
+  color: #fff8e8;
+  background: #050509;
+}
+body.explorer-page::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(2,3,8,.8), rgba(2,3,8,.92)), url('../assets/personnages/backgrounds/bg-personnages.webp') center / cover no-repeat;
+  opacity: .45;
+}
+
+.explorer-main { width: 100%; padding: 1.6rem 0 3rem; }
+
+.explorer-heading {
+  width: min(92%, 980px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(2.5rem, 5vw, 4.35rem);
+  margin: 0 auto 1.4rem;
+  text-align: center;
+}
+.explorer-heading::before, .explorer-heading::after { content: ''; flex: 1 1 0; max-width: 360px; height: 1px; background: linear-gradient(90deg, transparent, rgba(201,168,76,.5)); }
+.explorer-heading::after { transform: scaleX(-1); }
+.explorer-heading h1 {
+  position: relative;
+  margin: 0;
+  color: #d8b16a;
+  font-family: 'Cinzel Decorative', 'Cinzel', Georgia, serif;
+  font-size: clamp(1.18rem, 2vw, 1.92rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: .46em;
+  text-transform: uppercase;
+  text-shadow: 0 0 16px rgba(216,177,106,.2), 0 10px 28px rgba(0,0,0,.9);
+}
+.explorer-heading h1::before, .explorer-heading h1::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: clamp(15px, 1.4vw, 22px);
+  height: clamp(15px, 1.4vw, 22px);
+  background: url('../assets/personnages/ELIACUBE.webp') center / contain no-repeat;
+  filter: drop-shadow(0 0 7px rgba(46,207,176,.58)) drop-shadow(0 0 14px rgba(46,207,176,.2));
+  transform: translateY(-50%);
+}
+.explorer-heading h1::before { left: calc(-1 * clamp(2.05rem, 3.8vw, 3.35rem)); }
+.explorer-heading h1::after { right: calc(-1 * clamp(2.05rem, 3.8vw, 3.35rem)); }
+
+.explorer-filter-band {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0 max(1rem, calc((100% - 1220px) / 2));
+  background: transparent;
+}
+.explorer-tabs { display: flex; flex-wrap: wrap; }
+.explorer-tab {
+  display: inline-block;
+  padding: .95rem 1.05rem;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: #f3efe4;
+  cursor: pointer;
+  font-family: 'Cinzel Decorative', 'Cinzel', Georgia, serif;
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.explorer-tab:hover, .explorer-tab:focus-visible, .explorer-tab.is-active { border-bottom-color: var(--gold-light); color: #fff7df; outline: none; }
+.explorer-search { display: flex; align-items: center; gap: .75rem; color: var(--gold-light); font-family: 'Cinzel', serif; font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; }
+.explorer-search input { width: 210px; padding: .65rem .75rem; border: 1px solid rgba(232,201,122,.35); background: rgba(0,0,0,.3); color: #fff8e8; }
+
+.explorer-videos, .explorer-feed { width: min(980px, calc(100% - 2rem)); margin: 0 auto; padding-top: 1.8rem; }
+.explorer-feed { border-top: 1px solid rgba(201,168,76,.16); }
+
+.explorer-videos-hero { display: flex; align-items: end; justify-content: space-between; gap: 1.5rem; margin-bottom: 1.3rem; }
+.explorer-kicker { margin: 0 0 .4rem; color: var(--gold-light); font-family: 'Cinzel', serif; font-size: .68rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.explorer-videos-hero h2, .explorer-feed-head h2 {
+  margin: 0;
+  color: #fff8e8;
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+  font-size: clamp(1.6rem, 3.6vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+.explorer-videos-subtitle { margin: .6rem 0 0; color: rgba(255,247,223,.62); font-family: 'Crimson Text', Georgia, serif; font-size: clamp(.95rem, 1.4vw, 1.05rem); }
+.explorer-channel-link { flex: 0 0 auto; color: var(--gold-light); font-family: 'Cinzel', serif; font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-decoration: none; text-transform: uppercase; white-space: nowrap; }
+.explorer-channel-link:hover, .explorer-channel-link:focus-visible { color: #fff8e8; outline: none; }
+
+.explorer-channel-card {
+  display: flex;
+  align-items: center;
+  gap: .95rem;
+  max-width: 520px;
+  margin-bottom: clamp(1.5rem, 3vw, 2.4rem);
+  padding: .9rem 1.1rem;
+  border: 1px solid rgba(232,201,122,.22);
+  background: rgba(7,10,18,.7);
+  color: #fff8e8;
+  text-decoration: none;
+  transition: border-color .25s ease, background .25s ease;
+}
+.explorer-channel-card:hover, .explorer-channel-card:focus-visible { border-color: rgba(232,201,122,.5); background: rgba(10,14,24,.85); outline: none; }
+.explorer-channel-card-play { flex: 0 0 auto; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: #d71945; color: #fff; }
+.explorer-channel-card-copy { display: grid; gap: .3rem; }
+.explorer-channel-card-copy small { color: var(--gold-light); font-family: 'Cinzel', serif; font-size: .64rem; letter-spacing: .14em; text-transform: uppercase; }
+.explorer-channel-card-copy strong { font-family: 'Cinzel Decorative', 'Cinzel', serif; font-size: .92rem; line-height: 1.15; text-transform: uppercase; }
+.explorer-channel-card-copy span { color: rgba(255,247,223,.72); font-size: .92rem; }
+
+.explorer-feed-head { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 1.3rem; }
+.explorer-feed-head .explorer-kicker { margin-bottom: .55rem; }
+.explorer-result-count { color: rgba(255,247,223,.55); font-family: 'Cinzel', serif; font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; }
+
+.explorer-jeux-line {
+  grid-column: 1 / -1;
+  position: relative;
+  min-height: 224px;
+  display: flex;
+  overflow: hidden;
+  border: 1px solid rgba(232,201,122,.26);
+  background: rgba(8,8,16,.78);
+  color: var(--text-main, #eee4d2);
+  text-decoration: none;
+  box-shadow: 0 28px 76px rgba(0,0,0,.44);
+  transition: border-color .22s ease;
+}
+.explorer-jeux-line:hover, .explorer-jeux-line:focus-visible { border-color: rgba(232,201,122,.68); outline: none; }
+.explorer-jeux-line-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+.explorer-jeux-line-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  filter: saturate(.95) contrast(1.06) brightness(.94);
+  transform: scale(1.01);
+  transition: filter .24s ease, transform .28s ease;
+}
+.explorer-jeux-line:hover .explorer-jeux-line-media img,
+.explorer-jeux-line:focus-visible .explorer-jeux-line-media img { filter: saturate(.8) contrast(1.1) brightness(.88); transform: scale(1.04); }
+.explorer-jeux-line-media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(4,5,10,.55), rgba(4,5,10,.18) 55%, transparent),
+    linear-gradient(180deg, transparent, rgba(4,5,10,.55) 92%);
+}
+.explorer-jeux-line-content {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: .55rem;
+  align-content: end;
+  justify-items: start;
+  width: min(560px, 72%);
+  min-height: 224px;
+  padding: clamp(1.15rem, 2.8vw, 2rem);
+  background: linear-gradient(90deg, rgba(4,5,10,.78), rgba(4,5,10,.3) 70%, transparent);
+}
+.explorer-jeux-line-kicker {
+  color: var(--gold-light, #e8c97a);
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: .66rem;
+  font-weight: 700;
+  letter-spacing: .15em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+.explorer-jeux-line-content strong {
+  color: #fff7df;
+  font-family: 'Cinzel Decorative', 'Cinzel', Georgia, serif;
+  font-size: clamp(1.5rem, 3.4vw, 2.5rem);
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+.explorer-jeux-line-text {
+  color: rgba(245,234,216,.88);
+  font-size: 1.02rem;
+  line-height: 1.42;
+  max-width: 44ch;
+}
+.explorer-jeux-line-content em {
+  justify-self: start;
+  width: fit-content;
+  margin-top: .15rem;
+  padding: .45rem .9rem .5rem;
+  border-top: 1px solid rgba(232,201,122,.4);
+  color: var(--gold-light, #e8c97a);
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: .7rem;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  transition: color .2s ease, transform .2s ease;
+}
+.explorer-jeux-line:hover .explorer-jeux-line-content em,
+.explorer-jeux-line:focus-visible .explorer-jeux-line-content em { color: #fff7df; transform: translateX(3px); }
+
+.explorer-content-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-flow: dense; gap: 12px; }.explorer-tile { position: relative; display: block; overflow: hidden; border: 1px solid rgba(232,201,122,.14); background: #0a0d16; color: #fff8e8; text-decoration: none; }
+/* Vidéos : grille uniforme 4/3, première vidéo en grande carte en vedette, comme la galerie. */
+.explorer-tile-video { aspect-ratio: 4 / 3; }
+/* Grille vidéo : 5 colonnes → la longue occupe 3 (plus large), les shorts 1 chacun. */
+.explorer-grid-videos { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+/* Grille galerie : 3 colonnes → tuiles plus grandes, au niveau des vidéos. */
+.explorer-grid-galerie { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+/* Vidéo longue en vedette : 3 colonnes, ratio 7/4 (≈16:9) → même hauteur que les
+   2 shorts (9/16) qui l'accompagnent. */
+.explorer-tile-video.explorer-tile-featured { grid-column: span 3; grid-row: auto; aspect-ratio: 7 / 4; }
+/* Shorts : fiche unique verticale 9/16, miniature recadrée en cover (les
+   bandes latérales de la vignette 16:9 sont rognées). */
+.explorer-tile-short { aspect-ratio: 9 / 16; }
+.explorer-tile-short img {
+  object-position: center center;
+  transform: scale(1.22);
+}
+.explorer-tile-featured { grid-column: span 2; grid-row: span 2; min-height: auto; }
+.explorer-tile-galerie { aspect-ratio: 4 / 3; }
+.explorer-tile-galerie.explorer-tile-featured { aspect-ratio: 4 / 3; }
+.explorer-tile-image { position: absolute; inset: 0; }
+.explorer-tile-image::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,.28)); }
+.explorer-tile img { width: 100%; height: 100%; object-fit: cover; opacity: .85; transition: transform .45s ease, opacity .45s ease; }
+.explorer-tile:hover img, .explorer-tile:focus-visible img { opacity: 1; transform: scale(1.05); }
+.explorer-tile-short:hover img,
+.explorer-tile-short:focus-visible img {
+  opacity: 1;
+  transform: scale(1.3);
+}
+.explorer-tile-channel .explorer-tile-image { background: radial-gradient(circle at 30% 30%, rgba(46,207,176,.16), rgba(8,10,20,.9) 55%), linear-gradient(180deg, #0d1220, #07090f); }.explorer-tile-content { position: absolute; right: 0; bottom: 0; left: 0; display: grid; gap: .18rem; padding: 0.95rem; }
+.explorer-tile-video .explorer-tile-content,
+.explorer-tile-galerie .explorer-tile-content { background: rgba(0,0,0,.55); padding: 0.81rem 0.95rem 0.95rem; }
+.explorer-tile-video .explorer-tile-content {
+  max-height: 62%;
+  overflow: hidden;
+}
+.explorer-tile-content small { color: #b79552; font-family: 'Cinzel', Georgia, serif; font-size: .66rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.explorer-tile-content strong { color: #eee8dc; font-family: 'Cinzel', Georgia, serif; font-size: clamp(.76rem, 1.02vw, .9rem); font-weight: 500; line-height: 1.12; letter-spacing: .04em; text-transform: uppercase; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.explorer-tile-video .explorer-tile-content strong {
+  -webkit-line-clamp: 4;
+}
+.explorer-tile-short .explorer-tile-content strong {
+  font-size: clamp(.64rem, .82vw, .76rem);
+  line-height: 1.12;
+  -webkit-line-clamp: 5;
+}
+.explorer-tile-content span, .explorer-tile-content time { color: rgba(255,247,223,.74); font-size: .7rem; }
+.explorer-tile-content b { color: var(--gold-light); font-family: 'Cinzel', serif; font-size: .66rem; letter-spacing: .12em; text-transform: uppercase; }
+.explorer-video-play { display: none; }
+
+.explorer-tile-lexique {
+  display: flex;
+  min-height: 240px;
+  border-color: rgba(232,201,122,.16);
+  background: linear-gradient(180deg, rgba(14,16,26,.62), rgba(8,9,15,.72));
+  backdrop-filter: blur(6px);
+  transition: border-color .25s ease, background .25s ease, transform .25s ease;
+}
+.explorer-tile-lexique:hover, .explorer-tile-lexique:focus-visible { border-color: rgba(232,201,122,.45); background: linear-gradient(180deg, rgba(18,20,32,.78), rgba(10,11,19,.85)); transform: translateY(-3px); }
+.explorer-tile-lexique::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: var(--lexique-bg);
+  background-position: center;
+  background-size: cover;
+  opacity: .28;
+  filter: saturate(.9) contrast(1.05);
+  transform: scale(1.02);
+  transition: opacity .25s ease, transform .35s ease;
+}
+.explorer-tile-lexique::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(7,8,13,.52), rgba(7,8,13,.82)),
+    linear-gradient(90deg, rgba(7,8,13,.4), rgba(7,8,13,.12) 48%, rgba(7,8,13,.52));
+  pointer-events: none;
+}
+.explorer-tile-lexique:hover::before,
+.explorer-tile-lexique:focus-visible::before {
+  opacity: .36;
+  transform: scale(1.06);
+}
+.explorer-tile-lexique .explorer-tile-content { position: relative; z-index: 1; }
+.explorer-tile-lexique .explorer-tile-content strong { font-size: clamp(1rem, 1.5vw, 1.25rem); letter-spacing: .05em; }
+.explorer-tile-lexique .explorer-tile-content span {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  line-height: 1.45;
+  font-size: .88rem;
+}
+.explorer-empty { padding: 3rem 0; color: var(--text-muted); text-align: center; }
+
+@media (min-width: 851px) {
+  body.explorer-page.explorer-videos-active,
+  body.explorer-page.explorer-jeux-active,
+  body.explorer-page.explorer-lexique-active,
+  body.explorer-page.explorer-galerie-active {
+    overflow-y: hidden;
+  }
+
+  body.explorer-page.explorer-videos-active .explorer-main,
+  body.explorer-page.explorer-jeux-active .explorer-main,
+  body.explorer-page.explorer-lexique-active .explorer-main,
+  body.explorer-page.explorer-galerie-active .explorer-main {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+
+  body.explorer-page.explorer-videos-active .explorer-heading,
+  body.explorer-page.explorer-jeux-active .explorer-heading,
+  body.explorer-page.explorer-lexique-active .explorer-heading,
+  body.explorer-page.explorer-galerie-active .explorer-heading {
+    margin-bottom: .75rem;
+  }
+
+  body.explorer-page.explorer-videos-active .explorer-feed,
+  body.explorer-page.explorer-jeux-active .explorer-feed,
+  body.explorer-page.explorer-lexique-active .explorer-feed,
+  body.explorer-page.explorer-galerie-active .explorer-feed {
+    width: min(1120px, calc(100% - 2rem));
+    padding-top: 1rem;
+  }
+
+  body.explorer-page.explorer-lexique-active .explorer-feed {
+    width: min(720px, calc(100% - 2rem), calc(100vh - 285px));
+  }
+
+  body.explorer-page.explorer-videos-active > .krosmoz-legal-notice,
+  body.explorer-page.explorer-jeux-active > .krosmoz-legal-notice,
+  body.explorer-page.explorer-lexique-active > .krosmoz-legal-notice,
+  body.explorer-page.explorer-galerie-active > .krosmoz-legal-notice {
+    position: fixed;
+    right: 1rem;
+    bottom: .45rem;
+    left: 1rem;
+    z-index: 10;
+    width: auto;
+    margin: 0 auto;
+    padding-top: .35rem;
+    border-top-color: rgba(201,168,76,.1);
+    font-size: .58rem;
+    line-height: 1.2;
+    opacity: .58;
+    pointer-events: auto;
+  }
+
+  body.explorer-page.explorer-videos-active .explorer-feed {
+    width: min(1120px, calc(100% - 2rem));
+  }
+
+  body.explorer-page.explorer-videos-active .explorer-grid-videos {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-auto-rows: minmax(0, 1fr);
+    height: min(620px, calc(100vh - 185px));
+    min-height: 0;
+  }
+
+  body.explorer-page.explorer-videos-active .explorer-tile-video,
+  body.explorer-page.explorer-videos-active .explorer-tile-video.explorer-tile-featured,
+  body.explorer-page.explorer-videos-active .explorer-tile-short {
+    min-height: 0;
+    aspect-ratio: auto;
+  }
+
+  .explorer-grid-jeux {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .explorer-grid-jeux .explorer-jeux-line {
+    grid-column: auto;
+    min-height: clamp(360px, calc(100vh - 225px), 600px);
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .explorer-grid-jeux .explorer-jeux-line-media img {
+    filter: none;
+  }
+
+  .explorer-grid-jeux .explorer-jeux-line:hover .explorer-jeux-line-media img,
+  .explorer-grid-jeux .explorer-jeux-line:focus-visible .explorer-jeux-line-media img {
+    filter: none;
+  }
+
+  .explorer-grid-jeux .explorer-jeux-line-media::after {
+    background:
+      linear-gradient(180deg, transparent 42%, rgba(4,5,10,.42) 78%, rgba(4,5,10,.62)),
+      linear-gradient(90deg, rgba(4,5,10,.06), transparent 50%, rgba(4,5,10,.06));
+  }
+
+  .explorer-grid-jeux .explorer-jeux-line-content {
+    align-content: end;
+    width: 100%;
+    min-height: 0;
+    padding: clamp(1rem, 2vw, 1.35rem);
+    background: linear-gradient(180deg, transparent, rgba(4,5,10,.36) 48%, rgba(4,5,10,.58));
+  }
+
+  .explorer-grid-jeux .explorer-jeux-line-content strong {
+    font-size: clamp(1.15rem, 2vw, 1.65rem);
+  }
+
+  .explorer-grid-jeux .explorer-jeux-line-text {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    font-size: .94rem;
+  }
+
+  .explorer-grid-lexique {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: minmax(0, 1fr);
+    aspect-ratio: 1;
+    gap: 8px;
+  }
+
+  .explorer-grid-lexique .explorer-tile-lexique {
+    min-height: 0;
+    aspect-ratio: auto;
+    border-color: rgba(232,201,122,.14);
+    background: linear-gradient(180deg, rgba(18,18,25,.78), rgba(10,12,20,.84));
+    box-shadow: inset 0 0 0 1px rgba(255,247,223,.04), 0 12px 24px rgba(0,0,0,.14);
+    backdrop-filter: none;
+    transform: none;
+  }
+
+  .explorer-grid-lexique .explorer-tile-lexique .explorer-tile-content {
+    height: 100%;
+    min-height: 0;
+  }
+
+  .explorer-grid-lexique .explorer-tile-lexique:hover,
+  .explorer-grid-lexique .explorer-tile-lexique:focus-visible {
+    background: linear-gradient(180deg, rgba(25,24,30,.84), rgba(13,15,24,.9));
+    transform: none;
+  }
+
+  .explorer-grid-lexique .explorer-tile-content {
+    align-content: start;
+    gap: .28rem;
+    height: 100%;
+    max-height: 100%;
+    min-height: 0;
+    overflow: hidden;
+    padding: .7rem;
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+  }
+
+  .explorer-grid-lexique .explorer-tile-content small {
+    font-size: .58rem;
+  }
+
+  .explorer-grid-lexique .explorer-tile-content strong {
+    font-size: clamp(.72rem, .92vw, .9rem);
+    line-height: 1.12;
+    -webkit-line-clamp: 1;
+  }
+
+  .explorer-grid-lexique .explorer-tile-content span {
+    display: block;
+    min-height: 0;
+    max-height: none;
+    overflow-y: auto;
+    -webkit-line-clamp: unset;
+    font-size: .68rem;
+    line-height: 1.28;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .explorer-grid-lexique .explorer-tile-content span::-webkit-scrollbar {
+    display: none;
+  }
+
+  .explorer-grid-lexique .explorer-tile-content b {
+    align-self: end;
+    margin-top: .25rem;
+    font-size: .56rem;
+  }
+
+  .explorer-grid-lexique .explorer-tile-action-placeholder {
+    visibility: hidden;
+  }
+
+  .explorer-grid-lexique .explorer-tile-lexique-cta {
+    border-color: rgba(232,201,122,.46);
+    background: linear-gradient(180deg, rgba(35,31,19,.92), rgba(12,12,18,.94));
+    box-shadow: inset 0 0 0 1px rgba(255,247,223,.08), 0 12px 24px rgba(0,0,0,.16);
+  }
+
+  .explorer-grid-lexique .explorer-tile-lexique-cta .explorer-tile-content {
+    align-content: center;
+    justify-items: center;
+    text-align: center;
+  }
+
+  .explorer-grid-lexique .explorer-tile-lexique-cta .explorer-tile-content strong {
+    font-size: clamp(1.05rem, 1.55vw, 1.32rem);
+    line-height: 1.08;
+    -webkit-line-clamp: unset;
+  }
+
+  .explorer-grid-lexique .explorer-tile-lexique-cta .explorer-tile-content span {
+    max-width: 12rem;
+    overflow: hidden;
+    font-size: .68rem;
+    line-height: 1.3;
+  }
+
+  .explorer-grid-lexique .explorer-tile-lexique-cta .explorer-tile-content b {
+    align-self: auto;
+    margin-top: .15rem;
+  }
+
+  body.explorer-page.explorer-galerie-active .explorer-feed {
+    width: min(1120px, calc(100% - 2rem));
+  }
+
+  .explorer-grid-galerie {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  body.explorer-page.explorer-galerie-active .explorer-grid-galerie {
+    grid-auto-rows: minmax(0, 1fr);
+    height: min(640px, calc(100vh - 165px));
+    min-height: 0;
+  }
+
+  body.explorer-page.explorer-galerie-active .explorer-tile-galerie {
+    min-height: 0;
+    aspect-ratio: auto;
+  }
+
+  body.explorer-page.explorer-galerie-active .explorer-tile-galerie.explorer-tile-featured {
+    aspect-ratio: auto;
+  }
+}
+
+/* ---- Popup de lecture vidéo ---- */
+body.explorer-modal-open { overflow: hidden; }
+.explorer-video-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1500;
+  display: grid;
+  place-items: center;
+  padding: 1.2rem;
+}
+.explorer-video-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(2,3,7,.82);
+  backdrop-filter: blur(8px);
+}
+.explorer-video-modal-panel {
+  position: relative;
+  z-index: 1;
+  width: min(960px, 100%);
+  max-height: min(88vh, 800px);
+  overflow: auto;
+  padding: clamp(1.1rem, 3vw, 1.7rem);
+  border: 0.5px solid rgba(232,201,122,.28);
+  background: #0a0c13;
+  box-shadow: 0 34px 90px rgba(0,0,0,.7);
+}
+.explorer-video-modal-close {
+  position: absolute;
+  top: .55rem;
+  right: .6rem;
+  z-index: 2;
+  display: block;
+  border: 0;
+  background: transparent;
+  color: rgba(255,247,223,.72);
+  font-size: 2.1rem;
+  font-weight: 300;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: color .2s ease, transform .2s ease, opacity .2s ease;
+}
+.explorer-video-modal-panel:hover .explorer-video-modal-close,
+.explorer-video-modal-close:hover,
+.explorer-video-modal-close:focus-visible {
+  opacity: 1;
+  pointer-events: auto;
+  color: var(--gold-light);
+  transform: translateY(1px);
+  outline: none;
+}
+.explorer-video-modal-frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+.explorer-video-modal-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+@media (max-width: 850px) {
+  .explorer-content-grid, .explorer-grid-videos, .explorer-grid-galerie { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .explorer-tile-video.explorer-tile-featured { grid-column: span 2; }
+}
+@media (max-width: 560px) {
+  .explorer-main { padding-top: 1.1rem; }
+  .explorer-heading { width: min(100% - 1.4rem, 560px); gap: 1.6rem; }
+  .explorer-heading h1 { font-size: 1rem; letter-spacing: .28em; }
+  .explorer-filter-band { align-items: stretch; flex-direction: column; }
+  .explorer-tabs { justify-content: center; overflow-x: auto; flex-wrap: nowrap; }
+  .explorer-search { padding: .7rem 0; }
+  .explorer-search input { width: 100%; }
+  .explorer-videos-hero, .explorer-feed-head { align-items: start; flex-direction: column; }
+  .explorer-content-grid, .explorer-grid-galerie { grid-template-columns: 1fr; }
+  .explorer-grid-videos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .explorer-tile, .explorer-tile-featured { grid-column: auto; grid-row: auto; min-height: 300px; }
+  .explorer-tile-video:not(.explorer-tile-short), .explorer-tile-video.explorer-tile-featured { min-height: 0; grid-column: span 2; aspect-ratio: 16 / 9; }
+  .explorer-tile-short { grid-row: auto; aspect-ratio: 9 / 16; min-height: 0; }
+  .explorer-jeux-line { min-height: 300px; }
+  .explorer-jeux-line-content { width: 100%; min-height: 0; background: linear-gradient(180deg, rgba(4,5,10,.2), rgba(4,5,10,.66) 42%, rgba(4,5,10,.9)); }
+  .explorer-jeux-line-text { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+}

@@ -269,6 +269,13 @@ a.dle-hub-mode:focus-visible .dle-hub-mode-media {
     padding-top: 1.5rem;
   }
 
+  .dle-hub-back {
+    display: block;
+    width: fit-content;
+    margin-left: 0;
+    margin-right: auto;
+  }
+
   .dle-hub-hero h1 {
     font-size: clamp(2.4rem, 12vw, 3.8rem);
   }
@@ -530,7 +537,7 @@ body.howto-open {
 
 .dle-hub-global-share {
   width: min(680px, 100%);
-  margin: 1.2rem auto 0;
+  margin: 2rem auto 0;
   padding: 1rem 1.2rem;
   border: 1px solid rgba(232,201,122,.28);
   background: rgba(8,9,15,.72);

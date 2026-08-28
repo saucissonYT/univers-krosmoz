@@ -1499,20 +1499,15 @@ const resultText = document.querySelector('[data-result-text]');
 const resultTraits = document.querySelector('[data-result-traits]');
 const resultLink = document.querySelector('[data-result-link]');
 const nearResults = document.querySelector('[data-near-results]');
+const closeResultButton = document.querySelector('[data-close-result]');
 const resetButtons = document.querySelectorAll('[data-reset-test]');
+const abandonButton = document.querySelector('[data-abandon-test]');
 const previousQuestionButton = document.querySelector('[data-previous-question]');
-const shareName = document.querySelector('[data-share-name]');
-const shareArchetype = document.querySelector('[data-share-archetype]');
-const shareImage = document.querySelector('[data-share-image]');
-const shareButton = document.querySelector('[data-open-share-modal]');
-const copyShareLinkButton = document.querySelector('[data-copy-share-link]');
-const shareStatus = document.querySelector('[data-share-status]');
+const shareButton = document.querySelector('[data-share-result]');
 const shareModal = document.querySelector('[data-share-modal]');
 const closeShareModalButtons = document.querySelectorAll('[data-close-share-modal]');
 const generatedShareImage = document.querySelector('[data-generated-share-image]');
-const shareXButton = document.querySelector('[data-share-x]');
-const shareDiscordButton = document.querySelector('[data-share-discord]');
-const downloadShareCardButton = document.querySelector('[data-download-share-card]');
+const shareImageCopyButton = document.querySelector('[data-share-image-copy]');
 const shareModalStatus = document.querySelector('[data-share-modal-status]');
 const howtoOpenButtons = document.querySelectorAll('[data-howto-open]');
 const howtoModal = document.querySelector('[data-howto-modal]');
@@ -1731,25 +1726,28 @@ function renderQuestion() {
   }));
 }
 
+function openPersonalityModal() {
+  document.body.classList.add('personality-modal-open');
+}
+
+function closePersonalityModal() {
+  document.body.classList.remove('personality-modal-open');
+}
+
 function renderResult(winner, close, shouldUpdateUrl = true) {
   resetGeneratedShareCard();
   currentWinner = winner;
   currentCloseCharacters = close;
 
-  hero.hidden = true;
   quizRoot.hidden = true;
   resultRoot.hidden = false;
+  openPersonalityModal();
   resultImage.src = winner.image;
   resultImage.alt = winner.name;
   resultName.textContent = winner.name;
   resultArchetype.textContent = winner.archetype;
   resultText.textContent = getSimpleResultText(winner);
   resultLink.href = getCharacterPagePath(winner);
-  shareName.textContent = winner.name;
-  shareArchetype.textContent = winner.archetype;
-  shareImage.src = winner.image;
-  shareImage.alt = `Carte de partage ${winner.name}`;
-  shareStatus.textContent = '';
   if (shareModalStatus) {
     shareModalStatus.textContent = '';
   }
@@ -1779,7 +1777,6 @@ function renderResult(winner, close, shouldUpdateUrl = true) {
   if (shouldUpdateUrl) {
     setPageUrl(getResultUrl(winner));
   }
-  resultRoot.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
 function showResult() {
@@ -1803,12 +1800,11 @@ function startTest() {
   currentCloseCharacters = [];
   resetGeneratedShareCard();
   setPageUrl(getTestUrl());
-  hero.hidden = true;
   resultRoot.hidden = true;
   nearResults.replaceChildren();
   quizRoot.hidden = false;
+  openPersonalityModal();
   renderQuestion();
-  quizRoot.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
 function resetTest() {
@@ -1824,7 +1820,29 @@ function resetTest() {
   resultRoot.hidden = true;
   nearResults.replaceChildren();
   hero.hidden = false;
-  hero.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  closePersonalityModal();
+}
+
+function abandonTest() {
+  questionIndex = 0;
+  playerVector = createEmptyVector();
+  activeQuestions = [];
+  answerHistory = [];
+  quizRoot.hidden = true;
+  hero.hidden = false;
+  setPageUrl(getTestUrl());
+  closePersonalityModal();
+}
+
+function closeResult() {
+  currentWinner = null;
+  currentCloseCharacters = [];
+  resetGeneratedShareCard();
+  resultRoot.hidden = true;
+  nearResults.replaceChildren();
+  hero.hidden = false;
+  setPageUrl(getTestUrl());
+  closePersonalityModal();
 }
 
 function goToPreviousQuestion() {
@@ -1839,7 +1857,6 @@ function goToPreviousQuestion() {
     answerHistory.splice(questionIndex, 1);
   }
   renderQuestion();
-  quizRoot.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
 function getShareUrl() {
@@ -2228,7 +2245,7 @@ async function ensureShareCard() {
     return generatedShareBlob;
   }
 
-  const statusTarget = shareModal && !shareModal.hidden ? shareModalStatus : shareStatus;
+  const statusTarget = shareModal && !shareModal.hidden ? shareModalStatus : null;
   if (statusTarget) {
     statusTarget.textContent = 'Création de la fiche...';
   }
@@ -2248,11 +2265,29 @@ async function ensureShareCard() {
     }
     return generatedShareBlob;
   } catch {
-    await copyShareLink();
     if (statusTarget) {
-      statusTarget.textContent = 'La fiche n’a pas pu être générée. Le lien du test a été copié.';
+      statusTarget.textContent = 'La fiche n’a pas pu être générée.';
     }
     return null;
+  }
+}
+
+async function shareResultImage() {
+  if (!currentWinner) {
+    return;
+  }
+
+  const blob = await ensureShareCard();
+  if (!blob) {
+    return;
+  }
+
+  const imageCopied = await copyGeneratedShareCard();
+  const statusTarget = shareModal && !shareModal.hidden ? shareModalStatus : null;
+  if (statusTarget) {
+    statusTarget.textContent = imageCopied
+      ? 'Image copiée dans le presse-papiers.'
+      : 'Le navigateur bloque la copie de l’image.';
   }
 }
 
@@ -2376,21 +2411,12 @@ howtoCloseButtons.forEach((button) => button.addEventListener('click', closeHowt
 
 startButton.addEventListener('click', startTest);
 resetButtons.forEach((button) => button.addEventListener('click', resetTest));
+abandonButton.addEventListener('click', abandonTest);
+closeResultButton.addEventListener('click', closeResult);
 previousQuestionButton.addEventListener('click', goToPreviousQuestion);
 shareButton.addEventListener('click', openShareModal);
-copyShareLinkButton.addEventListener('click', copyShareLink);
 closeShareModalButtons.forEach((button) => button.addEventListener('click', closeShareModal));
-downloadShareCardButton.addEventListener('click', async () => {
-  const blob = await ensureShareCard();
-  if (blob) {
-    downloadGeneratedShareCard();
-    shareModalStatus.textContent = 'Fiche téléchargée.';
-  }
-});
-shareXButton.addEventListener('click', shareOnX);
-if (shareDiscordButton) {
-  shareDiscordButton.addEventListener('click', shareOnDiscord);
-}
+shareImageCopyButton.addEventListener('click', shareResultImage);
 document.addEventListener('keydown', (event) => {
   if (event.key !== 'Escape') {
     return;

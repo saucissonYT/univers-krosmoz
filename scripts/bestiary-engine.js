@@ -930,6 +930,33 @@
       const tabs = modeOptionLinks;
       if (!tabs.length || !hunterList) return;
 
+      const triggerModeTab = (mode) => {
+        const tab = tabs.find((link) => cfg.getModeFromLink(link) === mode);
+        if (tab) tab.click();
+      };
+
+      document.addEventListener("click", (event) => {
+        const link = event.target?.closest?.(".top-nav a[href]");
+        if (!link || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+
+        let targetUrl;
+        try {
+          targetUrl = new URL(link.getAttribute("href"), window.location.href);
+        } catch {
+          return;
+        }
+
+        const isBestiaryIndex = targetUrl.pathname === "/bestiaire" || targetUrl.pathname === "/pages/bestiaire/bestiaire";
+        const isArtifactIndex = targetUrl.pathname === "/artefacts" || targetUrl.pathname === "/pages/artefacts/artefacts";
+        if (!isBestiaryIndex && !isArtifactIndex) return;
+
+        event.preventDefault();
+        const nextMode = isArtifactIndex
+          ? (targetUrl.hash === "#objets" ? "objets" : "reliques")
+          : (targetUrl.hash === "#boss" ? "boss" : "monsters");
+        triggerModeTab(nextMode);
+      });
+
       const finishTransition = () => {
         document.body.classList.remove(...FLIP_CLASSES);
         isModeSwitching = false;

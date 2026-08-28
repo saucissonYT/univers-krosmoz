@@ -126,7 +126,7 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/histoire/welsh-shedar.html /pages/histoire/welsh-shedar 301
 /pages/almanax/almanax.html /almanax 301
 /pages/jeux/jeu-personnage.html /pages/jeux/jeu-personnage 301
-/pages/jeux/jeux.html /jeux 301
+/pages/jeux/jeux.html /pages/explorer?category=jeux 301
 /pages/jeux/hub-dle.html /pages/jeux/hub-dle 301
 /pages/jeux/classique-dle.html /pages/jeux/classique-dle 301
 /pages/jeux/citation-dle.html /citation-dle 301
@@ -489,6 +489,7 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/regions/xelorium.html /pages/regions/xelorium 301
 /pages/about/a-propos /pages/about/a-propos.html 200
 /pages/chronologies/chronologie-historique /pages/chronologies/chronologie-historique.html 200
+/pages/explorer/videos/newest /pages/explorer-videos.html 200
 /pages/chronologies/chronologie-oeuvres /pages/chronologies/chronologie-oeuvres.html 200
 /pages/chronologies/oeuvres /pages/chronologies/oeuvres.html 200
 /contact /pages/contact/contact.html 200
@@ -537,7 +538,7 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/almanax /almanax 301
 /pages/almanax/almanax /almanax 301
 /pages/jeux/jeu-personnage /pages/jeux/jeu-personnage.html 200
-/pages/jeux/jeux /jeux 301
+/pages/jeux/jeux /pages/explorer?category=jeux 301
 /pages/jeux/hub-dle /pages/jeux/hub-dle.html 200
 /pages/jeux/classique-dle /pages/jeux/classique-dle.html 200
 /pages/jeux/citation-dle /citation-dle 301
@@ -989,6 +990,8 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /chronologies-html/* /pages/chronologies/:splat 301
 /contact-html/* /pages/contact/:splat 301
 /histoire-html/* /pages/histoire/:splat 301
+/jeux-html/jeux.html /pages/explorer?category=jeux 301
+/jeux-html/jeux /pages/explorer?category=jeux 301
 /jeux-html/* /pages/jeux/:splat 301
 /lexique-html/* /pages/lexique/:splat 301
 /media-html/* /pages/media/:splat 301
@@ -1132,10 +1135,10 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /ile-moon.html /pages/regions/ile-moon 301
 /galerie.html /pages/media/galerie 301
 /arbre-affinites.html /pages/media/arbre-affinites 301
-/jeux.html /jeux 301
-/jeux /pages/jeux/jeux.html 200
-/jeux/jeux.html /jeux 301
-/jeux/jeux /jeux 301
+/jeux.html /pages/explorer?category=jeux 301
+/jeux /pages/explorer?category=jeux 301
+/jeux/jeux.html /pages/explorer?category=jeux 301
+/jeux/jeux /pages/explorer?category=jeux 301
 /jeux/jeu-personnage.html /pages/jeux/jeu-personnage 301
 /jeux/jeu-personnage /pages/jeux/jeu-personnage 301
 /jeux/test-personnalite.html /pages/jeux/jeu-personnage 301
@@ -1165,7 +1168,7 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /gargandyas.html /pages/personnages/gargandyas 301
 /gargoylone.html /pages/personnages/gargoylone 301
 /jeux/krosmoz-fighting /krosmoz-fighting 301
-/pages/jeux /jeux 301
+/pages/jeux /pages/explorer?category=jeux 301
 /hub-dle.html /hub-dle 301
 /hub-dle /pages/jeux/hub-dle.html 200
 /classique-dle.html /classique-dle 301

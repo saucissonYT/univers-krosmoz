@@ -157,7 +157,7 @@
         { mode: "reliques", pages: allPages.filter((page) => page.dataset.artifactCategory !== "objets") },
         { mode: "objets", pages: allPages.filter((page) => page.dataset.artifactCategory === "objets") }
       ],
-      modeFromHash: (hash) => (hash === "#objets" ? "objets" : ""),
+      modeFromHash: (hash) => (hash === "#objets" ? "objets" : (hash === "#reliques" ? "reliques" : "")),
       urlHash: (mode) => (mode === "objets" ? "#objets" : ""),
       getModeFromLink: (link) => link.dataset.artifactMode || "reliques",
       gridLabel: "Retour a la grille des artefacts",

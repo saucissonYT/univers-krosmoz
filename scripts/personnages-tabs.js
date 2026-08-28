@@ -287,6 +287,30 @@
     });
   });
 
+  document.addEventListener("click", (event) => {
+    const link = event.target?.closest?.(".top-nav a[href]");
+    if (!link || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+
+    let targetUrl;
+    try {
+      targetUrl = new URL(link.getAttribute("href"), window.location.href);
+    } catch {
+      return;
+    }
+
+    const isCharactersIndex = targetUrl.pathname === "/personnages" || targetUrl.pathname === "/pages/personnages/personnages";
+    if (!isCharactersIndex) return;
+
+    event.preventDefault();
+    const mode = targetUrl.hash === "#groupes" ? "groupes" : "personnages";
+    setMode(mode, { updateHistory: false });
+
+    if (window.history?.pushState) {
+      const nextUrl = mode === "groupes" ? "/personnages#groupes" : "/personnages";
+      window.history.pushState(null, "", nextUrl);
+    }
+  });
+
   searchInput.addEventListener("input", applySearch);
   if (azSortButton) {
     azSortButton.addEventListener("click", () => {
@@ -311,7 +335,7 @@
   window.addEventListener("hashchange", () => {
     const hashMode = window.location.hash.replace("#", "");
     const mode = MODE_LABELS[hashMode] ? hashMode : "personnages";
-    setMode(mode, { animate: false, updateHistory: false });
+    setMode(mode, { updateHistory: false });
   });
 
   ensureOriginalOrder();

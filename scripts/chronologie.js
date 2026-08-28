@@ -289,18 +289,6 @@ const events = [
   },
   {
     era: "waven",
-    date: "Ère du Waven",
-    title: "L'Ère de la Piraterie",
-    preview: "Les mers recouvrent l'ancien monde, les ruines affleurent sous les vagues et les survivants réinventent leur avenir par l'exploration.",
-    details: [
-      "Des siècles après le Chaos d'Ogrest, les océans ont englouti une immense partie des terres connues.",
-      "Une nouvelle ère de piraterie, d'exploration et de survie s'impose aux habitants du Monde des Douze.",
-      "La Stropia sillonne les mers avec son équipage au cœur de ruines englouties, de conflits maritimes et de phénomènes magiques instables."
-    ],
-    major: true
-  },
-  {
-    era: "waven",
     title: "Coming Soon…",
     preview: "La suite des chroniques du Krosmoz n'a pas encore été écrite.",
     details: [
@@ -480,6 +468,28 @@ events.splice(0, events.length, ...[
   },
   {
     era: "dofus",
+    date: "Âge des Dofus",
+    title: "Le Cornu Mollu",
+    preview: "Le Rejeton Divin, fils interdit de Iop et de Lacrima, est libéré des neuf Masques Primordiaux et affronte les héros du Monde des Douze.",
+    details: ["Fils de Iop et de Lacrima, le Rejeton Divin est démembré à sa naissance par Sadida et enfermé dans neuf Masques Primordiaux.", "Razad réunit les masques et libère Cornu Mollu, qui domine son père Iop et absorbe une partie de sa puissance divine.", "Goultard, Arty et leurs compagnons réunissent les six Dofus Primordiaux pour le vaincre.", "Cornu Mollu est vaincu et son essence de nouveau scellée dans les neuf Masques Primordiaux."],
+    href: "../histoire/histoire-cornu-mollu",
+    image: "../../assets/personnages/cornu-mollu.webp",
+    alt: "Cornu Mollu",
+    major: true
+  },
+  {
+    era: "dofus",
+    date: "31 Descendre 552",
+    title: "Djaul & Frigost",
+    preview: "Djaul maudit Frigost d'un hiver éternel après que la Clepsydre du Comte Harebourg a affaibli son influence.",
+    details: ["La Clepsydre de Harebourg, alimentée par le Dofus des Glaces, permet à Jiva de vaincre Djaul.", "Le 31 Descendre 552, Djaul prend sa revanche et frappe Frigost d'une malédiction de froid éternel.", "La Clepsydre déréglée enferme les Frigostiens dans un présent sans fin.", "L'île devient l'Île Sberg, oubliée du monde jusqu'à l'ère du Wakfu."],
+    href: "../histoire/histoire-djaul-condamne-frigost-au-gel",
+    image: "../../assets/histoire/illustrations/djaul-condamne-frigost-au-gel.png",
+    alt: "Djaul condamne Frigost au gel",
+    major: true
+  },
+  {
+    era: "dofus",
     date: "1er Septange 634",
     title: "Jour Maudit",
     preview: "Les sages découvrent la disparition des six Dofus Primordiaux.",
@@ -489,7 +499,29 @@ events.splice(0, events.length, ...[
     alt: "Nuit sur le Monde des Douze",
     major: true
   },
+
   {
+    era: "dofus",
+    date: "Âge des Dofus",
+    title: "Oropo et l'Éliacube",
+    preview: "Oropo mène sa première famille éliotrope sur l'île d'Oma pour s'emparer de l'Éliacube.",
+    details: ["Oropo affronte Grougaloragran et Chibi autour de l'Éliacube.", "Bouillon, Atone et Chibi meurent durant la bataille.", "L'esprit d'Oropo se retrouve prisonnier de l'Éliacube."],
+    href: "../histoire/histoire-oropo-et-eliacube",
+    image: "../../assets/personnages/CHIBI.webp",
+    alt: "Chibi, Éliatrope primordial lié à l'Éliacube",
+    major: true
+  },
+  {
+    era: "dofus",
+    date: "≈ An 750",
+    title: "Noximilien trouve l'Éliacube",
+    preview: "L'horloger Noximilien découvre l'Éliacube, qui amplifie ses pouvoirs de Xélor et le consume jusqu'à la folie.",
+    details: ["Noximilien Colxen découvre l'Éliacube dans une grotte près de la mer.", "L'artefact amplifie ses capacités de Xélor et absorbe le Wakfu des êtres vivants.", "Sa famille meurt sur l'île de Mayara, engloutie par le Chaos d'Ogrest.", "Anéanti, Noximilien abandonne son nom et devient Nox."],
+    href: "../histoire/histoire-noximilien-trouve-eliacube",
+    image: "../../assets/histoire/illustrations/noximilien-trouve-eliacube.webp",
+    alt: "Noximilien trouve l'Éliacube",
+    major: true
+  },  {
     era: "dofus",
     date: "An 788",
     title: "Ogrest réunit les six Dofus Primordiaux",
@@ -625,14 +657,36 @@ events.splice(0, events.length, ...[
   {
     era: "waven",
     date: "Ère du Waven",
-    title: "L'Ère de la Piraterie",
-    preview: "Les survivants explorent les mers et les ruines englouties dans un monde devenu archipel.",
-    details: ["Les anciennes routes terrestres ont disparu.", "La navigation, les refuges et l'exploration façonnent le Monde d'Après."],
-    href: "../histoire/histoire-ere-piraterie",
-    image: "../../assets/histoire/illustrations/ere-piraterie.webp",
-    alt: "Navire traversant des ruines englouties",
+    title: "Bestiale",
+    preview: "Yrehn protège la dernière Élante face à sa sœur Nimoda, prête à la sacrifier pour sauver son fils.",
+    details: ["Karn, chasseur légendaire, capture l'Élante pour le compte de Nimoda.", "La naissance du petit Élante et l'intervention de Coqueline offrent une autre issue : Orbin devient son gardien.", "Le comté d'Yrehn est rétabli dans le royaume Osamodas, où les deux sœurs règnent ensemble."],
+    href: "../histoire/histoire-bestiale",
+    image: "../../assets/histoire/illustrations/bestiale.webp",
+    alt: "Illustration de l'œuvre Bestiale",
     major: true
-  }
+  },
+  {
+    era: "waven",
+    date: "Ère du Waven",
+    title: "La Reconstruction",
+    preview: "Après la Grande Vague, le Monde des Douze submergé se reconstruit en archipel d'îles et de Havres.",
+    details: ["Le Monde des Douze est largement submergé ; les survivants vivent sur les îles ayant résisté.", "Une nouvelle génération d'aventuriers enquête sur la disparition des dieux.", "Shushus et puissances divines affaiblies sont au cœur des nouvelles menaces."],
+    href: "../histoire/histoire-reconstruction",
+    image: "../../assets/histoire/illustrations/waven-illu.webp",
+    alt: "La Reconstruction",
+    major: true
+  },
+  {
+    era: "waven",
+    date: "Ère du Waven",
+    title: "Lancedur",
+    preview: "Le vieux héros Lance Dur reprend sa lance pour sauver sa petite-fille et affronter une dernière fois Cire Momore.",
+    details: ["Lance Dur, héros vieillissant d'Albuera, repart à l'aventure avec ses anciens compagnons.", "L'enlèvement d'Ozie par Belladone n'était qu'une mise en scène pour lui offrir une dernière quête.", "Lance Dur vainc Cire Momore mais succombe ; Agard lui succède à la tête d'Albuera."],
+    href: "../histoire/histoire-lancedur",
+    image: "../../assets/histoire/illustrations/lancedur.webp",
+    alt: "Illustration de l'œuvre Lancedur",
+    major: true
+  },
 ]);
 
 // Cartes « fiche Histoire » liées à certains événements de la frise.
@@ -685,12 +739,6 @@ const historyCards = [
     image: '../../assets/histoire/illustrations/waven-illu.webp',
     alt: "Illustration de l'Ere du Waven"
   },
-  {
-    match: title => title.includes('piraterie'),
-    href: '../histoire/histoire-ere-piraterie',
-    image: '../../assets/histoire/illustrations/ere-piraterie.webp',
-    alt: "Illustration de l'Ere de la Piraterie"
-  }
 ];
 
 function getHistoryCard(event) {
@@ -747,10 +795,15 @@ const EVENT_IMAGES = {
   "Saison 4 — L'Invasion des Nécromes": '../../assets/oeuvres/wakfu-saison-4.webp',
   "Saison 5 — La Revanche du Comte Harebourg": '../../assets/oeuvres/wakfu-saison-5.webp',
   'Wakfu — La Grande Vague': '../../assets/oeuvres/wakfu-grande-vague-showcase.webp',
+  'Le Cornu Mollu': '../../assets/personnages/cornu-mollu.webp',
+  'Djaul & Frigost': '../../assets/histoire/illustrations/djaul-condamne-frigost-au-gel.png',
+  "Noximilien trouve l'Éliacube": '../../assets/histoire/illustrations/noximilien-trouve-eliacube.webp',
+  'Bestiale': '../../assets/histoire/illustrations/bestiale.webp',
+  'La Reconstruction': '../../assets/histoire/illustrations/waven-illu.webp',
+  'Lancedur': '../../assets/histoire/illustrations/lancedur.webp',
   'Évènements du MMO Waven': '../../assets/oeuvres/waven-jeu.webp',
   'Lancedur — Fin de la Malédiction': '../../assets/oeuvres/lancedur.webp',
   "Bestiale : Yrehn et l'élante": '../../assets/oeuvres/bestiale.webp',
-  "L'Ère de la Piraterie": '../../assets/histoire/illustrations/ere-piraterie.webp',
   'Coming Soon…': '../../assets/histoire/illustrations/waven-illu.webp'
 };
 

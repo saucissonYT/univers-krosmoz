@@ -182,13 +182,6 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
-        "name":  "Brouce Boulgoure",
-        "href":  "brouce-boulgoure",
-        "slug":  "brouce-boulgoure",
-        "path":  "assets/personnages/cartes/notfound.png",
-        "category":  "personnages"
-    },
-    {
         "name":  "Brumaire",
         "href":  "brumaire",
         "slug":  "brumaire",
@@ -515,13 +508,6 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "href":  "elely-de-percedal",
         "slug":  "elely",
         "path":  "assets/personnages/ELELY.webp",
-        "category":  "personnages"
-    },
-    {
-        "name":  "Eliacube",
-        "href":  "personnages",
-        "slug":  "eliacube",
-        "path":  "assets/personnages/ELIACUBE.webp",
         "category":  "personnages"
     },
     {

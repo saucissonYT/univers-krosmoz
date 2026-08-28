@@ -355,7 +355,7 @@
     return Math.max(1, Math.floor((current - start) / 86400000) + 1);
   };
 
-  const createShareModal = ({ createShareCard, shareText, downloadName, elements }) => {
+  const createShareModal = ({ createShareCard, shareText, downloadName, shareImageOnly = false, elements }) => {
     const {
       shareModal,
       shareModalStatus,
@@ -450,7 +450,46 @@
 
     const nativeShare = async () => {
       const text = shareText();
+      const blob = await ensureShareCard();
+
+      if (shareImageOnly) {
+        if (blob && navigator.clipboard?.write && typeof ClipboardItem === "function") {
+          try {
+            await navigator.clipboard.write([
+              new ClipboardItem({ [blob.type || "image/png"]: blob })
+            ]);
+            setStatus("Image copiée dans le presse-papier.");
+            return true;
+          } catch {
+            setStatus("Impossible de copier l'image.");
+            return false;
+          }
+        }
+
+        setStatus("La copie d'image n'est pas disponible sur ce navigateur.");
+        return false;
+      }
+
       if (navigator.share) {
+        if (blob && typeof File === "function") {
+          const file = new File([blob], downloadName(), { type: blob.type || "image/png" });
+          const imageShareData = {
+            title: "Krosmoz DLE",
+            text,
+            files: [file]
+          };
+
+          if (!navigator.canShare || navigator.canShare(imageShareData)) {
+            try {
+              await navigator.share(imageShareData);
+              setStatus("Image partagée.");
+              return true;
+            } catch (error) {
+              if (error?.name === "AbortError") return false;
+            }
+          }
+        }
+
         try {
           await navigator.share({ text });
           setStatus("Résultat partagé.");

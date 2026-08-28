@@ -43,6 +43,8 @@ import {
   handleContact,
   handleDleTarget,
   handleDleWins,
+  handleYouTubeFeed,
+  handleYouTubeThumb,
   handleKrosmozFightingProgress,
   handlePageLikeCounts,
   handlePageLikes,
@@ -62,21 +64,34 @@ async function serveStatic(request, response) {
   const url = new URL(request.url || "/", "http://localhost");
   const pathname = decodeURIComponent(url.pathname);
   const redirectSearch = getCanonicalRedirectSearch(url.searchParams);
+  const withRedirectSearch = (location) => {
+    if (!redirectSearch) return location;
+    const [targetPath, targetSearch = ""] = location.split("?");
+    const mergedParams = new URLSearchParams(targetSearch);
+    const sourceParams = new URLSearchParams(redirectSearch);
+    for (const [key, value] of sourceParams.entries()) {
+      if (!mergedParams.has(key)) {
+        mergedParams.append(key, value);
+      }
+    }
+    const mergedSearch = mergedParams.toString();
+    return mergedSearch ? `${targetPath}?${mergedSearch}` : targetPath;
+  };
   const cleanRouteRedirect = cleanRouteRedirects.get(pathname);
   if (cleanRouteRedirect) {
-    redirectPermanent(request, response, `${cleanRouteRedirect}${redirectSearch}`);
+    redirectPermanent(request, response, withRedirectSearch(cleanRouteRedirect));
     return;
   }
 
   const legacyRedirect = findLegacyRedirect(pathname);
   if (legacyRedirect) {
-    redirectPermanent(request, response, `${legacyRedirect}${redirectSearch}`);
+    redirectPermanent(request, response, withRedirectSearch(legacyRedirect));
     return;
   }
 
   const prettyRedirect = findPrettyRedirect(pathname);
   if (prettyRedirect) {
-    redirectPermanent(request, response, `${prettyRedirect}${redirectSearch}`);
+    redirectPermanent(request, response, withRedirectSearch(prettyRedirect));
     return;
   }
 
@@ -219,6 +234,16 @@ const server = createServer(async (request, response) => {
 
     if (request.method === "POST" && url.pathname === "/api/trending/visit") {
       await handleTrendingVisit(request, response);
+      return;
+    }
+
+    if (request.method === "GET" && url.pathname === "/api/youtube-feed") {
+      await handleYouTubeFeed(request, response, url);
+      return;
+    }
+
+    if (request.method === "GET" && url.pathname === "/api/youtube-thumb") {
+      await handleYouTubeThumb(request, response, url);
       return;
     }
 

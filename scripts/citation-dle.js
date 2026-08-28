@@ -321,6 +321,7 @@ function renderYesterdayCharacter() {
 }
 
 function setFinishedUi() {
+  document.body.classList.add("is-citation-found");
   searchInput.disabled = true;
   guessButton.disabled = true;
   hintButton.disabled = true;

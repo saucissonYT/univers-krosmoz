@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explorer | Univers Krosmoz</title>
+<meta name="description" content="Explorez les vidéos, jeux, mots et images de l'Univers Krosmoz.">
+<link rel="canonical" href="https://univers-krosmoz.fr/pages/explorer">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Univers Krosmoz">
+<meta property="og:title" content="Explorer | Univers Krosmoz">
+<meta property="og:description" content="Explorez les vidéos, jeux, mots et images de l'Univers Krosmoz.">
+<meta property="og:url" content="https://univers-krosmoz.fr/pages/explorer">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="stylesheet" href="../assets/fonts/fonts.css?v=5dd475fbfa">
+<link rel="stylesheet" href="../styles/common.css?v=052e5673cb">
+<link rel="stylesheet" href="../styles/legal-notice.css?v=aa6ec723e0">
+<link rel="stylesheet" href="../styles/explorer.css?v=766afbe79e">
+<script src="../scripts/site-common.js?v=79e475139f" defer></script>
+</head>
+<body class="explorer-page">
+<header data-site-header></header>
+<main class="explorer-main">
+  <section class="explorer-heading" aria-labelledby="explorer-title">
+    <h1 id="explorer-title">Explorer</h1>
+  </section>
+
+  <div class="explorer-filter-band">
+    <nav class="explorer-tabs" aria-label="Catégories Explorer">
+      <button class="explorer-tab is-active" type="button" data-explorer-filter="videos" aria-pressed="true">Vidéos</button>
+      <button class="explorer-tab" type="button" data-explorer-filter="jeux" aria-pressed="false">Jeux</button>
+      <button class="explorer-tab" type="button" data-explorer-filter="lexique" aria-pressed="false">Lexique</button>
+      <button class="explorer-tab" type="button" data-explorer-filter="galerie" aria-pressed="false">Galerie</button>
+    </nav>
+  </div>
+
+  <section class="explorer-feed" aria-labelledby="explorer-feed-title">
+    <div class="explorer-content-grid" data-explorer-grid></div>
+    <p class="explorer-empty" data-explorer-empty hidden>Aucun contenu ne correspond à votre recherche.</p>
+  </section>
+</main>
+<script src="../data/lexique/entries.js?v=56a8ae6a90" defer></script>
+<script src="../data/gallery/bannieres.js?v=6f5cdc28cc" defer></script>
+<script src="../scripts/explorer.js?v=da68775808" defer></script>
+<div class="explorer-video-modal" data-video-modal hidden>
+  <div class="explorer-video-modal-backdrop" data-video-modal-close></div>
+  <div class="explorer-video-modal-panel" role="dialog" aria-modal="true">
+    <button class="explorer-video-modal-close" type="button" data-video-modal-close aria-label="Fermer">&times;</button>
+    <div class="explorer-video-modal-frame" data-video-modal-frame></div>
+  </div>
+</div>
+<script src="../scripts/legal-notice.js?v=c8c1fa2d6f"></script>
+</body>
+</html>

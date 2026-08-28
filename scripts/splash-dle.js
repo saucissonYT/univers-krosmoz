@@ -20,8 +20,17 @@ const winName = $("#dle-win-name");
 const winAttempts = $("#dle-win-attempts");
 const winStats = $("#dle-win-stats");
 const winLink = $("#dle-win-link");
+const winShare = $("#dle-win-share");
 const winClose = $("#dle-win-close");
 const nextCountdown = $("#dle-next-countdown");
+const shareModal = $("#dle-share-modal");
+const shareModalStatus = $("#dle-share-modal-status");
+const generatedShareImage = $("#dle-generated-share-image");
+const shareStatus = $("#dle-share-status");
+const downloadShareCardButton = $("#dle-download-share-card");
+const copyShareTextButton = $("#dle-copy-share-text");
+const nativeShareButton = $("#dle-native-share");
+const closeShareButtons = document.querySelectorAll("[data-close-dle-share]");
 
 let characters = [];
 let splashes = [];
@@ -45,10 +54,128 @@ const stats = engine.createStats({
   getTargetSlug: () => targetCharacter?.slug || "",
   getDayExtra: () => ({})
 });
-const win = engine.createWinModal({ winModal, winClose, countdown });
 const storageKey = () => `${STORAGE_PREFIX}:${dayKey()}`;
 const getCharacter = slug => characters.find(character => character.slug === slug) || null;
 const hasTenSplashLevels = splash => Array.isArray(splash?.levelImages) && splash.levelImages.length === SPLASH_LEVEL_COUNT;
+
+const shareText = () => {
+  const attempts = guessedSlugs.length;
+  return [
+    `J'ai trouvé le personnage #splashdle en ${attempts} tentative${attempts > 1 ? "s" : ""} ⚔️`,
+    "univers-krosmoz.fr"
+  ].filter(Boolean).join("\n");
+};
+
+async function createShareCard() {
+  if (document.fonts?.ready) await document.fonts.ready;
+
+  const canvas = document.createElement("canvas");
+  canvas.width = 1200;
+  canvas.height = 630;
+  const context = canvas.getContext("2d");
+  const number = engine.challengeNumber(dayKey());
+  const attempts = guessedSlugs.length;
+  const revealedImage = target?.levelImages?.[SPLASH_LEVEL_COUNT - 1] || imageEl?.src || "";
+  const splash = revealedImage ? await engine.canvas.loadShareImage(revealedImage).catch(() => null) : null;
+  const background = await engine.canvas.loadShareImage("/assets/jeux/assets-dle/splash-chronologies.webp").catch(() => null);
+  const logo = await engine.canvas.loadShareImage("/assets/logo-krosmoz.webp").catch(() => null);
+
+  context.fillStyle = "#07070e";
+  context.fillRect(0, 0, canvas.width, canvas.height);
+
+  if (background) {
+    engine.canvas.drawCoverImage(context, background, 0, 0, canvas.width, canvas.height);
+    context.fillStyle = "rgba(3,4,8,.62)";
+    context.fillRect(0, 0, canvas.width, canvas.height);
+  }
+
+  engine.canvas.roundedPath(context, 58, 48, 1084, 534, 18);
+  context.fillStyle = "rgba(7,8,14,.74)";
+  context.fill();
+  context.strokeStyle = "rgba(232,201,122,.62)";
+  context.lineWidth = 2;
+  context.stroke();
+
+  context.textAlign = "left";
+  context.textBaseline = "alphabetic";
+  context.fillStyle = "#e8c97a";
+  context.font = "700 20px Cinzel, Georgia, serif";
+  context.fillText(`SPLASHDLE #${number}`, 96, 112);
+
+  context.fillStyle = "#fff7df";
+  context.font = "700 64px Cinzel Decorative, Cinzel, Georgia, serif";
+  context.fillText("SPLASH", 96, 198);
+
+  context.fillStyle = "rgba(245,234,216,.82)";
+  context.font = "700 28px Cinzel, Georgia, serif";
+  context.fillText("J'ai trouvé le personnage", 96, 270);
+
+  context.fillStyle = "#e8c97a";
+  context.font = "700 34px Cinzel, Georgia, serif";
+  context.fillText(`#splashdle`, 96, 334);
+
+  context.fillStyle = "#fff7df";
+  context.font = "700 30px Cinzel, Georgia, serif";
+  context.fillText(`en ${attempts} tentative${attempts > 1 ? "s" : ""} ⚔️`, 96, 394);
+
+  if (splash) {
+    const imageX = 705;
+    const imageY = 104;
+    const imageW = 340;
+    const imageH = 384;
+    const pixelImage = document.createElement("canvas");
+    pixelImage.width = 22;
+    pixelImage.height = 25;
+    const pixelImageContext = pixelImage.getContext("2d");
+    engine.canvas.drawCoverImage(pixelImageContext, splash, 0, 0, pixelImage.width, pixelImage.height);
+    context.save();
+    engine.canvas.roundedPath(context, imageX, imageY, imageW, imageH, 14);
+    context.clip();
+    context.imageSmoothingEnabled = false;
+    context.drawImage(pixelImage, imageX, imageY, imageW, imageH);
+    context.imageSmoothingEnabled = true;
+    context.restore();
+    engine.canvas.roundedPath(context, imageX, imageY, imageW, imageH, 14);
+    context.strokeStyle = "rgba(232,201,122,.82)";
+    context.lineWidth = 4;
+    context.stroke();
+  }
+
+  const logoSize = 28;
+  const footerX = 96;
+  const footerY = 536;
+  if (logo) {
+    context.save();
+    context.beginPath();
+    context.arc(footerX + logoSize / 2, footerY - logoSize / 2 + 5, logoSize / 2, 0, Math.PI * 2);
+    context.clip();
+    engine.canvas.drawCoverImage(context, logo, footerX, footerY - logoSize + 5, logoSize, logoSize);
+    context.restore();
+  }
+  context.fillStyle = "#e8c97a";
+  context.font = "700 22px Cinzel, Georgia, serif";
+  context.fillText("univers-krosmoz.fr", footerX + logoSize + 12, footerY);
+
+  return new Promise(resolve => canvas.toBlob(resolve, "image/png", .95));
+}
+
+const share = engine.createShareModal({
+  createShareCard,
+  shareText,
+  downloadName: () => `splash-dle-${dayKey()}.png`,
+  shareImageOnly: true,
+  elements: {
+    shareModal,
+    shareModalStatus,
+    generatedShareImage,
+    shareStatus,
+    downloadShareCardButton,
+    copyShareTextButton,
+    nativeShareButton,
+    closeShareButtons
+  }
+});
+const win = engine.createWinModal({ winModal, winClose, countdown, share });
 
 function refreshFoundCount() {
   return wins.refreshFoundCount();
@@ -133,6 +260,7 @@ function renderSuggestions(query) {
 
 function enableResultButton(statsData = stats.computedStats()) {
   latestWinStats = statsData;
+  document.body.classList.add("is-splash-found");
   if (resultButton) resultButton.hidden = false;
 }
 
@@ -247,7 +375,9 @@ async function init() {
     yesterdayLink.href = yesterdayCharacter?.lien || "#";
 
     refreshFoundCount();
+    share.bind();
     win.bind();
+    winShare?.addEventListener("click", () => share.openShareModal());
     searchInput.addEventListener("input", () => {
       selectedSlug = null;
       renderSuggestions(searchInput.value);

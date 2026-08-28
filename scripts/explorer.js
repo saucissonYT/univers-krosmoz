@@ -1,0 +1,269 @@
+(() => {
+  const grid = document.querySelector('[data-explorer-grid]');
+  const empty = document.querySelector('[data-explorer-empty]');
+  const count = document.querySelector('[data-explorer-count]');
+  const search = document.querySelector('[data-explorer-search]');
+  const videoSection = document.querySelector('[data-explorer-video-section]');
+  const kicker = document.querySelector('[data-explorer-kicker]');
+  const feedTitle = document.querySelector('[data-explorer-title]');
+  const tabs = [...document.querySelectorAll('[data-explorer-filter]')];
+  if (!grid || !tabs.length) return;
+
+  const channelId = 'UCBnR9AVNjPflxPSt6dz4ATw';
+  const channelUrl = 'https://www.youtube.com/@ZakiWakfu';
+  const escapeHtml = (value) => String(value || '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const formatDate = (iso) => {
+    try { return new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(iso)); } catch (e) { return ''; }
+  };
+  const normalize = (value) => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const shuffle = (list) => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const truncate = (text, max) => { const t = String(text || ''); return t.length > max ? `${t.slice(0, max).trimEnd()}…` : t; };
+
+  const sections = {
+    videos: { kicker: 'À découvrir', title: 'Dernières explorations', label: 'Vidéos' },
+    jeux: { kicker: 'Jeux', title: 'Les jeux du Krosmoz', label: 'Jeux' },
+    lexique: { kicker: 'Lexique', title: 'Les mots du Krosmoz', label: 'Lexique' },
+    galerie: { kicker: 'Galerie', title: 'Images du Krosmoz', label: 'Galerie' }
+  };
+
+  const jeux = [
+    { title: 'Jeu personnage', kicker: 'Jeu de découverte', text: 'Découvrez quel héros du Krosmoz vous ressemble.', href: '/pages/jeux/jeu-personnage', image: '/assets/personnages/YUGO.webp' },
+    { title: 'Krosmoz Dle', kicker: 'Mode quotidien', text: 'Devine le personnage mystère du jour.', href: '/pages/jeux/hub-dle', image: '/assets/personnages/GROUGALORAGRAN.webp' },
+    { title: 'Krosmoz Fighting', kicker: 'Mode combat', text: 'Composez votre équipe et affrontez les champions.', href: '/pages/jeux/krosmoz-fighting', image: '/assets/personnages/GOULTARD.webp' }
+  ];
+
+  const lexiqueEntries = () => {
+    const all = window.KROSMOZ_LEXICON_ENTRIES || [];
+    // Sur PC, 8 mots entourent la tuile centrale de consultation dans une grille 3x3.
+    const count = window.matchMedia('(min-width: 851px)').matches ? 8 : 10;
+    return shuffle(all)
+      .slice(0, count)
+      .sort((a, b) => String(a.title || '').localeCompare(String(b.title || ''), 'fr', { sensitivity: 'base' }));
+  };
+  const lexiqueBackgrounds = {
+    lieux: [
+      'assets/regions/astrub/astrub.webp',
+      'assets/regions/amakna/amakna.webp',
+      'assets/regions/bonta/bonta.webp',
+      'assets/regions/brakmar/brakmar.webp',
+      'assets/regions/sufokia/sufokia.webp',
+      'assets/regions/frigost/frigost.webp',
+      'assets/regions/pandala/pandala.webp',
+      'assets/regions/xelorium/xelorium.webp',
+      'assets/regions/shukrute/shukrute.webp'
+    ],
+    monstres: [
+      'assets/regions/domaine-sauvage/domaine-sauvage.webp',
+      'assets/regions/astrub/astrub.webp',
+      'assets/regions/ile-moon/ile-de-moon.webp',
+      'assets/regions/ile-wabbits/ile-wabbits.webp',
+      'assets/regions/frigost/frigost.webp',
+      'assets/regions/cania/cania.webp',
+      'assets/regions/pandala/pandala.webp',
+      'assets/regions/ile-otomai/ile-otomai.webp'
+    ],
+    objets: [
+      'assets/regions/monde-des-douze/monde-des-douze.webp',
+      'assets/regions/krosmoz/krosmoz.webp',
+      'assets/regions/inglorium/inglorium.webp',
+      'assets/regions/externam/externam.webp',
+      'assets/regions/xelorium/xelorium.webp',
+      'assets/regions/abysses-sufokia/abysses-sufokia.webp',
+      'assets/regions/ile-moon/ile-de-moon.webp'
+    ],
+    entites: [
+      'assets/regions/inglorium/inglorium.webp',
+      'assets/regions/shukrute/shukrute.webp',
+      'assets/regions/krosmoz/krosmoz.webp',
+      'assets/regions/monde-des-douze/monde-des-douze.webp',
+      'assets/regions/incarnam/incarnam.webp',
+      'assets/regions/externam/externam.webp'
+    ],
+    default: [
+      'assets/regions/krosmoz/krosmoz.webp',
+      'assets/regions/monde-des-douze/monde-des-douze.webp',
+      'assets/regions/inglorium/inglorium.webp',
+      'assets/regions/incarnam/incarnam.webp'
+    ]
+  };
+  const lexiqueKeywordBackgrounds = [
+    [/abysses|sufokia|mer|sous-marin|abyss/i, 'assets/regions/abysses-sufokia/abysses-sufokia.webp'],
+    [/amakna/i, 'assets/regions/amakna/amakna.webp'],
+    [/astrub|foret/i, 'assets/regions/astrub/astrub.webp'],
+    [/bonta/i, 'assets/regions/bonta/bonta.webp'],
+    [/brakmar/i, 'assets/regions/brakmar/brakmar.webp'],
+    [/frigost|glace|hiver/i, 'assets/regions/frigost/frigost.webp'],
+    [/vulkania|volcan/i, 'assets/regions/vulkania/vulkania.webp'],
+    [/wabbit/i, 'assets/regions/ile-wabbits/ile-wabbits.webp'],
+    [/moon/i, 'assets/regions/ile-moon/ile-de-moon.webp'],
+    [/pandala|pandamonium/i, 'assets/regions/pandala/pandala.webp'],
+    [/xelor|temps|horloge/i, 'assets/regions/xelorium/xelorium.webp'],
+    [/shushu|shukrute|demon/i, 'assets/regions/shukrute/shukrute.webp'],
+    [/dofus|oeuf/i, 'assets/regions/monde-des-douze/monde-des-douze.webp'],
+    [/eliacube|eliatrope|wakfu/i, 'assets/regions/krosmoz/krosmoz.webp'],
+    [/abrakn|arbre|sylvestre|sadida/i, 'assets/regions/domaine-sauvage/domaine-sauvage.webp'],
+    [/arakn|toile|venin/i, 'assets/regions/astrub/astrub.webp'],
+    [/bouftou/i, 'assets/regions/amakna/amakna.webp'],
+    [/chafer|mort|necro/i, 'assets/regions/katrepat/katrepat.webp']
+  ];
+  const stableIndex = (value, length) => {
+    let hash = 0;
+    for (const char of String(value || '')) hash = ((hash << 5) - hash + char.charCodeAt(0)) | 0;
+    return Math.abs(hash) % length;
+  };
+  const lexiqueBackground = (entry) => {
+    const haystack = normalize(`${entry.title} ${entry.category} ${entry.type} ${entry.description}`);
+    const keywordMatch = lexiqueKeywordBackgrounds.find(([pattern]) => pattern.test(haystack));
+    if (keywordMatch) return keywordMatch[1];
+    const category = normalize(entry.category || entry.type);
+    const pool = lexiqueBackgrounds[category] || lexiqueBackgrounds.default;
+    return pool[stableIndex(entry.title, pool.length)];
+  };
+  const galerieImages = () => {
+    const all = window.KROSMOZ_GALLERY_IMAGES || [];
+    // Sur PC (grille de 3 colonnes avec carte mise en avant 2×2), 6 images forment 3 rangées complètes — la dernière ligne est retirée.
+    const count = window.matchMedia('(min-width: 851px)').matches ? 6 : 9;
+    return shuffle(all).slice(0, count);
+  };
+
+  let active = new URLSearchParams(window.location.search).get('category') || 'videos';
+  if (!sections[active]) active = 'videos';
+  let videos = [];
+  let videosReady = false;
+
+  const videoCard = (video, featured) => {
+    const kind = video.isShort ? 'short' : 'video';
+    const visibleTitle = video.isShort ? truncate(video.title, 30) : video.title;
+    return `<a class="explorer-tile explorer-tile-video explorer-tile-${kind}${featured ? ' explorer-tile-featured' : ''}" href="javascript:void(0)" data-video-id="${encodeURIComponent(video.id)}" data-video-title="${escapeHtml(video.title)}" role="button" aria-haspopup="dialog"><span class="explorer-tile-image"><img src="/api/youtube-thumb?id=${encodeURIComponent(video.id)}&v=2" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${encodeURIComponent(video.id)}/hqdefault.jpg'" alt="" loading="lazy" decoding="async"></span><span class="explorer-tile-content"><strong>${escapeHtml(visibleTitle)}</strong><time>${escapeHtml(formatDate(video.date))}</time></span></a>`;
+  };
+  const channelCard = () => `<a class="explorer-tile explorer-tile-featured explorer-tile-channel" href="${channelUrl}" target="_blank" rel="noopener noreferrer"><span class="explorer-tile-image"></span><span class="explorer-tile-content"><small>Chaîne YouTube</small><strong>Voir les dernières vidéos de Zaki Wakfu</strong><span>Ouvrir la chaîne YouTube pour découvrir les nouvelles vidéos et les Shorts.</span><b>Ouvrir la chaîne <i>→</i></b></span></a>`;
+
+  const jeuxLineCard = (g) => `<a class="explorer-jeux-line" href="${escapeHtml(g.href)}"><span class="explorer-jeux-line-media"><img src="${escapeHtml(g.image)}" alt="" loading="lazy" decoding="async"></span><span class="explorer-jeux-line-content"><span class="explorer-jeux-line-kicker">${escapeHtml(g.kicker)}</span><strong>${escapeHtml(g.title)}</strong><span class="explorer-jeux-line-text">${escapeHtml(g.text)}</span><em>Jouer</em></span></a>`;
+  const lexiqueCard = (entry) => `<a class="explorer-tile explorer-tile-lexique" href="/pages/lexique" style="--lexique-bg: url('/${lexiqueBackground(entry)}')"><span class="explorer-tile-content"><small>${escapeHtml(entry.type || entry.category || 'Lexique')}</small><strong>${escapeHtml(entry.title)}</strong><span>${escapeHtml(entry.description)}</span><b class="explorer-tile-action-placeholder" aria-hidden="true">Consulter le lexique <i>→</i></b></span></a>`;
+  const lexiqueCtaCard = () => `<a class="explorer-tile explorer-tile-lexique explorer-tile-lexique-cta" href="/pages/lexique" style="--lexique-bg: url('/assets/regions/krosmoz/krosmoz.webp')"><span class="explorer-tile-content"><small>Lexique</small><strong>Consulter<br>le<br>lexique</strong><span>Parcourir tous les mots, lieux, peuples et notions du Krosmoz.</span><b>Ouvrir <i>→</i></b></span></a>`;
+  const galerieCard = (img, featured) => `<a class="explorer-tile explorer-tile-galerie${featured ? ' explorer-tile-featured' : ''}" href="/pages/media/galerie"><span class="explorer-tile-image"><img src="${escapeHtml('/' + img.path.replace(/^\/+/, ''))}" alt="${escapeHtml(img.name)}" loading="lazy" decoding="async"></span><span class="explorer-tile-content"><strong>${escapeHtml(img.name)}</strong><b>Voir l’image <i>→</i></b></span></a>`;
+
+  const render = () => {
+    const query = normalize(search?.value);
+    if (videoSection) videoSection.hidden = active !== 'videos';
+    document.body.classList.toggle('explorer-videos-active', active === 'videos');
+    document.body.classList.toggle('explorer-jeux-active', active === 'jeux');
+    document.body.classList.toggle('explorer-lexique-active', active === 'lexique');
+    document.body.classList.toggle('explorer-galerie-active', active === 'galerie');
+    grid.classList.toggle('explorer-grid-videos', active === 'videos');
+    grid.classList.toggle('explorer-grid-jeux', active === 'jeux');
+    grid.classList.toggle('explorer-grid-lexique', active === 'lexique');
+    grid.classList.toggle('explorer-grid-galerie', active === 'galerie');
+    if (kicker) kicker.textContent = sections[active].kicker;
+    if (feedTitle) feedTitle.textContent = sections[active].title;
+
+    let cards = [];
+    let total = 0;
+    if (active === 'videos') {
+      if (!videosReady) { cards = [channelCard()]; total = 1;    } else {
+      const all = query ? videos.filter((v) => normalize(v.title).includes(query)) : videos;
+      // Disposition : 2 vidéos longues (une à gauche par groupe) + 4 shorts (2 à droite par groupe).
+      const longs = all.filter((v) => !v.isShort).slice(0, 2);
+      const shorts = all.filter((v) => v.isShort).slice(0, 4);
+      total = longs.length + shorts.length;
+      if (!total) {
+        cards = [channelCard()];
+      } else {
+        cards = [];
+        longs.forEach((long, i) => {
+          cards.push(videoCard(long, true));
+          if (shorts[i * 2]) cards.push(videoCard(shorts[i * 2], false));
+          if (shorts[i * 2 + 1]) cards.push(videoCard(shorts[i * 2 + 1], false));
+        });
+      }
+    }
+    } else if (active === 'jeux') {
+      const list = query ? jeux.filter((g) => normalize(`${g.title} ${g.text}`).includes(query)) : jeux;
+      total = list.length;
+      cards = list.map(jeuxLineCard);
+    } else if (active === 'lexique') {
+      const list = lexiqueEntries();
+      const filtered = query ? list.filter((e) => normalize(`${e.title} ${e.description}`).includes(query)) : list;
+      total = filtered.length;
+      cards = filtered.map(lexiqueCard);
+      if (!query && window.matchMedia('(min-width: 851px)').matches) {
+        cards.splice(4, 0, lexiqueCtaCard());
+      }
+    } else if (active === 'galerie') {
+      const list = galerieImages();
+      const filtered = query ? list.filter((img) => normalize(img.name).includes(query)) : list;
+      total = filtered.length;
+      cards = filtered.map((img, i) => galerieCard(img, i === 0));
+    }
+
+    grid.innerHTML = cards.join('');
+    if (count) count.textContent = `${total} contenu${total > 1 ? 's' : ''}`;
+    if (empty) empty.hidden = total !== 0;
+  };
+
+  const parseFeed = (xmlText) => {
+    const xml = new DOMParser().parseFromString(xmlText, 'text/xml');
+    return [...xml.querySelectorAll('entry')].slice(0, 10).map((entry) => {
+      const url = entry.querySelector('link[rel="alternate"]')?.getAttribute('href') || channelUrl;
+      return {
+        id: entry.querySelector('yt\\:videoId, videoId')?.textContent || '',
+        title: entry.querySelector('title')?.textContent || 'Vidéo de Zaki Wakfu',
+        date: entry.querySelector('published')?.textContent || '',
+        url,
+        isShort: /[\/]shorts\//.test(url)
+      };
+    }).filter((video) => video.id);
+  };
+  const fetchFeed = (url) => fetch(url, { mode: 'cors' }).then((response) => (response.ok ? response.text() : Promise.reject(new Error('feed_failed'))));
+  const loadVideos = () => {
+    const rssUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
+    const candidates = [
+      `/api/youtube-feed?channel_id=${channelId}`,
+      rssUrl,
+      `https://corsproxy.io/?url=${encodeURIComponent(rssUrl)}`,
+      `https://api.allorigins.win/raw?url=${encodeURIComponent(rssUrl)}`
+    ];
+    const attempt = (index) => {
+      if (index >= candidates.length) { videosReady = true; render(); return; }
+      fetchFeed(candidates[index]).then(parseFeed).then((list) => { videos = list; videosReady = true; render(); }).catch(() => attempt(index + 1));
+    };
+    attempt(0);
+  };
+
+  tabs.forEach((tab) => tab.addEventListener('click', () => {
+    active = tab.dataset.explorerFilter;
+    tabs.forEach((item) => { const selected = item === tab; item.classList.toggle('is-active', selected); item.setAttribute('aria-pressed', String(selected)); });
+    render();
+  }));
+  // Lecture en popup : ouvre un lecteur YouTube intégré dans une modale.
+  const modal = document.querySelector('[data-video-modal]');
+  const modalFrame = document.querySelector('[data-video-modal-frame]');
+  const modalTitle = document.querySelector('[data-video-modal-title]');
+  const closeModal = () => {
+    if (!modal) return;
+    modal.hidden = true;
+    if (modalFrame) modalFrame.innerHTML = '';
+    document.body.classList.remove('explorer-modal-open');
+  };
+  const openModal = (id, title) => {
+    if (!modal) return;
+    if (modalTitle) modalTitle.textContent = title;
+    if (modalFrame) modalFrame.innerHTML = `<iframe src="https://www.youtube.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" title="${escapeHtml(title)}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+    modal.hidden = false;
+    document.body.classList.add('explorer-modal-open');
+  };
+  grid.addEventListener('click', (event) => {
+    const card = event.target.closest('[data-video-id]');
+    if (!card || !card.classList.contains('explorer-tile-video')) return;
+    event.preventDefault();
+    openModal(card.dataset.videoId, card.dataset.videoTitle);
+  });
+  modal?.addEventListener('click', (event) => { if (event.target.closest('[data-video-modal-close]')) closeModal(); });
+  modal?.addEventListener('click', (event) => { if (event.target.classList.contains('explorer-video-modal-backdrop')) closeModal(); });
+  document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeModal(); });
+
+  search?.addEventListener('input', render);
+  tabs.forEach((tab) => { const selected = tab.dataset.explorerFilter === active; tab.classList.toggle('is-active', selected); tab.setAttribute('aria-pressed', String(selected)); });
+  render();
+  loadVideos();
+})();

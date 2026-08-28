@@ -203,6 +203,11 @@ body.about-page::after {
   text-transform: uppercase;
 }
 
+.about-page .source-card h3 .krosmoz-oo-gap {
+  letter-spacing: 0.05em;
+  margin-right: -0.05em;
+}
+
 .about-columns p,
 .about-method-grid p,
 .source-card li {
@@ -228,8 +233,72 @@ body.about-page::after {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+.source-grid--index {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .source-card {
   padding: clamp(1.2rem, 3vw, 1.8rem);
+}
+
+.source-card--index {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.source-card--index p {
+  margin: 0;
+  color: rgba(255,247,223,0.78);
+  line-height: 1.58;
+}
+
+.source-page-list {
+  padding-top: 0.25rem;
+}
+
+.source-page-list summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--gold-light);
+  cursor: pointer;
+  font-family: 'Cinzel', serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.source-page-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.source-page-list summary::before {
+  content: '';
+  width: 0.42rem;
+  height: 0.42rem;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 0.18s ease;
+}
+
+.source-page-list[open] summary::before {
+  transform: rotate(45deg) translateY(-0.08rem);
+}
+
+.source-page-list p {
+  margin-top: 0.85rem;
+}
+
+.source-page-list a {
+  display: inline;
+  font-weight: 500;
+}
+
+.source-missing-character {
+  color: rgba(255,247,223,0.86);
+  font-weight: 500;
 }
 
 .source-card ul {

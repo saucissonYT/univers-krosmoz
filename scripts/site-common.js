@@ -16,20 +16,73 @@
   const rootUrl = new URL(document.currentScript ? "../" : "./", document.currentScript ? document.currentScript.src : window.location.href);
 
   const links = [
-    { label: "Histoire", href: "pages/histoire/histoire-krosmoz", match: ["/pages/histoire/"] },
-    { label: "Œuvres", href: "pages/chronologies/oeuvres", match: ["/pages/chronologies/oeuvres", "/pages/chronologies/oeuvre-detail"] },
-    { label: "Personnages", href: "personnages", match: ["/personnages", "/pages/personnages"] },
-    { label: "Régions", href: "pages/regions", match: "/pages/regions" },
-    { label: "Bestiaire", href: "bestiaire", match: "/bestiaire" },
-    { label: "Artefacts", href: "artefacts", match: ["/artefacts", "/pages/artefacts/"] },
-    { label: "Chronologie", href: "pages/chronologies/chronologie-historique", match: "/pages/chronologies/chronologie-historique" },
     {
-      label: "Autres",
+      label: "Explorer",
+      href: "pages/explorer",
+      match: "/pages/explorer",
       items: [
-        { label: "Lexique", href: "pages/lexique" },
-        { label: "Jeux", href: "jeux" }
-      ],
-      match: ["/pages/lexique", "/jeux", "/pages/jeux/"]
+        { label: "Vidéos", href: "pages/explorer?category=videos" },
+        { label: "Jeux", href: "pages/explorer?category=jeux" },
+        { label: "Lexique", href: "pages/explorer?category=lexique" },
+        { label: "Galerie", href: "pages/explorer?category=galerie" }
+      ]
+    },
+    {
+      label: "Chronologie",
+      href: "pages/chronologies/chronologie-historique",
+      match: ["/pages/chronologies/chronologie-historique", "/pages/histoire/"],
+      items: [
+        { label: "Récit", href: "pages/histoire/histoire-krosmoz" },
+        { label: "Histoire", href: "pages/chronologies/chronologie-historique" },
+        { label: "Œuvres", href: "pages/chronologies/chronologie-oeuvres" }
+      ]
+    },
+    {
+      label: "Œuvres",
+      href: "pages/chronologies/oeuvres",
+      match: ["/pages/chronologies/oeuvres", "/pages/chronologies/oeuvre-detail"],
+      items: [
+        { label: "Animation", href: "pages/chronologies/oeuvres#animation" },
+        { label: "Jeux", href: "pages/chronologies/oeuvres#jeux" },
+        { label: "Webtoon", href: "pages/chronologies/oeuvres#webtoon" }
+      ]
+    },
+    {
+      label: "Personnages",
+      href: "personnages",
+      match: ["/personnages", "/pages/personnages"],
+      items: [
+        { label: "Personnages", href: "personnages" },
+        { label: "Groupes", href: "personnages#groupes" }
+      ]
+    },
+    {
+      label: "Régions",
+      href: "pages/regions",
+      match: "/pages/regions",
+      items: [
+        { label: "Plan", href: "pages/regions#plans" },
+        { label: "Dimension", href: "pages/regions#dimensions" },
+        { label: "Monde", href: "pages/regions#monde" }
+      ]
+    },
+    {
+      label: "Bestiaire",
+      href: "bestiaire",
+      match: "/bestiaire",
+      items: [
+        { label: "Monstres", href: "bestiaire" },
+        { label: "Boss", href: "bestiaire#boss" }
+      ]
+    },
+    {
+      label: "Artefacts",
+      href: "artefacts",
+      match: ["/artefacts", "/pages/artefacts/"],
+      items: [
+        { label: "Reliques", href: "artefacts#reliques" },
+        { label: "Objets", href: "artefacts#objets" }
+      ]
     },
     { label: "Contactez-nous", href: "contact", match: ["/contact", "/pages/contact/"] }
   ];
@@ -160,9 +213,10 @@
   };
   const relativeFromPage = (sitePath) => {
     const target = new URL(sitePath, rootUrl);
+    const targetPath = `${target.pathname}${target.search}${target.hash}`;
     return target.pathname.startsWith(basePath)
-      ? target.pathname.slice(basePath.length)
-      : target.pathname;
+      ? `${target.pathname.slice(basePath.length)}${target.search}${target.hash}`
+      : targetPath;
   };
 
   const ensureFavicons = () => {
@@ -390,7 +444,7 @@
       const active = isActive(entry) ? " active" : "";
       return `
       <div class="nav-item nav-dropdown">
-        <button class="nav-link${active}" type="button">${entry.label} <span class="nav-caret">&#9662;</span></button>
+        <a class="nav-link${active}" href="${relativeFromPage(entry.href)}">${entry.label} <span class="nav-caret" aria-hidden="true">&#9662;</span></a>
         <div class="nav-menu">
           ${entry.items.map((item) => `<a class="nav-menu-item" href="${relativeFromPage(item.href)}">${item.label}</a>`).join("")}
         </div>
@@ -1054,13 +1108,16 @@
       if (parent.closest(".krosmoz-oo-gap, .meryde-o-gap")) continue;
       const tag = parent.tagName;
       if (tag === "SCRIPT" || tag === "STYLE" || tag === "NOSCRIPT" || tag === "TEXTAREA" || tag === "CODE") continue;
+      const forcedDecorativeText = parent.closest(
+        ".about-page .source-card h3, .about-page .about-section-heading h2, .about-page .about-hero h1"
+      );
       let font = "";
       try {
         font = window.getComputedStyle(parent).fontFamily || "";
       } catch {
         continue;
       }
-      if (!/Cinzel Decorative/i.test(font)) continue;
+      if (!forcedDecorativeText && !/Cinzel Decorative/i.test(font)) continue;
       targets.push(text);
     }
 

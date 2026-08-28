@@ -1,0 +1,4965 @@
+{
+  "generatedAt": "2026-08-26T07:19:34.855Z",
+  "note": "Index large des sources brutes citées par les wikis et des pages de personnages associées. Les libellés doivent être normalisés avant affichage public.",
+  "wikiStats": {
+    "dofus-rp": {
+      "pages": 2847,
+      "pagesWithSources": 596,
+      "characterPagesWithSources": 266
+    },
+    "krosmoz-fr": {
+      "pages": 2419,
+      "pagesWithSources": 42,
+      "characterPagesWithSources": 16
+    }
+  },
+  "sources": [
+    {
+      "rawSource": "\"La Création d'Objets Magiques pour les Nuls\", par Hel Munster",
+      "characters": [
+        {
+          "title": "Hel Munster",
+          "slug": "hel-munster",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "\"Les Paztek: coutumes et anecdotes\" par Marc Azin",
+      "characters": [
+        {
+          "title": "Paztek",
+          "slug": "paztek",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Acidrik Fenlapanse: Fragments retrouvés",
+      "characters": [
+        {
+          "title": "Rushu",
+          "slug": "rushu",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Acidrik Fenlapanse: L'aurore Pourpre",
+      "characters": [
+        {
+          "title": "Ménalt",
+          "slug": "menalt",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Acidrik Fenlapanse: L'Aurore Pourpre",
+      "characters": [
+        {
+          "title": "Raval",
+          "slug": "raval",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Raval",
+          "slug": "raval",
+          "onSite": true,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "Acidrik Fenlapanse: L'Horloge Divine de Xélor",
+      "characters": [
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Protecteurs",
+          "slug": "protecteurs",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Acidrik Fenlapanse: L'horloge divine, La Naissance de Bolgrot, L'aurore Pourpre",
+      "characters": [
+        {
+          "title": "Jiva",
+          "slug": "jiva",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Acidrik Fenlapanse: La Naissance de Bolgrot",
+      "characters": [
+        {
+          "title": "Bolgrot",
+          "slug": "bolgrot",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Bolgrot",
+          "slug": "bolgrot",
+          "onSite": true,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        },
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Protecteurs",
+          "slug": "protecteurs",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Acidrik Fenlapanse: Le Choix des Dieux",
+      "characters": [
+        {
+          "title": "Helioboros",
+          "slug": "helioboros",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Ouronigride",
+          "slug": "ouronigride",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Acidrik Fenlapanse: Le temps des Dragons, Le Temps des Dofus, La Naissance de Bolgrot",
+      "characters": [
+        {
+          "title": "Aguabrial",
+          "slug": "aguabrial",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Acidrik Fenlapanse: Les Larmes de la Déesse",
+      "characters": [
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Protecteurs",
+          "slug": "protecteurs",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Almanax - 4 Septange",
+      "characters": [
+        {
+          "title": "Deudoiné",
+          "slug": "deudoine",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Almanax: 17 Septange",
+      "characters": [
+        {
+          "title": "Brouce Boulgoure",
+          "slug": "brouce-boulgoure",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Amakna en proie au KO",
+      "characters": [
+        {
+          "title": "Le Guerrier du KO",
+          "slug": "le-guerrier-du-ko",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Animation: La constellation de Malma-Jeste (https://www.dofus.com/fr/forum/1264-animations-maitres-jeu/2258188-cours-multiserv-constellation-malma-jeste)",
+      "characters": [
+        {
+          "title": "Malma Jeste",
+          "slug": "malma-jeste",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Anneau de Brouce",
+      "characters": [
+        {
+          "title": "Brouce Boulgoure",
+          "slug": "brouce-boulgoure",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Artbook Dofus Session 2",
+      "characters": [
+        {
+          "title": "Helioboros",
+          "slug": "helioboros",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Ouronigride",
+          "slug": "ouronigride",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Artbook Dofus T2 - p. 49-59",
+      "characters": [
+        {
+          "title": "Allister",
+          "slug": "allister",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Artbook Dofus T3",
+      "characters": [
+        {
+          "title": "Silouate",
+          "slug": "silouate",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Artbook Dofus T3 - p. 90",
+      "characters": [
+        {
+          "title": "Haraquiri",
+          "slug": "haraquiri",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Rocco Fidelio",
+          "slug": "rocco-fidelio",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Artbook Dofus T3 - p.90",
+      "characters": [
+        {
+          "title": "Allister",
+          "slug": "allister",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Article sur Ogrest à partir de la série Wakfu (http://fr.wakfu.wikia.com/wiki/Ogrest), sur WikiWakfu",
+      "characters": [
+        {
+          "title": "Ogrest",
+          "slug": "ogrest",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Avis de recherche",
+      "characters": [
+        {
+          "title": "Padgref Demoël",
+          "slug": "padgref-demoel",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Avis de recherche: Gein",
+      "characters": [
+        {
+          "title": "Gein",
+          "slug": "gein",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Avis de rehcerche Frakacia",
+      "characters": [
+        {
+          "title": "Bandit manchot",
+          "slug": "bandit-manchot",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Background officiel",
+      "characters": [
+        {
+          "title": "Comte Harebourg",
+          "slug": "comte-harebourg",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Sylargh",
+          "slug": "sylargh",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "XLII",
+          "slug": "xlii",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Background officiel de Frigost",
+      "characters": [
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Background officiel, la légende de Kanigroula (http://www.dofus.com/fr/mmorpg/actualites/news/415559-legende-kanigroula)",
+      "characters": [
+        {
+          "title": "Kanigroula",
+          "slug": "kanigroula",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Background: les abysses de Sufokia",
+      "characters": [
+        {
+          "title": "Roi Talas",
+          "slug": "roi-talas",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Balgourde des clairettes",
+      "characters": [
+        {
+          "title": "Brouce Boulgoure",
+          "slug": "brouce-boulgoure",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Bande déssinée: Pandala",
+      "characters": [
+        {
+          "title": "Léopardo",
+          "slug": "leopardo",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Baul Punyan: Cognons-nous dans les bois",
+      "characters": [
+        {
+          "title": "Comte Harebourg",
+          "slug": "comte-harebourg",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Jiva",
+          "slug": "jiva",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Bave de Brokouillon",
+      "characters": [
+        {
+          "title": "Brokouillon",
+          "slug": "brokouillon",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "BD: Tangomango",
+      "characters": [
+        {
+          "title": "Drake Bellamy",
+          "slug": "drake-bellamy",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Elaine Narrowsmith",
+          "slug": "elaine-narrowsmith",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Encre Noire",
+          "slug": "encre-noire",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Poupo Mogrovejo",
+          "slug": "poupo-mogrovejo",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Bottez les fesses du Grand Kongoku",
+      "characters": [
+        {
+          "title": "Le Grand Kongoku",
+          "slug": "le-grand-kongoku",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Bouclier du Captain Amakna",
+      "characters": [
+        {
+          "title": "Captain Amakna",
+          "slug": "captain-amakna",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Bouteille de Bouchonois",
+      "characters": [
+        {
+          "title": "Brokouillon",
+          "slug": "brokouillon",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Brouce Boulgoure: une vie de pipole",
+      "characters": [
+        {
+          "title": "Brouce Boulgoure",
+          "slug": "brouce-boulgoure",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Candice Yonéhair: Klime et châtiments",
+      "characters": [
+        {
+          "title": "Klime",
+          "slug": "klime",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Cape de Mori Arty",
+      "characters": [
+        {
+          "title": "Mori Arty",
+          "slug": "mori-arty",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Cartes sur table ? (http://valet-noir.forumactif.org/t99-compte-rendu-cartes-sur-table)",
+      "characters": [
+        {
+          "title": "Bétane Thenet",
+          "slug": "betane-thenet",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Paulette Véjenair",
+          "slug": "paulette-vejenair",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Catégorie:Créatures",
+      "characters": [
+        {
+          "title": "Nécrotique",
+          "slug": "necrotique",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Catégorie:Favoris de Shariva",
+      "characters": [
+        {
+          "title": "Mal Jabar",
+          "slug": "mal-jabar",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Catégorie:Sacrieurs",
+      "characters": [
+        {
+          "title": "Sacrieurs",
+          "slug": "sacrieurs",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Cheveu d'Alhyène",
+      "characters": [
+        {
+          "title": "Iops",
+          "slug": "iops",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Chronologie Sériane-Kerm",
+      "characters": [
+        {
+          "title": "Allister",
+          "slug": "allister",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Coiffe \"Doro le Blak\"",
+      "characters": [
+        {
+          "title": "Doro le Blak",
+          "slug": "doro-le-blak",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Comic Remington",
+      "characters": [
+        {
+          "title": "Calypso di Mettronome",
+          "slug": "calypso-di-mettronome",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Compte-rendu de l'ultime animation de [Mage-Jaurdom (https://www.dofus.com/fr/forum/1264-animations-maitres-jeu/2266892-cr-pandore-o-mage-o-desespoir)]",
+      "characters": [
+        {
+          "title": "Mage Jaurdom",
+          "slug": "mage-jaurdom",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Court-métrage: Goultard le Barbare",
+      "characters": [
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Description des serveurs",
+      "characters": [
+        {
+          "title": "Hel Munster",
+          "slug": "hel-munster",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Kuri",
+          "slug": "kuri",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Silouate",
+          "slug": "silouate",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Silvosse",
+          "slug": "silvosse",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Description serveur alma",
+      "characters": [
+        {
+          "title": "Alma",
+          "slug": "alma",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dialogue avec le Méryde Sebsokk (18 descendre)",
+      "characters": [
+        {
+          "title": "Uk'Not'Allag",
+          "slug": "uknotallag",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Uk'Not'Allag",
+          "slug": "uknotallag",
+          "onSite": false,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dialogue avec le PNJ",
+      "characters": [
+        {
+          "title": "Ernesto Rouste",
+          "slug": "ernesto-rouste",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dialogue avec Rish Claymore en jeu",
+      "characters": [
+        {
+          "title": "Rish Claymore",
+          "slug": "rish-claymore",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dialogue de Kimykay",
+      "characters": [
+        {
+          "title": "Maurice",
+          "slug": "maurice",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dialogue de PNJ, livre",
+      "characters": [
+        {
+          "title": "Wally Elconom",
+          "slug": "wally-elconom",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dialogue de Tasmalin",
+      "characters": [
+        {
+          "title": "Craqueleurs",
+          "slug": "craqueleurs",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dialogue de théodoran Ax",
+      "characters": [
+        {
+          "title": "Craqueleurs",
+          "slug": "craqueleurs",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dialogue des mérydes",
+      "characters": [
+        {
+          "title": "Mazic",
+          "slug": "mazic",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dialogue du PNJ au temple Xélor",
+      "characters": [
+        {
+          "title": "Doro le Blak",
+          "slug": "doro-le-blak",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "dialogue PNJ",
+      "characters": [
+        {
+          "title": "Firmin Tassion",
+          "slug": "firmin-tassion",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dialogue PNJ",
+      "characters": [
+        {
+          "title": "Rotabla",
+          "slug": "rotabla",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dialogue pnj Bad Aboum",
+      "characters": [
+        {
+          "title": "Bad Aboum",
+          "slug": "bad-aboum",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dialogue Truffo",
+      "characters": [
+        {
+          "title": "Truffo",
+          "slug": "truffo",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dialogues d'Otomaï IG",
+      "characters": [
+        {
+          "title": "Otomaï",
+          "slug": "otomai",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dialogues de PNJ",
+      "characters": [
+        {
+          "title": "Bworker",
+          "slug": "bworker",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Bworkie",
+          "slug": "bworkie",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dialogues PNJ",
+      "characters": [
+        {
+          "title": "Mori Arty",
+          "slug": "mori-arty",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Discours du PNJ Domen",
+      "characters": [
+        {
+          "title": "Domen",
+          "slug": "domen",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Divers: Artbook T3 p. 90 - article Allister",
+      "characters": [
+        {
+          "title": "Fallanster",
+          "slug": "fallanster",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Artbook 2 et 3",
+      "characters": [
+        {
+          "title": "Skeunk",
+          "slug": "skeunk",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus aux trésors de Kérubim - épisode 24: arnaque, crime et tentaculesCatégorie:Mythes et légendes",
+      "characters": [
+        {
+          "title": "Poulpard",
+          "slug": "poulpard",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Mag - HS 10",
+      "characters": [
+        {
+          "title": "I",
+          "slug": "i",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "II",
+          "slug": "ii",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "III",
+          "slug": "iii",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "IV",
+          "slug": "iv",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "IX",
+          "slug": "ix",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Midi",
+          "slug": "midi",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "V",
+          "slug": "v",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "VI",
+          "slug": "vi",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "VII",
+          "slug": "vii",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "VIII",
+          "slug": "viii",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "X",
+          "slug": "x",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "XI",
+          "slug": "xi",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "XIII",
+          "slug": "xiii",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "XIV",
+          "slug": "xiv",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "XIX",
+          "slug": "xix",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "XV",
+          "slug": "xv",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "XVI",
+          "slug": "xvi",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "XVII",
+          "slug": "xvii",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "XVIII",
+          "slug": "xviii",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "XX",
+          "slug": "xx",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "XXI",
+          "slug": "xxi",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "XXII",
+          "slug": "xxii",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "XXIII",
+          "slug": "xxiii",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Mag 1 et 6",
+      "characters": [
+        {
+          "title": "Terrakourial",
+          "slug": "terrakourial",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "dofus Mag 29/ Wakfu Mag 3",
+      "characters": [
+        {
+          "title": "Mérydes",
+          "slug": "merydes",
+          "onSite": false,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Mag 29/ Wakfu Mag 3",
+      "characters": [
+        {
+          "title": "Mérydes",
+          "slug": "merydes",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Mag 9, p. 8-9, article rédigé par Théomal de l'équipe Ankama",
+      "characters": [
+        {
+          "title": "Silouate",
+          "slug": "silouate",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Mag n°9",
+      "characters": [
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Manga, tome 15 et suivants",
+      "characters": [
+        {
+          "title": "Cornu Mollu",
+          "slug": "cornu-mollu",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Monster 10",
+      "characters": [
+        {
+          "title": "Ali Grothor",
+          "slug": "ali-grothor",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Monster 12: Moon",
+      "characters": [
+        {
+          "title": "Le Chouque",
+          "slug": "le-chouque",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Monster 5: Nomekop",
+      "characters": [
+        {
+          "title": "Edasse",
+          "slug": "edasse",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Eratz",
+          "slug": "eratz",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Ghimgam",
+          "slug": "ghimgam",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Monster 7: Sphincter Cell",
+      "characters": [
+        {
+          "title": "Sphincter Cell",
+          "slug": "sphincter-cell",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Monster 7: Zatoïshwan",
+      "characters": [
+        {
+          "title": "Zatoïshwan",
+          "slug": "zatoishwan",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Monster Tome 3",
+      "characters": [
+        {
+          "title": "Clustus",
+          "slug": "clustus",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Monster: Brumen Tinctorias",
+      "characters": [
+        {
+          "title": "Brumen Tinctorias",
+          "slug": "brumen-tinctorias",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Monster: Bworker",
+      "characters": [
+        {
+          "title": "Bworker",
+          "slug": "bworker",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Krazybwork",
+          "slug": "krazybwork",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Mori Arty",
+          "slug": "mori-arty",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Monster: Zatoïshwan",
+      "characters": [
+        {
+          "title": "Daïgoro",
+          "slug": "daigoro",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Time: Histoires et légendes de Moon (https://www.youtube.com/watch?v=S1sxc594Ltc)",
+      "characters": [
+        {
+          "title": "Le Chouque",
+          "slug": "le-chouque",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Touch: Le Dédale",
+      "characters": [
+        {
+          "title": "Kelerog",
+          "slug": "kelerog",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Touch: Succès: Choisir c'est renoncer",
+      "characters": [
+        {
+          "title": "Fu Zawa",
+          "slug": "fu-zawa",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Touch: Succès: Il est l'or",
+      "characters": [
+        {
+          "title": "Ul'Khan",
+          "slug": "ulkhan",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Touch: Succès: Les choses sublimes rappellent toujours la mort",
+      "characters": [
+        {
+          "title": "Fu Zawa",
+          "slug": "fu-zawa",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus Touch: Tiliwan sur Alskreen",
+      "characters": [
+        {
+          "title": "Tiliwan",
+          "slug": "tiliwan",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus, aux trésors de Kérubim, épisode 13: Un diamant pour Ruby",
+      "characters": [
+        {
+          "title": "Ruby",
+          "slug": "ruby",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus, livre 1: Julith",
+      "characters": [
+        {
+          "title": "Jiji",
+          "slug": "jiji",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dofus: dialogue pnj",
+      "characters": [
+        {
+          "title": "Berb Nhin",
+          "slug": "berb-nhin",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "dofus.com, statut des serveurs, Otomaï",
+      "characters": [
+        {
+          "title": "Otomaï",
+          "slug": "otomai",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "DofusPourLesNoob: L'ancienne quête Dofus - Tout finit par une bonne bière. (https://www.dofuspourlesnoobs.com/le-livre-dacidrik-fenlapanse.html)",
+      "characters": [
+        {
+          "title": "Acidrik Fenlapanse",
+          "slug": "acidrik-fenlapanse",
+          "onSite": false,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "DofusPourLesNoob: Quête Dofus - On marche sur des Oeufs",
+      "characters": [
+        {
+          "title": "Acidrik Fenlapanse",
+          "slug": "acidrik-fenlapanse",
+          "onSite": false,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "DofusPourLesNoobs: Quête de Dofus - Scène de ménage (https://www.dofuspourlesnoobs.com/scegravene-de-meacutenage.html)",
+      "characters": [
+        {
+          "title": "Herdegrize",
+          "slug": "herdegrize",
+          "onSite": false,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "Domen: L'avènement d'Hyrkul",
+      "characters": [
+        {
+          "title": "Hyrkul",
+          "slug": "hyrkul",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dossier personnel: Emyn Muil (http://valet-noir.forumactif.org/t7-emyn-muil-l-astrologue)",
+      "characters": [
+        {
+          "title": "Emyn Muil",
+          "slug": "emyn-muil",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Dossier personnel: Kalirr (http://valet-noir.forumactif.org/t56-kalirr)",
+      "characters": [
+        {
+          "title": "Kalirr Dancrage",
+          "slug": "kalirr-dancrage",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Eliatrope2.jpg|Un Eliatrope",
+      "characters": [
+        {
+          "title": "Eliatropes",
+          "slug": "eliatropes",
+          "onSite": false,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "Eliatrope3.png|Yugo avec des enfants Eliatropes",
+      "characters": [
+        {
+          "title": "Eliatropes",
+          "slug": "eliatropes",
+          "onSite": false,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "Eliatropes.png|Des Eliatropes",
+      "characters": [
+        {
+          "title": "Eliatropes",
+          "slug": "eliatropes",
+          "onSite": false,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "en:Adamai",
+      "characters": [
+        {
+          "title": "Adamaï",
+          "slug": "adamai",
+          "onSite": true,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "en:Amalia",
+      "characters": [
+        {
+          "title": "Amalia Sheran Sharm",
+          "slug": "amalia-sheran-sharm",
+          "onSite": true,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "en:Az",
+      "characters": [
+        {
+          "title": "Az",
+          "slug": "az",
+          "onSite": true,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "en:Grufon",
+      "characters": [
+        {
+          "title": "Grufon",
+          "slug": "grufon",
+          "onSite": false,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "en:Ruel_Stroud",
+      "characters": [
+        {
+          "title": "Ruel Stroud",
+          "slug": "ruel-stroud",
+          "onSite": true,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "Ereziah Melkewel: Journal d'un alchimiste",
+      "characters": [
+        {
+          "title": "Ereziah Melkewel",
+          "slug": "ereziah-melkewel",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Fécaline la Sage: La Légende de Rykke Errel",
+      "characters": [
+        {
+          "title": "Bolgrot",
+          "slug": "bolgrot",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Bolgrot",
+          "slug": "bolgrot",
+          "onSite": true,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "Fichier:Conseil2.jpg|Conseil des Six Eliatrope",
+      "characters": [
+        {
+          "title": "Eliatropes",
+          "slug": "eliatropes",
+          "onSite": false,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "Figurine Krosmaster: Goultard le Barbare",
+      "characters": [
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Film Dofus: Julith: livre 1",
+      "characters": [
+        {
+          "title": "Kerubim Crépin",
+          "slug": "kerubim-crepin",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Fojumo: bandits pas comme les autres",
+      "characters": [
+        {
+          "title": "Fojumo",
+          "slug": "fojumo",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Forum de la patrouille de la Brume",
+      "characters": [
+        {
+          "title": "Clet Asold",
+          "slug": "clet-asold",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Forum des Xaltants (http://les-xaltants.forumactif.org/)",
+      "characters": [
+        {
+          "title": "Skypea",
+          "slug": "skypea",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Gamakna n°3 (https://www.ankama.com/gamakna#project/3f0bfabc-7bfc-495a-a6e8-4a62ebde4c44/view/gamakna3-fr/article/dofus-pets-otomai_gmk3)",
+      "characters": [
+        {
+          "title": "Ogrest",
+          "slug": "ogrest",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Otomaï",
+          "slug": "otomai",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "gauche",
+      "characters": [
+        {
+          "title": "Ixa Mustam",
+          "slug": "ixa-mustam",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Héros méconnus de la campagne militaire du roi Léorictus",
+      "characters": [
+        {
+          "title": "Cendrenoire",
+          "slug": "cendrenoire",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Cognebouclier",
+          "slug": "cognebouclier",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Oculouche",
+          "slug": "oculouche",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Histoire d'Emyn Muil (http://valet-noir.forumactif.org/t140-histoire-d-emyn-muil)",
+      "characters": [
+        {
+          "title": "Emyn Muil",
+          "slug": "emyn-muil",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Histoire d'Ultiger sur le forum du Royaume de la Brume (http://brume.monalliance.com/t1737-ultiger)",
+      "characters": [
+        {
+          "title": "Ultiger",
+          "slug": "ultiger",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Histoire de Scriabine Castrellan (http://valet-noir.forumactif.org/t126-rp-scriabine-castrellan)",
+      "characters": [
+        {
+          "title": "Scriabine Castrellan",
+          "slug": "scriabine-castrellan",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Histoire des Eliatropes",
+      "characters": [
+        {
+          "title": "Baltazar",
+          "slug": "baltazar",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Historibus Compendium, par Hegreth l'Archiduk",
+      "characters": [
+        {
+          "title": "Méthée",
+          "slug": "methee",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "http://valet-noir.forumactif.org/t378-quete-mineure-complainte-gobeline",
+      "characters": [
+        {
+          "title": "Marx",
+          "slug": "marx",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "https://dofus-touch.fandom.com/fr/wiki/Ul'Khan",
+      "characters": [
+        {
+          "title": "Ul'Khan",
+          "slug": "ulkhan",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "https://wakfu.fandom.com/fr/wiki/Le_Fouet_d'Osamodas",
+      "characters": [
+        {
+          "title": "Osamodas",
+          "slug": "osamodas",
+          "onSite": false,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "https://www.dofus.com/fr/mmorpg/actualites/news/289578-place-oktapodas",
+      "characters": [
+        {
+          "title": "Osamodas",
+          "slug": "osamodas",
+          "onSite": false,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "https://www.dofus.com/fr/mmorpg/actualites/news/989401-affaire-roi-grimacant Site officiel: l'affaire du roi grimaçant",
+      "characters": [
+        {
+          "title": "Léorictus",
+          "slug": "leorictus",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Hugo Frais: Registre du concours agricole",
+      "characters": [
+        {
+          "title": "Comte Harebourg",
+          "slug": "comte-harebourg",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Illumination n°0 - Javian 640 (http://illumination-sumens.forumactif.info/t9-8-javian-illumination-numero-0) [Journal de Sumens]",
+      "characters": [
+        {
+          "title": "Nets Non Sigh",
+          "slug": "nets-non-sigh",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Ils m'entraînent au bout de la nuit. Les glutins de minuit ! (https://www.dofus.com/fr/forum/1264-animations-maitres-jeu/2259025-cours-julith-entrainent-bout-nuit-glutins-minuit?page=1)",
+      "characters": [
+        {
+          "title": "Mal Jabar",
+          "slug": "mal-jabar",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Journal d'Ahon",
+      "characters": [
+        {
+          "title": "Dame Jhessica",
+          "slug": "dame-jhessica",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Journal de Bord, 3 martalo 649. (http://valet-noir.forumactif.org/t83-journal-de-bord#4238)",
+      "characters": [
+        {
+          "title": "Jules Pillère",
+          "slug": "jules-pillere",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Kidibom est une référence à Moby-Dick (écrit à l'envers), le célèbre cachalot blanc du roman d'Herman Melville",
+      "characters": [
+        {
+          "title": "Kidibom",
+          "slug": "kidibom",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Kroshop - Goultard le Barbare",
+      "characters": [
+        {
+          "title": "Medoroziam",
+          "slug": "medoroziam",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "KrosmagaCatégorie:Ouginak",
+      "characters": [
+        {
+          "title": "Jiji",
+          "slug": "jiji",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Krosmaster Arena: Pandalida",
+      "characters": [
+        {
+          "title": "Pandalida",
+          "slug": "pandalida",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "La Bibliothèque de Dofus (https://dofus.jeuxonline.info/article/11005/bibliotheque-dofus#i)",
+      "characters": [
+        {
+          "title": "Acidrik Fenlapanse",
+          "slug": "acidrik-fenlapanse",
+          "onSite": false,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "La dernière aventure du comte Lance Dur",
+      "characters": [
+        {
+          "title": "Biste",
+          "slug": "biste",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Cadence",
+          "slug": "cadence",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Chaille",
+          "slug": "chaille",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Lance Dur",
+          "slug": "lance-dur",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Mouche",
+          "slug": "mouche",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Ozie",
+          "slug": "ozie",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "La Dernière aventure du Comte Lance Dur",
+      "characters": [
+        {
+          "title": "Agard",
+          "slug": "agard",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "La légende de Crocoburio",
+      "characters": [
+        {
+          "title": "Crocoburio",
+          "slug": "crocoburio",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Crocoburio",
+          "slug": "crocoburio",
+          "onSite": true,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "Le Carnet de Fécaline la Sage - Chapitres IV, V, VI, VII, VIII, IX, X, XI et XII [Artbook T2 p. 50 à 63]",
+      "characters": [
+        {
+          "title": "Uk'Not'Allag",
+          "slug": "uknotallag",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Uk'Not'Allag",
+          "slug": "uknotallag",
+          "onSite": false,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "Le Carnet de Fécaline la Sage - L'âge des Dofus - Introduction [ou Artbook T2 p.44]",
+      "characters": [
+        {
+          "title": "Medoroziam",
+          "slug": "medoroziam",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Le Chaos d'Ogrest (http://www.krosmoz.com/fr/5-wakfu/11-cataclysme-renouveau/89-chaos-ogrest), site du Krosmoz",
+      "characters": [
+        {
+          "title": "Ogrest",
+          "slug": "ogrest",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Le coeur d'Iop: Guide de classe pour avoir la classe",
+      "characters": [
+        {
+          "title": "Iops",
+          "slug": "iops",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Le mystère de l'Opéra du Gars Niais (http://valet-noir.forumactif.org/t66-rp-mefaits-de-la-main-du-valet-noir#4228)",
+      "characters": [
+        {
+          "title": "Bétane Thenet",
+          "slug": "betane-thenet",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Paulette Véjenair",
+          "slug": "paulette-vejenair",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Le vilain petit Sylargh",
+      "characters": [
+        {
+          "title": "Sylargh",
+          "slug": "sylargh",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Légende Brâkmarienne",
+      "characters": [
+        {
+          "title": "Silouate",
+          "slug": "silouate",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Les Bellaphones s'éveillent",
+      "characters": [
+        {
+          "title": "Bellaphones",
+          "slug": "bellaphones",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Les Chroniques d'Ecaron",
+      "characters": [
+        {
+          "title": "Guilde d'Allister",
+          "slug": "guilde-dallister",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Les falistos étaient les habitants du village de Bounkaïda, possiblement situé sur la presqu'île des Porcos. Ce village avait la tâche de protéger un morceau de la quadraforce ayant appartenu au dragon cochon Kaiser. Un jour, leur village fut dévasté par une armée de bworks et les habitants voulurent utiliser leur morceau de la quadraforce pour se venger. Ils finirent par être si obsédés par celui-ci qu'ils abandonnèrent leur vengeance et se retirèrent sous terre",
+      "characters": [
+        {
+          "title": "Falistos",
+          "slug": "falistos",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Les Falistos sont des démons Xélors. Ayant renié leurs anciens principes, ils ont développé leur force en forgeant des marteaux toujours plus puissants. Après avoir apporté le chaos, ils furent battus et bannis sous terre. Mais quelques armes subsistèrent",
+      "characters": [
+        {
+          "title": "Falistos",
+          "slug": "falistos",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Les informations suivantes sont tirées de sources non officielles mais reprises par plusieurs chronologies de joueurs. Il est conseillé de les prendre avec des pincettes",
+      "characters": [
+        {
+          "title": "Falistos",
+          "slug": "falistos",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Les livres de classes et autre ouvrage trouvable dans la Bibliothèque de Dofus. (https://dofus.jeuxonline.info/article/11005/bibliotheque-dofus)",
+      "characters": [
+        {
+          "title": "Herdegrize",
+          "slug": "herdegrize",
+          "onSite": false,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "Les Pics de Sacrieur",
+      "characters": [
+        {
+          "title": "Prysmaradoth",
+          "slug": "prysmaradoth",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Les Serments de Lhambadda (https://www.dofus.com/fr/forum/1264-animations-maitres-jeu/2080370-actuellement-serments-lhambadda)",
+      "characters": [
+        {
+          "title": "Mal Jabar",
+          "slug": "mal-jabar",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Livre IG L'avènement d'Hyrkul",
+      "characters": [
+        {
+          "title": "Domen",
+          "slug": "domen",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Mais qui est Dramak ?",
+      "characters": [
+        {
+          "title": "Dramak",
+          "slug": "dramak",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Malvablog",
+      "characters": [
+        {
+          "title": "Silvosse",
+          "slug": "silvosse",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manfra: Hyrkul, le Tendancieux",
+      "characters": [
+        {
+          "title": "Hyrkul",
+          "slug": "hyrkul",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Dofus",
+      "characters": [
+        {
+          "title": "Katar",
+          "slug": "katar",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Lily (eniripsa)",
+          "slug": "lily-eniripsa",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Vil Smisse",
+          "slug": "vil-smisse",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Dofus Arena",
+      "characters": [
+        {
+          "title": "Pym Eoliath",
+          "slug": "pym-eoliath",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Dofus HS: Les Shushus de Rushu",
+      "characters": [
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Dofus Tome 11",
+      "characters": [
+        {
+          "title": "Sphincter Cell",
+          "slug": "sphincter-cell",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Dofus Tome 19",
+      "characters": [
+        {
+          "title": "Groukakoss",
+          "slug": "groukakoss",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Dofus tomes 3 et 4",
+      "characters": [
+        {
+          "title": "Homar Chérif",
+          "slug": "homar-cherif",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Dofus, Les Shushus de Rushu",
+      "characters": [
+        {
+          "title": "Invasion des 1000 Shushus",
+          "slug": "invasion-des-1000-shushus",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Shushus",
+          "slug": "shushus",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Dofus, Rushu Hour",
+      "characters": [
+        {
+          "title": "Karibd et Silar",
+          "slug": "karibd-et-silar",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Dofus, tome 1",
+      "characters": [
+        {
+          "title": "Frank Lee Bruce",
+          "slug": "frank-lee-bruce",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Kuri",
+          "slug": "kuri",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Dofus, Tome 1",
+      "characters": [
+        {
+          "title": "Mylaise",
+          "slug": "mylaise",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Dofus, Tome 13",
+      "characters": [
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Dofus, Tome 16",
+      "characters": [
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Dofus, tome 19",
+      "characters": [
+        {
+          "title": "Clustus",
+          "slug": "clustus",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga dofus, tome 5",
+      "characters": [
+        {
+          "title": "Ewesson Smisse",
+          "slug": "ewesson-smisse",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Dofus, Tome 6",
+      "characters": [
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Dofus, Tome 9",
+      "characters": [
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Dofus, tomes 1 à 5",
+      "characters": [
+        {
+          "title": "Crail",
+          "slug": "crail",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Dofus: Les Shushus de Rushu",
+      "characters": [
+        {
+          "title": "Dark Vlad",
+          "slug": "dark-vlad",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Ogrest Tome 2",
+      "characters": [
+        {
+          "title": "Cornu Mollu",
+          "slug": "cornu-mollu",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Ogrest tome 2 et 5",
+      "characters": [
+        {
+          "title": "Zobals",
+          "slug": "zobals",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga Wakfu",
+      "characters": [
+        {
+          "title": "Kerosho",
+          "slug": "kerosho",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Manga: Wakfu",
+      "characters": [
+        {
+          "title": "Aguabrial",
+          "slug": "aguabrial",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Eliatropes",
+          "slug": "eliatropes",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Mangas Ogrest",
+      "characters": [
+        {
+          "title": "Kalinka",
+          "slug": "kalinka",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Message de Sylfaen (http://forums.jeuxonline.info/showthread.php?t=1094535)",
+      "characters": [
+        {
+          "title": "Crocabulia",
+          "slug": "crocabulia",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Missiz Frizz: Moi, Missiz Frizz",
+      "characters": [
+        {
+          "title": "Missiz Frizz",
+          "slug": "missiz-frizz",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "MJ",
+      "characters": [
+        {
+          "title": "Domen",
+          "slug": "domen",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Nenufor: sève qui peut!",
+      "characters": [
+        {
+          "title": "Nenufor Tilotus",
+          "slug": "nenufor-tilotus",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Nileza: En quête d'immortalité",
+      "characters": [
+        {
+          "title": "Nileza",
+          "slug": "nileza",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "OAV - Ogrest, la légende (https://www.youtube.com/watch?v=YhBxIUQ-joU)",
+      "characters": [
+        {
+          "title": "Ogrest",
+          "slug": "ogrest",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "OAV: Goultard le Barbare",
+      "characters": [
+        {
+          "title": "Cabotine",
+          "slug": "cabotine",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Ogrest (wakfu) (http://www.otakia.com/28944/dicotakia/personnage/ogrest-wakfu-dofus/), site Otakia",
+      "characters": [
+        {
+          "title": "Ogrest",
+          "slug": "ogrest",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Ogrest: tome 4",
+      "characters": [
+        {
+          "title": "Zatoïshwan",
+          "slug": "zatoishwan",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Oshimo Li'Kross Babine — Croum, bien l'élever",
+      "characters": [
+        {
+          "title": "Silouate",
+          "slug": "silouate",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "P.H. Lavecroft, La légende de Grozilla et Grasmera",
+      "characters": [
+        {
+          "title": "Grasmera",
+          "slug": "grasmera",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Grozilla",
+          "slug": "grozilla",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "P.H. Lavecroft",
+          "slug": "p-h-lavecroft",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Panoplie d'Ogivol",
+      "characters": [
+        {
+          "title": "Ogivol Scalarcin",
+          "slug": "ogivol-scalarcin",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Panoplie de Daïgoro",
+      "characters": [
+        {
+          "title": "Daïgoro",
+          "slug": "daigoro",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Panoplie du bworker berserker et du bworker gladiateur",
+      "characters": [
+        {
+          "title": "Bworker",
+          "slug": "bworker",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Poudre de Créatoune",
+      "characters": [
+        {
+          "title": "Silouate",
+          "slug": "silouate",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Premier chant de Nowel",
+      "characters": [
+        {
+          "title": "Nicolas Nowel",
+          "slug": "nicolas-nowel",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Premier et quatrième chant de Nowel",
+      "characters": [
+        {
+          "title": "John Jemperson",
+          "slug": "john-jemperson",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Profil de Mage Jaurdom sur le forum officiel (http://forum.dofus.com/fr/1dd88f51f644-utilisateur-&#x5B;Mage-Jaurdom&#x5D;)",
+      "characters": [
+        {
+          "title": "Mage Jaurdom",
+          "slug": "mage-jaurdom",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Profil de Malvadar sur le forum officiel (http://forum.dofus.com/fr/0868a58707b6-utilisateur-&#x5B;Malvadar-Jandric&#x5D;)",
+      "characters": [
+        {
+          "title": "Malvadar Jandric",
+          "slug": "malvadar-jandric",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête \"Bienvenue au krazybwork saloon\"",
+      "characters": [
+        {
+          "title": "Krazybwork",
+          "slug": "krazybwork",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête \"Ca katche ou ça casse\"",
+      "characters": [
+        {
+          "title": "Katche",
+          "slug": "katche",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête \"Du rire en barre\"",
+      "characters": [
+        {
+          "title": "Vermô",
+          "slug": "vermo",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête \"L'art de la langue de bois\"",
+      "characters": [
+        {
+          "title": "Silvosse",
+          "slug": "silvosse",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête \"La bête intérieure\"",
+      "characters": [
+        {
+          "title": "Cronan le Mérien",
+          "slug": "cronan-le-merien",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Sionverin",
+          "slug": "sionverin",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête \"La vengeance de Peggy la Porkass\"",
+      "characters": [
+        {
+          "title": "Peggy la Porkass",
+          "slug": "peggy-la-porkass",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête \"Les méandres de la bensine\" - Dofus Touch",
+      "characters": [
+        {
+          "title": "Paztek",
+          "slug": "paztek",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête \"On recherche Brumen Tinctorias\"",
+      "characters": [
+        {
+          "title": "Brumen Tinctorias",
+          "slug": "brumen-tinctorias",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête \"Rendez-vous avec la mort\"",
+      "characters": [
+        {
+          "title": "Gein",
+          "slug": "gein",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête \"Savoir de Crâ\"",
+      "characters": [
+        {
+          "title": "Setsinbol",
+          "slug": "setsinbol",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête \"Shushu et Lulu\"",
+      "characters": [
+        {
+          "title": "Shushu Baka",
+          "slug": "shushu-baka",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête \"Trou de mémoire\"",
+      "characters": [
+        {
+          "title": "Brumen Tinctorias",
+          "slug": "brumen-tinctorias",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête [Le monde à l'envers]",
+      "characters": [
+        {
+          "title": "Allister",
+          "slug": "allister",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête brâkmarienne: Retour aux origines",
+      "characters": [
+        {
+          "title": "Lelievwe Pâle Pitane",
+          "slug": "lelievwe-pale-pitane",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête d'alignement",
+      "characters": [
+        {
+          "title": "Qu'Tan",
+          "slug": "qutan",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête d'alignement 94",
+      "characters": [
+        {
+          "title": "Cendrenoire",
+          "slug": "cendrenoire",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Cognebouclier",
+          "slug": "cognebouclier",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Oculouche",
+          "slug": "oculouche",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête d'alignement brâkmarienne: la revanche de Mak",
+      "characters": [
+        {
+          "title": "Mak Gahan",
+          "slug": "mak-gahan",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête d'alignement de Bonta",
+      "characters": [
+        {
+          "title": "Deudoiné",
+          "slug": "deudoine",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête d'alignement de Brâkmar",
+      "characters": [
+        {
+          "title": "Pandalida",
+          "slug": "pandalida",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête d'alignement n°41 de Brâkmar",
+      "characters": [
+        {
+          "title": "Xiron Keuch",
+          "slug": "xiron-keuch",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête d'alignement n°46 de Brâkmar",
+      "characters": [
+        {
+          "title": "Klako",
+          "slug": "klako",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête de Frigost",
+      "characters": [
+        {
+          "title": "Albert Paisse",
+          "slug": "albert-paisse",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête de l'île de Moon",
+      "characters": [
+        {
+          "title": "Kannibouls",
+          "slug": "kannibouls",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête de Srambad: Messager clandestinCatégorie:Gobelins",
+      "characters": [
+        {
+          "title": "Petite frappe",
+          "slug": "petite-frappe",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête Majeure En Tête à Tête (https://valet-noir.forumactif.org/t736-quete-majeure-en-tete-a-tete#6528)",
+      "characters": [
+        {
+          "title": "Scriabine Castrellan",
+          "slug": "scriabine-castrellan",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête mineure: Le déclin des Medhi VI (http://valet-noir.forumactif.org/t82-quete-mineure-kalirr-le-declin-de-medhi-vi)",
+      "characters": [
+        {
+          "title": "Kalirr Dancrage",
+          "slug": "kalirr-dancrage",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête Rituel oblige - Le double effet Gisgoul",
+      "characters": [
+        {
+          "title": "Falcone Chita",
+          "slug": "falcone-chita",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: \"Le casse-bonbon\"",
+      "characters": [
+        {
+          "title": "Walter Blanc",
+          "slug": "walter-blanc",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: A qui profite le boufmouth ?",
+      "characters": [
+        {
+          "title": "Richard Cutier",
+          "slug": "richard-cutier",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Ainsi font les petites marionettes",
+      "characters": [
+        {
+          "title": "Dramak",
+          "slug": "dramak",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Ange de Gobriel",
+      "characters": [
+        {
+          "title": "Gobriel",
+          "slug": "gobriel",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Au pied du mur",
+      "characters": [
+        {
+          "title": "Mineurs Gobelins",
+          "slug": "mineurs-gobelins",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Braquge à la roublarde",
+      "characters": [
+        {
+          "title": "Bapapa",
+          "slug": "bapapa",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Celle qui glougloutait dans les ténèbres",
+      "characters": [
+        {
+          "title": "P.H. Lavecroft",
+          "slug": "p-h-lavecroft",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Chauffage à moindre frais",
+      "characters": [
+        {
+          "title": "Pleni l'Ancien",
+          "slug": "pleni-lancien",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Cognez avant d'entrer",
+      "characters": [
+        {
+          "title": "Carole Nowel",
+          "slug": "carole-nowel",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: De Brikke et de Brokke",
+      "characters": [
+        {
+          "title": "Volkaragnar",
+          "slug": "volkaragnar",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Des racines et des ouailles",
+      "characters": [
+        {
+          "title": "Sel Dawa",
+          "slug": "sel-dawa",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Echantillonage",
+      "characters": [
+        {
+          "title": "Docteur Gaw",
+          "slug": "docteur-gaw",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: L'armée des ombres",
+      "characters": [
+        {
+          "title": "Ereziah Melkewel",
+          "slug": "ereziah-melkewel",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Ombre",
+          "slug": "ombre",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Ombre",
+          "slug": "ombre",
+          "onSite": true,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: L'hôtel de glace",
+      "characters": [
+        {
+          "title": "Aurore Boréale",
+          "slug": "aurore-boreale",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: l'oiseau du temps",
+      "characters": [
+        {
+          "title": "Khelebragon",
+          "slug": "khelebragon",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: La fonte des glaces",
+      "characters": [
+        {
+          "title": "Mac Givré",
+          "slug": "mac-givre",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: La pêche aux infos",
+      "characters": [
+        {
+          "title": "Prosper Meraimée",
+          "slug": "prosper-meraimee",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: La source de tous les maux",
+      "characters": [
+        {
+          "title": "Rynwi",
+          "slug": "rynwi",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: la vengeance du dernier empereur",
+      "characters": [
+        {
+          "title": "Talok",
+          "slug": "talok",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: La vérité est au fond du puits",
+      "characters": [
+        {
+          "title": "Vortex",
+          "slug": "vortex",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Le fléau de Burin",
+      "characters": [
+        {
+          "title": "Volkaragnar",
+          "slug": "volkaragnar",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Le jeu du Chaminou",
+      "characters": [
+        {
+          "title": "Mazic",
+          "slug": "mazic",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Le mal dimensionnel",
+      "characters": [
+        {
+          "title": "Docteur Gaw",
+          "slug": "docteur-gaw",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Le prêtre et la tête de Ménalt",
+      "characters": [
+        {
+          "title": "Ménalt",
+          "slug": "menalt",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Les cailloux de Cania",
+      "characters": [
+        {
+          "title": "Grand Caniaillou",
+          "slug": "grand-caniaillou",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Manuscrit de Terra Cogita",
+      "characters": [
+        {
+          "title": "Terra Cogita",
+          "slug": "terra-cogita",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Mieux vaut ne pas se fier à la premier impression",
+      "characters": [
+        {
+          "title": "Bandit manchot",
+          "slug": "bandit-manchot",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Mille jours, un destin",
+      "characters": [
+        {
+          "title": "Maire Cantile",
+          "slug": "maire-cantile",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Momies en folie",
+      "characters": [
+        {
+          "title": "Dame Jhessica",
+          "slug": "dame-jhessica",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Mutinerie chez les armutins",
+      "characters": [
+        {
+          "title": "Pashushu",
+          "slug": "pashushu",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: On recherche Ogivol Scalarcin",
+      "characters": [
+        {
+          "title": "Ogivol Scalarcin",
+          "slug": "ogivol-scalarcin",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: On recherche Zatoïshwan",
+      "characters": [
+        {
+          "title": "Zatoïshwan",
+          "slug": "zatoishwan",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Quand les astres seront propices",
+      "characters": [
+        {
+          "title": "Bethel Akarna",
+          "slug": "bethel-akarna",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Furye",
+          "slug": "furye",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Quelque chose de pourri au Royaume d'Amakna",
+      "characters": [
+        {
+          "title": "Dramak",
+          "slug": "dramak",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Retour vers le passé",
+      "characters": [
+        {
+          "title": "Doc Emiette Borgne",
+          "slug": "doc-emiette-borgne",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Sanctuaire de famille",
+      "characters": [
+        {
+          "title": "Domino",
+          "slug": "domino",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Serrons-nous la main",
+      "characters": [
+        {
+          "title": "Le Chouque",
+          "slug": "le-chouque",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Shyriiwook",
+      "characters": [
+        {
+          "title": "Armelle",
+          "slug": "armelle",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Dekkak",
+          "slug": "dekkak",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Terminutor, le jugement de la machine",
+      "characters": [
+        {
+          "title": "Terminutor",
+          "slug": "terminutor",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quête: Terra Carta",
+      "characters": [
+        {
+          "title": "Terra Cogita",
+          "slug": "terra-cogita",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quêtes \"Au pied du mur\" et \"Rituel oblige\"",
+      "characters": [
+        {
+          "title": "Shushus",
+          "slug": "shushus",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quêtes \"Un mâle et fils\" et \"Boulétisation\"",
+      "characters": [
+        {
+          "title": "Belxénobuth",
+          "slug": "belxenobuth",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quêtes \"Un mâle et fils\", \"Shushu et Lulu\"",
+      "characters": [
+        {
+          "title": "Shushus",
+          "slug": "shushus",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quêtes Brâkmariennes",
+      "characters": [
+        {
+          "title": "Oto Mustam",
+          "slug": "oto-mustam",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quêtes d'alignement de Brâkmar",
+      "characters": [
+        {
+          "title": "Domen",
+          "slug": "domen",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quêtes d'Alignements",
+      "characters": [
+        {
+          "title": "Uk'Not'Allag",
+          "slug": "uknotallag",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quêtes d'alignements: Brâkmar",
+      "characters": [
+        {
+          "title": "Puja Mustam",
+          "slug": "puja-mustam",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quêtes de classes Osamodas, Enutrof et Huppermage",
+      "characters": [
+        {
+          "title": "Abrazelon Sixgriffe",
+          "slug": "abrazelon-sixgriffe",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quêtes de Frigost",
+      "characters": [
+        {
+          "title": "Maire Cantile",
+          "slug": "maire-cantile",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quêtes de Pandala, et \"Quelque chose de pourri en Amakna\"",
+      "characters": [
+        {
+          "title": "Grandapan",
+          "slug": "grandapan",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quêtes de Srambad",
+      "characters": [
+        {
+          "title": "Vil Smisse",
+          "slug": "vil-smisse",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quêtes des justiciers",
+      "characters": [
+        {
+          "title": "Captain Amakna",
+          "slug": "captain-amakna",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quêtes des Mérydes",
+      "characters": [
+        {
+          "title": "Vermô",
+          "slug": "vermo",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quêtes des Mérydes en jeu",
+      "characters": [
+        {
+          "title": "Mérydes",
+          "slug": "merydes",
+          "onSite": false,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quêtes du dofus argenté",
+      "characters": [
+        {
+          "title": "Kerubim Crépin",
+          "slug": "kerubim-crepin",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quêtes du dofus des glaces",
+      "characters": [
+        {
+          "title": "Comte Harebourg",
+          "slug": "comte-harebourg",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quêtes du Dofus turquoise",
+      "characters": [
+        {
+          "title": "Furye",
+          "slug": "furye",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quêtes: Oiseau de mauvais augure, Voler dans les plumes et Jeu de Trooll",
+      "characters": [
+        {
+          "title": "Natacha Manka",
+          "slug": "natacha-manka",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Quoi ma goule ? Qu'est-ce qu'elle a ma goule ? (https://www.dofus.com/fr/forum/1178-coeur-fontaine-rp/2179027-quoi-ma-goule-ma-goule)",
+      "characters": [
+        {
+          "title": "Bétane Thenet",
+          "slug": "betane-thenet",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Paulette Véjenair",
+          "slug": "paulette-vejenair",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Récits de Shariva",
+      "characters": [
+        {
+          "title": "Marquis de Lhambadda",
+          "slug": "marquis-de-lhambadda",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Remington Smisse, Tome 1",
+      "characters": [
+        {
+          "title": "Vil Smisse",
+          "slug": "vil-smisse",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Roman Dofus tome 4: la Pyramide OcreCatégorie:Dragons",
+      "characters": [
+        {
+          "title": "Prysmaradoth",
+          "slug": "prysmaradoth",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "RP entre [Mal-Jabar] et des rôlistes de Ush, Manoir Lhambadda, le 23.03.18",
+      "characters": [
+        {
+          "title": "Mal Jabar",
+          "slug": "mal-jabar",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Rubrikabrax du 11 Juinssidor",
+      "characters": [
+        {
+          "title": "Adin",
+          "slug": "adin",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Rubrikabrax du 13 Juinssidor",
+      "characters": [
+        {
+          "title": "Ernesto Rouste",
+          "slug": "ernesto-rouste",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Sandales Adin",
+      "characters": [
+        {
+          "title": "Adin",
+          "slug": "adin",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Série au trésor de Kerubim: Épisode 50",
+      "characters": [
+        {
+          "title": "Ewesson Smisse",
+          "slug": "ewesson-smisse",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Série bande déssinée: Pandala",
+      "characters": [
+        {
+          "title": "Pandawasta",
+          "slug": "pandawasta",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Pandhravan",
+          "slug": "pandhravan",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Série de quêtes: Vert émeraude",
+      "characters": [
+        {
+          "title": "Dark Vlad",
+          "slug": "dark-vlad",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Série Dofus: Aux trésors de Kerubim",
+      "characters": [
+        {
+          "title": "Kerubim Crépin",
+          "slug": "kerubim-crepin",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Luis",
+          "slug": "luis",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Série Wakfu",
+      "characters": [
+        {
+          "title": "Baltazar",
+          "slug": "baltazar",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Série Wakfu: Saison 1",
+      "characters": [
+        {
+          "title": "Grougaloragran",
+          "slug": "grougaloragran",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Igôle",
+          "slug": "igole",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Série Wakfu: Saison 2",
+      "characters": [
+        {
+          "title": "Bataille des Griffes Pourpres",
+          "slug": "bataille-des-griffes-pourpres",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Cléophée",
+          "slug": "cleophee",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Conseil éliatrope",
+          "slug": "conseil-eliatrope",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Phaéris",
+          "slug": "phaeris",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Rushu",
+          "slug": "rushu",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Série Wakfu: Saison 4",
+      "characters": [
+        {
+          "title": "Aurora",
+          "slug": "aurora",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Efrim",
+          "slug": "efrim",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Lokus",
+          "slug": "lokus",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Madagaskan",
+          "slug": "madagaskan",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Nora",
+          "slug": "nora",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Toross Mordal",
+          "slug": "toross-mordal",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Série: Aux trésors de Kerubim",
+      "characters": [
+        {
+          "title": "Indie Delagrandaventure",
+          "slug": "indie-delagrandaventure",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Série: Aux Trésors de Kerubim (épisode 1)",
+      "characters": [
+        {
+          "title": "Bob de Bonta",
+          "slug": "bob-de-bonta",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Série: Wakfu (saison 2)",
+      "characters": [
+        {
+          "title": "Eliatropes",
+          "slug": "eliatropes",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Série: Wakfu (Saison 2)",
+      "characters": [
+        {
+          "title": "Elaine Narrowsmith",
+          "slug": "elaine-narrowsmith",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Encre Noire",
+          "slug": "encre-noire",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Série: Wakfu Saison 3",
+      "characters": [
+        {
+          "title": "Oropo",
+          "slug": "oropo",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Sérue: Aux trésors de Kerubim",
+      "characters": [
+        {
+          "title": "Lou",
+          "slug": "lou",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Serveur Dofus Touch",
+      "characters": [
+        {
+          "title": "Talok",
+          "slug": "talok",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Serveur Helioboros",
+      "characters": [
+        {
+          "title": "Helioboros",
+          "slug": "helioboros",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Ouronigride",
+          "slug": "ouronigride",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Site du krosmoz",
+      "characters": [
+        {
+          "title": "Missiz Frizz",
+          "slug": "missiz-frizz",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Site du Krosmoz",
+      "characters": [
+        {
+          "title": "Bolgrot",
+          "slug": "bolgrot",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Bolgrot",
+          "slug": "bolgrot",
+          "onSite": true,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        },
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Klime",
+          "slug": "klime",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Mérydes",
+          "slug": "merydes",
+          "onSite": false,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        },
+        {
+          "title": "Nileza",
+          "slug": "nileza",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Raval",
+          "slug": "raval",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Raval",
+          "slug": "raval",
+          "onSite": true,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        },
+        {
+          "title": "Roublards",
+          "slug": "roublards",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Rushu",
+          "slug": "rushu",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Vil Smisse",
+          "slug": "vil-smisse",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Site du Krosmoz - L'âge primitif - Le monde des Dix: Dieux, Terre et Aventuriers - Le retour à la vie",
+      "characters": [
+        {
+          "title": "Medoroziam",
+          "slug": "medoroziam",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Site du Krosmoz, background officiel",
+      "characters": [
+        {
+          "title": "Aguabrial",
+          "slug": "aguabrial",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Site du Krosmoz, page de Goultard (http://www.krosmoz.com/fr/3-primitive/1-genese/82-arty-vald/64-goultard)",
+      "characters": [
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Site officiel du Krosmoz",
+      "characters": [
+        {
+          "title": "Jiva",
+          "slug": "jiva",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Site officiel: Le montillier Panthragon offert",
+      "characters": [
+        {
+          "title": "Panthragon",
+          "slug": "panthragon",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Site Officiel: Qu'est-ce qui clash #3",
+      "characters": [
+        {
+          "title": "Ixa Mustam",
+          "slug": "ixa-mustam",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Son nom est une référence à Thanatos, personnification de la mort dans la mythologie grecque et à Athéna, déesse de la Sagesse dans la même mythologie",
+      "characters": [
+        {
+          "title": "Thanatena",
+          "slug": "thanatena",
+          "onSite": true,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "Sources des données et texte: Wiki Role Play https://dofus-rp.fandom.com/fr/wiki/Cat%C3%A9gorie:M%C3%A9rydes",
+      "characters": [
+        {
+          "title": "Mérydes",
+          "slug": "merydes",
+          "onSite": false,
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR"
+        }
+      ]
+    },
+    {
+      "rawSource": "Succès du dofus émeraude",
+      "characters": [
+        {
+          "title": "Prysmaradoth",
+          "slug": "prysmaradoth",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Succès: Blanc Ivoire",
+      "characters": [
+        {
+          "title": "Hyrkul",
+          "slug": "hyrkul",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Succès: le plein d'épice",
+      "characters": [
+        {
+          "title": "Charlot Darvin",
+          "slug": "charlot-darvin",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Tangomango",
+      "characters": [
+        {
+          "title": "Vovodouns",
+          "slug": "vovodouns",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Temple Zobal",
+      "characters": [
+        {
+          "title": "Zobals",
+          "slug": "zobals",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "thumb|Une statue d'Araknas",
+      "characters": [
+        {
+          "title": "Araknas",
+          "slug": "araknas",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Tome 14 Manga Dofus",
+      "characters": [
+        {
+          "title": "Razad",
+          "slug": "razad",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Totolo: La légende de Crocoburio",
+      "characters": [
+        {
+          "title": "Grougalorasalar",
+          "slug": "grougalorasalar",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Vous avez reçu une invitation de la part du tumulte (https://www.dofus.com/fr/forum/1264-animations-maitres-jeu/2232961-maelstroem-termine-avez-recu-invitation-part-tumulte)",
+      "characters": [
+        {
+          "title": "Mal Jabar",
+          "slug": "mal-jabar",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Wakfu - Episode HS: Noximilien l'Horloger",
+      "characters": [
+        {
+          "title": "Igôle",
+          "slug": "igole",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Wakfu HS: Comte Harebourg",
+      "characters": [
+        {
+          "title": "Aurora",
+          "slug": "aurora",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Wakfu Mag 3 / Dofus Mag 29",
+      "characters": [
+        {
+          "title": "Mahiya",
+          "slug": "mahiya",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Wakfu TCG",
+      "characters": [
+        {
+          "title": "Clustus",
+          "slug": "clustus",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Wakfu, épisodes spéciaux",
+      "characters": [
+        {
+          "title": "Comte Harebourg",
+          "slug": "comte-harebourg",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Wakfu: Les Gardiens",
+      "characters": [
+        {
+          "title": "Efrim",
+          "slug": "efrim",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Nora",
+          "slug": "nora",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Wakfu: Saison 3",
+      "characters": [
+        {
+          "title": "Kalinka",
+          "slug": "kalinka",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Wally Elconom - Voyager sans jamais perdre le nord",
+      "characters": [
+        {
+          "title": "Pandikazes",
+          "slug": "pandikazes",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Wally Elconom, Voyager sans jamais perdre le nord",
+      "characters": [
+        {
+          "title": "Amakna",
+          "slug": "amakna",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Wally Elconom: Voyager sans jamais perdre le nord",
+      "characters": [
+        {
+          "title": "Rushu",
+          "slug": "rushu",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Webtoon Lance Dur",
+      "characters": [
+        {
+          "title": "Haste",
+          "slug": "haste",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Webtoon Wakfu; La Grande Vague",
+      "characters": [
+        {
+          "title": "Aurora",
+          "slug": "aurora",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Webtoon Wakfu: La Grande Vague",
+      "characters": [
+        {
+          "title": "Roi Osamodas",
+          "slug": "roi-osamodas",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Webtoon: Lance Dur",
+      "characters": [
+        {
+          "title": "Agard",
+          "slug": "agard",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Biste",
+          "slug": "biste",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Cadence",
+          "slug": "cadence",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Chaille",
+          "slug": "chaille",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Lance Dur",
+          "slug": "lance-dur",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        },
+        {
+          "title": "Mouche",
+          "slug": "mouche",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Webtoon: Lance-Dur",
+      "characters": [
+        {
+          "title": "Kerubim Crépin",
+          "slug": "kerubim-crepin",
+          "onSite": true,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    },
+    {
+      "rawSource": "Yova Etna - Doziak I, le bouftou",
+      "characters": [
+        {
+          "title": "Gragrantwa",
+          "slug": "gragrantwa",
+          "onSite": false,
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus"
+        }
+      ]
+    }
+  ]
+}

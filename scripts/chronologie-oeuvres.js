@@ -693,18 +693,6 @@ const works = [
     details: ['Fiche dédiée à Bestiale.'],
     major: true
   },
-  {
-    era: 'waven',
-    date: 'Soon',
-    title: 'Waven - Série animée',
-    type: 'Série / film',
-    href: '../histoire/histoire-ere-piraterie',
-    image: '../../assets/histoire/illustrations/ere-piraterie.webp',
-    linkLabel: 'Fiche',
-    preview: "Série animée Waven rattachée à l'ère de la piraterie.",
-    details: ["Fiche dédiée à l'ère de la piraterie dans l'Ère du Waven."],
-    major: true
-  }
 ];
 
 // Images de repli : les œuvres sans image récupèrent leur visuel showcase

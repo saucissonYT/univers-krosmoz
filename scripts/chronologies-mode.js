@@ -120,14 +120,21 @@
     }
   };
 
-  // Clic délégué sur les tuiles hexagonales (survit aux reconstructions du
-  // moteur à chaque frappe dans la recherche).
+  const chronologyModeLink = (target) => {
+    if (!target || !target.closest) return null;
+    return target.closest(
+      '.timeline-tile, .top-nav a[href*="chronologie-historique"], .top-nav a[href*="chronologie-oeuvres"]'
+    );
+  };
+
+  // Clic délégué sur les tuiles hexagonales et les liens de la navbar
+  // Chronologie (survit aux reconstructions du moteur et du header).
   document.addEventListener('click', (e) => {
-    const tile = e.target && e.target.closest ? e.target.closest('.timeline-tile') : null;
-    if (!tile) return;
+    const link = chronologyModeLink(e.target);
+    if (!link) return;
     if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
     e.preventDefault();
-    switchMode(modeFromHref(tile.getAttribute('href')));
+    switchMode(modeFromHref(link.getAttribute('href') || link.href));
   });
 
   // Boutons précédent/suivant du navigateur : on resynchronise le mode depuis l'URL.

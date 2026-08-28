@@ -179,9 +179,17 @@
 
   /* ─── Switch d'onglet ─── */
   let currentMode = 'animation';
+  const modeFromHash = () => {
+    const hash = String(window.location.hash || '').replace(/^#/, '');
+    return CATEGORY_MAP[hash] ? hash : 'animation';
+  };
 
-  const switchTab = (mode) => {
-    if (mode === currentMode) return;
+  const switchTab = (mode, options = {}) => {
+    if (!CATEGORY_MAP[mode]) return;
+    if (mode === currentMode) {
+      if (options.updateHash) window.history.replaceState(null, '', '#' + mode);
+      return;
+    }
 
     const oldGrid = document.querySelector('[data-works-grid="' + currentMode + '"]');
     const newGrid = document.querySelector('[data-works-grid="' + mode + '"]');
@@ -208,6 +216,7 @@
       t.classList.toggle('is-active', t.dataset.worksMode === mode);
     });
     currentMode = mode;
+    if (options.updateHash) window.history.replaceState(null, '', '#' + mode);
   };
 
   /* ─── Init ─── */
@@ -227,14 +236,19 @@
     document.querySelectorAll('[data-works-mode]').forEach((tab) => {
       tab.addEventListener('click', (e) => {
         e.preventDefault();
-        switchTab(tab.dataset.worksMode);
+        switchTab(tab.dataset.worksMode, { updateHash: true });
       });
     });
 
-    // Activer le premier onglet
-    const firstTab = document.querySelector('[data-works-mode="animation"]');
-    if (firstTab) firstTab.classList.add('is-active');
-    currentMode = 'animation';
+    // Activer l'onglet demandé par l'ancre, ou Animation par défaut.
+    const initialMode = modeFromHash();
+    document.querySelectorAll('[data-works-grid]').forEach((grid) => {
+      grid.hidden = grid.dataset.worksGrid !== initialMode;
+    });
+    document.querySelectorAll('[data-works-mode]').forEach((tab) => {
+      tab.classList.toggle('is-active', tab.dataset.worksMode === initialMode);
+    });
+    currentMode = initialMode;
 
     // Recherche par nom d'œuvre
     const searchInput = document.getElementById('works-search');
@@ -249,6 +263,9 @@
     });
     window.addEventListener('krosmoz:page-like-counts-ready', () => {
       if (sortMode === 'trend') applySearch();
+    });
+    window.addEventListener('hashchange', () => {
+      switchTab(modeFromHash());
     });
   };
 

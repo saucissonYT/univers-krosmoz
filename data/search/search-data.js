@@ -868,13 +868,6 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Naissance du Krosmoz histoire origines âge primitif Krosmoz Wakfu Stasis Méchasmes Qilby Orgonax Grande Déesse Éliatrope Repère"
   },
   {
-    "title": "L'Ère de la Piraterie",
-    "type": "Histoire",
-    "href": "pages/histoire/histoire-ere-piraterie",
-    "summary": "Découvrez l'Ère de la Piraterie, période de Waven marquée par les océans, les ruines englouties, La Stropia et la reconstruction du Monde des Douze.",
-    "keywords": "L'Ère de la Piraterie histoire ere piraterie L'Ère de la Piraterie Repère"
-  },
-  {
     "title": "L'Ère du Wakfu",
     "type": "Histoire",
     "href": "pages/histoire/histoire-ere-du-wakfu",
@@ -1269,7 +1262,7 @@ window.KROSMOZ_SEARCH_DATA = [
   {
     "title": "JEUX",
     "type": "Jeu",
-    "href": "pages/jeux/jeux",
+    "href": "pages/explorer?category=jeux",
     "summary": "Retrouvez les jeux de l'Univers Krosmoz : jeu personnage et grand quiz aléatoire.",
     "keywords": "JEUX jeux JEUX"
   },

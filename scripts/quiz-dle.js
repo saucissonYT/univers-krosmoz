@@ -422,7 +422,7 @@
       const count = Number.parseInt(data.count || 0, 10) || 0;
       foundCount.textContent = count ? `${count} personne${count > 1 ? "s" : ""} ont déjà joué aujourd'hui !` : "Soyez le premier à jouer aujourd'hui !";
     } catch {
-      foundCount.textContent = "Trois nouveaux défis chaque jour à minuit.";
+      foundCount.textContent = "";
     }
   };
 
@@ -500,22 +500,64 @@
     if (document.fonts?.ready) await document.fonts.ready;
     const engine = window.KROSMOZ.dleEngine; const canvas = document.createElement("canvas"); canvas.width = 1200; canvas.height = 630;
     const context = canvas.getContext("2d"); const number = engine.challengeNumber(dayKey); const statuses = quizStatuses();
+    const portraits = [
+      "/assets/jeux/assets-dle/quiz-dle/facile-tristepin.webp",
+      "/assets/jeux/assets-dle/quiz-dle/moyen-evangelyne.webp",
+      "/assets/jeux/assets-dle/quiz-dle/difficile-qilby.webp"
+    ];
+    const portrait = await engine.canvas.loadShareImage(portraits[Math.floor(Math.random() * portraits.length)]).catch(() => null);
+    const logo = await engine.canvas.loadShareImage("/assets/logo-krosmoz.webp").catch(() => null);
     const background = await engine.canvas.loadShareImage("/assets/jeux/quizz.webp").catch(() => null);
     context.fillStyle = "#07070e"; context.fillRect(0, 0, canvas.width, canvas.height); if (background) engine.canvas.drawCoverImage(context, background, 0, 0, canvas.width, canvas.height);
     context.fillStyle = "rgba(3,4,8,.86)"; context.fillRect(0, 0, canvas.width, canvas.height); engine.canvas.roundedPath(context, 58, 48, 1084, 534, 18); context.fillStyle = "rgba(7,8,14,.74)"; context.fill(); context.strokeStyle = "rgba(232,201,122,.55)"; context.lineWidth = 2; context.stroke();
+    if (portrait) {
+      const x = 760;
+      const y = 122;
+      const width = 300;
+      const height = 384;
+      context.save();
+      engine.canvas.roundedPath(context, x, y, width, height, 14);
+      context.clip();
+      context.fillStyle = "rgba(3,4,8,.55)";
+      context.fillRect(x, y, width, height);
+      engine.canvas.drawCoverImage(context, portrait, x, y, width, height);
+      context.fillStyle = "rgba(3,4,8,.14)";
+      context.fillRect(x, y, width, height);
+      context.restore();
+      engine.canvas.roundedPath(context, x, y, width, height, 14);
+      context.strokeStyle = "rgba(232,201,122,.78)";
+      context.lineWidth = 4;
+      context.stroke();
+      engine.canvas.roundedPath(context, x + 10, y + 10, width - 20, height - 20, 10);
+      context.strokeStyle = "rgba(255,247,223,.18)";
+      context.lineWidth = 1;
+      context.stroke();
+    }
     context.fillStyle = "#e8c97a"; context.font = "700 20px Cinzel, Georgia, serif"; context.fillText(`KROSMOZDLE #${number}`, 96, 112);
-    context.fillStyle = "#fff7df"; context.font = "700 64px Cinzel Decorative, Cinzel, Georgia, serif"; context.fillText("QUIZ", 96, 198);
+    context.fillStyle = "#fff7df"; context.font = "700 64px Cinzel Decorative, Cinzel, Georgia, serif"; context.fillText("QUIZDLE", 96, 198);
     [["FACILE", statuses.facile], ["MOYEN", statuses.moyen], ["DIFFICILE", statuses.difficile]].forEach(([label, value], index) => {
       const y = 290 + index * 76; engine.canvas.roundedPath(context, 96, y - 38, 610, 58, 9); context.fillStyle = "rgba(3,4,8,.42)"; context.fill(); context.strokeStyle = "rgba(232,201,122,.16)"; context.stroke();
       context.fillStyle = "rgba(245,234,216,.72)"; context.font = "700 18px Cinzel, Georgia, serif"; context.fillText(label, 126, y);
       context.fillStyle = value === "Réussi" ? "#2ecfb0" : value === "Raté" ? "#c96870" : "rgba(245,234,216,.50)"; context.font = "700 24px Cinzel, Georgia, serif"; context.fillText(value.toUpperCase(), 470, y);
     });
-    context.fillStyle = "#e8c97a"; context.font = "700 20px Cinzel, Georgia, serif"; context.fillText("univers-krosmoz.fr", 96, 548);
+    const logoSize = 26;
+    const footerX = 96;
+    const footerY = 548;
+    if (logo) {
+      context.save();
+      context.beginPath();
+      context.arc(footerX + logoSize / 2, footerY - logoSize / 2 + 5, logoSize / 2, 0, Math.PI * 2);
+      context.clip();
+      engine.canvas.drawCoverImage(context, logo, footerX, footerY - logoSize + 5, logoSize, logoSize);
+      context.restore();
+    }
+    context.fillStyle = "#e8c97a"; context.font = "700 20px Cinzel, Georgia, serif"; context.fillText("univers-krosmoz.fr", footerX + logoSize + 10, footerY);
     return new Promise((resolve) => canvas.toBlob(resolve, "image/png", .95));
   };
 
   const share = window.KROSMOZ.dleEngine.createShareModal({
     createShareCard, shareText, downloadName: () => `quiz-dle-${dayKey}.png`,
+    shareImageOnly: true,
     elements: { shareModal, shareModalStatus, generatedShareImage, shareStatus: cardStatus, downloadShareCardButton, copyShareTextButton, nativeShareButton, closeShareButtons }
   });
   share.bind();

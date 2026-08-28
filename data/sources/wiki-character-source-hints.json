@@ -1,0 +1,1627 @@
+{
+  "generatedAt": "2026-08-26T07:11:18.838Z",
+  "note": "Sources brutes relevées depuis les sections Sources/Références de wikis communautaires. À normaliser et vérifier avant affichage.",
+  "characters": [
+    {
+      "slug": "adamai",
+      "title": "Adamaï",
+      "wikiSources": [
+        {
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR",
+          "pageTitle": "Adamaï",
+          "sources": [
+            "en:Adamai"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agard",
+      "title": "Agard",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Agard",
+          "sources": [
+            "Webtoon : Lance Dur",
+            "La Dernière aventure du Comte Lance Dur"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "aguabrial",
+      "title": "Aguabrial",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Aguabrial",
+          "sources": [
+            "Manga : Wakfu",
+            "Site du Krosmoz, background officiel",
+            "Acidrik Fenlapanse : Le temps des Dragons, Le Temps des Dofus, La Naissance de Bolgrot"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "allister",
+      "title": "Allister",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Allister",
+          "sources": [
+            "Chronologie Sériane-Kerm",
+            "Artbook Dofus T2 - p. 49-59",
+            "Artbook Dofus T3 - p.90",
+            "Quête [Le monde à l'envers]"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "amalia-sheran-sharm",
+      "title": "Amalia Sheran Sharm",
+      "wikiSources": [
+        {
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR",
+          "pageTitle": "Amalia Sheran Sharm",
+          "sources": [
+            "en:Amalia"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "aurora",
+      "title": "Aurora",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Aurora",
+          "sources": [
+            "Wakfu HS : Comte Harebourg",
+            "Série Wakfu : Saison 4",
+            "Webtoon Wakfu ; La Grande Vague"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "az",
+      "title": "Az",
+      "wikiSources": [
+        {
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR",
+          "pageTitle": "Az",
+          "sources": [
+            "en:Az"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "balthazar",
+      "title": "Baltazar",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Baltazar",
+          "sources": [
+            "Série Wakfu",
+            "Histoire des Eliatropes"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bellodana",
+      "title": "Bellodana",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Bellodana",
+          "sources": [
+            "Gamakna : Hors Série #2, Spécial background (https://www.ankama.com/gamakna#project/3f0bfabc-7bfc-495a-a6e8-4a62ebde4c44/view/gamaknahs2-fr/article/krosmoz-dolls-fr_gmkhs2)"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bethel-akarna",
+      "title": "Bethel Akarna",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Bethel Akarna",
+          "sources": [
+            "Quête : Quand les astres seront propices"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "biste",
+      "title": "Biste",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Biste",
+          "sources": [
+            "Webtoon : Lance Dur",
+            "La dernière aventure du comte Lance Dur"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bolgrot",
+      "title": "Bolgrot",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Bolgrot",
+          "sources": [
+            "Site du Krosmoz",
+            "Acidrik Fenlapanse : La Naissance de Bolgrot",
+            "Fécaline la Sage : La Légende de Rykke Errel"
+          ]
+        },
+        {
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR",
+          "pageTitle": "Bolgrot",
+          "sources": [
+            "Site du Krosmoz",
+            "Acidrik Fenlapanse : La Naissance de Bolgrot",
+            "Fécaline la Sage : La Légende de Rykke Errel"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bowisse",
+      "title": "Bowisse",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Bowisse",
+          "sources": [
+            "Ceinture chafeuse, ceinture meulante",
+            "Quête : Qui botte le cul des culs bottés ?",
+            "Candice Yonéhair : Klime et châtiments"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "brouce-boulgoure",
+      "title": "Brouce Boulgoure",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Brouce Boulgoure",
+          "sources": [
+            "Brouce Boulgoure : une vie de pipole",
+            "Anneau de Brouce",
+            "Balgourde des clairettes",
+            "Almanax : 17 Septange"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "brumen-tinctorias",
+      "title": "Brumen Tinctorias",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Brumen Tinctorias",
+          "sources": [
+            "Dofus Monster : Brumen Tinctorias",
+            "Quête \"On recherche Brumen Tinctorias\".",
+            "Quête \"Trou de mémoire\""
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cadence",
+      "title": "Cadence",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Cadence",
+          "sources": [
+            "Webtoon : Lance Dur",
+            "La dernière aventure du comte Lance Dur"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "captain-amakna",
+      "title": "Captain Amakna",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Captain Amakna",
+          "sources": [
+            "Bouclier du Captain Amakna",
+            "Quêtes des justiciers"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "chaille",
+      "title": "Chaille",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Chaille",
+          "sources": [
+            "Webtoon : Lance Dur",
+            "La dernière aventure du comte Lance Dur"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cleophee",
+      "title": "Cléophée",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Cléophée",
+          "sources": [
+            "Série Wakfu : Saison 2"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "comte-harebourg",
+      "title": "Comte Harebourg",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Comte Harebourg",
+          "sources": [
+            "Background officiel",
+            "Wakfu, épisodes spéciaux",
+            "Hugo Frais : Registre du concours agricole",
+            "Baul Punyan : Cognons-nous dans les bois",
+            "Quêtes du dofus des glaces"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cornu-mollu",
+      "title": "Cornu Mollu",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Cornu Mollu",
+          "sources": [
+            "Dofus Manga, tome 15 et suivants",
+            "Manga Ogrest Tome 2"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "crocoburio",
+      "title": "Crocoburio",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Crocoburio",
+          "sources": [
+            "La légende de Crocoburio"
+          ]
+        },
+        {
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR",
+          "pageTitle": "Crocoburio",
+          "sources": [
+            "La légende de Crocoburio"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dark-vlad",
+      "title": "Dark Vlad",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Dark Vlad",
+          "sources": [
+            "Série de quêtes : Vert émeraude",
+            "Manga Dofus : Les Shushus de Rushu"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dieu-osamodas",
+      "title": "Dieu Osamodas",
+      "wikiSources": [
+        {
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR",
+          "pageTitle": "Osamodas",
+          "sources": [
+            "https://wakfu.fandom.com/fr/wiki/Le_Fouet_d'Osamodas",
+            "https://www.dofus.com/fr/mmorpg/actualites/news/289578-place-oktapodas"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "djaul",
+      "title": "Djaul",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Djaul",
+          "sources": [
+            "Acidrik Fenlapanse : L'Horloge Divine de Xélor",
+            "Acidrik Fenlapanse : La Naissance de Bolgrot",
+            "Acidrik Fenlapanse : Les Larmes de la Déesse",
+            "Site du Krosmoz",
+            "Background officiel de Frigost",
+            "Baul Punyan : Cognons-nous dans les bois",
+            "Dofus Mag n°9"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dragon-cochon",
+      "title": "Dragon Cochon",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Dragon Cochon",
+          "sources": [
+            "Le manga Dofus Monster sur le Dragon Cochon.",
+            "Description du marteau \"Kaiser\" en jeu.",
+            "Le PNJ Fwoued que l'on peut rencontrer en jeu devant le labyrinthe du Dragon Cochon."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dramak",
+      "title": "Dramak",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Dramak",
+          "sources": [
+            "Mais qui est Dramak ?",
+            "Quête : Ainsi font les petites marionettes",
+            "Quête : Quelque chose de pourri au Royaume d'Amakna"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "drill",
+      "title": "Drill",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Igôle",
+          "sources": [
+            "Wakfu - Episode HS : Noximilien l'Horloger",
+            "Série Wakfu : Saison 1"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "efrim",
+      "title": "Efrim",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Efrim",
+          "sources": [
+            "Wakfu : Les Gardiens",
+            "Série Wakfu : Saison 4"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "elaine-encre-noir",
+      "title": "Elaine &amp; Encre noir",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Elaine Narrowsmith",
+          "sources": [
+            "BD : Tangomango",
+            "Série : Wakfu (Saison 2)"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "elante",
+      "title": "Élante",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Élante",
+          "sources": [
+            "Série : Bestiale"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ereziah-melkewel",
+      "title": "Ereziah Melkewel",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Ereziah Melkewel",
+          "sources": [
+            "Quête : L'armée des ombres",
+            "Ereziah Melkewel : Journal d'un alchimiste"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fallanster",
+      "title": "Fallanster",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Fallanster",
+          "sources": [
+            "Divers : Artbook T3 p. 90 - article Allister"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ganymede",
+      "title": "Ganymède",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Ganymède",
+          "sources": [
+            "Dialogue du méryde Viviantho"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gein",
+      "title": "Gein",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Gein",
+          "sources": [
+            "Avis de recherche : Gein",
+            "Quête \"Rendez-vous avec la mort\""
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "glip",
+      "title": "Glip",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Baltazar",
+          "sources": [
+            "Série Wakfu",
+            "Histoire des Eliatropes"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "goultard",
+      "title": "Goultard",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Goultard",
+          "sources": [
+            "Court-métrage : Goultard le Barbare",
+            "Manga Dofus, Tome 6",
+            "Site du Krosmoz, page de Goultard (http://www.krosmoz.com/fr/3-primitive/1-genese/82-arty-vald/64-goultard)",
+            "Figurine Krosmaster : Goultard le Barbare",
+            "Manga Dofus HS : Les Shushus de Rushu",
+            "Manga Dofus, Tome 9",
+            "Manga Dofus, Tome 13",
+            "Manga Dofus, Tome 16"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "grougaloragran",
+      "title": "Grougaloragran",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Grougaloragran",
+          "sources": [
+            "Série Wakfu : Saison 1"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "grougalorasalar",
+      "title": "Grougalorasalar",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Grougalorasalar",
+          "sources": [
+            "Totolo : La légende de Crocoburio"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gruffon",
+      "title": "Grufon",
+      "wikiSources": [
+        {
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR",
+          "pageTitle": "Grufon",
+          "sources": [
+            "en:Grufon"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hazieff-taroun",
+      "title": "Hazieff Taroun",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Hazieff Taroun",
+          "sources": [
+            "Quête \"Chaud et froid\""
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hel-munster",
+      "title": "Hel Munster",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Hel Munster",
+          "sources": [
+            "Description des serveurs",
+            "\"La Création d'Objets Magiques pour les Nuls\", par Hel Munster"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "helioboros",
+      "title": "Helioboros",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Helioboros",
+          "sources": [
+            "Serveur Helioboros",
+            "Artbook Dofus Session 2",
+            "Acidrik Fenlapanse : Le Choix des Dieux"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hell-mina",
+      "title": "Hell Mina",
+      "wikiSources": [
+        {
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR",
+          "pageTitle": "Reine Cornue",
+          "sources": [
+            "DofusPourLesNoobs : Quête de Dofus - Le serment de l'ambre (https://www.dofuspourlesnoobs.com/le-serment-de-l-ambre.html)"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hyrkul",
+      "title": "Hyrkul",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Hyrkul",
+          "sources": [
+            "Succès : Blanc Ivoire",
+            "Domen : L'avènement d'Hyrkul",
+            "Manfra : Hyrkul, le Tendancieux"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ibago",
+      "title": "Ibago",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Ibago",
+          "sources": [
+            "Gamakna : Hors Série #2, Spécial background (https://www.ankama.com/gamakna#project/3f0bfabc-7bfc-495a-a6e8-4a62ebde4c44/view/gamaknahs2-fr/article/krosmoz-dolls-fr_gmkhs2)"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ilyzaelle",
+      "title": "Ilyzaelle",
+      "wikiSources": [
+        {
+          "wiki": "krosmoz-en",
+          "wikiLabel": "Krosmoz Wiki EN",
+          "pageTitle": "Forgelance",
+          "sources": [
+            "Dofus MMO dev blog, 2022-11-14 (https://www.dofus.com/en/mmorpg/news/devblog/tickets/1539740-valonia-forgelances)"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "indie-delagrandaventure",
+      "title": "Indie Delagrandaventure",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Indie Delagrandaventure",
+          "sources": [
+            "Série : Aux trésors de Kerubim"
+          ]
+        },
+        {
+          "wiki": "krosmoz-en",
+          "wikiLabel": "Krosmoz Wiki EN",
+          "pageTitle": "Indie Thikovit",
+          "sources": [
+            "Otakia – Indie Delagrandaventure (Dofus) (http://www.otakia.com/57179/dicotakia/personnage/indie-delagrandaventure-dofus-biographie-analyse-resume-kerubim/)"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "jiva",
+      "title": "Jiva",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Jiva",
+          "sources": [
+            "Site officiel du Krosmoz",
+            "Acidrik Fenlapanse : L'horloge divine, La Naissance de Bolgrot, L'aurore Pourpre",
+            "Baul Punyan : Cognons-nous dans les bois"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kali",
+      "title": "Kali",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Kalinka",
+          "sources": [
+            "Mangas Ogrest",
+            "Wakfu : Saison 3"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kanigroula",
+      "title": "Kanigroula",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Kanigroula",
+          "sources": [
+            "Background officiel, la légende de Kanigroula (http://www.dofus.com/fr/mmorpg/actualites/news/415559-legende-kanigroula)"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "katar",
+      "title": "Katar",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Katar",
+          "sources": [
+            "Manga Dofus"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kerubim-crepin",
+      "title": "Kérubim Crépin",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Kerubim Crépin",
+          "sources": [
+            "Quêtes du dofus argenté",
+            "Film Dofus : Julith : livre 1",
+            "Webtoon : Lance-Dur",
+            "Série Dofus : Aux trésors de Kerubim"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "khelebragon",
+      "title": "Khelebragon",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Khelebragon",
+          "sources": [
+            "Quête : l'oiseau du temps"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "klime",
+      "title": "Klime",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Klime",
+          "sources": [
+            "Site du Krosmoz",
+            "Candice Yonéhair : Klime et châtiments"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ladysally",
+      "title": "Ladysally",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Ladysally",
+          "sources": [
+            "Gamakna : Hors Série #2, Spécial background (https://www.ankama.com/gamakna#project/3f0bfabc-7bfc-495a-a6e8-4a62ebde4c44/view/gamaknahs2-fr/article/krosmoz-dolls-fr_gmkhs2)"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lancedur",
+      "title": "Lance Dur",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Lance Dur",
+          "sources": [
+            "Webtoon : Lance Dur",
+            "La dernière aventure du comte Lance Dur"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lokus",
+      "title": "Lokus",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Lokus",
+          "sources": [
+            "Série Wakfu : Saison 4"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lophapharo",
+      "title": "Lophapharo",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Lophapharo",
+          "sources": [
+            "Gamakna : Hors Série #2, Spécial background (https://www.ankama.com/gamakna#project/3f0bfabc-7bfc-495a-a6e8-4a62ebde4c44/view/gamaknahs2-fr/article/krosmoz-dolls-fr_gmkhs2)"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lotie",
+      "title": "Lotie",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Igôle",
+          "sources": [
+            "Wakfu - Episode HS : Noximilien l'Horloger",
+            "Série Wakfu : Saison 1"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lou",
+      "title": "Lou",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Lou",
+          "sources": [
+            "Sérue : Aux trésors de Kerubim"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "luis",
+      "title": "Luis",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Luis",
+          "sources": [
+            "Série Dofus : Aux trésors de Kerubim"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "madagaskan",
+      "title": "Madagaskan",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Madagaskan",
+          "sources": [
+            "Série Wakfu : Saison 4"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "maminala",
+      "title": "Maminala",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Maminala",
+          "sources": [
+            "Gamakna : Hors Série #2, Spécial background (https://www.ankama.com/gamakna#project/3f0bfabc-7bfc-495a-a6e8-4a62ebde4c44/view/gamaknahs2-fr/article/krosmoz-dolls-fr_gmkhs2)"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "maude",
+      "title": "Maude",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Dramak",
+          "sources": [
+            "Mais qui est Dramak ?",
+            "Quête : Ainsi font les petites marionettes",
+            "Quête : Quelque chose de pourri au Royaume d'Amakna"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "medoroziam",
+      "title": "Médoroziam",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Medoroziam",
+          "sources": [
+            "Le Carnet de Fécaline la Sage - L'âge des Dofus - Introduction [ou Artbook T2 p.44]",
+            "Site du Krosmoz - L'âge primitif - Le monde des Dix: Dieux, Terre et Aventuriers - Le retour à la vie.",
+            "Kroshop - Goultard le Barbare."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "menalt",
+      "title": "Ménalt",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Ménalt",
+          "sources": [
+            "Acidrik Fenlapanse : L'aurore Pourpre",
+            "Quête : Le prêtre et la tête de Ménalt"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mica",
+      "title": "Mica",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Igôle",
+          "sources": [
+            "Wakfu - Episode HS : Noximilien l'Horloger",
+            "Série Wakfu : Saison 1"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "missiz-frizz",
+      "title": "Missiz Frizz",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Missiz Frizz",
+          "sources": [
+            "Site du krosmoz",
+            "Missiz Frizz : Moi, Missiz Frizz"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "moon",
+      "title": "Moon",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Moon",
+          "sources": [
+            "Quête de l'île de Moon",
+            "Dofus Time : Histoires et légendes de Moon (https://www.youtube.com/watch?v=S1sxc594Ltc)"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mouche",
+      "title": "Mouche",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Mouche",
+          "sources": [
+            "Webtoon : Lance Dur",
+            "La dernière aventure du comte Lance Dur"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "nileza",
+      "title": "Nileza",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Nileza",
+          "sources": [
+            "Site du Krosmoz",
+            "Nileza : En quête d'immortalité"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "nomekop",
+      "title": "Nomekop",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Nomekop",
+          "sources": [
+            "Dofus Monster 5 : Nomekop",
+            "Quête : Les bandits de Cania"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "nora",
+      "title": "Nora",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Nora",
+          "sources": [
+            "Wakfu : Les Gardiens",
+            "Série Wakfu : Saison 4"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ogrest",
+      "title": "Ogrest",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Ogrest",
+          "sources": [
+            "Article sur Ogrest à partir de la série Wakfu (http://fr.wakfu.wikia.com/wiki/Ogrest), sur WikiWakfu",
+            "Le Chaos d'Ogrest (http://www.krosmoz.com/fr/5-wakfu/11-cataclysme-renouveau/89-chaos-ogrest), site du Krosmoz",
+            "Ogrest (wakfu) (http://www.otakia.com/28944/dicotakia/personnage/ogrest-wakfu-dofus/), site Otakia",
+            "Gamakna n°3 (https://www.ankama.com/gamakna#project/3f0bfabc-7bfc-495a-a6e8-4a62ebde4c44/view/gamakna3-fr/article/dofus-pets-otomai_gmk3)",
+            "OAV - Ogrest, la légende (https://www.youtube.com/watch?v=YhBxIUQ-joU)"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ombre",
+      "title": "Ombre",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Ombre",
+          "sources": [
+            "Quête : L'armée des ombres"
+          ]
+        },
+        {
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR",
+          "pageTitle": "Ombre",
+          "sources": [
+            "Quête : L'armée des ombres"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "orgonax",
+      "title": "Orgonax",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Eliatropes",
+          "sources": [
+            "Manga : Wakfu",
+            "Série : Wakfu (saison 2)"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "oropo",
+      "title": "Oropo",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Oropo",
+          "sources": [
+            "Série : Wakfu Saison 3"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "oto-mustam",
+      "title": "Oto Mustam",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Oto Mustam",
+          "sources": [
+            "Quêtes Brâkmariennes"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "otomai",
+      "title": "Otomaï",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Otomaï",
+          "sources": [
+            "dofus.com, statut des serveurs, Otomaï.",
+            "Dialogues d'Otomaï IG",
+            "Gamakna n°3 (https://www.ankama.com/gamakna#project/3f0bfabc-7bfc-495a-a6e8-4a62ebde4c44/view/gamakna3-fr/article/dofus-pets-otomai_gmk3)"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ouronigride",
+      "title": "Ouronigride",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Ouronigride",
+          "sources": [
+            "Serveur Helioboros",
+            "Acidrik Fenlapanse : Le Choix des Dieux",
+            "Artbook Dofus Session 2"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "padgref-demoel",
+      "title": "Padgref Demoël",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Padgref Demoël",
+          "sources": [
+            "Avis de recherche"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pepavara",
+      "title": "Pepavara",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Pepavara",
+          "sources": [
+            "Gamakna : Hors Série #2, Spécial background (https://www.ankama.com/gamakna#project/3f0bfabc-7bfc-495a-a6e8-4a62ebde4c44/view/gamaknahs2-fr/article/krosmoz-dolls-fr_gmkhs2)"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "phaeris",
+      "title": "Phaeris le puissant",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Phaéris",
+          "sources": [
+            "Série Wakfu : Saison 2"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "prince-adale",
+      "title": "Prince Adale",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Adale",
+          "sources": [
+            "Wakfu Saison 2"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "prince-de-brakmar",
+      "title": "Prince de Brakmar",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Brâkmar",
+          "sources": [
+            "[1] Acidrik Fenlapanse, Fragments retrouvés : l'Aurore Pourpre partie I",
+            "[2] Wally Elconom, Voyager sans jamais perdre le nord, tome 1, p.24",
+            "Dofus Mag 9",
+            "[3] Quête \"La Bête Intérieure\"",
+            "Site Officiel : Optez pour Brâkmar"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "prysmaradoth",
+      "title": "Prysmaradoth",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Prysmaradoth",
+          "sources": [
+            "Succès du dofus émeraude",
+            "Les Pics de Sacrieur",
+            "Roman Dofus tome 4: la Pyramide OcreCatégorie:Dragons"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raval",
+      "title": "Raval",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Raval",
+          "sources": [
+            "Acidrik Fenlapanse : L'Aurore Pourpre",
+            "Site du Krosmoz"
+          ]
+        },
+        {
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR",
+          "pageTitle": "Raval",
+          "sources": [
+            "Acidrik Fenlapanse : L'Aurore Pourpre",
+            "Site du Krosmoz"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "razeriane",
+      "title": "Razeriane",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Razeriane",
+          "sources": [
+            "Gamakna : Hors Série #2, Spécial background (https://www.ankama.com/gamakna#project/3f0bfabc-7bfc-495a-a6e8-4a62ebde4c44/view/gamaknahs2-fr/article/krosmoz-dolls-fr_gmkhs2)"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "roi-osamodas",
+      "title": "Roi Osamodas",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Roi Osamodas",
+          "sources": [
+            "Webtoon Wakfu : La Grande Vague"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ruel-stroud",
+      "title": "Ruel Stroud",
+      "wikiSources": [
+        {
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR",
+          "pageTitle": "Ruel Stroud",
+          "sources": [
+            "en:Ruel_Stroud"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rushu",
+      "title": "Rushu",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Rushu",
+          "sources": [
+            "Site du Krosmoz",
+            "Acidrik Fenlapanse : Fragments retrouvés",
+            "Wally Elconom : Voyager sans jamais perdre le nord",
+            "Série Wakfu : Saison 2"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "silouate",
+      "title": "Silouate",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Silouate",
+          "sources": [
+            "Dofus Mag 9, p. 8-9, article rédigé par Théomal de l'équipe Ankama.",
+            "Description des serveurs",
+            "Artbook Dofus T3",
+            "Légende Brâkmarienne",
+            "Oshimo Li'Kross Babine — Croum, bien l'élever",
+            "Poudre de Créatoune"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "silvosse",
+      "title": "Silvosse",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Silvosse",
+          "sources": [
+            "Description des serveurs",
+            "Malvablog",
+            "Quête \"L'art de la langue de bois\"."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sylargh",
+      "title": "Sylargh",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Sylargh",
+          "sources": [
+            "Le vilain petit Sylargh",
+            "Background officiel"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "terrakourial",
+      "title": "Terrakourial",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Terrakourial",
+          "sources": [
+            "Dofus Mag 1 et 6"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "thanatena",
+      "title": "Thanatena",
+      "wikiSources": [
+        {
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR",
+          "pageTitle": "Thanatena",
+          "sources": [
+            "Son nom est une référence à Thanatos, personnification de la mort dans la mythologie grecque et à Athéna, déesse de la Sagesse dans la même mythologie."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "toross-mordal",
+      "title": "Toross Mordal",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Toross Mordal",
+          "sources": [
+            "Série Wakfu : Saison 4"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "uk-not-allag",
+      "title": "Uk’Not’Allag",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Uk'Not'Allag",
+          "sources": [
+            "Quêtes d'Alignements",
+            "Dialogue avec le Méryde Sebsokk (18 descendre)",
+            "Le Carnet de Fécaline la Sage - Chapitres IV, V, VI, VII, VIII, IX, X, XI et XII [Artbook T2 p. 50 à 63]"
+          ]
+        },
+        {
+          "wiki": "krosmoz-fr",
+          "wikiLabel": "Wiki Krosmoz FR",
+          "pageTitle": "Uk'Not'Allag",
+          "sources": [
+            "Le Carnet de Fécaline la Sage - Chapitres IV, V, VI, VII, VIII, IX, X, XI et XII [Artbook T2 p. 50 à 63]",
+            "Dialogue avec le Méryde Sebsokk (18 descendre)"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "vil-smisse",
+      "title": "Vil Smisse",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Vil Smisse",
+          "sources": [
+            "Manga Dofus",
+            "Remington Smisse, Tome 1",
+            "Quêtes de Srambad",
+            "Site du Krosmoz"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "volkaragnar",
+      "title": "Volkaragnar",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Volkaragnar",
+          "sources": [
+            "Quête : Le fléau de Burin",
+            "Quête : De Brikke et de Brokke"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "wa-wabbit",
+      "title": "Wa Wabbit",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Wa wabbit",
+          "sources": [
+            "Quêtes wabbits",
+            "Dofus Monster : Wa Wabbit",
+            "L'exode des wabbits"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "xav-le-boulanger",
+      "title": "Xav le Boulanger",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Professeur Xa",
+          "sources": [
+            "Frigost reloaded : Kolosso"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "yopo",
+      "title": "Yôpo",
+      "wikiSources": [
+        {
+          "wiki": "dofus-rp",
+          "wikiLabel": "Wiki Role Play Dofus",
+          "pageTitle": "Yôpo",
+          "sources": [
+            "Gamakna : Hors Série #2, Spécial background (https://www.ankama.com/gamakna#project/3f0bfabc-7bfc-495a-a6e8-4a62ebde4c44/view/gamaknahs2-fr/article/krosmoz-dolls-fr_gmkhs2)"
+          ]
+        }
+      ]
+    }
+  ]
+}

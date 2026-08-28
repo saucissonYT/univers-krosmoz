@@ -46,7 +46,6 @@
     { title: 'Waven', href: 'waven-jeu', image: '../../assets/oeuvres/waven-jeu.webp', type: 'MMO', era: 'waven' },
     { title: 'Lancedur', href: 'lancedur', image: '../../assets/oeuvres/lancedur.webp', type: 'Série / film', era: 'waven' },
     { title: 'Bestiale', href: 'bestiale', image: '../../assets/oeuvres/bestiale.webp', type: 'Série / film', era: 'waven' },
-    { title: 'Waven - Série animée', href: 'histoire-ere-piraterie', image: '../../assets/histoire/illustrations/ere-piraterie.webp', type: 'Série / film', era: 'waven' }
   ];
 
   const eraLabels = {

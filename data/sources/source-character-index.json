@@ -1,0 +1,7769 @@
+{
+  "generatedAt": "2026-08-27T06:01:27.891Z",
+  "note": "Index normalisé des sources officielles et des personnages, groupes ou régions associés, préparé pour les futures fiches.",
+  "sources": [
+    {
+      "source": "[1] Acidrik Fenlapanse, Fragments retrouvés: l'Aurore Pourpre partie I, texte officiel Ankama",
+      "characters": [
+        {
+          "title": "Prince de Brakmar",
+          "slug": "prince-de-brakmar",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Acidrik Fenlapanse: Fragments retrouvés, texte officiel Ankama",
+      "characters": [
+        {
+          "title": "Rushu",
+          "slug": "rushu",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Rushu",
+          "slug": "rushu",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Acidrik Fenlapanse: L'aurore Pourpre, texte officiel Ankama",
+      "characters": [
+        {
+          "title": "Ménalt",
+          "slug": "menalt",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ménalt",
+          "slug": "menalt",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Acidrik Fenlapanse: L'Aurore Pourpre, texte officiel Ankama",
+      "characters": [
+        {
+          "title": "Raval",
+          "slug": "raval",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Raval",
+          "slug": "raval",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Acidrik Fenlapanse: L'Horloge Divine de Xélor, texte officiel Ankama",
+      "characters": [
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "onSite": true
+        },
+        {
+          "title": "Protecteurs",
+          "slug": "protecteurs",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "Acidrik Fenlapanse: L'horloge divine, La Naissance de Bolgrot, L'aurore Pourpre, texte officiel Ankama",
+      "characters": [
+        {
+          "title": "Jiva",
+          "slug": "jiva",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Jiva",
+          "slug": "jiva",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Acidrik Fenlapanse: La Naissance de Bolgrot, texte officiel Ankama",
+      "characters": [
+        {
+          "title": "Bolgrot",
+          "slug": "bolgrot",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Bolgrot",
+          "slug": "bolgrot",
+          "onSite": true
+        },
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "onSite": true
+        },
+        {
+          "title": "Protecteurs",
+          "slug": "protecteurs",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "Acidrik Fenlapanse: Le Choix des Dieux, texte officiel Ankama",
+      "characters": [
+        {
+          "title": "Helioboros",
+          "slug": "helioboros",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Helioboros",
+          "slug": "helioboros",
+          "onSite": true
+        },
+        {
+          "title": "Ouronigride",
+          "slug": "ouronigride",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ouronigride",
+          "slug": "ouronigride",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Acidrik Fenlapanse: Le temps des Dragons, Le Temps des Dofus, La Naissance de Bolgrot, texte officiel Ankama",
+      "characters": [
+        {
+          "title": "Aguabrial",
+          "slug": "aguabrial",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Aguabrial",
+          "slug": "aguabrial",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Acidrik Fenlapanse: Les Larmes de la Déesse, texte officiel Ankama",
+      "characters": [
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "onSite": true
+        },
+        {
+          "title": "Protecteurs",
+          "slug": "protecteurs",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "Almanax, 17 Septange",
+      "characters": [
+        {
+          "title": "Brouce Boulgoure",
+          "slug": "brouce-boulgoure",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Brouce Boulgoure",
+          "slug": "brouce-boulgoure",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Almanax, Almanax - 4 Septange",
+      "characters": [
+        {
+          "title": "Deudoiné",
+          "slug": "deudoine",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "Almanax, contenu officiel DOFUS, Ankama Games",
+      "characters": [
+        {
+          "title": "Brumaire",
+          "slug": "brumaire",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Hécate",
+          "slug": "hecate",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Jiva",
+          "slug": "jiva",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Gardiens des Mois",
+          "slug": "gardiens-des-mois",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Mérydes",
+          "slug": "merydes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Maïmane",
+          "slug": "maimane",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ménalt",
+          "slug": "menalt",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Pouchecot",
+          "slug": "pouchecot",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Raval",
+          "slug": "raval",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Rosal",
+          "slug": "rosal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Silouate",
+          "slug": "silouate",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Silvosse",
+          "slug": "silvosse",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Solar",
+          "slug": "solar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Sumens",
+          "slug": "sumens",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ulgrude",
+          "slug": "ulgrude",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Artbook DOFUS 2.0: Frigost, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "onSite": true
+        },
+        {
+          "title": "Frigost",
+          "slug": "frigost",
+          "kind": "region",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Artbook DOFUS Session 2, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Helioboros",
+          "slug": "helioboros",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Helioboros",
+          "slug": "helioboros",
+          "onSite": true
+        },
+        {
+          "title": "Ouronigride",
+          "slug": "ouronigride",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ouronigride",
+          "slug": "ouronigride",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Artbook DOFUS Session 2, p. 44",
+      "characters": [
+        {
+          "title": "Medoroziam",
+          "slug": "medoroziam",
+          "onSite": true
+        },
+        {
+          "title": "Médoroziam",
+          "slug": "medoroziam",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Artbook DOFUS Session 2, p. 49-59",
+      "characters": [
+        {
+          "title": "Allister",
+          "slug": "allister",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Allister",
+          "slug": "allister",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Artbook DOFUS Session 2, p. 50 à 63",
+      "characters": [
+        {
+          "title": "Uk'Not'Allag",
+          "slug": "uknotallag",
+          "onSite": false
+        },
+        {
+          "title": "Uk’Not’Allag",
+          "slug": "uk-not-allag",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Artbook DOFUS Session 3, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Silouate",
+          "slug": "silouate",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Silouate",
+          "slug": "silouate",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Artbook DOFUS Session 3, p. 90",
+      "characters": [
+        {
+          "title": "Allister",
+          "slug": "allister",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Allister",
+          "slug": "allister",
+          "onSite": true
+        },
+        {
+          "title": "Fallanster",
+          "slug": "fallanster",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Fallanster",
+          "slug": "fallanster",
+          "onSite": true
+        },
+        {
+          "title": "Haraquiri",
+          "slug": "haraquiri",
+          "onSite": false
+        },
+        {
+          "title": "Rocco Fidelio",
+          "slug": "rocco-fidelio",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "Baul Punyan: Cognons-nous dans les bois, texte officiel Ankama",
+      "characters": [
+        {
+          "title": "Comte Harebourg",
+          "slug": "comte-harebourg",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Comte Harebourg",
+          "slug": "comte-harebourg",
+          "onSite": true
+        },
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "onSite": true
+        },
+        {
+          "title": "Jiva",
+          "slug": "jiva",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Jiva",
+          "slug": "jiva",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Bestiale, récit du Krosmoz, Ankama",
+      "characters": [
+        {
+          "title": "Coqueline",
+          "slug": "coqueline",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Élante",
+          "slug": "elante",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Karn",
+          "slug": "karn",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Nimoda",
+          "slug": "nimoda",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Yrehn",
+          "slug": "yrehn",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Candice Yonéhair: Klime et châtiments, texte officiel Ankama",
+      "characters": [
+        {
+          "title": "Bowisse",
+          "slug": "bowisse",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Klime",
+          "slug": "klime",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Klime",
+          "slug": "klime",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Cire Momore, webtoon, Ankama / Allskreen",
+      "characters": [
+        {
+          "title": "Cire Momore",
+          "slug": "cire-momore",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Ouginaks",
+          "slug": "ouginaks",
+          "kind": "groupe",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Dofus Arena, jeu vidéo, Ankama Games",
+      "characters": [
+        {
+          "title": "Dieu Xélor",
+          "slug": "dieu-xelor",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Shushus",
+          "slug": "shushus",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Minuit",
+          "slug": "minuit",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Rushu",
+          "slug": "rushu",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS Mag, Ankama Presse",
+      "characters": [
+        {
+          "title": "Les Mérydes",
+          "slug": "merydes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Mahiya",
+          "slug": "mahiya",
+          "onSite": false
+        },
+        {
+          "title": "Mérydes",
+          "slug": "merydes",
+          "onSite": false
+        },
+        {
+          "title": "Prince de Brakmar",
+          "slug": "prince-de-brakmar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Silouate",
+          "slug": "silouate",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Silouate",
+          "slug": "silouate",
+          "onSite": true
+        },
+        {
+          "title": "Terrakourial",
+          "slug": "terrakourial",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Terrakourial",
+          "slug": "terrakourial",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS Mag, n°9, Ankama Presse",
+      "characters": [
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Dofus Monster 10, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Ali Grothor",
+          "slug": "ali-grothor",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "Dofus Monster 12: Moon, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Le Chouque",
+          "slug": "le-chouque",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "Dofus Monster 5: Nomekop, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Edasse",
+          "slug": "edasse",
+          "onSite": false
+        },
+        {
+          "title": "Eratz",
+          "slug": "eratz",
+          "onSite": false
+        },
+        {
+          "title": "Ghimgam",
+          "slug": "ghimgam",
+          "onSite": false
+        },
+        {
+          "title": "Nomekop",
+          "slug": "nomekop",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Dofus Monster 7: Sphincter Cell, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Sphincter Cell",
+          "slug": "sphincter-cell",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "Dofus Monster 7: Zatoïshwan, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Zatoïshwan",
+          "slug": "zatoishwan",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "Dofus Monster sur le Dragon Cochon, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Dragon Cochon",
+          "slug": "dragon-cochon",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Dofus Monster Tome 3, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Clustus",
+          "slug": "clustus",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "Dofus Monster, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Brumen Tinctorias",
+          "slug": "brumen-tinctorias",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Chêne Mou",
+          "slug": "chene-mou",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dodge",
+          "slug": "dodge",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dragon Cochon",
+          "slug": "dragon-cochon",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Pandawas",
+          "slug": "pandawas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Léthaline Sigisbul",
+          "slug": "lethaline-sigisbul",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Minuit",
+          "slug": "minuit",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Moon",
+          "slug": "moon",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Nomekop",
+          "slug": "nomekop",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Silvosse",
+          "slug": "silvosse",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Wa Wabbit",
+          "slug": "wa-wabbit",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Dofus Monster: Brumen Tinctorias, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Brumen Tinctorias",
+          "slug": "brumen-tinctorias",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Brumen Tinctorias",
+          "slug": "brumen-tinctorias",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Dofus Monster: Bworker, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Bworker",
+          "slug": "bworker",
+          "onSite": false
+        },
+        {
+          "title": "Krazybwork",
+          "slug": "krazybwork",
+          "onSite": false
+        },
+        {
+          "title": "Mori Arty",
+          "slug": "mori-arty",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "Dofus Monster: Wa Wabbit, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Wa Wabbit",
+          "slug": "wa-wabbit",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Dofus Monster: Zatoïshwan, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Daïgoro",
+          "slug": "daigoro",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, avis de recherche « Gein »",
+      "characters": [
+        {
+          "title": "Gein",
+          "slug": "gein",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Gein",
+          "slug": "gein",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, description des serveurs",
+      "characters": [
+        {
+          "title": "Hel Munster",
+          "slug": "hel-munster",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Hel Munster",
+          "slug": "hel-munster",
+          "onSite": true
+        },
+        {
+          "title": "Kuri",
+          "slug": "kuri",
+          "onSite": false
+        },
+        {
+          "title": "Silouate",
+          "slug": "silouate",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Silouate",
+          "slug": "silouate",
+          "onSite": true
+        },
+        {
+          "title": "Silvosse",
+          "slug": "silvosse",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Silvosse",
+          "slug": "silvosse",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, description du marteau \"Kaiser\" en jeu",
+      "characters": [
+        {
+          "title": "Dragon Cochon",
+          "slug": "dragon-cochon",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, description serveur alma",
+      "characters": [
+        {
+          "title": "Alma",
+          "slug": "alma",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, dialogue avec le Méryde Sebsokk (18 descendre)",
+      "characters": [
+        {
+          "title": "Uk'Not'Allag",
+          "slug": "uknotallag",
+          "onSite": false
+        },
+        {
+          "title": "Uk’Not’Allag",
+          "slug": "uk-not-allag",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, dialogue avec le PNJ",
+      "characters": [
+        {
+          "title": "Ernesto Rouste",
+          "slug": "ernesto-rouste",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, dialogue avec Rish Claymore en jeu",
+      "characters": [
+        {
+          "title": "Rish Claymore",
+          "slug": "rish-claymore",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, dialogue de Kimykay",
+      "characters": [
+        {
+          "title": "Maurice",
+          "slug": "maurice",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, dialogue de PNJ, livre",
+      "characters": [
+        {
+          "title": "Wally Elconom",
+          "slug": "wally-elconom",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, dialogue de Tasmalin",
+      "characters": [
+        {
+          "title": "Craqueleurs",
+          "slug": "craqueleurs",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, dialogue de théodoran Ax",
+      "characters": [
+        {
+          "title": "Craqueleurs",
+          "slug": "craqueleurs",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, dialogue des mérydes",
+      "characters": [
+        {
+          "title": "Mazic",
+          "slug": "mazic",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, dialogue du méryde Viviantho",
+      "characters": [
+        {
+          "title": "Ganymède",
+          "slug": "ganymede",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, dialogue du PNJ au temple Xélor",
+      "characters": [
+        {
+          "title": "Doro le Blak",
+          "slug": "doro-le-blak",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, dialogue PNJ",
+      "characters": [
+        {
+          "title": "Firmin Tassion",
+          "slug": "firmin-tassion",
+          "onSite": false
+        },
+        {
+          "title": "Rotabla",
+          "slug": "rotabla",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, dialogue pnj Bad Aboum",
+      "characters": [
+        {
+          "title": "Bad Aboum",
+          "slug": "bad-aboum",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, dialogue Truffo",
+      "characters": [
+        {
+          "title": "Truffo",
+          "slug": "truffo",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, dialogues d'Otomaï IG",
+      "characters": [
+        {
+          "title": "Otomaï",
+          "slug": "otomai",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Otomaï",
+          "slug": "otomai",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, dialogues de PNJ",
+      "characters": [
+        {
+          "title": "Bworker",
+          "slug": "bworker",
+          "onSite": false
+        },
+        {
+          "title": "Bworkie",
+          "slug": "bworkie",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, dialogues PNJ",
+      "characters": [
+        {
+          "title": "Mori Arty",
+          "slug": "mori-arty",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "Dofus, livre I: Julith, long métrage, Ankama Animations, 2016",
+      "characters": [
+        {
+          "title": "Atcham Crépin",
+          "slug": "atcham-crepin",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Bakara Jurgen",
+          "slug": "bakara-jurgen",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dardondakal",
+          "slug": "dardondakal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Grougalorasalar",
+          "slug": "grougalorasalar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Jahash Jurgen",
+          "slug": "jahash-jurgen",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Joris Jurgen",
+          "slug": "joris-jurgen",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Julith Abigor",
+          "slug": "julith-abigor",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Kérubim Crépin",
+          "slug": "kerubim-crepin",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Khan Karkass",
+          "slug": "khan-karkass",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Bontariens",
+          "slug": "bontariens",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Brakmariens",
+          "slug": "brakmariens",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Huppermages",
+          "slug": "huppermages",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Lilotte",
+          "slug": "lilotte",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Dofus, manga, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Aguabrial",
+          "slug": "aguabrial",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Arty",
+          "slug": "arty",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Brumaire",
+          "slug": "brumaire",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Cornu Mollu",
+          "slug": "cornu-mollu",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Crail",
+          "slug": "crail",
+          "onSite": false
+        },
+        {
+          "title": "Dark Vlad",
+          "slug": "dark-vlad",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dark Vlad",
+          "slug": "dark-vlad",
+          "onSite": true
+        },
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dodge",
+          "slug": "dodge",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Draconiros",
+          "slug": "draconiros",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "onSite": true
+        },
+        {
+          "title": "Grougalorasalar",
+          "slug": "grougalorasalar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Homar Chérif",
+          "slug": "homar-cherif",
+          "onSite": false
+        },
+        {
+          "title": "Hyrkul",
+          "slug": "hyrkul",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ignemikhal",
+          "slug": "ignemikhal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Karibd et Silar",
+          "slug": "karibd-et-silar",
+          "onSite": false
+        },
+        {
+          "title": "Katar",
+          "slug": "katar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Katar",
+          "slug": "katar",
+          "onSite": true
+        },
+        {
+          "title": "Lacrima",
+          "slug": "lacrima",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Fécas",
+          "slug": "fecas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Shushus",
+          "slug": "shushus",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Lily (eniripsa)",
+          "slug": "lily-eniripsa",
+          "onSite": false
+        },
+        {
+          "title": "Ombrage",
+          "slug": "ombrage",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Pym Eoliath",
+          "slug": "pym-eoliath",
+          "onSite": false
+        },
+        {
+          "title": "Rushu",
+          "slug": "rushu",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Shushus",
+          "slug": "shushus",
+          "onSite": false
+        },
+        {
+          "title": "Tristepin de Percedal",
+          "slug": "tristepin",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Vil Smisse",
+          "slug": "vil-smisse",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Vil Smisse",
+          "slug": "vil-smisse",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Dofus, manga, tome 1, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Frank Lee Bruce",
+          "slug": "frank-lee-bruce",
+          "onSite": false
+        },
+        {
+          "title": "Kuri",
+          "slug": "kuri",
+          "onSite": false
+        },
+        {
+          "title": "Mylaise",
+          "slug": "mylaise",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "Dofus, manga, tome 11, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Sphincter Cell",
+          "slug": "sphincter-cell",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "Dofus, manga, tome 13, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Dofus, manga, tome 15, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Cornu Mollu",
+          "slug": "cornu-mollu",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Cornu Mollu",
+          "slug": "cornu-mollu",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Dofus, manga, tome 16, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Dofus, manga, tome 19, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Clustus",
+          "slug": "clustus",
+          "onSite": false
+        },
+        {
+          "title": "Groukakoss",
+          "slug": "groukakoss",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "Dofus, manga, tome 5, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Ewesson Smisse",
+          "slug": "ewesson-smisse",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "Dofus, manga, tome 6, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Dofus, manga, tome 9, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, MMORPG, Ankama Games",
+      "characters": [
+        {
+          "title": "Abysses de Sufokia",
+          "slug": "abysses-sufokia",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Aerafal",
+          "slug": "aerafal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Aguabrial",
+          "slug": "aguabrial",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Allister",
+          "slug": "allister",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Amakna",
+          "slug": "amakna",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Amayiro",
+          "slug": "amayiro",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Archipel de Vulkania",
+          "slug": "vulkania",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Arty",
+          "slug": "arty",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Astrub",
+          "slug": "astrub",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Atcham Crépin",
+          "slug": "atcham-crepin",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Bakara Jurgen",
+          "slug": "bakara-jurgen",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Balance Krosmique",
+          "slug": "balance-krosmique",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Bellodana",
+          "slug": "bellodana",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Bethel Akarna",
+          "slug": "bethel-akarna",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Bilbyza",
+          "slug": "bilbyza",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Bolgrot",
+          "slug": "bolgrot",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Bonta",
+          "slug": "bonta",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Bowisse",
+          "slug": "bowisse",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Brakmar",
+          "slug": "brakmar",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Brouce Boulgoure",
+          "slug": "brouce-boulgoure",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Brumaire",
+          "slug": "brumaire",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Brumen Tinctorias",
+          "slug": "brumen-tinctorias",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Bump",
+          "slug": "bump",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Captain Amakna",
+          "slug": "captain-amakna",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Chêne Mou",
+          "slug": "chene-mou",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Comte Harebourg",
+          "slug": "comte-harebourg",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Coqueline",
+          "slug": "coqueline",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Cornu Mollu",
+          "slug": "cornu-mollu",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Crocoburio",
+          "slug": "crocoburio",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Crocuzko",
+          "slug": "crocuzko",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Croulaklakoss",
+          "slug": "croulaklakoss",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dame Echo",
+          "slug": "echo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Danathor",
+          "slug": "danathor",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dardondakal",
+          "slug": "dardondakal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dark Vlad",
+          "slug": "dark-vlad",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dathura",
+          "slug": "dathura",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Déesse Cra",
+          "slug": "deesse-cra",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Déesse Éniripsa",
+          "slug": "deesse-eniripsa",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Déesse Féca",
+          "slug": "deesse-feca",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Déesse Panda",
+          "slug": "deesse-panda",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Déesse Sacrieur",
+          "slug": "deesse-sacrieur",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Écaflip",
+          "slug": "dieu-ecaflip",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Énutrof",
+          "slug": "dieu-enutrof",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Iop",
+          "slug": "dieu-iop",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Osamodas",
+          "slug": "dieu-osamodas",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Ouginak",
+          "slug": "dieu-ouginak",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Sadida",
+          "slug": "dieu-sadida",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Sram",
+          "slug": "dieu-sram",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Xélor",
+          "slug": "dieu-xelor",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dimension Obscure",
+          "slug": "dimension-obscure",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dodge",
+          "slug": "dodge",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Draconiros",
+          "slug": "draconiros",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Draegnerys",
+          "slug": "draegnerys",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dragon Cochon",
+          "slug": "dragon-cochon",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dramak",
+          "slug": "dramak",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ecaflipus",
+          "slug": "ecaflipus",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Ecaron",
+          "slug": "ecaron",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Enutrosor",
+          "slug": "enutrosor",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Ereziah Melkewel",
+          "slug": "ereziah-melkewel",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Externam",
+          "slug": "externam",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Fallanster",
+          "slug": "fallanster",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Foire du Trool",
+          "slug": "foire-du-trool",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Frigost",
+          "slug": "frigost",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Galanthe",
+          "slug": "galanthe",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ganymède",
+          "slug": "ganymede",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Gargandyas",
+          "slug": "gargandyas",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Gargoylone",
+          "slug": "gargoylone",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Gein",
+          "slug": "gein",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Grand Dragon",
+          "slug": "grand-dragon",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Gresgaoulian",
+          "slug": "gresgaoulian",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Grougalorasalar",
+          "slug": "grougalorasalar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Hazieff Taroun",
+          "slug": "hazieff-taroun",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Hécate",
+          "slug": "hecate",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Hel Munster",
+          "slug": "hel-munster",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Helioboros",
+          "slug": "helioboros",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Hell Mina",
+          "slug": "hell-mina",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Henual",
+          "slug": "henual",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Hogmeiser",
+          "slug": "hogmeiser",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Hormonde",
+          "slug": "hormonde",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Hyrkul",
+          "slug": "hyrkul",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ibago",
+          "slug": "ibago",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ignemikhal",
+          "slug": "ignemikhal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Île aux Moines",
+          "slug": "ile-aux-moines",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Île d'Otomaï",
+          "slug": "ile-otomai",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Île de Moon",
+          "slug": "ile-moon",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Île de Nowel",
+          "slug": "ile-nowel",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Île de Rok",
+          "slug": "ile-de-rok",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Île des Brumes",
+          "slug": "ile-des-brumes",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Île des Wabbits",
+          "slug": "ile-wabbits",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Île du Minotoror",
+          "slug": "ile-minotoror",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Ilyzaelle",
+          "slug": "ilyzaelle",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Imagirorukam",
+          "slug": "imagirorukam",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Incarnam",
+          "slug": "incarnam",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Indie Delagrandaventure",
+          "slug": "indie-delagrandaventure",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Jahash Jurgen",
+          "slug": "jahash-jurgen",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Jiva",
+          "slug": "jiva",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Joris Jurgen",
+          "slug": "joris-jurgen",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Julith Abigor",
+          "slug": "julith-abigor",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Kali",
+          "slug": "kali",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Kanigroula",
+          "slug": "kanigroula",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Katar",
+          "slug": "katar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Katrepat",
+          "slug": "katrepat",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Kérubim Crépin",
+          "slug": "kerubim-crepin",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Khan Karkass",
+          "slug": "khan-karkass",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Khelebragon",
+          "slug": "khelebragon",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Klime",
+          "slug": "klime",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Kolizéum",
+          "slug": "kolizeum",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Kouto Smisse",
+          "slug": "kouto-smisse",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "La Déesse Éliatrope",
+          "slug": "grande-deesse-eliatrope",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Lacrima",
+          "slug": "lacrima",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ladysally",
+          "slug": "ladysally",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les 4 Cavaliers de l'Eliocalypse",
+          "slug": "cavaliers-eliocalypse",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Bontariens",
+          "slug": "bontariens",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Brakmariens",
+          "slug": "brakmariens",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Crâs",
+          "slug": "cras",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Démons",
+          "slug": "demons",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Dieux",
+          "slug": "dieux",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Dragons",
+          "slug": "dragons",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Écaflips",
+          "slug": "ecaflips",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Éliotropes",
+          "slug": "eliotropes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Éniripsas",
+          "slug": "eniripsas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Énutrofs",
+          "slug": "enutrofs",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Fécas",
+          "slug": "fecas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Forgelances",
+          "slug": "forgelances",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Gardiens des Mois",
+          "slug": "gardiens-des-mois",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Huppermages",
+          "slug": "huppermages",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Iops",
+          "slug": "iops",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Mérydes",
+          "slug": "merydes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Multiman",
+          "slug": "multiman",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Osamodas",
+          "slug": "osamodas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Ouginaks",
+          "slug": "ouginaks",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Pandawas",
+          "slug": "pandawas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Poupées de Sadida",
+          "slug": "poupees-de-sadida",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Roublards",
+          "slug": "roublards",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Sacrieurs",
+          "slug": "sacrieurs",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Sadidas",
+          "slug": "sadidas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Shushus",
+          "slug": "shushus",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Srams",
+          "slug": "srams",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Steamers",
+          "slug": "steamers",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Voyageurs Dimensionnels",
+          "slug": "voyageurs-dimensionnels",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Xélors",
+          "slug": "xelors",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Zobals",
+          "slug": "zobals",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Léthaline Sigisbul",
+          "slug": "lethaline-sigisbul",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Lilotte",
+          "slug": "lilotte",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Lophapharo",
+          "slug": "lophapharo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Lou",
+          "slug": "lou",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Luis",
+          "slug": "luis",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Maïmane",
+          "slug": "maimane",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Major Qiu",
+          "slug": "major-qiu",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Maminala",
+          "slug": "maminala",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Maskemane",
+          "slug": "maskemane",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Médoroziam",
+          "slug": "medoroziam",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ménalt",
+          "slug": "menalt",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Mer d'Asse",
+          "slug": "mer-dasse",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Mériana",
+          "slug": "meriana",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Minuit",
+          "slug": "minuit",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Missiz Frizz",
+          "slug": "missiz-frizz",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Monde des Douze",
+          "slug": "monde-des-douze",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Montagnes des Koalaks",
+          "slug": "montagnes-koalaks",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Moon",
+          "slug": "moon",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Nileza",
+          "slug": "nileza",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Nimotopia",
+          "slug": "nimotopia",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Nogord l'Ézarélé",
+          "slug": "nogord-l-ezarale",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Nomekop",
+          "slug": "nomekop",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ogrest",
+          "slug": "ogrest",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ombrage",
+          "slug": "ombrage",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ombre",
+          "slug": "ombre",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Orgonax",
+          "slug": "orgonax",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Oto Mustam",
+          "slug": "oto-mustam",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Otomaï",
+          "slug": "otomai",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ouronigride",
+          "slug": "ouronigride",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Padgref Demoël",
+          "slug": "padgref-demoel",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Pandala",
+          "slug": "pandala",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Pandalousie",
+          "slug": "pandalousie",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Pandiego de la Vega",
+          "slug": "pandiego-de-la-vega",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Pandora",
+          "slug": "pandora",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Pepavara",
+          "slug": "pepavara",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Percimol",
+          "slug": "percimol",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Plaines de Cania",
+          "slug": "cania",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Plan Matériel",
+          "slug": "plan-materiel",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Poo",
+          "slug": "poo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Pouchecot",
+          "slug": "pouchecot",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Prosperus Elementor",
+          "slug": "prosperus-elementor",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Prysmaradoth",
+          "slug": "prysmaradoth",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Pyramide Ocre",
+          "slug": "pyramide-ocre",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Rasha",
+          "slug": "rasha",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Rathrosk",
+          "slug": "rathrosk",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Raval",
+          "slug": "raval",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Razeriane",
+          "slug": "razeriane",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Reine des Voleurs",
+          "slug": "reine-des-voleurs",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Roi Nidas",
+          "slug": "roi-nidas",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Rosal",
+          "slug": "rosal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Rushu",
+          "slug": "rushu",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Saharach",
+          "slug": "saharach",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Shinonomé",
+          "slug": "shinonome",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Shukrute",
+          "slug": "shukrute",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Silouate",
+          "slug": "silouate",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Silvosse",
+          "slug": "silvosse",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Simone",
+          "slug": "simone",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Sipho",
+          "slug": "sipho",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Solar",
+          "slug": "solar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Spiritia",
+          "slug": "spiritia",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Srambad",
+          "slug": "srambad",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Sufokia",
+          "slug": "sufokia",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Sumens",
+          "slug": "sumens",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Sylargh",
+          "slug": "sylargh",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Tal Kasha",
+          "slug": "tal-kasha",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Terrakourial",
+          "slug": "terrakourial",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Thanatena",
+          "slug": "thanatena",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Théodoran Ax",
+          "slug": "theodoran-ax",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Toxine",
+          "slug": "toxine",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Tylezia",
+          "slug": "tylezia",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Tyzerion",
+          "slug": "tyzerion",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Uk’Not’Allag",
+          "slug": "uk-not-allag",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ulgrude",
+          "slug": "ulgrude",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ush Galesh",
+          "slug": "ush-galesh",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Vargass",
+          "slug": "vargass",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Vil Smisse",
+          "slug": "vil-smisse",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Volkaragnar",
+          "slug": "volkaragnar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Wa Wabbit",
+          "slug": "wa-wabbit",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Xélorium",
+          "slug": "xelorium",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Yôpo",
+          "slug": "yopo",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « A qui profite le boufmouth ? »",
+      "characters": [
+        {
+          "title": "Richard Cutier",
+          "slug": "richard-cutier",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Ainsi font les petites marionettes »",
+      "characters": [
+        {
+          "title": "Dramak",
+          "slug": "dramak",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dramak",
+          "slug": "dramak",
+          "onSite": true
+        },
+        {
+          "title": "Maude",
+          "slug": "maude",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Ange de Gobriel »",
+      "characters": [
+        {
+          "title": "Gobriel",
+          "slug": "gobriel",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Au pied du mur »",
+      "characters": [
+        {
+          "title": "Mineurs Gobelins",
+          "slug": "mineurs-gobelins",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Bienvenue au krazybwork saloon »",
+      "characters": [
+        {
+          "title": "Krazybwork",
+          "slug": "krazybwork",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Braquge à la roublarde »",
+      "characters": [
+        {
+          "title": "Bapapa",
+          "slug": "bapapa",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Ca katche ou ça casse »",
+      "characters": [
+        {
+          "title": "Katche",
+          "slug": "katche",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Celle qui glougloutait dans les ténèbres »",
+      "characters": [
+        {
+          "title": "P.H. Lavecroft",
+          "slug": "p-h-lavecroft",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Chaud et froid »",
+      "characters": [
+        {
+          "title": "Hazieff Taroun",
+          "slug": "hazieff-taroun",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Chauffage à moindre frais »",
+      "characters": [
+        {
+          "title": "Pleni l'Ancien",
+          "slug": "pleni-lancien",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Cognez avant d'entrer »",
+      "characters": [
+        {
+          "title": "Carole Nowel",
+          "slug": "carole-nowel",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « De Brikke et de Brokke »",
+      "characters": [
+        {
+          "title": "Volkaragnar",
+          "slug": "volkaragnar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Volkaragnar",
+          "slug": "volkaragnar",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Des racines et des ouailles »",
+      "characters": [
+        {
+          "title": "Sel Dawa",
+          "slug": "sel-dawa",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Du rire en barre »",
+      "characters": [
+        {
+          "title": "Vermô",
+          "slug": "vermo",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Echantillonage »",
+      "characters": [
+        {
+          "title": "Docteur Gaw",
+          "slug": "docteur-gaw",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « L'armée des ombres »",
+      "characters": [
+        {
+          "title": "Ereziah Melkewel",
+          "slug": "ereziah-melkewel",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ereziah Melkewel",
+          "slug": "ereziah-melkewel",
+          "onSite": true
+        },
+        {
+          "title": "Ombre",
+          "slug": "ombre",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ombre",
+          "slug": "ombre",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « L'art de la langue de bois »",
+      "characters": [
+        {
+          "title": "Silvosse",
+          "slug": "silvosse",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Silvosse",
+          "slug": "silvosse",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « L'hôtel de glace »",
+      "characters": [
+        {
+          "title": "Aurore Boréale",
+          "slug": "aurore-boreale",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « l'oiseau du temps »",
+      "characters": [
+        {
+          "title": "Khelebragon",
+          "slug": "khelebragon",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Khelebragon",
+          "slug": "khelebragon",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « La bête intérieure »",
+      "characters": [
+        {
+          "title": "Cronan le Mérien",
+          "slug": "cronan-le-merien",
+          "onSite": false
+        },
+        {
+          "title": "Sionverin",
+          "slug": "sionverin",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « La fonte des glaces »",
+      "characters": [
+        {
+          "title": "Mac Givré",
+          "slug": "mac-givre",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « La pêche aux infos »",
+      "characters": [
+        {
+          "title": "Prosper Meraimée",
+          "slug": "prosper-meraimee",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « La source de tous les maux »",
+      "characters": [
+        {
+          "title": "Rynwi",
+          "slug": "rynwi",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « La vengeance de Peggy la Porkass »",
+      "characters": [
+        {
+          "title": "Peggy la Porkass",
+          "slug": "peggy-la-porkass",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « la vengeance du dernier empereur »",
+      "characters": [
+        {
+          "title": "Talok",
+          "slug": "talok",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « La vérité est au fond du puits »",
+      "characters": [
+        {
+          "title": "Vortex",
+          "slug": "vortex",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Le casse-bonbon »",
+      "characters": [
+        {
+          "title": "Walter Blanc",
+          "slug": "walter-blanc",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Le fléau de Burin »",
+      "characters": [
+        {
+          "title": "Volkaragnar",
+          "slug": "volkaragnar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Volkaragnar",
+          "slug": "volkaragnar",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Le jeu du Chaminou »",
+      "characters": [
+        {
+          "title": "Mazic",
+          "slug": "mazic",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Le mal dimensionnel »",
+      "characters": [
+        {
+          "title": "Docteur Gaw",
+          "slug": "docteur-gaw",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Le monde à l'envers »",
+      "characters": [
+        {
+          "title": "Allister",
+          "slug": "allister",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Allister",
+          "slug": "allister",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Le prêtre et la tête de Ménalt »",
+      "characters": [
+        {
+          "title": "Ménalt",
+          "slug": "menalt",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ménalt",
+          "slug": "menalt",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Les bandits de Cania »",
+      "characters": [
+        {
+          "title": "Nomekop",
+          "slug": "nomekop",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Les cailloux de Cania »",
+      "characters": [
+        {
+          "title": "Grand Caniaillou",
+          "slug": "grand-caniaillou",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Les méandres de la bensine\" - Dofus Touch »",
+      "characters": [
+        {
+          "title": "Paztek",
+          "slug": "paztek",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Manuscrit de Terra Cogita »",
+      "characters": [
+        {
+          "title": "Terra Cogita",
+          "slug": "terra-cogita",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Mieux vaut ne pas se fier à la premier impression »",
+      "characters": [
+        {
+          "title": "Bandit manchot",
+          "slug": "bandit-manchot",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Mille jours, un destin »",
+      "characters": [
+        {
+          "title": "Maire Cantile",
+          "slug": "maire-cantile",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Momies en folie »",
+      "characters": [
+        {
+          "title": "Dame Jhessica",
+          "slug": "dame-jhessica",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Mutinerie chez les armutins »",
+      "characters": [
+        {
+          "title": "Pashushu",
+          "slug": "pashushu",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « On recherche Brumen Tinctorias »",
+      "characters": [
+        {
+          "title": "Brumen Tinctorias",
+          "slug": "brumen-tinctorias",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Brumen Tinctorias",
+          "slug": "brumen-tinctorias",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « On recherche Ogivol Scalarcin »",
+      "characters": [
+        {
+          "title": "Ogivol Scalarcin",
+          "slug": "ogivol-scalarcin",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « On recherche Zatoïshwan »",
+      "characters": [
+        {
+          "title": "Zatoïshwan",
+          "slug": "zatoishwan",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Quand les astres seront propices »",
+      "characters": [
+        {
+          "title": "Bethel Akarna",
+          "slug": "bethel-akarna",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Bethel Akarna",
+          "slug": "bethel-akarna",
+          "onSite": true
+        },
+        {
+          "title": "Furye",
+          "slug": "furye",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Quelque chose de pourri au Royaume d'Amakna »",
+      "characters": [
+        {
+          "title": "Dramak",
+          "slug": "dramak",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dramak",
+          "slug": "dramak",
+          "onSite": true
+        },
+        {
+          "title": "Maude",
+          "slug": "maude",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Qui botte le cul des culs bottés ? »",
+      "characters": [
+        {
+          "title": "Bowisse",
+          "slug": "bowisse",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Rendez-vous avec la mort »",
+      "characters": [
+        {
+          "title": "Gein",
+          "slug": "gein",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Gein",
+          "slug": "gein",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Retour vers le passé »",
+      "characters": [
+        {
+          "title": "Doc Emiette Borgne",
+          "slug": "doc-emiette-borgne",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Sanctuaire de famille »",
+      "characters": [
+        {
+          "title": "Domino",
+          "slug": "domino",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Savoir de Crâ »",
+      "characters": [
+        {
+          "title": "Setsinbol",
+          "slug": "setsinbol",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Serrons-nous la main »",
+      "characters": [
+        {
+          "title": "Le Chouque",
+          "slug": "le-chouque",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Shushu et Lulu »",
+      "characters": [
+        {
+          "title": "Shushu Baka",
+          "slug": "shushu-baka",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Shyriiwook »",
+      "characters": [
+        {
+          "title": "Armelle",
+          "slug": "armelle",
+          "onSite": false
+        },
+        {
+          "title": "Dekkak",
+          "slug": "dekkak",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Terminutor, le jugement de la machine »",
+      "characters": [
+        {
+          "title": "Terminutor",
+          "slug": "terminutor",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Terra Carta »",
+      "characters": [
+        {
+          "title": "Terra Cogita",
+          "slug": "terra-cogita",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quête « Trou de mémoire »",
+      "characters": [
+        {
+          "title": "Brumen Tinctorias",
+          "slug": "brumen-tinctorias",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Brumen Tinctorias",
+          "slug": "brumen-tinctorias",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, quêtes d'alignement",
+      "characters": [
+        {
+          "title": "Puja Mustam",
+          "slug": "puja-mustam",
+          "onSite": false
+        },
+        {
+          "title": "Uk'Not'Allag",
+          "slug": "uknotallag",
+          "onSite": false
+        },
+        {
+          "title": "Uk’Not’Allag",
+          "slug": "uk-not-allag",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, série de quêtes « Vert émeraude »",
+      "characters": [
+        {
+          "title": "Dark Vlad",
+          "slug": "dark-vlad",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dark Vlad",
+          "slug": "dark-vlad",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, serveur Dofus Touch",
+      "characters": [
+        {
+          "title": "Talok",
+          "slug": "talok",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "DOFUS, serveur Helioboros",
+      "characters": [
+        {
+          "title": "Helioboros",
+          "slug": "helioboros",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Helioboros",
+          "slug": "helioboros",
+          "onSite": true
+        },
+        {
+          "title": "Ouronigride",
+          "slug": "ouronigride",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ouronigride",
+          "slug": "ouronigride",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "DOFUS: Aux trésors de Kerubim, série animée, Ankama Animations, 2013",
+      "characters": [
+        {
+          "title": "Atcham Crépin",
+          "slug": "atcham-crepin",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Écaflip",
+          "slug": "dieu-ecaflip",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Indie Delagrandaventure",
+          "slug": "indie-delagrandaventure",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Joris Jurgen",
+          "slug": "joris-jurgen",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Kérubim Crépin",
+          "slug": "kerubim-crepin",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Shushus",
+          "slug": "shushus",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Lou",
+          "slug": "lou",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Luis",
+          "slug": "luis",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Simone",
+          "slug": "simone",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Ereziah Melkewel: Journal d'un alchimiste, texte officiel Ankama",
+      "characters": [
+        {
+          "title": "Ereziah Melkewel",
+          "slug": "ereziah-melkewel",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ereziah Melkewel",
+          "slug": "ereziah-melkewel",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Fécaline la Sage: La Légende de Rykke Errel, texte officiel Ankama",
+      "characters": [
+        {
+          "title": "Bolgrot",
+          "slug": "bolgrot",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Bolgrot",
+          "slug": "bolgrot",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Frigost Reloaded, contenus officiels DOFUS, Ankama Games",
+      "characters": [
+        {
+          "title": "Frigost",
+          "slug": "frigost",
+          "kind": "region",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Gamakna n°3, Ankama",
+      "characters": [
+        {
+          "title": "Ogrest",
+          "slug": "ogrest",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ogrest",
+          "slug": "ogrest",
+          "onSite": true
+        },
+        {
+          "title": "Otomaï",
+          "slug": "otomai",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Otomaï",
+          "slug": "otomai",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Gamakna: Hors Série #2, Spécial background, Ankama",
+      "characters": [
+        {
+          "title": "Bellodana",
+          "slug": "bellodana",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ibago",
+          "slug": "ibago",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ladysally",
+          "slug": "ladysally",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Lophapharo",
+          "slug": "lophapharo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Maminala",
+          "slug": "maminala",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Pepavara",
+          "slug": "pepavara",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Razeriane",
+          "slug": "razeriane",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Yôpo",
+          "slug": "yopo",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Goultard le Barbare, épisode spécial, Ankama Animations",
+      "characters": [
+        {
+          "title": "Dark Vlad",
+          "slug": "dark-vlad",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "onSite": true
+        },
+        {
+          "title": "Katar",
+          "slug": "katar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Médoroziam",
+          "slug": "medoroziam",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Goultard le Barbare, support officiel Ankama",
+      "characters": [
+        {
+          "title": "Medoroziam",
+          "slug": "medoroziam",
+          "onSite": true
+        },
+        {
+          "title": "Médoroziam",
+          "slug": "medoroziam",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Hugo Frais: Registre du concours agricole, texte officiel Ankama",
+      "characters": [
+        {
+          "title": "Comte Harebourg",
+          "slug": "comte-harebourg",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Comte Harebourg",
+          "slug": "comte-harebourg",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Hyrkul le Tendancieux, webtoon, Ankama / Allskreen",
+      "characters": [
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Hyrkul",
+          "slug": "hyrkul",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Fécas",
+          "slug": "fecas",
+          "kind": "groupe",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Islands of Wakfu, Ankama Play, 2011",
+      "characters": [
+        {
+          "title": "Adamaï",
+          "slug": "adamai",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Baltazar",
+          "slug": "balthazar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Chibi",
+          "slug": "chibi",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Efrim",
+          "slug": "efrim",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Glip",
+          "slug": "glip",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Grand Dragon",
+          "slug": "grand-dragon",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Grougaloragran",
+          "slug": "grougaloragran",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Krosmoz",
+          "slug": "krosmoz",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "La Déesse Éliatrope",
+          "slug": "grande-deesse-eliatrope",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Dragons",
+          "slug": "dragons",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Éliatropes",
+          "slug": "eliatropes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Méchasmes",
+          "slug": "mechasmes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Mina",
+          "slug": "mina",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Mont Zinit",
+          "slug": "mont-zinit",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Nora",
+          "slug": "nora",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Nox",
+          "slug": "nox",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Orgonax",
+          "slug": "orgonax",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Phaeris le puissant",
+          "slug": "phaeris",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Qilby",
+          "slug": "qilby",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Shinonomé",
+          "slug": "shinonome",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Yugo",
+          "slug": "yugo",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Julith &amp; Jahash, bd, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Bakara Jurgen",
+          "slug": "bakara-jurgen",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Grougalorasalar",
+          "slug": "grougalorasalar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Jahash Jurgen",
+          "slug": "jahash-jurgen",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Julith Abigor",
+          "slug": "julith-abigor",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Brakmariens",
+          "slug": "brakmariens",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Huppermages",
+          "slug": "huppermages",
+          "kind": "groupe",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Justice, webtoon, Ankama / Allskreen",
+      "characters": [
+        {
+          "title": "Chevalier Justice",
+          "slug": "chevalier-justice",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Shushus",
+          "slug": "shushus",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Ombre",
+          "slug": "ombre",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Kérubim, webtoon, Ankama / Allskreen",
+      "characters": [
+        {
+          "title": "Dieu Écaflip",
+          "slug": "dieu-ecaflip",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Indie Delagrandaventure",
+          "slug": "indie-delagrandaventure",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Kérubim Crépin",
+          "slug": "kerubim-crepin",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Roublards",
+          "slug": "roublards",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Shushus",
+          "slug": "shushus",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Lou",
+          "slug": "lou",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Krosmaga, jeu vidéo, Ankama Games",
+      "characters": [
+        {
+          "title": "Arpagone",
+          "slug": "arpagone",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Bump",
+          "slug": "bump",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Coqueline",
+          "slug": "coqueline",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dame Echo",
+          "slug": "echo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dathura",
+          "slug": "dathura",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Écaflip",
+          "slug": "dieu-ecaflip",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Joris Jurgen",
+          "slug": "joris-jurgen",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Julith Abigor",
+          "slug": "julith-abigor",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Kérubim Crépin",
+          "slug": "kerubim-crepin",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "La Fratrie des Oubliés",
+          "slug": "fratrie-des-oublies",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Crâs",
+          "slug": "cras",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Fécas",
+          "slug": "fecas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Forgelances",
+          "slug": "forgelances",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Nécromes",
+          "slug": "necromes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Shushus",
+          "slug": "shushus",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Nox",
+          "slug": "nox",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Oropo",
+          "slug": "oropo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Poo",
+          "slug": "poo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Rushu",
+          "slug": "rushu",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Toxine",
+          "slug": "toxine",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Tristepin de Percedal",
+          "slug": "tristepin",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Yugo",
+          "slug": "yugo",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Krosmaster, figurine « Goultard le Barbare », Ankama",
+      "characters": [
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Krosmoz Corner: l'histoire du Krosmoz de A à Z, Ankama Live, émissions des 19 et 26 août 2026",
+      "characters": [
+        {
+          "title": "Bibliotemple",
+          "slug": "bibliotemple",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Ether",
+          "slug": "ether",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Grand Dragon",
+          "slug": "grand-dragon",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Inglorium",
+          "slug": "inglorium",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Krosmoz",
+          "slug": "krosmoz",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "La Déesse Éliatrope",
+          "slug": "grande-deesse-eliatrope",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Dieux",
+          "slug": "dieux",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Dragons",
+          "slug": "dragons",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Éliatropes",
+          "slug": "eliatropes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Méchasmes",
+          "slug": "mechasmes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Nécromes",
+          "slug": "necromes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Lokus",
+          "slug": "lokus",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Monde des Douze",
+          "slug": "monde-des-douze",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Nécromonde",
+          "slug": "necromonde",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Orgonax",
+          "slug": "orgonax",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Plan Matériel",
+          "slug": "plan-materiel",
+          "kind": "region",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Krosmoz.com, ancien site officiel du Krosmoz",
+      "characters": [
+        {
+          "title": "Aguabrial",
+          "slug": "aguabrial",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Aguabrial",
+          "slug": "aguabrial",
+          "onSite": true
+        },
+        {
+          "title": "Bibliotemple",
+          "slug": "bibliotemple",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Bolgrot",
+          "slug": "bolgrot",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Bolgrot",
+          "slug": "bolgrot",
+          "onSite": true
+        },
+        {
+          "title": "Comte Harebourg",
+          "slug": "comte-harebourg",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Comte Harebourg",
+          "slug": "comte-harebourg",
+          "onSite": true
+        },
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "onSite": true
+        },
+        {
+          "title": "Ether",
+          "slug": "ether",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Externam",
+          "slug": "externam",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "onSite": true
+        },
+        {
+          "title": "Inglorium",
+          "slug": "inglorium",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Klime",
+          "slug": "klime",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Klime",
+          "slug": "klime",
+          "onSite": true
+        },
+        {
+          "title": "Krosmoz",
+          "slug": "krosmoz",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Les Roublards",
+          "slug": "roublards",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Medoroziam",
+          "slug": "medoroziam",
+          "onSite": true
+        },
+        {
+          "title": "Médoroziam",
+          "slug": "medoroziam",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Mérydes",
+          "slug": "merydes",
+          "onSite": false
+        },
+        {
+          "title": "Missiz Frizz",
+          "slug": "missiz-frizz",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Missiz Frizz",
+          "slug": "missiz-frizz",
+          "onSite": true
+        },
+        {
+          "title": "Nileza",
+          "slug": "nileza",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Nileza",
+          "slug": "nileza",
+          "onSite": true
+        },
+        {
+          "title": "Plan Matériel",
+          "slug": "plan-materiel",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Raval",
+          "slug": "raval",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Raval",
+          "slug": "raval",
+          "onSite": true
+        },
+        {
+          "title": "Roublards",
+          "slug": "roublards",
+          "onSite": false
+        },
+        {
+          "title": "Rushu",
+          "slug": "rushu",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Rushu",
+          "slug": "rushu",
+          "onSite": true
+        },
+        {
+          "title": "Sylargh",
+          "slug": "sylargh",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Sylargh",
+          "slug": "sylargh",
+          "onSite": true
+        },
+        {
+          "title": "Vil Smisse",
+          "slug": "vil-smisse",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Vil Smisse",
+          "slug": "vil-smisse",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Krosmoz.com, ancien site officiel du Krosmoz, rubriques de présentation du Krosmoz et des grandes puissances cosmiques",
+      "characters": [
+        {
+          "title": "Les Démons",
+          "slug": "demons",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Dieux",
+          "slug": "dieux",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Dragons",
+          "slug": "dragons",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Éliatropes",
+          "slug": "eliatropes",
+          "kind": "groupe",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Krosmoz.com, ancien site officiel du Krosmoz, rubriques de présentation du Krosmoz, de la Grande Déesse Éliatrope et du Grand Dragon",
+      "characters": [
+        {
+          "title": "Grand Dragon",
+          "slug": "grand-dragon",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "La Déesse Éliatrope",
+          "slug": "grande-deesse-eliatrope",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "La Dernière Aventure du Comte Lance-Dur, Ankama Animations",
+      "characters": [
+        {
+          "title": "Agard",
+          "slug": "agard",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Agard",
+          "slug": "agard",
+          "onSite": true
+        },
+        {
+          "title": "Belladone",
+          "slug": "belladone",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Biste",
+          "slug": "biste",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Biste",
+          "slug": "biste",
+          "onSite": true
+        },
+        {
+          "title": "Cadence",
+          "slug": "cadence",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Cadence",
+          "slug": "cadence",
+          "onSite": true
+        },
+        {
+          "title": "Chaille",
+          "slug": "chaille",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Chaille",
+          "slug": "chaille",
+          "onSite": true
+        },
+        {
+          "title": "Cire Momore",
+          "slug": "cire-momore",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ereboria",
+          "slug": "ereboria",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Haste",
+          "slug": "haste",
+          "onSite": false
+        },
+        {
+          "title": "L'Ordre du Cœur Vaillant",
+          "slug": "ordre-du-coeur-vaillant",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Lance Dur",
+          "slug": "lancedur",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Lance Dur",
+          "slug": "lance-dur",
+          "onSite": false
+        },
+        {
+          "title": "Les Bellaphones",
+          "slug": "bellaphones",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Forgelances",
+          "slug": "forgelances",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Mouche",
+          "slug": "mouche",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Mouche",
+          "slug": "mouche",
+          "onSite": true
+        },
+        {
+          "title": "Ombre",
+          "slug": "ombre",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ozie",
+          "slug": "ozie",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "Maskemane, bande dessinée, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Cornu Mollu",
+          "slug": "cornu-mollu",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dark Vlad",
+          "slug": "dark-vlad",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Kouto Smisse",
+          "slug": "kouto-smisse",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Roublards",
+          "slug": "roublards",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Maskemane",
+          "slug": "maskemane",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Ogrest - Épisodes 1 à 8, webtoon, Ankama / Allskreen",
+      "characters": [
+        {
+          "title": "Aerafal",
+          "slug": "aerafal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dame Echo",
+          "slug": "echo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Déesse Sacrieur",
+          "slug": "deesse-sacrieur",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Helioboros",
+          "slug": "helioboros",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Kali",
+          "slug": "kali",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "La Fratrie des Oubliés",
+          "slug": "fratrie-des-oublies",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Lacrima",
+          "slug": "lacrima",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Pandawas",
+          "slug": "pandawas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Poo",
+          "slug": "poo",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Ogrest - Épisodes 25 à 35, webtoon, Ankama / Allskreen",
+      "characters": [
+        {
+          "title": "Comte Harebourg",
+          "slug": "comte-harebourg",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dame Echo",
+          "slug": "echo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dathura",
+          "slug": "dathura",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Kali",
+          "slug": "kali",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "La Fratrie des Oubliés",
+          "slug": "fratrie-des-oublies",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Lacrima",
+          "slug": "lacrima",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Crâs",
+          "slug": "cras",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Ogrest",
+          "slug": "ogrest",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Otomaï",
+          "slug": "otomai",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Poo",
+          "slug": "poo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Sipho",
+          "slug": "sipho",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ush Galesh",
+          "slug": "ush-galesh",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Ogrest - Épisodes 36 à 43, webtoon, Ankama / Allskreen",
+      "characters": [
+        {
+          "title": "Aerafal",
+          "slug": "aerafal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Aguabrial",
+          "slug": "aguabrial",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Comte Harebourg",
+          "slug": "comte-harebourg",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dame Echo",
+          "slug": "echo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dardondakal",
+          "slug": "dardondakal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dathura",
+          "slug": "dathura",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Déesse Sacrieur",
+          "slug": "deesse-sacrieur",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Sadida",
+          "slug": "dieu-sadida",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Draconiros",
+          "slug": "draconiros",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Grougalorasalar",
+          "slug": "grougalorasalar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Kali",
+          "slug": "kali",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "La Fratrie des Oubliés",
+          "slug": "fratrie-des-oublies",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Roublards",
+          "slug": "roublards",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Ogrest",
+          "slug": "ogrest",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Poo",
+          "slug": "poo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Sipho",
+          "slug": "sipho",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Ogrest - Épisodes 44 à 52, webtoon, Ankama / Allskreen",
+      "characters": [
+        {
+          "title": "Aerafal",
+          "slug": "aerafal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Cornu Mollu",
+          "slug": "cornu-mollu",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dame Echo",
+          "slug": "echo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dathura",
+          "slug": "dathura",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Iop",
+          "slug": "dieu-iop",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Sadida",
+          "slug": "dieu-sadida",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Helioboros",
+          "slug": "helioboros",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "La Fratrie des Oubliés",
+          "slug": "fratrie-des-oublies",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Lacrima",
+          "slug": "lacrima",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ogrest",
+          "slug": "ogrest",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Otomaï",
+          "slug": "otomai",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Sipho",
+          "slug": "sipho",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Ogrest - Épisodes 9 à 24, webtoon, Ankama / Allskreen",
+      "characters": [
+        {
+          "title": "Comte Harebourg",
+          "slug": "comte-harebourg",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Cornu Mollu",
+          "slug": "cornu-mollu",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dame Echo",
+          "slug": "echo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dathura",
+          "slug": "dathura",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Iop",
+          "slug": "dieu-iop",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Sadida",
+          "slug": "dieu-sadida",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "La Fratrie des Oubliés",
+          "slug": "fratrie-des-oublies",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Lacrima",
+          "slug": "lacrima",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Poupées de Sadida",
+          "slug": "poupees-de-sadida",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Ogrest",
+          "slug": "ogrest",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ombre",
+          "slug": "ombre",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Otomaï",
+          "slug": "otomai",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Ogrest, manga, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Alibert",
+          "slug": "alibert",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dathura",
+          "slug": "dathura",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ogrest",
+          "slug": "ogrest",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Otomaï",
+          "slug": "otomai",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Yugo",
+          "slug": "yugo",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Ogrest, manga, tome 2, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Cornu Mollu",
+          "slug": "cornu-mollu",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Cornu Mollu",
+          "slug": "cornu-mollu",
+          "onSite": true
+        },
+        {
+          "title": "Les Zobals",
+          "slug": "zobals",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Zobals",
+          "slug": "zobals",
+          "onSite": false
+        }
+      ]
+    },
+    {
+      "source": "One More Gate: A Wakfu Legend, Ankama Games",
+      "characters": [
+        {
+          "title": "Chibi",
+          "slug": "chibi",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dame Echo",
+          "slug": "echo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Grougaloragran",
+          "slug": "grougaloragran",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "La Fratrie des Oubliés",
+          "slug": "fratrie-des-oublies",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Oropo",
+          "slug": "oropo",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Pandala, bande dessinée, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Pandala",
+          "slug": "pandala",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Pandiego de la Vega",
+          "slug": "pandiego-de-la-vega",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Premier et deuxième chant de Nowel, textes officiels Ankama",
+      "characters": [
+        {
+          "title": "Île de Nowel",
+          "slug": "ile-nowel",
+          "kind": "region",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Remington, bande dessinée, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Grany Smisse",
+          "slug": "grany-smisse",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Gresgaoulian",
+          "slug": "gresgaoulian",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Joris Jurgen",
+          "slug": "joris-jurgen",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Kouto Smisse",
+          "slug": "kouto-smisse",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Démons",
+          "slug": "demons",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Roublards",
+          "slug": "roublards",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Shushus",
+          "slug": "shushus",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Moon",
+          "slug": "moon",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ombre",
+          "slug": "ombre",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Remington Smisse",
+          "slug": "remington-smisse",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Shukrute",
+          "slug": "shukrute",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Ush Galesh",
+          "slug": "ush-galesh",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Savara, jeu vidéo, Ankama Games",
+      "characters": [
+        {
+          "title": "Dieu Iop",
+          "slug": "dieu-iop",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Karn",
+          "slug": "karn",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ombre",
+          "slug": "ombre",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Savara",
+          "slug": "savara",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Tangomango, webtoon, Ankama / Allskreen",
+      "characters": [
+        {
+          "title": "Elaine &amp; Encre noir",
+          "slug": "elaine-encre-noir",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Shushus",
+          "slug": "shushus",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Rushu",
+          "slug": "rushu",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Yugo",
+          "slug": "yugo",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Wakfu Heroes, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Corbeau Noir",
+          "slug": "corbeau-noir",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Kabrok",
+          "slug": "kabrok",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Miranda",
+          "slug": "miranda",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ombre",
+          "slug": "ombre",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Percimol",
+          "slug": "percimol",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Yugo",
+          "slug": "yugo",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Wakfu Heroes: Le Corbeau Noir, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Aurora",
+          "slug": "aurora",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Aurora",
+          "slug": "aurora",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Wakfu les Gardiens 2, jeu vidéo, Ankama Games",
+      "characters": [
+        {
+          "title": "Baltazar",
+          "slug": "balthazar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Chevalier Justice",
+          "slug": "chevalier-justice",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dragon Cochon",
+          "slug": "dragon-cochon",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Évangelyne",
+          "slug": "evangelyne",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "La Confrérie du Tofu",
+          "slug": "confrerie-du-tofu",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Éliatropes",
+          "slug": "eliatropes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Roublards",
+          "slug": "roublards",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Shushus",
+          "slug": "shushus",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Ombre",
+          "slug": "ombre",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Qilby",
+          "slug": "qilby",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Remington Smisse",
+          "slug": "remington-smisse",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Rubilax",
+          "slug": "rubilax",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Rushu",
+          "slug": "rushu",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Vampyro",
+          "slug": "vampyro",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Yugo",
+          "slug": "yugo",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Wakfu les Gardiens, jeu vidéo, Ankama Games",
+      "characters": [
+        {
+          "title": "Baltazar",
+          "slug": "balthazar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Comte Harebourg",
+          "slug": "comte-harebourg",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "La Confrérie du Tofu",
+          "slug": "confrerie-du-tofu",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Éliatropes",
+          "slug": "eliatropes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Yugo",
+          "slug": "yugo",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Wakfu, manga, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Adamaï",
+          "slug": "adamai",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Aguabrial",
+          "slug": "aguabrial",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Aguabrial",
+          "slug": "aguabrial",
+          "onSite": true
+        },
+        {
+          "title": "Alibert",
+          "slug": "alibert",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Amalia Sheran Sharm",
+          "slug": "amalia-sheran-sharm",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Baltazar",
+          "slug": "balthazar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Chevalier Justice",
+          "slug": "chevalier-justice",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Chibi",
+          "slug": "chibi",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dame Echo",
+          "slug": "echo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Xélor",
+          "slug": "dieu-xelor",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Djaul",
+          "slug": "djaul",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Drill",
+          "slug": "drill",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Elely de Percedal",
+          "slug": "elely-de-percedal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Eliatropes",
+          "slug": "eliatropes",
+          "onSite": false
+        },
+        {
+          "title": "Évangelyne",
+          "slug": "evangelyne",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Flopin de Percedal",
+          "slug": "flopin-de-percedal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Glip",
+          "slug": "glip",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Grougaloragran",
+          "slug": "grougaloragran",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Jiva",
+          "slug": "jiva",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Joris Jurgen",
+          "slug": "joris-jurgen",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Kerosho",
+          "slug": "kerosho",
+          "onSite": false
+        },
+        {
+          "title": "La Confrérie du Tofu",
+          "slug": "confrerie-du-tofu",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "La Fratrie des Oubliés",
+          "slug": "fratrie-des-oublies",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Éliatropes",
+          "slug": "eliatropes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Méchasmes",
+          "slug": "mechasmes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Shushus",
+          "slug": "shushus",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Nora",
+          "slug": "nora",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Nox",
+          "slug": "nox",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ogrest",
+          "slug": "ogrest",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ombre",
+          "slug": "ombre",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Orgonax",
+          "slug": "orgonax",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Phaeris le puissant",
+          "slug": "phaeris",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Qilby",
+          "slug": "qilby",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ruel Stroud",
+          "slug": "ruel-stroud",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Tristepin de Percedal",
+          "slug": "tristepin",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ulgrude",
+          "slug": "ulgrude",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Yugo",
+          "slug": "yugo",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "WAKFU, MMORPG, Ankama Games",
+      "characters": [
+        {
+          "title": "Abysses de Sufokia",
+          "slug": "abysses-sufokia",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Arbre des Vagabonds",
+          "slug": "arbre-vagabonds",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Domaine Sauvage",
+          "slug": "domaine-sauvage",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Incarnam",
+          "slug": "incarnam",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Kelba",
+          "slug": "kelba",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "La Guilde des Murmures",
+          "slug": "guilde-des-murmures",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Crâs",
+          "slug": "cras",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Écaflips",
+          "slug": "ecaflips",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Éliotropes",
+          "slug": "eliotropes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Éniripsas",
+          "slug": "eniripsas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Énutrofs",
+          "slug": "enutrofs",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Fécas",
+          "slug": "fecas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Huppermages",
+          "slug": "huppermages",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Iops",
+          "slug": "iops",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Osamodas",
+          "slug": "osamodas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Ouginaks",
+          "slug": "ouginaks",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Pandawas",
+          "slug": "pandawas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Roublards",
+          "slug": "roublards",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Sacrieurs",
+          "slug": "sacrieurs",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Sadidas",
+          "slug": "sadidas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Srams",
+          "slug": "srams",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Steamers",
+          "slug": "steamers",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Xélors",
+          "slug": "xelors",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Zobals",
+          "slug": "zobals",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Mont Zinit",
+          "slug": "mont-zinit",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Royaume Chuchoku",
+          "slug": "royaume-chuchoku",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Royaume Sadida",
+          "slug": "royaume-sadida",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Sufokia",
+          "slug": "sufokia",
+          "kind": "region",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "WAKFU, série animée, Ankama Animations",
+      "characters": [
+        {
+          "title": "Adamaï",
+          "slug": "adamai",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Aerafal",
+          "slug": "aerafal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Aguabrial",
+          "slug": "aguabrial",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Alibert",
+          "slug": "alibert",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Amalia Sheran Sharm",
+          "slug": "amalia-sheran-sharm",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Anathar",
+          "slug": "anathar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Arbre des Vagabonds",
+          "slug": "arbre-vagabonds",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Armant Sheran Sharm",
+          "slug": "armant-sheran-sharm",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Arpagone",
+          "slug": "arpagone",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Atcham Crépin",
+          "slug": "atcham-crepin",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Atone",
+          "slug": "atone",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Aurora",
+          "slug": "aurora",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Aurora",
+          "slug": "aurora",
+          "onSite": true
+        },
+        {
+          "title": "Az",
+          "slug": "az",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Baltazar",
+          "slug": "balthazar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Baltazar",
+          "slug": "baltazar",
+          "onSite": false
+        },
+        {
+          "title": "Bordegann",
+          "slug": "bordegann",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Bouillon",
+          "slug": "bouillon",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Bump",
+          "slug": "bump",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Chêne Mou",
+          "slug": "chene-mou",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Chevalier Justice",
+          "slug": "chevalier-justice",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Chibi",
+          "slug": "chibi",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Cléophée",
+          "slug": "cleophee",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Cléophée",
+          "slug": "cleophee",
+          "onSite": true
+        },
+        {
+          "title": "Comte Harebourg",
+          "slug": "comte-harebourg",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Conseil éliatrope",
+          "slug": "conseil-eliatrope",
+          "onSite": false
+        },
+        {
+          "title": "Coqueline",
+          "slug": "coqueline",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Corbeau Noir",
+          "slug": "corbeau-noir",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dame Echo",
+          "slug": "echo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dardondakal",
+          "slug": "dardondakal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dark Vlad",
+          "slug": "dark-vlad",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dathura",
+          "slug": "dathura",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Déesse Cra",
+          "slug": "deesse-cra",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Déesse Éniripsa",
+          "slug": "deesse-eniripsa",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Déesse Féca",
+          "slug": "deesse-feca",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Déesse Panda",
+          "slug": "deesse-panda",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Déesse Sacrieur",
+          "slug": "deesse-sacrieur",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Desperia",
+          "slug": "desperia",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Écaflip",
+          "slug": "dieu-ecaflip",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Énutrof",
+          "slug": "dieu-enutrof",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Iop",
+          "slug": "dieu-iop",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Osamodas",
+          "slug": "dieu-osamodas",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Ouginak",
+          "slug": "dieu-ouginak",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Sadida",
+          "slug": "dieu-sadida",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Sram",
+          "slug": "dieu-sram",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Xélor",
+          "slug": "dieu-xelor",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Domaine Sauvage",
+          "slug": "domaine-sauvage",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Dragon Cochon",
+          "slug": "dragon-cochon",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Drill",
+          "slug": "drill",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Efrim",
+          "slug": "efrim",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Efrim",
+          "slug": "efrim",
+          "onSite": true
+        },
+        {
+          "title": "Elaine &amp; Encre noir",
+          "slug": "elaine-encre-noir",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Elaine Narrowsmith",
+          "slug": "elaine-narrowsmith",
+          "onSite": false
+        },
+        {
+          "title": "Elely de Percedal",
+          "slug": "elely-de-percedal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Eliatropes",
+          "slug": "eliatropes",
+          "onSite": false
+        },
+        {
+          "title": "Encre Noire",
+          "slug": "encre-noire",
+          "onSite": false
+        },
+        {
+          "title": "Évangelyne",
+          "slug": "evangelyne",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Flopin de Percedal",
+          "slug": "flopin-de-percedal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Frida Mofette",
+          "slug": "frida-mofette",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Galanthe",
+          "slug": "galanthe",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Glip",
+          "slug": "glip",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Grand Dragon",
+          "slug": "grand-dragon",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Grany Smisse",
+          "slug": "grany-smisse",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Grougaloragran",
+          "slug": "grougaloragran",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Grougaloragran",
+          "slug": "grougaloragran",
+          "onSite": true
+        },
+        {
+          "title": "Grougalorasalar",
+          "slug": "grougalorasalar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Grufon",
+          "slug": "gruffon",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ignemikhal",
+          "slug": "ignemikhal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Igole",
+          "slug": "igole",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Igôle",
+          "slug": "igole",
+          "onSite": true
+        },
+        {
+          "title": "Inglorium",
+          "slug": "inglorium",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Jiva",
+          "slug": "jiva",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Joris Jurgen",
+          "slug": "joris-jurgen",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Kabrok",
+          "slug": "kabrok",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Kali",
+          "slug": "kali",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Kelba",
+          "slug": "kelba",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Kérubim Crépin",
+          "slug": "kerubim-crepin",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Kriss la Krass",
+          "slug": "kriss-la-krass",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Krosmoz",
+          "slug": "krosmoz",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "La Confrérie du Tofu",
+          "slug": "confrerie-du-tofu",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "La Déesse Éliatrope",
+          "slug": "grande-deesse-eliatrope",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "La Fratrie des Oubliés",
+          "slug": "fratrie-des-oublies",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Lance Dur",
+          "slug": "lancedur",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Crâs",
+          "slug": "cras",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Démons",
+          "slug": "demons",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Dieux",
+          "slug": "dieux",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Dragons",
+          "slug": "dragons",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Écaflips",
+          "slug": "ecaflips",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Éliatropes",
+          "slug": "eliatropes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Éliotropes",
+          "slug": "eliotropes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Éniripsas",
+          "slug": "eniripsas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Énutrofs",
+          "slug": "enutrofs",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Fécas",
+          "slug": "fecas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Iops",
+          "slug": "iops",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Méchasmes",
+          "slug": "mechasmes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Miss Moches",
+          "slug": "les-miss-moches",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les Nécromes",
+          "slug": "necromes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Osamodas",
+          "slug": "osamodas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Pandawas",
+          "slug": "pandawas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Poupées de Sadida",
+          "slug": "poupees-de-sadida",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Sacrieurs",
+          "slug": "sacrieurs",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Sadidas",
+          "slug": "sadidas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Shushus",
+          "slug": "shushus",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Srams",
+          "slug": "srams",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Voyageurs Dimensionnels",
+          "slug": "voyageurs-dimensionnels",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Xélors",
+          "slug": "xelors",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Zobals",
+          "slug": "zobals",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Lokus",
+          "slug": "lokus",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Lokus",
+          "slug": "lokus",
+          "onSite": true
+        },
+        {
+          "title": "Lotie",
+          "slug": "lotie",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Luis",
+          "slug": "luis",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Madagaskan",
+          "slug": "madagaskan",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Madagaskan",
+          "slug": "madagaskan",
+          "onSite": true
+        },
+        {
+          "title": "Maskemane",
+          "slug": "maskemane",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Maude",
+          "slug": "maude",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Mica",
+          "slug": "mica",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Mina",
+          "slug": "mina",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Miranda",
+          "slug": "miranda",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Monde des Douze",
+          "slug": "monde-des-douze",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Monsieur M",
+          "slug": "monsieur-m",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Mont Zinit",
+          "slug": "mont-zinit",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Moon",
+          "slug": "moon",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Moumoune Stroud",
+          "slug": "moumoune-stroud",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Nécromonde",
+          "slug": "necromonde",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Nora",
+          "slug": "nora",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Nora",
+          "slug": "nora",
+          "onSite": true
+        },
+        {
+          "title": "Nox",
+          "slug": "nox",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ogrest",
+          "slug": "ogrest",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ombrage",
+          "slug": "ombrage",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ombre",
+          "slug": "ombre",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Orgonax",
+          "slug": "orgonax",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Oropo",
+          "slug": "oropo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Otomaï",
+          "slug": "otomai",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Pandiego de la Vega",
+          "slug": "pandiego-de-la-vega",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Percimol",
+          "slug": "percimol",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Phaéris",
+          "slug": "phaeris",
+          "onSite": true
+        },
+        {
+          "title": "Phaeris le puissant",
+          "slug": "phaeris",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Pin de Percedal",
+          "slug": "pin-de-percedal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Plan Matériel",
+          "slug": "plan-materiel",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Poo",
+          "slug": "poo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Prince Adale",
+          "slug": "prince-adale",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Prince de Brakmar",
+          "slug": "prince-de-brakmar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Qilby",
+          "slug": "qilby",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Rasha",
+          "slug": "rasha",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Razortemps",
+          "slug": "razortemps",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Reines de Bonta",
+          "slug": "reines-de-bonta",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Remington Smisse",
+          "slug": "remington-smisse",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ripulse",
+          "slug": "ripulse",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Roi Osamodas",
+          "slug": "roi-osamodas",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Roi Sheran Sharm",
+          "slug": "roi-sheran-sharm",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Rotalstrom",
+          "slug": "rotalstrom",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Royaume Chuchoku",
+          "slug": "royaume-chuchoku",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Royaume Sadida",
+          "slug": "royaume-sadida",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Rubilax",
+          "slug": "rubilax",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ruel Stroud",
+          "slug": "ruel-stroud",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Rushu",
+          "slug": "rushu",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Rushu",
+          "slug": "rushu",
+          "onSite": true
+        },
+        {
+          "title": "Shinonomé",
+          "slug": "shinonome",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Shukrute",
+          "slug": "shukrute",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Sidaire",
+          "slug": "sidaire",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Sipho",
+          "slug": "sipho",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Sufokia",
+          "slug": "sufokia",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Terrakourial",
+          "slug": "terrakourial",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Toross Mordal",
+          "slug": "toross-mordal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Toross Mordal",
+          "slug": "toross-mordal",
+          "onSite": true
+        },
+        {
+          "title": "Toxine",
+          "slug": "toxine",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Tristepin de Percedal",
+          "slug": "tristepin",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ulgrude",
+          "slug": "ulgrude",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ush Galesh",
+          "slug": "ush-galesh",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Vampyro",
+          "slug": "vampyro",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Vargass",
+          "slug": "vargass",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Wa Wabbit",
+          "slug": "wa-wabbit",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Xav le Boulanger",
+          "slug": "xav-le-boulanger",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Yugo",
+          "slug": "yugo",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "WAKFU: La Grande Vague, Ankama Éditions",
+      "characters": [
+        {
+          "title": "Adamaï",
+          "slug": "adamai",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Amalia Sheran Sharm",
+          "slug": "amalia-sheran-sharm",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Aurora",
+          "slug": "aurora",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Aurora",
+          "slug": "aurora",
+          "onSite": true
+        },
+        {
+          "title": "Belladone",
+          "slug": "belladone",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dathura",
+          "slug": "dathura",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Évangelyne",
+          "slug": "evangelyne",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Grougalorasalar",
+          "slug": "grougalorasalar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Joris Jurgen",
+          "slug": "joris-jurgen",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Julith Abigor",
+          "slug": "julith-abigor",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Kriss la Krass",
+          "slug": "kriss-la-krass",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Krosmoz",
+          "slug": "krosmoz",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "La Confrérie du Tofu",
+          "slug": "confrerie-du-tofu",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Éliatropes",
+          "slug": "eliatropes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Nécromes",
+          "slug": "necromes",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Maude",
+          "slug": "maude",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Mont Zinit",
+          "slug": "mont-zinit",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Nécromonde",
+          "slug": "necromonde",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Ombre",
+          "slug": "ombre",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Oropo",
+          "slug": "oropo",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Qilby",
+          "slug": "qilby",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Roi Osamodas",
+          "slug": "roi-osamodas",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Roi Osamodas",
+          "slug": "roi-osamodas",
+          "onSite": true
+        },
+        {
+          "title": "Royaume Sadida",
+          "slug": "royaume-sadida",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Toross Mordal",
+          "slug": "toross-mordal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Yugo",
+          "slug": "yugo",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "WAKFU: La Grande Vague, tome 2, Ankama Éditions, 2025",
+      "characters": [
+        {
+          "title": "Grand Dragon",
+          "slug": "grand-dragon",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Wakfu: Les Gardiens, jeu vidéo, Ankama Games",
+      "characters": [
+        {
+          "title": "Efrim",
+          "slug": "efrim",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Efrim",
+          "slug": "efrim",
+          "onSite": true
+        },
+        {
+          "title": "Nora",
+          "slug": "nora",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Nora",
+          "slug": "nora",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "WAKFU: Noximilien l'Horloger, épisode spécial, Ankama Animations",
+      "characters": [
+        {
+          "title": "Drill",
+          "slug": "drill",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Igôle",
+          "slug": "igole",
+          "onSite": true
+        },
+        {
+          "title": "Lotie",
+          "slug": "lotie",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Mica",
+          "slug": "mica",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "Wally Elconom : Voyager sans jamais perdre le nord, texte officiel Ankama",
+      "characters": [
+        {
+          "title": "Abysses de Sufokia",
+          "slug": "abysses-sufokia",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Amakna",
+          "slug": "amakna",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Amakna",
+          "slug": "amakna",
+          "onSite": false
+        },
+        {
+          "title": "Archipel de Vulkania",
+          "slug": "vulkania",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Astrub",
+          "slug": "astrub",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Bilbyza",
+          "slug": "bilbyza",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Bonta",
+          "slug": "bonta",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Brakmar",
+          "slug": "brakmar",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Crocuzko",
+          "slug": "crocuzko",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Foire du Trool",
+          "slug": "foire-du-trool",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Hormonde",
+          "slug": "hormonde",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Île aux Moines",
+          "slug": "ile-aux-moines",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Île d'Otomaï",
+          "slug": "ile-otomai",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Île de Moon",
+          "slug": "ile-moon",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Île de Rok",
+          "slug": "ile-de-rok",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Île des Brumes",
+          "slug": "ile-des-brumes",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Île des Wabbits",
+          "slug": "ile-wabbits",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Île du Minotoror",
+          "slug": "ile-minotoror",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Incarnam",
+          "slug": "incarnam",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Katrepat",
+          "slug": "katrepat",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Kolizéum",
+          "slug": "kolizeum",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Mer d'Asse",
+          "slug": "mer-dasse",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Monde des Douze",
+          "slug": "monde-des-douze",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Montagnes des Koalaks",
+          "slug": "montagnes-koalaks",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Nimotopia",
+          "slug": "nimotopia",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Pandala",
+          "slug": "pandala",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Pandalousie",
+          "slug": "pandalousie",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Pandikazes",
+          "slug": "pandikazes",
+          "onSite": false
+        },
+        {
+          "title": "Plaines de Cania",
+          "slug": "cania",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Prince de Brakmar",
+          "slug": "prince-de-brakmar",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Pyramide Ocre",
+          "slug": "pyramide-ocre",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Rushu",
+          "slug": "rushu",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Rushu",
+          "slug": "rushu",
+          "onSite": true
+        },
+        {
+          "title": "Saharach",
+          "slug": "saharach",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Sufokia",
+          "slug": "sufokia",
+          "kind": "region",
+          "onSite": true
+        }
+      ]
+    },
+    {
+      "source": "WAVEN, jeu vidéo, Ankama Games",
+      "characters": [
+        {
+          "title": "Archipel de Valonia",
+          "slug": "archipel-valonia",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Bordegann",
+          "slug": "bordegann",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Déesse Cra",
+          "slug": "deesse-cra",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Dieu Énutrof",
+          "slug": "dieu-enutrof",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Élante",
+          "slug": "elante",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Évangelyne",
+          "slug": "evangelyne",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Goultard",
+          "slug": "goultard",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Inglorium",
+          "slug": "inglorium",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Joris Jurgen",
+          "slug": "joris-jurgen",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Karn",
+          "slug": "karn",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Les 4 Cavaliers de l'Eliocalypse",
+          "slug": "cavaliers-eliocalypse",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Crâs",
+          "slug": "cras",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Dieux",
+          "slug": "dieux",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Écaflips",
+          "slug": "ecaflips",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Éniripsas",
+          "slug": "eniripsas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Énutrofs",
+          "slug": "enutrofs",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Fécas",
+          "slug": "fecas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Forgelances",
+          "slug": "forgelances",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Huppermages",
+          "slug": "huppermages",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Iops",
+          "slug": "iops",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Osamodas",
+          "slug": "osamodas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Ouginaks",
+          "slug": "ouginaks",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Pandawas",
+          "slug": "pandawas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Sacrieurs",
+          "slug": "sacrieurs",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Sadidas",
+          "slug": "sadidas",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Srams",
+          "slug": "srams",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Xélors",
+          "slug": "xelors",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Les Zobals",
+          "slug": "zobals",
+          "kind": "groupe",
+          "onSite": true
+        },
+        {
+          "title": "Monde des Douze",
+          "slug": "monde-des-douze",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Nimoda",
+          "slug": "nimoda",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ogrest",
+          "slug": "ogrest",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Osavora",
+          "slug": "osavora",
+          "kind": "region",
+          "onSite": true
+        },
+        {
+          "title": "Pin de Percedal",
+          "slug": "pin-de-percedal",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Ruel Stroud",
+          "slug": "ruel-stroud",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Tristepin de Percedal",
+          "slug": "tristepin",
+          "kind": "personnage",
+          "onSite": true
+        },
+        {
+          "title": "Yrehn",
+          "slug": "yrehn",
+          "kind": "personnage",
+          "onSite": true
+        }
+      ]
+    }
+  ]
+}

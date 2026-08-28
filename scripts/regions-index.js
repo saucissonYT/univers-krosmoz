@@ -85,7 +85,22 @@
   ];
   const tierByRegion = new Map(regionTiers.flatMap((tier) => tier.regions.map((region) => [region, tier.id])));
   const orderByRegion = new Map(regionTiers.flatMap((tier) => tier.regions.map((region, index) => [region, index])));
+  const tierIds = new Set(regionTiers.map((tier) => tier.id));
+  const tierFromHash = () => {
+    const hash = String(window.location.hash || "").replace(/^#/, "");
+    if (hash === "plan") return "plans";
+    if (hash === "dimension") return "dimensions";
+    return tierIds.has(hash) ? hash : "plans";
+  };
   let tierElements = new Map();
+
+  const syncTierButtons = (tier) => {
+    document.querySelectorAll("[data-region-tier-filter]").forEach((button) => {
+      const isActive = button.dataset.regionTierFilter === tier;
+      button.classList.toggle("is-active", isActive);
+      button.setAttribute("aria-pressed", String(isActive));
+    });
+  };
 
   const ensurePopularityBadge = (card) => {
     if (card.querySelector(".popularity-heart-badge")) return;
@@ -104,7 +119,7 @@
     gridSelector: ".regions-grid",
     cardSelector: ".region-card",
     cardNameSelector: ".region-card-copy strong",
-    initialFilter: "plans",
+    initialFilter: tierFromHash(),
     resetSearchOnFilter: true,
     matchesFilter: (card, filter, query) => query ? true : (card.dataset.regionTier || "monde") === filter,
     sortInitialKey: (card) => Number(card.dataset.regionOrder),
@@ -177,4 +192,22 @@
       document.body.classList.toggle("is-regions-searching-many", isSearching && visibleCount >= 5);
     },
   });
+
+  const activateTierFromHash = () => {
+    const tier = tierFromHash();
+    const button = document.querySelector(`[data-region-tier-filter="${tier}"]`);
+    syncTierButtons(tier);
+    if (button) button.click();
+  };
+
+  document.querySelectorAll("[data-region-tier-filter]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const tier = button.dataset.regionTierFilter || "plans";
+      if (!tierIds.has(tier) || window.location.hash === `#${tier}`) return;
+      window.history?.replaceState?.(null, "", `#${tier}`);
+    });
+  });
+
+  window.addEventListener("hashchange", activateTierFromHash);
+  syncTierButtons(tierFromHash());
 })();

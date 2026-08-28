@@ -464,6 +464,41 @@ body::before {
   box-shadow: 0 0 10px rgba(232,201,122,0.44);
 }
 
+/* Sources bibliographiques des articles. */
+.history-sources {
+  margin: 2.2rem 0 0;
+  padding-top: 1.1rem;
+  border-top: 1px solid rgba(201,168,76,0.18);
+}
+.history-sources summary {
+  margin-bottom: 0.55rem;
+  color: #fff7df;
+  font-family: 'Cinzel', serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  cursor: pointer;
+  list-style: none;
+}
+.history-sources summary::-webkit-details-marker { display: none; }
+.history-sources[open] summary { margin-bottom: 0.9rem; }
+.history-sources ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.65rem; }
+.history-sources li { position: relative; padding-left: 1.05rem; color: #d7ccba; }
+.history-sources li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.78rem;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--gold-light);
+  box-shadow: 0 0 10px rgba(232,201,122,0.44);
+}
+.history-sources cite { font-style: italic; }
+
 .history-detail-side {
   grid-column: 2;
   align-self: start;

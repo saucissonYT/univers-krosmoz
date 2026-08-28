@@ -32,6 +32,7 @@ const shareModal = document.querySelector("#dle-share-modal");
 const closeShareButtons = document.querySelectorAll("[data-close-dle-share]");
 const generatedShareImage = document.querySelector("#dle-generated-share-image");
 const downloadShareCardButton = document.querySelector("#dle-download-share-card");
+const nativeShareButton = document.querySelector("#dle-native-share");
 const shareModalStatus = document.querySelector("#dle-share-modal-status");
 
 let characters = [];
@@ -197,6 +198,14 @@ const statusSquare = (status) => {
   return "🟥";
 };
 
+const SHARE_CARD_WIDTH = 520;
+const SHARE_CARD_HEIGHT = 790;
+const SHARE_CARD_BOTTOM_PADDING = 34;
+const SHARE_GRID_CELL = 38;
+const SHARE_GRID_GAP = 10;
+const SHARE_GRID_ROW_GAP = 8;
+const SHARE_GRID_START_Y = 236;
+
 const shareText = () => {
   const attempts = guessedSlugs.size;
   const rows = [...guessedSlugs]
@@ -206,9 +215,7 @@ const shareText = () => {
     .join("\n");
 
   return [
-    `Krosmoz classique ${dayKey()}`,
-    target ? `Personnage trouvé : ${target.nom}` : "",
-    `Trouvé en ${attempts} tentative${attempts > 1 ? "s" : ""}`,
+    `J'ai trouvé le personnage #krosmozdle en mode classique en ${attempts} coup${attempts > 1 ? "s" : ""} ⚔️`,
     "",
     rows,
     "",
@@ -216,54 +223,94 @@ const shareText = () => {
   ].join("\n");
 };
 
-function drawShareGrid(context) {
-  const rows = [...guessedSlugs]
+const shareGridRows = () => [...guessedSlugs]
     .map((slug) => characters.find((character) => character.slug === slug))
     .filter(Boolean)
-    .slice(-9);
-  const colors = {
-    correct: "#2f7558",
-    partial: "#9b692d",
-    wrong: "#783941"
-  };
-  const labels = ["Sexe", "Classe", "Affiliation", "Région", "Univers"];
-  const startX = 104;
-  const startY = 275;
-  const cell = 36;
-  const gap = 10;
+    .map((character) => guessStatuses(character));
 
-  context.fillStyle = "#e8c97a";
-  context.font = "700 18px Cinzel, Georgia, serif";
-  context.fillText("GRILLE D'INDICES", startX, 236);
-
-  context.fillStyle = "rgba(245,234,216,0.64)";
-  context.font = "700 12px Cinzel, Georgia, serif";
-  labels.forEach((label, index) => {
-    context.save();
-    context.translate(startX + index * (cell + gap) + cell / 2, 260);
-    context.rotate(-Math.PI / 5);
-    context.textAlign = "center";
-    context.fillText(label.toUpperCase(), 0, 0);
-    context.restore();
+function drawCenteredLines(context, lines, x, y, lineHeight) {
+  lines.forEach((line, index) => {
+    context.fillText(line, x, y + index * lineHeight);
   });
+}
 
-  rows.forEach((character, rowIndex) => {
-    guessStatuses(character).forEach((status, colIndex) => {
+function drawShareOrnaments(context, cardHeight) {
+  const border = 4;
+
+  context.save();
+  context.fillStyle = "#d8b45f";
+  context.fillRect(0, 0, SHARE_CARD_WIDTH, border);
+  context.fillRect(0, cardHeight - border, SHARE_CARD_WIDTH, border);
+  context.fillRect(0, 0, border, cardHeight);
+  context.fillRect(SHARE_CARD_WIDTH - border, 0, border, cardHeight);
+  context.restore();
+}
+
+function drawShareGrid(context, rows, hiddenRows) {
+  context.save();
+  context.textAlign = "left";
+
+  const colors = {
+    correct: "#44c90e",
+    partial: "#f26d0d",
+    wrong: "#ee1717"
+  };
+  const cell = SHARE_GRID_CELL;
+  const gap = SHARE_GRID_GAP;
+  const rowGap = SHARE_GRID_ROW_GAP;
+  const columns = 5;
+  const gridWidth = columns * cell + (columns - 1) * gap;
+  const startX = (SHARE_CARD_WIDTH - gridWidth) / 2;
+  const startY = SHARE_GRID_START_Y;
+
+  rows.forEach((statuses, rowIndex) => {
+    statuses.forEach((status, colIndex) => {
       const x = startX + colIndex * (cell + gap);
-      const y = startY + rowIndex * (cell + 8);
+      const y = startY + rowIndex * (cell + rowGap);
       context.fillStyle = colors[status] || colors.wrong;
-      engine.canvas.roundedPath(context, x, y, cell, cell, 4);
-      context.fill();
-      context.strokeStyle = "rgba(255,247,223,0.22)";
-      context.stroke();
+      context.fillRect(x, y, cell, cell);
+      context.lineWidth = 4;
+      context.strokeStyle = "#060912";
+      context.strokeRect(x, y, cell, cell);
     });
   });
 
-  if (rows.length === 0) {
-    context.fillStyle = "rgba(245,234,216,0.72)";
-    context.font = "20px Crimson Text, Georgia, serif";
-    context.fillText("Aucune tentative à afficher.", startX, startY + 16);
+  if (hiddenRows > 0) {
+    const plusY = startY + rows.length * (cell + rowGap) + 34;
+    const badgeSize = 34;
+    const text = `${hiddenRows} de plus`;
+    context.font = "700 32px Georgia, serif";
+    const totalWidth = 38 + badgeSize + 14 + context.measureText(text).width;
+    let x = (SHARE_CARD_WIDTH - totalWidth) / 2;
+
+    context.fillStyle = "#f5ead8";
+    context.font = "700 44px Georgia, serif";
+    context.fillText("+", x, plusY);
+    x += 52;
+
+    context.fillStyle = "#248ee8";
+    context.fillRect(x, plusY - badgeSize + 5, badgeSize, badgeSize);
+    context.lineWidth = 3;
+    context.strokeStyle = "#060912";
+    context.strokeRect(x, plusY - badgeSize + 5, badgeSize, badgeSize);
+
+    context.fillStyle = "#fff7df";
+    context.font = "700 20px Georgia, serif";
+    context.textAlign = "center";
+    context.fillText(String(hiddenRows), x + badgeSize / 2, plusY - 5);
+    context.textAlign = "left";
+    x += badgeSize + 18;
+
+    context.fillStyle = "#fff7df";
+    context.font = "700 32px Georgia, serif";
+    context.fillText(text, x, plusY);
+
+    context.restore();
+    return plusY;
   }
+
+  context.restore();
+  return startY + rows.length * (cell + rowGap);
 }
 
 function drawCharacterInfo(context, character, image) {
@@ -329,81 +376,62 @@ async function createShareCard() {
   }
 
   const canvas = document.createElement("canvas");
-  canvas.width = 1200;
-  canvas.height = 630;
+  canvas.width = SHARE_CARD_WIDTH;
+  canvas.height = SHARE_CARD_HEIGHT;
   const context = canvas.getContext("2d");
   const attempts = guessedSlugs.size;
   const logo = await engine.canvas.loadShareImage("../../assets/logo-krosmoz.webp").catch(() => null);
-  const background = await engine.canvas.loadShareImage("../../assets/regions/krosmoz/krosmoz.webp").catch(() => null);
-  const characterImage = target ? await engine.canvas.loadShareImage(target.image).catch(() => null) : null;
 
-  if (background) {
-    engine.canvas.drawCoverImage(context, background, 0, 0, canvas.width, canvas.height);
-  } else {
-    context.fillStyle = "#07070e";
-    context.fillRect(0, 0, canvas.width, canvas.height);
-  }
-
-  context.fillStyle = "rgba(3,4,8,0.78)";
+  context.fillStyle = "#070b14";
   context.fillRect(0, 0, canvas.width, canvas.height);
 
-  const cardX = 54;
-  const cardY = 54;
-  const cardWidth = 1092;
-  const cardHeight = 522;
-  const gradient = context.createLinearGradient(cardX, cardY, cardX + cardWidth, cardY + cardHeight);
-  gradient.addColorStop(0, "#080811");
-  gradient.addColorStop(0.55, "#0c1517");
-  gradient.addColorStop(1, "#12100b");
-
-  engine.canvas.roundedPath(context, cardX, cardY, cardWidth, cardHeight, 18);
-  context.fillStyle = gradient;
-  context.fill();
-  context.strokeStyle = "rgba(232,201,122,0.42)";
-  context.lineWidth = 2;
-  context.stroke();
-
-  context.fillStyle = "#e8c97a";
-  context.font = "700 23px Cinzel, Georgia, serif";
-  context.fillText("FICHE DE RÉSULTAT", 94, 112);
-
   context.fillStyle = "#fff7df";
-  engine.canvas.fitCanvasFont(context, "KROSMOZ DLE", 650, 72, 48, "Cinzel Decorative, Cinzel, Georgia, serif");
-  context.fillText("KROSMOZ DLE", 94, 185);
+  context.textAlign = "center";
+  context.textBaseline = "alphabetic";
+  context.font = "700 30px Georgia, serif";
+  drawCenteredLines(context, [
+    "j'ai trouvé le personnage",
+    "#krosmozdle en mode classique",
+    `en ${attempts} coup${attempts > 1 ? "s" : ""} ⚔️`
+  ], SHARE_CARD_WIDTH / 2, 104, 42);
 
-  context.fillStyle = "#2ecfb0";
-  context.font = "700 24px Cinzel, Georgia, serif";
-  context.fillText(`TROUVÉ EN ${attempts} TENTATIVE${attempts > 1 ? "S" : ""}`, 94, 224);
+  const rows = shareGridRows();
+  const maxVisibleRows = 6;
+  const visibleRows = rows.slice(-maxVisibleRows).reverse();
+  const hiddenRows = Math.max(0, rows.length - visibleRows.length);
+  const gridEndY = drawShareGrid(context, visibleRows, hiddenRows);
 
-  if (target) {
-    drawCharacterInfo(context, target, characterImage);
-  }
-
+  const footerY = Math.min(gridEndY + 58, SHARE_CARD_HEIGHT - 48);
   const siteLabel = "univers-krosmoz.fr";
-  context.font = "700 21px Cinzel, Georgia, serif";
-  const siteWidth = context.measureText(siteLabel).width;
-  const logoSize = 24;
-  const siteX = 94;
-  const siteY = 542;
+  const logoSize = 34;
+  context.font = "700 30px Georgia, serif";
+  const footerWidth = logoSize + 12 + context.measureText(siteLabel).width;
+  const footerX = (SHARE_CARD_WIDTH - footerWidth) / 2;
+
   if (logo) {
     context.save();
     context.beginPath();
-    context.arc(siteX + logoSize / 2, siteY - logoSize / 2 + 3, logoSize / 2, 0, Math.PI * 2);
+    context.arc(footerX + logoSize / 2, footerY - logoSize / 2 + 5, logoSize / 2, 0, Math.PI * 2);
     context.clip();
-    engine.canvas.drawCoverImage(context, logo, siteX, siteY - logoSize + 3, logoSize, logoSize);
+    engine.canvas.drawCoverImage(context, logo, footerX, footerY - logoSize + 5, logoSize, logoSize);
     context.restore();
   }
-  context.fillStyle = "#e8c97a";
-  context.fillText(siteLabel, siteX + logoSize + 10, siteY);
 
-  context.strokeStyle = "rgba(232,201,122,0.42)";
-  context.beginPath();
-  context.moveTo(siteX + logoSize + siteWidth + 34, siteY - 8);
-  context.lineTo(1065, siteY - 8);
-  context.stroke();
+  context.textAlign = "left";
+  context.fillStyle = "#d8b45f";
+  context.fillText(siteLabel, footerX + logoSize + 12, footerY);
+  context.textAlign = "left";
+
+  const croppedHeight = Math.min(SHARE_CARD_HEIGHT, Math.ceil(footerY + SHARE_CARD_BOTTOM_PADDING));
+  drawShareOrnaments(context, croppedHeight);
+
+  const croppedCanvas = document.createElement("canvas");
+  croppedCanvas.width = SHARE_CARD_WIDTH;
+  croppedCanvas.height = croppedHeight;
+  croppedCanvas.getContext("2d").drawImage(canvas, 0, 0);
 
   return new Promise((resolve) => {
-    canvas.toBlob((blob) => resolve(blob), "image/png", 0.95);
+    croppedCanvas.toBlob((blob) => resolve(blob), "image/png", 0.95);
   });
 }
 
@@ -411,12 +439,14 @@ const share = engine.createShareModal({
   createShareCard,
   shareText,
   downloadName: () => `krosmoz-dle-${dayKey()}.png`,
+  shareImageOnly: true,
   elements: {
     shareModal,
     shareModalStatus,
     generatedShareImage,
     shareStatus,
     downloadShareCardButton,
+    nativeShareButton,
     closeShareButtons
   }
 });

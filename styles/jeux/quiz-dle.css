@@ -14,17 +14,39 @@ body.quiz-dle-page::before {
 
 body.is-quiz-dle-result-open { overflow: hidden; }
 
+.quiz-dle-page .dle-main {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: clamp(.45rem, 1.4vh, 1.15rem);
+}
+
+.quiz-dle-page .dle-back {
+  margin-bottom: .65rem;
+}
+
+.quiz-dle-page .dle-intro h1 {
+  font-size: clamp(2.25rem, 5vw, 4.15rem);
+}
+
+.quiz-dle-page .dle-description {
+  margin-top: .55rem;
+  font-size: clamp(1rem, 1.7vw, 1.18rem);
+  line-height: 1.4;
+}
+
 .quiz-dle-found {
-  margin: 1.3rem 0 1.4rem;
+  margin: .8rem 0 .85rem;
   color: rgba(245, 234, 216, .78);
   font-style: italic;
   text-align: center;
+  line-height: 1.35;
 }
 
 /* ----- Sélection des trois défis ----- */
 .quiz-dle-difficulty {
   width: min(980px, 100%);
-  margin: 0 auto;
+  margin: clamp(1.2rem, 4vh, 2.8rem) auto 0;
 }
 
 .quiz-dle-difficulty[hidden],
@@ -34,42 +56,44 @@ body.is-quiz-dle-result-open { overflow: hidden; }
 
 .quiz-dle-difficulty-heading {
   width: min(720px, 100%);
-  margin: 0 auto 1rem;
+  margin: .15rem auto 1.05rem;
   text-align: center;
 }
 
 .quiz-dle-difficulty-heading h2 {
-  margin: .35rem 0 0;
+  margin: .25rem 0 0;
   color: #fff7df;
   font-family: "Cinzel Decorative", "Cinzel", serif;
-  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-size: clamp(1.3rem, 2.5vw, 1.95rem);
   line-height: 1.08;
   text-transform: uppercase;
 }
 
 .quiz-dle-difficulty-heading > p:last-child {
-  margin: .55rem auto 0;
+  margin: .35rem auto 0;
   color: rgba(245, 234, 216, .72);
   font-style: italic;
+  line-height: 1.35;
 }
 
 .quiz-dle-difficulty-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
+  gap: .8rem;
+  align-items: center;
 }
 
 .quiz-dle-difficulty-card {
   position: relative;
-  aspect-ratio: 1 / 1;
-  min-height: 250px;
+  aspect-ratio: 1 / .96;
+  min-height: 255px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: .5rem;
+  gap: .38rem;
   overflow: hidden;
-  padding: 1.15rem;
+  padding: .95rem;
   border: 1px solid rgba(232, 201, 122, .28);
   background:
     radial-gradient(circle at 50% 20%, rgba(201, 168, 76, .12), transparent 45%),
@@ -192,15 +216,15 @@ body.is-quiz-dle-result-open { overflow: hidden; }
 .quiz-dle-difficulty-card .quiz-dle-difficulty-rune {
   position: relative;
   z-index: 3;
-  width: 64px;
-  height: 64px;
+  width: 54px;
+  height: 54px;
   display: grid;
   place-items: center;
   border: 1px solid color-mix(in srgb, var(--level) 60%, transparent);
   border-radius: 50%;
   color: var(--level);
   font-family: "Cinzel Decorative", "Cinzel", serif;
-  font-size: 1.25rem;
+  font-size: 1.08rem;
   font-weight: 700;
   box-shadow: inset 0 0 22px color-mix(in srgb, var(--level) 10%, transparent);
 }
@@ -222,7 +246,7 @@ body.is-quiz-dle-result-open { overflow: hidden; }
 .quiz-dle-difficulty-card strong {
   color: #fff7df;
   font-family: "Cinzel Decorative", "Cinzel", serif;
-  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  font-size: clamp(1.35rem, 2.5vw, 1.82rem);
   line-height: 1;
   text-transform: uppercase;
 }
@@ -230,14 +254,14 @@ body.is-quiz-dle-result-open { overflow: hidden; }
 .quiz-dle-difficulty-copy {
   max-width: 220px;
   color: rgba(245, 234, 216, .72);
-  font-size: .95rem;
+  font-size: .88rem;
   font-style: italic;
-  line-height: 1.35;
+  line-height: 1.28;
 }
 
 .quiz-dle-difficulty-card em {
-  margin-top: .35rem;
-  padding: .38rem .6rem;
+  margin-top: .18rem;
+  padding: .28rem .52rem;
   border-top: 1px solid color-mix(in srgb, var(--level) 45%, transparent);
   color: var(--level);
   font-family: "Cinzel", serif;
@@ -260,7 +284,7 @@ body.is-quiz-dle-result-open { overflow: hidden; }
 
 /* ----- Question ----- */
 .quiz-dle-game {
-  width: min(900px, 100%);
+  width: min(820px, 100%);
   margin: 0 auto;
 }
 
@@ -269,7 +293,7 @@ body.is-quiz-dle-result-open { overflow: hidden; }
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  margin-bottom: .8rem;
+  margin-bottom: .45rem;
 }
 
 .quiz-dle-back-difficulties {
@@ -302,13 +326,13 @@ body.is-quiz-dle-result-open { overflow: hidden; }
 .quiz-dle-game-meta span[data-level="difficile"] { border-color: rgba(214, 104, 104, .5); color: #ffc7c7; }
 
 .quiz-dle-question {
-  width: min(860px, 100%);
-  margin: 1rem auto 1.1rem;
+  width: min(780px, 100%);
+  margin: .55rem auto .7rem;
   color: #fff7df;
   font-family: "Cinzel", serif;
-  font-size: clamp(1.45rem, 3.4vw, 2.35rem);
+  font-size: clamp(1.25rem, 2.7vw, 1.88rem);
   font-weight: 700;
-  line-height: 1.22;
+  line-height: 1.16;
   letter-spacing: .02em;
   text-align: center;
   text-wrap: balance;
@@ -316,22 +340,22 @@ body.is-quiz-dle-result-open { overflow: hidden; }
 
 .quiz-dle-panel {
   width: 100%;
-  padding: clamp(1rem, 3vw, 1.65rem);
+  padding: clamp(.75rem, 2vw, 1rem);
   border: 1px solid rgba(232, 201, 122, .28);
   background: rgba(7, 8, 14, .89);
   box-shadow: 0 28px 76px rgba(0, 0, 0, .42);
 }
 
-.quiz-dle-answers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.quiz-dle-answers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; }
 
 .quiz-dle-answer {
   width: 100%;
-  min-height: 82px;
+  min-height: 66px;
   display: grid;
-  grid-template-columns: 44px 1fr;
+  grid-template-columns: 36px 1fr;
   align-items: center;
-  gap: .8rem;
-  padding: .85rem;
+  gap: .62rem;
+  padding: .62rem;
   border: 1px solid rgba(232, 201, 122, .2);
   background: rgba(255, 255, 255, .035);
   color: var(--text-main);
@@ -349,8 +373,8 @@ body.is-quiz-dle-result-open { overflow: hidden; }
 }
 
 .quiz-dle-answer span {
-  width: 44px;
-  height: 44px;
+  width: 36px;
+  height: 36px;
   display: grid;
   place-items: center;
   border: 1px solid rgba(232, 201, 122, .28);
@@ -362,8 +386,8 @@ body.is-quiz-dle-result-open { overflow: hidden; }
 .quiz-dle-answer strong {
   color: #f6ecd9;
   font-family: "Crimson Text", Georgia, serif;
-  font-size: 1.16rem;
-  line-height: 1.22;
+  font-size: 1.03rem;
+  line-height: 1.16;
 }
 
 .quiz-dle-answer:disabled { cursor: default; }
@@ -371,13 +395,13 @@ body.is-quiz-dle-result-open { overflow: hidden; }
 .quiz-dle-answer.is-wrong { border-color: rgba(214, 88, 88, .78); background: rgba(201, 83, 73, .14); }
 
 .quiz-dle-feedback {
-  margin-top: 1rem;
-  padding: 1rem;
+  margin-top: .65rem;
+  padding: .75rem;
   border: 1px solid rgba(232, 201, 122, .2);
   background: rgba(0, 0, 0, .22);
 }
 .quiz-dle-feedback strong { color: var(--gold-light); font-family: "Cinzel", serif; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; }
-.quiz-dle-feedback p { margin: .45rem 0 0; color: #efe4d1; line-height: 1.45; }
+.quiz-dle-feedback p { margin: .35rem 0 0; color: #efe4d1; line-height: 1.32; }
 
 .quiz-dle-source-link,
 .quiz-dle-result-source {
@@ -404,7 +428,10 @@ body.is-quiz-dle-result-open { overflow: hidden; }
 .quiz-dle-result-source:hover,
 .quiz-dle-result-source:focus-visible { border-color: rgba(232, 201, 122, .82); color: #fff7df; outline: none; }
 
-.quiz-dle-countdown { margin-top: 1.65rem; }
+.quiz-dle-countdown {
+  min-height: 48px;
+  margin-top: .8rem;
+}
 .quiz-dle-countdown strong { margin-left: .28em; color: var(--gold-light); font-family: "Cinzel", serif; }
 
 /* ----- Résultat façon Dle ----- */
@@ -528,12 +555,103 @@ body.is-quiz-dle-result-open { overflow: hidden; }
 
 .quiz-dle-load-error { padding: 1rem; border: 1px solid rgba(214, 88, 88, .4); color: #ffc7c7; text-align: center; }
 
+.quiz-dle-page .dle-share-panel {
+  width: min(760px, 100%);
+}
+
+.quiz-dle-page .dle-share-card-frame {
+  width: min(640px, 100%);
+  aspect-ratio: 1200 / 630;
+  margin-inline: auto;
+}
+
+.quiz-dle-page .dle-share-card-frame img {
+  height: 100%;
+  object-fit: contain;
+}
+
+.quiz-dle-page .dle-share-actions {
+  display: flex;
+  justify-content: center;
+}
+
+.quiz-dle-page .dle-share-actions button {
+  width: auto;
+  min-width: 170px;
+  padding-inline: 1.45rem;
+}
+
 @media (max-width: 760px) {
-  .quiz-dle-difficulty-grid { grid-template-columns: 1fr; }
-  .quiz-dle-difficulty-card { aspect-ratio: auto; min-height: 210px; }
+  .quiz-dle-page .dle-main {
+    justify-content: flex-start;
+    padding-top: .45rem;
+  }
+
+  .quiz-dle-page .dle-back {
+    margin-bottom: .45rem;
+  }
+
+  .quiz-dle-page .dle-intro h1 {
+    font-size: clamp(2rem, 10vw, 3rem);
+  }
+
+  .quiz-dle-found {
+    margin: .6rem 0;
+    font-size: .95rem;
+  }
+
+  .quiz-dle-difficulty-heading {
+    margin: .2rem auto .75rem;
+  }
+
+  .quiz-dle-difficulty {
+    margin-top: 1.35rem;
+  }
+
+  .quiz-dle-difficulty-heading h2 {
+    font-size: 1.18rem;
+  }
+
+  .quiz-dle-difficulty-heading > p:last-child {
+    font-size: .95rem;
+  }
+
+  .quiz-dle-difficulty-grid {
+    grid-template-columns: 1fr;
+    gap: .55rem;
+  }
+
+  .quiz-dle-difficulty-card {
+    aspect-ratio: auto;
+    min-height: 174px;
+    gap: .25rem;
+    padding: .75rem .9rem;
+  }
+
+  .quiz-dle-difficulty-card::after {
+    width: 112px !important;
+    height: 112px !important;
+  }
+
+  .quiz-dle-difficulty-card .quiz-dle-difficulty-rune {
+    width: 42px;
+    height: 42px;
+    font-size: .9rem;
+  }
+
+  .quiz-dle-difficulty-copy {
+    max-width: 300px;
+    font-size: .82rem;
+  }
+
   .quiz-dle-answers { grid-template-columns: 1fr; }
   .quiz-dle-result-actions { grid-template-columns: 1fr; }
   .quiz-dle-game-head { align-items: flex-start; }
+
+  .quiz-dle-countdown {
+    min-height: 42px;
+    margin-top: .55rem;
+  }
 }
 
 @media (max-width: 620px) {

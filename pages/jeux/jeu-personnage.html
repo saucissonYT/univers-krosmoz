@@ -23,16 +23,17 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
 <link rel="stylesheet" href="../../assets/fonts/fonts.css?v=5dd475fbfa">
-<link rel="stylesheet" href="../../styles/common.css?v=118542b23e">
-<link rel="stylesheet" href="../../styles/legal-notice.css?v=def8a411b6">
-<link rel="stylesheet" href="../../styles/jeux/test-personnalite.css?v=de2a1092aa">
+<link rel="stylesheet" href="../../styles/common.css?v=052e5673cb">
+<link rel="stylesheet" href="../../styles/legal-notice.css?v=aa6ec723e0">
+    <link rel="stylesheet" href="../../styles/jeux/test-personnalite.css?v=2879e8ff29">
 <script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"WebPage","name":"Jeu personnage | Univers Krosmoz","headline":"Jeu personnage | Univers Krosmoz","description":"Découvrez le personnage du Krosmoz que vous incarnez le plus.","url":"https://univers-krosmoz.fr/pages/jeux/jeu-personnage","image":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"}}</script>
-<script src="../../scripts/site-common.js?v=12b9d9edea" defer></script>
+<script src="../../scripts/site-common.js?v=79e475139f" defer></script>
 </head>
 <body class="personality-page">
 <header data-site-header></header>
 
 <main class="personality-main">
+  <a class="personality-back" href="/pages/explorer?category=jeux">← Retour aux jeux</a>
   <button class="personality-howto" type="button" data-howto-open>Comment jouer</button>
   <section class="personality-hero" aria-labelledby="personality-title">
     <p class="personality-kicker">Jeu du Krosmoz</p>
@@ -48,6 +49,7 @@
     <div class="quiz-topline">
       <p data-question-count>Question 1</p>
       <div class="quiz-controls">
+        <button class="quiz-ghost" type="button" data-abandon-test>Abandonner</button>
         <button class="quiz-ghost" type="button" data-previous-question disabled>Retour</button>
         <button class="quiz-ghost" type="button" data-reset-test>Recommencer</button>
       </div>
@@ -61,6 +63,7 @@
 
   <section class="result-shell" data-result hidden>
     <div class="result-card">
+      <button class="result-close" type="button" data-close-result aria-label="Fermer le résultat">×</button>
       <div class="result-media">
         <img data-result-image src="../../assets/logo-krosmoz.webp" alt="" decoding="async" width="478" height="524">
       </div>
@@ -77,25 +80,10 @@
         <div class="result-actions">
           <a data-result-link href="/personnages">Lire sa biographie</a>
           <button type="button" data-reset-test>Refaire le test</button>
+          <button type="button" data-share-result>Partager</button>
         </div>
       </div>
     </div>
-    <aside class="share-window" aria-label="Carte de partage du résultat">
-      <div class="share-preview">
-        <div class="share-preview-copy">
-          <span>Mon reflet dans le Krosmoz</span>
-          <strong data-share-name></strong>
-          <em data-share-archetype></em>
-          <p>Et vous, quel personnage du Krosmoz êtes-vous ?</p>
-        </div>
-        <img data-share-image src="../../assets/logo-krosmoz.webp" alt="" decoding="async" width="478" height="524" loading="lazy">
-      </div>
-      <div class="share-tools">
-        <button class="share-button" type="button" data-open-share-modal>Partager mon résultat</button>
-        <button class="share-copy" type="button" data-copy-share-link>Copier le lien</button>
-        <p data-share-status aria-live="polite"></p>
-      </div>
-    </aside>
   </section>
 </main>
 
@@ -106,12 +94,10 @@
     <p class="personality-kicker">Fiche de résultat</p>
     <h2 id="share-modal-title">Partager mon résultat</h2>
     <div class="share-card-frame">
-      <img data-generated-share-image src="../../assets/logo-krosmoz.webp" alt="Fiche de résultat générée" decoding="async" width="478" height="524" loading="lazy">
+      <img data-generated-share-image src="../../assets/logo-krosmoz.webp" alt="Fiche de résultat générée" decoding="async" width="1200" height="630" loading="lazy">
     </div>
     <div class="share-modal-actions">
-      <button type="button" data-share-x>Partager sur X</button>
-      <button type="button" data-share-discord>Partager sur Discord</button>
-      <button type="button" data-download-share-card>Télécharger l’image</button>
+      <button type="button" data-share-image-copy>Partager</button>
     </div>
     <p class="share-modal-note" data-share-modal-status aria-live="polite"></p>
   </section>
@@ -157,8 +143,8 @@
   </div>
 </section>
 
-<script src="../../scripts/test-personnalite.js?v=325d53d136"></script>
-<script src="../../scripts/legal-notice.js?v=027e444185"></script>
+<script src="../../scripts/test-personnalite.js?v=a421219548"></script>
+<script src="../../scripts/legal-notice.js?v=c8c1fa2d6f"></script>
 <!-- Site développé par phomsay pour zaki. Contact Discord : @phomsay671. Dev web : phomsay. Admin : sauci. Recherche et édition : Zaki & B. -->
 </body>
 </html>
