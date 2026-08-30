@@ -1,5 +1,56 @@
 petit changelog pour expliquer les modifications du site et les corrections :
 
+30/08/2026 — SEO, refonte Bestiaire, transitions et images WebP
+
+### Jeux DLE
+
+- Ajout de flèches de navigation entre Classique DLE, Citation DLE, Splash DLE et QuizDLE, avec libellés accessibles "DLE précédent" et "DLE suivant".
+- Ajout de la transition en cascade sur la navigation entre les différents modes DLE.
+- Harmonisation de la position du bouton de retour au hub, des titres et des sous-titres sur les quatre jeux DLE.
+- Harmonisation de la taille des titres DLE sur le modèle de QuizDLE.
+- Ajustement de Splash DLE pour garder une mise en page plus compacte : résultats à gauche, compteur au-dessus de l'image et affichage limité aux 10 derniers essais.
+- Ajustement de Citation DLE pour afficher le compteur au-dessus de la citation du jour et réduire légèrement la taille de la citation.
+- Ajustement de Classique DLE pour placer le compteur de réussites entre le sous-titre et le champ de recherche.
+- Amélioration de QuizDLE : suppression du libellé "Défis du jour", ajout d'un sous-titre, ajout du bouton "Difficulté suivante" après les difficultés facile et moyenne, et correction de son masquage en difficile.
+- Mise à jour des cache-busters des pages et styles DLE concernés.
+
+### Navigation et transitions
+
+- Mise à jour des transitions sur les sections Oeuvres, Personnages, Régions, Bestiaire et Artefacts.
+- Ajustement des pages d'index concernées pour harmoniser les transitions, les cartes et les états d'affichage.
+- Recalcul des versions `?v=` des fichiers CSS et JS pour éviter que les anciennes transitions restent en cache.
+- Vérification des pages concernées après mise à jour du versionnement des assets.
+
+### Bestiaire
+
+- Reprise propre de la page Bestiaire et de son moteur d'affichage.
+- Ajustement des styles du Bestiaire, de ses cartes, de ses transitions et de ses états visuels.
+- Mise à jour des données et références d'images du Bestiaire après la conversion des assets.
+- Conservation des pages et familles existantes avec des chemins d'assets corrigés et versionnés.
+
+### Images et performances
+
+- Remplacement massif d'images PNG de contenu par leurs versions WebP.
+- Mise à jour des chemins d'images dans les pages, scripts, styles et données concernés.
+- Remplacement des visuels `notfound`, des images du Bestiaire, de certains visuels Chronologie/Histoire, Almanax et Jeux en WebP.
+- Suppression des anciens PNG de contenu remplacés, tout en conservant les favicons PNG nécessaires.
+- Mise à jour des images Krosmoz Fighting sur l'accueil et dans Explorer.
+- Ajout d'un cache-buster sur les images Krosmoz Fighting pour forcer le rafraîchissement côté navigateur.
+
+### SEO et indexation
+
+- Mise à jour des balises SEO concernées : canonical, Open Graph, Twitter et JSON-LD.
+- Passage des images SEO Open Graph, Twitter et JSON-LD de PNG à WebP sur les pages concernées.
+- Enrichissement des liens SEO associés entre pages pour améliorer le maillage interne.
+- Mise à jour du sitemap, des redirections et des données de recherche après les changements de pages, d'assets et de chemins.
+- Mise à jour de `data/search/search-data.js` pour refléter les contenus et images à jour dans la recherche globale.
+- Ajout de `tools/enrich-seo-related-links.mjs` pour automatiser l'enrichissement des liens SEO associés.
+
+### Contrôles
+
+- Vérification des références d'assets avec `npm run check:assets`.
+- Vérification du versionnement avec `node tools/version-assets.mjs --check`.
+
 25/08/2026 — Ajustements des jeux, chronologies et pages d'index
 
 ### Jeux et DLE

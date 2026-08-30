@@ -371,6 +371,14 @@ body.dle-body .krosmoz-about-link:focus-visible {
   text-shadow: 0 0 22px rgba(201,168,76,.20);
 }
 
+.classique-found-today {
+  margin-top: .65rem;
+}
+
+.classique-found-today + .dle-search {
+  margin-top: .85rem;
+}
+
 .dle-result-button-wrap {
   width: min(650px, 100%);
   margin: 1.1rem auto 0;
