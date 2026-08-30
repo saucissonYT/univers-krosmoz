@@ -27,6 +27,10 @@ html {
   scroll-behavior: smooth;
 }
 
+html:has(> body.oeuvres-index-page) {
+  scrollbar-gutter: stable;
+}
+
 body.works-showcase-page {
   margin: 0;
   min-height: 100vh;

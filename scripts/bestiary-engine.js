@@ -64,6 +64,7 @@
     const hunterPrev = document.querySelector("[data-bestiary-hunter-prev]");
     const hunterNext = document.querySelector("[data-bestiary-hunter-next]");
     const hunterPageLabel = document.querySelector("[data-bestiary-hunter-page-label]");
+    const hunterControls = hunterPageLabel?.closest(".bestiary-hunter-index-controls");
     const modeOptionLinks = Array.from(document.querySelectorAll(".bestiary-side-tab-link"));
     const parchmentUrl = "/assets/bestiaire/parcho-page-v1.webp?v=20260605-single";
     const hunterPageSize = 999;
@@ -126,6 +127,10 @@
 
     const getEntrySlug = (value) => normalize(value).replace(/\s+/g, "-");
     const isFallbackImage = (src) => /(?:^|[\\/])notfound\.png(?:[?#]|$)/i.test(String(src || ""));
+    const isEditableTarget = (target) => {
+      if (!(target instanceof Element)) return false;
+      return Boolean(target.closest("input, textarea, select, [contenteditable]:not([contenteditable='false'])"));
+    };
 
     const toRoman = window.KROSMOZ.helpers.toRoman;
 
@@ -260,6 +265,10 @@
         return built;
       }
 
+      if (typeof cfg.modeUrl !== "function") {
+        throw new Error(`Aucun template ou fallback réseau pour le mode ${mode}`);
+      }
+
       const url = cfg.modeUrl(mode);
       const response = await fetch(url, { credentials: "same-origin" });
       if (!response.ok) throw new Error(`Impossible de charger ${url}`);
@@ -335,6 +344,7 @@
       renderSpread();
       if (!options.light) {
         renderHunterPage();
+        updateHunterDetail(0);
         closeHunterDetail();
         if (cfg.syncLayoutOnModeSwitch) syncLayoutMode();
       }
@@ -358,6 +368,7 @@
 
     const updateHunterControls = () => {
       const pageCount = getHunterPageCount();
+      if (hunterControls) hunterControls.hidden = pageCount <= 1;
       if (hunterPageLabel) hunterPageLabel.textContent = `${hunterIndexPage + 1} / ${pageCount}`;
       if (hunterPrev) hunterPrev.disabled = hunterIndexPage === 0;
       if (hunterNext) hunterNext.disabled = hunterIndexPage >= pageCount - 1;
@@ -463,23 +474,54 @@
       const start = hunterIndexPage * hunterPageSize;
       const visibleEntries = getVisibleEntries().slice(start, start + hunterPageSize);
 
-      hunterList.innerHTML = "";
+      hunterList.replaceChildren();
       visibleEntries.forEach((entry) => {
         const item = document.createElement("button");
         item.className = "bestiary-hunter-item";
         item.type = "button";
         item.dataset.index = String(entry.index);
         item.dataset.mode = entry.mode || selectedMode;
-        item.innerHTML = `
-        <span class="bestiary-hunter-tile-frame" aria-hidden="true"></span>
-        <span class="bestiary-hunter-tile-fill" aria-hidden="true"></span>
-        <span class="bestiary-hunter-medallion" data-creature="${entry.slug}"><img class="${entry.isFallbackImage ? "is-not-found" : ""}" src="${entry.imageSrc}" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.classList.add('is-not-found');this.src='/assets/artefacts/notfound.png'"></span>
-        <span class="bestiary-hunter-item-copy">
-          <strong>${entry.title}</strong>
-          <span class="bestiary-hunter-leader" aria-hidden="true"></span>
-          <span class="bestiary-hunter-page-number">${entry.number}</span>
-        </span>
-      `;
+
+        const frame = document.createElement("span");
+        frame.className = "bestiary-hunter-tile-frame";
+        frame.setAttribute("aria-hidden", "true");
+
+        const fill = document.createElement("span");
+        fill.className = "bestiary-hunter-tile-fill";
+        fill.setAttribute("aria-hidden", "true");
+
+        const medallion = document.createElement("span");
+        medallion.className = "bestiary-hunter-medallion";
+        medallion.dataset.creature = entry.slug;
+
+        const image = document.createElement("img");
+        if (entry.isFallbackImage) image.classList.add("is-not-found");
+        image.src = entry.imageSrc;
+        image.alt = "";
+        image.loading = "lazy";
+        image.decoding = "async";
+        image.addEventListener("error", () => {
+          image.classList.add("is-not-found");
+          image.src = "/assets/artefacts/notfound.webp";
+        }, { once: true });
+        medallion.appendChild(image);
+
+        const copy = document.createElement("span");
+        copy.className = "bestiary-hunter-item-copy";
+
+        const title = document.createElement("strong");
+        title.textContent = entry.title;
+
+        const leader = document.createElement("span");
+        leader.className = "bestiary-hunter-leader";
+        leader.setAttribute("aria-hidden", "true");
+
+        const pageNumber = document.createElement("span");
+        pageNumber.className = "bestiary-hunter-page-number";
+        pageNumber.textContent = entry.number;
+
+        copy.append(title, leader, pageNumber);
+        item.append(frame, fill, medallion, copy);
         hunterList.appendChild(item);
       });
 
@@ -494,6 +536,7 @@
 
     const closeHunterDetail = () => {
       hunter?.classList.remove("is-detail-open");
+      if (hunterDetail) hunterDetail.hidden = true;
     };
 
     const popup = document.querySelector("[data-bestiary-hunter-popup]");
@@ -518,12 +561,88 @@
     const popupVarietiesTitle = popupVarieties?.querySelector("[data-bestiary-varieties-title]");
     const popupVarietiesGrid = popupVarieties?.querySelector("[data-bestiary-varieties-grid]");
     let currentVarieties = null;
+    let focusedElementBeforePopup = null;
+    const popupBackgroundInertState = new Map();
 
-    const closeVarietiesView = () => {
+    const getPopupBackgroundElements = () => [
+      document.querySelector("header[data-site-header]"),
+      document.querySelector(".bestiary-filter-band"),
+      document.querySelector(".bestiary-main"),
+      document.querySelector(".krosmoz-legal-notice")
+    ].filter(Boolean);
+
+    const setPopupBackgroundInert = (isInert) => {
+      if (isInert) {
+        getPopupBackgroundElements().forEach((element) => {
+          if (!popupBackgroundInertState.has(element)) {
+            popupBackgroundInertState.set(element, element.hasAttribute("inert"));
+          }
+          element.setAttribute("inert", "");
+        });
+        return;
+      }
+
+      popupBackgroundInertState.forEach((hadInert, element) => {
+        if (!hadInert) element.removeAttribute("inert");
+      });
+      popupBackgroundInertState.clear();
+    };
+
+    const getPopupFocusableElements = () => {
+      if (!popup) return [];
+      return Array.from(popup.querySelectorAll([
+        "a[href]",
+        "button:not([disabled])",
+        "input:not([disabled])",
+        "select:not([disabled])",
+        "textarea:not([disabled])",
+        "[tabindex]:not([tabindex='-1'])"
+      ].join(","))).filter((element) => {
+        return !element.hidden
+          && element.offsetParent !== null
+          && !element.closest("[hidden], [aria-hidden='true']");
+      });
+    };
+
+    const focusPopupStart = () => {
+      const closeButton = popupCloseButtons.find((button) => !button.disabled && button.offsetParent !== null);
+      const firstFocusable = closeButton || getPopupFocusableElements()[0];
+      firstFocusable?.focus({ preventScroll: true });
+    };
+
+    const trapPopupFocus = (event) => {
+      if (popup?.hidden || event.key !== "Tab") return;
+      const focusableElements = getPopupFocusableElements();
+      if (!focusableElements.length) {
+        event.preventDefault();
+        return;
+      }
+
+      const firstElement = focusableElements[0];
+      const lastElement = focusableElements[focusableElements.length - 1];
+      const activeElement = document.activeElement;
+
+      if (!focusableElements.includes(activeElement)) {
+        event.preventDefault();
+        firstElement.focus({ preventScroll: true });
+        return;
+      }
+
+      if (event.shiftKey && activeElement === firstElement) {
+        event.preventDefault();
+        lastElement.focus({ preventScroll: true });
+      } else if (!event.shiftKey && activeElement === lastElement) {
+        event.preventDefault();
+        firstElement.focus({ preventScroll: true });
+      }
+    };
+
+    const closeVarietiesView = (options = {}) => {
       if (!popupVarieties || !popupCard) return;
       popupVarieties.hidden = true;
       popupVarieties.setAttribute("aria-hidden", "true");
       popupCard.classList.remove("is-varieties-open");
+      if (options.restoreFocus) popupVarietiesOpen?.focus({ preventScroll: true });
     };
 
     const openVarietiesView = () => {
@@ -553,6 +672,9 @@
 
     const openBestiaryPopup = (entry) => {
       if (!popup || !entry) return;
+      if (popup.hidden && document.activeElement instanceof Element && !popup.contains(document.activeElement)) {
+        focusedElementBeforePopup = document.activeElement;
+      }
       closeVarietiesView();
       if (cfg.popup.varieties && popupVarietiesOpen) {
         const varietiesItems = cfg.popup.varieties.getFor(entry);
@@ -608,20 +730,26 @@
       popup.removeAttribute("aria-hidden");
       popup.removeAttribute("inert");
       popup.dataset.openedAt = String(Date.now());
+      setPopupBackgroundInert(true);
       document.body.classList.add("is-bestiary-popup-open");
       if (cfg.popup.fitSummary) fitSummaryToBox(popupSummary);
       if (popupPrev) popupPrev.disabled = selectedHunterIndex <= 0;
       if (popupNext) popupNext.disabled = selectedHunterIndex >= entries.length - 1;
-      requestAnimationFrame(() => popupCloseButtons[0]?.focus());
+      requestAnimationFrame(focusPopupStart);
     };
 
     const closeBestiaryPopup = () => {
-      if (!popup) return;
+      if (!popup || popup.hidden) return;
       closeVarietiesView();
       popup.hidden = true;
       popup.setAttribute("aria-hidden", "true");
       popup.setAttribute("inert", "");
+      setPopupBackgroundInert(false);
       document.body.classList.remove("is-bestiary-popup-open");
+      if (focusedElementBeforePopup?.isConnected) {
+        focusedElementBeforePopup.focus({ preventScroll: true });
+      }
+      focusedElementBeforePopup = null;
     };
 
     popupCloseButtons.forEach((button) => {
@@ -645,7 +773,7 @@
 
     popupVarietiesBack?.addEventListener("click", (event) => {
       event.stopPropagation();
-      closeVarietiesView();
+      closeVarietiesView({ restoreFocus: true });
     });
 
     const openAdjacentEntry = (delta) => {
@@ -709,6 +837,7 @@
       if (hunterSummary) hunterSummary.scrollTop = 0;
       setActiveHunterItem(entry.index, entry.mode || selectedMode);
       if (options.open) {
+        hunterDetail.hidden = false;
         hunter?.classList.add("is-detail-open");
       }
     };
@@ -817,7 +946,7 @@
     const populateFilterMenu = () => {
       if (!filterMenu) return;
 
-      filterMenu.innerHTML = "";
+      filterMenu.replaceChildren();
 
       const createItem = (label, value) => {
         const item = document.createElement("button");
@@ -950,10 +1079,12 @@
         const isArtifactIndex = targetUrl.pathname === "/artefacts" || targetUrl.pathname === "/pages/artefacts/artefacts";
         if (!isBestiaryIndex && !isArtifactIndex) return;
 
-        event.preventDefault();
         const nextMode = isArtifactIndex
           ? (targetUrl.hash === "#objets" ? "objets" : "reliques")
           : (targetUrl.hash === "#boss" ? "boss" : "monsters");
+        if (!cfg.modes.includes(nextMode)) return;
+
+        event.preventDefault();
         triggerModeTab(nextMode);
       });
 
@@ -1071,6 +1202,7 @@
     });
 
     window.addEventListener("keydown", (event) => {
+      if (event.defaultPrevented || isEditableTarget(event.target) || !popup?.hidden) return;
       if (event.key === "ArrowLeft") {
         resetFilterState();
         turnSpread("left");
@@ -1240,9 +1372,12 @@
     });
 
     document.addEventListener("keydown", (event) => {
+      trapPopupFocus(event);
+      if (event.defaultPrevented) return;
+
       if (event.key === "Escape") {
         if (popupVarieties && !popupVarieties.hidden) {
-          closeVarietiesView();
+          closeVarietiesView({ restoreFocus: true });
         } else {
           closeBestiaryPopup();
           closeHunterDetail();

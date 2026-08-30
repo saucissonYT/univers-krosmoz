@@ -27,9 +27,9 @@
   };
 
   const jeux = [
-    { title: 'Jeu personnage', kicker: 'Jeu de découverte', text: 'Découvrez quel héros du Krosmoz vous ressemble.', href: '/pages/jeux/jeu-personnage', image: '/assets/personnages/YUGO.webp' },
-    { title: 'Krosmoz Dle', kicker: 'Mode quotidien', text: 'Devine le personnage mystère du jour.', href: '/pages/jeux/hub-dle', image: '/assets/personnages/GROUGALORAGRAN.webp' },
-    { title: 'Krosmoz Fighting', kicker: 'Mode combat', text: 'Composez votre équipe et affrontez les champions.', href: '/pages/jeux/krosmoz-fighting', image: '/assets/personnages/GOULTARD.webp' }
+    { title: 'Jeu personnage', kicker: 'Jeu de découverte', text: 'Découvrez quel héros du Krosmoz vous ressemble.', href: '/pages/jeux/jeu-personnage', image: '/assets/jeux/jeu-personnage.webp' },
+    { title: 'Krosmoz Dle', kicker: 'Mode quotidien', text: '4 défis quotidiens vous attendent, saurez-vous tous les résoudre ?', href: '/pages/jeux/hub-dle', image: '/assets/jeux/dle.webp' },
+    { title: 'Krosmoz Fighting', kicker: 'Mode combat', text: 'Composez votre équipe et affrontez les champions.', href: '/pages/jeux/krosmoz-fighting', image: '/assets/jeux/krosmoz-fighting.webp' }
   ];
 
   const lexiqueEntries = () => {

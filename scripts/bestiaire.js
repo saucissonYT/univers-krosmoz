@@ -142,31 +142,31 @@
     abraknyde: {
       title: "Les Abraknydes",
       items: [
-        { name: "Abrasif le décapant", image: "/assets/bestiaire/varietes/abrasif-le-decapant.png" },
-        { name: "Abribus le Protecteur", image: "/assets/bestiaire/varietes/abribus-le-protecteur.png" },
-        { name: "Abraknyde Dominant", image: "/assets/bestiaire/varietes/abraknyde-dominant.png" },
-        { name: "Abraknyde Ancestral", image: "/assets/bestiaire/varietes/abraknyde-ancestral.png" },
-        { name: "Abragland", image: "/assets/bestiaire/varietes/abragland.png" },
-        { name: "Tronknyde Sombre", image: "/assets/bestiaire/varietes/tronknyde-sombre.png" },
-        { name: "Abraknyde Sombre", image: "/assets/bestiaire/varietes/abraknyde-sombre.png" },
-        { name: "Abraknyde Sombre Dominant", image: "/assets/bestiaire/varietes/abraknyde-sombre-dominant.png" }
+        { name: "Abrasif le décapant", image: "/assets/bestiaire/varietes/abrasif-le-decapant.webp" },
+        { name: "Abribus le Protecteur", image: "/assets/bestiaire/varietes/abribus-le-protecteur.webp" },
+        { name: "Abraknyde Dominant", image: "/assets/bestiaire/varietes/abraknyde-dominant.webp" },
+        { name: "Abraknyde Ancestral", image: "/assets/bestiaire/varietes/abraknyde-ancestral.webp" },
+        { name: "Abragland", image: "/assets/bestiaire/varietes/abragland.webp" },
+        { name: "Tronknyde Sombre", image: "/assets/bestiaire/varietes/tronknyde-sombre.webp" },
+        { name: "Abraknyde Sombre", image: "/assets/bestiaire/varietes/abraknyde-sombre.webp" },
+        { name: "Abraknyde Sombre Dominant", image: "/assets/bestiaire/varietes/abraknyde-sombre-dominant.webp" }
       ]
     },
     arakne: {
       title: "Les Araknes",
       items: [
-        { name: "Petite Arakne", image: "/assets/bestiaire/varietes/petite-arakne.png" },
-        { name: "Arakne Poilue", image: "/assets/bestiaire/varietes/arakne-poilue.png" },
-        { name: "Abrakne Kadabrakne la Magicienne", image: "/assets/bestiaire/varietes/abrakne-kadabrakne-la-magicienne.png" },
-        { name: "Arakne Dominant", image: "/assets/bestiaire/varietes/arakne-dominant.png" },
-        { name: "Arakne Majeur", image: "/assets/bestiaire/varietes/arakne-majeur.png" },
-        { name: "Arakne Majeur Dofus", image: "/assets/bestiaire/varietes/arakne-majeur-dofus.png" },
-        { name: "Araknotron", image: "/assets/bestiaire/varietes/araknotron.png" },
-        { name: "Arakne Dofus", image: "/assets/bestiaire/varietes/arakne-dofus.png" },
-        { name: "Arapex", image: "/assets/bestiaire/varietes/arapex.png" },
-        { name: "Arakmutée", image: "/assets/bestiaire/varietes/arakmutee.png" },
-        { name: "Arakne Céleste", image: "/assets/bestiaire/varietes/arakne-celeste.png" },
-        { name: "Araknelle", image: "/assets/bestiaire/varietes/araknelle.png" }
+        { name: "Petite Arakne", image: "/assets/bestiaire/varietes/petite-arakne.webp" },
+        { name: "Arakne Poilue", image: "/assets/bestiaire/varietes/arakne-poilue.webp" },
+        { name: "Abrakne Kadabrakne la Magicienne", image: "/assets/bestiaire/varietes/abrakne-kadabrakne-la-magicienne.webp" },
+        { name: "Arakne Dominant", image: "/assets/bestiaire/varietes/arakne-dominant.webp" },
+        { name: "Arakne Majeur", image: "/assets/bestiaire/varietes/arakne-majeur.webp" },
+        { name: "Arakne Majeur Dofus", image: "/assets/bestiaire/varietes/arakne-majeur-dofus.webp" },
+        { name: "Araknotron", image: "/assets/bestiaire/varietes/araknotron.webp" },
+        { name: "Arakne Dofus", image: "/assets/bestiaire/varietes/arakne-dofus.webp" },
+        { name: "Arapex", image: "/assets/bestiaire/varietes/arapex.webp" },
+        { name: "Arakmutée", image: "/assets/bestiaire/varietes/arakmutee.webp" },
+        { name: "Arakne Céleste", image: "/assets/bestiaire/varietes/arakne-celeste.webp" },
+        { name: "Araknelle", image: "/assets/bestiaire/varietes/araknelle.webp" }
       ]
     }
   };
@@ -175,24 +175,23 @@
     modes: ["monsters", "boss"],
     getInitialMode: (hunter) => (hunter?.dataset.bestiaryMode === "boss" ? "boss" : "monsters"),
     initialModeData: (allPages, initialMode) => [{ mode: initialMode, pages: allPages }],
-    modeUrl: (mode) => `/_internal/pages/bestiaire/${mode === "boss" ? "boss" : "bestiaire"}.html`,
     modeFromHash: (hash) => (hash === "#boss" ? "boss" : ""),
     urlHash: (mode) => (mode === "boss" ? "#boss" : ""),
-    getModeFromLink: (link) => (/(?:boss\.html|#boss)(?:$|[?#])/.test(link.getAttribute("href") || "") ? "boss" : "monsters"),
+    getModeFromLink: (link) => (/#boss(?:$|[?#])/.test(link.getAttribute("href") || "") ? "boss" : "monsters"),
     modeLabels: {
       monsters: {
-        list: "Index des creatures",
-        previous: "Monstres precedents",
+        list: "Index des créatures",
+        previous: "Monstres précédents",
         next: "Monstres suivants"
       },
       boss: {
         list: "Index des boss",
-        previous: "Boss precedents",
+        previous: "Boss précédents",
         next: "Boss suivants"
       }
     },
-    gridLabel: "Retour a la grille du bestiaire",
-    natureFallback: "Creature du Monde des Douze",
+    gridLabel: "Retour à la grille du bestiaire",
+    natureFallback: "Créature du Monde des Douze",
     entryExtra: ({ page, mode }) => ({
       era: page.dataset.bestiaryEra || "dofus",
       location: getEntryLocation(page),
@@ -225,7 +224,7 @@
       field: "titleSearch",
       raceSafe: true,
       showFirstMatch: false,
-      resultLabel: (count) => (count === 0 ? "Aucun resultat" : count === 1 ? "1 resultat" : `${count} resultats`)
+      resultLabel: (count) => (count === 0 ? "Aucun résultat" : count === 1 ? "1 résultat" : `${count} résultats`)
     },
     transition: {
       async: true,

@@ -1,5 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://univers-krosmoz.fr/</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
   <url>
     <loc>https://univers-krosmoz.fr/almanax</loc>
     <lastmod>2026-06-04</lastmod>
@@ -29,10 +32,6 @@
     <lastmod>2026-08-18</lastmod>
   </url>
   <url>
-    <loc>https://univers-krosmoz.fr/pages/explorer?category=jeux</loc>
-    <lastmod>2026-06-04</lastmod>
-  </url>
-  <url>
     <loc>https://univers-krosmoz.fr/krosmoz-fighting</loc>
     <lastmod>2026-08-15</lastmod>
   </url>
@@ -49,8 +48,20 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+    <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvres</loc>
     <lastmod>2026-06-04</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/explorer</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/explorer-videos</loc>
+    <lastmod>2026-08-29</lastmod>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/groupes/bellaphones</loc>
@@ -99,6 +110,22 @@
   <url>
     <loc>https://univers-krosmoz.fr/pages/groupes/cras-biographie</loc>
     <lastmod>2026-06-05</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/groupes/demons</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/groupes/demons-biographie</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/groupes/dieux</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/groupes/dieux-biographie</loc>
+    <lastmod>2026-08-29</lastmod>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/groupes/dragons</loc>
@@ -361,12 +388,72 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/dofus-arena</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
     <loc>https://univers-krosmoz.fr/pages/histoire/dofus-aux-tresors-kerubim</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/histoire/dofus-le-film</loc>
     <lastmod>2026-06-04</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/dofus-manga</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/dofus-mmo</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/dofus-monster-brumen-tinctorias</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/dofus-monster-chene-mou</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/dofus-monster-chevalier-noir</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/dofus-monster-dragon-cochon</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/dofus-monster-firefoux</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/dofus-monster-koulosse</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/dofus-monster-moon</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/dofus-monster-nomekop</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/dofus-monster-sphincter-cell</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/dofus-monster-wa-wabbit</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/dofus-monster-zatoishwan</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/dofus-pets</loc>
+    <lastmod>2026-08-29</lastmod>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/histoire/goultard-le-barbare</loc>
@@ -381,8 +468,28 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-bannissement-grande-deesse</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-bestiale</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-bolgrot-premier-detenteur-6-dofus</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
     <loc>https://univers-krosmoz.fr/pages/histoire/histoire-chaos-ogrest</loc>
     <lastmod>2026-06-04</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-cornu-mollu</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-djaul-condamne-frigost-au-gel</loc>
+    <lastmod>2026-08-29</lastmod>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/histoire/histoire-ere-du-wakfu</loc>
@@ -393,24 +500,88 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
-    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-ere-piraterie</loc>
-    <lastmod>2026-06-04</lastmod>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-fin-du-chaos-ogrest</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-grande-horloge-xelor</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-incarnam-externam</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-invasion-des-necromes</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-jour-maudit</loc>
+    <lastmod>2026-08-29</lastmod>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/histoire/histoire-krosmoz</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-la-grande-vague</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
     <loc>https://univers-krosmoz.fr/pages/histoire/histoire-la-source</loc>
     <lastmod>2026-06-04</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-lancedur</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-monde-des-10-devient-monde-des-12</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-naissance-des-eliotropes</loc>
+    <lastmod>2026-08-29</lastmod>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/histoire/histoire-necromonde</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-noximilien-trouve-eliacube</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
     <loc>https://univers-krosmoz.fr/pages/histoire/histoire-origines</loc>
     <lastmod>2026-06-04</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-oropo-dernier-eliotrope</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-oropo-et-eliacube</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-premiere-guerre-eliatrope-mechasme</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-reconstruction</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-retour-comte-harebourg-eliacube</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-retour-des-eliatropes</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/histoire-seconde-danse-naissance-eliatropes</loc>
+    <lastmod>2026-08-29</lastmod>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/histoire/hyrkul-le-tendancieux</loc>
@@ -421,12 +592,20 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/julith-jahash-bd</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
     <loc>https://univers-krosmoz.fr/pages/histoire/justice</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/histoire/kerubim</loc>
     <lastmod>2026-06-04</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/krosmaga</loc>
+    <lastmod>2026-08-29</lastmod>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/histoire/lancedur</loc>
@@ -439,6 +618,26 @@
   <url>
     <loc>https://univers-krosmoz.fr/pages/histoire/noximilien-horloger</loc>
     <lastmod>2026-06-04</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/ogrest-episodes-1-a-8</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/ogrest-episodes-25-a-35</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/ogrest-episodes-36-a-43</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/ogrest-episodes-44-a-52</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/ogrest-episodes-9-a-24</loc>
+    <lastmod>2026-08-29</lastmod>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/histoire/ogrest-la-legende</loc>
@@ -457,8 +656,24 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/wakfu-gardiens-1</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/wakfu-gardiens-2</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
     <loc>https://univers-krosmoz.fr/pages/histoire/wakfu-la-grande-vague</loc>
     <lastmod>2026-06-04</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/wakfu-manga</loc>
+    <lastmod>2026-08-29</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/wakfu-mmo</loc>
+    <lastmod>2026-08-29</lastmod>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/histoire/wakfu-oav-livre-1</loc>
@@ -598,10 +813,6 @@
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/personnages/belladone</loc>
-    <lastmod>2026-06-04</lastmod>
-  </url>
-  <url>
-    <loc>https://univers-krosmoz.fr/pages/personnages/bellaphone</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>

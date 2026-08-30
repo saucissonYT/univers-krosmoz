@@ -113,6 +113,11 @@
     return `${values.year}-${values.month}-${values.day}`;
   };
 
+  const parisDayIndex = (dayKey) => {
+    const [year, month, day] = dayKey.split("-").map(Number);
+    return Math.floor(Date.UTC(year, month - 1, day) / 86_400_000);
+  };
+
   const getNextMidnightMs = () => {
     const currentKey = getParisDayKey();
     let candidate = new Date(Date.now() + 30_000);
@@ -174,13 +179,38 @@
     return copy;
   };
 
+  const gcd = (a, b) => {
+    let left = Math.abs(a);
+    let right = Math.abs(b);
+    while (right) {
+      [left, right] = [right, left % right];
+    }
+    return left;
+  };
+
+  const questionStep = (poolLength, difficulty) => {
+    let step = hashString(`quiz-dle:${difficulty}:question-step`) % poolLength || 1;
+    while (gcd(step, poolLength) !== 1) {
+      step = (step % poolLength) + 1;
+    }
+    return step;
+  };
+
+  const selectDailyQuestion = (pool, dayKey, difficulty) => {
+    if (pool.length <= 1) return pool[0];
+    const random = mulberry32(hashString(`quiz-dle:${difficulty}:question-pool`));
+    const shuffledPool = seededShuffle(pool, random);
+    const offset = hashString(`quiz-dle:${difficulty}:question-offset`) % pool.length;
+    const index = (parisDayIndex(dayKey) * questionStep(pool.length, difficulty) + offset) % pool.length;
+    return shuffledPool[index];
+  };
+
   const buildDailyChallenges = (questions, dayKey) => {
     const result = {};
     DIFFICULTIES.forEach((difficulty) => {
       const pool = questions.filter((question) => question.difficulty === difficulty);
       if (!pool.length) return;
-      const random = mulberry32(hashString(`quiz-dle:${dayKey}:${difficulty}:question`));
-      const question = seededShuffle(pool, random)[0];
+      const question = selectDailyQuestion(pool, dayKey, difficulty);
       const answerRandom = mulberry32(hashString(`quiz-dle:${dayKey}:${difficulty}:${question.id}:answers`));
       const order = seededShuffle([0, 1, 2, 3], answerRandom);
       result[difficulty] = {

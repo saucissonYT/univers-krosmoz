@@ -7,6 +7,10 @@
 
 
 
+html:has(> body.regions-index-page) {
+  scrollbar-gutter: stable;
+}
+
 body.regions-index-page {
   min-height: 100vh;
   display: flex;

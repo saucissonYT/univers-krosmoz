@@ -114,8 +114,11 @@
     link.textContent = "Retour à l'index des personnages";
     main.appendChild(link);
   };
-  const init = () => { updateHeroNavigation(); linkInfoFilters(); initBackToTop(); initCharacterBiographyMode(); createRelatedPanel(); createCrossGroupPanel(); createCharacterIndexBackLink(); initBiographyScrollIndicator(); initBiographyScrollFade(); };
+  const initPageMode = () => { linkInfoFilters(); initBackToTop(); initCharacterBiographyMode(); createCharacterIndexBackLink(); initBiographyScrollIndicator(); initBiographyScrollFade(); };
+  const initRelatedContent = () => { updateHeroNavigation(); createRelatedPanel(); createCrossGroupPanel(); };
+  const init = () => { initPageMode(); initRelatedContent(); };
   const load = async () => {
+    initPageMode();
     try {
       const response = await fetch(dataUrl, { credentials: "omit" });
       const data = await response.json();
@@ -124,7 +127,7 @@
     } catch (error) {
       // Données indisponibles : la navigation contextuelle est simplement omise.
     }
-    init();
+    initRelatedContent();
   };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", load, { once: true }); else load();
 })();

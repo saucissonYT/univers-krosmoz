@@ -7,6 +7,10 @@
 
 
 
+html:has(> body.characters-index-page) {
+  scrollbar-gutter: stable;
+}
+
 body.characters-index-page::before {
   background:
     linear-gradient(180deg, rgba(2, 3, 8, 0.78), rgba(2, 3, 8, 0.86)),

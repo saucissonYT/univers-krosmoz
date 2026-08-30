@@ -580,6 +580,10 @@
       }
 
       @media (max-width: 1024px) {
+        header[data-site-header] {
+          min-height: 55px;
+        }
+
         .site-topbar {
           display: grid !important;
           grid-template-columns: minmax(0, 1fr) auto auto auto !important;
@@ -594,20 +598,19 @@
 
         header.krosmoz-mobile-nav-shell {
           min-height: var(--krosmoz-mobile-topbar-height, 54px);
+          position: sticky;
+          top: 0;
         }
 
         .site-topbar.is-mobile-scroll-ready {
-          position: fixed !important;
-          top: 0 !important;
-          right: 0 !important;
-          left: 0 !important;
+          position: relative !important;
           transform: translateY(0);
           transition: transform 0.24s ease, opacity 0.2s ease;
           will-change: transform;
         }
 
         .site-topbar.is-mobile-scroll-hidden:not(.is-mobile-nav-open) {
-          transform: translateY(calc(-100% - 2px));
+          transform: translateY(0);
         }
 
         .site-topbar.is-mobile-scroll-visible,

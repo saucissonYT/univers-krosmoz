@@ -10,8 +10,8 @@
 (function () {
   const sharedScript = document.currentScript;
   const rootUrl = sharedScript ? new URL("../", sharedScript.src) : new URL("./", window.location.href);
-  const globalSearchUrl = sharedScript ? new URL("global-search.js?v=a75e38135f", sharedScript.src).href : "";
-  const searchDataUrl = sharedScript ? new URL("../data/search/search-data.js?v=d8b0bfb9b0", sharedScript.src).href : "";
+  const globalSearchUrl = sharedScript ? new URL("global-search.js?v=749d0a81b5", sharedScript.src).href : "";
+  const searchDataUrl = sharedScript ? new URL("../data/search/search-data.js?v=d5fbc84cde", sharedScript.src).href : "";
   const mobileMapLockQuery = "(max-width: 1024px), (pointer: coarse) and (max-width: 1180px)";
 
   const isMobileMapLocked = () => window.matchMedia(mobileMapLockQuery).matches;

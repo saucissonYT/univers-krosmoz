@@ -41,7 +41,7 @@
       // Logos affichés au début de chaque segment d'ère sur la barre de scroll.
       eraLogos: {
         primitif: "../../assets/chronologie/logo-primitif.webp",
-        dofus: "../../assets/chronologie/logo-dofus.png",
+        dofus: "../../assets/chronologie/logo-dofus.webp",
         wakfu: "../../assets/chronologie/logo-wakfu.webp",
         waven: "../../assets/chronologie/logo-waven.webp"
       },

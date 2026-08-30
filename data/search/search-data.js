@@ -2394,13 +2394,6 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Razortemps razortemps Razortemps Fiche personnage"
   },
   {
-    "title": "Redirection vers Les Bellaphones",
-    "type": "Personnage",
-    "href": "pages/personnages/bellaphone",
-    "summary": "Les Bellaphones",
-    "keywords": "Redirection vers Les Bellaphones bellaphone"
-  },
-  {
     "title": "Reine des Voleurs",
     "type": "Personnage",
     "href": "pages/personnages/reine-des-voleurs",

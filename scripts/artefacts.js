@@ -6,7 +6,7 @@
 */
 
 (function () {
-  const NOT_FOUND_IMAGE = "../../assets/artefacts/notfound.png";
+  const NOT_FOUND_IMAGE = "../../assets/artefacts/notfound.webp";
   const IMAGE_VERSIONS = {
     "objets/aiguille-d-outre-temps.webp": "20260822-wakfu-objets",
     "objets/cape-de-charon.webp": "20260822-wakfu-objets",

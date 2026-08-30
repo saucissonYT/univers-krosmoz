@@ -31,6 +31,7 @@ import {
   findLegacyRedirect,
   findPrettyRedirect,
   getCanonicalRedirectSearch,
+  getRobotsTagHeader,
   redirectPermanent,
   redirectWwwToCanonicalHost
 } from "./lib/server/redirects.mjs";
@@ -136,6 +137,8 @@ async function serveStatic(request, response) {
   const lastModified = fileStat.mtime.toUTCString();
   const cacheHeaders = getStaticCacheHeaders(extension, request, url);
   const securityHeaders = getSecurityHeaders(extension === ".html" || extension === "" ? "html" : "asset", request);
+  const robotsTagHeader = extension === ".html" || extension === "" ? getRobotsTagHeader(pathname, url.searchParams) : "";
+  const seoHeaders = robotsTagHeader ? { "x-robots-tag": robotsTagHeader } : {};
 
   // Revalidation conditionnelle : 304 si le client possède déjà la version à jour.
   if (request.headers["if-none-match"] === etag || isNotModifiedSince(request, fileStat)) {
@@ -143,6 +146,7 @@ async function serveStatic(request, response) {
       etag,
       "last-modified": lastModified,
       ...securityHeaders,
+      ...seoHeaders,
       ...cacheHeaders
     });
     response.end();
@@ -152,6 +156,7 @@ async function serveStatic(request, response) {
   const headers = {
     ...securityHeaders,
     ...cacheHeaders,
+    ...seoHeaders,
     "content-type": mimeTypes[extension] || "application/octet-stream",
     etag,
     "last-modified": lastModified

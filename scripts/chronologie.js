@@ -484,7 +484,7 @@ events.splice(0, events.length, ...[
     preview: "Djaul maudit Frigost d'un hiver éternel après que la Clepsydre du Comte Harebourg a affaibli son influence.",
     details: ["La Clepsydre de Harebourg, alimentée par le Dofus des Glaces, permet à Jiva de vaincre Djaul.", "Le 31 Descendre 552, Djaul prend sa revanche et frappe Frigost d'une malédiction de froid éternel.", "La Clepsydre déréglée enferme les Frigostiens dans un présent sans fin.", "L'île devient l'Île Sberg, oubliée du monde jusqu'à l'ère du Wakfu."],
     href: "../histoire/histoire-djaul-condamne-frigost-au-gel",
-    image: "../../assets/histoire/illustrations/djaul-condamne-frigost-au-gel.png",
+    image: "../../assets/histoire/illustrations/djaul-condamne-frigost-au-gel.webp",
     alt: "Djaul condamne Frigost au gel",
     major: true
   },
@@ -796,7 +796,7 @@ const EVENT_IMAGES = {
   "Saison 5 — La Revanche du Comte Harebourg": '../../assets/oeuvres/wakfu-saison-5.webp',
   'Wakfu — La Grande Vague': '../../assets/oeuvres/wakfu-grande-vague-showcase.webp',
   'Le Cornu Mollu': '../../assets/personnages/cornu-mollu.webp',
-  'Djaul & Frigost': '../../assets/histoire/illustrations/djaul-condamne-frigost-au-gel.png',
+  'Djaul & Frigost': '../../assets/histoire/illustrations/djaul-condamne-frigost-au-gel.webp',
   "Noximilien trouve l'Éliacube": '../../assets/histoire/illustrations/noximilien-trouve-eliacube.webp',
   'Bestiale': '../../assets/histoire/illustrations/bestiale.webp',
   'La Reconstruction': '../../assets/histoire/illustrations/waven-illu.webp',

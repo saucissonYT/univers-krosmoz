@@ -23,18 +23,118 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/fonts/fonts.css?v=5dd475fbfa">
-<link rel="stylesheet" href="styles/common.css?v=052e5673cb">
+<link rel="stylesheet" href="styles/common.css?v=1ff23018c7">
 <link rel="stylesheet" href="styles/legal-notice.css?v=aa6ec723e0">
 <link rel="stylesheet" href="styles/accueil/accueil.css?v=467d0b7b85">
 
-<script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"WebSite","name":"Univers Krosmoz – Portail du Krosmoz","headline":"Univers Krosmoz – Portail du Krosmoz","description":"Univers Krosmoz vous ouvre les portes du Monde des Douze : histoires, personnages, artefacts, régions et chronologies de Dofus, Wakfu et Waven.","url":"https://univers-krosmoz.fr/","image":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"},"publisher":{"@type":"Organization","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}}}</script>
+<style>
+  .visually-hidden {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+  }
+</style>
+<script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://univers-krosmoz.fr/#organization","name":"Univers Krosmoz – Portail du Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}},{"@type":"WebSite","@id":"https://univers-krosmoz.fr/#website","name":"Univers Krosmoz – Portail du Krosmoz","alternateName":"Univers Krosmoz – Portail du Krosmoz","headline":"Univers Krosmoz – Portail du Krosmoz","description":"Univers Krosmoz vous ouvre les portes du Monde des Douze : histoires, personnages, artefacts, régions et chronologies de Dofus, Wakfu et Waven.","url":"https://univers-krosmoz.fr/","image":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp","inLanguage":"fr-FR","publisher":{"@id":"https://univers-krosmoz.fr/#organization"},"about":["Krosmoz","Dofus","Wakfu","Waven","Monde des Douze"],"hasPart":[{"@type":"CollectionPage","name":"Personnages du Krosmoz","url":"https://univers-krosmoz.fr/personnages"},{"@type":"CollectionPage","name":"Régions du Krosmoz","url":"https://univers-krosmoz.fr/pages/regions"},{"@type":"CollectionPage","name":"Artefacts du Krosmoz","url":"https://univers-krosmoz.fr/artefacts"},{"@type":"CollectionPage","name":"Bestiaire du Krosmoz","url":"https://univers-krosmoz.fr/bestiaire"},{"@type":"WebPage","name":"Histoire du Krosmoz","url":"https://univers-krosmoz.fr/pages/histoire/histoire-krosmoz"},{"@type":"WebPage","name":"Chronologie historique du Krosmoz","url":"https://univers-krosmoz.fr/pages/chronologies/chronologie-historique"}],"potentialAction":{"@type":"SearchAction","target":"https://univers-krosmoz.fr/pages/explorer?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"WebPage","@id":"https://univers-krosmoz.fr/#webpage","name":"Univers Krosmoz – Portail du Krosmoz","headline":"Univers Krosmoz – Portail du Krosmoz","description":"Univers Krosmoz vous ouvre les portes du Monde des Douze : histoires, personnages, artefacts, régions et chronologies de Dofus, Wakfu et Waven.","url":"https://univers-krosmoz.fr/","isPartOf":{"@id":"https://univers-krosmoz.fr/#website"},"inLanguage":"fr-FR","primaryImageOfPage":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}}]}</script>
 <script src="scripts/site-common.js?v=79e475139f" defer></script>
 <script src="scripts/home-meryde.js?v=777f319420" defer></script>
 <script src="scripts/trending-display.js?v=ebbc751e49" defer></script>
 </head>
 <body>
-<header data-site-header></header>
+<header data-site-header>
+  <div class="site-topbar">
+    <div class="brand-shell">
+      <a class="brand" href="/" aria-label="Univers Krosmoz">
+        <img src="assets/logo-krosmoz.webp" alt="">
+        <span>Univers Krosmoz</span>
+      </a>
+    </div>
+    <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-label="Afficher le menu" aria-controls="site-nav-main"><span>Menu</span><span class="mobile-nav-icon" aria-hidden="true"></span></button>
+    <nav class="top-nav" id="site-nav-main" aria-label="Navigation principale">
+      <div class="nav-item nav-dropdown">
+        <a class="nav-link" href="/pages/explorer">Explorer <span class="nav-caret" aria-hidden="true">&#9662;</span></a>
+        <div class="nav-menu">
+          <a class="nav-menu-item" href="/pages/explorer?category=videos">Vidéos</a>
+          <a class="nav-menu-item" href="/pages/explorer?category=jeux">Jeux</a>
+          <a class="nav-menu-item" href="/pages/explorer?category=lexique">Lexique</a>
+          <a class="nav-menu-item" href="/pages/explorer?category=galerie">Galerie</a>
+        </div>
+      </div>
+      <div class="nav-item nav-dropdown">
+        <a class="nav-link" href="/pages/chronologies/chronologie-historique">Chronologie <span class="nav-caret" aria-hidden="true">&#9662;</span></a>
+        <div class="nav-menu">
+          <a class="nav-menu-item" href="/pages/histoire/histoire-krosmoz">Récit</a>
+          <a class="nav-menu-item" href="/pages/chronologies/chronologie-historique">Histoire</a>
+          <a class="nav-menu-item" href="/pages/chronologies/chronologie-oeuvres">Œuvres</a>
+        </div>
+      </div>
+      <div class="nav-item nav-dropdown">
+        <a class="nav-link" href="/pages/chronologies/oeuvres">Œuvres <span class="nav-caret" aria-hidden="true">&#9662;</span></a>
+        <div class="nav-menu">
+          <a class="nav-menu-item" href="/pages/chronologies/oeuvres#animation">Animation</a>
+          <a class="nav-menu-item" href="/pages/chronologies/oeuvres#jeux">Jeux</a>
+          <a class="nav-menu-item" href="/pages/chronologies/oeuvres#webtoon">Webtoon</a>
+        </div>
+      </div>
+      <div class="nav-item nav-dropdown">
+        <a class="nav-link" href="/personnages">Personnages <span class="nav-caret" aria-hidden="true">&#9662;</span></a>
+        <div class="nav-menu">
+          <a class="nav-menu-item" href="/personnages">Personnages</a>
+          <a class="nav-menu-item" href="/personnages#groupes">Groupes</a>
+        </div>
+      </div>
+      <div class="nav-item nav-dropdown">
+        <a class="nav-link" href="/pages/regions">Régions <span class="nav-caret" aria-hidden="true">&#9662;</span></a>
+        <div class="nav-menu">
+          <a class="nav-menu-item" href="/pages/regions#plans">Plan</a>
+          <a class="nav-menu-item" href="/pages/regions#dimensions">Dimension</a>
+          <a class="nav-menu-item" href="/pages/regions#monde">Monde</a>
+        </div>
+      </div>
+      <div class="nav-item nav-dropdown">
+        <a class="nav-link" href="/bestiaire">Bestiaire <span class="nav-caret" aria-hidden="true">&#9662;</span></a>
+        <div class="nav-menu">
+          <a class="nav-menu-item" href="/bestiaire">Monstres</a>
+          <a class="nav-menu-item" href="/bestiaire#boss">Boss</a>
+        </div>
+      </div>
+      <div class="nav-item nav-dropdown">
+        <a class="nav-link" href="/artefacts">Artefacts <span class="nav-caret" aria-hidden="true">&#9662;</span></a>
+        <div class="nav-menu">
+          <a class="nav-menu-item" href="/artefacts#reliques">Reliques</a>
+          <a class="nav-menu-item" href="/artefacts#objets">Objets</a>
+        </div>
+      </div>
+      <a class="nav-link" href="/contact">Contactez-nous</a>
+    </nav>
+    <a class="krosmoz-almanax-link" href="/almanax" aria-label="Almanax" title="Almanax">
+      <span class="brand-almanax-symbol" aria-hidden="true"></span>
+      <span class="krosmoz-almanax-copy">
+        <span class="krosmoz-almanax-label">Almanax</span>
+        <time class="krosmoz-almanax-date">Almanax</time>
+      </span>
+    </a>
+    <div class="krosmoz-top-social-links" aria-label="Réseaux sociaux">
+      <a class="krosmoz-social-link" href="https://www.youtube.com/@ZakiWakfu" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a3 3 0 0 0-2.1-2.1C17.7 4.6 12 4.6 12 4.6s-5.7 0-7.5.5a3 3 0 0 0-2.1 2.1A31.2 31.2 0 0 0 2 12a31.2 31.2 0 0 0 .4 4.8 3 3 0 0 0 2.1 2.1c1.8.5 7.5.5 7.5.5s5.7 0 7.5-.5a3 3 0 0 0 2.1-2.1A31.2 31.2 0 0 0 22 12a31.2 31.2 0 0 0-.4-4.8ZM10 15.4V8.6l5.7 3.4L10 15.4Z"></path></svg>
+      </a>
+      <a class="krosmoz-social-link" href="https://discord.gg/5Hcf5MZjPP" target="_blank" rel="noopener noreferrer" aria-label="Discord" title="Discord">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 5.4A16.2 16.2 0 0 0 15.4 4l-.5 1.1a14.7 14.7 0 0 0-5.8 0L8.6 4a16.2 16.2 0 0 0-4.1 1.4C2 9.1 1.4 12.7 1.7 16.2A16.5 16.5 0 0 0 6.7 19l1.1-1.8a10.6 10.6 0 0 1-1.7-.8l.4-.3a11.7 11.7 0 0 0 11 0l.4.3a10.6 10.6 0 0 1-1.7.8l1.1 1.8a16.5 16.5 0 0 0 5-2.8c.4-4-.6-7.6-2.8-10.8ZM8.8 14.1c-.9 0-1.6-.8-1.6-1.8s.7-1.8 1.6-1.8 1.6.8 1.6 1.8-.7 1.8-1.6 1.8Zm6.4 0c-.9 0-1.6-.8-1.6-1.8s.7-1.8 1.6-1.8 1.6.8 1.6 1.8-.7 1.8-1.6 1.8Z"></path></svg>
+      </a>
+      <a class="krosmoz-social-link" href="https://x.com/ZakiWakfu" target="_blank" rel="noopener noreferrer" aria-label="Twitter" title="Twitter">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.4 10.2 22.1 1h-1.8l-6.7 8-5.4-8H2l8.1 12L2 23h1.8l7.1-8.5 5.7 8.5H22l-7.6-12.8Zm-2.5 3-1-.1L4.4 2.4h2.9l5.3 8.8 1 .1 6.8 10.4h-2.9l-5.6-8.5Z"></path></svg>
+      </a>
+    </div>
+  </div>
+</header>
 <main class="home-main">
+  <h1 class="visually-hidden">Univers Krosmoz</h1>
+
   <section class="character-rail-section" aria-label="Personnages principaux">
     <div class="character-rail" data-character-rail></div>
   </section>
@@ -62,7 +162,7 @@
         <span class="uk-trends__line" aria-hidden="true"></span>
       </div>
       <div class="uk-discover__grid">
-        <a class="uk-card uk-card--featured" href="/krosmoz-fighting" style="--card-image: url('/assets/jeux/krosmoz-fighting-home.png'); --focus-y: 42%;">
+        <a class="uk-card uk-card--featured" href="/krosmoz-fighting" style="--card-image: url('/assets/jeux/krosmoz-fighting-home.webp'); --focus-y: 42%;">
           <span class="uk-card__visual" aria-hidden="true"></span>
           <span class="uk-card__body">
             <span class="uk-card__type">Combat en PJ</span>
@@ -242,6 +342,6 @@
 
 </script>
 <!-- Site développé par phomsay pour zaki. Contact Discord : @phomsay671. Dev web : phomsay. Admin : sauci. Recherche et édition : Zaki & B. -->
-<script src="scripts/legal-notice.js?v=c8c1fa2d6f"></script>
+<script src="scripts/legal-notice.js?v=f88b58540d"></script>
 </body>
 </html>

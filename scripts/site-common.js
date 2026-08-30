@@ -946,18 +946,8 @@
 
         const currentScrollY = Math.max(0, window.scrollY || document.documentElement.scrollTop || 0);
         const isMenuOpen = topbar.classList.contains("is-mobile-nav-open");
-        const isScrollingUp = currentScrollY < lastScrollY - 6;
-        const isScrollingDown = currentScrollY > lastScrollY + 6;
-        const shouldShow = isMenuOpen || currentScrollY < 12 || isScrollingUp;
-        const shouldHide = !isMenuOpen && isScrollingDown && currentScrollY > (topbar.offsetHeight + 24);
-
-        if (shouldShow) {
-          topbar.classList.add("is-mobile-scroll-visible");
-          topbar.classList.remove("is-mobile-scroll-hidden");
-        } else if (shouldHide) {
-          topbar.classList.add("is-mobile-scroll-hidden");
-          topbar.classList.remove("is-mobile-scroll-visible");
-        }
+        topbar.classList.add("is-mobile-scroll-visible");
+        topbar.classList.remove("is-mobile-scroll-hidden");
 
         lastScrollY = currentScrollY;
       };

@@ -43,7 +43,7 @@
   const extraCharacterImages = [
     {
       name: "Bellaphone",
-      href: "../personnages/bellaphone",
+      href: "../groupes/bellaphones",
       image: "../../assets/personnages/cartes/bellaphone.webp",
       download: "bellaphone.webp",
       search: "bellaphone personnage groupe bellaphones wakfu"
