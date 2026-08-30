@@ -27,7 +27,7 @@
 <link rel="stylesheet" href="../../styles/common.css?v=defdb497f5">
 <link rel="stylesheet" href="../../styles/legal-notice.css?v=ecb92a48a2">
 <link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=f2fac9a3a8">
-<link rel="stylesheet" href="../../styles/jeux/citation-dle.css?v=0fa4edba5a">
+<link rel="stylesheet" href="../../styles/jeux/citation-dle.css?v=95ebf27fa7">
 
 <script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"WebApplication","name":"Citation Dle | Univers Krosmoz","headline":"Citation Dle | Univers Krosmoz","description":"Devinez le personnage mystère du jour à partir d'une citation du Krosmoz. Retrouvez les repères clés dans l’encyclopédie Univers Krosmoz.","url":"https://univers-krosmoz.fr/citation-dle","image":"https://univers-krosmoz.fr/assets/jeux/dle.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"},"publisher":{"@type":"Organization","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}}}</script>
 <script src="../../scripts/cascade-transition.js?v=8933839088" defer></script>
@@ -46,6 +46,10 @@
     <p class="dle-description">
       Devinez le personnage mystère du jour à partir d'une citation du Krosmoz.
     </p>
+
+    <div class="dle-found-today citation-found-today" aria-live="polite">
+      <strong id="dle-found-count">-- personnes ont déjà trouvé aujourd'hui !</strong>
+    </div>
 
     <article class="citation-card" aria-labelledby="citation-title">
       <span class="citation-mark citation-mark--open" aria-hidden="true">"</span>
@@ -99,10 +103,6 @@
 
   <div class="dle-result-button-wrap">
     <button id="dle-result-button" class="dle-result-button" type="button" hidden>Résultat</button>
-  </div>
-
-  <div class="dle-found-today" aria-live="polite">
-    <strong id="dle-found-count">-- personnes ont déjà trouvé aujourd'hui !</strong>
   </div>
 
   <section class="citation-status" aria-label="Partie">

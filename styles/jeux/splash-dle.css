@@ -5,7 +5,7 @@
 .splash-dle-page .dle-intro h1{margin-top:.7rem;font-size:clamp(2.25rem,5vw,4.15rem);}
 .splash-dle-page .dle-description{margin-top:.55rem;font-size:.88rem;line-height:1.18;}
 .splash-topline{text-align:center;}
-.splash-game{width:min(620px,100%);margin:.6rem auto 0;padding:.5rem;border:1px solid rgba(232,201,122,.34);background:linear-gradient(145deg,rgba(14,15,23,.96),rgba(6,7,12,.96));box-shadow:0 30px 90px rgba(0,0,0,.55);}
+.splash-game{width:min(620px,100%);margin:.36rem auto 0;padding:.5rem;border:1px solid rgba(232,201,122,.34);background:linear-gradient(145deg,rgba(14,15,23,.96),rgba(6,7,12,.96));box-shadow:0 30px 90px rgba(0,0,0,.55);}
 .splash-frame{position:relative;width:100%;max-height:34vh;aspect-ratio:16/10;overflow:hidden;border:1px solid rgba(232,201,122,.28);background:#090a10;isolation:isolate;}
 .splash-frame>img{width:100%;height:100%;object-fit:cover;opacity:0;visibility:hidden;transition:opacity .28s ease,filter .35s ease;filter:saturate(.92) contrast(1.05);}
 .splash-frame>img.is-loaded{opacity:1;visibility:visible;}
@@ -30,7 +30,7 @@
 .splash-guess span{font-family:"Cinzel",serif;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;}
 .splash-guess.is-wrong span{color:#e58c83}
 .splash-guess.is-correct span{color:#73d8b5}
-.splash-dle-page .dle-found-today{margin-top:.18rem}
+.splash-dle-page .dle-found-today{margin-top:.36rem}
 .splash-dle-page .dle-found-today strong{font-size:.76rem;}
 .splash-dle-page .dle-yesterday-character{min-height:24px;padding:.04rem 0 0;font-size:.82rem;line-height:1.16;text-align:center;}
 .splash-dle-page .krosmoz-legal-notice{margin-top:.12rem;margin-bottom:.06rem;padding-top:.22rem;font-size:.52rem;line-height:1.12;}
@@ -93,13 +93,13 @@
   }
 
   .splash-dle-page .dle-intro{grid-row:1;}
-  .splash-game{grid-row:2;}
-  .splash-dle-page .dle-found-today{grid-row:3;}
+  .splash-dle-page .dle-found-today{grid-row:2;}
+  .splash-game{grid-row:3;}
   .splash-dle-page .dle-yesterday-character{grid-row:4;}
 
   .splash-results-panel{
     grid-column:1;
-    grid-row:2 / span 3;
+    grid-row:3 / span 2;
     position:sticky;
     top:calc(var(--krosmoz-mobile-topbar-height, 78px) + 1.1rem);
     width:100%;
@@ -109,7 +109,7 @@
   }
 
   .splash-dle-page .dle-found-today{
-    margin-top:.46rem;
+    margin-top:.4rem;
     text-align:center;
   }
 

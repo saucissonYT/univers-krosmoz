@@ -23,7 +23,7 @@
 <link rel="stylesheet" href="../../styles/common.css?v=defdb497f5">
 <link rel="stylesheet" href="../../styles/legal-notice.css?v=ecb92a48a2">
 <link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=f2fac9a3a8">
-<link rel="stylesheet" href="../../styles/jeux/splash-dle.css?v=d35cb12d76">
+<link rel="stylesheet" href="../../styles/jeux/splash-dle.css?v=1c77b79e2e">
 <script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"WebApplication","name":"Splash Dle | Jeux de l’Univers Krosmoz","headline":"Splash Dle | Jeux de l’Univers Krosmoz","description":"Devinez chaque jour un personnage du Krosmoz à partir d'une image progressivement dézoomée.","url":"https://univers-krosmoz.fr/splash-dle","image":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"},"publisher":{"@type":"Organization","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}}}</script>
 <script src="../../scripts/cascade-transition.js?v=8933839088" defer></script>
 <script src="../../scripts/site-common.js?v=8cf5006be0" defer></script>
@@ -48,6 +48,8 @@
       <span>Dle suivant</span>
     </a>
   </nav>
+
+  <div class="dle-found-today" aria-live="polite"><strong id="dle-found-count">-- personnes ont déjà trouvé aujourd'hui !</strong></div>
 
   <section class="splash-game" aria-label="Splash du jour">
     <div class="splash-frame is-image-pending" id="splash-frame">
@@ -74,8 +76,6 @@
       <button id="dle-result-button" class="dle-result-button" type="button" hidden>Résultat</button>
     </div>
   </section>
-
-  <div class="dle-found-today" aria-live="polite"><strong id="dle-found-count">-- personnes ont déjà trouvé aujourd'hui !</strong></div>
 
   <aside class="splash-results-panel" aria-label="Résultats des personnages proposés">
     <section class="splash-attempts" aria-label="Tentatives"><div id="splash-guesses" class="splash-guesses"></div></section>
