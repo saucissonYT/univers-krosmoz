@@ -28,6 +28,7 @@ const shareStatus = document.querySelector("#dle-share-status");
 const nextCountdown = document.querySelector("#dle-next-countdown");
 const winLink = document.querySelector("#dle-win-link");
 const winClose = document.querySelector("#dle-win-close");
+const winCloseButtons = document.querySelectorAll("[data-close-dle-win]");
 const shareModal = document.querySelector("#dle-share-modal");
 const closeShareButtons = document.querySelectorAll("[data-close-dle-share]");
 const generatedShareImage = document.querySelector("#dle-generated-share-image");
@@ -450,7 +451,7 @@ const share = engine.createShareModal({
     closeShareButtons
   }
 });
-const win = engine.createWinModal({ winModal, winClose, countdown, share });
+const win = engine.createWinModal({ winModal, winClose, winCloseButtons, countdown, share });
 
 const renderWinStats = (statsData) => {
   stats.renderStatsList(winStats, statsData);

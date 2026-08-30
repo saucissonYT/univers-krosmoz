@@ -1063,6 +1063,38 @@ body.dle-modal-open {
   font-size: clamp(2rem, 8vw, 3rem);
 }
 
+.dle-win-icon-close {
+  position: absolute;
+  top: 0.55rem;
+  right: 0.55rem;
+
+  width: 44px;
+  height: 44px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(232, 201, 122, 0.32);
+
+  background: rgba(5, 7, 12, 0.62);
+
+  color: #fff7df;
+
+  font-family: Arial, sans-serif;
+  font-size: 1.8rem;
+  line-height: 1;
+
+  cursor: pointer;
+}
+
+.dle-win-icon-close:hover,
+.dle-win-icon-close:focus-visible {
+  border-color: rgba(232, 201, 122, 0.72);
+  background: rgba(201, 168, 76, 0.16);
+  outline: none;
+}
+
 .dle-win-name {
   margin: 0.35rem 0 0;
 

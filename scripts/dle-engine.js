@@ -531,8 +531,10 @@
     };
   };
 
-  const createWinModal = ({ winModal, winClose, countdown, share }) => {
+  const createWinModal = ({ winModal, winClose, winCloseButtons, countdown, share }) => {
     let lastFocusedElement = null;
+    const closeButtons =
+      winCloseButtons && winCloseButtons.length ? [...winCloseButtons] : [winClose].filter(Boolean);
 
     const show = (fill) => {
       if (!winModal) return;
@@ -544,7 +546,7 @@
           : null;
       winModal.hidden = false;
       document.body.classList.add("dle-modal-open");
-      winClose?.focus();
+      closeButtons[0]?.focus();
     };
 
     const close = () => {
@@ -557,7 +559,7 @@
     };
 
     const bind = () => {
-      winClose?.addEventListener("click", close);
+      closeButtons.forEach(button => button.addEventListener("click", close));
       winModal?.addEventListener("click", (event) => {
         if (event.target.classList.contains("dle-win-backdrop")) {
           close();
