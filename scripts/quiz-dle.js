@@ -276,6 +276,7 @@
   const feedbackTitle = document.querySelector("[data-feedback-title]");
   const feedbackText = document.querySelector("[data-feedback-text]");
   const feedbackSource = document.querySelector("[data-feedback-source]");
+  const feedbackNextDifficulty = document.querySelector("[data-feedback-next-quiz-difficulty]");
   const backDifficulties = document.querySelector("[data-back-difficulties]");
   const gameDifficulty = document.querySelector("[data-game-difficulty]");
   const gameCategory = document.querySelector("[data-game-category]");
@@ -289,6 +290,7 @@
   const resultAnswer = document.querySelector("[data-result-answer]");
   const resultExplanation = document.querySelector("[data-result-explanation]");
   const resultSource = document.querySelector("[data-result-source]");
+  const resultNextDifficulty = document.querySelector("[data-next-quiz-difficulty]");
   const resultCountdown = document.querySelector("[data-result-countdown]");
   const closeResultButtons = document.querySelectorAll("[data-close-quiz-result]");
   const openShareButton = document.querySelector("[data-open-quiz-share]");
@@ -313,6 +315,23 @@
 
   const show = (element, visible) => { if (element) element.hidden = !visible; };
   const difficultyName = (value) => value ? `${value.charAt(0).toUpperCase()}${value.slice(1)}` : "";
+  const nextDifficultyAfter = (difficulty) => {
+    const index = DIFFICULTIES.indexOf(difficulty);
+    return index >= 0 && index < DIFFICULTIES.length - 1 ? DIFFICULTIES[index + 1] : "";
+  };
+  const setNextDifficultyButton = (button, difficulty) => {
+    if (!button) return;
+    const nextDifficulty = nextDifficultyAfter(difficulty);
+    button.hidden = !nextDifficulty;
+    button.dataset.nextDifficulty = nextDifficulty;
+    button.parentElement?.classList.toggle("has-next-difficulty", Boolean(nextDifficulty));
+    if (nextDifficulty) {
+      button.textContent = "Difficulté suivante";
+      button.setAttribute("aria-label", `Passer à la difficulté ${difficultyName(nextDifficulty)}`);
+    } else {
+      button.removeAttribute("aria-label");
+    }
+  };
   const resultStorageKey = (difficulty) => `${STORAGE_PREFIX}${dayKey}:${difficulty}`;
 
   const loadSavedResult = (difficulty) => {
@@ -354,6 +373,7 @@
     if (!resultModal || !result) return;
     currentResult = result;
     const completion = Boolean(result.showDailySuccess);
+    const nextDifficulty = completion ? "" : nextDifficultyAfter(result.difficulty);
     if (completion) {
       resultKicker.textContent = "Trois défis réussis";
       resultSeal.textContent = "✓";
@@ -371,6 +391,9 @@
       resultExplanation.textContent = result.explanation;
       setSourceLink(resultSource, result.source);
     }
+    if (resultNextDifficulty) {
+      setNextDifficultyButton(resultNextDifficulty, nextDifficulty ? result.difficulty : "");
+    }
     cardStatus.textContent = "";
     resultModal.hidden = false;
     document.body.classList.add("is-quiz-dle-result-open");
@@ -381,6 +404,13 @@
     if (!resultModal) return;
     resultModal.hidden = true;
     document.body.classList.remove("is-quiz-dle-result-open");
+  };
+
+  const goToNextDifficulty = (button) => {
+    const nextDifficulty = button?.dataset.nextDifficulty;
+    if (!nextDifficulty) return;
+    closeResultModal();
+    chooseDifficulty(nextDifficulty);
   };
 
   const showDifficultyChoice = () => {
@@ -405,6 +435,7 @@
     feedbackTitle.textContent = "";
     feedbackText.textContent = "";
     setSourceLink(feedbackSource, "");
+    setNextDifficultyButton(feedbackNextDifficulty, "");
 
     question.shuffledAnswers.forEach((answer, index) => {
       const button = document.createElement("button");
@@ -489,6 +520,7 @@
     feedbackTitle.textContent = isCorrect ? "Bonne réponse" : `Réponse correcte : ${currentQuestion.answers[currentQuestion.correct]}`;
     feedbackText.textContent = currentQuestion.explanation;
     setSourceLink(feedbackSource, currentQuestion.source);
+    setNextDifficultyButton(feedbackNextDifficulty, currentDifficulty);
     feedback.hidden = false;
 
     const result = {
@@ -610,6 +642,8 @@
   backDifficulties?.addEventListener("click", showDifficultyChoice);
   closeResultButtons.forEach((button) => button.addEventListener("click", closeResultModal));
   openShareButton?.addEventListener("click", () => share.openShareModal());
+  resultNextDifficulty?.addEventListener("click", () => goToNextDifficulty(resultNextDifficulty));
+  feedbackNextDifficulty?.addEventListener("click", () => goToNextDifficulty(feedbackNextDifficulty));
 
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && resultModal && !resultModal.hidden) closeResultModal();

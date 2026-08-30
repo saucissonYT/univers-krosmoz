@@ -2,6 +2,7 @@ const CATALOG_URL = "/api/splash-dle-catalog";
 const STORAGE_PREFIX = "krosmoz-dle:splash:fr";
 const DLE_GAME_KEY = "splash";
 const SPLASH_LEVEL_COUNT = 10;
+const MAX_VISIBLE_GUESSES = 10;
 
 const $ = selector => document.querySelector(selector);
 const searchInput = $("#character-search");
@@ -223,6 +224,9 @@ function renderGuess(character, correct) {
   result.textContent = correct ? "✓ Trouvé" : "✕ Raté";
   row.append(img, name, result);
   guessesEl.prepend(row);
+  while (guessesEl.children.length > MAX_VISIBLE_GUESSES) {
+    guessesEl.lastElementChild.remove();
+  }
 }
 
 function renderSuggestions(query) {

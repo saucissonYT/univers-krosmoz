@@ -26,11 +26,13 @@
 
 <link rel="stylesheet" href="../../styles/common.css?v=defdb497f5">
 <link rel="stylesheet" href="../../styles/legal-notice.css?v=ecb92a48a2">
-<link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=cf48ec43bd">
-<link rel="stylesheet" href="../../styles/jeux/citation-dle.css?v=eacb3bdddf">
+<link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=f2fac9a3a8">
+<link rel="stylesheet" href="../../styles/jeux/citation-dle.css?v=0fa4edba5a">
 
 <script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"WebApplication","name":"Citation Dle | Univers Krosmoz","headline":"Citation Dle | Univers Krosmoz","description":"Devinez le personnage mystère du jour à partir d'une citation du Krosmoz. Retrouvez les repères clés dans l’encyclopédie Univers Krosmoz.","url":"https://univers-krosmoz.fr/citation-dle","image":"https://univers-krosmoz.fr/assets/jeux/dle.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"},"publisher":{"@type":"Organization","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}}}</script>
+<script src="../../scripts/cascade-transition.js?v=8933839088" defer></script>
 <script src="../../scripts/site-common.js?v=8cf5006be0" defer></script>
+<script src="../../scripts/dle-mode-transition.js?v=62c17758dd" defer></script>
 <script src="../../data/search/search-data.js?v=d5fbc84cde" defer></script>
 </head>
 
@@ -85,6 +87,15 @@
       <p id="dle-message" class="dle-message" aria-live="polite"></p>
     </div>
   </section>
+
+  <nav class="dle-mode-nav" aria-label="Navigation entre les modes Dle">
+    <a class="dle-mode-arrow dle-mode-arrow-prev" href="/classique-dle" aria-label="Dle précédent" title="Dle précédent">
+      <span>Dle précédent</span>
+    </a>
+    <a class="dle-mode-arrow dle-mode-arrow-next" href="/splash-dle" aria-label="Dle suivant" title="Dle suivant">
+      <span>Dle suivant</span>
+    </a>
+  </nav>
 
   <div class="dle-result-button-wrap">
     <button id="dle-result-button" class="dle-result-button" type="button" hidden>Résultat</button>

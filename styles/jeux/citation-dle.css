@@ -312,18 +312,9 @@ body.citation-dle-page::before {
     overflow-y: hidden;
   }
 
-  .citation-dle-page header {
-    min-height: 78px;
-  }
-
-  .citation-dle-page .site-topbar {
-    padding-top: .65rem;
-    padding-bottom: .65rem;
-  }
-
   .citation-dle-page .dle-main {
     width: min(1040px, calc(100% - 2rem));
-    padding-top: .65rem;
+    padding-top: clamp(.45rem, 1.4vh, 1.15rem);
     padding-bottom: .15rem;
   }
 
@@ -332,16 +323,16 @@ body.citation-dle-page::before {
   }
 
   .citation-dle-page .dle-back {
-    margin-bottom: .45rem;
+    margin-bottom: .65rem;
   }
 
   .citation-dle-page .dle-intro h1 {
-    margin-top: .1rem;
-    font-size: clamp(2.55rem, 5vw, 4.1rem);
+    margin-top: .7rem;
+    font-size: clamp(2.25rem, 5vw, 4.15rem);
   }
 
   .citation-dle-page .dle-description {
-    margin-top: .35rem;
+    margin-top: .55rem;
     font-size: 1rem;
     line-height: 1.2;
   }
@@ -528,7 +519,7 @@ body.citation-dle-page::before {
 @media (min-width: 1600px) and (min-height: 850px) {
   .citation-dle-page .dle-main {
     width: min(1360px, calc(100% - 2rem));
-    padding-top: 1.8rem;
+    padding-top: clamp(.45rem, 1.4vh, 1.15rem);
   }
 
   .citation-dle-page .dle-intro {
@@ -540,11 +531,11 @@ body.citation-dle-page::before {
   }
 
   .citation-dle-page .dle-intro h1 {
-    font-size: clamp(5.1rem, 5.4vw, 6.35rem);
+    font-size: clamp(2.25rem, 5vw, 4.15rem);
   }
 
   .citation-dle-page .dle-description {
-    margin-top: .58rem;
+    margin-top: .55rem;
     font-size: 1.2rem;
   }
 

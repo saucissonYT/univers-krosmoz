@@ -23,9 +23,11 @@
 
 <link rel="stylesheet" href="../../styles/common.css?v=defdb497f5">
 <link rel="stylesheet" href="../../styles/legal-notice.css?v=ecb92a48a2">
-<link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=cf48ec43bd">
+<link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=f2fac9a3a8">
 <script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"WebApplication","name":"Krosmoz classique | Univers Krosmoz","headline":"Krosmoz classique | Univers Krosmoz","description":"Devinez le personnage mystère du jour à l'aide de ses caractéristiques. Retrouvez les repères clés dans l’encyclopédie Univers Krosmoz.","url":"https://univers-krosmoz.fr/classique-dle","image":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"},"publisher":{"@type":"Organization","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}}}</script>
+<script src="../../scripts/cascade-transition.js?v=8933839088" defer></script>
 <script src="../../scripts/site-common.js?v=8cf5006be0" defer></script>
+<script src="../../scripts/dle-mode-transition.js?v=62c17758dd" defer></script>
 </head>
 
 <body class="dle-body classique-dle-page">
@@ -51,6 +53,15 @@
       <p id="dle-message" class="dle-message" aria-live="polite"></p>
     </div>
   </section>
+
+  <nav class="dle-mode-nav" aria-label="Navigation entre les modes Dle">
+    <a class="dle-mode-arrow dle-mode-arrow-prev" href="/quiz-dle" aria-label="Dle précédent" title="Dle précédent">
+      <span>Dle précédent</span>
+    </a>
+    <a class="dle-mode-arrow dle-mode-arrow-next" href="/citation-dle" aria-label="Dle suivant" title="Dle suivant">
+      <span>Dle suivant</span>
+    </a>
+  </nav>
 
   <div class="dle-result-button-wrap">
     <button id="dle-result-button" class="dle-result-button" type="button" hidden>Résultat</button>

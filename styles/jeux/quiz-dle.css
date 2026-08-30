@@ -36,7 +36,7 @@ body.is-quiz-dle-result-open { overflow: hidden; }
 }
 
 .quiz-dle-found {
-  margin: .8rem 0 .85rem;
+  margin: .45rem 0 .25rem;
   color: rgba(245, 234, 216, .78);
   font-style: italic;
   text-align: center;
@@ -46,7 +46,7 @@ body.is-quiz-dle-result-open { overflow: hidden; }
 /* ----- Sélection des trois défis ----- */
 .quiz-dle-difficulty {
   width: min(980px, 100%);
-  margin: clamp(1.2rem, 4vh, 2.8rem) auto 0;
+  margin: clamp(.15rem, 1vh, .7rem) auto 0;
 }
 
 .quiz-dle-difficulty[hidden],
@@ -403,6 +403,14 @@ body.is-quiz-dle-result-open { overflow: hidden; }
 .quiz-dle-feedback strong { color: var(--gold-light); font-family: "Cinzel", serif; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; }
 .quiz-dle-feedback p { margin: .35rem 0 0; color: #efe4d1; line-height: 1.32; }
 
+.quiz-dle-feedback-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+  align-items: center;
+  margin-top: .85rem;
+}
+
 .quiz-dle-source-link,
 .quiz-dle-result-source {
   width: fit-content;
@@ -431,6 +439,14 @@ body.is-quiz-dle-result-open { overflow: hidden; }
 .quiz-dle-countdown {
   min-height: 48px;
   margin-top: .8rem;
+}
+
+.quiz-dle-feedback-actions .quiz-dle-source-link {
+  margin-top: 0;
+}
+
+.quiz-dle-next-difficulty {
+  cursor: pointer;
 }
 .quiz-dle-countdown strong { margin-left: .28em; color: var(--gold-light); font-family: "Cinzel", serif; }
 
@@ -533,6 +549,10 @@ body.is-quiz-dle-result-open { overflow: hidden; }
   gap: .65rem;
   margin-top: 1.2rem;
 }
+
+.quiz-dle-result-actions.has-next-difficulty [data-close-quiz-result] {
+  grid-column: 2;
+}
 .quiz-dle-result-actions button,
 .quiz-dle-result-actions .quiz-dle-result-source {
   min-height: 46px;
@@ -596,7 +616,7 @@ body.is-quiz-dle-result-open { overflow: hidden; }
   }
 
   .quiz-dle-found {
-    margin: .6rem 0;
+    margin: .45rem 0 .25rem;
     font-size: .95rem;
   }
 
@@ -605,7 +625,7 @@ body.is-quiz-dle-result-open { overflow: hidden; }
   }
 
   .quiz-dle-difficulty {
-    margin-top: 1.35rem;
+    margin-top: .75rem;
   }
 
   .quiz-dle-difficulty-heading h2 {
