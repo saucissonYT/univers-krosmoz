@@ -445,6 +445,11 @@ body.is-quiz-dle-result-open { overflow: hidden; }
   margin-top: 0;
 }
 
+.quiz-dle-feedback-actions [hidden],
+.quiz-dle-result-actions [hidden] {
+  display: none;
+}
+
 .quiz-dle-next-difficulty {
   cursor: pointer;
 }
