@@ -1215,7 +1215,7 @@ questions.push(
     kicker: 'Rapport au risque',
     title: 'Face à une porte interdite, que faites-vous ',
     answers: [
-      { label: 'Je l’œuvre', text: 'Si elle est interdite, c’est qu’elle cache quelque chose.', weights: { mystere: 4, liberte: 3, chaos: 1 } },
+      { label: 'Je l’ouvre', text: 'Si elle est interdite, c’est qu’elle cache quelque chose.', weights: { mystere: 4, liberte: 3, chaos: 1 } },
       { label: 'Je vérifie', text: 'Je cherche le piège avant d’avancer.', weights: { sagesse: 4, devoir: 2 } },
       { label: 'Je préviens', text: 'Je ne veux pas entraîner les autres sans leur accord.', weights: { cœur: 3, lien: 3 } },
       { label: 'Je m’en sers', text: 'Une porte interdite peut devenir un avantage.', weights: { ambition: 4, ombre: 2 } }

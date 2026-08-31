@@ -22,6 +22,34 @@ Site non officiel autour de l'univers du Krosmoz, avec des pages dédiées à l'
 - `assets/` : images, logos et visuels.
 - `data/` : données utilisées par les pages, la recherche, la galerie et les réactions.
 
+## Etat actuel du site
+
+Le site regroupe actuellement plusieurs grandes sections de contenu :
+
+- 273 fiches personnages ;
+- 96 pages de groupes et factions ;
+- 131 pages de régions ;
+- 86 pages d'histoire et de récits ;
+- des pages dédiées à l'Almanax, aux artefacts, au bestiaire, aux chronologies, au lexique et aux médias ;
+- 9 pages de jeux, dont Classique DLE, Citation DLE, Splash DLE, QuizDLE, le jeu des personnages et Krosmoz Fighting.
+
+Le projet utilise aussi :
+
+- un serveur Node.js modulaire dans `server.js` et `lib/server/` ;
+- des données de recherche, de galerie, de jeux et de contenus dans `data/` ;
+- plus de 5 000 assets visuels dans `assets/` ;
+- des scripts de contrôle et de maintenance dans `tools/`.
+
+## Maintenance
+
+Avant une publication, les contrôles principaux sont :
+
+- `npm run check:assets` pour vérifier les références d'assets ;
+- `npm run version:assets` pour mettre à jour le versionnement des fichiers statiques ;
+- `npm run test:krosmoz-fighting` pour contrôler les données et règles de Krosmoz Fighting.
+
+Le détail des changements publiés est suivi dans `CHANGELOG.md`.
+
 ## Notes
 
 Univers Krosmoz est un projet de fans. Les oeuvres du Krosmoz et leurs contenus associés appartiennent à Ankama.
