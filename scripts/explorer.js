@@ -7,10 +7,12 @@
   const kicker = document.querySelector('[data-explorer-kicker]');
   const feedTitle = document.querySelector('[data-explorer-title]');
   const tabs = [...document.querySelectorAll('[data-explorer-filter]')];
+  const navLinks = [...document.querySelectorAll('[data-explorer-category-nav]')];
   if (!grid || !tabs.length) return;
 
   const channelId = 'UCBnR9AVNjPflxPSt6dz4ATw';
   const channelUrl = 'https://www.youtube.com/@ZakiWakfu';
+  const transitionBg = '/assets/personnages/backgrounds/bg-personnages.webp';
   const escapeHtml = (value) => String(value || '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const formatDate = (iso) => {
     try { return new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(iso)); } catch (e) { return ''; }
@@ -25,6 +27,7 @@
     lexique: { kicker: 'Lexique', title: 'Les mots du Krosmoz', label: 'Lexique' },
     galerie: { kicker: 'Galerie', title: 'Images du Krosmoz', label: 'Galerie' }
   };
+  const sectionOrder = Object.keys(sections);
 
   const jeux = [
     { title: 'Jeu personnage', kicker: 'Jeu de découverte', text: 'Découvrez quel héros du Krosmoz vous ressemble.', href: '/pages/jeux/jeu-personnage', image: '/assets/jeux/jeu-personnage.webp' },
@@ -130,6 +133,33 @@
   if (!sections[active]) active = 'videos';
   let videos = [];
   let videosReady = false;
+  let isSwitchingCategory = false;
+
+  const categoryHref = (category) => `/pages/explorer?category=${encodeURIComponent(category)}`;
+  const adjacentCategory = (direction) => {
+    const index = sectionOrder.indexOf(active);
+    const offset = direction === 'prev' ? -1 : 1;
+    return sectionOrder[(index + offset + sectionOrder.length) % sectionOrder.length];
+  };
+  const syncCategoryControls = () => {
+    tabs.forEach((tab) => {
+      const selected = tab.dataset.explorerFilter === active;
+      tab.classList.toggle('is-active', selected);
+      tab.setAttribute('aria-pressed', String(selected));
+    });
+
+    navLinks.forEach((link) => {
+      const direction = link.dataset.explorerCategoryNav;
+      const category = adjacentCategory(direction);
+      const label = sections[category]?.label || category;
+      const prefix = direction === 'prev' ? 'Catégorie précédente' : 'Catégorie suivante';
+      link.href = categoryHref(category);
+      link.setAttribute('aria-label', `${prefix} : ${label}`);
+      link.title = `${prefix} : ${label}`;
+      const text = link.querySelector('span');
+      if (text) text.textContent = label;
+    });
+  };
 
   const videoCard = (video, featured) => {
     const kind = video.isShort ? 'short' : 'video';
@@ -145,6 +175,7 @@
 
   const render = () => {
     const query = normalize(search?.value);
+    syncCategoryControls();
     if (videoSection) videoSection.hidden = active !== 'videos';
     document.body.classList.toggle('explorer-videos-active', active === 'videos');
     document.body.classList.toggle('explorer-jeux-active', active === 'jeux');
@@ -201,6 +232,35 @@
     if (empty) empty.hidden = total !== 0;
   };
 
+  const commitCategory = (category, pushState = true) => {
+    active = category;
+    render();
+    if (pushState && window.history?.pushState) {
+      window.history.pushState({ explorerCategory: category }, '', categoryHref(category));
+    }
+  };
+
+  const switchCategory = (category, { pushState = true } = {}) => {
+    if (!sections[category] || category === active || isSwitchingCategory) return;
+
+    const applySwap = () => commitCategory(category, pushState);
+    const done = () => { isSwitchingCategory = false; };
+    isSwitchingCategory = true;
+
+    if (window.CascadeTransition && typeof window.CascadeTransition.run === 'function') {
+      window.CascadeTransition.run({
+        bgImageUrl: transitionBg,
+        viewportCover: true,
+        applySwap,
+        done
+      });
+      return;
+    }
+
+    applySwap();
+    done();
+  };
+
   const parseFeed = (xmlText) => {
     const xml = new DOMParser().parseFromString(xmlText, 'text/xml');
     return [...xml.querySelectorAll('entry')].slice(0, 10).map((entry) => {
@@ -231,9 +291,13 @@
   };
 
   tabs.forEach((tab) => tab.addEventListener('click', () => {
-    active = tab.dataset.explorerFilter;
-    tabs.forEach((item) => { const selected = item === tab; item.classList.toggle('is-active', selected); item.setAttribute('aria-pressed', String(selected)); });
-    render();
+    switchCategory(tab.dataset.explorerFilter);
+  }));
+  navLinks.forEach((link) => link.addEventListener('click', (event) => {
+    if (event.defaultPrevented || event.button !== 0) return;
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    switchCategory(adjacentCategory(link.dataset.explorerCategoryNav));
   }));
   // Lecture en popup : ouvre un lecteur YouTube intégré dans une modale.
   const modal = document.querySelector('[data-video-modal]');
@@ -263,7 +327,11 @@
   document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeModal(); });
 
   search?.addEventListener('input', render);
-  tabs.forEach((tab) => { const selected = tab.dataset.explorerFilter === active; tab.classList.toggle('is-active', selected); tab.setAttribute('aria-pressed', String(selected)); });
+  window.addEventListener('popstate', () => {
+    const category = new URLSearchParams(window.location.search).get('category') || 'videos';
+    active = sections[category] ? category : 'videos';
+    render();
+  });
   render();
   loadVideos();
 })();

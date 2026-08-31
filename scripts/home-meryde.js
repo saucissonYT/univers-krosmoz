@@ -48,8 +48,8 @@
     card.setAttribute('aria-label', `Méryde du jour : ${record.meryde}`);
 
     const image = normalizeAssetPath(record.image);
-    // Écarte uniquement les deux O consécutifs (ex. GRIDOO) pour éviter leur chevauchement,
-    // sans espacer les autres lettres du titre.
+    // Rend uniquement les deux O consécutifs (ex. GRIDOO) en Cinzel standard,
+    // sans changer la police décorative du reste du titre.
     const spacedName = String(record.meryde || '').replace(/([Oo])([Oo])/g, '<span class="meryde-o-gap">$1$2</span>');
     card.innerHTML = `
       <button class="home-meryde-close" type="button" aria-label="Fermer le Méryde du jour"></button>

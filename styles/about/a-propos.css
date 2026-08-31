@@ -204,8 +204,8 @@ body.about-page::after {
 }
 
 .about-page .source-card h3 .krosmoz-oo-gap {
-  letter-spacing: 0.05em;
-  margin-right: -0.05em;
+  letter-spacing: 0.02em;
+  margin-right: 0;
 }
 
 .about-columns p,

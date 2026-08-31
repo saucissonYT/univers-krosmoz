@@ -1608,12 +1608,11 @@ body.works-showcase-page .krosmoz-contribution-link * {
   font-style: normal;
 }
 
-/* Espacement des deux O de WEBTOON dans la tuile : un écart léger qui sépare
-   les O (ils se chevauchent de ~1px en Cinzel Decorative) sans se lire comme
-   un espace — 0.6em était beaucoup trop large. */
+/* Les deux O de WEBTOON passent en Cinzel standard pour éviter les glyphes
+   décoratifs pendants sans créer d'espace visible dans le mot. */
 .oeuvres-tabs .p2-tab .krosmoz-oo-gap {
-  letter-spacing: 0.05em;
-  margin-right: -0.05em;
+  letter-spacing: 0.02em;
+  margin-right: 0;
 }
 
 .oeuvres-tabs .p2-tab.is-active .p2-tab-icon::before {

@@ -1991,245 +1991,245 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "name":  "La Confrérie du Tofu",
         "href":  "confrerie-du-tofu",
         "slug":  "confrerie-du-tofu",
-        "path":  "assets/groupes/confrerie-du-tofu/confrerie-du-tofu.webp",
+        "path":  "assets/groupes/confrerie-du-tofu.webp",
         "category":  "groupes"
     },
     {
         "name":  "La Confrérie du Tofu",
         "href":  "confrerie-du-tofu",
         "slug":  "confrerie-du-tofu",
-        "path":  "assets/groupes/confrerie-du-tofu/confrerie-du-tofu.webp",
+        "path":  "assets/groupes/confrerie-du-tofu.webp",
         "category":  "groupes"
     },
     {
         "name":  "La Fratrie des Oubliés",
         "href":  "fratrie-des-oublies",
         "slug":  "fratrie-des-oublies",
-        "path":  "assets/groupes/fratrie-des-oublies/fratrie-des-oublies.webp",
+        "path":  "assets/groupes/fratrie-des-oublies.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Forgelances",
         "href":  "forgelances",
         "slug":  "forgelances",
-        "path":  "assets/groupes/forgelances/forgelances.webp",
+        "path":  "assets/groupes/forgelances.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Bellaphones",
         "href":  "bellaphones",
         "slug":  "bellaphones",
-        "path":  "assets/groupes/bellaphones/bellaphones.webp",
+        "path":  "assets/groupes/bellaphones.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Éliatropes",
         "href":  "eliatropes",
         "slug":  "eliatropes",
-        "path":  "assets/groupes/eliatropes/eliatropes.webp",
+        "path":  "assets/groupes/eliatropes.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Dragons",
         "href":  "dragons",
         "slug":  "dragons",
-        "path":  "assets/groupes/dragons/dragons.webp",
+        "path":  "assets/groupes/dragons.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Crâs",
         "href":  "cras",
         "slug":  "cras",
-        "path":  "assets/groupes/cras/cras.webp",
+        "path":  "assets/groupes/cras.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Écaflips",
         "href":  "ecaflips",
         "slug":  "ecaflips",
-        "path":  "assets/groupes/ecaflips/ecaflips.webp",
+        "path":  "assets/groupes/ecaflips.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Éliotropes",
         "href":  "eliotropes",
         "slug":  "eliotropes",
-        "path":  "assets/groupes/eliotropes/eliotropes.webp",
+        "path":  "assets/groupes/eliotropes.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Éniripsas",
         "href":  "eniripsas",
         "slug":  "eniripsas",
-        "path":  "assets/groupes/eniripsas/eniripsas.webp",
+        "path":  "assets/groupes/eniripsas.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Énutrofs",
         "href":  "enutrofs",
         "slug":  "enutrofs",
-        "path":  "assets/groupes/enutrofs/enutrofs.webp",
+        "path":  "assets/groupes/enutrofs.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Fécas",
         "href":  "fecas",
         "slug":  "fecas",
-        "path":  "assets/groupes/fecas/fecas.webp",
+        "path":  "assets/groupes/fecas.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Gardiens des Mois",
         "href":  "gardiens-des-mois",
         "slug":  "gardiens-des-mois",
-        "path":  "assets/groupes/gardiens-des-mois/gardiens-des-mois.webp",
+        "path":  "assets/groupes/gardiens-des-mois.webp",
         "category":  "groupes"
     },
     {
         "name":  "La Guilde des Murmures",
         "href":  "guilde-des-murmures",
         "slug":  "guilde-des-murmures",
-        "path":  "assets/groupes/guilde-des-murmures/guilde-des-murmures.webp",
+        "path":  "assets/groupes/guilde-des-murmures.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Huppermages",
         "href":  "huppermages",
         "slug":  "huppermages",
-        "path":  "assets/groupes/huppermages/huppermages.webp",
+        "path":  "assets/groupes/huppermages.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Iops",
         "href":  "iops",
         "slug":  "iops",
-        "path":  "assets/groupes/iops/iops.webp",
+        "path":  "assets/groupes/iops.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Ouginaks",
         "href":  "ouginaks",
         "slug":  "ouginaks",
-        "path":  "assets/groupes/ouginaks/ouginaks.webp",
+        "path":  "assets/groupes/ouginaks.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Sacrieurs",
         "href":  "sacrieurs",
         "slug":  "sacrieurs",
-        "path":  "assets/groupes/sacrieurs/sacrieurs.webp",
+        "path":  "assets/groupes/sacrieurs.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Xélors",
         "href":  "xelors",
         "slug":  "xelors",
-        "path":  "assets/groupes/xelors/xelors-carte.webp",
+        "path":  "assets/groupes/xelors.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Osamodas",
         "href":  "osamodas",
         "slug":  "osamodas",
-        "path":  "assets/groupes/osamodas/osamodas.webp",
+        "path":  "assets/groupes/osamodas.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Pandawas",
         "href":  "pandawas",
         "slug":  "pandawas",
-        "path":  "assets/groupes/pandawas/pandawas.webp",
+        "path":  "assets/groupes/pandawas.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Mérydes",
         "href":  "merydes",
         "slug":  "merydes",
-        "path":  "assets/groupes/merydes/merydes.webp",
+        "path":  "assets/groupes/merydes.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Poupées de Sadida",
         "href":  "poupees-de-sadida",
         "slug":  "poupees-de-sadida",
-        "path":  "assets/groupes/poupees-de-sadida/poupees-de-sadida.webp",
+        "path":  "assets/groupes/poupees-de-sadida.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Méchasmes",
         "href":  "mechasmes",
         "slug":  "mechasmes",
-        "path":  "assets/groupes/mechasmes/mechasmes.webp",
+        "path":  "assets/groupes/mechasmes.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Nécromes",
         "href":  "necromes",
         "slug":  "necromes",
-        "path":  "assets/groupes/necromes/necromes.webp",
+        "path":  "assets/groupes/necromes.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Roublards",
         "href":  "roublards",
         "slug":  "roublards",
-        "path":  "assets/groupes/roublards/roublards.webp",
+        "path":  "assets/groupes/roublards.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Sadidas",
         "href":  "sadidas",
         "slug":  "sadidas",
-        "path":  "assets/groupes/sadidas/sadidas.webp",
+        "path":  "assets/groupes/sadidas.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Shushus",
         "href":  "shushus",
         "slug":  "shushus",
-        "path":  "assets/groupes/shushus/shushus.webp",
+        "path":  "assets/groupes/shushus.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Srams",
         "href":  "srams",
         "slug":  "srams",
-        "path":  "assets/groupes/srams/srams.webp",
+        "path":  "assets/groupes/srams.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Steamers",
         "href":  "steamers",
         "slug":  "steamers",
-        "path":  "assets/groupes/steamers/steamers.webp",
+        "path":  "assets/groupes/steamers.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Voyageurs Dimensionnels",
         "href":  "voyageurs-dimensionnels",
         "slug":  "voyageurs-dimensionnels",
-        "path":  "assets/groupes/voyageurs-dimensionnels/voyageurs-dimensionnels.webp",
+        "path":  "assets/groupes/voyageurs-dimensionnels.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Zobals",
         "href":  "zobals",
         "slug":  "zobals",
-        "path":  "assets/groupes/zobals/zobals.webp",
+        "path":  "assets/groupes/zobals.webp",
         "category":  "groupes"
     },
     {
         "name":  "Les Multiman (variante)",
         "href":  "multiman",
         "slug":  "multiman-418932",
-        "path":  "assets/groupes/multiman/multiman-418932-carte.webp",
+        "path":  "assets/groupes/multiman.webp",
         "category":  "groupes"
     },
     {
         "name":  "L\u0027Ordre du Cœur Vaillant",
         "href":  "ordre-du-coeur-vaillant",
         "slug":  "ordre-du-coeur-vaillant",
-        "path":  "assets/groupes/ordre-du-coeur-vaillant/ordre-du-coeur-vaillant.webp",
+        "path":  "assets/groupes/ordre-du-coeur-vaillant.webp",
         "category":  "groupes"
     }
 ];

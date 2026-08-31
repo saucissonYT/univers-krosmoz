@@ -120,7 +120,7 @@
     "slug": "bellaphones",
     "type": "groupe",
     "name": "bellaphones",
-    "image": "../../assets/groupes/bellaphones/bellaphones-carte.webp",
+    "image": "../../assets/groupes/cartes/bellaphones-carte.webp",
     "objectPosition": "100% 62% !important",
     "scale": 1,
     "hoverScale": null
@@ -156,7 +156,7 @@
     "slug": "bontariens",
     "type": "groupe",
     "name": "bontariens",
-    "image": "../../assets/groupes/bontariens/bontariens.webp",
+    "image": "../../assets/groupes/cartes/bontariens.webp",
     "objectPosition": "90% 50% !important",
     "scale": 1,
     "hoverScale": null
@@ -192,7 +192,7 @@
     "slug": "brakmariens",
     "type": "groupe",
     "name": "brakmariens",
-    "image": "../../assets/groupes/brakmariens/brakmariens.webp",
+    "image": "../../assets/groupes/cartes/brakmariens.webp",
     "objectPosition": "93% 50% !important",
     "scale": 1,
     "hoverScale": null
@@ -228,7 +228,7 @@
     "slug": "cavaliers-eliocalypse",
     "type": "groupe",
     "name": "cavaliers-eliocalypse",
-    "image": "../../assets/groupes/cavaliers-eliocalypse/cavaliers-eliocalypse.webp",
+    "image": "../../assets/groupes/cartes/cavaliers-eliocalypse.webp",
     "objectPosition": "50% 50% !important",
     "scale": 1,
     "hoverScale": null
@@ -239,6 +239,15 @@
     "name": "Cléophée",
     "image": "../../assets/personnages/cartes/cleophee.webp",
     "objectPosition": "0% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "clustus-sheran-sharm",
+    "type": "personnage",
+    "name": "Clustus Sheran Sharm",
+    "image": "../../assets/personnages/cartes/clustus-sheran-sharm.webp",
+    "objectPosition": "50% 50% !important",
     "scale": 1,
     "hoverScale": null
   },
@@ -255,7 +264,7 @@
     "slug": "confrerie-du-tofu",
     "type": "groupe",
     "name": "confrerie-du-tofu",
-    "image": "../../assets/groupes/confrerie-du-tofu/confrerie-du-tofu-carte.webp",
+    "image": "../../assets/groupes/cartes/confrerie-du-tofu-carte.webp",
     "objectPosition": "42% 50% !important",
     "scale": 1.06,
     "hoverScale": 1.139
@@ -277,6 +286,15 @@
     "objectPosition": "100% 50% !important",
     "scale": 1,
     "hoverScale": null
+  },
+  {
+    "slug": "echo",
+    "type": "personnage",
+    "name": "Dame Echo",
+    "image": "../../assets/personnages/cartes/echo.webp",
+    "objectPosition": "44% 50% !important",
+    "scale": 1.4,
+    "hoverScale": 1.505
   },
   {
     "slug": "danathor",
@@ -471,7 +489,7 @@
     "slug": "dragons",
     "type": "groupe",
     "name": "dragons",
-    "image": "../../assets/groupes/dragons/dragons.webp",
+    "image": "../../assets/groupes/cartes/dragons.webp",
     "objectPosition": "89% 50% !important",
     "scale": 1,
     "hoverScale": null
@@ -502,15 +520,6 @@
     "objectPosition": "37% 50% !important",
     "scale": 1.32,
     "hoverScale": 1.419
-  },
-  {
-    "slug": "echo",
-    "type": "personnage",
-    "name": "Dame Echo",
-    "image": "../../assets/personnages/cartes/echo.webp",
-    "objectPosition": "44% 50% !important",
-    "scale": 1.4,
-    "hoverScale": 1.505
   },
   {
     "slug": "efrim",
@@ -552,7 +561,7 @@
     "slug": "eliatropes",
     "type": "groupe",
     "name": "eliatropes",
-    "image": "../../assets/groupes/eliatropes/eliatropes.webp",
+    "image": "../../assets/groupes/cartes/eliatropes.webp",
     "objectPosition": "100% 50% !important",
     "scale": 1,
     "hoverScale": null
@@ -561,7 +570,7 @@
     "slug": "eliotropes",
     "type": "groupe",
     "name": "eliotropes",
-    "image": "../../assets/groupes/eliotropes/eliotropes.webp",
+    "image": "../../assets/groupes/cartes/eliotropes.webp",
     "objectPosition": "81% 50% !important",
     "scale": 1,
     "hoverScale": null
@@ -570,7 +579,7 @@
     "slug": "enutrofs",
     "type": "groupe",
     "name": "enutrofs",
-    "image": "../../assets/groupes/enutrofs/enutrofs.webp",
+    "image": "../../assets/groupes/cartes/enutrofs.webp",
     "objectPosition": "84% 70% !important",
     "scale": 1,
     "hoverScale": null
@@ -606,8 +615,17 @@
     "slug": "fecas",
     "type": "groupe",
     "name": "fecas",
-    "image": "../../assets/groupes/fecas/fecas.webp",
+    "image": "../../assets/groupes/cartes/fecas.webp",
     "objectPosition": "90% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "felinor",
+    "type": "personnage",
+    "name": "Félinor",
+    "image": "../../assets/personnages/cartes/felinor.webp",
+    "objectPosition": "50% 50% !important",
     "scale": 1,
     "hoverScale": null
   },
@@ -624,7 +642,7 @@
     "slug": "forgelances",
     "type": "groupe",
     "name": "forgelances",
-    "image": "../../assets/groupes/forgelances/forgelances.webp",
+    "image": "../../assets/groupes/cartes/forgelances.webp",
     "objectPosition": "27% 50% !important",
     "scale": 1.21,
     "hoverScale": 1.301
@@ -633,7 +651,7 @@
     "slug": "fratrie-des-oublies",
     "type": "groupe",
     "name": "fratrie-des-oublies",
-    "image": "../../assets/groupes/fratrie-des-oublies/fratrie-des-oublies.webp",
+    "image": "../../assets/groupes/cartes/fratrie-des-oublies.webp",
     "objectPosition": "51% 50% !important",
     "scale": 1.22,
     "hoverScale": 1.311
@@ -711,15 +729,6 @@
     "hoverScale": 1.29
   },
   {
-    "slug": "grande-deesse-eliatrope",
-    "type": "personnage",
-    "name": "La Déesse Éliatrope",
-    "image": "../../assets/personnages/cartes/grande-deesse-eliatrope.webp",
-    "objectPosition": "50% 50% !important",
-    "scale": 1.16,
-    "hoverScale": 1.247
-  },
-  {
     "slug": "grany-smisse",
     "type": "personnage",
     "name": "Grany Smisse",
@@ -795,7 +804,7 @@
     "slug": "huppermages",
     "type": "groupe",
     "name": "huppermages",
-    "image": "../../assets/groupes/huppermages/huppermages.webp",
+    "image": "../../assets/groupes/cartes/huppermages.webp",
     "objectPosition": "86% 50% !important",
     "scale": 1,
     "hoverScale": null
@@ -867,7 +876,7 @@
     "slug": "iops",
     "type": "groupe",
     "name": "iops",
-    "image": "../../assets/groupes/iops/iops.webp",
+    "image": "../../assets/groupes/cartes/iops.webp",
     "objectPosition": "54% 50% !important",
     "scale": 1,
     "hoverScale": null
@@ -970,6 +979,15 @@
     "objectPosition": "6% 50% !important",
     "scale": 1.04,
     "hoverScale": 1.118
+  },
+  {
+    "slug": "grande-deesse-eliatrope",
+    "type": "personnage",
+    "name": "La Déesse Éliatrope",
+    "image": "../../assets/personnages/cartes/grande-deesse-eliatrope.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1.16,
+    "hoverScale": 1.247
   },
   {
     "slug": "lacrima",
@@ -1101,7 +1119,7 @@
     "slug": "mechasmes",
     "type": "groupe",
     "name": "mechasmes",
-    "image": "../../assets/groupes/mechasmes/mechasmes.webp",
+    "image": "../../assets/groupes/cartes/mechasmes.webp",
     "objectPosition": "4% 50% !important",
     "scale": 1.34,
     "hoverScale": 1.441
@@ -1137,7 +1155,7 @@
     "slug": "merydes",
     "type": "groupe",
     "name": "merydes",
-    "image": "../../assets/groupes/merydes/merydes.webp",
+    "image": "../../assets/groupes/cartes/merydes.webp",
     "objectPosition": "34% 50% !important",
     "scale": 1.18,
     "hoverScale": 1.268
@@ -1263,7 +1281,7 @@
     "slug": "ordre-du-coeur-vaillant",
     "type": "groupe",
     "name": "ordre-du-coeur-vaillant",
-    "image": "../../assets/groupes/ordre-du-coeur-vaillant/ordre-du-coeur-vaillant.webp",
+    "image": "../../assets/groupes/cartes/ordre-du-coeur-vaillant.webp",
     "objectPosition": "50% 50% !important",
     "scale": 1,
     "hoverScale": null
@@ -1281,7 +1299,7 @@
     "slug": "osamodas",
     "type": "groupe",
     "name": "osamodas",
-    "image": "../../assets/groupes/osamodas/osamodas.webp",
+    "image": "../../assets/groupes/cartes/osamodas.webp",
     "objectPosition": "93% 50% !important",
     "scale": 1,
     "hoverScale": null
@@ -1308,7 +1326,7 @@
     "slug": "ouginaks",
     "type": "groupe",
     "name": "ouginaks",
-    "image": "../../assets/groupes/ouginaks/ouginaks.webp",
+    "image": "../../assets/groupes/cartes/ouginaks.webp",
     "objectPosition": "21% 50% !important",
     "scale": 1,
     "hoverScale": null
@@ -1326,7 +1344,7 @@
     "slug": "pandawas",
     "type": "groupe",
     "name": "pandawas",
-    "image": "../../assets/groupes/pandawas/pandawas.webp",
+    "image": "../../assets/groupes/cartes/pandawas.webp",
     "objectPosition": "96% 50% !important",
     "scale": 1,
     "hoverScale": null
@@ -1407,7 +1425,7 @@
     "slug": "poupees-de-sadida",
     "type": "groupe",
     "name": "poupees-de-sadida",
-    "image": "../../assets/groupes/poupees-de-sadida/poupees-de-sadida.webp",
+    "image": "../../assets/groupes/cartes/poupees-de-sadida.webp",
     "objectPosition": "60% 50% !important",
     "scale": 1,
     "hoverScale": null
@@ -1560,7 +1578,7 @@
     "slug": "roublards",
     "type": "groupe",
     "name": "roublards",
-    "image": "../../assets/groupes/roublards/roublards.webp",
+    "image": "../../assets/groupes/cartes/roublards.webp",
     "objectPosition": "21% 50% !important",
     "scale": 1,
     "hoverScale": null
@@ -1596,7 +1614,7 @@
     "slug": "sadidas",
     "type": "groupe",
     "name": "sadidas",
-    "image": "../../assets/groupes/sadidas/sadidas.webp",
+    "image": "../../assets/groupes/cartes/sadidas.webp",
     "objectPosition": "44% 50% !important",
     "scale": 1,
     "hoverScale": null
@@ -1623,7 +1641,7 @@
     "slug": "shushus",
     "type": "groupe",
     "name": "shushus",
-    "image": "../../assets/groupes/shushus/shushus.webp",
+    "image": "../../assets/groupes/cartes/shushus.webp",
     "objectPosition": "63% 50% !important",
     "scale": 1.26,
     "hoverScale": 1.355
@@ -1695,7 +1713,7 @@
     "slug": "srams",
     "type": "groupe",
     "name": "srams",
-    "image": "../../assets/groupes/srams/srams.webp",
+    "image": "../../assets/groupes/cartes/srams.webp",
     "objectPosition": "0% 50% !important",
     "scale": 1,
     "hoverScale": null
@@ -1704,7 +1722,7 @@
     "slug": "steamers",
     "type": "groupe",
     "name": "steamers",
-    "image": "../../assets/groupes/steamers/steamers.webp",
+    "image": "../../assets/groupes/cartes/steamers.webp",
     "objectPosition": "58% 50% !important",
     "scale": 1,
     "hoverScale": null
@@ -1857,7 +1875,7 @@
     "slug": "voyageurs-dimensionnels",
     "type": "groupe",
     "name": "voyageurs-dimensionnels",
-    "image": "../../assets/groupes/voyageurs-dimensionnels/voyageurs-dimensionnels.webp",
+    "image": "../../assets/groupes/cartes/voyageurs-dimensionnels.webp",
     "objectPosition": "73% 50% !important",
     "scale": 1,
     "hoverScale": null
@@ -1884,7 +1902,7 @@
     "slug": "xelors",
     "type": "groupe",
     "name": "xelors",
-    "image": "../../assets/groupes/xelors/xelors-carte.webp",
+    "image": "../../assets/groupes/cartes/xelors-carte.webp",
     "objectPosition": "50% 50% !important",
     "scale": 1.27,
     "hoverScale": 1.365

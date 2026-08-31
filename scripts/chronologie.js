@@ -438,7 +438,7 @@ events.splice(0, events.length, ...[
     preview: "Djaul fonde officiellement Brâkmar en l’honneur de Rushu.",
     details: ["La cité devient le grand foyer de l'influence démoniaque sur le Monde des Douze."],
     href: "../histoire/histoire-aurore-pourpre",
-    image: "../../assets/groupes/brakmariens/brakmariens.webp",
+    image: "../../assets/groupes/brakmariens.webp",
     alt: "Brâkmar",
     timelineCropX: "100%",
     major: true
@@ -450,7 +450,7 @@ events.splice(0, events.length, ...[
     preview: "Jiva, Menalt et Pouchecot fondent Bonta pour s’opposer à l’influence de Brâkmar.",
     details: ["Bonta devient la cité opposée à Brâkmar dans l'équilibre politique et spirituel du Monde des Douze."],
     href: "../histoire/histoire-aurore-pourpre",
-    image: "../../assets/groupes/bontariens/bontariens.webp",
+    image: "../../assets/groupes/bontariens.webp",
     alt: "Bonta",
     timelineCropX: "100%",
     major: true

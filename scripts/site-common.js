@@ -100,7 +100,7 @@
     },
     {
       label: "Twitter",
-      href: "https://x.com/ZakiWakfu",
+      href: "https://x.com/UniversKrosmoz",
       path: "M14.4 10.2 22.1 1h-1.8l-6.7 8-5.4-8H2l8.1 12L2 23h1.8l7.1-8.5 5.7 8.5H22l-7.6-12.8Zm-2.5 3-1-.1L4.4 2.4h2.9l5.3 8.8 1 .1 6.8 10.4h-2.9l-5.6-8.5Z"
     }
   ];
@@ -1079,10 +1079,10 @@
     }
   };
 
-  /* ─── Espacement global des deux O consécutifs (Cinzel Decorative) ───
-     Dans Cinzel Decorative, les glyphes O débordent de leur avance : deux O
-     qui se suivent (ex. WEBTOON, GRIDOO) se chevauchent. On enveloppe chaque
-     paire dans un span qui les écarte, comme sur la Méryde de l'accueil. */
+  /* ─── Correction globale des deux O consécutifs (Cinzel Decorative) ───
+     Dans Cinzel Decorative, les glyphes O pendent et se chevauchent dans les
+     paires comme Moon, WEBTOON ou GRIDOO. On enveloppe ces paires pour les
+     rendre avec Cinzel standard, sans toucher au reste du titre. */
   const OO_PAIR = /([Oo])([Oo])/g;
   const OO_PAIR_CHECK = /([Oo])([Oo])/;
 
@@ -1096,6 +1096,7 @@
       const parent = text.parentElement;
       if (!parent) continue;
       if (parent.closest(".krosmoz-oo-gap, .meryde-o-gap")) continue;
+      if (parent.namespaceURI === "http://www.w3.org/2000/svg") continue;
       const tag = parent.tagName;
       if (tag === "SCRIPT" || tag === "STYLE" || tag === "NOSCRIPT" || tag === "TEXTAREA" || tag === "CODE") continue;
       const forcedDecorativeText = parent.closest(

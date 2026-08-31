@@ -367,6 +367,7 @@ function loadState() {
       resultButton.hidden = false;
       messageEl.textContent = "Déjà trouvé aujourd'hui.";
       setFinishedUi();
+      showWin(targetCharacter(), statsData);
     }
   } catch {
     localStorage.removeItem(storageKey());

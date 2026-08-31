@@ -35,6 +35,8 @@
         "osavora",
         "enutrosor",
         "dimension-obscure",
+        "dimension-oropo",
+        "gelaxieme-dimension",
         "pyramide-ocre",
       ],
     },

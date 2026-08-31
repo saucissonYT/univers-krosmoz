@@ -292,6 +292,21 @@ body.citation-dle-page::before {
   line-height: 1.2;
 }
 
+.citation-dle-page .dle-win-actions {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  align-items: stretch;
+  justify-content: center;
+}
+
+.citation-dle-page .dle-win-next-row {
+  grid-column: 2;
+}
+
+.citation-dle-page .dle-win-next {
+  width: 100%;
+}
+
 .citation-win-quote {
   margin: .9rem 0 .45rem;
   color: #f5ead8;
@@ -812,7 +827,12 @@ body.citation-dle-page::before {
   }
 
   .citation-dle-page .dle-win-actions {
+    grid-template-columns: 1fr;
     gap: .35rem;
+  }
+
+  .citation-dle-page .dle-win-next-row {
+    grid-column: 1;
   }
 
   .citation-tools {
