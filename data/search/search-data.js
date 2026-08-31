@@ -38,8 +38,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Acidrik Fenlapanse",
     "type": "Personnage",
     "href": "pages/personnages/acidrik-fenlapanse",
-    "summary": "DRAGON - Gardiens - Dofus",
-    "keywords": "Acidrik Fenlapanse acidrik fenlapanse Érudits les plus singuliers d’Astrub Acidrik Fenlapanse est l’un des érudits les plus singuliers d’Astrub, historien, mystique et haruspice ayant consacré une grande partie de son existence à comprendre les origines du Monde des Douze. Habitué de la taverne d’Astrub, où il n’est pas rare de le retrouver entre deux bières, il contraste par son apparence modeste avec l’importance de ses recherches. Sous ses airs d’érudit excentrique se cache pourtant l’un de ceux qui ont le plus cherché à rassembler les fragments épars de l’histoire ancienne du monde."
+    "summary": "INCONNUE - Figurants - Dofus",
+    "keywords": "Acidrik Fenlapanse acidrik fenlapanse inconnue figurants erudit d astrub"
   },
   {
     "title": "Adamaï",
@@ -73,8 +73,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Ala Babi",
     "type": "Personnage",
     "href": "pages/personnages/ala-babi",
-    "summary": "ÉCAFLIP - Gardiens - Dofus",
-    "keywords": "Ala Babi ala babi Souverain des mystérieuses Cités Gores et l’un des détenteurs du Dofus Émeraude durant la guerre contre Cornu Mollu Ala Babi est le souverain des mystérieuses Cités Gores et l’un des détenteurs du Dofus Émeraude durant la guerre contre Cornu Mollu. Son passé demeure largement inconnu, tout comme les circonstances exactes qui lui permirent de prendre le contrôle de ces cités. Lorsqu’il entre véritablement dans l’histoire, il règne déjà en despote sur son territoire et se distingue par une cruauté presque gratuite. Ala Babi ne tue pas uniquement pour conserver son pouvoir ou éliminer ses adversaires. Il est capable de massacrer ses propres sujets simplement pour se divertir, faisant de son royaume un lieu où la vie de ses habitants dépend essentiellement de son humeur."
+    "summary": "INCONNUE - Ennemis - Dofus",
+    "keywords": "Ala Babi ala babi inconnue ennemis souverain des cites gores"
   },
   {
     "title": "Alibert",
@@ -284,7 +284,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/baraka",
     "summary": "ÉCAFLIP - Figurants - Dofus",
-    "keywords": "Baraka baraka Ecaflip devenu célèbre à travers les mers du Monde des Douze pour une chance si extraordinaire qu’elle finit par faire de lui l’un des hommes les plus riches de son époque Baraka est un Ecaflip devenu célèbre à travers les mers du Monde des Douze pour une chance si extraordinaire qu’elle finit par faire de lui l’un des hommes les plus riches de son époque. Capitaine d’un immense casino flottant, il vit entouré de jeux, de richesses et d’un équipage entièrement placé sous son autorité. Là où la plupart des joueurs consacrent leur vie à provoquer la fortune, Baraka semble n’avoir qu’à tendre la main pour qu’elle vienne à lui. Une machine à sous peut lui offrir son meilleur gain simplement parce qu’il s’en approche, et les probabilités paraissent continuellement se courber en sa faveur. Cette existence, qui pourrait représenter le rêve absolu d’un fidèle d’Ecaflip, finit pourtant par devenir pour lui une véritable lassitude. Lorsque tout réussit systématiquement, le risque disparaît et avec lui une grande partie du plaisir du jeu."
+    "keywords": "Baraka baraka ecaflip figurants capitaine d un casino flottant"
   },
   {
     "title": "Belladone",
@@ -339,8 +339,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Bilby",
     "type": "Personnage",
     "href": "pages/personnages/bilby",
-    "summary": "SACRIEUR - Ennemis - Dofus",
-    "keywords": "Bilby bilby Jeune Gelée issue de la tribu du roi Gelax Bilby, de son véritable nom Bilbiblabalou, est une jeune Gelée issue de la tribu du roi Gelax. Malgré sa taille minuscule, elle se distingue très tôt par une curiosité et un courage inhabituels pour une créature de son espèce. Lorsque les Gelées sont frappées par un étrange maléfice, Bilby choisit de quitter les siens et d’accompagner Arty et Vald dans leur quête pour mettre fin au sort qui bouleverse son peuple. Vald, incapable de retenir son interminable nom, la rebaptise simplement Bilby, surnom qu’elle conservera dès lors."
+    "summary": "GELÉE - Héros - Dofus",
+    "keywords": "Bilby bilby gelee heros gelee de la tribu de gelax"
   },
   {
     "title": "Bilbyza",
@@ -473,7 +473,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/calypso-di-mettronome",
     "summary": "ÉCAFLIP - Figurants - Dofus",
-    "keywords": "Calypso di Mettronome calypso di mettronome Ecaflip dont la réputation repose autant sur sa fortune que sur ses extraordinaires dons de voyance Calypso di Mettronome est une Ecaflip dont la réputation repose autant sur sa fortune que sur ses extraordinaires dons de voyance. Dès son adolescence, ses capacités dépassent largement celles d’une simple devineresse. Elle est capable de détacher sa forme astrale de son corps, de percevoir l’avenir et surtout de voyager à travers d’autres dimensions. Cette faculté exceptionnelle finit par bouleverser son existence lorsqu’au cours de l’un de ces voyages elle rencontre Gresgaoulian, un puissant Dragon Blanc descendant d’Helioboros. Malgré la distance séparant leurs mondes, Calypso retourne régulièrement auprès de lui et une profonde complicité naît entre les deux êtres. Avec le temps, cette relation se transforme en un amour sincère."
+    "keywords": "Calypso di Mettronome calypso di mettronome ecaflip figurants voyante de mopsos"
   },
   {
     "title": "Captain Amakna",
@@ -605,15 +605,15 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Corruption",
     "type": "Personnage",
     "href": "pages/personnages/corruption",
-    "summary": "DRAGON - Cavaliers de l'Éliocalypse - Dofus",
-    "keywords": "Corruption corruption Quatre Cavaliers de l’Éliocalypse Corruption est l’un des quatre Cavaliers de l’Éliocalypse, aux côtés de Guerre, Misère et Servitude. Il incarne la maladie, la putréfaction et l’altération progressive du vivant. Comme les autres Cavaliers, il appartient à ces consciences anciennes qui finirent par s’incarner pour répandre les fléaux annonçant la fin du Monde des Douze. Uni à ses semblables par leur pacte, Corruption possède une existence qui dépasse celle d’un être ordinaire et peut revenir malgré la destruction de son enveloppe."
+    "summary": "CAVALIER - Cavaliers de l'Éliocalypse - Dofus",
+    "keywords": "Corruption corruption cavalier cavaliers-eliocalypse cavalier de l eliocalypse"
   },
   {
     "title": "Crail",
     "type": "Personnage",
     "href": "pages/personnages/crail",
     "summary": "FÉCA - Gardiens - Dofus",
-    "keywords": "Crail crail Puissant Féca et l’un des grands aventuriers de son époque Crail est un puissant Féca et l’un des grands aventuriers de son époque, connu autant pour sa maîtrise de la magie que pour les valeurs qu’il transmit à ceux qui croisèrent sa route. Formé par le maître Nabur, dont il fut l’un des disciples, il apprit très tôt à combattre tout en développant une profonde considération pour la vie. Au fil des années, il devint lui-même un maître capable de former d’autres combattants, parmi lesquels Vil Smisse, bien avant que leurs chemins ne les conduisent dans des camps opposés."
+    "keywords": "Crail crail feca gardiens gardien du dofus pourpre"
   },
   {
     "title": "Crocoburio",
@@ -718,154 +718,154 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/demon-i",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démon I demon i Démons des Heures et représente la première heure Démon I est l’un des Démons des Heures et représente la première heure. Il appartient donc au groupe des vingt-quatre démons associés chacun à une heure de la journée et liés à l’Hormonde."
+    "keywords": "Démon I demon i demon demons-heures demon de la premiere heure"
   },
   {
     "title": "Démon II",
     "type": "Personnage",
     "href": "pages/personnages/demon-ii",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démon II demon ii Vingt-quatre Démons des Heures et est associée à la deuxième heure Démon II est l’une des vingt-quatre Démons des Heures et est associée à la deuxième heure. Comme les autres membres de ce groupe, elle est liée à l’Hormonde."
+    "keywords": "Démon II demon ii demon demons-heures demon de la deuxieme heure"
   },
   {
     "title": "Démon III",
     "type": "Personnage",
     "href": "pages/personnages/demon-iii",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démon III demon iii Vingt-quatre Démons des Heures et est associé à la troisième heure Démon III est l’un des vingt-quatre Démons des Heures et est associé à la **troisième heure**. Comme les autres membres de ce groupe, il appartient aux démons liés à l’Hormonde."
+    "keywords": "Démon III demon iii demon demons-heures demon de la troisieme heure"
   },
   {
     "title": "Démon IX",
     "type": "Personnage",
     "href": "pages/personnages/demon-ix",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démon IX demon ix Vingt-quatre Démons des Heures et est associé à la neuvième heure Démon IX est l’un des vingt-quatre Démons des Heures et est associé à la neuvième heure. Comme les autres membres de ce groupe, il appartient aux démons de l’Hormonde."
+    "keywords": "Démon IX demon ix demon demons-heures demon de la neuvieme heure"
   },
   {
     "title": "Démon V",
     "type": "Personnage",
     "href": "pages/personnages/demon-v",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démon V demon v Vingt-quatre Démons des Heures et est associé à la cinquième heure Démon V est l’un des vingt-quatre Démons des Heures et est associé à la cinquième heure. Comme les autres membres de ce groupe, il est lié à l’Hormonde."
+    "keywords": "Démon V demon v demon demons-heures demon de la cinquieme heure"
   },
   {
     "title": "Démon VI",
     "type": "Personnage",
     "href": "pages/personnages/demon-vi",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démon VI demon vi Vingt-quatre Démons des Heures et est associé à la sixième heure Démon VI est l’un des vingt-quatre Démons des Heures et est associé à la sixième heure. Comme les autres membres de ce groupe, il réside dans l’Hormonde après l’emprisonnement imposé par Xélor aux anciens Shushus chargés de surveiller les heures."
+    "keywords": "Démon VI demon vi demon demons-heures demon de la sixieme heure"
   },
   {
     "title": "Démon X",
     "type": "Personnage",
     "href": "pages/personnages/demon-x",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démon X demon x Vingt-quatre Démons des Heures et est associé à la dixième heure Démon X est l’un des vingt-quatre Démons des Heures et est associé à la dixième heure. Comme les autres membres de ce groupe, il fut enfermé dans l’Hormonde après que Xélor eut privé les Démons des Heures d’une grande partie de leurs pouvoirs."
+    "keywords": "Démon X demon x demon demons-heures demon de la dixieme heure"
   },
   {
     "title": "Démon XIV",
     "type": "Personnage",
     "href": "pages/personnages/demon-xiv",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démon XIV demon xiv Vingt-quatre Démons des Heures et est associé à la quatorzième heure Démon XIV est l’un des vingt-quatre Démons des Heures et est associé à la quatorzième heure. Comme les autres membres de ce groupe, il appartient aux démons de l’Hormonde."
+    "keywords": "Démon XIV demon xiv demon demons-heures demon de la quatorzieme heure"
   },
   {
     "title": "Démon XIX",
     "type": "Personnage",
     "href": "pages/personnages/demon-xix",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démon XIX demon xix Vingt-quatre Démons des Heures et est associé à la dix-neuvième heure Démon XIX est l’un des vingt-quatre Démons des Heures et est associé à la dix-neuvième heure. Comme les autres membres de ce groupe, il appartient aux démons liés à l’Hormonde."
+    "keywords": "Démon XIX demon xix demon demons-heures demon de la dix neuvieme heure"
   },
   {
     "title": "Démon XV",
     "type": "Personnage",
     "href": "pages/personnages/demon-xv",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démon XV demon xv Vingt-quatre Démons des Heures et est associé à la quinzième heure Démon XV est l’un des vingt-quatre Démons des Heures et est associé à la quinzième heure. Comme les autres membres de ce groupe, il appartient aux démons de l’Hormonde."
+    "keywords": "Démon XV demon xv demon demons-heures demon de la quinzieme heure"
   },
   {
     "title": "Démon XVI",
     "type": "Personnage",
     "href": "pages/personnages/demon-xvi",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démon XVI demon xvi Vingt-quatre Démons des Heures et est associé à la seizième heure Démon XVI est l’un des vingt-quatre Démons des Heures et est associé à la seizième heure. Comme les autres membres de ce groupe, il appartient aux démons de l’Hormonde."
+    "keywords": "Démon XVI demon xvi demon demons-heures demon de la seizieme heure"
   },
   {
     "title": "Démon XVII",
     "type": "Personnage",
     "href": "pages/personnages/demon-xvii",
-    "summary": "SACRIEUR - Démons des Heures - Dofus",
-    "keywords": "Démon XVII demon xvii Vingt-quatre Démons des Heures et est associé à la dix-septième heure Démon XVII est l’un des vingt-quatre Démons des Heures et est associé à la dix-septième heure. Comme les autres membres de ce groupe, il appartient aux démons de l’Hormonde."
+    "summary": "DÉMON - Démons des Heures - Dofus",
+    "keywords": "Démon XVII demon xvii demon demons-heures demon de la dix septieme heure"
   },
   {
     "title": "Démon XVIII",
     "type": "Personnage",
     "href": "pages/personnages/demon-xviii",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démon XVIII demon xviii Vingt-quatre Démons des Heures et est associé à la dix-huitième heure Démon XVIII est l’un des vingt-quatre Démons des Heures et est associé à la dix-huitième heure. Comme les autres membres de ce groupe, il appartient aux démons de l’Hormonde."
+    "keywords": "Démon XVIII demon xviii demon demons-heures demon de la dix huitieme heure"
   },
   {
     "title": "Démon XXI",
     "type": "Personnage",
     "href": "pages/personnages/demon-xxi",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démon XXI demon xxi Vingt-quatre Démons des Heures et est associée à la vingt-et-unième heure Démon XXI est l’une des vingt-quatre Démons des Heures et est associée à la vingt-et-unième heure. Comme les autres membres de ce groupe, elle appartient aux démons de l’Hormonde."
+    "keywords": "Démon XXI demon xxi demon demons-heures demon de la vingt et unieme heure"
   },
   {
     "title": "Démon XXII",
     "type": "Personnage",
     "href": "pages/personnages/demon-xxii",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démon XXII demon xxii Vingt-quatre Démons des Heures et est associé à la vingt-deuxième heure Démon XXII est l’un des vingt-quatre Démons des Heures et est associé à la vingt-deuxième heure. Comme les autres membres de ce groupe, il appartient aux démons de l’Hormonde."
+    "keywords": "Démon XXII demon xxii demon demons-heures demon de la vingt deuxieme heure"
   },
   {
     "title": "Démon XXIII",
     "type": "Personnage",
     "href": "pages/personnages/demon-xxiii",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démon XXIII demon xxiii Vingt-quatre Démons des Heures et est associée à la vingt-troisième heure Démon XXIII est l’une des vingt-quatre Démons des Heures et est associée à la vingt-troisième heure. Comme les autres membres de ce groupe, elle appartient aux démons de l’Hormonde."
+    "keywords": "Démon XXIII demon xxiii demon demons-heures demon de la vingt troisieme heure"
   },
   {
     "title": "Démone IV",
     "type": "Personnage",
     "href": "pages/personnages/demone-iv",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démone IV demone iv Vingt-quatre Démons des Heures et est associée à la quatrième heure Démone IV est l’une des vingt-quatre Démons des Heures et est associée à la quatrième heure. Comme les autres membres de ce groupe, elle appartient aux démons vivant dans l’Hormonde."
+    "keywords": "Démone IV demone iv demon demons-heures demone de la quatrieme heure"
   },
   {
     "title": "Démone VII",
     "type": "Personnage",
     "href": "pages/personnages/demone-vii",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démone VII demone vii Vingt-quatre Démons des Heures et est associée à la septième heure Démone VII est l’une des vingt-quatre Démons des Heures et est associée à la septième heure. Comme les autres membres de ce groupe, elle appartient aux démons de l’Hormonde."
+    "keywords": "Démone VII demone vii demon demons-heures demone de la septieme heure"
   },
   {
     "title": "Démone VIII",
     "type": "Personnage",
     "href": "pages/personnages/demone-viii",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démone VIII demone viii Vingt-quatre Démons des Heures et est associée à la huitième heure Démone VIII est l’une des vingt-quatre Démons des Heures et est associée à la huitième heure. Comme les autres membres de ce groupe, elle réside dans l’Hormonde."
+    "keywords": "Démone VIII demone viii demon demons-heures demone de la huitieme heure"
   },
   {
     "title": "Démone XI",
     "type": "Personnage",
     "href": "pages/personnages/demone-xi",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démone XI demone xi Vingt-quatre Démons des Heures et est associée à la onzième heure Démone XI est l’une des vingt-quatre Démons des Heures et est associée à la onzième heure. Comme les autres membres de ce groupe, elle appartient aux démons établis dans l’Hormonde."
+    "keywords": "Démone XI demone xi demon demons-heures demone de la onzieme heure"
   },
   {
     "title": "Démone XIII",
     "type": "Personnage",
     "href": "pages/personnages/demone-xiii",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démone XIII demone xiii Vingt-quatre Démons des Heures et est associée à la treizième heure Démone XIII est l’une des vingt-quatre Démons des Heures et est associée à la treizième heure. Comme les autres membres de ce groupe, elle réside dans l’Hormonde après l’emprisonnement des Démons des Heures par Xélor."
+    "keywords": "Démone XIII demone xiii demon demons-heures demone de la treizieme heure"
   },
   {
     "title": "Démone XX",
     "type": "Personnage",
     "href": "pages/personnages/demone-xx",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Démone XX demone xx Vingt-quatre Démons des Heures et est associée à la vingtième heure Démone XX est l’une des vingt-quatre Démons des Heures et est associée à la vingtième heure. Comme les autres membres de ce groupe, elle appartient aux démons établis dans l’Hormonde."
+    "keywords": "Démone XX demone xx demon demons-heures demone de la vingtieme heure"
   },
   {
     "title": "Desperia",
@@ -1046,8 +1046,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Ejipe",
     "type": "Personnage",
     "href": "pages/personnages/ejipe",
-    "summary": "ÉCAFLIP - Gardiens - Dofus",
-    "keywords": "Ejipe ejipe Jeune Sram dont l’existence est d’abord profondément liée aux souterrains de Bonta Ejipe est un jeune Sram dont l’existence est d’abord profondément liée aux souterrains de Bonta. Il y vit aux côtés de son père, qui lui transmet l’essentiel de ce qu’il sait sur les pièges, les armes et les méthodes propres aux disciples de Sram. Tous deux consacrent une grande partie de leur temps à combattre Sphincter Cell, maître des Rats qui infestent les égouts. Ejipe grandit ainsi loin de la lumière de la cité, dans un univers où la ruse et la méfiance sont autant des moyens de survivre qu’une véritable manière de vivre."
+    "summary": "SRAM - Gardiens - Dofus",
+    "keywords": "Ejipe ejipe sram gardiens sram des souterrains de bonta"
   },
   {
     "title": "Elaine & Encre noir",
@@ -1242,8 +1242,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Galgarion",
     "type": "Personnage",
     "href": "pages/personnages/galgarion",
-    "summary": "DRAGON - Ennemis - Dofus",
-    "keywords": "Galgarion galgarion Plus puissants chevaliers de Bonta de son époque Galgarion est l’un des plus puissants chevaliers de Bonta de son époque, chef de la garde royale et principal bras armé du roi Clustus Sheran Sharm. Sa place au sein de la cité blanche dépasse cependant largement celle d’un simple soldat. Il épouse la fille unique de Clustus et de Groukakoss, entrant ainsi dans la famille royale et devenant le gendre du souverain. Par cette union, son destin se retrouve lié à l’une des lignées les plus importantes de Bonta, sa femme portant elle-même le sang d’une dragonne. De leur relation naîtront plusieurs filles, permettant à la descendance de Clustus et Groukakoss de se poursuivre au fil des générations."
+    "summary": "INCONNUE - Ennemis - Dofus",
+    "keywords": "Galgarion galgarion inconnue ennemis chevalier de bonta"
   },
   {
     "title": "Ganymède",
@@ -1333,8 +1333,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Groukakoss",
     "type": "Personnage",
     "href": "pages/personnages/groukakoss",
-    "summary": "DRAGON - Gardiens - Dofus",
-    "keywords": "Groukakoss groukakoss Puissante dragonne dont les origines demeurent entourées de mystère Groukakoss est une puissante dragonne dont les origines demeurent entourées de mystère. Contrairement aux Dragons Primordiaux ou aux grandes lignées draconiques dont l’histoire est relativement bien connue, aucune ascendance précise ne lui est attribuée avec certitude. Lorsqu’elle entre dans l’histoire du Monde des Douze, elle veille sur le Dofus Pourpre, protégeant l’œuf contre ceux qui pourraient chercher à exploiter sa puissance."
+    "summary": "DRAGON - Dragons - Dofus",
+    "keywords": "Groukakoss groukakoss dragon dragons dragonne gardienne d un dofus"
   },
   {
     "title": "Groupes",
@@ -1355,7 +1355,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/guerre",
     "summary": "CAVALIER - Cavaliers de l'Éliocalypse - Dofus",
-    "keywords": "Guerre guerre Quatre Cavaliers de l’Éliocalypse Guerre est l’un des quatre Cavaliers de l’Éliocalypse, aux côtés de Misère, Corruption et Servitude. Plus qu’une simple guerrière, elle est l’incarnation d’un fléau profondément enraciné dans l’histoire des Douziens, celui du conflit, de la violence et de cette pulsion qui pousse les êtres à s’entredéchirer jusqu’à oublier la raison même de leur combat. Comme les autres Cavaliers, Guerre trouve son origine dans le Cauchemar des Ravageurs, né du songe tourmenté du dieu mort Senga Egrab sous l’effet de la dissonance des Dofus. Les quatre fléaux, manifestations des peurs et des penchants les plus sombres du Monde des Douze, finirent par prendre corps et conclurent un pacte qui les lia les uns aux autres."
+    "keywords": "Guerre guerre cavalier cavaliers-eliocalypse cavalier de l eliocalypse"
   },
   {
     "title": "Guerre Mechasme Eliatrope",
@@ -2748,7 +2748,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/lily",
     "summary": "ÉNIRIPSA - Gardiens - Dofus",
-    "keywords": "Lily lily Jeune Eniripsa dont le destin finit par la conduire bien au-delà de la vie paisible à laquelle ses talents de soigneuse auraient pu la destiner Lily est une jeune Eniripsa dont le destin finit par la conduire bien au-delà de la vie paisible à laquelle ses talents de soigneuse auraient pu la destiner. Formée auprès de Noir Jack, l’un des plus grands médecins de Bonta, elle apprend sous sa tutelle l’art des soins et la maîtrise des pouvoirs propres aux disciples d’Eniripsa. Sa formation s’interrompt cependant avant son terme et Lily quitte son maître dans des circonstances qui laisseront longtemps une profonde tension entre eux."
+    "keywords": "Lily lily eniripsa gardiens soigneuse des gardiens"
   },
   {
     "title": "Lokus",
@@ -2817,8 +2817,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Many",
     "type": "Personnage",
     "href": "pages/personnages/many",
-    "summary": "FÉCA - Gardiens - Dofus",
-    "keywords": "Many many Xélor au service de Djaul Many est un Xélor au service de Djaul, connu pour ses talents dans la manipulation de l’esprit et du temps autant que pour la cruauté avec laquelle il les emploie. Contrairement aux grands guerriers qui entourent le maître de Brâkmar, Many agit davantage dans l’ombre. Ses compétences lui permettent d’arracher des informations là où la torture et les interrogatoires ordinaires échouent, ce qui fait de lui un auxiliaire particulièrement précieux pour Djaul."
+    "summary": "XÉLOR - Ennemis - Dofus",
+    "keywords": "Many many xelor ennemis xelor au service de djaul"
   },
   {
     "title": "Maskemane",
@@ -2888,7 +2888,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/midi",
     "summary": "DÉMON - Démons des Heures - Dofus",
-    "keywords": "Midi midi Vingt-quatre Démons des Heures et est associé à la douzième heure Démon XII, également appelé Midi, est l’un des vingt-quatre Démons des Heures et est associé à la douzième heure. Comme les autres membres de ce groupe, il appartient aux démons enfermés dans l’Hormonde."
+    "keywords": "Midi midi demon demons-heures demon de la douzieme heure"
   },
   {
     "title": "Mina",
@@ -2915,8 +2915,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Misère",
     "type": "Personnage",
     "href": "pages/personnages/misere",
-    "summary": "CAVALIER - Gardiens - Dofus",
-    "keywords": "Misère misere Quatre Cavaliers de l’Éliocalypse Misère est l’un des quatre Cavaliers de l’Éliocalypse, aux côtés de Guerre, Corruption et Servitude. Elle incarne le dénuement, la pauvreté et les inégalités qui apparaissent lorsque les ressources nécessaires à la vie deviennent le privilège de quelques-uns. Son existence est intimement liée au Cauchemar des Ravageurs, né des peurs enfouies du dieu mort après la dissonance des Dofus. Les quatre Fléaux émergent de ce cauchemar comme des manifestations des faiblesses les plus profondes des Douziens, avant de se lier par un pacte et de devenir les puissances qui conduiront finalement le Monde des Douze vers l’Éliocalypse."
+    "summary": "CAVALIER - Cavaliers de l'Éliocalypse - Dofus",
+    "keywords": "Misère misere cavalier cavaliers-eliocalypse cavalier de l eliocalypse"
   },
   {
     "title": "Missiz Frizz",
@@ -3063,7 +3063,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/noir-jack",
     "summary": "ÉNIRIPSA - Gardiens - Dofus",
-    "keywords": "Noir Jack noir jack Maître Eniripsa de Bonta Noir Jack est un maître Eniripsa de Bonta, médecin particulièrement talentueux dont l’existence oscille constamment entre le génie, la bienveillance et une fascination inquiétante pour les limites de la vie. Bien avant de devenir le guérisseur excentrique que beaucoup connaissent, il parcourut le Monde des Douze aux côtés de Clustus Sheran Sharm, Crail et Kerubim Crépin. Ensemble, ils cherchaient les Dofus afin d’éviter que leur puissance ne tombe entre les mains d’individus capables de bouleverser l’équilibre du monde. Noir Jack fut donc très tôt confronté aux responsabilités liées à ces œufs, bien avant que l’un d’eux ne finisse par provoquer sa propre chute."
+    "keywords": "Noir Jack noir jack eniripsa gardiens maitre eniripsa de bonta"
   },
   {
     "title": "Nomekop",
@@ -3350,7 +3350,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/pym-eoliath",
     "summary": "SACRIEUR - Démons des Heures - Dofus",
-    "keywords": "Pym Eoliath pym eoliath Sacrieur dont l’existence est profondément liée aux Démons des Heures et à l’Hormonde Pym Eoliath est un Sacrieur dont l’existence est profondément liée aux Démons des Heures et à l’Hormonde. Derrière l’étudiant en magie qu’il fut pendant une grande partie de sa jeunesse se cache en réalité le fils de Minuit, la démone associée à la vingt-quatrième heure. Peu après sa naissance, celle-ci confia l’enfant à son serviteur Fistule avec une mission précise. Pym devait grandir sur le Monde des Douze puis, une fois devenu suffisamment puissant, retrouver les Dofus et les rapporter à sa mère. Mais Fistule trahit Minuit et choisit au contraire de remettre le garçon à une famille bienveillante, empêchant ainsi sa nature démoniaque de s’éveiller durant son enfance."
+    "keywords": "Pym Eoliath pym eoliath sacrieur demons-heures sacrieur lie a l hormonde"
   },
   {
     "title": "Pyramide Ocre",
@@ -3594,8 +3594,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Servitude",
     "type": "Personnage",
     "href": "pages/personnages/servitude",
-    "summary": "DRAGON - Cavaliers de l'Éliocalypse - Dofus",
-    "keywords": "Servitude servitude Quatre Cavaliers de l’Éliocalypse Servitude est l’un des quatre Cavaliers de l’Éliocalypse, aux côtés de Guerre, Misère et Corruption. Il incarne l’asservissement, la tyrannie et la disparition progressive de toute volonté individuelle sous l’autorité d’un maître. Comme les autres Fléaux, Servitude est décrit comme une conscience ancienne ayant fini par s’incarner au cours de l’Éliocalypse. Il ne cherche pas seulement à vaincre ses adversaires ou à régner sur des terres conquises. Son ambition est plus profonde. Il veut faire des êtres qui l’entourent les instruments de sa propre volonté, jusqu’à ce que l’obéissance remplace le choix et que les chaînes deviennent l’unique horizon de ceux tombés sous son pouvoir."
+    "summary": "CAVALIER - Cavaliers de l'Éliocalypse - Dofus",
+    "keywords": "Servitude servitude cavalier cavaliers-eliocalypse cavalier de l eliocalypse"
   },
   {
     "title": "Shinonomé",
@@ -4008,13 +4008,13 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "/pages/personnages/clustus-sheran-sharm",
     "summary": "OSAMODAS - Gardiens - Dofus",
-    "keywords": "clustus sheran sharm roi bonta gardien dofus osamodas gardiens crail kerubim crepin noir jack groukakoss Clustus Sheran Sharm est l’un des souverains les plus marquants de l’ancienne Bonta, un roi Osamodas aussi à l’aise sur un trône que sur un champ de bataille. Fils du roi Balbosus Sheran Sharm et héritier d’une ancienne lignée royale, il grandit au sein d’une famille dont l’histoire se confond déjà avec celle de la cité blanche. Pourtant, avant d’être roi, Clustus fut avant tout un aventurier. Son tempérament courageux et son goût du danger lui valurent d’ailleurs le surnom de l’Intrépide, un no"
+    "keywords": "Clustus Sheran Sharm clustus sheran sharm osamodas gardiens roi de bonta"
   },
   {
     "title": "Félinor",
     "type": "Personnage",
     "href": "/pages/personnages/felinor",
     "summary": "ÉCAFLIP - Écaflips - Wakfu la série",
-    "keywords": "felinor pirate ecaflip havreport ecaflips brisetibia encre noire elaine ruel yugo tristepin cleophee Félinor est un pirate Ecaflip particulièrement influent installé à Havreport, où sa bande de Roublards impose pratiquement sa loi aux marins et aux voyageurs de passage. Arrogant, brutal, cupide et profondément attaché aux traditions de la piraterie, il s’est entouré de plusieurs hommes et femmes capables de faire respecter son autorité, parmi lesquels Brisetibia, son second et son trésorier. Sa réputation est suffisamment importante pour que les capitaines fréquentant le port préfèrent générale"
+    "keywords": "Félinor felinor ecaflip ecaflips pirate de havreport"
   }
 ];

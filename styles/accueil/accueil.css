@@ -171,10 +171,16 @@ display: block;
 
 /* Passe uniquement les deux O consécutifs en Cinzel standard sans toucher au reste du titre. */
 .home-meryde-copy strong .meryde-o-gap {
+  color: inherit;
   font-family: 'Cinzel', Georgia, serif;
+  font-size: inherit;
+  font-style: inherit;
   font-weight: inherit;
-  letter-spacing: 0.02em;
+  line-height: inherit;
+  letter-spacing: inherit;
   margin-right: 0;
+  text-shadow: inherit;
+  text-transform: inherit;
 }
 
 .home-meryde-copy blockquote {

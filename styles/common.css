@@ -1171,10 +1171,33 @@ header[data-site-header] {
 /* Remplace les deux O consécutifs par Cinzel standard : dans Cinzel Decorative,
    les glyphes O pendent et se chevauchent visuellement dans Moon, WEBTOON, etc. */
 .krosmoz-oo-gap {
+  color: inherit;
   font-family: 'Cinzel', Georgia, serif;
+  font-size: inherit;
+  font-style: inherit;
   font-weight: inherit;
-  letter-spacing: 0.02em;
+  line-height: inherit;
+  letter-spacing: inherit;
   margin-right: 0;
+  text-shadow: inherit;
+  text-transform: inherit;
+  -webkit-text-stroke: inherit;
+}
+
+.region-card-copy strong .krosmoz-oo-gap,
+.regions-index-page .region-card-copy strong .krosmoz-oo-gap,
+.character-card-copy strong .krosmoz-oo-gap,
+.related-card-copy strong .krosmoz-oo-gap {
+  color: inherit !important;
+  font-family: 'Cinzel', Georgia, serif !important;
+  font-size: inherit !important;
+  font-style: inherit !important;
+  font-weight: inherit !important;
+  line-height: inherit !important;
+  letter-spacing: inherit !important;
+  text-shadow: inherit !important;
+  text-transform: inherit !important;
+  -webkit-text-stroke: inherit !important;
 }
 
 @media (min-width: 1321px) {
