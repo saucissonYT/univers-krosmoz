@@ -1242,6 +1242,20 @@ body.dle-modal-open {
   color: #fff7df;
 }
 
+.dle-win-next {
+  border-color: rgba(46, 207, 176, 0.5);
+  background: rgba(46, 207, 176, 0.1);
+  color: #9ef4de;
+}
+
+.dle-win-next:hover,
+.dle-win-next:focus-visible {
+  border-color: rgba(46, 207, 176, 0.82);
+  background: rgba(46, 207, 176, 0.16);
+  color: #fff7df;
+  outline: none;
+}
+
 .dle-win-close {
   border: 1px solid rgba(255, 247, 223, 0.14);
 

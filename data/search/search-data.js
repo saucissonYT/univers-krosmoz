@@ -3948,6 +3948,20 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Wakfu OAV Oropo wakfu oav oropo Wakfu OAV Oropo Repère"
   },
   {
+    "title": "One More Gate: A Wakfu Legend",
+    "type": "Histoire",
+    "href": "pages/histoire/one-more-gate",
+    "summary": "Découvrez One More Gate: A Wakfu Legend, jeu de deck-building roguelite où Oropo affronte l'Éliacube et cherche à retrouver Echo.",
+    "keywords": "One More Gate A Wakfu Legend one more gate archetype deck building roguelite Oropo Éliacube Echo Repère"
+  },
+  {
+    "title": "Pandala",
+    "type": "Histoire",
+    "href": "pages/histoire/pandala",
+    "summary": "Découvrez Pandala, le jeu où Pandhravan suit les traces de son maître Pandawasta, de Léopardo et d’Ecaron, entre vengeance, destin et révélations sur Pandala et l’Île de Moon.",
+    "keywords": "Pandala pandala jeu Pandhravan Pandawasta Léopardo Ecaron Maître Corbac Île de Moon Repère"
+  },
+  {
     "title": "Waven",
     "type": "Histoire",
     "href": "pages/histoire/waven-jeu",

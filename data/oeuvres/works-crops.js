@@ -457,6 +457,27 @@ window.KROSMOZ_WORK_CROPS = {
         "scale": 1.03
       }
     },
+    "one-more-gate": {
+      "default": {
+        "x": 48,
+        "y": 49,
+        "scale": 1.01
+      }
+    },
+    "one-more-gate-a-wakfu-legend": {
+      "default": {
+        "x": 48,
+        "y": 49,
+        "scale": 1.01
+      }
+    },
+    "pandala": {
+      "default": {
+        "x": 48,
+        "y": 49,
+        "scale": 1.01
+      }
+    },
     "corbeau-noir": {
       "default": {
         "x": 48,

@@ -359,9 +359,23 @@ const works = [
     date: 'Transition vers le Wakfu',
     title: 'One More Gate: A Wakfu Legend',
     type: 'Game',
-    linkType: 'launcher',
-    preview: 'Un jeu de deck-building roguelite explorant les légendes du Krosmoz aux côtés de héros emblématiques de la saga WAKFU.',
-    details: ['Lien associé à l’icône game.'],
+    href: '../histoire/one-more-gate',
+    image: '../../assets/oeuvres/one-more-gate-showcase.webp',
+    linkLabel: 'Fiche',
+    preview: 'Au cours de son existence, Oropo se retrouve prisonnier d’un monde inconnu, isolé de celui auquel il appartient et incapable de rejoindre Echo.',
+    details: ['Fiche dédiée à One More Gate: A Wakfu Legend.'],
+    major: true
+  },
+  {
+    era: 'wakfu',
+    date: 'Ère du Wakfu',
+    title: 'Pandala',
+    type: 'Game',
+    href: '../histoire/pandala',
+    image: '../../assets/oeuvres/pandala-showcase.webp',
+    linkLabel: 'Fiche',
+    preview: 'L’histoire de Pandhravan commence dans la violence : jeune Pandawa, il perd sa famille, part à la recherche de la vengeance, puis découvre les liens invisibles entre son maître, Léopardo, Ecaron et un monde bien plus vaste.',
+    details: ['Fiche dédiée à Pandala.'],
     major: true
   },
   {

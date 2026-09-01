@@ -22,6 +22,7 @@
       match: "/pages/explorer",
       items: [
         { label: "Vidéos", href: "pages/explorer?category=videos" },
+        { label: "Actualités", href: "pages/explorer?category=actualites" },
         { label: "Jeux", href: "pages/explorer?category=jeux" },
         { label: "Lexique", href: "pages/explorer?category=lexique" },
         { label: "Galerie", href: "pages/explorer?category=galerie" }

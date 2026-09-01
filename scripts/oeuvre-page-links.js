@@ -35,6 +35,8 @@
     { title: 'Wakfu OAV - Livre III', href: 'wakfu-oav-livre-3', image: '../../assets/oeuvres/wakfu-oav-livre-1.webp', type: 'Webtoon', era: 'wakfu' },
     { title: 'Wakfu - Saison 3', href: 'wakfu-saison-3', image: '../../assets/oeuvres/wakfu-saison-3.webp', type: 'Série / film', era: 'wakfu' },
     { title: "Wakfu OAV Oropo : Bataille pour l'Éliacube", href: 'wakfu-oav-oropo', image: '../../assets/oeuvres/wakfu-oav-oropo.webp', type: 'Série / film', era: 'wakfu' },
+    { title: 'Pandala', href: 'pandala', image: '../../assets/oeuvres/pandala-showcase.webp', type: 'Game', era: 'wakfu' },
+    { title: 'One More Gate: A Wakfu Legend', href: 'one-more-gate', image: '../../assets/oeuvres/one-more-gate-showcase.webp', type: 'Game', era: 'dofus' },
     { title: 'Wakfu - Saison 4', href: 'wakfu-saison-4', image: '../../assets/oeuvres/wakfu-saison-4.webp', type: 'Série / film', era: 'wakfu' },
     { title: 'Wakfu - Saison 5', href: 'wakfu-saison-5', image: '../../assets/oeuvres/wakfu-saison-5.webp', type: 'Série / film', era: 'wakfu' },
     { title: 'Wakfu - La Grande Vague', href: 'wakfu-la-grande-vague', image: '../../assets/oeuvres/wakfu-grande-vague-showcase.webp', type: 'Webtoon', era: 'wakfu' },

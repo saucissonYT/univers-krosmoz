@@ -1,0 +1,75 @@
+(function () {
+  const FALLBACK_IMAGE = "/assets/logo-krosmoz.webp";
+  const LANDSCAPE_CATEGORIES = new Set(["region", "artefact", "chronologie", "histoire", "media", "jeu", "lexique", "almanax", "groupe"]);
+
+  const clampLimit = (value) => {
+    const parsed = Number.parseInt(value, 10);
+    if (!Number.isFinite(parsed)) return 5;
+    return Math.min(12, Math.max(1, parsed));
+  };
+
+  const createCard = (item, options = {}) => {
+    const { featured = false } = options;
+    const link = document.createElement("a");
+    link.className = `uk-card${featured ? " uk-card--featured" : ""}`;
+    link.href = item.url || "#";
+    link.setAttribute("aria-label", `${item.title} — ${item.categoryLabel || "Nouveauté"}`);
+    link.style.setProperty("--card-image", `url("${item.image || FALLBACK_IMAGE}")`);
+    link.style.setProperty("--focus-y", LANDSCAPE_CATEGORIES.has(item.category) ? "50%" : "15%");
+
+    const visual = document.createElement("span");
+    visual.className = "uk-card__visual";
+
+    const body = document.createElement("span");
+    body.className = "uk-card__body";
+
+    const type = document.createElement("span");
+    type.className = "uk-card__type";
+    type.textContent = String(item.categoryLabel || "Nouveauté").toUpperCase();
+
+    const name = document.createElement("h3");
+    name.textContent = item.title || "";
+
+    body.append(type, name);
+    link.append(visual, body);
+    return link;
+  };
+
+  const mountLatestFiches = (root) => {
+    const section = root.closest(".uk-new");
+    const items = (window.KROSMOZ_LATEST_FICHES || [])
+      .slice()
+      .sort((a, b) => String(b.addedAt || "").localeCompare(String(a.addedAt || "")))
+      .slice(0, clampLimit(root.dataset.limit));
+
+    if (!items.length) {
+      root.hidden = true;
+      if (section) section.hidden = true;
+      return;
+    }
+
+    const [featured, ...rest] = items;
+    const smallGrid = document.createElement("div");
+    smallGrid.className = "uk-trends__small-grid";
+    rest.slice(0, 4).forEach((item) => smallGrid.append(createCard(item)));
+
+    const nodes = [smallGrid];
+    if (featured) {
+      nodes.push(createCard(featured, { featured: true }));
+    }
+
+    root.replaceChildren(...nodes);
+    root.hidden = false;
+    if (section) section.hidden = false;
+  };
+
+  const init = () => {
+    document.querySelectorAll("[data-latest-fiches]").forEach(mountLatestFiches);
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+}());

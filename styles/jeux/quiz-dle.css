@@ -559,7 +559,8 @@ body.is-quiz-dle-result-open { overflow: hidden; }
   grid-column: 2;
 }
 .quiz-dle-result-actions button,
-.quiz-dle-result-actions .quiz-dle-result-source {
+.quiz-dle-result-actions .quiz-dle-result-source,
+.quiz-dle-result-actions .quiz-dle-next-game {
   min-height: 46px;
   width: 100%;
   margin: 0;
@@ -573,9 +574,22 @@ body.is-quiz-dle-result-open { overflow: hidden; }
   letter-spacing: .08em;
   text-transform: uppercase;
   cursor: pointer;
+  text-decoration: none;
 }
 .quiz-dle-result-actions button:hover,
-.quiz-dle-result-actions button:focus-visible { border-color: rgba(232, 201, 122, .78); color: #fff7df; outline: none; }
+.quiz-dle-result-actions button:focus-visible,
+.quiz-dle-result-actions .quiz-dle-next-game:hover,
+.quiz-dle-result-actions .quiz-dle-next-game:focus-visible { border-color: rgba(232, 201, 122, .78); color: #fff7df; outline: none; }
+.quiz-dle-result-actions .quiz-dle-next-game {
+  border-color: rgba(46, 207, 176, .5);
+  background: rgba(46, 207, 176, .1);
+  color: #9ef4de;
+}
+.quiz-dle-result-actions .quiz-dle-next-game:hover,
+.quiz-dle-result-actions .quiz-dle-next-game:focus-visible {
+  border-color: rgba(46, 207, 176, .82);
+  background: rgba(46, 207, 176, .16);
+}
 .quiz-dle-result-note { min-height: 1.2em; margin: .8rem 0 0; color: var(--text-muted); font-size: .86rem; font-style: italic; }
 
 .quiz-dle-load-error { padding: 1rem; border: 1px solid rgba(214, 88, 88, .4); color: #ffc7c7; text-align: center; }

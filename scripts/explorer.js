@@ -23,11 +23,60 @@
 
   const sections = {
     videos: { kicker: 'À découvrir', title: 'Dernières explorations', label: 'Vidéos' },
+    actualites: { kicker: 'Actualités', title: 'Animation Ankama', label: 'Actualités' },
     jeux: { kicker: 'Jeux', title: 'Les jeux du Krosmoz', label: 'Jeux' },
     lexique: { kicker: 'Lexique', title: 'Les mots du Krosmoz', label: 'Lexique' },
     galerie: { kicker: 'Galerie', title: 'Images du Krosmoz', label: 'Galerie' }
   };
   const sectionOrder = Object.keys(sections);
+
+  const actualites = [
+    {
+      title: 'WAKFU Saison 5 : Harebourg revient au premier plan',
+      kicker: 'Dernière mise à jour',
+      date: '2026-08-19',
+      text: 'La campagne Kickstarter de la saison finale met en avant le retour glacial du Comte Harebourg et confirme le suivi de production de la dernière saison animée.',
+      href: 'https://www.kickstarter.com/projects/ankamaanimations/wakfu-the-animated-series-season-5/posts/4314318',
+      image: '/assets/oeuvres/wakfu-saison-5.webp',
+      source: 'Kickstarter'
+    },
+    {
+      title: 'Welsh & Shedar se montre à Japan Expo',
+      kicker: 'Nouvelle série',
+      date: '2026-07-12',
+      text: 'Ankama présente les deux premiers épisodes en VOSTFR de cette aventure du Krosmoz produite avec le studio japonais Massket.',
+      href: 'https://paris.japan-expo.com/fr/editions/jep26/evenements/ankama-presente-welsh-shedar',
+      image: '/assets/oeuvres/welsh-shedar-showcase.webp',
+      source: 'Japan Expo'
+    },
+    {
+      title: 'Une année anniversaire très animation',
+      kicker: '25 ans Ankama',
+      date: '2026-06-13',
+      text: 'Pour ses 25 ans, Ankama met en avant ses créations transmédia avec une exposition à Annecy et une Convention au cœur de Japan Expo.',
+      href: 'https://ankama.jeuxonline.info/actualites/Ankama',
+      image: '/assets/histoire/illustrations/lancedur.webp',
+      source: 'JeuxOnLine'
+    },
+    {
+      title: 'Season Talk fait le point sur WAKFU Saison 5',
+      kicker: 'Coulisses',
+      date: '2026-05-31',
+      text: 'Le premier Season Talk revient sur la production de la saison finale avec ToT, entre avancées, réponses aux questions et coulisses du studio.',
+      href: 'https://youtu.be/1_YCOMjk3AI',
+      image: '/assets/histoire/illustrations/retour-comte-harebourg-eliacube.webp',
+      source: 'Ankama Animations'
+    },
+    {
+      title: 'Morshiken, WAKFU et Welsh & Shedar réunis à Séries Mania',
+      kicker: 'Avant-premières',
+      date: '2026-03-20',
+      text: 'La séance spéciale Ankama a réuni les nouvelles productions du studio : Morshiken, les premières minutes de WAKFU Saison 5 et Welsh & Shedar.',
+      href: 'https://seriesmania.com/festival/fiche/ankama-fete-ses-25-ans/',
+      image: '/assets/oeuvres/lancedur-showcase.webp',
+      source: 'Séries Mania'
+    }
+  ];
 
   const jeux = [
     { title: 'Jeu personnage', kicker: 'Jeu de découverte', text: 'Découvrez quel héros du Krosmoz vous ressemble.', href: '/pages/jeux/jeu-personnage', image: '/assets/jeux/jeu-personnage.webp' },
@@ -169,6 +218,7 @@
   const channelCard = () => `<a class="explorer-tile explorer-tile-featured explorer-tile-channel" href="${channelUrl}" target="_blank" rel="noopener noreferrer"><span class="explorer-tile-image"></span><span class="explorer-tile-content"><small>Chaîne YouTube</small><strong>Voir les dernières vidéos de Zaki Wakfu</strong><span>Ouvrir la chaîne YouTube pour découvrir les nouvelles vidéos et les Shorts.</span><b>Ouvrir la chaîne <i>→</i></b></span></a>`;
 
   const jeuxLineCard = (g) => `<a class="explorer-jeux-line" href="${escapeHtml(g.href)}"><span class="explorer-jeux-line-media"><img src="${escapeHtml(g.image)}" alt="" loading="lazy" decoding="async"></span><span class="explorer-jeux-line-content"><span class="explorer-jeux-line-kicker">${escapeHtml(g.kicker)}</span><strong>${escapeHtml(g.title)}</strong><span class="explorer-jeux-line-text">${escapeHtml(g.text)}</span><em>Jouer</em></span></a>`;
+  const actualiteCard = (news, featured) => `<a class="explorer-news-card${featured ? ' explorer-news-card-featured' : ''}" href="${escapeHtml(news.href)}" target="_blank" rel="noopener noreferrer"><span class="explorer-news-media"><img src="${escapeHtml(news.image)}" alt="" loading="lazy" decoding="async"></span><span class="explorer-news-content"><span class="explorer-news-meta"><small>${escapeHtml(news.kicker)}</small><time>${escapeHtml(formatDate(news.date))}</time></span><strong>${escapeHtml(news.title)}</strong><span>${escapeHtml(news.text)}</span><b>${escapeHtml(news.source)} <i>→</i></b></span></a>`;
   const lexiqueCard = (entry) => `<a class="explorer-tile explorer-tile-lexique" href="/pages/lexique" style="--lexique-bg: url('/${lexiqueBackground(entry)}')"><span class="explorer-tile-content"><small>${escapeHtml(entry.type || entry.category || 'Lexique')}</small><strong>${escapeHtml(entry.title)}</strong><span>${escapeHtml(entry.description)}</span><b class="explorer-tile-action-placeholder" aria-hidden="true">Consulter le lexique <i>→</i></b></span></a>`;
   const lexiqueCtaCard = () => `<a class="explorer-tile explorer-tile-lexique explorer-tile-lexique-cta" href="/pages/lexique" style="--lexique-bg: url('/assets/regions/krosmoz/krosmoz.webp')"><span class="explorer-tile-content"><small>Lexique</small><strong>Consulter<br>le<br>lexique</strong><span>Parcourir tous les mots, lieux, peuples et notions du Krosmoz.</span><b>Ouvrir <i>→</i></b></span></a>`;
   const galerieCard = (img, featured) => `<a class="explorer-tile explorer-tile-galerie${featured ? ' explorer-tile-featured' : ''}" href="/pages/media/galerie"><span class="explorer-tile-image"><img src="${escapeHtml('/' + img.path.replace(/^\/+/, ''))}" alt="${escapeHtml(img.name)}" loading="lazy" decoding="async"></span><span class="explorer-tile-content"><strong>${escapeHtml(img.name)}</strong><b>Voir l’image <i>→</i></b></span></a>`;
@@ -178,10 +228,12 @@
     syncCategoryControls();
     if (videoSection) videoSection.hidden = active !== 'videos';
     document.body.classList.toggle('explorer-videos-active', active === 'videos');
+    document.body.classList.toggle('explorer-actualites-active', active === 'actualites');
     document.body.classList.toggle('explorer-jeux-active', active === 'jeux');
     document.body.classList.toggle('explorer-lexique-active', active === 'lexique');
     document.body.classList.toggle('explorer-galerie-active', active === 'galerie');
     grid.classList.toggle('explorer-grid-videos', active === 'videos');
+    grid.classList.toggle('explorer-grid-news', active === 'actualites');
     grid.classList.toggle('explorer-grid-jeux', active === 'jeux');
     grid.classList.toggle('explorer-grid-lexique', active === 'lexique');
     grid.classList.toggle('explorer-grid-galerie', active === 'galerie');
@@ -193,10 +245,12 @@
     if (active === 'videos') {
       if (!videosReady) { cards = [channelCard()]; total = 1;    } else {
       const all = query ? videos.filter((v) => normalize(v.title).includes(query)) : videos;
-      // Disposition : 2 vidéos longues (une à gauche par groupe) + 4 shorts (2 à droite par groupe).
+      // Disposition prioritaire : 2 vidéos longues + 4 shorts, puis remplissage avec les vidéos restantes.
       const longs = all.filter((v) => !v.isShort).slice(0, 2);
       const shorts = all.filter((v) => v.isShort).slice(0, 4);
-      total = longs.length + shorts.length;
+      const picked = new Set([...longs, ...shorts].map((v) => v.id));
+      const fillers = all.filter((v) => !picked.has(v.id)).slice(0, Math.max(0, 6 - picked.size));
+      total = longs.length + shorts.length + fillers.length;
       if (!total) {
         cards = [channelCard()];
       } else {
@@ -206,8 +260,15 @@
           if (shorts[i * 2]) cards.push(videoCard(shorts[i * 2], false));
           if (shorts[i * 2 + 1]) cards.push(videoCard(shorts[i * 2 + 1], false));
         });
+        fillers.forEach((video) => {
+          cards.push(videoCard(video, false));
+        });
       }
     }
+    } else if (active === 'actualites') {
+      const list = query ? actualites.filter((news) => normalize(`${news.title} ${news.text} ${news.source}`).includes(query)) : actualites;
+      total = list.length;
+      cards = list.map((news, i) => actualiteCard(news, i === 0));
     } else if (active === 'jeux') {
       const list = query ? jeux.filter((g) => normalize(`${g.title} ${g.text}`).includes(query)) : jeux;
       total = list.length;

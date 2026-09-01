@@ -27,7 +27,8 @@
   };
 
   const IMAGE_PATH_OVERRIDES = {
-    "souvenir de dathura": "objets/dathura-souvenir.webp"
+    "souvenir de dathura": "objets/dathura-souvenir.webp",
+    "un kama": "objets/un-kama.png"
   };
 
   const normalize = (value) => String(value || "")
@@ -69,8 +70,22 @@
 
   const createParagraph = (text) => {
     const paragraph = document.createElement("p");
-    paragraph.textContent = text;
+    String(text || "").split(/(\*\*[^*]+\*\*)/g).forEach((part) => {
+      if (!part) return;
+      if (part.startsWith("**") && part.endsWith("**")) {
+        const strong = document.createElement("strong");
+        strong.textContent = part.slice(2, -2);
+        paragraph.appendChild(strong);
+        return;
+      }
+      paragraph.appendChild(document.createTextNode(part));
+    });
     return paragraph;
+  };
+
+  const appendLore = (scroll, lore) => {
+    const paragraphs = Array.isArray(lore) ? lore : [lore];
+    paragraphs.forEach((paragraph) => scroll.appendChild(createParagraph(paragraph)));
   };
 
   const appendResolvedItems = (items) => {
@@ -126,7 +141,7 @@
       rule.setAttribute("aria-hidden", "true");
       const scroll = document.createElement("div");
       scroll.className = "bestiary-scroll";
-      scroll.appendChild(createParagraph(item.lore));
+      appendLore(scroll, item.lore);
       copy.append(kicker, title, rule, scroll);
       article.append(pageNumber, figure, copy);
       spread.appendChild(article);

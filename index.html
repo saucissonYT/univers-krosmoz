@@ -22,10 +22,10 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/fonts/fonts.css?v=5dd475fbfa">
-<link rel="stylesheet" href="styles/common.css?v=defdb497f5">
+<link rel="stylesheet" href="assets/fonts/fonts.css?v=9a47a2ce89">
+<link rel="stylesheet" href="styles/common.css?v=6d61be6e83">
 <link rel="stylesheet" href="styles/legal-notice.css?v=ecb92a48a2">
-<link rel="stylesheet" href="styles/accueil/accueil.css?v=467d0b7b85">
+<link rel="stylesheet" href="styles/accueil/accueil.css?v=18ef5232d9">
 
 <style>
   .visually-hidden {
@@ -41,9 +41,11 @@
   }
 </style>
 <script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://univers-krosmoz.fr/#organization","name":"Univers Krosmoz – Portail du Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}},{"@type":"WebSite","@id":"https://univers-krosmoz.fr/#website","name":"Univers Krosmoz – Portail du Krosmoz","alternateName":"Univers Krosmoz – Portail du Krosmoz","headline":"Univers Krosmoz – Portail du Krosmoz","description":"Univers Krosmoz vous ouvre les portes du Monde des Douze : histoires, personnages, artefacts, régions et chronologies de Dofus, Wakfu et Waven.","url":"https://univers-krosmoz.fr/","image":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp","inLanguage":"fr-FR","publisher":{"@id":"https://univers-krosmoz.fr/#organization"},"about":["Krosmoz","Dofus","Wakfu","Waven","Monde des Douze"],"hasPart":[{"@type":"CollectionPage","name":"Personnages du Krosmoz","url":"https://univers-krosmoz.fr/personnages"},{"@type":"CollectionPage","name":"Régions du Krosmoz","url":"https://univers-krosmoz.fr/pages/regions"},{"@type":"CollectionPage","name":"Artefacts du Krosmoz","url":"https://univers-krosmoz.fr/artefacts"},{"@type":"CollectionPage","name":"Bestiaire du Krosmoz","url":"https://univers-krosmoz.fr/bestiaire"},{"@type":"WebPage","name":"Histoire du Krosmoz","url":"https://univers-krosmoz.fr/pages/histoire/histoire-krosmoz"},{"@type":"WebPage","name":"Chronologie historique du Krosmoz","url":"https://univers-krosmoz.fr/pages/chronologies/chronologie-historique"}],"potentialAction":{"@type":"SearchAction","target":"https://univers-krosmoz.fr/pages/explorer?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"WebPage","@id":"https://univers-krosmoz.fr/#webpage","name":"Univers Krosmoz – Portail du Krosmoz","headline":"Univers Krosmoz – Portail du Krosmoz","description":"Univers Krosmoz vous ouvre les portes du Monde des Douze : histoires, personnages, artefacts, régions et chronologies de Dofus, Wakfu et Waven.","url":"https://univers-krosmoz.fr/","isPartOf":{"@id":"https://univers-krosmoz.fr/#website"},"inLanguage":"fr-FR","primaryImageOfPage":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}}]}</script>
-<script src="scripts/site-common.js?v=c7986e8ea6" defer></script>
-<script src="scripts/home-meryde.js?v=777f319420" defer></script>
+<script src="scripts/site-common.js?v=1b41c64da6" defer></script>
+<script src="scripts/home-meryde.js?v=5ef4378c93" defer></script>
 <script src="scripts/trending-display.js?v=ebbc751e49" defer></script>
+<script src="data/latest-fiches.js?v=327a33ea7f" defer></script>
+<script src="scripts/latest-fiches.js?v=e3be5e2f92" defer></script>
 </head>
 <body>
 <header data-site-header>
@@ -60,6 +62,7 @@
         <a class="nav-link" href="/pages/explorer">Explorer <span class="nav-caret" aria-hidden="true">&#9662;</span></a>
         <div class="nav-menu">
           <a class="nav-menu-item" href="/pages/explorer?category=videos">Vidéos</a>
+          <a class="nav-menu-item" href="/pages/explorer?category=actualites">Actualités</a>
           <a class="nav-menu-item" href="/pages/explorer?category=jeux">Jeux</a>
           <a class="nav-menu-item" href="/pages/explorer?category=lexique">Lexique</a>
           <a class="nav-menu-item" href="/pages/explorer?category=galerie">Galerie</a>
@@ -137,6 +140,19 @@
 
   <section class="character-rail-section" aria-label="Personnages principaux">
     <div class="character-rail" data-character-rail></div>
+  </section>
+
+  <section class="uk-trends uk-new" aria-labelledby="home-new-title">
+    <div class="uk-trends__inner">
+      <div class="uk-trends__heading">
+        <span class="uk-trends__line" aria-hidden="true"></span>
+        <div class="uk-trends__title-wrap">
+          <h2 id="home-new-title">NOUVEAUTÉS</h2>
+        </div>
+        <span class="uk-trends__line" aria-hidden="true"></span>
+      </div>
+      <div class="uk-trends__grid" data-latest-fiches data-limit="5"></div>
+    </div>
   </section>
 
   <section class="uk-trends" aria-labelledby="home-trending-title">
@@ -342,6 +358,6 @@
 
 </script>
 <!-- Site développé par phomsay pour zaki. Contact Discord : @phomsay671. Dev web : phomsay. Admin : sauci. Recherche et édition : Zaki & B. -->
-<script src="scripts/legal-notice.js?v=f88b58540d"></script>
+<script src="scripts/legal-notice.js?v=1a2f2df669"></script>
 </body>
 </html>
