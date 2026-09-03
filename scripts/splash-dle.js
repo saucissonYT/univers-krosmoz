@@ -45,7 +45,6 @@ const engine = window.KROSMOZ.dleEngine;
 const dayKey = window.KROSMOZ.helpers.dayKey;
 const previousDayKey = window.KROSMOZ.helpers.previousDayKey;
 const normalize = engine.normalize;
-const characterIndexForDay = engine.simpleDayIndex;
 const countdown = engine.createCountdown(nextCountdown);
 const wins = engine.createWins({ gameKey: DLE_GAME_KEY, foundCountEl, voterKey: "krosmoz-dle:fr:voter" });
 const stats = engine.createStats({
@@ -368,12 +367,20 @@ async function init() {
 
     const playable = splashes.filter(splash => splash.characterSlug && splash.status !== "inactif" && hasTenSplashLevels(splash));
     if (!playable.length) throw new Error("Aucun Splash jouable");
-    target = playable[characterIndexForDay(dayKey(), playable.length)];
+    target = engine.selectDailyItem(playable, dayKey(), {
+      namespace: DLE_GAME_KEY,
+      minGapDays: 10,
+      getId: (splash) => splash.id || splash.characterSlug
+    });
     targetCharacter = getCharacter(target.characterSlug);
 
     setSplashImage(target.levelImages[0]);
 
-    const yesterday = playable[characterIndexForDay(previousDayKey(dayKey()), playable.length)];
+    const yesterday = engine.selectDailyItem(playable, previousDayKey(dayKey()), {
+      namespace: DLE_GAME_KEY,
+      minGapDays: 10,
+      getId: (splash) => splash.id || splash.characterSlug
+    });
     const yesterdayCharacter = getCharacter(yesterday.characterSlug);
     yesterdayLink.textContent = yesterdayCharacter?.nom || "--";
     yesterdayLink.href = yesterdayCharacter?.lien || "#";
@@ -397,7 +404,7 @@ async function init() {
     loadState();
   } catch (error) {
     console.error(error);
-    messageEl.textContent = "Impossible de charger le Splash Dle.";
+    messageEl.textContent = "Impossible de charger le Splash DLE.";
   }
 }
 

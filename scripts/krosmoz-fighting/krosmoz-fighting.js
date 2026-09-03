@@ -172,10 +172,27 @@ function compactTags(item) {
   }).join("");
 }
 
+const FIGHTER_ASSET_VERSIONS = {
+  balthazar: {
+    "affiche-2x3": "da0f145165",
+    "combat-1x1": "73b6616588",
+    "combat-4x3": "c1d61638a0",
+    combatants: "8485ef073c",
+    "vs-16x9": "50f5c0a35e",
+    "vs-3x2": "e576541bb7"
+  }
+};
+
+function versionedFighterAsset(category, id) {
+  const path = `/assets/jeux/assets-fighter/${category}/${id}.webp`;
+  const version = FIGHTER_ASSET_VERSIONS[id]?.[category];
+  return version ? `${path}?v=${version}` : path;
+}
+
 function fighterImagePath(item, explicitType = "") {
   if (!item?.id) return item?.image || "";
   if (explicitType === "combatant" || data.combatants.some((candidate) => candidate.id === item.id)) {
-    return `/assets/jeux/assets-fighter/combatants/${item.id}.webp`;
+    return versionedFighterAsset("combatants", item.id);
   }
   if (explicitType === "location" || data.locations.some((candidate) => candidate.id === item.id)) {
     return `/assets/jeux/assets-fighter/locations/${item.id}.webp`;
@@ -200,7 +217,7 @@ function getSlots() {
 }
 
 function squarePosterSource(item) {
-  return item?.id ? `/assets/jeux/assets-fighter/combat-1x1/${item.id}.webp` : "";
+  return item?.id ? versionedFighterAsset("combat-1x1", item.id) : "";
 }
 
 function slotRolesLabel(item, isCombatant) {
@@ -454,7 +471,7 @@ function fighterScoreMarkup(playerScore, enemyScore, advantage, playerShare) {
 }
 
 function vsPosterSource(item) {
-  return item?.id ? `/assets/jeux/assets-fighter/vs-16x9/${item.id}.webp` : "";
+  return item?.id ? versionedFighterAsset("vs-16x9", item.id) : "";
 }
 
 function vsPosterMarkup(playerLead, enemyLead) {

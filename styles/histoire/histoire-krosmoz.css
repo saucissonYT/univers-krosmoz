@@ -873,7 +873,7 @@ body[data-era="waven"] .story-bg-waven {
   }
 }
 
-@media (max-width: 1320px) {
+@media (max-width: 1480px) {
   .site-topbar {
     display: grid !important;
     grid-template-columns: minmax(0, 1fr) auto;

@@ -464,6 +464,13 @@ window.KROSMOZ_WORK_CROPS = {
         "scale": 1.01
       }
     },
+    "les-dessous-de-dofus": {
+      "default": {
+        "x": 48,
+        "y": 49,
+        "scale": 1.01
+      }
+    },
     "one-more-gate-a-wakfu-legend": {
       "default": {
         "x": 48,
@@ -559,6 +566,11 @@ window.KROSMOZ_WORK_CROPS = {
       }
     },
     "mini-wakfu": {
+      "default": {
+        "x": 48,
+        "y": 49,
+        "scale": 1.01
+      },
       "mobile": {
         "x": 20,
         "y": 100,

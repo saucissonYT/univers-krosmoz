@@ -29,8 +29,8 @@ const works = [
     major: true
   },
   {
-    era: 'primitif',
-    date: 'Origines',
+    era: 'dofus',
+    date: 'Premiers récits Dofus',
     title: 'Goultard le Barbare',
     type: 'Série / film',
     href: '../histoire/goultard-le-barbare',
@@ -40,7 +40,6 @@ const works = [
     details: ['Lien associé à l’icône écran avec symbole play.'],
     major: true
   },
-
   {
     era: 'dofus',
     date: 'Premiers récits Dofus',
@@ -291,10 +290,11 @@ const works = [
     date: 'Âge des Dofus',
     title: 'Les Dessous de Dofus',
     type: 'Webtoon',
-    linkType: 'webtoon',
+    href: '../histoire/les-dessous-de-dofus',
     image: '../../assets/oeuvres/webtoons/les-dessous-de-dofus.webp',
-    preview: 'Une plongée dans les secrets de création de l\'univers DOFUS, dévoilant coulisses, concepts et récits jamais racontés.',
-    details: ['Lien associé à l’icône smartphone avec point blanc.']
+    linkLabel: 'Fiche',
+    preview: 'Le quotidien des habitants de Bonta avant le retour de Julith : Jahash, Bakara, Khan Karkass, Joris et Kerubim dans des situations ordinaires et souvent humoristiques.',
+    details: ['Fiche dédiée aux Dessous de Dofus.']
   },
   {
     era: 'dofus',
@@ -313,10 +313,11 @@ const works = [
     date: 'Âge des Dofus',
     title: 'Pandala',
     type: 'Webtoon',
-    linkType: 'webtoon',
+    href: '../histoire/pandala',
+    linkLabel: 'Fiche',
     image: '../../assets/oeuvres/webtoons/pandala.webp',
-    preview: 'Bienvenue à Pandala, l\'île des Pandawas, où traditions ancestrales, vapeurs d\'alcool et maladresses explosives rythment le quotidien.',
-    details: ['Lien associé à l’icône smartphone avec point blanc.']
+    preview: 'L’histoire de Pandhravan, jeune Pandawa marqué par la destruction de son village, sa quête de vengeance et son apprentissage auprès de Pandawasta puis Moon.',
+    details: ['Fiche dédiée au webtoon Pandala.']
   },
   {
     era: 'dofus',
@@ -364,18 +365,6 @@ const works = [
     linkLabel: 'Fiche',
     preview: 'Au cours de son existence, Oropo se retrouve prisonnier d’un monde inconnu, isolé de celui auquel il appartient et incapable de rejoindre Echo.',
     details: ['Fiche dédiée à One More Gate: A Wakfu Legend.'],
-    major: true
-  },
-  {
-    era: 'wakfu',
-    date: 'Ère du Wakfu',
-    title: 'Pandala',
-    type: 'Game',
-    href: '../histoire/pandala',
-    image: '../../assets/oeuvres/pandala-showcase.webp',
-    linkLabel: 'Fiche',
-    preview: 'L’histoire de Pandhravan commence dans la violence : jeune Pandawa, il perd sa famille, part à la recherche de la vengeance, puis découvre les liens invisibles entre son maître, Léopardo, Ecaron et un monde bien plus vaste.',
-    details: ['Fiche dédiée à Pandala.'],
     major: true
   },
   {
@@ -531,9 +520,11 @@ const works = [
     date: 'Ère du Wakfu',
     title: 'Mini Wakfu',
     type: 'Série / film',
-    linkType: 'launcher',
-    preview: 'Format animé court dans l\'univers décalé de WAKFU, mettant en scène les héros de la Confrérie dans des situations absurdes et comiques.',
-    details: ['Lien associé à l’icône écran avec symbole play.']
+    href: '../histoire/mini-wakfu',
+    image: '../../assets/oeuvres/mini-wakfu-showcase.webp',
+    linkLabel: 'Fiche',
+    preview: 'Vingt-sept courtes aventures de la Confrérie du Tofu entre les grandes étapes du premier voyage de Yugo à travers le Monde des Douze.',
+    details: ['Fiche dédiée à Mini Wakfu.']
   },
   {
     era: 'wakfu',

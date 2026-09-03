@@ -385,7 +385,7 @@
     "lien": "/pages/personnages/bellodana",
     "sexe": "Femme",
     "classe": "SADIDA",
-    "role": "Poupée du Dofus Ébène",
+    "role": "Poupée liée à Grougalorasalar",
     "groupe": [
       "Poupée de Sadida"
     ],
@@ -1918,7 +1918,7 @@
     "lien": "/pages/personnages/ibago",
     "sexe": "Femme",
     "classe": "SADIDA",
-    "role": "Poupée du Dofus Ivoire",
+    "role": "Poupée liée à Dardondakal",
     "groupe": [
       "Poupée de Sadida"
     ],
@@ -2357,7 +2357,7 @@
     "lien": "/pages/personnages/ladysally",
     "sexe": "Femme",
     "classe": "SADIDA",
-    "role": "Poupée du Dofus Pourpre",
+    "role": "Poupée liée à Ignemikhal",
     "groupe": [
       "Poupée de Sadida"
     ],
@@ -3460,7 +3460,7 @@
     "lien": "/pages/personnages/razeriane",
     "sexe": "Femme",
     "classe": "SADIDA",
-    "role": "Poupée du Dofus Émeraude",
+    "role": "Poupée liée à Aerafal",
     "groupe": [
       "Poupée de Sadida"
     ],

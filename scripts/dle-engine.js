@@ -95,6 +95,84 @@
     return (currentIndex + 1) % length;
   };
 
+  const hashString = (value) => {
+    let hash = 2166136261;
+    for (const ch of String(value || "")) {
+      hash ^= ch.charCodeAt(0);
+      hash = Math.imul(hash, 16777619);
+    }
+    return hash >>> 0;
+  };
+
+  const gcd = (a, b) => {
+    let left = Math.abs(a);
+    let right = Math.abs(b);
+    while (right) {
+      [left, right] = [right, left % right];
+    }
+    return left || 1;
+  };
+
+  const selectionStep = (length, namespace) => {
+    if (length <= 1) return 1;
+    let step = hashString(`${namespace}:step`) % length || 1;
+    while (gcd(step, length) !== 1) {
+      step = (step % length) + 1;
+    }
+    return step;
+  };
+
+  const baseDailyIndex = (key, length, namespace) => {
+    if (!Number.isInteger(length) || length <= 0) return 0;
+    const start = hashString(`${namespace}:${key}:start`) % length;
+    return (start + selectionStep(length, namespace)) % length;
+  };
+
+  const selectDailyItem = (pool, key, options = {}) => {
+    const items = Array.isArray(pool) ? pool.filter(Boolean) : [];
+    if (!items.length) return null;
+    if (items.length <= 1) return items[0];
+
+    const {
+      namespace = "dle",
+      minGapDays = 10,
+      getId = (item) => item?.id || item?.slug || item?.characterSlug || ""
+    } = options;
+    const safeGap = Math.max(0, Number.parseInt(minGapDays, 10) || 0);
+    const itemId = (item) => String(getId(item) || "").trim();
+    const previousKeys = [];
+    let cursor = key;
+    for (let offset = 0; offset < safeGap; offset += 1) {
+      cursor = previousDayKey(cursor);
+      previousKeys.unshift(cursor);
+    }
+
+    const recentIds = [];
+    const chooseForKey = (selectionKey) => {
+      const blocked = new Set(safeGap ? recentIds.slice(-safeGap) : []);
+      const start = baseDailyIndex(selectionKey, items.length, namespace);
+      const step = selectionStep(items.length, `${namespace}:${selectionKey}:walk`);
+
+      for (let offset = 0; offset < items.length; offset += 1) {
+        const candidate = items[(start + offset * step) % items.length];
+        const candidateId = itemId(candidate);
+        if (!candidateId || !blocked.has(candidateId)) {
+          return candidate;
+        }
+      }
+
+      return items[start];
+    };
+
+    for (const previousKey of previousKeys) {
+      const previous = chooseForKey(previousKey);
+      const previousId = itemId(previous);
+      if (previousId) recentIds.push(previousId);
+    }
+
+    return chooseForKey(key);
+  };
+
   const createWins = ({ gameKey, foundCountEl, voterKey }) => {
     const getVoterId = () => {
       try {
@@ -474,7 +552,7 @@
         if (blob && typeof File === "function") {
           const file = new File([blob], downloadName(), { type: blob.type || "image/png" });
           const imageShareData = {
-            title: "Krosmoz DLE",
+            title: "Krosmozdle",
             text,
             files: [file]
           };
@@ -581,6 +659,7 @@
     formatCountdown,
     characterIndexForDay,
     simpleDayIndex,
+    selectDailyItem,
     challengeNumber,
     createCountdown,
     createWins,

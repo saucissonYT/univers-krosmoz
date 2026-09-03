@@ -614,7 +614,7 @@ header[data-site-header] {
 }
 
 
-@media (min-width: 1321px) {
+@media (min-width: 1481px) {
   header,
   .site-topbar {
     border-bottom-color: transparent !important;
@@ -695,7 +695,7 @@ header[data-site-header] {
 }
 
 /* ---- Navbar mobile : implémentation unique (site-common.js + common.css) ---- */
-@media (min-width: 1321px) {
+@media (min-width: 1481px) {
   header.krosmoz-mobile-nav-shell {
     min-height: 0 !important;
   }
@@ -796,7 +796,7 @@ header[data-site-header] {
   }
 }
 
-@media (max-width: 1320px) {
+@media (max-width: 1480px) {
   header[data-site-header] {
     min-height: 55px;
   }
@@ -1184,6 +1184,143 @@ header[data-site-header] {
   -webkit-text-stroke: inherit;
 }
 
+.krosmoz-reading-heading {
+  position: relative;
+  width: min(100%, 1040px);
+  margin: 0 auto clamp(1.15rem, 2.8vw, 2rem);
+  padding: 0 clamp(0.3rem, 1.2vw, 0.9rem);
+  text-align: center;
+}
+
+.krosmoz-reading-heading::after {
+  content: "";
+  display: block;
+  width: 1px;
+  height: clamp(4.8rem, 10vh, 7.2rem);
+  margin: clamp(1.05rem, 2.4vw, 1.65rem) auto 0;
+  background: linear-gradient(180deg, rgba(232, 201, 122, 0.78), rgba(46, 207, 176, 0.22), transparent);
+  box-shadow: 0 0 16px rgba(46, 207, 176, 0.12);
+}
+
+.krosmoz-reading-heading h2,
+.bio-panel .krosmoz-reading-heading h2,
+.region-detail-panel .krosmoz-reading-heading h2,
+.history-detail-panel .krosmoz-reading-heading h2 {
+  margin: 0 !important;
+  color: #fff6d7 !important;
+  font-family: 'Cinzel Decorative', 'Cinzel', Georgia, serif !important;
+  font-size: clamp(1.45rem, 3.5vw, 2.75rem) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0 !important;
+  line-height: 0.95 !important;
+  text-align: center !important;
+  text-shadow: 0 0 34px rgba(232, 201, 122, 0.2), 0 18px 44px rgba(0, 0, 0, 0.54) !important;
+  text-transform: none !important;
+}
+
+.krosmoz-reading-heading .krosmoz-reading-subtitle,
+.bio-panel .krosmoz-reading-heading .krosmoz-reading-subtitle,
+.region-detail-panel .krosmoz-reading-heading .krosmoz-reading-subtitle,
+.history-detail-panel .krosmoz-reading-heading .krosmoz-reading-subtitle {
+  max-width: 720px !important;
+  margin: clamp(0.48rem, 1.2vw, 0.78rem) auto 0 !important;
+  color: rgba(245, 237, 212, 0.78) !important;
+  font-family: 'Cinzel', Georgia, serif !important;
+  font-size: clamp(0.78rem, 1.25vw, 0.96rem) !important;
+  font-style: normal !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.03em !important;
+  line-height: 1.55 !important;
+  text-align: center !important;
+  text-transform: none !important;
+}
+
+.krosmoz-reading-progress {
+  position: fixed;
+  top: clamp(4.8rem, 8vh, 6.1rem);
+  left: clamp(0.85rem, 2vw, 1.4rem);
+  z-index: 1240;
+  width: clamp(11rem, 20vw, 15.5rem);
+  color: rgba(255, 246, 215, 0.92);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-0.4rem);
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.krosmoz-reading-progress.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.krosmoz-reading-progress-title,
+.krosmoz-reading-progress-subtitle {
+  display: block;
+  font-family: 'Cinzel', Georgia, serif;
+  line-height: 1;
+  text-align: left;
+}
+
+.krosmoz-reading-progress-title {
+  max-width: 100%;
+  margin-bottom: 0.28rem;
+  overflow: hidden;
+  color: #fff6d7;
+  font-size: clamp(0.86rem, 1.35vw, 1.08rem);
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.15;
+  text-overflow: ellipsis;
+  text-shadow: 0 0 12px rgba(0, 0, 0, 0.5);
+  white-space: nowrap;
+}
+
+.krosmoz-reading-progress-subtitle {
+  max-width: 100%;
+  margin-bottom: 0.62rem;
+  overflow: hidden;
+  color: rgba(245, 237, 212, 0.72);
+  font-size: clamp(0.66rem, 1vw, 0.82rem);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.krosmoz-reading-progress-track {
+  display: block;
+  width: 100%;
+  height: 5px;
+  margin: 0 0 0.38rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.krosmoz-reading-progress-fill {
+  display: block;
+  width: calc(var(--krosmoz-reading-progress, 0) * 100%);
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #c9a84c, #fff1a9);
+  box-shadow: 0 0 12px rgba(255, 233, 167, 0.42);
+}
+
+body.character-biography-page .character-main.krosmoz-reading-host::before,
+body.region-biography-page .region-detail-main.krosmoz-reading-host::before,
+body.history-immersive-page .history-detail-main.krosmoz-reading-host .history-detail-panel::before {
+  display: none;
+}
+
+body.character-biography-page .character-main.krosmoz-reading-host {
+  padding-top: clamp(2rem, 6vh, 4rem);
+}
+
+body.region-biography-page .region-detail-main.krosmoz-reading-host {
+  padding-top: clamp(1.8rem, 5vh, 3.4rem);
+}
+
 .region-card-copy strong .krosmoz-oo-gap,
 .regions-index-page .region-card-copy strong .krosmoz-oo-gap,
 .character-card-copy strong .krosmoz-oo-gap,
@@ -1200,7 +1337,27 @@ header[data-site-header] {
   -webkit-text-stroke: inherit !important;
 }
 
-@media (min-width: 1321px) {
+@media (max-width: 1024px) {
+  .krosmoz-reading-progress {
+    display: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .krosmoz-reading-heading {
+    margin-bottom: clamp(1.1rem, 5.5vw, 1.8rem);
+  }
+
+  .krosmoz-reading-heading h2,
+  .bio-panel .krosmoz-reading-heading h2,
+  .region-detail-panel .krosmoz-reading-heading h2,
+  .history-detail-panel .krosmoz-reading-heading h2 {
+    font-size: clamp(1.45rem, 7.6vw, 2.35rem) !important;
+  }
+
+}
+
+@media (min-width: 1481px) {
   header,
   .site-topbar {
     border-top-color: transparent !important;

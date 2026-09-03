@@ -1,5 +1,20 @@
 petit changelog pour expliquer les modifications du site et les corrections :
 
+03/09/2026 — Corrections SEO invisibles
+
+### SEO
+
+- Complétion des balises Open Graph et Twitter manquantes sur les nouvelles pages de groupes et quelques pages d'histoire concernées.
+- Ajout du JSON-LD manquant sur les pages concernées afin d'harmoniser les données structurées avec le reste du site.
+- Différenciation des meta descriptions entre les fiches et les pages `-biographie` pour éviter les descriptions dupliquées.
+- Conservation stricte du rendu visuel : corrections limitées au `<head>` des pages HTML.
+
+### Contrôles
+
+- Vérification de l'absence de balises sociales manquantes.
+- Vérification de l'absence de descriptions dupliquées.
+- Vérification du parsing JSON-LD sur les pages HTML.
+
 30/08/2026 — SEO, refonte Bestiaire, transitions et images WebP
 
 ### Jeux DLE

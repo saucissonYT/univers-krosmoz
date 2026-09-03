@@ -46,7 +46,11 @@ let latestWinStats = null;
 const engine = window.KROSMOZ.dleEngine;
 const dayKey = window.KROSMOZ.helpers.dayKey;
 const normalize = engine.normalize;
-const dailyIndex = (length) => engine.characterIndexForDay(dayKey(), length);
+const dailyCharacter = (key) => engine.selectDailyItem(characters, key, {
+  namespace: DLE_GAME_KEY,
+  minGapDays: 10,
+  getId: (character) => character.slug
+});
 const countdown = engine.createCountdown(nextCountdown);
 const wins = engine.createWins({ gameKey: DLE_GAME_KEY, foundCountEl, voterKey: `${STORAGE_PREFIX}:voter` });
 const stats = engine.createStats({
@@ -106,7 +110,7 @@ const characterArticle = (character) =>
 
 const renderYesterdayCharacter = () => {
   if (!yesterdayCharacterLink || !characters.length) return;
-  const yesterday = characters[engine.characterIndexForDay(window.KROSMOZ.helpers.previousDayKey(dayKey()), characters.length)];
+  const yesterday = dailyCharacter(window.KROSMOZ.helpers.previousDayKey(dayKey()));
   if (!yesterday) return;
 
   yesterdayCharacterLink.textContent = yesterday.nom;
@@ -697,7 +701,7 @@ async function init() {
     }
 
     characters.sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
-    target = await resolveDailyTarget(characters[dailyIndex(characters.length)]);
+    target = await resolveDailyTarget(dailyCharacter(dayKey()));
     renderYesterdayCharacter();
     wins.refreshFoundCount();
 

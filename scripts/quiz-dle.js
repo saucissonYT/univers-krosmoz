@@ -9,6 +9,7 @@
   const DIFFICULTIES = ["facile", "moyen", "difficile"];
   const STORAGE_PREFIX = "univers-krosmoz:quiz-dle:v2:";
   const PLAYER_KEY = "univers-krosmoz:dle:voter-id";
+  const engine = window.KROSMOZ.dleEngine;
 
   // ---- CSV ----
   const parseCsv = (text) => {
@@ -113,11 +114,6 @@
     return `${values.year}-${values.month}-${values.day}`;
   };
 
-  const parisDayIndex = (dayKey) => {
-    const [year, month, day] = dayKey.split("-").map(Number);
-    return Math.floor(Date.UTC(year, month - 1, day) / 86_400_000);
-  };
-
   const getNextMidnightMs = () => {
     const currentKey = getParisDayKey();
     let candidate = new Date(Date.now() + 30_000);
@@ -179,30 +175,12 @@
     return copy;
   };
 
-  const gcd = (a, b) => {
-    let left = Math.abs(a);
-    let right = Math.abs(b);
-    while (right) {
-      [left, right] = [right, left % right];
-    }
-    return left;
-  };
-
-  const questionStep = (poolLength, difficulty) => {
-    let step = hashString(`quiz-dle:${difficulty}:question-step`) % poolLength || 1;
-    while (gcd(step, poolLength) !== 1) {
-      step = (step % poolLength) + 1;
-    }
-    return step;
-  };
-
   const selectDailyQuestion = (pool, dayKey, difficulty) => {
-    if (pool.length <= 1) return pool[0];
-    const random = mulberry32(hashString(`quiz-dle:${difficulty}:question-pool`));
-    const shuffledPool = seededShuffle(pool, random);
-    const offset = hashString(`quiz-dle:${difficulty}:question-offset`) % pool.length;
-    const index = (parisDayIndex(dayKey) * questionStep(pool.length, difficulty) + offset) % pool.length;
-    return shuffledPool[index];
+    return engine.selectDailyItem(pool, dayKey, {
+      namespace: `quiz-dle:${difficulty}`,
+      minGapDays: 10,
+      getId: (question) => question.id || question.question
+    });
   };
 
   const buildDailyChallenges = (questions, dayKey) => {
@@ -560,7 +538,7 @@
 
   const createShareCard = async () => {
     if (document.fonts?.ready) await document.fonts.ready;
-    const engine = window.KROSMOZ.dleEngine; const canvas = document.createElement("canvas"); canvas.width = 1200; canvas.height = 630;
+    const canvas = document.createElement("canvas"); canvas.width = 1200; canvas.height = 630;
     const context = canvas.getContext("2d"); const number = engine.challengeNumber(dayKey); const statuses = quizStatuses();
     const portraits = [
       "/assets/jeux/assets-dle/quiz-dle/facile-tristepin.webp",

@@ -11,8 +11,11 @@ body.explorer-page::before {
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background: linear-gradient(180deg, rgba(2,3,8,.8), rgba(2,3,8,.92)), url('../assets/personnages/backgrounds/bg-personnages.webp') center / cover no-repeat;
-  opacity: .45;
+  background:
+    linear-gradient(180deg, rgba(2,3,8,.82), rgba(2,3,8,.93)),
+    radial-gradient(circle at 50% 22%, rgba(0,0,0,.16), transparent 30rem),
+    url('../assets/explorer/backgrounds/bg-explorer.webp') center / cover no-repeat;
+  opacity: .42;
 }
 
 .explorer-main { width: 100%; padding: 1.6rem 0 3rem; }

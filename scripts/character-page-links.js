@@ -10,8 +10,23 @@
 (function () {
   const scriptSrc = document.currentScript ? document.currentScript.src : "";
   const dataUrl = scriptSrc ? new URL("../data/personnages/character-links.json", scriptSrc).href : "../data/personnages/character-links.json";
+  const indexUrl = scriptSrc ? new URL("../pages/personnages/personnages.html", scriptSrc).href : "../pages/personnages/personnages.html";
   const characters = [];
   const relatedCharacters = [];
+  const parseCharacterIndex = (html) => {
+    const documentView = new DOMParser().parseFromString(html, "text/html");
+    return [...documentView.querySelectorAll('[data-p2-grid="personnages"] .character-card')].map((card) => {
+      const image = card.querySelector("img");
+      const groups = (card.dataset.groupLabel || "").split("||").map((group) => group.trim()).filter(Boolean);
+      return {
+        name: card.querySelector(".character-card-copy strong")?.textContent?.trim() || card.querySelector("img")?.alt || "Personnage",
+        href: (card.getAttribute("href") || "").split("/").pop(),
+        image: image?.dataset.src || image?.getAttribute("src") || "",
+        classLabel: card.dataset.classLabel || "Personnage",
+        groups,
+      };
+    }).filter((character) => character.href && character.image);
+  };
   const currentHref = () => decodeURIComponent((window.location.pathname.split('/').pop() || '').toLowerCase());
   const currentIndex = () => characters.findIndex((character) => character.href.toLowerCase() === currentHref());
   const updateHeroNavigation = () => {
@@ -120,10 +135,14 @@
   const load = async () => {
     initPageMode();
     try {
-      const response = await fetch(dataUrl, { credentials: "omit" });
+      const [response, indexResponse] = await Promise.all([
+        fetch(dataUrl, { credentials: "omit" }),
+        fetch(indexUrl, { credentials: "omit" }),
+      ]);
       const data = await response.json();
       characters.push(...(data.characters || []));
-      relatedCharacters.push(...(data.relatedCharacters || []));
+      const currentIndexCharacters = parseCharacterIndex(await indexResponse.text());
+      relatedCharacters.push(...(currentIndexCharacters.length ? currentIndexCharacters : (data.relatedCharacters || [])));
     } catch (error) {
       // Données indisponibles : la navigation contextuelle est simplement omise.
     }

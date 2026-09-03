@@ -4,11 +4,59 @@
 */
 window.KROSMOZ_LATEST_FICHES = [
   {
+    title: "Pandawasta",
+    category: "personnage",
+    categoryLabel: "Personnage",
+    url: "/pages/personnages/pandawasta",
+    image: "/assets/personnages/cartes/pandawasta.webp",
+    addedAt: "2026-09-01"
+  },
+  {
+    title: "Pandhravan",
+    category: "personnage",
+    categoryLabel: "Personnage",
+    url: "/pages/personnages/pandhravan",
+    image: "/assets/personnages/cartes/pandhravan.webp",
+    addedAt: "2026-09-01"
+  },
+  {
+    title: "Helséphine",
+    category: "personnage",
+    categoryLabel: "Personnage",
+    url: "/pages/personnages/helsephine",
+    image: "/assets/personnages/cartes/helsephine.webp",
+    addedAt: "2026-09-01"
+  },
+  {
+    title: "Rykke Errel",
+    category: "personnage",
+    categoryLabel: "Personnage",
+    url: "/pages/personnages/rykke-errel",
+    image: "/assets/personnages/cartes/rykke-errel.webp",
+    addedAt: "2026-09-01"
+  },
+  {
+    title: "Les Dessous de Dofus",
+    category: "histoire",
+    categoryLabel: "Histoire",
+    url: "/pages/histoire/les-dessous-de-dofus",
+    image: "/assets/oeuvres/webtoons/les-dessous-de-dofus.webp",
+    addedAt: "2026-09-01"
+  },
+  {
+    title: "Mini Wakfu",
+    category: "histoire",
+    categoryLabel: "Histoire",
+    url: "/pages/histoire/mini-wakfu",
+    image: "/assets/oeuvres/mini-wakfu-showcase.webp",
+    addedAt: "2026-09-01"
+  },
+  {
     title: "Pandala",
     category: "histoire",
     categoryLabel: "Histoire",
     url: "/pages/histoire/pandala",
-    image: "/assets/oeuvres/pandala-showcase.webp",
+    image: "/assets/oeuvres/webtoons/pandala.webp",
     addedAt: "2026-09-01"
   },
   {

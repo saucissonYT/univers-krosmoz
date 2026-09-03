@@ -1,4 +1,4 @@
-﻿/*
+/*
   Site développé par phomsay pour zaki.
   Contact Discord : @phomsay671.
   Dev web : phomsay. Admin : sauci.
@@ -288,7 +288,7 @@
     const style = document.createElement("style");
     style.dataset.mobileDropdownNav = "true";
     style.textContent = `
-      @media (max-width: 1320px) {
+      @media (max-width: 1480px) {
         .site-topbar {
           overflow: visible !important;
         }
@@ -919,7 +919,7 @@
 
       toggle.dataset.mobileNavReady = "true";
 
-      const mobileQuery = window.matchMedia("(max-width: 1320px)");
+      const mobileQuery = window.matchMedia("(max-width: 1480px)");
       const header = topbar.closest("header");
       let lastScrollY = window.scrollY || 0;
       let scrollFrame = 0;
@@ -1080,6 +1080,151 @@
     }
   };
 
+  const clampReadingProgress = (value) => Math.min(1, Math.max(0, value));
+
+  const getTextContent = (element) => (element ? element.textContent.trim() : "");
+
+  const getReadingPageConfig = () => {
+    const url = new URL(window.location.href);
+    const isFullCharacterBio = url.searchParams.get("bio") === "complete";
+    if (isFullCharacterBio) {
+      const hero = document.querySelector(".character-hero");
+      const panel = document.querySelector(".bio-panel");
+      const text = panel ? panel.querySelector(".bio-text") : null;
+      if (hero && panel && text) {
+        return {
+          kind: "biography",
+          title: getTextContent(hero.querySelector(".hero-name")),
+          subtitle: getTextContent(hero.querySelector(".hero-subtitle")),
+          host: document.querySelector(".character-main"),
+          panel,
+          text,
+        };
+      }
+    }
+
+    if (document.body.classList.contains("region-biography-page")) {
+      const hero = document.querySelector(".region-hero");
+      const panel = document.querySelector(".region-detail-panel");
+      const text = panel ? panel.querySelector(".region-biography-text") : null;
+      if (hero && panel && text) {
+        return {
+          kind: "biography",
+          title: getTextContent(hero.querySelector(".region-hero-name")),
+          subtitle: getTextContent(hero.querySelector(".region-hero-subtitle")),
+          host: document.querySelector(".region-detail-main"),
+          panel,
+          text,
+        };
+      }
+    }
+
+    const historyHero = document.querySelector(".history-detail-hero");
+    const historyPanel = document.querySelector(".history-detail-panel");
+    if (historyHero && historyPanel) {
+      const firstParagraph = historyPanel.querySelector("p");
+      if (firstParagraph) {
+        return {
+          kind: "work",
+          title: getTextContent(historyHero.querySelector(".hero-name")),
+          subtitle: getTextContent(historyHero.querySelector(".hero-subtitle")),
+          host: document.querySelector(".history-detail-main"),
+          panel: historyPanel,
+          text: firstParagraph
+        };
+      }
+    }
+
+    return null;
+  };
+
+  const mountReadingHeading = (config) => {
+    if (!config || !config.title || !config.panel || !config.text) return;
+    if (config.panel.querySelector(".krosmoz-reading-heading")) return;
+    const host = config.host || config.panel;
+    host.classList.add("krosmoz-reading-host");
+
+    const heading = document.createElement("section");
+    heading.className = "krosmoz-reading-heading";
+    heading.setAttribute("aria-label", config.kind === "work" ? "Titre de l'œuvre" : "Titre de la biographie");
+
+    const title = document.createElement("h2");
+    title.textContent = config.title;
+
+    const subtitle = document.createElement("p");
+    subtitle.className = "krosmoz-reading-subtitle";
+    subtitle.textContent = config.subtitle || "";
+
+    heading.appendChild(title);
+    if (config.subtitle) {
+      heading.appendChild(subtitle);
+    }
+
+    if (host !== config.panel && host.contains(config.panel)) {
+      host.insertBefore(heading, config.panel);
+    } else {
+      const insertionTarget = config.text.parentElement === config.panel
+        ? config.text
+        : Array.from(config.panel.children).find((child) => child.contains(config.text));
+
+      if (insertionTarget) {
+        config.panel.insertBefore(heading, insertionTarget);
+      } else {
+        config.panel.prepend(heading);
+      }
+    }
+  };
+
+  const mountReadingProgress = (config) => {
+    if (!config || !config.panel) return;
+    if (document.querySelector(".krosmoz-reading-progress")) return;
+
+    const progress = document.createElement("div");
+    progress.className = "krosmoz-reading-progress";
+    progress.setAttribute("aria-hidden", "true");
+    const progressTitle = sharedEscapeHtml(config.title);
+    const progressSubtitle = sharedEscapeHtml(config.subtitle || "");
+    progress.innerHTML = [
+      `<span class="krosmoz-reading-progress-title">${progressTitle}</span>`,
+      progressSubtitle ? `<span class="krosmoz-reading-progress-subtitle">${progressSubtitle}</span>` : "",
+      '<span class="krosmoz-reading-progress-track"><span class="krosmoz-reading-progress-fill"></span></span>'
+    ].join("");
+    document.body.appendChild(progress);
+
+    let ticking = false;
+
+    const update = () => {
+      ticking = false;
+      const pageY = window.scrollY || document.documentElement.scrollTop || 0;
+      const panelRect = config.panel.getBoundingClientRect();
+      const panelTop = panelRect.top + pageY;
+      const start = panelTop - Math.min(window.innerHeight * 0.38, 280);
+      const end = panelTop + config.panel.scrollHeight - Math.max(window.innerHeight * 0.62, 360);
+      const distance = Math.max(1, end - start);
+      const ratio = clampReadingProgress((pageY - start) / distance);
+
+      progress.style.setProperty("--krosmoz-reading-progress", ratio.toFixed(4));
+      progress.classList.toggle("is-visible", pageY > 2);
+    };
+
+    const requestUpdate = () => {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(update);
+    };
+
+    window.addEventListener("scroll", requestUpdate, { passive: true });
+    window.addEventListener("resize", requestUpdate);
+    update();
+  };
+
+  const mountBiographyReadingEnhancements = () => {
+    const config = getReadingPageConfig();
+    if (!config) return;
+    mountReadingHeading(config);
+    mountReadingProgress(config);
+  };
+
   /* ─── Correction globale des deux O consécutifs (Cinzel Decorative) ───
      Dans Cinzel Decorative, les glyphes O pendent et se chevauchent dans les
      paires comme Moon, WEBTOON ou GRIDOO. On enveloppe ces paires pour les
@@ -1173,5 +1318,6 @@
   mountHeader();
   initMobileNavigation();
   mountPageLike();
+  mountBiographyReadingEnhancements();
   trackTrendingVisit();
 }());

@@ -159,6 +159,17 @@ body.group-detail-page .region-hero::before {
   filter: saturate(1.02) contrast(1.04);
 }
 
+body.group-detail-page .region-hero .group-title-two-line {
+  display: grid;
+  justify-items: center;
+  gap: 0.08em;
+  line-height: 0.92;
+}
+
+body.group-detail-page .region-hero .group-title-two-line span {
+  display: block;
+}
+
 body.group-biography-page .region-hero::after {
   opacity: calc(0.68 + (var(--region-bio-fade, 0) * 0.32));
   background:

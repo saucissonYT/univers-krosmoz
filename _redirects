@@ -1,5 +1,20 @@
 https://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
+/krosmoz-fighting-cadrage /404.html 404!
+/krosmoz-fighting-cadrage.html /404.html 404!
+/krosmoz-fighting-cadrage-2 /404.html 404!
+/krosmoz-fighting-cadrage-2.html /404.html 404!
+/pages/jeux/krosmoz-fighting-cadrage /404.html 404!
+/pages/jeux/krosmoz-fighting-cadrage.html /404.html 404!
+/pages/jeux/krosmoz-fighting-cadrage-2 /404.html 404!
+/pages/jeux/krosmoz-fighting-cadrage-2.html /404.html 404!
+/scripts/krosmoz-fighting/cadrage.js /404.html 404!
+/scripts/krosmoz-fighting/cadrage-2.js /404.html 404!
+/scripts/krosmoz-fighting/tier-apply.mjs /404.html 404!
+/styles/jeux/krosmoz-fighting-cadrage.css /404.html 404!
+/styles/jeux/krosmoz-fighting-cadrage-2.css /404.html 404!
+/tools /404.html 404!
+/tools/* /404.html 404!
 /index.html / 301
 /about/a-propos /pages/about/a-propos 301
 /about/a-propos.html /pages/about/a-propos 301
@@ -12,6 +27,8 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/bestiaire/bestiaire.html /bestiaire 301
 /pages/groupes/eliatropes-biographie.html /pages/groupes/eliatropes-biographie 301
 /pages/groupes/eliatropes.html /pages/groupes/eliatropes 301
+/pages/groupes/conseil-des-six-biographie.html /pages/groupes/conseil-des-six-biographie 301
+/pages/groupes/conseil-des-six.html /pages/groupes/conseil-des-six 301
 /pages/groupes/confrerie-du-tofu-biographie.html /pages/groupes/confrerie-du-tofu-biographie 301
 /pages/groupes/confrerie-du-tofu.html /pages/groupes/confrerie-du-tofu 301
 /pages/groupes/eliotropes-biographie.html /pages/groupes/eliotropes-biographie 301
@@ -794,6 +811,8 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/personnages/yugo /pages/personnages/yugo.html 200
 /pages/groupes/eliatropes-biographie /pages/groupes/eliatropes-biographie.html 200
 /pages/groupes/eliatropes /pages/groupes/eliatropes.html 200
+/pages/groupes/conseil-des-six-biographie /pages/groupes/conseil-des-six-biographie.html 200
+/pages/groupes/conseil-des-six /pages/groupes/conseil-des-six.html 200
 /pages/groupes/confrerie-du-tofu-biographie /pages/groupes/confrerie-du-tofu-biographie.html 200
 /pages/groupes/confrerie-du-tofu /pages/groupes/confrerie-du-tofu.html 200
 /pages/groupes/eliotropes-biographie /pages/groupes/eliotropes-biographie.html 200
@@ -1027,6 +1046,8 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /groupes.html /personnages#groupes 301
 /eliatropes.html /pages/groupes/eliatropes 301
 /eliatropes-biographie.html /pages/groupes/eliatropes-biographie 301
+/conseil-des-six.html /pages/groupes/conseil-des-six 301
+/conseil-des-six-biographie.html /pages/groupes/conseil-des-six-biographie 301
 /confrerie-du-tofu.html /pages/groupes/confrerie-du-tofu 301
 /confrerie-du-tofu-biographie.html /pages/groupes/confrerie-du-tofu-biographie 301
 /eliotropes.html /pages/groupes/eliotropes 301

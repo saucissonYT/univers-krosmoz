@@ -141,8 +141,53 @@
       "href": "chene-mou"
     },
     {
+      "name": "Chevalier Feuille",
+      "href": "chevalier-feuille",
+      "image": "../../assets/personnages/Feuille.webp",
+      "classLabel": "TOURMENTEUR DE FEUILLE",
+      "groups": [
+        "Chevaliers tourmenteurs"
+      ]
+    },
+    {
+      "name": "Chevalier Flamme",
+      "href": "chevalier-flamme",
+      "image": "../../assets/personnages/chevalier-flamme.webp",
+      "classLabel": "TOURMENTEUR DE FLAMME",
+      "groups": [
+        "Chevaliers tourmenteurs"
+      ]
+    },
+    {
+      "name": "Chevalier Goutte",
+      "href": "chevalier-goutte",
+      "image": "../../assets/personnages/chevalier-goutte.webp",
+      "classLabel": "TOURMENTEUR DE GOUTTE",
+      "groups": [
+        "Chevaliers tourmenteurs"
+      ]
+    },
+    {
       "name": "Chevalier Justice",
       "href": "chevalier-justice"
+    },
+    {
+      "name": "Chevalier Nuage",
+      "href": "chevalier-nuage",
+      "image": "../../assets/personnages/chevalier-nuage.webp",
+      "classLabel": "TOURMENTEUR DE NUAGE",
+      "groups": [
+        "Chevaliers tourmenteurs"
+      ]
+    },
+    {
+      "name": "Chevalier Ténèbres",
+      "href": "chevalier-tenebres",
+      "image": "../../assets/personnages/chevalier-tenebres.webp",
+      "classLabel": "TOURMENTEUR DE TÉNÈBRES",
+      "groups": [
+        "Chevaliers tourmenteurs"
+      ]
     },
     {
       "name": "Chibi",
@@ -393,16 +438,20 @@
       "href": "hecate"
     },
     {
-      "name": "Hel Munster",
-      "href": "hel-munster"
-    },
-    {
       "name": "Helioboros",
       "href": "helioboros"
     },
     {
       "name": "Hell Mina",
       "href": "hell-mina"
+    },
+    {
+      "name": "Hel Munster",
+      "href": "hel-munster"
+    },
+    {
+      "name": "Helséphine",
+      "href": "helsephine"
     },
     {
       "name": "Henual",
@@ -493,6 +542,15 @@
       "href": "klime"
     },
     {
+      "name": "Korbax",
+      "href": "korbax",
+      "image": "../../assets/personnages/korbax.webp",
+      "classLabel": "MULTIMAN",
+      "groups": [
+        "Les Multiman"
+      ]
+    },
+    {
       "name": "Kouto Smisse",
       "href": "kouto-smisse"
     },
@@ -501,12 +559,12 @@
       "href": "kriss-la-krass"
     },
     {
-      "name": "La Déesse Éliatrope",
-      "href": "grande-deesse-eliatrope"
-    },
-    {
       "name": "Lacrima",
       "href": "lacrima"
+    },
+    {
+      "name": "La Déesse Éliatrope",
+      "href": "grande-deesse-eliatrope"
     },
     {
       "name": "Ladysally",
@@ -549,6 +607,15 @@
       "href": "luis"
     },
     {
+      "name": "Lumino",
+      "href": "lumino",
+      "image": "../../assets/personnages/lumino.webp",
+      "classLabel": "MULTIMAN",
+      "groups": [
+        "Les Multiman"
+      ]
+    },
+    {
       "name": "Madagaskan",
       "href": "madagaskan"
     },
@@ -567,6 +634,15 @@
     {
       "name": "Maskemane",
       "href": "maskemane"
+    },
+    {
+      "name": "Masse",
+      "href": "masse",
+      "image": "../../assets/personnages/masse.webp",
+      "classLabel": "MULTIMAN",
+      "groups": [
+        "Les Multiman"
+      ]
     },
     {
       "name": "Maude",
@@ -665,12 +741,12 @@
       "href": "oropo"
     },
     {
-      "name": "Oto Mustam",
-      "href": "oto-mustam"
-    },
-    {
       "name": "Otomaï",
       "href": "otomai"
+    },
+    {
+      "name": "Oto Mustam",
+      "href": "oto-mustam"
     },
     {
       "name": "Ouronigride",
@@ -679,6 +755,14 @@
     {
       "name": "Padgref Demoël",
       "href": "padgref-demoel"
+    },
+    {
+      "name": "Pandawasta",
+      "href": "pandawasta"
+    },
+    {
+      "name": "Pandhravan",
+      "href": "pandhravan"
     },
     {
       "name": "Pandiego de la Vega",
@@ -801,8 +885,21 @@
       "href": "rushu"
     },
     {
+      "name": "Rykke Errel",
+      "href": "rykke-errel"
+    },
+    {
       "name": "Savara",
       "href": "savara"
+    },
+    {
+      "name": "Scoreur",
+      "href": "scoreur",
+      "image": "../../assets/personnages/scoreur.webp",
+      "classLabel": "MULTIMAN",
+      "groups": [
+        "Les Multiman"
+      ]
     },
     {
       "name": "Shinonomé",
@@ -827,6 +924,15 @@
     {
       "name": "Sipho",
       "href": "sipho"
+    },
+    {
+      "name": "Skale",
+      "href": "skale",
+      "image": "../../assets/personnages/skale.webp",
+      "classLabel": "MULTIMAN",
+      "groups": [
+        "Les Multiman"
+      ]
     },
     {
       "name": "Solar",
@@ -1670,6 +1776,15 @@
       ]
     },
     {
+      "name": "Helséphine",
+      "href": "helsephine",
+      "image": "../../assets/personnages/cartes/helsephine.webp",
+      "classLabel": "IOP",
+      "groups": [
+        "Mythe & légende"
+      ]
+    },
+    {
       "name": "Hyrkul",
       "href": "hyrkul",
       "image": "../../assets/personnages/cartes/hyrkul.webp",
@@ -2194,9 +2309,27 @@
       ]
     },
     {
+      "name": "Pandawasta",
+      "href": "pandawasta",
+      "image": "../../assets/personnages/cartes/pandawasta.webp",
+      "classLabel": "PANDAWA",
+      "groups": [
+        "Mythe & légende"
+      ],
+      "class": "Pandawa"
+    },
+    {
+      "name": "Pandhravan",
+      "href": "pandhravan",
+      "image": "../../assets/personnages/cartes/pandhravan.webp",
+      "classLabel": "PANDAWA",
+      "groups": [
+        "Héros"
+      ]
+    },
+    {
       "name": "Pandora",
       "href": "pandora",
-      "image": "../../assets/personnages/cartes/pandora.webp",
       "classLabel": "VOYAGEUR TEMPOREL",
       "groups": [
         "Héros"
@@ -2452,6 +2585,16 @@
       "groups": [
         "Démon",
         "Ennemis"
+      ]
+    },
+    {
+      "name": "Rykke Errel",
+      "href": "rykke-errel",
+      "image": "../../assets/personnages/cartes/rykke-errel.webp",
+      "classLabel": "IOP",
+      "groups": [
+        "Héros",
+        "Mythe & légende"
       ]
     },
     {

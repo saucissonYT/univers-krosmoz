@@ -14,9 +14,22 @@ function normalizeSearch(value) {
     .trim();
 }
 
+const FIGHTER_ASSET_VERSIONS = {
+  balthazar: {
+    "combat-1x1": "73b6616588",
+    combatants: "8485ef073c"
+  }
+};
+
+function versionedFighterAsset(category, id) {
+  const path = `/assets/jeux/assets-fighter/${category}/${id}.webp`;
+  const version = FIGHTER_ASSET_VERSIONS[id]?.[category];
+  return version ? `${path}?v=${version}` : path;
+}
+
 function trophyPortrait(item) {
-  const square = item?.id ? `/assets/jeux/assets-fighter/combat-1x1/${item.id}.webp` : "";
-  const fallback = item?.id ? `/assets/jeux/assets-fighter/combatants/${item.id}.webp` : item?.image || "";
+  const square = item?.id ? versionedFighterAsset("combat-1x1", item.id) : "";
+  const fallback = item?.id ? versionedFighterAsset("combatants", item.id) : item?.image || "";
   return `<img src="${escapeHtml(square || fallback)}" alt="${escapeHtml(item.name)}" loading="lazy" onerror="this.onerror=null;this.src='${escapeHtml(fallback)}'">`;
 }
 

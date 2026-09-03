@@ -56,7 +56,6 @@ const engine = window.KROSMOZ.dleEngine;
 const dayKey = window.KROSMOZ.helpers.dayKey;
 const previousDayKey = window.KROSMOZ.helpers.previousDayKey;
 const normalize = engine.normalize;
-const questionIndexForDay = engine.simpleDayIndex;
 const countdown = engine.createCountdown(nextCountdown);
 const wins = engine.createWins({ gameKey: DLE_GAME_KEY, foundCountEl, voterKey: `${STORAGE_PREFIX}:voter` });
 const stats = engine.createStats({
@@ -82,7 +81,11 @@ const questionsAvailableForDay = (key) => {
 
 const questionForDay = (key) => {
   const pool = questionsAvailableForDay(key);
-  return pool[questionIndexForDay(key, pool.length)] || null;
+  return engine.selectDailyItem(pool, key, {
+    namespace: DLE_GAME_KEY,
+    minGapDays: 10,
+    getId: (question) => question.id || `${question.slug}:${question.quote}`
+  });
 };
 
 const questionByStoredTarget = (dayStats) => {
@@ -459,7 +462,7 @@ function closeWin() {
 }
 
 const shareText = () => [
-  `Citation Dle ${dayKey()}`,
+  `Citation DLE ${dayKey()}`,
   target ? `Personnage trouvé : ${targetCharacter().name}` : "",
   `Tentatives : ${guessedSlugs.size}`,
   "",
@@ -627,7 +630,7 @@ async function init() {
     loadState();
   } catch (error) {
     console.error(error);
-    messageEl.textContent = "Impossible de charger Citation Dle.";
+    messageEl.textContent = "Impossible de charger Citation DLE.";
   }
 }
 

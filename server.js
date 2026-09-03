@@ -15,6 +15,7 @@ import {
   getSecurityHeaders,
   getStaticCacheHeaders,
   isInsideRoot,
+  isLocalPreviewRequest,
   isNotModifiedSince,
   mimeTypes,
   sendJson
@@ -61,9 +62,138 @@ import {
 } from "./lib/trending.mjs";
 import { logger } from "./lib/server/logger.mjs";
 
+const localOnlyStaticPaths = new Set([
+  "/krosmoz-fighting-cadrage",
+  "/krosmoz-fighting-cadrage.html",
+  "/krosmoz-fighting-cadrage-2",
+  "/krosmoz-fighting-cadrage-2.html",
+  "/pages/jeux/krosmoz-fighting-cadrage",
+  "/pages/jeux/krosmoz-fighting-cadrage.html",
+  "/pages/jeux/krosmoz-fighting-cadrage-2",
+  "/pages/jeux/krosmoz-fighting-cadrage-2.html",
+  "/scripts/krosmoz-fighting/cadrage.js",
+  "/scripts/krosmoz-fighting/cadrage-2.js",
+  "/styles/jeux/krosmoz-fighting-cadrage.css",
+  "/styles/jeux/krosmoz-fighting-cadrage-2.css"
+]);
+
+const localOnlyStaticPrefixes = [
+  "/tools",
+  "/tools/"
+];
+
+function isLocalOnlyStaticPath(pathname) {
+  return (
+    localOnlyStaticPaths.has(pathname) ||
+    pathname.startsWith("/scripts/") && pathname.endsWith(".mjs") ||
+    localOnlyStaticPrefixes.some((prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`))
+  );
+}
+
+const errorTitles = {
+  400: "Requête invalide",
+  403: "Accès refusé",
+  404: "Page introuvable",
+  405: "Méthode non autorisée",
+  429: "Trop de requêtes",
+  500: "Erreur serveur",
+  502: "Service indisponible",
+  503: "Service indisponible"
+};
+
+function sendErrorPage(request, response, status) {
+  const title = errorTitles[status] || "Erreur";
+  const body = `<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>${status} - ${title} | Univers Krosmoz</title>
+<style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: clamp(1.25rem, 4vw, 3rem);
+  color: #fff7df;
+  background: #05070b;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: rgba(5, 7, 11, .48);
+}
+main {
+  min-height: calc(100vh - clamp(1.25rem, 4vw, 3rem) * 2);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  text-align: center;
+}
+.error-visual {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  filter: none;
+}
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.8rem;
+  padding: .75rem 1.2rem;
+  border: 1px solid rgba(201, 168, 76, .55);
+  border-radius: 8px;
+  color: #1a1208;
+  background: #c9a84c;
+  font-weight: 800;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.back-link:hover { background: #f0d477; }
+</style>
+</head>
+<body>
+<main>
+  <img class="error-visual" src="/assets/necromonde.webp" alt="Necromonde" width="1200" height="675">
+  <a class="back-link" href="/">Retour</a>
+</main>
+</body>
+</html>`;
+
+  response.writeHead(status, {
+    "content-type": "text/html; charset=utf-8",
+    "cache-control": "no-store",
+    "x-robots-tag": "noindex, nofollow",
+    ...getSecurityHeaders("html", request)
+  });
+  if (request.method === "HEAD") {
+    response.end();
+    return;
+  }
+  response.end(body);
+}
+
+function denyLocalOnlyStaticPath(request, response) {
+  sendErrorPage(request, response, 404);
+}
+
 async function serveStatic(request, response) {
   const url = new URL(request.url || "/", "http://localhost");
   const pathname = decodeURIComponent(url.pathname);
+  if (isLocalOnlyStaticPath(pathname) && !isLocalPreviewRequest(request)) {
+    denyLocalOnlyStaticPath(request, response);
+    return;
+  }
+
   const redirectSearch = getCanonicalRedirectSearch(url.searchParams);
   const withRedirectSearch = (location) => {
     if (!redirectSearch) return location;
@@ -114,21 +244,13 @@ async function serveStatic(request, response) {
   const filePath = existsSync(directFilePath) ? directFilePath : htmlFilePath;
 
   if (!isInsideRoot(filePath) || !existsSync(filePath)) {
-    response.writeHead(404, {
-      "content-type": "text/plain; charset=utf-8",
-      ...getSecurityHeaders("asset", request)
-    });
-    response.end("Not found");
+    sendErrorPage(request, response, 404);
     return;
   }
 
   const fileStat = statSync(filePath);
   if (!fileStat.isFile()) {
-    response.writeHead(404, {
-      "content-type": "text/plain; charset=utf-8",
-      ...getSecurityHeaders("asset", request)
-    });
-    response.end("Not found");
+    sendErrorPage(request, response, 404);
     return;
   }
 
@@ -262,11 +384,7 @@ const server = createServer(async (request, response) => {
       return;
     }
 
-    response.writeHead(405, {
-      "content-type": "text/plain; charset=utf-8",
-      ...getSecurityHeaders("asset", request)
-    });
-    response.end("Method not allowed");
+    sendErrorPage(request, response, 405);
   } catch (error) {
     logger.error("Erreur HTTP inattendue.", {
       error,
@@ -275,8 +393,10 @@ const server = createServer(async (request, response) => {
     });
     if (response.headersSent) {
       response.destroy();
-    } else {
+    } else if (String(request.url || "/").startsWith("/api/")) {
       sendJson(response, 500, { ok: false, message: "Erreur serveur." });
+    } else {
+      sendErrorPage(request, response, 500);
     }
   }
 });

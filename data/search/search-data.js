@@ -297,7 +297,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Bellodana",
     "type": "Personnage",
     "href": "pages/personnages/bellodana",
-    "summary": "Découvrez Bellodana, troisième Poupée Divine de Sadida liée à Grougalorasalar et à la création du Dofus Ébène.",
+    "summary": "Découvrez Bellodana, troisième Poupée Divine de Sadida liée à Grougalorasalar et aux Dofus mineurs.",
     "keywords": "Bellodana bellodana Bellodana Fiche personnage"
   },
   {
@@ -514,15 +514,15 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Chevaliers Tourmenteurs",
     "type": "Groupe",
     "href": "pages/groupes/chevaliers-tourmenteurs",
-    "summary": "Les Chevaliers Tourmenteurs, également connus comme les premiers Chevaliers Noirs, sont cinq frères nommés Flamme, Goutte, Nuage, Feuille et T...",
-    "keywords": "Chevaliers Tourmenteurs chevaliers tourmenteurs Groupe du Krosmoz Les Chevaliers Tourmenteurs, également connus comme les premiers Chevaliers Noirs, sont cinq frères nommés **Flamme, Goutte, Nuage, Feuille et Ténèbres. Ils sont les enfants du Comte Saverne, un homme responsable de nombreuses expériences et disparitions dans la région d’Amakna. Lorsque le roi Clustus charge Issering le Bricoleur de mettre un terme à ses agissements, celui-ci affronte et tue le Comte avant de découvrir ses cinq jeunes enfants. Refusant de les abandonner, Issering les adopte et les ramène auprès de sa femme Lysse et de leur fils Babalu."
+    "summary": "Les Chevaliers Tourmenteurs sont une fratrie de cinq combattants devenus les Chevaliers Noirs après la trahison d’Issering le Bricoleur.",
+    "keywords": "Chevaliers Tourmenteurs chevaliers tourmenteurs Chevaliers Noirs Ténèbre Flamme Goutte Nuage Feuille Tourmenteurs Issering le Bricoleur Comte de Saverne Frigost Comte Harebourg"
   },
   {
     "title": "Chevaliers Tourmenteurs",
     "type": "Groupe",
     "href": "pages/groupes/chevaliers-tourmenteurs-biographie",
-    "summary": "Les Chevaliers Tourmenteurs, également connus comme les premiers Chevaliers Noirs, sont cinq frères nommés Flamme, Goutte, Nuage, Feuille et T...",
-    "keywords": "Chevaliers Tourmenteurs chevaliers tourmenteurs biographie Chevaliers Tourmenteurs"
+    "summary": "Biographie des Chevaliers Tourmenteurs, fratrie des Chevaliers Noirs née autour d’Issering, des Tourmenteurs et de la vengeance de Ténèbre.",
+    "keywords": "Chevaliers Tourmenteurs biographie Chevaliers Noirs Ténèbre Flamme Goutte Nuage Feuille Tourmenteurs Issering Babalu Lysse Comte de Saverne"
   },
   {
     "title": "Chibi",
@@ -641,7 +641,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/croulaklakoss",
     "summary": "Dragon - Mythe & légende - Dofus",
-    "keywords": "Croulaklakoss Dragon blanc Dragon Mythe & légende Dofus Découvrez Croulaklakoss, l'un des trois Dragons Blancs engendrés par Helioboros, vainqueur de Grougalorasalar lors de l'attaque de Bonta."
+    "keywords": "Croulaklakoss Dragon blanc Dragon Mythe & légende Dofus Découvrez Croulaklakoss, Dragon Blanc lié à Helioboros, vainqueur de Grougalorasalar lors de l'attaque de Bonta."
   },
   {
     "title": "Dame Echo",
@@ -1264,7 +1264,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/gargoylone",
     "summary": "Dragon - Mythe & légende - Dofus",
-    "keywords": "Gargoylone Dragon noir Dragon Mythe & légende Dofus Découvrez Gargoylone, l'un des trois Dragons Noirs engendrés par l'énergie d'Ouronigride, frère de Grougalorasalar."
+    "keywords": "Gargoylone Dragon noir Dragon Mythe & légende Dofus Découvrez Gargoylone, Dragon Noir associé à l'héritage d'Ouronigride et aux récits du Feu Noir."
   },
   {
     "title": "Gein",
@@ -1313,7 +1313,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/gresgaoulian",
     "summary": "Dragon - Mythe & légende - Dofus",
-    "keywords": "Gresgaoulian Dragon blanc Dragon Mythe & légende Dofus Découvrez Gresgaoulian, Dragon Blanc fils d'Helioboros, créateur du Dofus de Calypso di Mettronome."
+    "keywords": "Gresgaoulian Dragon blanc Dragon Mythe & légende Dofus Découvrez Gresgaoulian, Dragon Blanc lié à Helioboros et au Dofus de Calypso di Mettronome."
   },
   {
     "title": "Grougaloragran",
@@ -1404,7 +1404,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/helioboros",
     "summary": "Dragon - Mythe & légende - Dofus",
-    "keywords": "Helioboros Dragon du Feu Blanc Dragon Mythe & légende Dofus Découvrez Helioboros, Dragon du Feu Blanc, père de Dardondakal, Croulaklakoss et Gresgaoulian."
+    "keywords": "Helioboros Dragon du Feu Blanc Dragon Mythe & légende Dofus Découvrez Helioboros, Dragon du Feu Blanc lié aux récits draconiques blancs du Krosmoz."
   },
   {
     "title": "Hell Mina",
@@ -1412,6 +1412,13 @@ window.KROSMOZ_SEARCH_DATA = [
     "href": "pages/personnages/hell-mina",
     "summary": "Découvrez Hell Mina, Iop maléfique de la Forêt Maléfique, gardienne du Tertre du Long Sommeil et maîtresse des Malters dans l'univers de Dofus.",
     "keywords": "Hell Mina hell mina Hell Mina Fiche personnage"
+  },
+  {
+    "title": "Helséphine",
+    "type": "Personnage",
+    "href": "pages/personnages/helsephine",
+    "summary": "Helséphine est la magicienne Iop d'Amakna, compagne puis fiancée de Rykke Errel, dont la rencontre avec Bolgrot provoqua la rupture tragique entre les deux anciens amis.",
+    "keywords": "Helséphine helsephine iop magicienne amakna rykke errel bolgrot mythe legende Fiche personnage"
   },
   {
     "title": "Henual",
@@ -1459,7 +1466,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Ibago",
     "type": "Personnage",
     "href": "pages/personnages/ibago",
-    "summary": "Découvrez Ibago, huitième Poupée Divine de Sadida, liée à Dardondakal et à la création du Dofus Ivoire.",
+    "summary": "Découvrez Ibago, huitième Poupée Divine de Sadida, liée à Dardondakal et aux Dofus mineurs.",
     "keywords": "Ibago ibago Ibago Fiche personnage"
   },
   {
@@ -2082,7 +2089,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Ladysally",
     "type": "Personnage",
     "href": "pages/personnages/ladysally",
-    "summary": "Découvrez Ladysally, septième Poupée Divine de Sadida, liée à Ignemikhal et à la création du Dofus Pourpre.",
+    "summary": "Découvrez Ladysally, septième Poupée Divine de Sadida, liée à Ignemikhal et aux Dofus mineurs.",
     "keywords": "Ladysally ladysally Ladysally Fiche personnage"
   },
   {
@@ -2268,6 +2275,13 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Les Démons des Heures demons heures biographie Les Démons des Heures"
   },
   {
+    "title": "Les Dessous de Dofus",
+    "type": "Histoire",
+    "href": "pages/histoire/les-dessous-de-dofus",
+    "summary": "Découvrez Les Dessous de Dofus, les courtes histoires consacrées au quotidien des habitants de Bonta avant le retour de Julith, entre Jahash, Bakara, Khan Karkass, Joris et Kerubim.",
+    "keywords": "Les Dessous de Dofus dessous de dofus Bonta Julith Jahash Bakara Khan Karkass Joris Kerubim Repère"
+  },
+  {
     "title": "Les Dieux",
     "type": "Groupe",
     "href": "pages/groupes/dieux",
@@ -2336,6 +2350,20 @@ window.KROSMOZ_SEARCH_DATA = [
     "href": "pages/groupes/eliatropes-biographie",
     "summary": "Biographie complète des Éliatropes, peuple primordial lié au Wakfu, au Zinit, aux Méchasmes et au Conseil des Six.",
     "keywords": "Les Éliatropes eliatropes biographie Les Éliatropes"
+  },
+  {
+    "title": "Le Conseil des Six",
+    "type": "Groupe",
+    "href": "pages/groupes/conseil-des-six",
+    "summary": "Le Conseil des Six est l’ancienne autorité dirigeante des Éliatropes, réunissant les six Premiers-Nés et leurs jumeaux Dragons.",
+    "keywords": "Le Conseil des Six conseil des six eliatropes éliatropes premiers nes premiers-nés dragons yugo adamai chibi grougaloragran mina phaeris qilby shinonome glip balthazar nora efrim dofus eliatropes wakfu"
+  },
+  {
+    "title": "Le Conseil des Six",
+    "type": "Groupe",
+    "href": "pages/groupes/conseil-des-six-biographie",
+    "summary": "Biographie complète du Conseil des Six, ancienne autorité des Éliatropes Premiers-Nés et de leurs jumeaux Dragons.",
+    "keywords": "Le Conseil des Six conseil des six biographie eliatropes éliatropes dofus eliatropes seconde danse emrub mechasmes dimension blanche eliacube"
   },
   {
     "title": "Les Éliotropes",
@@ -2579,14 +2607,14 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Les Poupées de Sadida",
     "type": "Groupe",
     "href": "pages/groupes/poupees-de-sadida",
-    "summary": "Les Poupées de Sadida sont des créatures magiques liées au dieu Sadida, des poupées communes aux Poupées Divines à l'origine des Dofus Primordiaux.",
+    "summary": "Les Poupées de Sadida sont des créatures magiques liées au dieu Sadida, des poupées communes aux Poupées Divines associées aux Dofus mineurs.",
     "keywords": "Les Poupées de Sadida poupees de sadida Les Poupées de Sadida Membres de ce groupe dieu sadida createur poupees divines Sadida Dieu Dofus||Wakfu maminala premiere poupee divine dofus ocre terrakourial Sadida Poupée de Sadida Dofus lophapharo deuxieme poupee divine muette Sadida Poupée de Sadida Dofus bellodana troisieme poupee divine dofus ebene grougalorasalar Sadida Poupée de Sadida Dofus pepavara quatrieme poupee divine gresgaoulian Sadida Poupée de Sadida Dofus"
   },
   {
     "title": "Les Poupées de Sadida",
     "type": "Groupe",
     "href": "pages/groupes/poupees-de-sadida-biographie",
-    "summary": "Biographie complète des Poupées de Sadida, des poupées communes aux Poupées Divines liées à la création des Dofus Primordiaux.",
+    "summary": "Biographie complète des Poupées de Sadida, des poupées communes aux Poupées Divines associées aux Dofus mineurs.",
     "keywords": "Les Poupées de Sadida poupees de sadida biographie Les Poupées de Sadida"
   },
   {
@@ -2761,7 +2789,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Lophapharo",
     "type": "Personnage",
     "href": "pages/personnages/lophapharo",
-    "summary": "Découvrez Lophapharo, deuxième Poupée Divine de Sadida, liée à Celui dont on tait le nom et au projet des Dofus Primordiaux.",
+    "summary": "Découvrez Lophapharo, deuxième Poupée Divine de Sadida, liée à Celui dont on tait le nom et à la mission des Dofus mineurs.",
     "keywords": "Lophapharo lophapharo Lophapharo Fiche personnage"
   },
   {
@@ -2810,7 +2838,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Maminala",
     "type": "Personnage",
     "href": "pages/personnages/maminala",
-    "summary": "Découvrez Maminala, première Poupée Divine de Sadida, liée à Terrakourial et à la création du Dofus Ocre.",
+    "summary": "Découvrez Maminala, première Poupée Divine de Sadida, liée à Terrakourial et aux Dofus mineurs.",
     "keywords": "Maminala maminala Maminala Fiche personnage"
   },
   {
@@ -2896,6 +2924,13 @@ window.KROSMOZ_SEARCH_DATA = [
     "href": "pages/personnages/mina",
     "summary": "Découvrez Mina, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
     "keywords": "Mina mina Mina Fiche personnage"
+  },
+  {
+    "title": "Mini Wakfu",
+    "type": "Histoire",
+    "href": "pages/histoire/mini-wakfu",
+    "summary": "Découvrez Mini Wakfu, les vingt-sept courtes aventures de la Confrérie du Tofu entre les grandes étapes du premier voyage de Yugo à travers le Monde des Douze.",
+    "keywords": "Mini Wakfu mini wakfu Confrérie du Tofu Yugo Tristepin Ruel Repère"
   },
   {
     "title": "Minuit",
@@ -3232,6 +3267,19 @@ window.KROSMOZ_SEARCH_DATA = [
     "href": "pages/personnages/pandiego-de-la-vega",
     "summary": "Découvrez Pandiego de la Vega, personnage du Krosmoz : Sauveteur de la Pandalousie, classe, groupe, univers et biographie.",
     "keywords": "Pandiego de la Vega pandiego de la vega Pandiego de la Vega Fiche personnage"
+  },    {
+    "title": "Pandawasta",
+    "type": "Personnage",
+    "href": "pages/personnages/pandawasta",
+    "summary": "Pandawasta est un maître du Pandawushu, disciple d’Ecaron, ami de Léopardo et maître de Pandhravan.",
+    "keywords": "Pandawasta pandawa Pandawushu Ecaron Léopardo Pandhravan Pandala maître héros Dofus Fiche personnage"
+  },
+  {
+    "title": "Pandhravan",
+    "type": "Personnage",
+    "href": "pages/personnages/pandhravan",
+    "summary": "Pandhravan est un jeune Pandawa de Pandala, formé par Pandawasta puis Moon, dont le parcours commence par une quête de vengeance avant de devenir une aventure bien plus vaste.",
+    "keywords":    "Pandhravan pandhravan Pandawa Pandala Pandawasta Moon héros vengeance Ecaron Fiche personnage"
   },
   {
     "title": "Pandora",
@@ -3244,7 +3292,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Pepavara",
     "type": "Personnage",
     "href": "pages/personnages/pepavara",
-    "summary": "Découvrez Pepavara, quatrième Poupée Divine de Sadida, choisie pour approcher Gresgaoulian lors de la naissance des Dofus.",
+    "summary": "Découvrez Pepavara, quatrième Poupée Divine de Sadida, choisie pour approcher Gresgaoulian lors de la mission des Dofus mineurs.",
     "keywords": "Pepavara pepavara Pepavara Fiche personnage"
   },
   {
@@ -3412,7 +3460,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Razeriane",
     "type": "Personnage",
     "href": "pages/personnages/razeriane",
-    "summary": "Découvrez Razeriane, Poupée Divine de Sadida liée à Aerafal, à la création du Dofus Émeraude et au souvenir de Dark Vlad.",
+    "summary": "Découvrez Razeriane, Poupée Divine de Sadida liée à Aerafal, aux Dofus mineurs et au souvenir de Dark Vlad.",
     "keywords": "Razeriane razeriane Razeriane Fiche personnage"
   },
   {
@@ -3554,6 +3602,13 @@ window.KROSMOZ_SEARCH_DATA = [
     "href": "pages/personnages/rushu",
     "summary": "Découvrez Rushu, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
     "keywords": "Rushu rushu Rushu Fiche personnage"
+  },
+  {
+    "title": "Rykke Errel",
+    "type": "Personnage",
+    "href": "pages/personnages/rykke-errel",
+    "summary": "Rykke Errel est le jeune disciple de Iop devenu célèbre pour avoir affronté Bolgrot et permis la découverte des six Dofus Primordiaux en l'an 130.",
+    "keywords": "Rykke Errel rykke errel iop heros bolgrot dofus primordiaux amakna helsephine Fiche personnage"
   },
   {
     "title": "Saharach",
@@ -3958,8 +4013,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Pandala",
     "type": "Histoire",
     "href": "pages/histoire/pandala",
-    "summary": "Découvrez Pandala, le jeu où Pandhravan suit les traces de son maître Pandawasta, de Léopardo et d’Ecaron, entre vengeance, destin et révélations sur Pandala et l’Île de Moon.",
-    "keywords": "Pandala pandala jeu Pandhravan Pandawasta Léopardo Ecaron Maître Corbac Île de Moon Repère"
+    "summary": "Découvrez Pandala, le webtoon consacré aux aventures de l’île des Pandawas, entre traditions, mystères et personnages emblématiques du Monde des Douze.",
+    "keywords": "Pandala pandala webtoon Pandawas traditions mystères île Monde des Douze Repère"
   },
   {
     "title": "Waven",
@@ -4000,7 +4055,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Yôpo",
     "type": "Personnage",
     "href": "pages/personnages/yopo",
-    "summary": "Découvrez Yôpo, cinquième Poupée Divine de Sadida, conteuse infatigable liée à Gargoylone et aux origines des Dofus Primordiaux.",
+    "summary": "Découvrez Yôpo, cinquième Poupée Divine de Sadida, conteuse infatigable liée à Gargoylone et à la mission des Dofus mineurs.",
     "keywords": "Yôpo yopo Yôpo Fiche personnage"
   },
   {

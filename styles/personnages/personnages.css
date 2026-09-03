@@ -504,6 +504,56 @@ body.character-chevalier-justice .character-hero-bg {
   background-image: url('../../assets/personnages/chevalier-justice.webp');
   background-position: 34% center;
 }
+body.character-chevalier-feuille .character-hero-bg {
+  background-image: url('../../assets/personnages/Feuille.webp');
+  background-position: center center;
+  transform: scale(1);
+}
+body.character-chevalier-flamme .character-hero-bg {
+  background-image: url('../../assets/personnages/chevalier-flamme.webp');
+  background-position: center center;
+  transform: scale(1);
+}
+body.character-chevalier-goutte .character-hero-bg {
+  background-image: url('../../assets/personnages/chevalier-goutte.webp');
+  background-position: center center;
+  transform: scale(1);
+}
+body.character-chevalier-nuage .character-hero-bg {
+  background-image: url('../../assets/personnages/chevalier-nuage.webp');
+  background-position: center center;
+  transform: scale(1);
+}
+body.character-chevalier-tenebres .character-hero-bg {
+  background-image: url('../../assets/personnages/chevalier-tenebres.webp');
+  background-position: center center;
+  transform: scale(1);
+}
+body.character-skale .character-hero-bg {
+  background-image: url('../../assets/personnages/skale.webp');
+  background-position: center center;
+  transform: scale(1);
+}
+body.character-scoreur .character-hero-bg {
+  background-image: url('../../assets/personnages/scoreur.webp');
+  background-position: center center;
+  transform: scale(1);
+}
+body.character-korbax .character-hero-bg {
+  background-image: url('../../assets/personnages/korbax.webp');
+  background-position: center center;
+  transform: scale(1);
+}
+body.character-lumino .character-hero-bg {
+  background-image: url('../../assets/personnages/lumino.webp');
+  background-position: center center;
+  transform: scale(1);
+}
+body.character-masse .character-hero-bg {
+  background-image: url('../../assets/personnages/masse.webp');
+  background-position: center center;
+  transform: scale(1);
+}
 body.character-pandiego .character-hero-bg {
   background-image: url('../../assets/personnages/pandiego-de-la-vega.webp');
   background-position: 48% 30%;
@@ -2503,7 +2553,7 @@ body.character-biography-page .related-card:nth-child(n+5) {
   .chronologies-grid { grid-template-columns: 1fr; }
   .character-card { min-height: 430px; }
 }
-@media (max-width: 1320px) {
+@media (max-width: 1480px) {
   .site-topbar { align-items: flex-start; flex-direction: column; gap: 0.65rem; }
   .character-hero { min-height: 70vh; }
   .character-hero-bg { background-position: center bottom; }
@@ -3431,7 +3481,7 @@ body.character-medoroziam .character-hero-bg {
   display: none;
 }
 
-@media (max-width: 1320px) {
+@media (max-width: 1480px) {
   .site-topbar {
     display: grid !important;
     grid-template-columns: minmax(0, 1fr) auto;

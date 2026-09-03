@@ -1707,7 +1707,7 @@ body.bestiary-index-page .bestiary-hunter-medallion[data-creature="obsidiantre"]
   transform: translate(-50%, -50%) rotate(135deg) scale(0.72);
 }
 
-@media (min-width: 981px) and (max-width: 1320px) {
+@media (min-width: 981px) and (max-width: 1480px) {
   .bestiary-index-page .brand {
     font-size: 0.88rem;
   }

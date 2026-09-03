@@ -430,7 +430,7 @@
       type: "Région",
       href: "pages/regions/ereboria",
       summary: "Île maudite de l’Archipel de Valonia, dominée par un volcan et hantée par des morts-vivants liés à une ancienne malédiction.",
-      keywords: "ereboria valonia albuera selma reen morts vivants malediction bourreau des dieux nascherite ephèdre cire momore marteaux aigris nimbos volcan"
+      keywords: "ereboria valonia albuera selma reen morts-vivants malédiction bourreau des dieux nascherite ephèdre cire momore marteaux aigris nimbos volcan"
     },
     {
       title: "Bilbyza",
@@ -594,7 +594,7 @@
       }
 
       const script = document.createElement("script");
-      script.src = new URL("data/search/search-data.js?v=54fb0b49b4", siteRoot).href;
+      script.src = new URL("data/search/search-data.js?v=8cd59661d2", siteRoot).href;
       script.dataset.krosmozSearchData = "true";
       script.addEventListener("load", waitForData, { once: true });
       script.addEventListener("error", resolve, { once: true });
@@ -602,9 +602,9 @@
     });
   };
 
-  const buildCharacterEntries = async () => {
+  const buildIndexCardEntries = async () => {
     const doc = await readDocument("personnages");
-    return Array.from(doc.querySelectorAll(".character-card[data-character]")).map((card) => {
+    const characterEntries = Array.from(doc.querySelectorAll(".character-card[data-character]")).map((card) => {
       const title = card.querySelector("strong")?.textContent || card.querySelector("img")?.alt || "Personnage";
       const rôle = card.querySelector(".character-card-copy span")?.textContent || card.dataset.classLabel || "";
       const groups = (card.dataset.groupLabel || "").replace(/\|\|/g, ", ");
@@ -624,6 +624,25 @@
         searchText: normalize(`${title} ${rôle} ${groups} ${universes} ${card.dataset.character || ""}`)
       };
     });
+
+    const groupEntries = Array.from(doc.querySelectorAll(".group-card[data-group]")).map((card) => {
+      const title = card.querySelector("strong")?.textContent || card.querySelector("img")?.alt || "Groupe";
+      const subtitle = card.querySelector(".group-card-copy span")?.textContent || "Groupe du Krosmoz";
+      const href = String(card.getAttribute("href") || "");
+      const groupHref = href.startsWith("/")
+        ? href.replace(/^\/+/, "")
+        : `pages/groupes/${href}`;
+
+      return {
+        title,
+        type: "Groupe",
+        href: absoluteHref(groupHref),
+        summary: subtitle,
+        searchText: normalize(`${title} ${subtitle} ${card.dataset.group || ""} ${card.dataset.universe || ""}`)
+      };
+    });
+
+    return [...characterEntries, ...groupEntries];
   };
 
   const buildLexiconEntries = async () => {
@@ -649,7 +668,7 @@
       indexPromise = ensureStaticSearchData().then(() => Promise.allSettled([
         Promise.resolve(createBaseEntries()),
         Promise.resolve(getStaticSearchEntries()),
-        buildCharacterEntries(),
+        buildIndexCardEntries(),
         buildLexiconEntries()
       ])).then((groups) => {
         const entries = groups.flatMap((group) => group.status === "fulfilled" ? group.value : []);

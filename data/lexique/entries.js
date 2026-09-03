@@ -95,7 +95,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Armutin",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Les Armutins sont des armures vivantes créées par Missiz Frizz après la glaciation de Frigost. Derrière leurs imposantes carapaces metalliques ne se cachent ni soldats ni automates, mais les ames de Frigostiens disparus lors de l'hiver éternel."
+    "description": "Les Armutins sont des armures vivantes créées par Missiz Frizz après la glaciation de Frigost. Derrière leurs imposantes carapaces métalliques ne se cachent ni soldats ni automates, mais les âmes de Frigostiens disparus lors de l'hiver éternel."
   },
   {
     "letter": "A",
@@ -543,7 +543,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Dofus des Glaces",
     "category": "armes",
     "type": "Armes",
-    "description": "Le Dofus des Glaces est un Dofus associé au froid et au temps, qui aurait été pondu par Aguabrial, tout comme le Dofus Turquoise."
+    "description": "Le Dofus des Glaces est un Dofus secondaire associé au froid et au temps, traditionnellement rattaché à Aguabrial sans être confondu avec le véritable Dofus Turquoise primordial."
   },
   {
     "letter": "D",
@@ -557,14 +557,14 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Dofus Ébène",
     "category": "armes",
     "type": "Armes",
-    "description": "Le Dofus Ébène est l’un des six Dofus primordiaux du Krosmoz. Il fut pondu par le dragon noir Grougalorasalar par amour pour une poupée créée par Sadida."
+    "description": "Le Dofus Ébène est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon noir Grougalorasalar, il fait partie des six œufs rassemblés dans la Source afin de rendre la vie possible sur le futur Monde des Douze."
   },
   {
     "letter": "D",
     "title": "Dofus Émeraude",
     "category": "armes",
     "type": "Armes",
-    "description": "Le Dofus Émeraude est l’un des six Dofus primordiaux apparus durant l’Âge des Dofus. Pondu par le dragon Aerafal par amour pour la poupée Razériane, il est intimement lié aux notions de vie, d’harmonie et de protection."
+    "description": "Le Dofus Émeraude est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon Aerafal, il appartient aux six œufs rassemblés dans la Source afin de rendre la vie possible sur le futur Monde des Douze."
   },
   {
     "letter": "D",
@@ -578,21 +578,21 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Dofus Ivoire",
     "category": "armes",
     "type": "Armes",
-    "description": "Le Dofus Ivoire est l’un des six Dofus primordiaux du Krosmoz. Il fut pondu par le dragon blanc Dardondakal par amour pour la poupée Ibago créée par Sadida."
+    "description": "Le Dofus Ivoire est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon blanc Dardondakal, il fait partie des six œufs rassemblés dans la Source afin de permettre au futur Monde des Douze d’accueillir la vie."
   },
   {
     "letter": "D",
     "title": "Dofus Ocre",
     "category": "armes",
     "type": "Armes",
-    "description": "Le Dofus Ocre est l’un des six Dofus primordiaux du Krosmoz. Il fut pondu par le dragon Terrakourial par amour pour la poupée Maminala créée par Sadida."
+    "description": "Le Dofus Ocre est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon Terrakourial, il appartient aux six œufs entreposés dans la Source pour terraformer le futur Monde des Douze."
   },
   {
     "letter": "D",
     "title": "Dofus Pourpre",
     "category": "armes",
     "type": "Armes",
-    "description": "Le Dofus Pourpre est l’un des six Dofus primordiaux du Krosmoz. Il fut pondu par le dragon Ignemikhal par amour pour la poupée Ladysally créée par Sadida."
+    "description": "Le Dofus Pourpre est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon Ignemikhal, il fait partie des six œufs dont le Wakfu fut rassemblé dans la Source afin de permettre au monde de renaître."
   },
   {
     "letter": "D",
@@ -606,7 +606,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Dofus Turquoise",
     "category": "armes",
     "type": "Armes",
-    "description": "Le Dofus Turquoise est l’un des six Dofus primordiaux du Krosmoz. Il fut pondu par le dragon Aguabrial par amour pour la poupée Dathura créée par Sadida."
+    "description": "Le Dofus Turquoise est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon Aguabrial, il appartient aux six œufs dont l’énergie fut utilisée dans la Source afin de rendre le futur Monde des Douze habitable."
   },
   {
     "letter": "D",
@@ -746,7 +746,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Éliatropes",
     "category": "peuples",
     "type": "Peuples",
-    "description": "Fruit de l'amour de la Déesse éliatrope et du grand dragon, ils sont capables d'utiliser des portails pour se téléporter. Particulièrement à l'aise avec le Wakfu, certains peuvent même matérialisé des armes avec cette énergie. Civilisation déchu, elle laisse en héritage les Zaap, principal moyen de transport des douziens et demeure l'un des plus ancien et mystérieux peuple du Krosmoz."
+    "description": "Fruits de l'amour de la Déesse Éliatrope et du Grand Dragon, ils sont capables d'utiliser des portails pour se téléporter. Particulièrement à l'aise avec le Wakfu, certains peuvent même matérialiser des armes avec cette énergie. Leur civilisation, aujourd'hui déchue, laisse en héritage les Zaaps, principal moyen de transport des Douziens, et demeure l'un des peuples les plus anciens et les plus mystérieux du Krosmoz."
   },
   {
     "letter": "E",
@@ -1145,7 +1145,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Katrepat",
     "category": "lieux",
     "type": "Lieux",
-    "description": "Contrée maudite de l'ère Wakfu où Ombrage, un puissant Shushu, transforma le comte Wagnar en Vampyro et plongea la région dans l’horreur. Entre disparitions, goules et expérimentations menées au Misolée, les derniers survivants luttent pour résister à la corruption qui ravage l’île."
+    "description": "Contrée maudite de l'ère Wakfu où Ombrage, un puissant Shushu, transforma le comte Wagnar en Vampyro et plongea la région dans l’horreur. Entre disparitions, goules et expérimentations menées au Mausolée, les derniers survivants luttent pour résister à la corruption qui ravage l’île."
   },
   {
     "letter": "K",
@@ -1264,7 +1264,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Mallefisk",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Mallefisk est un Koffrefor pas comme les autres. Derrière son apparence de coffre vivant se cache en realite l'ame d'une puissante sorciere Énutrof."
+    "description": "Mallefisk est un Koffrefor pas comme les autres. Derrière son apparence de coffre vivant se cache en réalité l'âme d'une puissante sorcière Énutrof."
   },
   {
     "letter": "M",
@@ -1299,7 +1299,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Méchasmes",
     "category": "peuples",
     "type": "Peuples",
-    "description": "Les Méchasmes sont d’anciennes entités mécaniques et organiques venues des profondeurs du Krosmoz, liées à une civilisation extrêmement avancée et mystérieuse. Capables de manipuler des énergies colossales, les Méchasmes incarnent une menace aussi fascinante que terrifiante pour l’équilibre du Krosmoz."
+    "description": "Les Méchasmes constituent le premier peuple connu à s’être incarné dans l’Œuf-Univers. Ces entités mécaniques et organiques forment une civilisation extrêmement avancée, capable de manipuler des énergies colossales et d’échapper à l’ordre établi par les Dieux et les Démons."
   },
   {
     "letter": "M",
@@ -1341,7 +1341,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Minotoror",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Le Minotoror est le gardien du Labyrinthe du Minotoror. Bien qu'il soit souvent présente comme une créature sanguinaire et invincible, la realite semble bien differente."
+    "description": "Le Minotoror est le gardien du Labyrinthe du Minotoror. Bien qu'il soit souvent présenté comme une créature sanguinaire et invincible, la réalité semble bien différente."
   },
   {
     "letter": "M",

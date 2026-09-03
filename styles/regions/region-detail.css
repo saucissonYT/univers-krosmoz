@@ -1450,10 +1450,25 @@ body.group-biography-page .work-related-card-copy span {
   text-transform: uppercase;
 }
 
+/* Desktop : quatre suggestions visibles en bas de chaque biographie. */
+@media (min-width: 901px) {
+  body.region-biography-page .work-related-card:nth-child(-n+4),
+  body.group-biography-page .work-related-card:nth-child(-n+4) {
+    display: grid;
+  }
+
+  body.region-biography-page .work-related-card:nth-child(n+5),
+  body.group-biography-page .work-related-card:nth-child(n+5) {
+    display: none;
+  }
+}
+
 /* Limites responsive : même logique que les pages œuvres */
-body.region-biography-page .work-related-card:nth-child(n+5),
-body.group-biography-page .work-related-card:nth-child(n+5) {
-  display: none;
+@media (max-width: 900px) {
+  body.region-biography-page .work-related-card:nth-child(n+5),
+  body.group-biography-page .work-related-card:nth-child(n+5) {
+    display: none;
+  }
 }
 
 @media (max-width: 900px) {
