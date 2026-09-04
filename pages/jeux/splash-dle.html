@@ -23,7 +23,7 @@
 <link rel="stylesheet" href="../../styles/common.css?v=8e3d5f4c3f">
 <link rel="stylesheet" href="../../styles/legal-notice.css?v=ecb92a48a2">
 <link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=31a8ede065">
-<link rel="stylesheet" href="../../styles/jeux/splash-dle.css?v=6ad0d20c54">
+<link rel="stylesheet" href="../../styles/jeux/splash-dle.css?v=3a496652ee">
 <script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"WebApplication","name":"Splash DLE | Jeux de l’Univers Krosmoz","headline":"Splash DLE | Jeux de l’Univers Krosmoz","description":"Devinez chaque jour un personnage du Krosmoz à partir d'une image progressivement dézoomée.","url":"https://univers-krosmoz.fr/splash-dle","image":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"},"publisher":{"@type":"Organization","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}}}</script>
 <script src="../../scripts/cascade-transition.js?v=8933839088" defer></script>
 <script src="../../scripts/site-common.js?v=79bd02bb10" defer></script>
@@ -86,6 +86,7 @@
 <div id="dle-win-modal" class="dle-win-modal" hidden>
   <div class="dle-win-backdrop"></div>
   <div class="dle-win-card" role="dialog" aria-modal="true" aria-labelledby="dle-win-title">
+    <button id="dle-win-close" class="dle-win-icon-close" type="button" aria-label="Fermer">×</button>
     <p class="dle-win-kicker">Splash trouvé</p>
     <img id="dle-win-image" class="dle-win-image splash-win-image" src="" alt="" width="150" height="150">
     <h2 id="dle-win-title">Bravo !</h2>
@@ -98,7 +99,6 @@
       <button id="dle-win-share" class="dle-win-share" type="button">Partager</button>
       <a id="dle-win-link" class="dle-win-link" href="#">Voir sa fiche</a>
       <a class="dle-win-link dle-win-next" href="/quiz-dle">Jeu suivant</a>
-      <button id="dle-win-close" class="dle-win-close" type="button">Fermer</button>
     </div>
     <p id="dle-share-status" class="dle-share-status" aria-live="polite"></p>
   </div>
@@ -118,7 +118,7 @@
   </section>
 </div>
 <script src="../../scripts/dle-engine.js?v=affb7ccf6b" defer></script>
-<script type="module" src="../../scripts/splash-dle.js?v=eb36297582"></script>
+<script type="module" src="../../scripts/splash-dle.js?v=23086ffa40"></script>
 <script src="../../scripts/legal-notice.js?v=20165d465f"></script>
 </body>
 </html>

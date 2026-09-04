@@ -269,6 +269,7 @@
   const resultExplanation = document.querySelector("[data-result-explanation]");
   const resultSource = document.querySelector("[data-result-source]");
   const resultNextDifficulty = document.querySelector("[data-next-quiz-difficulty]");
+  const resultNextGame = document.querySelector(".quiz-dle-next-game");
   const resultCountdown = document.querySelector("[data-result-countdown]");
   const closeResultButtons = document.querySelectorAll("[data-close-quiz-result]");
   const openShareButton = document.querySelector("[data-open-quiz-share]");
@@ -337,6 +338,18 @@
     if (summaryShareSection) summaryShareSection.hidden = !completed;
   };
 
+  const completedResults = () => DIFFICULTIES.map((difficulty) => loadSavedResult(difficulty));
+  const buildDailyResult = () => {
+    const results = completedResults();
+    if (results.some((result) => !result)) return null;
+    return {
+      difficulty: "difficile",
+      showDailySummary: true,
+      allSucceeded: results.every((result) => result.correct === true),
+      summary: Object.fromEntries(DIFFICULTIES.map((difficulty, index) => [difficulty, results[index].correct]))
+    };
+  };
+
   const renderCountdown = () => {
     const totalSeconds = Math.max(0, Math.ceil(getNextMidnightMs() / 1000));
     const hours = Math.floor(totalSeconds / 3600);
@@ -350,15 +363,20 @@
   const openResultModal = (result) => {
     if (!resultModal || !result) return;
     currentResult = result;
-    const completion = Boolean(result.showDailySuccess);
+    const completion = Boolean(result.showDailySummary || result.showDailySuccess);
     const nextDifficulty = completion ? "" : nextDifficultyAfter(result.difficulty);
     if (completion) {
-      resultKicker.textContent = "Trois défis réussis";
+      const allSucceeded = result.allSucceeded ?? true;
+      resultKicker.textContent = allSucceeded ? "Trois défis réussis" : "Trois défis terminés";
       resultSeal.textContent = "✓";
-      resultSeal.classList.remove("is-wrong");
-      resultTitle.textContent = "Quiz du jour réussi !";
-      resultAnswer.textContent = "Facile · Moyen · Difficile";
-      resultExplanation.textContent = "Les trois difficultés du jour sont validées.";
+      resultSeal.classList.toggle("is-wrong", !allSucceeded);
+      resultTitle.textContent = allSucceeded ? "Quiz du jour réussi !" : "Quiz du jour terminé";
+      resultAnswer.textContent = DIFFICULTIES
+        .map((difficulty) => `${difficultyName(difficulty)} : ${result.summary?.[difficulty] ? "Réussi" : "Raté"}`)
+        .join(" · ");
+      resultExplanation.textContent = allSucceeded
+        ? "Les trois difficultés du jour sont validées."
+        : "Les trois difficultés du jour ont été jouées.";
       setSourceLink(resultSource, "");
     } else {
       resultKicker.textContent = `Défi ${difficultyName(result.difficulty)}`;
@@ -371,6 +389,9 @@
     }
     if (resultNextDifficulty) {
       setNextDifficultyButton(resultNextDifficulty, nextDifficulty ? result.difficulty : "");
+    }
+    if (resultNextGame) {
+      resultNextGame.hidden = !completion && ["facile", "moyen"].includes(result.difficulty);
     }
     cardStatus.textContent = "";
     resultModal.hidden = false;
@@ -515,8 +536,8 @@
     share.reset();
     renderDifficultyCards();
     sendDailyPlay();
-    const allThreeSucceeded = DIFFICULTIES.every((difficulty) => loadSavedResult(difficulty)?.correct === true);
-    window.setTimeout(() => openResultModal({ ...result, showDailySuccess: allThreeSucceeded }), 260);
+    const dailyResult = buildDailyResult();
+    window.setTimeout(() => openResultModal(dailyResult || result), 260);
   };
 
   const quizStatuses = () => Object.fromEntries(DIFFICULTIES.map((difficulty) => {
@@ -601,7 +622,10 @@
     elements: { shareModal, shareModalStatus, generatedShareImage, shareStatus: cardStatus, downloadShareCardButton, copyShareTextButton, nativeShareButton, closeShareButtons }
   });
   share.bind();
-  summaryShareButton?.addEventListener("click", () => share.openShareModal());
+  summaryShareButton?.addEventListener("click", () => {
+    const dailyResult = buildDailyResult();
+    if (dailyResult) openResultModal(dailyResult);
+  });
 
   // ---- initialisation ----
   try {
@@ -628,6 +652,8 @@
   });
 
   renderDifficultyCards();
+  const dailyResult = buildDailyResult();
+  if (dailyResult) window.setTimeout(() => openResultModal(dailyResult), 260);
   renderCountdown();
   window.setInterval(renderCountdown, 1000);
   refreshFoundCount();

@@ -293,18 +293,11 @@ body.citation-dle-page::before {
 }
 
 .citation-dle-page .dle-win-actions {
-  display: grid;
-  grid-template-columns: repeat(3, auto);
+  display: flex;
+  flex-wrap: wrap;
   align-items: stretch;
   justify-content: center;
-}
-
-.citation-dle-page .dle-win-next-row {
-  grid-column: 2;
-}
-
-.citation-dle-page .dle-win-next {
-  width: 100%;
+  gap: .45rem;
 }
 
 .citation-win-quote {
@@ -827,12 +820,8 @@ body.citation-dle-page::before {
   }
 
   .citation-dle-page .dle-win-actions {
-    grid-template-columns: 1fr;
+    flex-direction: column;
     gap: .35rem;
-  }
-
-  .citation-dle-page .dle-win-next-row {
-    grid-column: 1;
   }
 
   .citation-tools {

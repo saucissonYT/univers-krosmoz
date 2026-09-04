@@ -26,8 +26,18 @@
     },
     splash() {
       const state = readJson(`krosmoz-dle:splash:fr:${day}`);
+      const stats = readJson("krosmoz-dle:splash:fr:stats:v2");
+      const dayStats = stats?.days?.[day] || {};
       const guesses = Array.isArray(state?.guesses) ? state.guesses : [];
-      return { complete: false, won: Boolean(state?.won), attempts: guesses.length, guesses, targetSlug: state?.targetSlug || "" };
+      const attempts = guesses.length || dayStats.attempts || 0;
+      return {
+        complete: Boolean(state?.won || dayStats.won),
+        won: Boolean(state?.won || dayStats.won),
+        attempts,
+        guesses,
+        targetSlug: state?.targetSlug || dayStats.target || "",
+        splashId: state?.splashId || ""
+      };
     },
     quiz() {
       const statuses = {};
@@ -43,7 +53,7 @@
 
   const resolveSplashCompletion = async () => {
     const splash = states.splash;
-    if (!splash?.won || !engine?.simpleDayIndex) return;
+    if (!splash?.won || !engine?.selectDailyItem) return;
 
     try {
       const response = await fetch("/api/splash-dle-catalog", { cache: "no-store" });
@@ -59,14 +69,18 @@
       );
       if (!playable.length) return;
 
-      const target = playable[engine.simpleDayIndex(day, playable.length)];
+      const target = engine.selectDailyItem(playable, day, {
+        namespace: "splash",
+        minGapDays: 10,
+        getId: (entry) => entry.id || entry.characterSlug
+      });
       splash.complete = Boolean(
         target?.characterSlug &&
         splash.targetSlug === target.characterSlug &&
-        splash.guesses.includes(target.characterSlug)
+        (!splash.guesses.length || splash.guesses.includes(target.characterSlug))
       );
     } catch {
-      splash.complete = false;
+      splash.complete = Boolean(splash.won);
     }
   };
 

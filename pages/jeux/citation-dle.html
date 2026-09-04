@@ -27,7 +27,7 @@
 <link rel="stylesheet" href="../../styles/common.css?v=8e3d5f4c3f">
 <link rel="stylesheet" href="../../styles/legal-notice.css?v=ecb92a48a2">
 <link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=31a8ede065">
-<link rel="stylesheet" href="../../styles/jeux/citation-dle.css?v=0ac193fb37">
+<link rel="stylesheet" href="../../styles/jeux/citation-dle.css?v=0a6a0e07d4">
 
 <script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"WebApplication","name":"Citation DLE | Univers Krosmoz","headline":"Citation DLE | Univers Krosmoz","description":"Devinez le personnage mystère du jour à partir d'une citation du Krosmoz. Retrouvez les repères clés dans l’encyclopédie Univers Krosmoz.","url":"https://univers-krosmoz.fr/citation-dle","image":"https://univers-krosmoz.fr/assets/jeux/dle.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"},"publisher":{"@type":"Organization","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}}}</script>
 <script src="../../scripts/cascade-transition.js?v=8933839088" defer></script>
@@ -120,6 +120,7 @@
   <div class="dle-win-backdrop"></div>
 
   <div class="dle-win-card" role="dialog" aria-modal="true" aria-labelledby="dle-win-title">
+    <button id="dle-win-close" class="dle-win-icon-close" type="button" aria-label="Fermer">×</button>
     <p id="dle-win-kicker" class="dle-win-kicker">Personnage trouvé</p>
 
     <img id="dle-win-image" class="dle-win-image" src="" alt="" width="150" height="150">
@@ -153,15 +154,9 @@
         Voir sa fiche
       </a>
 
-      <button id="dle-win-close" class="dle-win-close" type="button">
-        Fermer
-      </button>
-
-      <div class="dle-win-next-row">
-        <a class="dle-win-link dle-win-next" href="/splash-dle">
-          Jeu suivant
-        </a>
-      </div>
+      <a class="dle-win-link dle-win-next" href="/splash-dle">
+        Jeu suivant
+      </a>
     </div>
 
     <p id="dle-share-status" class="dle-share-status" aria-live="polite"></p>

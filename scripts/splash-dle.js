@@ -350,6 +350,7 @@ function loadState() {
         : stats.computedStats(stats.recordWin(guessedSlugs.length));
       enableResultButton(statsData);
       saveState(true);
+      showWin(statsData);
     }
   } catch {
     localStorage.removeItem(storageKey());

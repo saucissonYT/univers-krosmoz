@@ -523,7 +523,9 @@ function renderGuess(character, persist = true) {
 
     // Une partie restaurée est déjà enregistrée : ne renvoie pas la victoire.
     if (!persist) {
-      renderSolvedState(stats.computedStats());
+      const statsData = stats.computedStats();
+      renderSolvedState(statsData);
+      showWin(character, statsData);
       return;
     }
 
