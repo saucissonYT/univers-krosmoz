@@ -3,6 +3,7 @@ import { readFile } from "node:fs/promises";
 import vm from "node:vm";
 import { createApiAbuseGuard, getApiClientKey } from "../lib/server/api-abuse.mjs";
 import { createBurstLimiter, createRateLimiter } from "../lib/server/rate-limit.mjs";
+import { getIp } from "../lib/server/http.mjs";
 
 let time = 0;
 const now = () => time;
@@ -78,7 +79,7 @@ time = 0;
 let called = 0;
 let callback;
 const context = { URL, createServer: (fn) => { callback = fn; }, redirectWwwToCanonicalHost: () => false,
-  rejectApiAbuse: createApiAbuseGuard({ now }), logger: { error: (message) => { throw new Error(message); } } };
+  rejectUnsafeApiWrite: () => false, rejectApiAbuse: createApiAbuseGuard({ now }), logger: { error: (message) => { throw new Error(message); } } };
 for (const name of ["handlePageLikes", "handleDleWins", "handleKrosmozFightingProgress", "handleTrendingVisit"]) context[name] = async () => { called++; };
 vm.runInNewContext(dispatcher, context);
 for (let i = 0; i < 100; i++) {
@@ -92,5 +93,14 @@ console.log("Anti-abus OK : 100 likes humains acceptés, rafales et identifiants
 const proxied = { headers: { "x-forwarded-for": "198.51.100.99, 203.0.113.42" }, socket: { remoteAddress: "127.0.0.1" } };
 assert.equal(getApiClientKey(proxied, true), "203.0.113.42");
 assert.equal(getApiClientKey(proxied, false), "127.0.0.1");
+if (/^(1|true|yes)$/i.test(process.env.TRUST_PROXY || "")) {
+  assert.equal(getIp(proxied), "203.0.113.42", "getIp doit utiliser l'adresse ajoutée par le proxy");
+}
 assert.equal(getApiClientKey({ headers: {}, socket: { remoteAddress: "::ffff:203.0.113.42" } }), "203.0.113.42");
 assert.equal(getApiClientKey({ headers: {}, socket: { remoteAddress: "2001:db8:1234:5678::1" } }), getApiClientKey({ headers: {}, socket: { remoteAddress: "2001:db8:1234:5678:ffff::2" } }));
+
+time = 0;
+guard = createApiAbuseGuard({ now });
+let youtubeBlocked = 0;
+for (let i = 0; i < 20; i++) youtubeBlocked += attempt(guard, "/api/youtube-feed", { method: "GET" });
+assert(youtubeBlocked > 0, "Le proxy YouTube doit être limité par IP");

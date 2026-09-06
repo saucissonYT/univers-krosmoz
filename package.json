@@ -6,7 +6,9 @@
   "scripts": {
     "start": "node server.js",
     "test:server-startup": "node tools/test-server-startup.mjs",
+    "test:security-headers": "node tools/test-security-headers.mjs",
     "test:local-asset-access": "node tools/test-local-asset-access.mjs",
+    "test:proxy-headers": "node tools/test-proxy-headers.mjs",
     "test:image-cache": "node tools/test-image-cache.mjs",
     "check:search": "node tools/check-search-links.mjs",
     "check:assets": "node tools/check-assets.mjs",
@@ -16,6 +18,7 @@
     "generate:work-seo": "node tools/generate-work-seo.mjs",
     "test:work-seo": "node tools/generate-work-seo.mjs --check && node tools/test-work-seo.mjs",
     "test:api-abuse": "node tools/test-api-abuse.mjs",
+    "test:api-request": "node tools/test-api-request.mjs",
     "test:dle-midnight": "node tools/test-dle-midnight.mjs",
     "test:game-storage": "node tools/test-game-storage.mjs",
     "test:dle-countdown": "node tools/test-dle-countdown.mjs",
@@ -23,6 +26,7 @@
     "test:dle-calendar": "node tools/test-dle-calendar.mjs",
     "test:dle-target": "node tools/test-dle-target.mjs",
     "test:static-access": "node tools/test-static-access.mjs",
+    "test:youtube-proxy": "node tools/test-youtube-proxy.mjs",
     "test:krosmoz-fighting": "node tools/test-krosmoz-fighting.mjs",
     "simulate:krosmoz-fighting": "node tools/simulate-krosmoz-fighting.js"
   },

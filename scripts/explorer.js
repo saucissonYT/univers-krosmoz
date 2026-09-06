@@ -182,6 +182,7 @@
   if (!sections[active]) active = 'videos';
   let videos = [];
   let videosReady = false;
+  let videosUnavailable = false;
   let isSwitchingCategory = false;
 
   const categoryHref = (category) => `/pages/explorer?category=${encodeURIComponent(category)}`;
@@ -289,8 +290,12 @@
     }
 
     grid.innerHTML = cards.join('');
-    if (count) count.textContent = `${total} contenu${total > 1 ? 's' : ''}`;
-    if (empty) empty.hidden = total !== 0;
+    if (count) {
+      count.textContent = active === 'videos' && videosUnavailable
+        ? 'Vidéos temporairement indisponibles'
+        : `${total} contenu${total > 1 ? 's' : ''}`;
+    }
+    if (empty) empty.hidden = total !== 0 || (active === 'videos' && videosUnavailable);
   };
 
   const commitCategory = (category, pushState = true) => {
@@ -335,20 +340,25 @@
       };
     }).filter((video) => video.id);
   };
-  const fetchFeed = (url) => fetch(url, { mode: 'cors' }).then((response) => (response.ok ? response.text() : Promise.reject(new Error('feed_failed'))));
+  const fetchFeed = () => fetch(`/api/youtube-feed?channel_id=${channelId}`).then((response) => (
+    response.ok ? response.text() : Promise.reject(new Error('feed_failed'))
+  ));
   const loadVideos = () => {
-    const rssUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
-    const candidates = [
-      `/api/youtube-feed?channel_id=${channelId}`,
-      rssUrl,
-      `https://corsproxy.io/?url=${encodeURIComponent(rssUrl)}`,
-      `https://api.allorigins.win/raw?url=${encodeURIComponent(rssUrl)}`
-    ];
-    const attempt = (index) => {
-      if (index >= candidates.length) { videosReady = true; render(); return; }
-      fetchFeed(candidates[index]).then(parseFeed).then((list) => { videos = list; videosReady = true; render(); }).catch(() => attempt(index + 1));
-    };
-    attempt(0);
+    fetchFeed()
+      .then(parseFeed)
+      .then((list) => {
+        if (!list.length) throw new Error('feed_empty');
+        videos = list;
+        videosReady = true;
+        videosUnavailable = false;
+        render();
+      })
+      .catch(() => {
+        videos = [];
+        videosReady = true;
+        videosUnavailable = true;
+        render();
+      });
   };
 
   tabs.forEach((tab) => tab.addEventListener('click', () => {

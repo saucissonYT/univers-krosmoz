@@ -88,9 +88,13 @@ Le serveur sert uniquement les pages HTML, les ressources des dossiers `assets/`
 
 `GET /api/dle-target?game=classique` calcule la cible côté serveur à partir de `data/krosmoz-dle.json` et de la date de Paris. Les paramètres `candidate` et `day` fournis par le client sont ignorés ; les autres jeux sont refusés sur cette route. Une cible déjà enregistrée reste stable si elle appartient au catalogue ; une ancienne cible inconnue est remplacée par le calcul serveur. Le catalogue est chargé une fois par processus : redémarrer le serveur après sa mise à jour. Le calcul conserve le calendrier du mode statique actuel, contrôlé par un test de parité.
 
-## Protection contre les rafales d'écritures
+## Protection des API
 
-Les POST de likes, victoires DLE, progression Fighting et visites de tendances sont limités avant la lecture du corps et l'accès à la base. Changer de voterId, playerId ou visitorId ne recrée pas de quota. Les limites par IP utilisent une réserve qui se recharge progressivement :
+Toutes les écritures `/api/*` exigent `Content-Type: application/json`. Les requêtes de navigateur provenant d'une autre origine ou signalées `cross-site` sont refusées avant la lecture du corps. Cette protection bloque les formulaires et requêtes simples intersites capables de déclencher un effet de bord sans lire la réponse.
+
+### Protection contre les rafales
+
+Les POST de likes, victoires DLE, progression Fighting et visites de tendances, ainsi que les proxys YouTube en lecture, sont limités avant tout traitement coûteux. Changer de voterId, playerId ou visitorId ne recrée pas de quota. Les limites par IP utilisent une réserve qui se recharge progressivement :
 
 | Route | Réserve initiale | Recharge |
 | --- | --- | --- |
@@ -98,12 +102,14 @@ Les POST de likes, victoires DLE, progression Fighting et visites de tendances s
 | Victoires DLE | 10 actions | 1 action/2 secondes |
 | Sauvegardes Fighting | 40 actions | 2 actions/seconde |
 | Visites de tendances | 40 actions | 2 actions/seconde |
+| Flux YouTube | 10 requêtes | 1 requête/10 secondes |
+| Miniatures YouTube | 60 requêtes | 2 requêtes/seconde |
 
 Une limite commune par IP (100 actions, recharge de 3/seconde) et une limite globale par processus (500 actions, recharge de 100/seconde) complètent ces protections. Les limites existantes par identifiant restent actives. Une réponse 429 indique un excès temporaire, avec Retry-After. Aucun quota journalier n'est ajouté : 100 likes répartis sur une journée restent permis. Les personnes partageant une IP partagent la réserve ; les IPv6 sont regroupées par préfixe /64. Chaque limiteur conserve au maximum 10 000 clés et refuse les nouvelles clés lorsque sa capacité est atteinte, jusqu'à expiration des entrées.
 
 Par défaut, l'IP vient de la connexion réseau. N'activer TRUST_PROXY que derrière un proxy de confiance qui remplace X-Forwarded-For ou y ajoute à droite l'adresse de connexion du client, en empêchant tout accès direct au serveur. La protection anti-abus prend alors la dernière adresse valide de cet en-tête (sinon l'adresse réseau). Vérifier ce contrat et l'IP obtenue avant publication pour ne pas regrouper tous les visiteurs sous l'IP du proxy.
 
-Ces limites sont locales au processus et repartent à zéro au redémarrage. Un déploiement multi-instance nécessite un limiteur partagé ou une protection au proxy. Elles limitent les rafales et les écritures automatisées ; elles ne prouvent pas qu'un visiteur est une personne unique ni qu'une victoire a été obtenue honnêtement, et ne remplacent pas une politique de rétention ou un quota disque.
+Ces limites sont locales au processus et repartent à zéro au redémarrage. Le déploiement actuel doit donc rester sur une seule instance ; tout passage à plusieurs instances doit être précédé d'un limiteur partagé au proxy/CDN ou dans un stockage commun. Elles limitent les rafales et les écritures automatisées ; elles ne prouvent pas qu'un visiteur est une personne unique ni qu'une victoire a été obtenue honnêtement, et ne remplacent pas une politique de rétention ou un quota disque.
 
 ## Référencement des œuvres
 

@@ -17,7 +17,7 @@
   };
   const channelCard = () => `<a class="explorer-tile explorer-tile-featured explorer-tile-channel" href="${channelUrl}" target="_blank" rel="noopener noreferrer"><span class="explorer-tile-image"></span><span class="explorer-tile-content"><small>Chaîne YouTube</small><strong>Voir les dernières vidéos de Zaki Wakfu</strong><span>Ouvrir la chaîne YouTube pour découvrir les nouvelles vidéos et les Shorts.</span><b>Ouvrir la chaîne <i>→</i></b></span></a>`;
 
-  const render = (videos) => {
+  const render = (videos, unavailable = false) => {
     // Sur PC (grille de 4 colonnes avec carte en vedette), 9 vidéos forment 3 rangées complètes.
     const shown = window.matchMedia('(min-width: 851px)').matches ? videos.slice(0, 9) : videos;
     // La dernière vidéo longue (la plus récente des non-Shorts) passe en tête, en grande carte.
@@ -25,7 +25,11 @@
     const ordered = featuredIdx >= 0 ? [shown[featuredIdx], ...shown.filter((_, i) => i !== featuredIdx)] : shown;
     const cards = ordered.length ? ordered.map((v, i) => videoCard(v, i === 0)).join('') : channelCard();
     grid.innerHTML = cards;
-    if (status) status.textContent = `${shown.length} contenu${shown.length > 1 ? 's' : ''}`;
+    if (status) {
+      status.textContent = unavailable
+        ? 'Vidéos temporairement indisponibles'
+        : `${shown.length} contenu${shown.length > 1 ? 's' : ''}`;
+    }
   };
 
   const parseFeed = (xmlText) => {
@@ -41,14 +45,9 @@
       };
     }).filter((video) => video.id);
   };
-  const fetchFeed = (url) => fetch(url, { mode: 'cors' }).then((response) => (response.ok ? response.text() : Promise.reject(new Error('feed_failed'))));
-  const rssUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
-  const candidates = [
-    `/api/youtube-feed?channel_id=${channelId}`,
-    rssUrl,
-    `https://corsproxy.io/?url=${encodeURIComponent(rssUrl)}`,
-    `https://api.allorigins.win/raw?url=${encodeURIComponent(rssUrl)}`
-  ];
+  const fetchFeed = () => fetch(`/api/youtube-feed?channel_id=${channelId}`).then((response) => (
+    response.ok ? response.text() : Promise.reject(new Error('feed_failed'))
+  ));
   // Lecture en popup : ouvre un lecteur YouTube intégré dans une modale.
   const modal = document.querySelector('[data-video-modal]');
   const modalFrame = document.querySelector('[data-video-modal-frame]');
@@ -76,9 +75,11 @@
   modal?.addEventListener('click', (event) => { if (event.target.classList.contains('explorer-video-modal-backdrop')) closeModal(); });
   document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeModal(); });
 
-  const attempt = (index) => {
-    if (index >= candidates.length) { render([]); return; }
-    fetchFeed(candidates[index]).then(parseFeed).then(render).catch(() => attempt(index + 1));
-  };
-  attempt(0);
+  fetchFeed()
+    .then(parseFeed)
+    .then((videos) => {
+      if (!videos.length) throw new Error('feed_empty');
+      render(videos);
+    })
+    .catch(() => render([], true));
 })();

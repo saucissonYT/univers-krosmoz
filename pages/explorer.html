@@ -53,13 +53,20 @@
   </nav>
 
   <section class="explorer-feed" aria-labelledby="explorer-feed-title">
+    <div class="explorer-feed-head">
+      <div>
+        <p class="explorer-kicker" data-explorer-kicker>À découvrir</p>
+        <h2 id="explorer-feed-title" data-explorer-title>Dernières explorations</h2>
+      </div>
+      <span class="explorer-result-count" data-explorer-count aria-live="polite">Chargement…</span>
+    </div>
     <div class="explorer-content-grid" data-explorer-grid></div>
     <p class="explorer-empty" data-explorer-empty hidden>Aucun contenu ne correspond à votre recherche.</p>
   </section>
 </main>
 <script src="../data/lexique/entries.js?v=9df159b898" defer></script>
 <script src="../data/gallery/bannieres.js?v=976930758e" defer></script>
-<script src="../scripts/explorer.js?v=6d0df3bbea" defer></script>
+<script src="../scripts/explorer.js?v=07fb7ac628" defer></script>
 <div class="explorer-video-modal" data-video-modal hidden>
   <div class="explorer-video-modal-backdrop" data-video-modal-close></div>
   <div class="explorer-video-modal-panel" role="dialog" aria-modal="true">
@@ -67,6 +74,6 @@
     <div class="explorer-video-modal-frame" data-video-modal-frame></div>
   </div>
 </div>
-<script src="../scripts/legal-notice.js?v=1e5ddaff9b"></script>
+<script src="../scripts/legal-notice.js?v=302ee9d9fe"></script>
 </body>
 </html>

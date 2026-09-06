@@ -36,6 +36,7 @@ import {
   purgeTrendingData
 } from "./lib/trending.mjs";
 import { rejectApiAbuse } from "./lib/server/api-abuse.mjs";
+import { rejectUnsafeApiWrite } from "./lib/server/api-request.mjs";
 import { logger } from "./lib/server/logger.mjs";
 
 await initializeRequiredDatabase({ getDatabase, closeDatabase, logger });
@@ -48,7 +49,8 @@ const server = createServer(async (request, response) => {
       return;
     }
 
-    // Contrôle avant lecture du corps et avant toute ouverture/écriture en base.
+    // Contrôles avant lecture du corps et avant toute ouverture/écriture en base.
+    if (rejectUnsafeApiWrite(request, response, url)) return;
     if (rejectApiAbuse(request, response, url)) return;
 
     if (request.method === "POST" && url.pathname === "/api/contact") {

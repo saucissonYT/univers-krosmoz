@@ -1003,7 +1003,7 @@
     layer.innerHTML = `
       <div class="krosmoz-search-panel">
         <div class="krosmoz-search-head">
-          <input class="krosmoz-search-field" type="search" autocomplete="off" placeholder="Personnage, monstre, artefact…">
+          <input class="krosmoz-search-field" type="search" autocomplete="off" aria-label="Rechercher dans Univers Krosmoz" placeholder="Personnage, monstre, artefact…">
           <button class="krosmoz-search-close" type="button" aria-label="Fermer la recherche">×</button>
         </div>
         <div class="krosmoz-search-results" aria-live="polite">

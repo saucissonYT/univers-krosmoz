@@ -10,7 +10,32 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version-file: '.nvmrc'
+          cache: npm
+      - name: Installer les dépendances
+        run: npm ci
       - name: Tester le versionnement
         run: npm run test:version-assets
       - name: Refuser les références périmées
         run: npm run check:versions
+      - name: Vérifier le serveur et les fonctionnalités
+        run: |
+          npm run test:server-startup
+          npm run test:security-headers
+          npm run test:local-asset-access
+          npm run test:proxy-headers
+          npm run test:image-cache
+          npm run check:search
+          npm run check:assets
+          npm run test:version-assets
+          npm run test:work-seo
+          npm run test:api-abuse
+          npm run test:api-request
+          npm run test:dle-midnight
+          npm run test:game-storage
+          npm run test:dle-countdown
+          npm run test:dle-dialog
+          npm run test:dle-calendar
+          npm run test:dle-target
+          npm run test:static-access
+          npm run test:youtube-proxy
+          npm run test:krosmoz-fighting
