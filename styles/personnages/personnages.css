@@ -505,52 +505,52 @@ body.character-chevalier-justice .character-hero-bg {
   background-position: 34% center;
 }
 body.character-chevalier-feuille .character-hero-bg {
-  background-image: url('../../assets/personnages/Feuille.webp');
+  background-image: url('../../assets/personnages/cartes/chevalier-feuille.webp');
   background-position: center center;
   transform: scale(1);
 }
 body.character-chevalier-flamme .character-hero-bg {
-  background-image: url('../../assets/personnages/chevalier-flamme.webp');
+  background-image: url('../../assets/personnages/cartes/chevalier-flamme.webp');
   background-position: center center;
   transform: scale(1);
 }
 body.character-chevalier-goutte .character-hero-bg {
-  background-image: url('../../assets/personnages/chevalier-goutte.webp');
+  background-image: url('../../assets/personnages/cartes/chevalier-goutte.webp');
   background-position: center center;
   transform: scale(1);
 }
 body.character-chevalier-nuage .character-hero-bg {
-  background-image: url('../../assets/personnages/chevalier-nuage.webp');
+  background-image: url('../../assets/personnages/cartes/chevalier-nuage.webp');
   background-position: center center;
   transform: scale(1);
 }
 body.character-chevalier-tenebres .character-hero-bg {
-  background-image: url('../../assets/personnages/chevalier-tenebres.webp');
+  background-image: url('../../assets/personnages/cartes/chevalier-tenebres.webp');
   background-position: center center;
   transform: scale(1);
 }
 body.character-skale .character-hero-bg {
-  background-image: url('../../assets/personnages/skale.webp');
+  background-image: url('../../assets/personnages/cartes/skale.webp');
   background-position: center center;
   transform: scale(1);
 }
 body.character-scoreur .character-hero-bg {
-  background-image: url('../../assets/personnages/scoreur.webp');
+  background-image: url('../../assets/personnages/cartes/scoreur.webp');
   background-position: center center;
   transform: scale(1);
 }
 body.character-korbax .character-hero-bg {
-  background-image: url('../../assets/personnages/korbax.webp');
+  background-image: url('../../assets/personnages/cartes/korbax.webp');
   background-position: center center;
   transform: scale(1);
 }
 body.character-lumino .character-hero-bg {
-  background-image: url('../../assets/personnages/lumino.webp');
+  background-image: url('../../assets/personnages/cartes/lumino.webp');
   background-position: center center;
   transform: scale(1);
 }
 body.character-masse .character-hero-bg {
-  background-image: url('../../assets/personnages/masse.webp');
+  background-image: url('../../assets/personnages/cartes/masse.webp');
   background-position: center center;
   transform: scale(1);
 }
@@ -2215,145 +2215,6 @@ body.character-biography-page .related-card:nth-child(n+5) {
   transition: transform 0.34s ease, filter 0.34s ease;
 }
 
-.character-card[href$="/rasha"] img { object-position: 50% center; }
-
-
-
-
-.character-card[href$="/corbeau-noir"] img { object-position: 50% center; }
-.character-card[href$="/miranda"] img { object-position: 50% center; }
-
-
-
-
-
-
-
-
-.character-card[href$="/chene-mou"] img { object-position: 50% center; }
-
-.character-card[href$="/les-miss-moches"] img { object-position: 50% center; transform: scale(1); }
-
-
-
-
-
-
-
-
-
-
-.character-card[href$="/moumoune-stroud"] img { object-position: 50% center; }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-.character-card[href$="/frida-mofette"] img { object-position: 50% center; transform: scale(1); }
-
-
-
-
-
-
-
-
-.character-card[href$="/alibert"] img { object-position: 58% center; }
-
-
-
-.character-card[href$="/armant-sheran-sharm"] img { object-position: center center; }
-
-
-
-
-
-.character-card[href$="/kali"] img { object-position: 50% center; }
-
-
-
-
-.character-card[href$="/orgonax"] img { object-position: 50% center; }
-
-
-
-
-
-.character-card[href$="/nimoda"] img { object-position: 50% center; }
-
-
-
-
-
-
-.character-card[href$="/rotalstrom"] img { object-position: 50% center; }
-
-
-
-.character-card[href$="/julith-abigor"] img { object-position: 50% center; transform: scale(1.02); }
-
-
-
-
-.character-card[href$="/luis"] img { object-position: 50% center; }
-
-.character-card[href$="/belladone"] img { object-position: 47% 34%; }
-.character-card[href$="/chevalier-justice"] img { object-position: 34% center; }
-
-.character-card[href$="/roi-sheran-sharm"] img { object-position: center center; }
-
-
-
-
-.character-card[href$="/lophapharo"] img { object-position: 50% center; transform: scale(1); }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-.character-card[href$="/chibi"] img { object-position: 56% center; }
-.character-card[href$="/cire-momore"] img { object-position: 50% 34%; }
-
-
-
-
-
-
-.character-card[href$="/biste"] img { object-position: center center; transform: scale(1); }
-
-.character-card[href$="/cadence"] img { object-position: center center; transform: scale(1); }
-.character-card[href$="/chaille"] img { object-position: center center; transform: scale(1); }
-
-.character-card[href$="/mouche"] img { object-position: center center; transform: scale(1); }
-
 
 
 
@@ -3459,7 +3320,6 @@ body.character-uk-not-allag .character-hero-bg {
   background-size: 125% auto;
   background-position: 72% top;
 }
-.character-card[href$="/uk-not-allag"] img { object-position: 50% center; transform: scale(1); }
 
 body.character-katar .character-hero-bg {
   background-image: url('../../assets/personnages/KATAR.webp');
@@ -4234,7 +4094,7 @@ body.character-kouto-smisse .character-hero-bg {
   transform: scale(1);
 }
 body.character-lotie .character-hero-bg {
-  background-image: url('../../assets/personnages/cartes/mica.webp');
+  background-image: url('../../assets/personnages/cartes/lotie.webp');
   background-position: 50% center;
   transform: scale(1);
 }

@@ -490,13 +490,6 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Chaille chaille Chaille Fiche personnage"
   },
   {
-    "title": "Château du Comte Harebourg",
-    "type": "Région",
-    "href": "pages/regions/frigost-chateau-du-comte-harebourg",
-    "summary": "Vision de Frigost : Château du Comte Harebourg. Page temporaire de sous-zone avec galerie et description.",
-    "keywords": "Château du Comte Harebourg frigost chateau du comte harebourg Château du Comte Harebourg"
-  },
-  {
     "title": "Chêne Mou",
     "type": "Personnage",
     "href": "pages/personnages/chene-mou",
@@ -1939,13 +1932,6 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "L'Ordre du Cœur Vaillant ordre du coeur vaillant biographie L'Ordre du Cœur Vaillant"
   },
   {
-    "title": "La Bourgade",
-    "type": "Région",
-    "href": "pages/regions/frigost-la-bourgade",
-    "summary": "Vision de Frigost : La Bourgade. Page temporaire de sous-zone avec galerie et description.",
-    "keywords": "La Bourgade frigost la bourgade La Bourgade"
-  },
-  {
     "title": "La Confrérie du Tofu",
     "type": "Groupe",
     "href": "pages/groupes/confrerie-du-tofu",
@@ -2098,13 +2084,6 @@ window.KROSMOZ_SEARCH_DATA = [
     "href": "pages/personnages/lancedur",
     "summary": "Découvrez Lance Dur, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
     "keywords": "Lance Dur lancedur Lance Dur Fiche personnage"
-  },
-  {
-    "title": "Lance Originelle",
-    "type": "Personnage",
-    "href": "pages/personnages/lance-originelle",
-    "summary": "Découvrez Lance Originelle, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Lance Originelle lance originelle Lance Originelle Fiche personnage"
   },
   {
     "title": "Lancedur",
@@ -3267,7 +3246,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "href": "pages/personnages/pandiego-de-la-vega",
     "summary": "Découvrez Pandiego de la Vega, personnage du Krosmoz : Sauveteur de la Pandalousie, classe, groupe, univers et biographie.",
     "keywords": "Pandiego de la Vega pandiego de la vega Pandiego de la Vega Fiche personnage"
-  },    {
+  },
+  {
     "title": "Pandawasta",
     "type": "Personnage",
     "href": "pages/personnages/pandawasta",
@@ -3279,7 +3259,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/pandhravan",
     "summary": "Pandhravan est un jeune Pandawa de Pandala, formé par Pandawasta puis Moon, dont le parcours commence par une quête de vengeance avant de devenir une aventure bien plus vaste.",
-    "keywords":    "Pandhravan pandhravan Pandawa Pandala Pandawasta Moon héros vengeance Ecaron Fiche personnage"
+    "keywords": "Pandhravan pandhravan Pandawa Pandala Pandawasta Moon héros vengeance Ecaron Fiche personnage"
   },
   {
     "title": "Pandora",
@@ -3625,13 +3605,6 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Saharach saharach biographie Saharach"
   },
   {
-    "title": "Sakaï",
-    "type": "Région",
-    "href": "pages/regions/frigost-sakai",
-    "summary": "Vision de Frigost : Sakaï. Page temporaire de sous-zone avec galerie et description.",
-    "keywords": "Sakaï frigost sakai Sakaï"
-  },
-  {
     "title": "Savara",
     "type": "Histoire",
     "href": "pages/histoire/savara",
@@ -3707,13 +3680,6 @@ window.KROSMOZ_SEARCH_DATA = [
     "href": "pages/personnages/sipho",
     "summary": "Découvrez Sipho, métamorphe ultime, dans l’univers Dofus et Wakfu.",
     "keywords": "Sipho sipho Sipho Fiche personnage"
-  },
-  {
-    "title": "Sœurs de Dathura",
-    "type": "Groupe",
-    "href": "pages/groupes/s-urs-dathura-biographie",
-    "summary": "Les Sœurs de Dathura forment un culte secret apparu dans le Monde des Douze autour de la figure de Dathura, l’une des Poupées Divines créées p...",
-    "keywords": "Sœurs de Dathura s urs dathura biographie Sœurs de Dathura"
   },
   {
     "title": "Sœurs de Dathura",
@@ -3910,13 +3876,6 @@ window.KROSMOZ_SEARCH_DATA = [
     "href": "pages/personnages/vil-smisse",
     "summary": "Roublard - Ennemis - Dofus",
     "keywords": "Vil Smisse Roublard de Brâkmar Roublard Ennemis Dofus Découvrez Vil Smisse, célèbre Roublard fils d'Ewesson Smisse, commandant des armées de Brâkmar et adversaire de la Reine des Voleurs."
-  },
-  {
-    "title": "Village enseveli",
-    "type": "Région",
-    "href": "pages/regions/frigost-village-enseveli",
-    "summary": "Vision de Frigost : Village enseveli. Page temporaire de sous-zone avec galerie et description.",
-    "keywords": "Village enseveli frigost village enseveli Village enseveli"
   },
   {
     "title": "Volkaragnar",

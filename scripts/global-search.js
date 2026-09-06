@@ -594,7 +594,7 @@
       }
 
       const script = document.createElement("script");
-      script.src = new URL("data/search/search-data.js?v=8cd59661d2", siteRoot).href;
+      script.src = new URL("data/search/search-data.js?v=a12da56421", siteRoot).href;
       script.dataset.krosmozSearchData = "true";
       script.addEventListener("load", waitForData, { once: true });
       script.addEventListener("error", resolve, { once: true });

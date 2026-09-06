@@ -16,27 +16,16 @@
   const normalize = (value = "") =>
     window.KROSMOZ?.helpers?.normalizeSearch?.(value) ?? String(value);
 
-  const nextParisMidnight = () => {
-    const currentKey = dayKey();
-    let candidate = new Date(Date.now() + 30_000);
-
-    while (dayKey(candidate) === currentKey) {
-      candidate = new Date(candidate.getTime() + 30_000);
+  const nextParisMidnight = (now = Date.now(), currentKey = dayKey(new Date(now))) => {
+    // Recherche binaire à la seconde, même pour les journées de 23 ou 25 heures.
+    let low = Math.floor(now / 1000);
+    let high = low + 27 * 3600;
+    while (high - low > 1) {
+      const middle = Math.floor((low + high) / 2);
+      if (dayKey(new Date(middle * 1000)) === currentKey) low = middle;
+      else high = middle;
     }
-
-    let low = new Date(candidate.getTime() - 30_000);
-    let high = candidate;
-
-    while (high.getTime() - low.getTime() > 1000) {
-      const middle = new Date((low.getTime() + high.getTime()) / 2);
-      if (dayKey(middle) === currentKey) {
-        low = middle;
-      } else {
-        high = middle;
-      }
-    }
-
-    return high;
+    return new Date(high * 1000);
   };
 
   const formatCountdown = (milliseconds) => {
@@ -47,22 +36,51 @@
     return `${hours} h ${String(minutes).padStart(2, "0")} min ${String(seconds).padStart(2, "0")} s`;
   };
 
-  const createCountdown = (element) => {
+  const createCountdown = (element, sessionDay = dayKey()) => {
     let timer = 0;
-
+    let deadline = 0;
+    let checkedAt = 0;
+    let sessionMatches = true;
     const update = () => {
-      if (!element) return;
-      element.textContent = formatCountdown(nextParisMidnight().getTime() - Date.now());
+      if (!element || document.visibilityState === "hidden") return;
+      const now = Date.now();
+      if (!deadline || now < checkedAt) {
+        checkedAt = now;
+        const currentKey = dayKey(new Date(now));
+        sessionMatches = currentKey === sessionDay;
+        deadline = nextParisMidnight(now, currentKey).getTime();
+      }
+      if (!sessionMatches || now >= deadline) {
+        if (!element.querySelector("a")) {
+          element.textContent = "Nouveau défi disponible : ";
+          const link = document.createElement("a");
+          link.href = window.location.href;
+          link.textContent = "ouvrir le défi du jour";
+          element.append(link);
+        }
+        return;
+      }
+      element.textContent = formatCountdown(deadline - now);
     };
-
-    const start = () => {
-      update();
+    const onVisibilityChange = () => {
+      if (document.visibilityState !== "hidden") {
+        deadline = 0;
+        update();
+      }
+    };
+    const stop = () => {
       window.clearInterval(timer);
+      timer = 0;
+      document.removeEventListener("visibilitychange", onVisibilityChange);
+    };
+    const start = () => {
+      stop();
+      if (!element) return;
+      deadline = 0;
+      update();
+      document.addEventListener("visibilitychange", onVisibilityChange);
       timer = window.setInterval(update, 1000);
     };
-
-    const stop = () => window.clearInterval(timer);
-
     return { update, start, stop };
   };
 
@@ -128,61 +146,70 @@
     return (start + selectionStep(length, namespace)) % length;
   };
 
+  // Un calendrier continu depuis une date fixe : chaque jour réutilise l'historique réel du calcul.
+  // Le cache est borné et ne change pas le résultat après un redémarrage.
+  const dailyCalendars = new Map();
+  const dailyEpoch = Date.UTC(1970, 0, 1);
+  const dailyMilliseconds = 86400000;
   const selectDailyItem = (pool, key, options = {}) => {
-    const items = Array.isArray(pool) ? pool.filter(Boolean) : [];
-    if (!items.length) return null;
-    if (items.length <= 1) return items[0];
-
-    const {
-      namespace = "dle",
-      minGapDays = 10,
-      getId = (item) => item?.id || item?.slug || item?.characterSlug || ""
-    } = options;
-    const safeGap = Math.max(0, Number.parseInt(minGapDays, 10) || 0);
-    const itemId = (item) => String(getId(item) || "").trim();
-    const previousKeys = [];
-    let cursor = key;
-    for (let offset = 0; offset < safeGap; offset += 1) {
-      cursor = previousDayKey(cursor);
-      previousKeys.unshift(cursor);
+    const { namespace = "dle", minGapDays = 10, previousTargets = [],
+      getId = (item) => item?.id || item?.slug || item?.characterSlug || "" } = options;
+    const byId = new Map();
+    for (const item of Array.isArray(pool) ? pool : []) {
+      if (!item) continue;
+      const id = String(getId(item) || "").trim();
+      if (id && !byId.has(id)) byId.set(id, item);
     }
-
-    const recentIds = [];
-    const chooseForKey = (selectionKey) => {
-      const blocked = new Set(safeGap ? recentIds.slice(-safeGap) : []);
-      const start = baseDailyIndex(selectionKey, items.length, namespace);
-      const step = selectionStep(items.length, `${namespace}:${selectionKey}:walk`);
-
-      for (let offset = 0; offset < items.length; offset += 1) {
-        const candidate = items[(start + offset * step) % items.length];
-        const candidateId = itemId(candidate);
-        if (!candidateId || !blocked.has(candidateId)) {
-          return candidate;
-        }
+    const ids = [...byId.keys()].sort();
+    if (!ids.length) return null;
+    const timestamp = Date.parse(key + "T00:00:00Z");
+    if (!Number.isFinite(timestamp) || new Date(timestamp).toISOString().slice(0, 10) !== key || timestamp < dailyEpoch) {
+      throw new Error("invalid_daily_date");
+    }
+    const dayIndex = Math.floor((timestamp - dailyEpoch) / dailyMilliseconds);
+    const gap = Math.max(0, Number.parseInt(minGapDays, 10) || 0);
+    const availability = ids.map((id) => String(byId.get(id).availableFrom || ""));
+    const overrides = new Map(previousTargets.filter((entry) => entry.day <= key && byId.has(entry.target)).map((entry) => [entry.day, entry.target]));
+    const signature = JSON.stringify([namespace, gap, ids, availability, [...overrides].sort()]);
+    let calendar = dailyCalendars.get(signature);
+    if (!calendar) {
+      if (dailyCalendars.size >= 8) dailyCalendars.delete(dailyCalendars.keys().next().value);
+      calendar = { selected: [], lastSeen: new Map() };
+      dailyCalendars.set(signature, calendar);
+    }
+    for (let day = calendar.selected.length; day <= dayIndex; day++) {
+      const date = new Date(dailyEpoch + day * dailyMilliseconds).toISOString().slice(0, 10);
+      const eligible = ids.filter((id, index) => !availability[index] || availability[index] <= date);
+      if (!eligible.length) { calendar.selected.push(null); continue; }
+      const start = baseDailyIndex(date, eligible.length, namespace);
+      const step = selectionStep(eligible.length, namespace + ":" + date + ":walk");
+      let chosen = null;
+      let oldest = Infinity;
+      for (let offset = 0; offset < eligible.length; offset++) {
+        const id = eligible[(start + offset * step) % eligible.length];
+        const last = calendar.lastSeen.get(id) ?? -Infinity;
+        // Exclure les dix jours précédents, donc retour au plus tôt à J+11.
+        if (day - last > gap) { chosen = id; break; }
+        // Catalogue trop petit : retenir la cible absente depuis le plus longtemps.
+        if (last < oldest) { oldest = last; chosen = id; }
       }
-
-      return items[start];
-    };
-
-    for (const previousKey of previousKeys) {
-      const previous = chooseForKey(previousKey);
-      const previousId = itemId(previous);
-      if (previousId) recentIds.push(previousId);
+      if (overrides.has(date) && eligible.includes(overrides.get(date))) chosen = overrides.get(date);
+      calendar.selected.push(chosen);
+      calendar.lastSeen.set(chosen, day);
     }
-
-    return chooseForKey(key);
+    return byId.get(calendar.selected[dayIndex]) || null;
   };
 
-  const createWins = ({ gameKey, foundCountEl, voterKey }) => {
+  const createWins = ({ gameKey, foundCountEl, voterKey, sessionDay = dayKey() }) => {
     const getVoterId = () => {
       try {
-        const existing = localStorage.getItem(voterKey);
+        const existing = globalThis.KROSMOZ.safeStorage.getItem(voterKey);
         if (existing) return existing;
 
         const generated = window.crypto && typeof window.crypto.randomUUID === "function"
           ? window.crypto.randomUUID()
           : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}-${Math.random().toString(36).slice(2)}`;
-        localStorage.setItem(voterKey, generated);
+        globalThis.KROSMOZ.safeStorage.setItem(voterKey, generated);
         return generated;
       } catch {
         return "";
@@ -194,13 +221,13 @@
       const formattedCount = Number.isFinite(count)
         ? new Intl.NumberFormat("fr-FR").format(Math.max(0, count))
         : "--";
-      foundCountEl.textContent = `${formattedCount} personnes ont déjà trouvé aujourd'hui !`;
+      foundCountEl.textContent = `${formattedCount} personnes ont déjà trouvé pour ce défi !`;
     };
 
     const refreshFoundCount = async () => {
       if (!foundCountEl) return;
       try {
-        const params = new URLSearchParams({ game: gameKey });
+        const params = new URLSearchParams({ game: gameKey, day: sessionDay });
         const response = await fetch(`/api/dle-wins?${params.toString()}`, { cache: "no-store" });
         if (!response.ok) throw new Error("dle_wins_state_failed");
         const payload = await response.json();
@@ -220,6 +247,7 @@
           headers: { "content-type": "application/json" },
           body: JSON.stringify({
             game: gameKey,
+            day: sessionDay,
             voterId,
             target: targetSlug,
             attempts
@@ -240,8 +268,8 @@
     return { getVoterId, setFoundCount, refreshFoundCount, sendWin };
   };
 
-  const createStats = ({ prefix, statsVersion, bestLabel, getTargetSlug, getDayExtra }) => {
-    const storageKey = () => `${prefix}:${dayKey()}`;
+  const createStats = ({ prefix, statsVersion, bestLabel, getTargetSlug, getDayExtra, sessionDay = dayKey() }) => {
+    const storageKey = () => `${prefix}:${sessionDay}`;
     const statsKey = () => `${prefix}:stats:${statsVersion}`;
 
     const defaultStats = () => ({
@@ -250,24 +278,24 @@
 
     const loadStats = () => {
       try {
-        const stats = JSON.parse(localStorage.getItem(statsKey()) || "null");
+        const stats = JSON.parse(globalThis.KROSMOZ.safeStorage.getItem(statsKey()) || "null");
         if (!stats || typeof stats !== "object" || !stats.days || typeof stats.days !== "object") {
           return defaultStats();
         }
         return stats;
       } catch {
-        localStorage.removeItem(statsKey());
+        globalThis.KROSMOZ.safeStorage.removeItem(statsKey());
         return defaultStats();
       }
     };
 
     const saveStats = (stats) => {
-      localStorage.setItem(statsKey(), JSON.stringify(stats));
+      globalThis.KROSMOZ.safeStorage.setItem(statsKey(), JSON.stringify(stats));
     };
 
     const recordPlayed = () => {
       const stats = loadStats();
-      const key = dayKey();
+      const key = sessionDay;
       stats.days[key] = {
         ...(stats.days[key] || {}),
         played: true,
@@ -279,7 +307,7 @@
 
     const recordWin = (attempts) => {
       const stats = loadStats();
-      const key = dayKey();
+      const key = sessionDay;
       const current = stats.days[key] || {};
       stats.days[key] = {
         ...current,
@@ -306,7 +334,7 @@
         : 0;
 
       let streak = 0;
-      let cursor = dayKey();
+      let cursor = sessionDay;
       while (stats.days?.[cursor]?.won) {
         streak += 1;
         cursor = previousDayKey(cursor);
@@ -433,6 +461,91 @@
     return Math.max(1, Math.floor((current - start) / 86400000) + 1);
   };
 
+  const dialogStack = [];
+  const inertState = new Map();
+  const syncDialogBackground = () => {
+    for (const [element, inert] of inertState) element.inert = inert;
+    inertState.clear();
+    let branch = dialogStack.at(-1)?.wrapper;
+    while (branch && branch !== document.body) {
+      for (const sibling of branch.parentElement?.children || []) {
+        if (sibling === branch) continue;
+        inertState.set(sibling, sibling.inert);
+        sibling.inert = true;
+      }
+      branch = branch.parentElement;
+    }
+  };
+  const dialogControls = (element) => [...element.querySelectorAll('a[href], button, input, select, textarea, [tabindex], [contenteditable="true"]')]
+    .filter((item) => item.tabIndex >= 0 && !item.matches(":disabled") && !item.closest("[hidden], [inert]") && item.getClientRects().length);
+  const focusDialog = (entry) => {
+    const target = dialogControls(entry.element)[0];
+    if (target) target.focus();
+    else {
+      entry.element.setAttribute("tabindex", "-1");
+      entry.element.focus();
+    }
+  };
+  const handleDialogKey = (event) => {
+    const entry = dialogStack.at(-1);
+    if (!entry) return;
+    if (event.key === "Escape") {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      entry.close();
+    } else if (event.key === "Tab") {
+      const controls = dialogControls(entry.element);
+      const index = controls.indexOf(document.activeElement);
+      if (!controls.length || index < 0 || (event.shiftKey ? index === 0 : index === controls.length - 1)) {
+        event.preventDefault();
+        if (controls.length) controls[event.shiftKey ? controls.length - 1 : 0].focus();
+        else focusDialog(entry);
+      }
+    }
+  };
+  const containDialogFocus = (event) => {
+    const entry = dialogStack.at(-1);
+    if (entry && !entry.element.contains(event.target)) focusDialog(entry);
+  };
+  const createDialog = (wrapper, bodyClass, onClose) => {
+    let entry;
+    const close = () => {
+      if (!entry) return;
+      const index = dialogStack.indexOf(entry);
+      const wasTop = index === dialogStack.length - 1;
+      dialogStack.splice(index, 1);
+      wrapper.hidden = true;
+      document.body.classList.remove(bodyClass);
+      syncDialogBackground();
+      if (entry.tabindex === null) entry.element.removeAttribute("tabindex");
+      else entry.element.setAttribute("tabindex", entry.tabindex);
+      const previous = entry.previous;
+      entry = null;
+      if (!dialogStack.length) {
+        document.removeEventListener("keydown", handleDialogKey, true);
+        document.removeEventListener("focusin", containDialogFocus, true);
+      }
+      if (wasTop) {
+        if (previous?.isConnected && !previous.closest("[hidden], [inert]") && !previous.matches(":disabled")) previous.focus();
+        else if (dialogStack.length) focusDialog(dialogStack.at(-1));
+      }
+      onClose?.();
+    };
+    const open = () => {
+      if (!wrapper || entry) return;
+      const element = wrapper.querySelector('[role="dialog"]') || wrapper;
+      entry = { wrapper, element, previous: document.activeElement, tabindex: element.getAttribute("tabindex"), close };
+      wrapper.hidden = false;
+      document.body.classList.add(bodyClass);
+      dialogStack.push(entry);
+      syncDialogBackground();
+      document.addEventListener("keydown", handleDialogKey, true);
+      document.addEventListener("focusin", containDialogFocus, true);
+      focusDialog(entry);
+    };
+    return { open, close };
+  };
+
   const createShareModal = ({ createShareCard, shareText, downloadName, shareImageOnly = false, elements }) => {
     const {
       shareModal,
@@ -446,6 +559,7 @@
     } = elements;
     let generatedShareBlob = null;
     let generatedShareUrl = "";
+    const dialog = createDialog(shareModal, "dle-share-modal-open");
 
     const setStatus = (message) => {
       if (shareStatus) shareStatus.textContent = message;
@@ -479,17 +593,14 @@
 
     const openShareModal = async () => {
       if (!shareModal) return;
-      shareModal.hidden = false;
-      document.body.classList.add("dle-share-modal-open");
+      dialog.open();
       setStatus("Création de la fiche...");
       await ensureShareCard();
-      shareModal.querySelector("button")?.focus();
     };
 
     const closeShareModal = () => {
       if (!shareModal) return;
-      shareModal.hidden = true;
-      document.body.classList.remove("dle-share-modal-open");
+      dialog.close();
     };
 
     const downloadShareCard = () => {
@@ -513,7 +624,7 @@
           textarea.setAttribute("readonly", "");
           textarea.style.position = "fixed";
           textarea.style.top = "-999px";
-          document.body.append(textarea);
+          (shareModal && !shareModal.hidden ? shareModal.querySelector('[role="dialog"]') || shareModal : document.body).append(textarea);
           textarea.select();
           document.execCommand("copy");
           textarea.remove();
@@ -610,7 +721,7 @@
   };
 
   const createWinModal = ({ winModal, winClose, winCloseButtons, countdown, share }) => {
-    let lastFocusedElement = null;
+    const dialog = createDialog(winModal, "dle-modal-open", () => countdown?.stop());
     const closeButtons =
       winCloseButtons && winCloseButtons.length ? [...winCloseButtons] : [winClose].filter(Boolean);
 
@@ -618,22 +729,12 @@
       if (!winModal) return;
       share?.reset();
       fill();
-      lastFocusedElement =
-        document.activeElement instanceof HTMLElement
-          ? document.activeElement
-          : null;
-      winModal.hidden = false;
-      document.body.classList.add("dle-modal-open");
-      closeButtons[0]?.focus();
+      dialog.open();
     };
 
     const close = () => {
       if (!winModal) return;
-      winModal.hidden = true;
-      document.body.classList.remove("dle-modal-open");
-      countdown?.stop();
-      lastFocusedElement?.focus();
-      lastFocusedElement = null;
+      dialog.close();
     };
 
     const bind = () => {
@@ -666,6 +767,7 @@
     createStats,
     createShareModal,
     createWinModal,
+    createDialog,
     canvas
   };
 })();

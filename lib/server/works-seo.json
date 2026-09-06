@@ -1,0 +1,356 @@
+[
+  {
+    "slug": "island-of-wakfu",
+    "title": "Islands of Wakfu",
+    "description": "Un jeu situé 10 000 ans avant l'ère des Douze, explorant les origines du peuple Éliatrope et les prémices du Krosmoz.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/island-of-wakfu.webp"
+  },
+  {
+    "slug": "goultard-le-barbare",
+    "title": "Goultard le Barbare",
+    "description": "La chute d'un guerrier Iop légendaire. Possédé par Médoroziam après le massacre de sa famille, Goultard devient Dark Vlad.",
+    "image": "https://univers-krosmoz.fr/assets/personnages/GOULTARD.webp"
+  },
+  {
+    "slug": "hyrkul-le-tendancieux",
+    "title": "Hyrkul le Tendancieux",
+    "description": "Lukryh, rejeté par les siens, trouve refuge à Brâkmar où il devient le champion d'une cité impitoyable pendant la Guerre des Cités.",
+    "image": "https://univers-krosmoz.fr/assets/personnages/HYRKUL.webp"
+  },
+  {
+    "slug": "cire-momore",
+    "title": "Cire Momore",
+    "description": "Gustav Bauer, peintre de la reine Éphèdre, tombe amoureux de sa fille Lysmée. Leur amour interdit conduit à la naissance du gardien maudit Cire Momore.",
+    "image": "https://univers-krosmoz.fr/assets/personnages/cire-momore.webp"
+  },
+  {
+    "slug": "dofus-monster-dragon-cochon",
+    "title": "Dofus Monster - Le Dragon Cochon",
+    "description": "Le Dragon Cochon protège les siens en créant un refuge souterrain, mais l'arrivée d'un jeune Sacrieur transforme l'asile en tragédie.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/dofus-monster-dragon-cochon.webp"
+  },
+  {
+    "slug": "dofus-monster-sphincter-cell",
+    "title": "Dofus Monster - Sphincter Cell",
+    "description": "Sphincter Cell se rebelle contre Ali Grothor, tyran des égouts de Bonta. Sa quête pour libérer les rats le mènera jusqu'aux Lunettes Trois Dés.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/dofus-monster-sphincter-cell.webp"
+  },
+  {
+    "slug": "kerubim",
+    "title": "Kérubim",
+    "description": "Kérubim Crépin infiltre Lombrocorp pour une mission périlleuse, mettant à l'épreuve son expérience d'aventurier légendaire d'Astrub.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/kerubim.webp"
+  },
+  {
+    "slug": "dofus-monster-chene-mou",
+    "title": "Dofus Monster - Le Chêne Mou",
+    "description": "Un arbre se déracine pour sauver une enfant en danger, mais un Rubis Fertile le consume et le transforme en gardien immortel de la forêt d'Amakna.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/dofus-monster-chene-mou.webp"
+  },
+  {
+    "slug": "dofus-monster-chevalier-noir",
+    "title": "Dofus Monster - Le Chevalier Noir",
+    "description": "Cinq frères adoptés, des Tourmenteurs forgés par leur père. La chute d'une famille qui transforma Ténèbre en Chevalier Noir.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/dofus-monster-chevalier-noir.webp"
+  },
+  {
+    "slug": "dofus-monster-nomekop",
+    "title": "Dofus Monster - Nomekop",
+    "description": "Un jeune Ecaflip prêt à tout pour gagner le cœur de sa bien-aimée, une compétition truquée, deux ans de captivité et la naissance du chef des Bandits de Cania.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/dofus-monster-nomekop.webp"
+  },
+  {
+    "slug": "ogrest-episodes-1-a-8",
+    "title": "Ogrest - Épisodes 1 à 8",
+    "description": "Le premier contact d'Ogrest avec un Dofus Primordial, l'amour pour Dathura, et le début d'une chute orchestrée par la Fratrie des Oubliés.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/ogrest-tome-1.webp"
+  },
+  {
+    "slug": "dofus-arena",
+    "title": "Dofus Arena",
+    "description": "L'histoire des Démons des Heures, de l'Hormonde et des arènes intemporelles.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/dofus-arena.webp"
+  },
+  {
+    "slug": "krosmaga",
+    "title": "Krosmaga",
+    "description": "Le jeu divin imaginé par Ecaflip où les dieux s'affrontent à travers les légendes du Krosmoz.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/krosmaga.webp"
+  },
+  {
+    "slug": "dofus-monster-zatoishwan",
+    "title": "Dofus Monster - Zatoishwan",
+    "description": "Dans l'Hormonde, dimension intemporelle gouvernée par les Démons des Heures, des guerriers de toutes les époques s'affrontent sans fin.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/dofus-monster-zatoishwan.webp"
+  },
+  {
+    "slug": "dofus-monster-brumen-tinctorias",
+    "title": "Dofus Monster - Brumen Tinctorias",
+    "description": "Brumen Tinctorias, guérisseur de génie, est prêt à tout pour ressusciter celle qu'il aimait, quitte à devenir l'un des criminels les plus recherchés des Landes de Sidimote.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/dofus-monster-brumen-tinctorias.webp"
+  },
+  {
+    "slug": "dofus-pets",
+    "title": "Dofus Pets",
+    "description": "Le jeu mobile dédié aux familiers de l'univers DOFUS, mêlant collection, élevage et combats dans des arènes colorées.'univers DOFUS.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/dofus-pets.webp"
+  },
+  {
+    "slug": "dofus-monster-firefoux",
+    "title": "Dofus Monster - Firefoux",
+    "description": "Deux frères manipulés par un père paranoïaque et un fantôme vengeur. Bob refuse de devenir l'instrument d'une guerre qu'il n'a pas choisie.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/dofus-monster-firefoux.webp"
+  },
+  {
+    "slug": "dofus-manga",
+    "title": "Dofus - Manga",
+    "description": "Arty, un jeune berger Féca qui ignore être un dragon né du Dofus Pourpre, est entraîné dans une guerre qui embrasera Bonta, Brâkmar et le panthéon.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/dofus-manga-showcase.webp"
+  },
+  {
+    "slug": "dofus-aux-tresors-kerubim",
+    "title": "Dofus aux trésors de Kérubim",
+    "description": "Kerubim Crépin, vieil Ecaflip installé à Astrub avec Joris, raconte ses souvenirs d'aventures à travers les objets de sa boutique.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/dofus-aux-tresors-kerubim.webp"
+  },
+  {
+    "slug": "dofus-le-film",
+    "title": "Dofus le film",
+    "description": "L'histoire de Joris et la découverte de ses véritables origines. Entre le Dofus Ébène, Julith, Jahash et la cité de Bonta.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/dofus-le-film.webp"
+  },
+  {
+    "slug": "welsh-shedar",
+    "title": "Welsh & Shedar",
+    "description": "Une prophétie ancienne, une reine tyrannique, un dragon noir et un jeune cuisinier lié au destin du Monde des Douze.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/welsh-shedar.webp"
+  },
+  {
+    "slug": "dofus-mmo",
+    "title": "Dofus",
+    "description": "Le MMORPG DOFUS, point d'entrée majeur de l'Âge des Dofus.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/dofus-mmo-showcase.webp"
+  },
+  {
+    "slug": "julith-jahash-bd",
+    "title": "La BD officielle du film DOFUS - Julith & Jahash 1/2",
+    "description": "Le MMORPG fondateur du Krosmoz, où des millions d'aventuriers parcourent le Monde des Douze en quête des légendaires Dofus.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/dofus-bd-julith-jahash.webp"
+  },
+  {
+    "slug": "les-dessous-de-dofus",
+    "title": "Les Dessous de Dofus",
+    "description": "Le quotidien des habitants de Bonta avant le retour de Julith : Jahash, Bakara, Khan Karkass, Joris et Kerubim dans des situations ordinaires et souvent humoristiques.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/les-dessous-de-dofus.webp"
+  },
+  {
+    "slug": "dofus-monster-moon",
+    "title": "Dofus Monster - Moon",
+    "description": "Un jeune singe insouciant, un marteau magique volé, une prophétie absurde et la naissance involontaire du souverain de l'île de Moon.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/dofus-monster-moon.webp"
+  },
+  {
+    "slug": "pandala",
+    "title": "Pandala",
+    "description": "L’histoire de Pandhravan, jeune Pandawa marqué par la destruction de son village, sa quête de vengeance et son apprentissage auprès de Pandawasta puis Moon.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/pandala.webp"
+  },
+  {
+    "slug": "dofus-monster-wa-wabbit",
+    "title": "Dofus Monster - Wa Wabbit",
+    "description": "Bouwfe, un Wabbit ambitieux, détourne une prophétie pour prendre le pouvoir. Meurtre, trahison et tyrannie sur l'île aux Wabbits.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/dofus-monster-wa-wabbit.webp"
+  },
+  {
+    "slug": "dofus-monster-koulosse",
+    "title": "Dofus Monster - Koulosse",
+    "description": "Un mensonge devenu légende : un Koalak fusionné avec un Craqueleur donne naissance au gardien terrifiant de la Montagne des Koalaks.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/dofus-monster-koulosse.webp"
+  },
+  {
+    "slug": "ogrest-episodes-9-a-24",
+    "title": "Ogrest - Épisodes 9 à 24",
+    "description": "La disparition de Dathura pousse Ogrest à quitter son île. Seul à Bonta, il découvre un monde qu'il ne connaît pas.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/ogrest-tome-2.webp"
+  },
+  {
+    "slug": "one-more-gate",
+    "title": "One More Gate: A Wakfu Legend",
+    "description": "Au cours de son existence, Oropo se retrouve prisonnier d’un monde inconnu, isolé de celui auquel il appartient et incapable de rejoindre Echo.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/one-more-gate-showcase.webp"
+  },
+  {
+    "slug": "noximilien-horloger",
+    "title": "Wakfu - Noximilien l'Horloger",
+    "description": "OAV consacré à la chute de Noximilien Colxen et à la naissance de Nox.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/noximilien-horloger.webp"
+  },
+  {
+    "slug": "ogrest-episodes-25-a-35",
+    "title": "Ogrest - Épisodes 25 à 35",
+    "description": "Le tournoi de Frigost : Ogrest devient le champion de Ramona face à la Fratrie, sans comprendre qu'il accomplit leur plan.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/ogrest-tome-3.webp"
+  },
+  {
+    "slug": "ogrest-episodes-36-a-43",
+    "title": "Ogrest - Épisodes 36 à 43",
+    "description": "Après 123 ans dans la glace, Ogrest se réveille dans un monde qui le considère comme un monstre. Récupérant les Dofus un par un, il prépare sans le savoir le Chaos.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/ogrest-tome-4.webp"
+  },
+  {
+    "slug": "ogrest-episodes-44-a-52",
+    "title": "Ogrest - Épisodes 44 à 52",
+    "description": "Les six Dofus Primordiaux sont réunis. Ogrest affronte les dieux, Dathura est perdue, et le Chaos qui redessinera le monde commence.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/ogrest-tome-5.webp"
+  },
+  {
+    "slug": "corbeau-noir",
+    "title": "Le Corbeau Noir",
+    "description": "Kabrok, aventurier vieillissant, voit sa vie basculer quand Korvus, le premier Corbeau Noir, réapparaît pour un ultime duel.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/le-corbeau-noir.webp"
+  },
+  {
+    "slug": "justice",
+    "title": "Justice",
+    "description": "Junior, fils du Chevalier Justice, cherche l'attention d'un père toujours absent, jusqu'au jour où il doit lui sauver la vie.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/justice.webp"
+  },
+  {
+    "slug": "wakfu-mmo",
+    "title": "Wakfu",
+    "description": "Le MMORPG qui prolonge l'histoire de la série animée, dans un Monde des Douze marqué par le Chaos d'Ogrest.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/wakfu-mmo-showcase.webp"
+  },
+  {
+    "slug": "remington",
+    "title": "Remington",
+    "description": "Remington et Grany Smisse, deux frères roublards, affrontent Ush Galesh et partent en quête d'une malédiction.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/remington.webp"
+  },
+  {
+    "slug": "maskemane",
+    "title": "Maskemane",
+    "description": "Le dernier survivant d'un clan de Zobals massacrés, Maskemane protège trois masques sacrés face à Kouto Smisse.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/maskemane.webp"
+  },
+  {
+    "slug": "ogrest-la-legende",
+    "title": "Ogrest la Legende",
+    "description": "Alibert raconte à Yugo et Az les origines bouleversantes de l'ogre dont les larmes changeront le monde à jamais.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/ogrest-la-legende.webp"
+  },
+  {
+    "slug": "wakfu-saison-1",
+    "title": "Wakfu - Saison 1",
+    "description": "Yugo découvre ses pouvoirs d'Éliatrope et forme la Confrérie du Tofu pour affronter Nox, un Xélor prêt à tout pour remonter le temps.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/wakfu-saison-1.webp"
+  },
+  {
+    "slug": "wakfu-gardiens-1",
+    "title": "Wakfu les Gardiens",
+    "description": "Jeu d'action se déroulant après la saison 1, où les joueurs protègent le Monde des Douze en incarnant des Gardiens.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/wakfu-les-gardiens.webp"
+  },
+  {
+    "slug": "tangomango",
+    "title": "Tangomango",
+    "description": "Elaine et Encre Noire, deux rêveurs pirates, découvrent que leur épave renferme le secret d'un Vovodoun.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/tangomango.webp"
+  },
+  {
+    "slug": "mini-wakfu",
+    "title": "Mini Wakfu",
+    "description": "Vingt-sept courtes aventures de la Confrérie du Tofu entre les grandes étapes du premier voyage de Yugo à travers le Monde des Douze.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/mini-wakfu-showcase.webp"
+  },
+  {
+    "slug": "wakfu-saison-2",
+    "title": "Wakfu - Saison 2",
+    "description": "Yugo rencontre Qilby et découvre les secrets enfouis des Éliatropes, entre mémoire absolue, dragons primitifs et trahisons.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/wakfu-saison-2.webp"
+  },
+  {
+    "slug": "wakfu-oav-livre-1",
+    "title": "Wakfu - Livre 1",
+    "description": "Le Trône de Glace : Amalia doit épouser le Comte Harebourg pour sauver son peuple, tandis que Yugo affronte ses sentiments et la montée des eaux.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/wakfu-oav-livre-1.webp"
+  },
+  {
+    "slug": "wakfu-oav-livre-2",
+    "title": "Wakfu - Livre 2",
+    "description": "Ush et la Dimension Écaflip : la Confrérie du Tofu poursuit la quête des six Dofus Éliatropes dans les méandres du dieu du hasard.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/wakfu-oav-livre-2-showcase.webp"
+  },
+  {
+    "slug": "wakfu-oav-livre-3",
+    "title": "Wakfu - Livre 3",
+    "description": "Le dénouement au Mont Zinit : l'affrontement final contre Ogrest pour mettre fin au Chaos qui noie le Monde des Douze.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/wakfu-oav-livre-3-showcase.webp"
+  },
+  {
+    "slug": "wakfu-gardiens-2",
+    "title": "Wakfu les Gardiens 2",
+    "description": "Suite du jeu d'action placé après la saison 2, avec de nouveaux Gardiens et de nouvelles menaces à affronter.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/wakfu-les-gardiens-2.webp"
+  },
+  {
+    "slug": "wakfu-manga",
+    "title": "Wakfu - Manga",
+    "description": "Manga WAKFU ajouté dans la chronologie des œuvres.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/wakfu-manga-showcase.webp"
+  },
+  {
+    "slug": "wakfu-saison-3",
+    "title": "Wakfu - Saison 3",
+    "description": "Yugo fait face à Oropo et à la Fratrie des Oubliés, une saison qui interroge le poids des héros, leurs erreurs et leurs choix.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/wakfu-saison-3.webp"
+  },
+  {
+    "slug": "wakfu-oav-oropo",
+    "title": "Wakfu - OAV Oropo",
+    "description": "OAV consacré à Oropo, à la Fratrie et à la bataille pour l'Éliacube.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/wakfu-oav-oropo.webp"
+  },
+  {
+    "slug": "wakfu-saison-4",
+    "title": "Wakfu - Saison 4",
+    "description": "L'Ingloriom est en ruines, les dieux ont disparu, et les Nécromes menacent de consumer tout le Wakfu du Monde des Douze.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/wakfu-saison-4.webp"
+  },
+  {
+    "slug": "wakfu-saison-5",
+    "title": "Wakfu - Saison 5",
+    "description": "Yugo, Amalia et la Confrérie du Tofu affrontent le Comte Harebourg dans une ultime épreuve au cœur du Royaume Sadida.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/wakfu-saison-5.webp"
+  },
+  {
+    "slug": "wakfu-la-grande-vague",
+    "title": "Wakfu - La Grande Vague",
+    "description": "Yugo et Amalia, désormais souverains, doivent faire face à Grougalorasalar et à la puissance démesurée des Dofus.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/wakfu-grande-vague-showcase.webp"
+  },
+  {
+    "slug": "waven-jeu",
+    "title": "Waven",
+    "description": "Le RPG tactique WAVEN œuvre une nouvelle ère maritime du Monde des Douze.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/waven-jeu.webp"
+  },
+  {
+    "slug": "savara",
+    "title": "Savara",
+    "description": "Jeu rogue-lite d'arènes orchestré par le Dieu Iop dans les profondeurs d'Iopabagar.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/savara-showcase.webp"
+  },
+  {
+    "slug": "lancedur",
+    "title": "Lancedur",
+    "description": "L'ultime aventure de Lance Dur, vieux héros marqué par Ereboria.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/lancedur.webp"
+  },
+  {
+    "slug": "bestiale",
+    "title": "Bestiale",
+    "description": "Yrehn protège l'Élante, joyau d'une île oubliée, face à la convoitise de Karn.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/bestiale.webp"
+  }
+]

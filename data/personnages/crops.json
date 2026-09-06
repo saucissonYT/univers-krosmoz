@@ -1047,10 +1047,10 @@
     "slug": "lotie",
     "type": "personnage",
     "name": "Lotie",
-    "image": "../../assets/personnages/cartes/mica.webp",
-    "objectPosition": "55% 50% !important",
-    "scale": 1.4,
-    "hoverScale": 1.505
+    "image": "../../assets/personnages/cartes/lotie.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
   },
   {
     "slug": "lou",
@@ -1461,10 +1461,10 @@
     "slug": "prysmaradoth",
     "type": "personnage",
     "name": "Prysmaradoth",
-    "image": "../../assets/regions/incarnam/incarnam.webp",
-    "objectPosition": "35% 50% !important",
-    "scale": 1.21,
-    "hoverScale": 1.301
+    "image": "../../assets/personnages/cartes/prysmaradoth.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
   },
   {
     "slug": "qilby",
@@ -1933,5 +1933,509 @@
     "objectPosition": "0% 50% !important",
     "scale": 1.4,
     "hoverScale": 1.505
+  },
+  {
+    "slug": "alibert",
+    "type": "personnage",
+    "name": "Alibert",
+    "image": "../../assets/personnages/cartes/alibert.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "allister",
+    "type": "personnage",
+    "name": "Allister",
+    "image": "../../assets/personnages/cartes/allister.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "armant-sheran-sharm",
+    "type": "personnage",
+    "name": "Armant Sheran Sharm",
+    "image": "../../assets/personnages/cartes/armant-sheran-sharm.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "balance-krosmique",
+    "type": "personnage",
+    "name": "Balance Krosmique",
+    "image": "../../assets/personnages/cartes/balance-krosmique.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "belladone",
+    "type": "personnage",
+    "name": "Belladone",
+    "image": "../../assets/personnages/cartes/belladone.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "biste",
+    "type": "personnage",
+    "name": "Biste",
+    "image": "../../assets/personnages/cartes/biste.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "brumen-tinctorias",
+    "type": "personnage",
+    "name": "Brumen Tinctorias",
+    "image": "../../assets/personnages/cartes/brumen-tinctorias.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "cadence",
+    "type": "personnage",
+    "name": "Cadence",
+    "image": "../../assets/personnages/cartes/cadence.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "chaille",
+    "type": "personnage",
+    "name": "Chaille",
+    "image": "../../assets/personnages/cartes/chaille.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "chene-mou",
+    "type": "personnage",
+    "name": "Chêne Mou",
+    "image": "../../assets/personnages/cartes/chene-mou.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "chevalier-feuille",
+    "type": "personnage",
+    "name": "Chevalier Feuille",
+    "image": "../../assets/personnages/cartes/chevalier-feuille.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "chevalier-flamme",
+    "type": "personnage",
+    "name": "Chevalier Flamme",
+    "image": "../../assets/personnages/cartes/chevalier-flamme.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "chevalier-goutte",
+    "type": "personnage",
+    "name": "Chevalier Goutte",
+    "image": "../../assets/personnages/cartes/chevalier-goutte.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "chevalier-justice",
+    "type": "personnage",
+    "name": "Chevalier Justice",
+    "image": "../../assets/personnages/cartes/chevalier-justice.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "chevalier-nuage",
+    "type": "personnage",
+    "name": "Chevalier Nuage",
+    "image": "../../assets/personnages/cartes/chevalier-nuage.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "chevalier-tenebres",
+    "type": "personnage",
+    "name": "Chevalier Ténèbres",
+    "image": "../../assets/personnages/cartes/chevalier-tenebres.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "chibi",
+    "type": "personnage",
+    "name": "Chibi",
+    "image": "../../assets/personnages/cartes/chibi.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "cire-momore",
+    "type": "personnage",
+    "name": "Cire Momore",
+    "image": "../../assets/personnages/cartes/cire-momore.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "corbeau-noir",
+    "type": "personnage",
+    "name": "Corbeau Noir",
+    "image": "../../assets/personnages/cartes/corbeau-noir.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "crocoburio",
+    "type": "personnage",
+    "name": "Crocoburio",
+    "image": "../../assets/personnages/cartes/crocoburio.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "croulaklakoss",
+    "type": "personnage",
+    "name": "Croulaklakoss",
+    "image": "../../assets/personnages/cartes/croulaklakoss.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "dieu-xelor",
+    "type": "personnage",
+    "name": "Dieu Xélor",
+    "image": "../../assets/personnages/cartes/dieu-xelor.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "dodge",
+    "type": "personnage",
+    "name": "Dodge",
+    "image": "../../assets/personnages/cartes/dodge.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "frida-mofette",
+    "type": "personnage",
+    "name": "Frida Mofette",
+    "image": "../../assets/personnages/cartes/frida-mofette.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "gresgaoulian",
+    "type": "personnage",
+    "name": "Gresgaoulian",
+    "image": "../../assets/personnages/cartes/gresgaoulian.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "hazieff-taroun",
+    "type": "personnage",
+    "name": "Hazieff Taroun",
+    "image": "../../assets/personnages/cartes/hazieff-taroun.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "helioboros",
+    "type": "personnage",
+    "name": "Helioboros",
+    "image": "../../assets/personnages/cartes/helioboros.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "helsephine",
+    "type": "personnage",
+    "name": "Helséphine",
+    "image": "../../assets/personnages/cartes/helsephine.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "henual",
+    "type": "personnage",
+    "name": "Henual",
+    "image": "../../assets/personnages/cartes/henual.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "julith-abigor",
+    "type": "personnage",
+    "name": "Julith Abigor",
+    "image": "../../assets/personnages/cartes/julith-abigor.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "kabrok",
+    "type": "personnage",
+    "name": "Kabrok",
+    "image": "../../assets/personnages/cartes/kabrok.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "kali",
+    "type": "personnage",
+    "name": "Kali",
+    "image": "../../assets/personnages/cartes/kali.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "kanigroula",
+    "type": "personnage",
+    "name": "Kanigroula",
+    "image": "../../assets/personnages/cartes/kanigroula.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "korbax",
+    "type": "personnage",
+    "name": "Korbax",
+    "image": "../../assets/personnages/cartes/korbax.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "les-miss-moches",
+    "type": "personnage",
+    "name": "Les Miss Moches",
+    "image": "../../assets/personnages/cartes/les-miss-moches.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "lophapharo",
+    "type": "personnage",
+    "name": "Lophapharo",
+    "image": "../../assets/personnages/cartes/lophapharo.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "luis",
+    "type": "personnage",
+    "name": "Luis",
+    "image": "../../assets/personnages/cartes/luis.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "lumino",
+    "type": "personnage",
+    "name": "Lumino",
+    "image": "../../assets/personnages/cartes/lumino.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "masse",
+    "type": "personnage",
+    "name": "Masse",
+    "image": "../../assets/personnages/cartes/masse.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "miranda",
+    "type": "personnage",
+    "name": "Miranda",
+    "image": "../../assets/personnages/cartes/miranda.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "mouche",
+    "type": "personnage",
+    "name": "Mouche",
+    "image": "../../assets/personnages/cartes/mouche.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "moumoune-stroud",
+    "type": "personnage",
+    "name": "Moumoune Stroud",
+    "image": "../../assets/personnages/cartes/moumoune-stroud.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "nimoda",
+    "type": "personnage",
+    "name": "Nimoda",
+    "image": "../../assets/personnages/cartes/nimoda.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "ombre",
+    "type": "personnage",
+    "name": "Ombre",
+    "image": "../../assets/personnages/cartes/ombre.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "orgonax",
+    "type": "personnage",
+    "name": "Orgonax",
+    "image": "../../assets/personnages/cartes/orgonax.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "padgref-demoel",
+    "type": "personnage",
+    "name": "Padgref Demoël",
+    "image": "../../assets/personnages/cartes/padgref-demoel.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "pandawasta",
+    "type": "personnage",
+    "name": "Pandawasta",
+    "image": "../../assets/personnages/cartes/pandawasta.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "pandhravan",
+    "type": "personnage",
+    "name": "Pandhravan",
+    "image": "../../assets/personnages/cartes/pandhravan.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "rasha",
+    "type": "personnage",
+    "name": "Rasha",
+    "image": "../../assets/personnages/cartes/rasha.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "roi-sheran-sharm",
+    "type": "personnage",
+    "name": "Roi Sheran Sharm",
+    "image": "../../assets/personnages/cartes/roi-sheran-sharm.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "rotalstrom",
+    "type": "personnage",
+    "name": "Rotalstrom",
+    "image": "../../assets/personnages/cartes/rotalstrom.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "rykke-errel",
+    "type": "personnage",
+    "name": "Rykke Errel",
+    "image": "../../assets/personnages/cartes/rykke-errel.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "scoreur",
+    "type": "personnage",
+    "name": "Scoreur",
+    "image": "../../assets/personnages/cartes/scoreur.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "skale",
+    "type": "personnage",
+    "name": "Skale",
+    "image": "../../assets/personnages/cartes/skale.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "uk-not-allag",
+    "type": "personnage",
+    "name": "Uk’Not’Allag",
+    "image": "../../assets/personnages/cartes/uk-not-allag.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
+  },
+  {
+    "slug": "vargass",
+    "type": "personnage",
+    "name": "Vargass",
+    "image": "../../assets/personnages/cartes/vargass.webp",
+    "objectPosition": "50% 50% !important",
+    "scale": 1,
+    "hoverScale": null
   }
 ]

@@ -1181,7 +1181,7 @@ function getAffinityIconForName(name, preferredIcon = "") {
     "LOPHAPHARO": "lophapharo.webp",
     "PEPAVARA": "pepavara.webp",
     "BELLODANA": "bellodana.webp",
-    "RAZERIANE": "razeriane.webp",
+    "RAZERIANE": "bellodana.webp",
     "OGREST": "ogrest.webp",
     "ELAINE & ENCRE NOIR": "elaine-encre-noir.webp",
     "ELAINE &AMP; ENCRE NOIR": "elaine-encre-noir.webp",

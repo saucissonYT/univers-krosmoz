@@ -4,7 +4,7 @@
   const helpers = window.KROSMOZ?.helpers;
   const engine = window.KROSMOZ?.dleEngine;
   const day = helpers?.dayKey ? helpers.dayKey() : new Date().toISOString().slice(0, 10);
-  const readJson = (key) => { try { return JSON.parse(localStorage.getItem(key) || "null"); } catch { return null; } };
+  const readJson = (key) => { try { return JSON.parse(globalThis.KROSMOZ.safeStorage.getItem(key) || "null"); } catch { return null; } };
 
   const gameState = {
     classique() {
@@ -13,8 +13,8 @@
       const state = readJson(`krosmoz-dle:fr:${day}`);
       const guesses = Array.isArray(state) ? state : Array.isArray(state?.guesses) ? state.guesses : [];
       const targetSlug = state && !Array.isArray(state)
-        ? state.target || localStorage.getItem(`krosmoz-dle:fr:${day}:target`) || stats?.days?.[day]?.target || ""
-        : localStorage.getItem(`krosmoz-dle:fr:${day}:target`) || stats?.days?.[day]?.target || "";
+        ? state.target || globalThis.KROSMOZ.safeStorage.getItem(`krosmoz-dle:fr:${day}:target`) || stats?.days?.[day]?.target || ""
+        : globalThis.KROSMOZ.safeStorage.getItem(`krosmoz-dle:fr:${day}:target`) || stats?.days?.[day]?.target || "";
       return { complete: won, attempts: guesses.length, guesses, targetSlug };
     },
     citation() {

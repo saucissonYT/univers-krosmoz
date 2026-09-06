@@ -328,7 +328,7 @@
     "nom": "Balance Krosmique",
     "image": "/assets/personnages/cartes/balance-krosmique.webp",
     "lien": "/pages/personnages/balance-krosmique",
-    "sexe": "Inconnu",
+    "sexe": "Autre",
     "classe": "HUPPERMAGE",
     "role": "Gardienne de l'équilibre",
     "groupe": [
@@ -2564,9 +2564,9 @@
     "nom": "Maïmane",
     "image": "/assets/personnages/cartes/maimane.webp",
     "lien": "/pages/personnages/maimane",
-    "sexe": "Femme",
+    "sexe": "Homme",
     "classe": "Gardien des mois",
-    "role": "Protectrice du mois d’Octolliard",
+    "role": "Protecteur du mois d’Octolliard",
     "groupe": [
       "Protecteur"
     ],
@@ -3875,7 +3875,7 @@
       "Dofus"
     ],
     "region": [
-      "Lune de glace de Jiva"
+      "Inconnu"
     ]
   },
   {

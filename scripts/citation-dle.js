@@ -53,12 +53,14 @@ let finished = false;
 let latestWinStats = null;
 
 const engine = window.KROSMOZ.dleEngine;
-const dayKey = window.KROSMOZ.helpers.dayKey;
+const sessionDay = window.KROSMOZ.helpers.dayKey();
+const dayKey = () => sessionDay;
 const previousDayKey = window.KROSMOZ.helpers.previousDayKey;
 const normalize = engine.normalize;
-const countdown = engine.createCountdown(nextCountdown);
-const wins = engine.createWins({ gameKey: DLE_GAME_KEY, foundCountEl, voterKey: `${STORAGE_PREFIX}:voter` });
+const countdown = engine.createCountdown(nextCountdown, sessionDay);
+const wins = engine.createWins({ sessionDay, gameKey: DLE_GAME_KEY, foundCountEl, voterKey: `${STORAGE_PREFIX}:voter` });
 const stats = engine.createStats({
+  sessionDay,
   prefix: STORAGE_PREFIX,
   statsVersion: "v1",
   bestLabel: "Meilleur essai",
@@ -74,19 +76,11 @@ const slugFromHref = (href = "") => {
 
 const portraitForSlug = (slug) => `/assets/personnages/cartes/${slug}.webp`;
 
-const questionsAvailableForDay = (key) => {
-  const eligible = questions.filter((question) => !question.availableFrom || question.availableFrom <= key);
-  return eligible.length ? eligible : questions;
-};
-
-const questionForDay = (key) => {
-  const pool = questionsAvailableForDay(key);
-  return engine.selectDailyItem(pool, key, {
-    namespace: DLE_GAME_KEY,
-    minGapDays: 10,
-    getId: (question) => question.id || `${question.slug}:${question.quote}`
-  });
-};
+const questionForDay = (key) => engine.selectDailyItem(questions, key, {
+  namespace: DLE_GAME_KEY,
+  minGapDays: 10,
+  getId: (question) => question.id || `${question.slug}:${question.quote}`
+});
 
 const questionByStoredTarget = (dayStats) => {
   if (!dayStats || typeof dayStats !== "object") return null;
@@ -333,7 +327,7 @@ function setFinishedUi() {
 }
 
 function saveState() {
-  localStorage.setItem(storageKey(), JSON.stringify({
+  globalThis.KROSMOZ.safeStorage.setItem(storageKey(), JSON.stringify({
     guessedSlugs: [...guessedSlugs],
     finished,
     targetId: target?.id || "",
@@ -343,11 +337,11 @@ function saveState() {
 
 function loadState() {
   try {
-    const saved = JSON.parse(localStorage.getItem(storageKey()) || "null");
+    const saved = JSON.parse(globalThis.KROSMOZ.safeStorage.getItem(storageKey()) || "null");
     if (!saved || typeof saved !== "object") return;
 
     if (saved.targetId && saved.targetId !== target?.id) {
-      localStorage.removeItem(storageKey());
+      globalThis.KROSMOZ.safeStorage.removeItem(storageKey());
       return;
     }
 
@@ -373,7 +367,7 @@ function loadState() {
       showWin(targetCharacter(), statsData);
     }
   } catch {
-    localStorage.removeItem(storageKey());
+    globalThis.KROSMOZ.safeStorage.removeItem(storageKey());
   }
 }
 

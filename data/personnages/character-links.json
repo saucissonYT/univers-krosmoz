@@ -143,7 +143,7 @@
     {
       "name": "Chevalier Feuille",
       "href": "chevalier-feuille",
-      "image": "../../assets/personnages/Feuille.webp",
+      "image": "../../assets/personnages/cartes/chevalier-feuille.webp",
       "classLabel": "TOURMENTEUR DE FEUILLE",
       "groups": [
         "Chevaliers tourmenteurs"
@@ -152,7 +152,7 @@
     {
       "name": "Chevalier Flamme",
       "href": "chevalier-flamme",
-      "image": "../../assets/personnages/chevalier-flamme.webp",
+      "image": "../../assets/personnages/cartes/chevalier-flamme.webp",
       "classLabel": "TOURMENTEUR DE FLAMME",
       "groups": [
         "Chevaliers tourmenteurs"
@@ -161,7 +161,7 @@
     {
       "name": "Chevalier Goutte",
       "href": "chevalier-goutte",
-      "image": "../../assets/personnages/chevalier-goutte.webp",
+      "image": "../../assets/personnages/cartes/chevalier-goutte.webp",
       "classLabel": "TOURMENTEUR DE GOUTTE",
       "groups": [
         "Chevaliers tourmenteurs"
@@ -174,7 +174,7 @@
     {
       "name": "Chevalier Nuage",
       "href": "chevalier-nuage",
-      "image": "../../assets/personnages/chevalier-nuage.webp",
+      "image": "../../assets/personnages/cartes/chevalier-nuage.webp",
       "classLabel": "TOURMENTEUR DE NUAGE",
       "groups": [
         "Chevaliers tourmenteurs"
@@ -183,7 +183,7 @@
     {
       "name": "Chevalier Ténèbres",
       "href": "chevalier-tenebres",
-      "image": "../../assets/personnages/chevalier-tenebres.webp",
+      "image": "../../assets/personnages/cartes/chevalier-tenebres.webp",
       "classLabel": "TOURMENTEUR DE TÉNÈBRES",
       "groups": [
         "Chevaliers tourmenteurs"
@@ -544,7 +544,7 @@
     {
       "name": "Korbax",
       "href": "korbax",
-      "image": "../../assets/personnages/korbax.webp",
+      "image": "../../assets/personnages/cartes/korbax.webp",
       "classLabel": "MULTIMAN",
       "groups": [
         "Les Multiman"
@@ -609,7 +609,7 @@
     {
       "name": "Lumino",
       "href": "lumino",
-      "image": "../../assets/personnages/lumino.webp",
+      "image": "../../assets/personnages/cartes/lumino.webp",
       "classLabel": "MULTIMAN",
       "groups": [
         "Les Multiman"
@@ -638,7 +638,7 @@
     {
       "name": "Masse",
       "href": "masse",
-      "image": "../../assets/personnages/masse.webp",
+      "image": "../../assets/personnages/cartes/masse.webp",
       "classLabel": "MULTIMAN",
       "groups": [
         "Les Multiman"
@@ -895,7 +895,7 @@
     {
       "name": "Scoreur",
       "href": "scoreur",
-      "image": "../../assets/personnages/scoreur.webp",
+      "image": "../../assets/personnages/cartes/scoreur.webp",
       "classLabel": "MULTIMAN",
       "groups": [
         "Les Multiman"
@@ -928,7 +928,7 @@
     {
       "name": "Skale",
       "href": "skale",
-      "image": "../../assets/personnages/skale.webp",
+      "image": "../../assets/personnages/cartes/skale.webp",
       "classLabel": "MULTIMAN",
       "groups": [
         "Les Multiman"

@@ -90,7 +90,7 @@
     }
     const canonical = document.querySelector('link[rel="canonical"]');
     if (canonical) {
-      canonical.setAttribute('href', `https://univers-krosmoz.fr/pages/chronologies/oeuvre/${slug}`);
+      canonical.setAttribute('href', `https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=${encodeURIComponent(slug)}`);
     }
 
     // Paragraphes de la bio abrégée : preview puis détails
@@ -136,6 +136,8 @@
     }
 
     panel.prepend(summary);
+    // Le résumé interactif remplace l’aperçu fourni par le serveur.
+    panel.querySelector('#oeuvre-preview')?.remove();
 
     // Le like (monté par site-common.js) est déplacé dans le résumé
     const pageLike = panel.querySelector(':scope > .page-like');

@@ -1,3 +1,5 @@
+import "../../safe-storage.js?v=60f0a9d6bc";
+
 export const KF_STORAGE_KEY = "univers-krosmoz:krosmoz-fighting:v1";
 export const KF_VERSION = 1;
 export const KF_CHAMPIONS_KEY = "univers-krosmoz:krosmoz-fighting:champions:v1";
@@ -12,12 +14,11 @@ function createPlayerId() {
 }
 
 export function getPlayerId() {
-  if (typeof localStorage === "undefined") return "";
   try {
-    const existing = localStorage.getItem(KF_PLAYER_KEY);
+    const existing = globalThis.KROSMOZ.safeStorage.getItem(KF_PLAYER_KEY);
     if (existing) return existing;
     const generated = createPlayerId();
-    localStorage.setItem(KF_PLAYER_KEY, generated);
+    globalThis.KROSMOZ.safeStorage.setItem(KF_PLAYER_KEY, generated);
     return generated;
   } catch {
     return "";
@@ -25,9 +26,8 @@ export function getPlayerId() {
 }
 
 export function loadGame() {
-  if (typeof localStorage === "undefined") return null;
   try {
-    const parsed = JSON.parse(localStorage.getItem(KF_STORAGE_KEY) || "null");
+    const parsed = JSON.parse(globalThis.KROSMOZ.safeStorage.getItem(KF_STORAGE_KEY) || "null");
     return parsed && parsed.version === KF_VERSION ? parsed : null;
   } catch {
     return null;
@@ -35,19 +35,16 @@ export function loadGame() {
 }
 
 export function saveGame(game) {
-  if (typeof localStorage === "undefined") return;
-  localStorage.setItem(KF_STORAGE_KEY, JSON.stringify(game));
+  globalThis.KROSMOZ.safeStorage.setItem(KF_STORAGE_KEY, JSON.stringify(game));
 }
 
 export function clearGame() {
-  if (typeof localStorage === "undefined") return;
-  localStorage.removeItem(KF_STORAGE_KEY);
+  globalThis.KROSMOZ.safeStorage.removeItem(KF_STORAGE_KEY);
 }
 
 export function loadChampions() {
-  if (typeof localStorage === "undefined") return [];
   try {
-    const parsed = JSON.parse(localStorage.getItem(KF_CHAMPIONS_KEY) || "[]");
+    const parsed = JSON.parse(globalThis.KROSMOZ.safeStorage.getItem(KF_CHAMPIONS_KEY) || "[]");
     return Array.isArray(parsed) ? parsed.filter((id) => typeof id === "string") : [];
   } catch {
     return [];
@@ -55,8 +52,7 @@ export function loadChampions() {
 }
 
 export function saveChampions(ids) {
-  if (typeof localStorage === "undefined") return;
-  localStorage.setItem(KF_CHAMPIONS_KEY, JSON.stringify(ids));
+  globalThis.KROSMOZ.safeStorage.setItem(KF_CHAMPIONS_KEY, JSON.stringify(ids));
 }
 
 export async function loadServerProgress() {

@@ -42,12 +42,14 @@ let guessedSlugs = [];
 let latestWinStats = null;
 
 const engine = window.KROSMOZ.dleEngine;
-const dayKey = window.KROSMOZ.helpers.dayKey;
+const sessionDay = window.KROSMOZ.helpers.dayKey();
+const dayKey = () => sessionDay;
 const previousDayKey = window.KROSMOZ.helpers.previousDayKey;
 const normalize = engine.normalize;
-const countdown = engine.createCountdown(nextCountdown);
-const wins = engine.createWins({ gameKey: DLE_GAME_KEY, foundCountEl, voterKey: "krosmoz-dle:fr:voter" });
+const countdown = engine.createCountdown(nextCountdown, sessionDay);
+const wins = engine.createWins({ sessionDay, gameKey: DLE_GAME_KEY, foundCountEl, voterKey: "krosmoz-dle:fr:voter" });
 const stats = engine.createStats({
+  sessionDay,
   prefix: STORAGE_PREFIX,
   statsVersion: "v2",
   bestLabel: "Meilleur score",
@@ -203,7 +205,7 @@ function updateZoom(forcedStep = null) {
 }
 
 function saveState(won = false) {
-  localStorage.setItem(storageKey(), JSON.stringify({
+  globalThis.KROSMOZ.safeStorage.setItem(storageKey(), JSON.stringify({
     guesses: guessedSlugs,
     won,
     targetSlug: targetCharacter?.slug || null,
@@ -327,7 +329,7 @@ function submitGuess() {
 
 function loadState() {
   try {
-    const state = JSON.parse(localStorage.getItem(storageKey()) || "null");
+    const state = JSON.parse(globalThis.KROSMOZ.safeStorage.getItem(storageKey()) || "null");
     if (!state || !Array.isArray(state.guesses)) return;
     guessedSlugs = state.guesses.filter(slug => characters.some(character => character.slug === slug));
     for (const slug of guessedSlugs) {
@@ -353,7 +355,7 @@ function loadState() {
       showWin(statsData);
     }
   } catch {
-    localStorage.removeItem(storageKey());
+    globalThis.KROSMOZ.safeStorage.removeItem(storageKey());
   }
 }
 

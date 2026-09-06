@@ -14,11 +14,25 @@
     link.className = `uk-card${featured ? " uk-card--featured" : ""}`;
     link.href = item.url || "#";
     link.setAttribute("aria-label", `${item.title} — ${item.categoryLabel || "Nouveauté"}`);
-    link.style.setProperty("--card-image", `url("${item.image || FALLBACK_IMAGE}")`);
     link.style.setProperty("--focus-y", LANDSCAPE_CATEGORIES.has(item.category) ? "50%" : "15%");
 
     const visual = document.createElement("span");
     visual.className = "uk-card__visual";
+    const image = document.createElement("img");
+    const variants = window.KROSMOZ_CARD_IMAGES?.[item.image];
+    image.alt = "";
+    image.loading = "lazy";
+    image.decoding = "async";
+    if (variants?.length) {
+      image.srcset = variants.map((variant) => `${variant.src} ${variant.width}w`).join(", ");
+      image.sizes = featured ? "(max-width: 720px) 100vw, 50vw" : "(max-width: 720px) 50vw, 25vw";
+      image.src = variants[0].src;
+      image.width = variants[0].width;
+      image.height = variants[0].height;
+    } else {
+      image.src = item.image || FALLBACK_IMAGE;
+    }
+    visual.append(image);
 
     const body = document.createElement("span");
     body.className = "uk-card__body";

@@ -1,11 +1,11 @@
-import { KF_ARTIFACTS } from "../../data/krosmoz-fighting/artifacts.js";
-import { KF_COMBATANTS } from "../../data/krosmoz-fighting/combatants.js";
-import { KF_LOCATIONS } from "../../data/krosmoz-fighting/locations.js";
-import { advanceAfterBattle, createNewGame, ensureBattleResult, isGameInProgress, normalizeGameStatus, PICK_STEPS, rerollOffers, selectOffer } from "./engine/game-state.js";
-import { calculateTeamProfile } from "./engine/scoring.js";
-import { clearGame, loadChampions, loadGame, loadServerProgress, saveChampions, saveGame, saveServerProgress } from "./engine/storage.js?v=38efde6155";
-import { describeToken, describeTokenBrief } from "./engine/synergies.js";
-import { renderTrophyGallery } from "./trophy-gallery.js?v=c40f0e2d7b";
+import { KF_ARTIFACTS } from "../../data/krosmoz-fighting/artifacts.js?v=cde25758c5";
+import { KF_COMBATANTS } from "../../data/krosmoz-fighting/combatants.js?v=e3d63edf69";
+import { KF_LOCATIONS } from "../../data/krosmoz-fighting/locations.js?v=01067ef7cd";
+import { advanceAfterBattle, createNewGame, ensureBattleResult, isGameInProgress, normalizeGameStatus, PICK_STEPS, rerollOffers, selectOffer } from "./engine/game-state.js?v=ade98bd9be";
+import { calculateTeamProfile } from "./engine/scoring.js?v=511b520589";
+import { clearGame, loadChampions, loadGame, loadServerProgress, saveChampions, saveGame, saveServerProgress } from "./engine/storage.js?v=2745b158cd";
+import { describeToken, describeTokenBrief } from "./engine/synergies.js?v=277dff75c2";
+import { renderTrophyGallery } from "./trophy-gallery.js?v=9ee30ec8f0";
 
 const data = {
   combatants: KF_COMBATANTS,
@@ -65,7 +65,7 @@ function setTeamCollapsed(collapsed, persist = true) {
   applyTeamCollapsed(collapsed);
   if (persist) {
     try {
-      localStorage.setItem(TEAM_COLLAPSED_KEY, collapsed ? "1" : "0");
+      globalThis.KROSMOZ.safeStorage.setItem(TEAM_COLLAPSED_KEY, collapsed ? "1" : "0");
     } catch {
       // Stockage indisponible : on ignore.
     }
@@ -74,7 +74,7 @@ function setTeamCollapsed(collapsed, persist = true) {
 
 function readTeamCollapsed() {
   try {
-    return localStorage.getItem(TEAM_COLLAPSED_KEY) === "1";
+    return globalThis.KROSMOZ.safeStorage.getItem(TEAM_COLLAPSED_KEY) === "1";
   } catch {
     return false;
   }
@@ -143,14 +143,20 @@ function queueServerProgressSave() {
 }
 
 function persistProgress() {
-  if (game) saveGame(game);
-  else clearGame();
-  queueServerProgressSave();
+  try {
+    if (game) saveGame(game);
+    else clearGame();
+  } finally {
+    queueServerProgressSave();
+  }
 }
 
 function persistChampions() {
-  saveChampions(champions);
-  queueServerProgressSave();
+  try {
+    saveChampions(champions);
+  } finally {
+    queueServerProgressSave();
+  }
 }
 
 function escapeHtml(value) {

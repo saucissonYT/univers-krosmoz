@@ -4,7 +4,7 @@
  */
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { TIER_ORDER, tierRating } from "./engine/tiers.js";
+import { TIER_ORDER, tierRating } from "./engine/tiers.js?v=b8aeea8dcb";
 
 // Anciens ids renommés côté pages : l'id du CSV pointe vers le combattant réel.
 const ID_ALIASES = {

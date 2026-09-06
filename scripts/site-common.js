@@ -147,14 +147,15 @@
     return result;
   };
 
-  const sharedParisDateParts = (date = new Date()) => {
-    const parts = new Intl.DateTimeFormat("fr-FR", {
+  const sharedParisDateFormatter = new Intl.DateTimeFormat("fr-FR", {
       timeZone: "Europe/Paris",
       year: "numeric",
       month: "2-digit",
       day: "2-digit"
-    }).formatToParts(date);
+    });
 
+  const sharedParisDateParts = (date = new Date()) => {
+    const parts = sharedParisDateFormatter.formatToParts(date);
     return Object.fromEntries(parts.map((part) => [part.type, part.value]));
   };
 

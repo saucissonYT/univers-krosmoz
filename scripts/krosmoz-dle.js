@@ -44,16 +44,18 @@ let latestWinCharacter = null;
 let latestWinStats = null;
 
 const engine = window.KROSMOZ.dleEngine;
-const dayKey = window.KROSMOZ.helpers.dayKey;
+const sessionDay = window.KROSMOZ.helpers.dayKey();
+const dayKey = () => sessionDay;
 const normalize = engine.normalize;
 const dailyCharacter = (key) => engine.selectDailyItem(characters, key, {
   namespace: DLE_GAME_KEY,
   minGapDays: 10,
   getId: (character) => character.slug
 });
-const countdown = engine.createCountdown(nextCountdown);
-const wins = engine.createWins({ gameKey: DLE_GAME_KEY, foundCountEl, voterKey: `${STORAGE_PREFIX}:voter` });
+const countdown = engine.createCountdown(nextCountdown, sessionDay);
+const wins = engine.createWins({ sessionDay, gameKey: DLE_GAME_KEY, foundCountEl, voterKey: `${STORAGE_PREFIX}:voter` });
 const stats = engine.createStats({
+  sessionDay,
   prefix: STORAGE_PREFIX,
   statsVersion: "v2",
   bestLabel: "Meilleur score",
@@ -587,18 +589,18 @@ win.bind();
 share.bind();
 
 function saveState() {
-  localStorage.setItem(storageKey(), JSON.stringify({
+  globalThis.KROSMOZ.safeStorage.setItem(storageKey(), JSON.stringify({
     target: target?.slug || "",
     guesses: [...guessedSlugs]
   }));
   if (target?.slug) {
-    localStorage.setItem(targetStorageKey(), target.slug);
+    globalThis.KROSMOZ.safeStorage.setItem(targetStorageKey(), target.slug);
   }
 }
 
 function loadState() {
   try {
-    const saved = JSON.parse(localStorage.getItem(storageKey()) || "[]");
+    const saved = JSON.parse(globalThis.KROSMOZ.safeStorage.getItem(storageKey()) || "[]");
     const guesses = Array.isArray(saved) ? saved : saved?.guesses;
     if (!Array.isArray(guesses)) return;
     if (!target && saved?.target) {
@@ -609,26 +611,26 @@ function loadState() {
       if (character) renderGuess(character, false);
     }
   } catch {
-    localStorage.removeItem(storageKey());
-    localStorage.removeItem(targetStorageKey());
+    globalThis.KROSMOZ.safeStorage.removeItem(storageKey());
+    globalThis.KROSMOZ.safeStorage.removeItem(targetStorageKey());
   }
 }
 
 function getSavedTarget() {
-  const savedTarget = localStorage.getItem(targetStorageKey());
+  const savedTarget = globalThis.KROSMOZ.safeStorage.getItem(targetStorageKey());
   if (savedTarget) {
     const character = characters.find((entry) => entry.slug === savedTarget);
     if (character) return character;
   }
 
   try {
-    const saved = JSON.parse(localStorage.getItem(storageKey()) || "null");
+    const saved = JSON.parse(globalThis.KROSMOZ.safeStorage.getItem(storageKey()) || "null");
     if (saved && !Array.isArray(saved) && saved.target) {
       const character = characters.find((entry) => entry.slug === saved.target);
       if (character) return character;
     }
   } catch {
-    localStorage.removeItem(storageKey());
+    globalThis.KROSMOZ.safeStorage.removeItem(storageKey());
   }
 
   const savedStatsTarget = stats.loadStats()?.days?.[dayKey()]?.target;
@@ -646,23 +648,27 @@ async function resolveDailyTarget(candidate) {
 
   try {
     const params = new URLSearchParams({
-      game: DLE_GAME_KEY,
-      candidate: candidate.slug
+      game: DLE_GAME_KEY
     });
     const response = await fetch(`${TARGET_URL}?${params.toString()}`, { cache: "no-store" });
     if (!response.ok) throw new Error("dle_target_failed");
 
     const data = await response.json();
+    if (data.day !== sessionDay) {
+      window.location.reload();
+      throw new Error("dle_session_changed");
+    }
     const lockedTarget = characters.find((character) => character.slug === data?.target);
     if (lockedTarget) {
-      localStorage.setItem(targetStorageKey(), lockedTarget.slug);
+      globalThis.KROSMOZ.safeStorage.setItem(targetStorageKey(), lockedTarget.slug);
       return lockedTarget;
     }
-  } catch {
+  } catch (error) {
+    if (error.message === "dle_session_changed") throw error;
     // Le mode statique doit rester jouable : on garde la cible calculée localement.
   }
 
-  localStorage.setItem(targetStorageKey(), candidate.slug);
+  globalThis.KROSMOZ.safeStorage.setItem(targetStorageKey(), candidate.slug);
   return candidate;
 }
 

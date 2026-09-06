@@ -1,11 +1,11 @@
-import { KF_ARTIFACTS } from "../../../data/krosmoz-fighting/artifacts.js";
-import { KF_COMBATANTS } from "../../../data/krosmoz-fighting/combatants.js";
-import { KF_LOCATIONS } from "../../../data/krosmoz-fighting/locations.js";
-import { createRng, shuffle, weightedPick } from "./random.js";
-import { generateEnemyTeams } from "./opponents.js";
-import { simulateBattle } from "./simulation.js";
-import { KF_VERSION } from "./storage.js";
-import { ELITE_SLOT_PROBABILITY, isTopTier, TOP_TIER_WEIGHTS } from "./tiers.js";
+import { KF_ARTIFACTS } from "../../../data/krosmoz-fighting/artifacts.js?v=cde25758c5";
+import { KF_COMBATANTS } from "../../../data/krosmoz-fighting/combatants.js?v=e3d63edf69";
+import { KF_LOCATIONS } from "../../../data/krosmoz-fighting/locations.js?v=01067ef7cd";
+import { createRng, shuffle, weightedPick } from "./random.js?v=bf489d0644";
+import { generateEnemyTeams } from "./opponents.js?v=6d6260e6be";
+import { simulateBattle } from "./simulation.js?v=65687d9d31";
+import { KF_VERSION } from "./storage.js?v=2745b158cd";
+import { ELITE_SLOT_PROBABILITY, isTopTier, TOP_TIER_WEIGHTS } from "./tiers.js?v=b8aeea8dcb";
 
 export const PICK_STEPS = [
   { key: "combatant-1", label: "Premier combattant", type: "combatant" },

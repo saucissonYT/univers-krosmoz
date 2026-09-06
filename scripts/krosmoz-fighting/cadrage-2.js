@@ -1,5 +1,6 @@
-import { KF_COMBATANTS } from "../../data/krosmoz-fighting/combatants.js";
-import { KF_LOCATIONS } from "../../data/krosmoz-fighting/locations.js";
+import { saveLocalAsset } from "./local-asset-save.js?v=ed31c08edd";
+import { KF_COMBATANTS } from "../../data/krosmoz-fighting/combatants.js?v=e3d63edf69";
+import { KF_LOCATIONS } from "../../data/krosmoz-fighting/locations.js?v=01067ef7cd";
 
 const categories = {
   combatants: KF_COMBATANTS.map((item) => ({ ...item, category: "combatants" })),
@@ -155,13 +156,8 @@ async function saveCurrent() {
   if (!state.item) return;
   setStatus("Enregistrement...");
   const image = els.canvas.toDataURL("image/webp", 0.92);
-  const response = await fetch("/api/krosmoz-fighting-asset", {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify({ category: state.gabarit.id, id: state.item.id, image })
-  });
-  const payload = await response.json().catch(() => null);
-  if (!response.ok || !payload?.ok) {
+  const payload = await saveLocalAsset({ category: state.gabarit.id, id: state.item.id, image });
+  if (!payload.ok) {
     setStatus(payload?.message || "Erreur pendant l'enregistrement.");
     return;
   }

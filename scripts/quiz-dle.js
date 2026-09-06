@@ -106,36 +106,7 @@
   };
 
   // ---- graine quotidienne ----
-  const getParisDayKey = (date = new Date()) => {
-    const parts = new Intl.DateTimeFormat("fr-FR", {
-      timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit"
-    }).formatToParts(date);
-    const values = Object.fromEntries(parts.map((part) => [part.type, part.value]));
-    return `${values.year}-${values.month}-${values.day}`;
-  };
-
-  const getNextMidnightMs = () => {
-    const currentKey = getParisDayKey();
-    let candidate = new Date(Date.now() + 30_000);
-
-    while (getParisDayKey(candidate) === currentKey) {
-      candidate = new Date(candidate.getTime() + 30_000);
-    }
-
-    let low = new Date(candidate.getTime() - 30_000);
-    let high = candidate;
-
-    while (high.getTime() - low.getTime() > 1000) {
-      const middle = new Date((low.getTime() + high.getTime()) / 2);
-      if (getParisDayKey(middle) === currentKey) {
-        low = middle;
-      } else {
-        high = middle;
-      }
-    }
-
-    return high.getTime() - Date.now();
-  };
+  const getParisDayKey = window.KROSMOZ.helpers.dayKey;
 
   const hashString = (value) => {
     let hash = 2166136261;
@@ -262,6 +233,7 @@
   const countdown = document.querySelector("[data-next-countdown]");
 
   const resultModal = document.querySelector("[data-quiz-result]");
+  const resultDialog = engine.createDialog(resultModal, "is-quiz-dle-result-open");
   const resultTitle = document.querySelector("[data-result-title]");
   const resultKicker = document.querySelector("[data-result-kicker]");
   const resultSeal = document.querySelector("[data-result-seal]");
@@ -315,7 +287,7 @@
 
   const loadSavedResult = (difficulty) => {
     try {
-      const raw = localStorage.getItem(resultStorageKey(difficulty));
+      const raw = globalThis.KROSMOZ.safeStorage.getItem(resultStorageKey(difficulty));
       if (!raw) return null;
       const parsed = JSON.parse(raw);
       return parsed && parsed.questionId ? parsed : null;
@@ -323,7 +295,7 @@
   };
 
   const saveResult = (difficulty, result) => {
-    try { localStorage.setItem(resultStorageKey(difficulty), JSON.stringify(result)); } catch { /* ignore */ }
+    try { globalThis.KROSMOZ.safeStorage.setItem(resultStorageKey(difficulty), JSON.stringify(result)); } catch { /* ignore */ }
   };
 
   const renderDifficultyCards = () => {
@@ -348,16 +320,6 @@
       allSucceeded: results.every((result) => result.correct === true),
       summary: Object.fromEntries(DIFFICULTIES.map((difficulty, index) => [difficulty, results[index].correct]))
     };
-  };
-
-  const renderCountdown = () => {
-    const totalSeconds = Math.max(0, Math.ceil(getNextMidnightMs() / 1000));
-    const hours = Math.floor(totalSeconds / 3600);
-    const minutes = Math.floor((totalSeconds % 3600) / 60);
-    const seconds = totalSeconds % 60;
-    const value = `${hours} h ${String(minutes).padStart(2, "0")} min ${String(seconds).padStart(2, "0")} s`;
-    if (countdown) countdown.textContent = value;
-    if (resultCountdown) resultCountdown.textContent = value;
   };
 
   const openResultModal = (result) => {
@@ -394,15 +356,12 @@
       resultNextGame.hidden = !completion && ["facile", "moyen"].includes(result.difficulty);
     }
     cardStatus.textContent = "";
-    resultModal.hidden = false;
-    document.body.classList.add("is-quiz-dle-result-open");
-    resultModal.querySelector(".quiz-dle-result-close")?.focus();
+    resultDialog.open();
   };
 
   const closeResultModal = () => {
     if (!resultModal) return;
-    resultModal.hidden = true;
-    document.body.classList.remove("is-quiz-dle-result-open");
+    resultDialog.close();
   };
 
   const goToNextDifficulty = (button) => {
@@ -466,21 +425,21 @@
 
   const getVoterId = () => {
     try {
-      const stored = localStorage.getItem(PLAYER_KEY);
+      const stored = globalThis.KROSMOZ.safeStorage.getItem(PLAYER_KEY);
       if (stored) return stored;
       const generated = window.crypto?.randomUUID ? window.crypto.randomUUID() : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
-      localStorage.setItem(PLAYER_KEY, generated);
+      globalThis.KROSMOZ.safeStorage.setItem(PLAYER_KEY, generated);
       return generated;
     } catch { return ""; }
   };
 
   const refreshFoundCount = async () => {
     try {
-      const response = await fetch("/api/dle-wins?game=quiz-dle", { cache: "no-store" });
+      const response = await fetch(`/api/dle-wins?game=quiz-dle&day=${dayKey}`, { cache: "no-store" });
       if (!response.ok) throw new Error("count");
       const data = await response.json();
       const count = Number.parseInt(data.count || 0, 10) || 0;
-      foundCount.textContent = count ? `${count} personne${count > 1 ? "s" : ""} ont déjà joué aujourd'hui !` : "Soyez le premier à jouer aujourd'hui !";
+      foundCount.textContent = count ? `${count} personne${count > 1 ? "s" : ""} ont déjà joué pour ce défi !` : "Soyez le premier à jouer pour ce défi !";
     } catch {
       foundCount.textContent = "";
     }
@@ -489,19 +448,19 @@
   const sendDailyPlay = async () => {
     const marker = `${STORAGE_PREFIX}${dayKey}:play-sent`;
     try {
-      if (localStorage.getItem(marker)) return;
+      if (globalThis.KROSMOZ.safeStorage.getItem(marker)) return;
       const voterId = getVoterId();
       if (!voterId) return;
       const response = await fetch("/api/dle-wins", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ game: "quiz-dle", voterId, target: "quiz-dle", attempts: 1 })
+        body: JSON.stringify({ game: "quiz-dle", day: dayKey, voterId, target: "quiz-dle", attempts: 1 })
       });
       if (response.ok) {
-        localStorage.setItem(marker, "1");
+        globalThis.KROSMOZ.safeStorage.setItem(marker, "1");
         const data = await response.json().catch(() => ({}));
         const count = Number.parseInt(data.count, 10);
-        if (Number.isFinite(count)) foundCount.textContent = `${count} personne${count > 1 ? "s" : ""} ont déjà joué aujourd'hui !`;
+        if (Number.isFinite(count)) foundCount.textContent = `${count} personne${count > 1 ? "s" : ""} ont déjà joué pour ce défi !`;
       }
     } catch { /* compteur facultatif */ }
   };
@@ -654,7 +613,7 @@
   renderDifficultyCards();
   const dailyResult = buildDailyResult();
   if (dailyResult) window.setTimeout(() => openResultModal(dailyResult), 260);
-  renderCountdown();
-  window.setInterval(renderCountdown, 1000);
+  engine.createCountdown(countdown, dayKey).start();
+  engine.createCountdown(resultCountdown, dayKey).start();
   refreshFoundCount();
 })();

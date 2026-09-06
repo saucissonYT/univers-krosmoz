@@ -99,7 +99,7 @@
       <summary>
         <span>
           <strong>${escapeHtml(month.name)}</strong>
-          <small>Gardien : <a href="../personnages/${escapeHtml(month.slug)}">${escapeHtml(month.protector)}</a></small>
+          <small>Gardien : <a href="/pages/personnages/${escapeHtml(month.slug)}">${escapeHtml(month.protector)}</a></small>
         </span>
         <em>${entries.length} Mérydes</em>
       </summary>
