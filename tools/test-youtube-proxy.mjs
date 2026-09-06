@@ -21,7 +21,7 @@ for (const scriptPath of ["scripts/explorer.js", "scripts/explorer-videos.js"]) 
 }
 
 const explorerPage = fs.readFileSync("pages/explorer.html", "utf8");
-assert.match(explorerPage, /id="explorer-feed-title"/);
-assert.match(explorerPage, /data-explorer-count aria-live="polite"/);
+assert.match(explorerPage, /class="explorer-feed" aria-label="Contenus Explorer"/);
+assert.doesNotMatch(explorerPage, /data-explorer-count/);
 
 console.log("Proxy YouTube vérifié : réponses distantes plafonnées et repli hors ligne explicite.");

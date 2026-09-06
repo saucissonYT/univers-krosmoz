@@ -216,7 +216,7 @@
     const visibleTitle = video.isShort ? truncate(video.title, 30) : video.title;
     return `<a class="explorer-tile explorer-tile-video explorer-tile-${kind}${featured ? ' explorer-tile-featured' : ''}" href="javascript:void(0)" data-video-id="${encodeURIComponent(video.id)}" data-video-title="${escapeHtml(video.title)}" role="button" aria-haspopup="dialog"><span class="explorer-tile-image"><img src="/api/youtube-thumb?id=${encodeURIComponent(video.id)}&v=2" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${encodeURIComponent(video.id)}/hqdefault.jpg'" alt="" loading="lazy" decoding="async"></span><span class="explorer-tile-content"><strong>${escapeHtml(visibleTitle)}</strong><time>${escapeHtml(formatDate(video.date))}</time></span></a>`;
   };
-  const channelCard = () => `<a class="explorer-tile explorer-tile-featured explorer-tile-channel" href="${channelUrl}" target="_blank" rel="noopener noreferrer"><span class="explorer-tile-image"></span><span class="explorer-tile-content"><small>Chaîne YouTube</small><strong>Voir les dernières vidéos de Zaki Wakfu</strong><span>Ouvrir la chaîne YouTube pour découvrir les nouvelles vidéos et les Shorts.</span><b>Ouvrir la chaîne <i>→</i></b></span></a>`;
+  const channelCard = (unavailable = false) => `<a class="explorer-tile explorer-tile-featured explorer-tile-channel" href="${channelUrl}" target="_blank" rel="noopener noreferrer"><span class="explorer-tile-image"></span><span class="explorer-tile-content"><small>${unavailable ? 'Vidéos temporairement indisponibles' : 'Chaîne YouTube'}</small><strong>Voir les dernières vidéos de Zaki Wakfu</strong><span>Ouvrir la chaîne YouTube pour découvrir les nouvelles vidéos et les Shorts.</span><b>Ouvrir la chaîne <i>→</i></b></span></a>`;
 
   const jeuxLineCard = (g) => `<a class="explorer-jeux-line" href="${escapeHtml(g.href)}"><span class="explorer-jeux-line-media"><img src="${escapeHtml(g.image)}" alt="" loading="lazy" decoding="async"></span><span class="explorer-jeux-line-content"><span class="explorer-jeux-line-kicker">${escapeHtml(g.kicker)}</span><strong>${escapeHtml(g.title)}</strong><span class="explorer-jeux-line-text">${escapeHtml(g.text)}</span><em>Jouer</em></span></a>`;
   const actualiteCard = (news, featured) => `<a class="explorer-news-card${featured ? ' explorer-news-card-featured' : ''}" href="${escapeHtml(news.href)}" target="_blank" rel="noopener noreferrer"><span class="explorer-news-media"><img src="${escapeHtml(news.image)}" alt="" loading="lazy" decoding="async"></span><span class="explorer-news-content"><span class="explorer-news-meta"><small>${escapeHtml(news.kicker)}</small><time>${escapeHtml(formatDate(news.date))}</time></span><strong>${escapeHtml(news.title)}</strong><span>${escapeHtml(news.text)}</span><b>${escapeHtml(news.source)} <i>→</i></b></span></a>`;
@@ -253,7 +253,7 @@
       const fillers = all.filter((v) => !picked.has(v.id)).slice(0, Math.max(0, 6 - picked.size));
       total = longs.length + shorts.length + fillers.length;
       if (!total) {
-        cards = [channelCard()];
+        cards = [channelCard(videosUnavailable)];
       } else {
         cards = [];
         longs.forEach((long, i) => {
