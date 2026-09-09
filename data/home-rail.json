@@ -4,7 +4,7 @@
     "image": "assets/personnages/ADAMAI.webp",
     "alt": "Adamaï",
     "name": "Adamaï",
-    "role": "DRAGON ÉLIATROPE"
+    "role": "DRAGON ELIATROPE"
   },
   {
     "href": "pages/personnages/aerafal",
@@ -32,7 +32,7 @@
     "image": "assets/personnages/ALIBERT.webp",
     "alt": "Alibert",
     "name": "Alibert",
-    "role": "ÉNUTROF"
+    "role": "ENUTROF"
   },
   {
     "href": "pages/personnages/allister",
@@ -74,7 +74,7 @@
     "image": "assets/personnages/ARPAGONE.webp",
     "alt": "Arpagone",
     "name": "Arpagone",
-    "role": "ÉNUTROF"
+    "role": "ENUTROF"
   },
   {
     "href": "pages/personnages/arty",
@@ -88,7 +88,7 @@
     "image": "assets/personnages/ATCHAM.webp",
     "alt": "Atcham Crépin",
     "name": "Atcham Crépin",
-    "role": "ÉCAFLIP"
+    "role": "ECAFLIP"
   },
   {
     "href": "pages/personnages/atone",
@@ -130,14 +130,14 @@
     "image": "assets/personnages/cartes/balthazar.webp",
     "alt": "Baltazar",
     "name": "Baltazar",
-    "role": "DRAGON ÉLIATROPE"
+    "role": "DRAGON ELIATROPE"
   },
   {
     "href": "pages/personnages/belladone",
     "image": "assets/personnages/BELLADONE.webp",
     "alt": "Belladone",
     "name": "Belladone",
-    "role": "ÉNIRIPSA"
+    "role": "ENIRIPSA"
   },
   {
     "href": "pages/personnages/bellodana",
@@ -207,7 +207,7 @@
     "image": "assets/personnages/cartes/brumen-tinctorias.webp",
     "alt": "Brumen Tinctorias",
     "name": "Brumen Tinctorias",
-    "role": "ÉNIRIPSA"
+    "role": "ENIRIPSA"
   },
   {
     "href": "pages/personnages/bump",
@@ -256,7 +256,7 @@
     "image": "assets/personnages/CHIBI.webp",
     "alt": "Chibi",
     "name": "Chibi",
-    "role": "ÉLIATROPE"
+    "role": "ELIATROPE"
   },
   {
     "href": "pages/personnages/cire-momore",
@@ -270,7 +270,7 @@
     "image": "assets/personnages/CLEOPHEE.webp",
     "alt": "Cléophée",
     "name": "Cléophée",
-    "role": "CRA"
+    "role": "CRÂ"
   },
   {
     "href": "pages/personnages/comte-harebourg",
@@ -319,7 +319,7 @@
     "image": "assets/personnages/cartes/echo.webp",
     "alt": "Dame Echo",
     "name": "Dame Echo",
-    "role": "ÉNIRIPSA"
+    "role": "ENIRIPSA"
   },
   {
     "href": "pages/personnages/danathor",
@@ -352,16 +352,16 @@
   {
     "href": "pages/personnages/deesse-cra",
     "image": "assets/personnages/deesse-cra.webp",
-    "alt": "Déesse Cra",
-    "name": "Déesse Cra",
-    "role": "CRA"
+    "alt": "Déesse Crâ",
+    "name": "Déesse Crâ",
+    "role": "CRÂ"
   },
   {
     "href": "pages/personnages/deesse-eniripsa",
     "image": "assets/personnages/deesse-eniripsa.webp",
-    "alt": "Déesse Éniripsa",
-    "name": "Déesse Éniripsa",
-    "role": "ÉNIRIPSA"
+    "alt": "Déesse Eniripsa",
+    "name": "Déesse Eniripsa",
+    "role": "ENIRIPSA"
   },
   {
     "href": "pages/personnages/deesse-feca",
@@ -373,8 +373,8 @@
   {
     "href": "pages/personnages/deesse-panda",
     "image": "assets/personnages/deesse-panda.webp",
-    "alt": "Déesse Panda",
-    "name": "Déesse Panda",
+    "alt": "Déesse Pandawa",
+    "name": "Déesse Pandawa",
     "role": "PANDAWA"
   },
   {
@@ -394,16 +394,16 @@
   {
     "href": "pages/personnages/dieu-ecaflip",
     "image": "assets/personnages/dieu-ecaflip.webp",
-    "alt": "Dieu Écaflip",
-    "name": "Dieu Écaflip",
-    "role": "ÉCAFLIP"
+    "alt": "Dieu Ecaflip",
+    "name": "Dieu Ecaflip",
+    "role": "ECAFLIP"
   },
   {
     "href": "pages/personnages/dieu-enutrof",
     "image": "assets/personnages/dieu-enutrof.webp",
-    "alt": "Dieu Énutrof",
-    "name": "Dieu Énutrof",
-    "role": "ÉNUTROF"
+    "alt": "Dieu Enutrof",
+    "name": "Dieu Enutrof",
+    "role": "ENUTROF"
   },
   {
     "href": "pages/personnages/dieu-iop",
@@ -459,7 +459,7 @@
     "image": "assets/personnages/cartes/dodge.webp",
     "alt": "Dodge",
     "name": "Dodge",
-    "role": "ÉCAFLIP"
+    "role": "ECAFLIP"
   },
   {
     "href": "pages/personnages/draconiros",
@@ -501,20 +501,20 @@
     "image": "assets/personnages/cartes/ecaron.webp",
     "alt": "Ecaron",
     "name": "Ecaron",
-    "role": "ÉCAFLIP"
+    "role": "ECAFLIP"
   },
   {
     "href": "pages/personnages/efrim",
     "image": "assets/personnages/cartes/efrim.webp",
     "alt": "Efrim",
     "name": "Efrim",
-    "role": "DRAGON ÉLIATROPE"
+    "role": "DRAGON ELIATROPE"
   },
   {
     "href": "pages/personnages/elaine-encre-noir",
     "image": "assets/personnages/elaine-encre-noir.webp",
-    "alt": "Elaine & Encre noir",
-    "name": "Elaine & Encre noir",
+    "alt": "Elaine & Encre Noire",
+    "name": "Elaine & Encre Noire",
     "role": "ROUBLARD"
   },
   {
@@ -541,9 +541,9 @@
   {
     "href": "pages/personnages/evangelyne",
     "image": "assets/personnages/EVA.webp",
-    "alt": "Évangelyne",
-    "name": "Évangelyne",
-    "role": "CRA"
+    "alt": "Evangelyne",
+    "name": "Evangelyne",
+    "role": "CRÂ"
   },
   {
     "href": "pages/personnages/fallanster",
@@ -557,7 +557,7 @@
     "image": "assets/personnages/FLOPIN.webp",
     "alt": "Flopin de Percedal",
     "name": "Flopin de Percedal",
-    "role": "CRA"
+    "role": "CRÂ"
   },
   {
     "href": "pages/personnages/frida-mofette",
@@ -606,7 +606,7 @@
     "image": "assets/personnages/GLIP.webp",
     "alt": "Glip",
     "name": "Glip",
-    "role": "ÉLIATROPE"
+    "role": "ELIATROPE"
   },
   {
     "href": "pages/personnages/goultard",
@@ -641,7 +641,7 @@
     "image": "assets/personnages/GROUGALORAGRAN.webp",
     "alt": "Grougaloragran",
     "name": "Grougaloragran",
-    "role": "DRAGON ÉLIATROPE"
+    "role": "DRAGON ELIATROPE"
   },
   {
     "href": "pages/personnages/grougalorasalar",
@@ -821,9 +821,9 @@
   {
     "href": "pages/personnages/kerubim-crepin",
     "image": "assets/personnages/KERUBIM.webp",
-    "alt": "Kérubim Crépin",
-    "name": "Kérubim Crépin",
-    "role": "ÉCAFLIP"
+    "alt": "Kerubim Crépin",
+    "name": "Kerubim Crépin",
+    "role": "ECAFLIP"
   },
   {
     "href": "pages/personnages/khan-karkass",
@@ -863,9 +863,9 @@
   {
     "href": "pages/personnages/grande-deesse-eliatrope",
     "image": "assets/personnages/grande-deesse.webp",
-    "alt": "La Déesse Éliatrope",
-    "name": "La Déesse Éliatrope",
-    "role": "ÉLIATROPE"
+    "alt": "La Déesse Eliatrope",
+    "name": "La Déesse Eliatrope",
+    "role": "ELIATROPE"
   },
   {
     "href": "pages/personnages/lacrima",
@@ -914,7 +914,7 @@
     "image": "assets/personnages/LOKUS.webp",
     "alt": "Lokus",
     "name": "Lokus",
-    "role": "MECHASME"
+    "role": "MÉCHASME"
   },
   {
     "href": "pages/personnages/lophapharo",
@@ -949,7 +949,7 @@
     "image": "assets/personnages/MADAGASKAN.webp",
     "alt": "Madagaskan",
     "name": "Madagaskan",
-    "role": "CRA"
+    "role": "CRÂ"
   },
   {
     "href": "pages/personnages/maimane",
@@ -1005,7 +1005,7 @@
     "image": "assets/personnages/cartes/meriana.webp",
     "alt": "Mériana",
     "name": "Mériana",
-    "role": "ÉNUTROF"
+    "role": "ENUTROF"
   },
   {
     "href": "pages/personnages/mica",
@@ -1019,7 +1019,7 @@
     "image": "assets/personnages/cartes/mina.webp",
     "alt": "Mina",
     "name": "Mina",
-    "role": "ÉLIATROPE"
+    "role": "ELIATROPE"
   },
   {
     "href": "pages/personnages/minuit",
@@ -1033,7 +1033,7 @@
     "image": "assets/personnages/MIRANDA.webp",
     "alt": "Miranda",
     "name": "Miranda",
-    "role": "ÉCAFLIP"
+    "role": "ECAFLIP"
   },
   {
     "href": "pages/personnages/missiz-frizz",
@@ -1061,14 +1061,14 @@
     "image": "assets/personnages/MOUCHE.webp",
     "alt": "Mouche",
     "name": "Mouche",
-    "role": "CRA"
+    "role": "CRÂ"
   },
   {
     "href": "pages/personnages/moumoune-stroud",
     "image": "assets/personnages/cartes/moumoune-stroud.webp",
     "alt": "Moumoune Stroud",
     "name": "Moumoune Stroud",
-    "role": "ÉNUTROF"
+    "role": "ENUTROF"
   },
   {
     "href": "pages/personnages/nileza",
@@ -1096,14 +1096,14 @@
     "image": "assets/personnages/cartes/nomekop.webp",
     "alt": "Nomekop",
     "name": "Nomekop",
-    "role": "ÉCAFLIP"
+    "role": "ECAFLIP"
   },
   {
     "href": "pages/personnages/nora",
     "image": "assets/personnages/cartes/nora.webp",
     "alt": "Nora",
     "name": "Nora",
-    "role": "ÉLIATROPE"
+    "role": "ELIATROPE"
   },
   {
     "href": "pages/personnages/nox",
@@ -1138,7 +1138,7 @@
     "image": "assets/personnages/ORGONAX.webp",
     "alt": "Orgonax",
     "name": "Orgonax",
-    "role": "MECHASME"
+    "role": "MÉCHASME"
   },
   {
     "href": "pages/personnages/oropo",
@@ -1208,7 +1208,7 @@
     "image": "assets/personnages/cartes/phaeris.webp",
     "alt": "Phaeris le puissant",
     "name": "Phaeris le puissant",
-    "role": "DRAGON ÉLIATROPE"
+    "role": "DRAGON ELIATROPE"
   },
   {
     "href": "pages/personnages/pin-de-percedal",
@@ -1241,8 +1241,8 @@
   {
     "href": "pages/personnages/prince-de-brakmar",
     "image": "assets/personnages/prince-de-brakmar.webp",
-    "alt": "Prince de Brakmar",
-    "name": "Prince de Brakmar",
+    "alt": "Prince de Brâkmar",
+    "name": "Prince de Brâkmar",
     "role": "SRAM"
   },
   {
@@ -1264,7 +1264,7 @@
     "image": "assets/personnages/QILBY.webp",
     "alt": "Qilby",
     "name": "Qilby",
-    "role": "ÉLIATROPE"
+    "role": "ELIATROPE"
   },
   {
     "href": "pages/personnages/rasha",
@@ -1334,7 +1334,7 @@
     "image": "assets/personnages/cartes/roi-nidas.webp",
     "alt": "Roi Nidas",
     "name": "Roi Nidas",
-    "role": "ÉNUTROF"
+    "role": "ENUTROF"
   },
   {
     "href": "pages/personnages/roi-osamodas",
@@ -1360,8 +1360,8 @@
   {
     "href": "pages/personnages/rotalstrom",
     "image": "assets/personnages/ROTALSTROM.webp",
-    "alt": "Rotalstrom",
-    "name": "Rotalstrom",
+    "alt": "Rotalström",
+    "name": "Rotalström",
     "role": "DRAGON"
   },
   {
@@ -1376,7 +1376,7 @@
     "image": "assets/personnages/RUEL.webp",
     "alt": "Ruel Stroud",
     "name": "Ruel Stroud",
-    "role": "ÉNUTROF"
+    "role": "ENUTROF"
   },
   {
     "href": "pages/personnages/rushu",
@@ -1390,7 +1390,7 @@
     "image": "assets/personnages/SHINONOME.webp",
     "alt": "Shinonomé",
     "name": "Shinonomé",
-    "role": "DRAGON ÉLIATROPE"
+    "role": "DRAGON ELIATROPE"
   },
   {
     "href": "pages/personnages/sidaire",
@@ -1446,7 +1446,7 @@
     "image": "assets/personnages/cartes/sumens.webp",
     "alt": "Sumens",
     "name": "Sumens",
-    "role": "Énutrof, Gardien des mois"
+    "role": "Enutrof, Gardien des mois"
   },
   {
     "href": "pages/personnages/sylargh",
@@ -1481,7 +1481,7 @@
     "image": "assets/personnages/cartes/theodoran-ax.webp",
     "alt": "Théodoran Ax",
     "name": "Théodoran Ax",
-    "role": "ÉNUTROF"
+    "role": "ENUTROF"
   },
   {
     "href": "pages/personnages/toross-mordal",
@@ -1537,7 +1537,7 @@
     "image": "assets/personnages/ush-galesh.webp",
     "alt": "Ush Galesh",
     "name": "Ush Galesh",
-    "role": "ÉCAFLIP"
+    "role": "ECAFLIP"
   },
   {
     "href": "pages/personnages/vampyro",
@@ -1600,6 +1600,6 @@
     "image": "assets/personnages/YUGO.webp",
     "alt": "Yugo",
     "name": "Yugo",
-    "role": "ÉLIATROPE"
+    "role": "ELIATROPE"
   }
 ]

@@ -78,7 +78,7 @@ export const KF_RELATIONSHIPS = [
   },
   {
     id: "brakmar-shadow",
-    name: "Serment de Brakmar",
+    name: "Serment de Brâkmar",
     members: ["prince-de-brakmar", "djaul", "dark-vlad"],
     bonus: 3,
     description: "L'agression brakmarienne impose le rythme."

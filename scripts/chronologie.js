@@ -21,16 +21,16 @@ const events = [
     era: "primitif",
     date: "Origines",
     title: "Naissance du Krosmoz",
-    preview: "La Grande Déesse Éliatrope et le Grand Dragon créent le Krosmoz lors de leur première danse.",
-    details: ["La Grande Déesse Éliatrope et le Grand Dragon créent le Krosmoz lors de leur première danse.", "Thanatena et Prysmaradoth organisent les plans : Externam, Incarnam, etc.", "Les Dix Dieux s'installent sur l'Inglorium.", "Lors de leur seconde danse naissent les six premiers Éliatropes et leurs Dragons jumeaux."],
+    preview: "La Grande Déesse Eliatrope et le Grand Dragon créent le Krosmoz lors de leur première danse.",
+    details: ["La Grande Déesse Eliatrope et le Grand Dragon créent le Krosmoz lors de leur première danse.", "Thanatena et Prysmaradoth organisent les plans : Externam, Incarnam, etc.", "Les Dix Dieux s'installent sur l'Inglorium.", "Lors de leur seconde danse naissent les six premiers Eliatropes et leurs Dragons jumeaux."],
     major: true
   },
   {
     era: "primitif",
     date: "−11 000 à −10 000",
-    title: "Naissance des Éliatropes & Déclin",
-    preview: "800 ans de paix avec les Méchasmes, puis Orgonax confie l'Éliacube à Qilby — le début de la tragédie.",
-    details: ["Les Éliatropes vivent 800 ans en paix avec les Méchasmes.", "Qilby est jugé digne par Orgonax et se voit confier l'Éliacube (cœur d'Orgonax) → guerre.", "Exode à bord du Zinit, fondation d'une colonie sur le futur Monde des Dix.", "Qilby trahit à nouveau : il est vaincu, mutilé par Phaéris, puis enfermé dans la Dimension Blanche par Yugo et Adamaï qui se sacrifient.", "Nora annihile la vie sur la planète avec l'aide de la Déesse Éliatrope."],
+    title: "Naissance des Eliatropes & Déclin",
+    preview: "800 ans de paix avec les Méchasmes, puis Orgonax confie l'Eliacube à Qilby — le début de la tragédie.",
+    details: ["Les Eliatropes vivent 800 ans en paix avec les Méchasmes.", "Qilby est jugé digne par Orgonax et se voit confier l'Eliacube (cœur d'Orgonax) → guerre.", "Exode à bord du Zinit, fondation d'une colonie sur le futur Monde des Dix.", "Qilby trahit à nouveau : il est vaincu, mutilé par Phaeris, puis enfermé dans la Dimension Blanche par Yugo et Adamaï qui se sacrifient.", "Nora annihile la vie sur la planète avec l'aide de la Déesse Eliatrope."],
     major: true
   },
   {
@@ -44,7 +44,7 @@ const events = [
       "Les survivants se transforment en Nécromes assoiffés de Wakfu et détruisent la vie qui régnait encore sur le monde.",
       "Ce monde devient le Nécromonde.",
       "Les dieux emprisonnent le Grand Dragon dans l'Inglorium en le scellant.",
-      "La Grande Déesse Éliatrope est découverte par les dix dieux lorsqu'elle sauve ses enfants des Méchasmes.",
+      "La Grande Déesse Eliatrope est découverte par les dix dieux lorsqu'elle sauve ses enfants des Méchasmes.",
       "Les dieux la bannissent dans le Nécromonde pour tenter de sauver leurs fidèles."
     ],
     major: true
@@ -63,7 +63,7 @@ const events = [
     date: "−7 500 à −352",
     title: "Ère Mythique — Peuplement & Légendes",
     preview: "Le monde est peuplé depuis Incarnam. Arthodan défie les Dieux, Goultard naît, les Forgelances apparaissent.",
-    details: ["−7 500 : Le monde est peuplé par les âmes d'Incarnam.", "~−1 500 : Arthodan défie les Dieux → malédiction des Valoniens, naissance des Valkyrs, légende de la lance Heïmer.", "−1 111 : Naissance de Goultard.", "−600 : Vision de l'Éliocalypse → naissance des premiers Forgelances.", "−352 : Intrigues divines, dragons et œufs majeurs (Crocabulia, Grozilla, Grasmera…)."],
+    details: ["−7 500 : Le monde est peuplé par les âmes d'Incarnam.", "~−1 500 : Arthodan défie les Dieux → malédiction des Valoniens, naissance des Valkyrs, légende de la lance Heïmer.", "−1 111 : Naissance de Goultard.", "−600 : Vision de l'Eliocalypse → naissance des premiers Forgelances.", "−352 : Intrigues divines, dragons et œufs majeurs (Crocabulia, Grozilla, Grasmera…)."],
     major: false
   },
   // ─── ÂGE DES DOFUS ───
@@ -88,7 +88,7 @@ const events = [
     date: "An 130 – 400",
     title: "Grandes Guerres & Âge des Héros",
     preview: "Bolgrot est tué, les six Dofus Primordiaux retrouvés. Hyrkul devient liche.",
-    details: ["Bolgrot est tué, les six Dofus Primordiaux sont retrouvés.", "Hyrkul devient liche.", "Ruine des Cités → période du « Gel des Cités ».", "Création de Srambad par Sram.", "Crail affronte Dark Vlad et garde le Dofus Pourpre.", "Kérubim Crépin, Julith et Jahash Jurgen : drame du Dofus Ébène.", "Joris devient gardien des Dofus Ivoire et Ébène après avoir sauvé Bonta."],
+    details: ["Bolgrot est tué, les six Dofus Primordiaux sont retrouvés.", "Hyrkul devient liche.", "Ruine des Cités → période du « Gel des Cités ».", "Création de Srambad par Sram.", "Crail affronte Dark Vlad et garde le Dofus Pourpre.", "Kerubim Crépin, Julith et Jahash Jurgen : drame du Dofus Ébène.", "Joris devient gardien des Dofus Ivoire et Ébène après avoir sauvé Bonta."],
     major: false
   },
   {
@@ -120,7 +120,7 @@ const events = [
     date: "An 650 – 711",
     title: "Frigost & Fratrie des Oubliés",
     preview: "Ogrest s'empare du Dofus des Glaces. Les Steamers découvrent la Stasis.",
-    details: ["Nouveaux Forgelances face aux premiers signes de l'Éliocalypse.", "Lupa, Kali et Ogrest traquent Dathura.", "An 655 : Découverte d'Osavora par les voyageurs dimensionnels.", "Ogrest s'empare du Dofus des Glaces et reste piégé 123 ans avec Dathura et Harebourg.", "Les Steamers découvrent la Stasis.", "Oropo scellé la Tour Minérale hors du temps."],
+    details: ["Nouveaux Forgelances face aux premiers signes de l'Eliocalypse.", "Lupa, Kali et Ogrest traquent Dathura.", "An 655 : Découverte d'Osavora par les voyageurs dimensionnels.", "Ogrest s'empare du Dofus des Glaces et reste piégé 123 ans avec Dathura et Harebourg.", "Les Steamers découvrent la Stasis.", "Oropo scellé la Tour Minérale hors du temps."],
     major: false
   },
   {
@@ -128,7 +128,7 @@ const events = [
     date: "An 750 – 789",
     title: "Chaos d'Ogrest",
     preview: "Ogrest réunit les six Dofus Primordiaux, affronte les Dieux, trahi par Dathura — il pleure au sommet du Mont Zinit.",
-    details: ["Naissance de Noximilien, qui trouve l'Éliacube et sombre dans la folie.", "Ogrest réunit les six Dofus Primordiaux.", "Il affronte les Dieux et est trahi par Dathura.", "Fou de chagrin, Ogrest pleure au sommet du Mont Zinit."],
+    details: ["Naissance de Noximilien, qui trouve l'Eliacube et sombre dans la folie.", "Ogrest réunit les six Dofus Primordiaux.", "Il affronte les Dieux et est trahi par Dathura.", "Fou de chagrin, Ogrest pleure au sommet du Mont Zinit."],
     major: true
   },
   // ─── ÈRE DU WAKFU ───
@@ -145,15 +145,15 @@ const events = [
     date: "An 790 – 832",
     title: "Reconstruction du Monde",
     preview: "Sadida et Osamodas relancent vie végétale et animale. Reformation des 4 Nations.",
-    details: ["Sadida et Osamodas relancent la vie végétale et animale.", "Don des Havre-Sacs par Énutrof.", "Reformation des 4 Nations + Astrub.", "Les Dieux se retirent partiellement.", "Apparition des Membres de Clan (protection des écosystèmes).", "Guerre des Steamers.", "Sram verrouille Srambad."],
+    details: ["Sadida et Osamodas relancent la vie végétale et animale.", "Don des Havre-Sacs par Enutrof.", "Reformation des 4 Nations + Astrub.", "Les Dieux se retirent partiellement.", "Apparition des Membres de Clan (protection des écosystèmes).", "Guerre des Steamers.", "Sram verrouille Srambad."],
     major: false
   },
   {
     era: "wakfu",
     date: "An 965 – 969",
-    title: "Retour des Éliatropes & Confrérie du Tofu",
-    preview: "Yugo et Adamaï renaissent. Naissance d'Évangelyne, Tristepin, Amalia.",
-    details: ["Naissance d'Évangelyne, Tristepin (réincarnation du Iop), Amalia…", "Éclosion du Dofus Éliatrope de Yugo et Adamaï, ils renaissent.", "Grougaloragran confie Yugo à Alibert.", "Début du MMO Wakfu (an 969)."],
+    title: "Retour des Eliatropes & Confrérie du Tofu",
+    preview: "Yugo et Adamaï renaissent. Naissance d'Evangelyne, Tristepin, Amalia.",
+    details: ["Naissance d'Evangelyne, Tristepin (réincarnation du Iop), Amalia…", "Éclosion du Dofus Eliatrope de Yugo et Adamaï, ils renaissent.", "Grougaloragran confie Yugo à Alibert.", "Début du MMO Wakfu (an 969)."],
     major: true
   },
   {
@@ -161,15 +161,15 @@ const events = [
     date: "An 970 – 974",
     title: "Mont Zinit & Dimensions",
     preview: "Exploration des Dimensions Divines. Ogrest apaisé. La Fratrie des Oubliés révélée.",
-    details: ["Libération du Comte Harebourg.", "Exploration des Dimensions Divines (Srambad, Enutrosor, Xélorium…).", "Ogrest est affronté et apaisé temporairement.", "Révélation de la Fratrie des Oubliés.", "Ullu démasqué (conscience piégée du Vaisseau Éliatrope).", "Découverte du Vaisseau Zinit."],
+    details: ["Libération du Comte Harebourg.", "Exploration des Dimensions Divines (Srambad, Enutrosor, Xélorium…).", "Ogrest est affronté et apaisé temporairement.", "Révélation de la Fratrie des Oubliés.", "Ullu démasqué (conscience piégée du Vaisseau Eliatrope).", "Découverte du Vaisseau Zinit."],
     major: false
   },
   {
     era: "wakfu",
     date: "An 977",
     title: "Un Jour Sans Fin",
-    preview: "Le Héros et Pandora empêchent l'Éliocalypse. Boucle temporelle créée grâce au Dofus Turquoise.",
-    details: ["Le Héros et Pandora empêchent l'Éliocalypse.", "Création d'une boucle temporelle grâce au Dofus Turquoise.", "Projet Méthée accompli → arrêt du temps."],
+    preview: "Le Héros et Pandora empêchent l'Eliocalypse. Boucle temporelle créée grâce au Dofus Turquoise.",
+    details: ["Le Héros et Pandora empêchent l'Eliocalypse.", "Création d'une boucle temporelle grâce au Dofus Turquoise.", "Projet Méthée accompli → arrêt du temps."],
     major: false
   },
   {
@@ -184,8 +184,8 @@ const events = [
     era: "wakfu",
     date: "An 988",
     title: "OAV Wakfu — Yugo Dieu",
-    preview: "Yugo utilise les 6 Dofus Éliatropes et devient dieu temporaire. Création des Éliotropes.",
-    details: ["Nouvelle montée des eaux.", "Les 6 Dofus Éliatropes sont dispersés.", "Alliance forcée avec Harebourg (gelé ensuite).", "Yugo utilise les 6 Dofus → devient dieu temporaire.", "Création des Éliotropes.", "Mont Zinit expulsé dans l'espace puis dans la Shukrute.", "Ogrest retrouve forme humaine.", "Adamaï rejoint la Fratrie et vole les Dofus."],
+    preview: "Yugo utilise les 6 Dofus Eliatropes et devient dieu temporaire. Création des Éliotropes.",
+    details: ["Nouvelle montée des eaux.", "Les 6 Dofus Eliatropes sont dispersés.", "Alliance forcée avec Harebourg (gelé ensuite).", "Yugo utilise les 6 Dofus → devient dieu temporaire.", "Création des Éliotropes.", "Mont Zinit expulsé dans l'espace puis dans la Shukrute.", "Ogrest retrouve forme humaine.", "Adamaï rejoint la Fratrie et vole les Dofus."],
     major: true
   },
   {
@@ -193,20 +193,20 @@ const events = [
     date: "An 990",
     title: "Saison 3 — Guerre contre la Fratrie",
     preview: "Révélation du plan d'Oropo : détruire l'Inglorium. L'Éliabombe explose dans la dimension d'Oropo.",
-    details: ["Guerre contre la Fratrie des Oubliés.", "Révélation : plan d'Oropo = détruire l'Inglorium.", "Création de l'Éliabombe (Éliacube + Dofus).", "Explosion dans la dimension d'Oropo : Oropo, Dame Echo et Harebourg meurent.", "La Confrérie et la Fratrie se retrouvent dans l'Inglorium."],
+    details: ["Guerre contre la Fratrie des Oubliés.", "Révélation : plan d'Oropo = détruire l'Inglorium.", "Création de l'Éliabombe (Eliacube + Dofus).", "Explosion dans la dimension d'Oropo : Oropo, Dame Echo et Harebourg meurent.", "La Confrérie et la Fratrie se retrouvent dans l'Inglorium."],
     major: true
   },
   {
     era: "wakfu",
     date: "Entre les saisons 3 et 4",
-    title: "Retour de la Grande Déesse Éliatrope",
+    title: "Retour de la Grande Déesse Eliatrope",
     preview: "Efrim se sacrifie, la Grande Déesse délivre le Grand Dragon et établit son temple sur l'Inglorium.",
     details: [
-      "Efrim se sacrifie pour sauver sa mère, la Déesse Éliatrope, mais succombe et devient un Nécrome. Nora s'enfuit avec sa mère.",
-      "Elles rejoignent l'Inglorium. La Déesse Éliatrope prend sa vengeance en délivrant le Grand Dragon, qui détruit l'Inglorium.",
+      "Efrim se sacrifie pour sauver sa mère, la Déesse Eliatrope, mais succombe et devient un Nécrome. Nora s'enfuit avec sa mère.",
+      "Elles rejoignent l'Inglorium. La Déesse Eliatrope prend sa vengeance en délivrant le Grand Dragon, qui détruit l'Inglorium.",
       "Les dieux s'enfuient et laissent seule la Grande Déesse établir son temple sur l'Inglorium.",
       "Lokus le Méchasme s'installe devant ce temple.",
-      "La Déesse Éliatrope réunit ses enfants au sein du temple éliatrope et ramène Qilby de la Dimension Blanche."
+      "La Déesse Eliatrope réunit ses enfants au sein du temple éliatrope et ramène Qilby de la Dimension Blanche."
     ],
     major: true
   },
@@ -217,11 +217,11 @@ const events = [
     title: "Saison 4 — L'Invasion des Nécromes",
     preview: "Toross Mordal lance l'invasion des Nécromes, Qilby se sacrifie, Yugo évolue en adulte — et Yugo épouse Amalia.",
     details: [
-      "Toross Mordal, chef des Nécromes, retrouve la Déesse Éliatrope pour s'emparer de son Wakfu.",
+      "Toross Mordal, chef des Nécromes, retrouve la Déesse Eliatrope pour s'emparer de son Wakfu.",
       "Yugo est capturé et son Wakfu aspiré, forçant son évolution en adulte.",
       "Lokus reconnaît la valeur de Qilby et lui offre son cœur de Méchasme.",
-      "Qilby se sacrifie pour sauver Yugo et lui lègue le cœur de Méchasme ainsi que les Dofus Éliatropes.",
-      "Invasion des Nécromes sur le monde — la Déesse Éliatrope s'enfuit dans le Krosmoz.",
+      "Qilby se sacrifie pour sauver Yugo et lui lègue le cœur de Méchasme ainsi que les Dofus Eliatropes.",
+      "Invasion des Nécromes sur le monde — la Déesse Eliatrope s'enfuit dans le Krosmoz.",
       "Yugo et la Confrérie du Tofu endiguent les Nécromes dans leur monde.",
       "Yugo et Amalia se marient."
     ],
@@ -231,9 +231,9 @@ const events = [
     era: "wakfu",
     date: "An 990",
     title: "Saison 5 — La Revanche du Comte Harebourg",
-    preview: "Le Comte Harebourg fusionne avec l'Éliacube. L'île mystérieuse d'Odessa se dévoile.",
+    preview: "Le Comte Harebourg fusionne avec l'Eliacube. L'île mystérieuse d'Odessa se dévoile.",
     details: [
-      "Le Comte Harebourg fusionne avec l'Éliacube.",
+      "Le Comte Harebourg fusionne avec l'Eliacube.",
       "L'île d'Odessa se dévoile…"
     ],
     major: true
@@ -266,16 +266,16 @@ const events = [
   {
     era: "waven",
     date: "An 1023",
-    title: "Lancedur — Fin de la Malédiction",
-    preview: "Dernière aventure du Comte Lancedur qui mettra fin à la longue malédiction du Ciré Momore.",
+    title: "Lance Dur — Fin de la Malédiction",
+    preview: "Dernière aventure du Comte Lance Dur qui mettra fin à la longue malédiction du Ciré Momore.",
     details: [
-      "Dernière aventure du Comte Lancedur qui mettra fin à la longue malédiction du Ciré Momore."
+      "Dernière aventure du Comte Lance Dur qui mettra fin à la longue malédiction du Ciré Momore."
     ],
     major: true
   },
   {
     era: "waven",
-    date: "Après Lancedur",
+    date: "Après Lance Dur",
     title: "Bestiale : Yrehn et l'élante",
     preview: "Yrehn protège l'élante, héritage sacré de Coqueline, tandis que Nimoda cherche à sauver son fils grâce à lui.",
     details: [
@@ -303,8 +303,8 @@ events.splice(0, events.length, ...[
     era: "primitif",
     date: "Origines",
     title: "Naissance du Krosmoz",
-    preview: "La première danse de la Grande Déesse Éliatrope et du Grand Dragon donne naissance au Krosmoz.",
-    details: ["Premier grand événement de la chronologie.", "La Grande Déesse Éliatrope et le Grand Dragon créent le Krosmoz lors de leur première danse.", "Cet événement précède la mise en place d'Incarnam, d'Externam et des grands plans associés au cycle des âmes."],
+    preview: "La première danse de la Grande Déesse Eliatrope et du Grand Dragon donne naissance au Krosmoz.",
+    details: ["Premier grand événement de la chronologie.", "La Grande Déesse Eliatrope et le Grand Dragon créent le Krosmoz lors de leur première danse.", "Cet événement précède la mise en place d'Incarnam, d'Externam et des grands plans associés au cycle des âmes."],
     href: "../histoire/histoire-origines",
     image: "../../assets/histoire/illustrations/age-primitif-illu.webp",
     alt: "Naissance du Krosmoz",
@@ -335,34 +335,34 @@ events.splice(0, events.length, ...[
   {
     era: "primitif",
     date: "Âge primordial",
-    title: "Seconde Danse, naissance des Éliatropes",
-    preview: "La Grande Déesse Éliatrope et le Grand Dragon donnent naissance aux six Dofus Éliatropes.",
+    title: "Seconde Danse, naissance des Eliatropes",
+    preview: "La Grande Déesse Eliatrope et le Grand Dragon donnent naissance aux six Dofus Eliatropes.",
     details: ["Aucune année canonique connue.", "L'événement appartient aux temps primordiaux du Krosmoz.", "Les six Premiers-Nés et leurs jumeaux dragons sont issus de cette union."],
     href: "../histoire/histoire-seconde-danse-naissance-eliatropes",
     image: "../../assets/histoire/illustrations/seconde-danse-naissance-eliatropes.webp",
-    alt: "Naissance des Éliatropes",
+    alt: "Naissance des Eliatropes",
     major: true
   },
   {
     era: "primitif",
     date: "Âge primordial",
-    title: "Bannissement de la Grande Déesse Éliatrope",
+    title: "Bannissement de la Grande Déesse Eliatrope",
     preview: "La Grande Déesse est condamnée par les Dieux et enfermée dans le Nécromonde.",
     details: ["Aucune date précise.", "Le bannissement intervient après l'apparition de ses enfants.", "Il précède la quête de Nora et Efrim pour retrouver leur mère."],
     href: "../histoire/histoire-bannissement-grande-deesse",
     image: "../../assets/histoire/illustrations/bannissement-grande-deesse.webp",
-    alt: "Bannissement de la Grande Déesse Éliatrope",
+    alt: "Bannissement de la Grande Déesse Eliatrope",
     major: true
   },
   {
     era: "primitif",
     date: "≈ -10 200",
     title: "Première guerre Éliatropes-Méchasmes",
-    preview: "La guerre née autour d’Orgonax et de l’Éliacube force les Éliatropes à fuir à bord du Zinit.",
+    preview: "La guerre née autour d’Orgonax et de l’Eliacube force les Eliatropes à fuir à bord du Zinit.",
     details: ["Ancienne datation de référence.", "La guerre commence autour de -10 201.", "L'exode à bord du Zinit est placé vers -10 200.", "Cette datation reste approximative depuis les nouvelles clarifications sur Qilby et Orgonax."],
     href: "../histoire/histoire-premiere-guerre-eliatrope-mechasme",
     image: "../../assets/histoire/illustrations/premiere-guerre-eliatrope-mechasme.webp",
-    alt: "Guerre entre Éliatropes et Méchasmes",
+    alt: "Guerre entre Eliatropes et Méchasmes",
     major: true
   },
   {
@@ -503,23 +503,23 @@ events.splice(0, events.length, ...[
   {
     era: "dofus",
     date: "Âge des Dofus",
-    title: "Oropo et l'Éliacube",
-    preview: "Oropo mène sa première famille éliotrope sur l'île d'Oma pour s'emparer de l'Éliacube.",
-    details: ["Oropo affronte Grougaloragran et Chibi autour de l'Éliacube.", "Bouillon, Atone et Chibi meurent durant la bataille.", "L'esprit d'Oropo se retrouve prisonnier de l'Éliacube."],
+    title: "Oropo et l'Eliacube",
+    preview: "Oropo mène sa première famille éliotrope sur l'île d'Oma pour s'emparer de l'Eliacube.",
+    details: ["Oropo affronte Grougaloragran et Chibi autour de l'Eliacube.", "Bouillon, Atone et Chibi meurent durant la bataille.", "L'esprit d'Oropo se retrouve prisonnier de l'Eliacube."],
     href: "../histoire/histoire-oropo-et-eliacube",
     image: "../../assets/personnages/CHIBI.webp",
-    alt: "Chibi, Éliatrope primordial lié à l'Éliacube",
+    alt: "Chibi, Eliatrope primordial lié à l'Eliacube",
     major: true
   },
   {
     era: "dofus",
     date: "≈ An 750",
-    title: "Noximilien trouve l'Éliacube",
-    preview: "L'horloger Noximilien découvre l'Éliacube, qui amplifie ses pouvoirs de Xélor et le consume jusqu'à la folie.",
-    details: ["Noximilien Colxen découvre l'Éliacube dans une grotte près de la mer.", "L'artefact amplifie ses capacités de Xélor et absorbe le Wakfu des êtres vivants.", "Sa famille meurt sur l'île de Mayara, engloutie par le Chaos d'Ogrest.", "Anéanti, Noximilien abandonne son nom et devient Nox."],
+    title: "Noximilien trouve l'Eliacube",
+    preview: "L'horloger Noximilien découvre l'Eliacube, qui amplifie ses pouvoirs de Xélor et le consume jusqu'à la folie.",
+    details: ["Noximilien Colxen découvre l'Eliacube dans une grotte près de la mer.", "L'artefact amplifie ses capacités de Xélor et absorbe le Wakfu des êtres vivants.", "Sa famille meurt sur l'île de Mayara, engloutie par le Chaos d'Ogrest.", "Anéanti, Noximilien abandonne son nom et devient Nox."],
     href: "../histoire/histoire-noximilien-trouve-eliacube",
     image: "../../assets/histoire/illustrations/noximilien-trouve-eliacube.webp",
-    alt: "Noximilien trouve l'Éliacube",
+    alt: "Noximilien trouve l'Eliacube",
     major: true
   },  {
     era: "dofus",
@@ -547,9 +547,9 @@ events.splice(0, events.length, ...[
   {
     era: "wakfu",
     date: "An 981",
-    title: "Retour des Éliatropes, saison 1",
+    title: "Retour des Eliatropes, saison 1",
     preview: "Yugo découvre ses origines, rencontre Adamaï et affronte Nox.",
-    details: ["Début de l'épopée de Yugo.", "La saison révèle son lien avec les Éliatropes et son frère dragon Adamaï."],
+    details: ["Début de l'épopée de Yugo.", "La saison révèle son lien avec les Eliatropes et son frère dragon Adamaï."],
     href: "../histoire/histoire-retour-des-eliatropes",
     image: "../../assets/histoire/illustrations/retour-des-eliatropes.webp",
     alt: "Yugo utilisant un portail de Wakfu",
@@ -558,7 +558,7 @@ events.splice(0, events.length, ...[
   {
     era: "wakfu",
     date: "An 982",
-    title: "Retour des Éliatropes, saison 2",
+    title: "Retour des Eliatropes, saison 2",
     preview: "Chibi et Grougaloragran renaissent, Qilby est libéré et les enfants d’Emrub sont découverts.",
     details: ["Yugo découvre l'existence des enfants éliatropes préservés dans Emrub.", "Qilby révèle une partie de la vérité sur l'ancien peuple."],
     href: "../histoire/histoire-retour-des-eliatropes",
@@ -581,7 +581,7 @@ events.splice(0, events.length, ...[
     era: "wakfu",
     date: "≈ 988-989",
     title: "Naissance des Éliotropes",
-    preview: "Yugo utilise les six Dofus Éliatropes contre Ogrest et crée accidentellement les Éliotropes.",
+    preview: "Yugo utilise les six Dofus Eliatropes contre Ogrest et crée accidentellement les Éliotropes.",
     details: ["Les Éliotropes sont projetés dans le passé.", "Ils existent historiquement avant leur propre création."],
     href: "../histoire/histoire-naissance-des-eliotropes",
     image: "../../assets/histoire/illustrations/naissance-des-eliotropes.webp",
@@ -604,7 +604,7 @@ events.splice(0, events.length, ...[
     date: "An 991",
     title: "Invasion des Nécromes",
     preview: "Toross Mordal mène l’invasion du Monde des Douze et la bataille du Royaume Sadida éclate.",
-    details: ["Événements de la saison 4.", "La Grande Déesse revient.", "Toross exploite le lien entre Nora et Efrim.", "Sadidas et Éliatropes combattent ensemble."],
+    details: ["Événements de la saison 4.", "La Grande Déesse revient.", "Toross exploite le lien entre Nora et Efrim.", "Sadidas et Eliatropes combattent ensemble."],
     href: "../histoire/histoire-invasion-des-necromes",
     image: "../../assets/histoire/illustrations/invasion-des-necromes.webp",
     alt: "Armée de Nécromes",
@@ -614,8 +614,8 @@ events.splice(0, events.length, ...[
     era: "wakfu",
     date: "≈ 991",
     title: "Retour du Comte Harebourg, saison 5",
-    preview: "Harebourg revient fusionné avec l’Éliacube et Frigost reprend une campagne de conquête.",
-    details: ["La saison 5 se déroule après l'invasion des Nécromes et avant le manga La Grande Vague.", "Son année exacte n'est pas encore officiellement fixée.", "France Télévisions confirme la continuité et le retour d'Harebourg fusionné avec l'Éliacube."],
+    preview: "Harebourg revient fusionné avec l’Eliacube et Frigost reprend une campagne de conquête.",
+    details: ["La saison 5 se déroule après l'invasion des Nécromes et avant le manga La Grande Vague.", "Son année exacte n'est pas encore officiellement fixée.", "France Télévisions confirme la continuité et le retour d'Harebourg fusionné avec l'Eliacube."],
     href: "../histoire/histoire-retour-comte-harebourg-eliacube",
     image: "../../assets/histoire/illustrations/retour-comte-harebourg-eliacube.webp",
     alt: "Le Comte Harebourg baigné dans une énergie bleue",
@@ -679,12 +679,12 @@ events.splice(0, events.length, ...[
   {
     era: "waven",
     date: "Ère du Waven",
-    title: "Lancedur",
+    title: "Lance Dur",
     preview: "Le vieux héros Lance Dur reprend sa lance pour sauver sa petite-fille et affronter une dernière fois Cire Momore.",
     details: ["Lance Dur, héros vieillissant d'Albuera, repart à l'aventure avec ses anciens compagnons.", "L'enlèvement d'Ozie par Belladone n'était qu'une mise en scène pour lui offrir une dernière quête.", "Lance Dur vainc Cire Momore mais succombe ; Agard lui succède à la tête d'Albuera."],
     href: "../histoire/histoire-lancedur",
     image: "../../assets/histoire/illustrations/lancedur.webp",
-    alt: "Illustration de l'œuvre Lancedur",
+    alt: "Illustration de l'œuvre Lance Dur",
     major: true
   },
 ]);
@@ -771,7 +771,7 @@ function toggleExp(id) {
 */
 const EVENT_IMAGES = {
   'Naissance du Krosmoz': '../../assets/histoire/illustrations/age-primitif-illu.webp',
-  'Naissance des Éliatropes & Déclin': '../../assets/histoire/illustrations/age-primitif-illu.webp',
+  'Naissance des Eliatropes & Déclin': '../../assets/histoire/illustrations/age-primitif-illu.webp',
   'Naissance du Nécromonde': '../../assets/regions/necromonde/necromonde.webp',
   'Renaissance du Monde': '../../assets/histoire/illustrations/age-primitif-illu.webp',
   'Ère Mythique — Peuplement & Légendes': '../../assets/histoire/illustrations/age-primitif-illu.webp',
@@ -785,24 +785,24 @@ const EVENT_IMAGES = {
   "Chaos d'Ogrest": '../../assets/personnages/OGREST.webp',
   "Début de l'Ère du Wakfu": '../../assets/histoire/illustrations/wakfu-illu.webp',
   'Reconstruction du Monde': '../../assets/histoire/illustrations/wakfu-illu.webp',
-  'Retour des Éliatropes & Confrérie du Tofu': '../../assets/histoire/illustrations/wakfu-illu.webp',
+  'Retour des Eliatropes & Confrérie du Tofu': '../../assets/histoire/illustrations/wakfu-illu.webp',
   'Mont Zinit & Dimensions': '../../assets/histoire/illustrations/wakfu-illu.webp',
   'Un Jour Sans Fin': '../../assets/histoire/illustrations/wakfu-illu.webp',
   'Saisons 1 & 2 de Wakfu': '../../assets/oeuvres/wakfu-saison-2.webp',
   'OAV Wakfu — Yugo Dieu': '../../assets/oeuvres/wakfu-oav-livre-1.webp',
   'Saison 3 — Guerre contre la Fratrie': '../../assets/oeuvres/wakfu-saison-3.webp',
-  'Retour de la Grande Déesse Éliatrope': '../../assets/personnages/grande-deesse.webp',
+  'Retour de la Grande Déesse Eliatrope': '../../assets/personnages/grande-deesse.webp',
   "Saison 4 — L'Invasion des Nécromes": '../../assets/oeuvres/wakfu-saison-4.webp',
   "Saison 5 — La Revanche du Comte Harebourg": '../../assets/oeuvres/wakfu-saison-5.webp',
   'Wakfu — La Grande Vague': '../../assets/oeuvres/wakfu-grande-vague-showcase.webp',
   'Le Cornu Mollu': '../../assets/personnages/cornu-mollu.webp',
   'Djaul & Frigost': '../../assets/histoire/illustrations/djaul-condamne-frigost-au-gel.webp',
-  "Noximilien trouve l'Éliacube": '../../assets/histoire/illustrations/noximilien-trouve-eliacube.webp',
+  "Noximilien trouve l'Eliacube": '../../assets/histoire/illustrations/noximilien-trouve-eliacube.webp',
   'Bestiale': '../../assets/histoire/illustrations/bestiale.webp',
   'La Reconstruction': '../../assets/histoire/illustrations/waven-illu.webp',
-  'Lancedur': '../../assets/histoire/illustrations/lancedur.webp',
+  'Lance Dur': '../../assets/histoire/illustrations/lancedur.webp',
   'Évènements du MMO Waven': '../../assets/oeuvres/waven-jeu.webp',
-  'Lancedur — Fin de la Malédiction': '../../assets/oeuvres/lancedur.webp',
+  'Lance Dur — Fin de la Malédiction': '../../assets/oeuvres/lancedur.webp',
   "Bestiale : Yrehn et l'élante": '../../assets/oeuvres/bestiale.webp',
   'Coming Soon…': '../../assets/histoire/illustrations/waven-illu.webp'
 };

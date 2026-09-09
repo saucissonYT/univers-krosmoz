@@ -21,7 +21,7 @@
     'Wakfu - Saison 4',
     'Dofus le film',
     'Waven',
-    'Lancedur',
+    'Lance Dur',
     'Bestiale'
   ];
   const animatedExtraTitles = new Set([
@@ -37,19 +37,19 @@
     { title: 'Hyrkul le Tendancieux', type: 'Webtoon' },
     { title: 'Cire Momore', type: 'Webtoon' },
     { title: 'Ogrest - Épisodes 1 à 8', type: 'Webtoon' },
-    { title: 'Kérubim', type: 'Webtoon' },
+    { title: 'Kerubim', type: 'Webtoon' },
     { title: 'Dofus - Manga', type: 'Manga' },
     { title: 'Wakfu - Manga', type: 'Manga' },
     { title: 'Wakfu - La Grande Vague', type: 'Webtoon' }
   ];
   const showcaseImages = {
     'Wakfu - Saison 4': '../../assets/oeuvres/wakfu-saison-4-showcase.webp',
-    'Lancedur': '../../assets/oeuvres/lancedur-showcase.webp',
+    'Lance Dur': '../../assets/oeuvres/lancedur-showcase.webp',
     'Bestiale': '../../assets/oeuvres/bestiale-showcase.webp',
     'Dofus le film': '../../assets/oeuvres/dofus-film-showcase.webp',
     'Ogrest - Épisodes 1 à 8': '../../assets/oeuvres/ogrest-episodes-1-8-showcase.webp',
     'Mini Wakfu': '../../assets/oeuvres/mini-wakfu-showcase.webp',
-    'Dofus aux trésors de Kérubim': '../../assets/oeuvres/aux-tresors-kerubim-showcase.webp',
+    'Dofus aux trésors de Kerubim': '../../assets/oeuvres/aux-tresors-kerubim-showcase.webp',
     'Dofus - Manga': '../../assets/oeuvres/dofus-manga-showcase.webp',
     'Wakfu - Saison 1': '../../assets/oeuvres/wakfu-saison-1-showcase.webp',
     'Wakfu - Saison 2': '../../assets/oeuvres/wakfu-saison-2-showcase.webp',
@@ -61,7 +61,7 @@
     'Wakfu OAV - Livre I : Le Trone de Glace': '../../assets/oeuvres/wakfu-oav-livre-1-showcase.webp',
     'Wakfu OAV - Livre II : Ush': '../../assets/oeuvres/wakfu-oav-livre-2-showcase.webp',
     'Wakfu OAV - Livre III : Mont Dragons': '../../assets/oeuvres/wakfu-oav-livre-3-showcase.webp',
-    "WAKFU OAV Oropo : Bataille pour l'Éliacube": '../../assets/oeuvres/wakfu-oav-oropo-showcase.webp',
+    "WAKFU OAV Oropo : Bataille pour l'Eliacube": '../../assets/oeuvres/wakfu-oav-oropo-showcase.webp',
     'One More Gate: A Wakfu Legend': '../../assets/oeuvres/one-more-gate-showcase.webp',
     'Savara': '../../assets/oeuvres/savara-showcase.webp'
   };

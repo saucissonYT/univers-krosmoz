@@ -68,7 +68,7 @@ export const KF_COMBATANTS = [
   },
   {
     id: "evangelyne",
-    name: "Évangelyne",
+    name: "Evangelyne",
     image: "/assets/personnages/cartes/evangelyne.webp",
     type: "personnage",
     tier: "C",
@@ -306,7 +306,7 @@ export const KF_COMBATANTS = [
   },
   {
     id: "prince-de-brakmar",
-    name: "Prince de Brakmar",
+    name: "Prince de Brâkmar",
     image: "/assets/personnages/cartes/prince-de-brakmar.webp",
     type: "personnage",
     tier: "E",
@@ -997,7 +997,7 @@ export const KF_COMBATANTS = [
   },
   {
     id: "deesse-cra",
-    name: "Déesse Cra",
+    name: "Déesse Crâ",
     image: "/assets/personnages/cartes/deesse-cra.webp",
     type: "personnage",
     tier: "A",
@@ -1010,7 +1010,7 @@ export const KF_COMBATANTS = [
   },
   {
     id: "deesse-eniripsa",
-    name: "Déesse Éniripsa",
+    name: "Déesse Eniripsa",
     image: "/assets/personnages/cartes/deesse-eniripsa.webp",
     type: "personnage",
     tier: "A",
@@ -1037,7 +1037,7 @@ export const KF_COMBATANTS = [
   },
   {
     id: "deesse-panda",
-    name: "Déesse Panda",
+    name: "Déesse Pandawa",
     image: "/assets/personnages/cartes/deesse-panda.webp",
     type: "personnage",
     tier: "A",
@@ -1076,7 +1076,7 @@ export const KF_COMBATANTS = [
   },
   {
     id: "dieu-ecaflip",
-    name: "Dieu Écaflip",
+    name: "Dieu Ecaflip",
     image: "/assets/personnages/cartes/dieu-ecaflip.webp",
     type: "personnage",
     tier: "A",
@@ -1089,7 +1089,7 @@ export const KF_COMBATANTS = [
   },
   {
     id: "dieu-enutrof",
-    name: "Dieu Énutrof",
+    name: "Dieu Enutrof",
     image: "/assets/personnages/cartes/dieu-enutrof.webp",
     type: "personnage",
     tier: "A",
@@ -1194,7 +1194,7 @@ export const KF_COMBATANTS = [
   },
   {
     id: "elaine-encre-noir",
-    name: "Elaine & Encre noir",
+    name: "Elaine & Encre Noire",
     image: "/assets/personnages/cartes/elaine-encre-noir.webp",
     type: "personnage",
     tier: "E",
@@ -1312,7 +1312,7 @@ export const KF_COMBATANTS = [
   },
   {
     id: "grande-deesse-eliatrope",
-    name: "La Déesse Éliatrope",
+    name: "La Déesse Eliatrope",
     image: "/assets/personnages/cartes/grande-deesse-eliatrope.webp",
     type: "personnage",
     tier: "S",
@@ -2173,7 +2173,7 @@ export const KF_COMBATANTS = [
   },
   {
     id: "rotalstrom",
-    name: "Rotalstrom",
+    name: "Rotalström",
     image: "/assets/personnages/cartes/rotalstrom.webp",
     type: "monstre",
     tier: "B",

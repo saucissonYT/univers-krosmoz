@@ -59,7 +59,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Agard",
     "type": "Personnage",
     "href": "pages/personnages/agard",
-    "summary": "Découvrez Agard, personnage du Krosmoz : Successeur de Lancedur, classe, groupe, univers et biographie.",
+    "summary": "Découvrez Agard, personnage du Krosmoz : Successeur de Lance Dur, classe, groupe, univers et biographie.",
     "keywords": "Agard agard Agard Fiche personnage"
   },
   {
@@ -102,7 +102,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Région",
     "href": "pages/regions/amakna",
     "summary": "Amakna est l'une des grandes terres historiques du Monde des Douze. Ses plaines, ses forêts et son château en font un territoire central, lié autant aux récits royaux qu'aux premières aventures des héros du Krosmoz.",
-    "keywords": "Amakna amakna Amakna Personnages de la région déesse feca déesse de la protection feca dieu wakfu la série, dofus FÉCA Dieu Wakfu la série||Dofus ogrest porteur des dofus primordiaux ogre ennemis dofus, wakfu la série OGRE Ennemis Dofus||Wakfu la série yugo cœur de la confrérie éliatrope confrérie du tofu, éliatrope primordial wakfu la série ELIATROPE Confrérie du Tofu||Éliatrope primordial Wakfu la série alibert pere adoptif de yugo enutrof héros wakfu la série ENUTROF Héros Wakfu la série"
+    "keywords": "Amakna amakna Amakna Personnages de la région déesse feca déesse de la protection feca dieu wakfu la série, dofus FÉCA Dieu Wakfu la série||Dofus ogrest porteur des dofus primordiaux ogre ennemis dofus, wakfu la série OGRE Ennemis Dofus||Wakfu la série yugo cœur de la confrérie eliatrope confrérie du tofu, eliatrope primordial wakfu la série ELIATROPE Confrérie du Tofu||Eliatrope primordial Wakfu la série alibert pere adoptif de yugo enutrof héros wakfu la série ENUTROF Héros Wakfu la série"
   },
   {
     "title": "Amakna",
@@ -238,11 +238,11 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Aurora aurora Aurora Fiche personnage"
   },
   {
-    "title": "Aux trésors de Kérubim",
+    "title": "Aux trésors de Kerubim",
     "type": "Histoire",
     "href": "pages/histoire/dofus-aux-tresors-kerubim",
-    "summary": "Découvrez Dofus : Aux trésors de Kérubim, série animée consacrée aux aventures de Kérubim Crépin et à ses reliques légendaires.",
-    "keywords": "Aux trésors de Kérubim dofus aux tresors kerubim Aux trésors de Kérubim Repère"
+    "summary": "Découvrez Dofus : Aux trésors de Kerubim, série animée consacrée aux aventures de Kerubim Crépin et à ses reliques légendaires.",
+    "keywords": "Aux trésors de Kerubim dofus aux tresors kerubim Aux trésors de Kerubim Repère"
   },
   {
     "title": "Az",
@@ -276,14 +276,14 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Bannissement de la Grande Déesse",
     "type": "Histoire",
     "href": "pages/histoire/histoire-bannissement-grande-deesse",
-    "summary": "Découvrez le bannissement de la Grande Déesse Éliatrope, sa condamnation par les Dieux, sa captivité dans le Nécromonde et ses conséquences.",
-    "keywords": "Bannissement de la Grande Déesse histoire bannissement grande deesse eliatrope éliatrope Nécromonde Toross Mordal Nécromes Wakfu Nora Efrim Repère"
+    "summary": "Découvrez le bannissement de la Grande Déesse Eliatrope, sa condamnation par les Dieux, sa captivité dans le Nécromonde et ses conséquences.",
+    "keywords": "Bannissement de la Grande Déesse histoire bannissement grande deesse eliatrope eliatrope Nécromonde Toross Mordal Nécromes Wakfu Nora Efrim Repère"
   },
   {
     "title": "Baraka",
     "type": "Personnage",
     "href": "pages/personnages/baraka",
-    "summary": "ÉCAFLIP - Figurants - Dofus",
+    "summary": "ECAFLIP - Figurants - Dofus",
     "keywords": "Baraka baraka ecaflip figurants capitaine d un casino flottant"
   },
   {
@@ -413,18 +413,18 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Bowisse Grand Maître de l'Ordre du Cul Botté Inconnue Figurants Dofus Découvrez Bowisse, célèbre cordonnier d'Amakna devenu Grand Maître de l'Ordre du Cul Botté, gardien des bottes du Dark Vlad."
   },
   {
-    "title": "Brakmar",
+    "title": "Brâkmar",
     "type": "Région",
     "href": "pages/regions/brakmar",
     "summary": "Brâkmar est la grande cité sombre du Monde des Douze, bâtie au cœur des Landes de Sidimote sous le culte du démon Rushu. Opposée depuis toujours à Bonta, Brâkmar est réputée pour accueillir criminels, mercenaires,...",
-    "keywords": "Brakmar brakmar Brakmar Visions de Brakmar Personnages de la région rushu roi des shushus démon démon, ennemis wakfu la série DÉMON Démon||Ennemis Wakfu la série hyrkul champion de brakmar feca brakmarien héros, mythe & légende dofus Féca Brakmarien||Héros||Mythe & légende Dofus oto mustam chef des armees de brakmar dirigeant brakmarien dofus Inconnue Brakmarien Dofus"
+    "keywords": "Brâkmar brâkmar Brâkmar Visions de Brâkmar Personnages de la région rushu roi des shushus démon démon, ennemis wakfu la série DÉMON Démon||Ennemis Wakfu la série hyrkul champion de brâkmar feca brâkmarien héros, mythe & légende dofus Féca Brâkmarien||Héros||Mythe & légende Dofus oto mustam chef des armees de brâkmar dirigeant brâkmarien dofus Inconnue Brâkmarien Dofus"
   },
   {
-    "title": "Brakmar",
+    "title": "Brâkmar",
     "type": "Région",
     "href": "pages/regions/brakmar-biographie",
     "summary": "Brâkmar est la grande cité sombre du Monde des Douze, bâtie au cœur des Landes de Sidimote sous le culte du démon Rushu. Opposée depuis toujours à Bonta, Brâkmar est réputée pour accueillir criminels, mercenaires,...",
-    "keywords": "Brakmar brakmar biographie Brakmar"
+    "keywords": "Brâkmar brâkmar biographie Brâkmar"
   },
   {
     "title": "Brâkmar et Bonta",
@@ -451,8 +451,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Brumen Tinctorias",
     "type": "Personnage",
     "href": "pages/personnages/brumen-tinctorias",
-    "summary": "Éniripsa - Ennemis - Dofus",
-    "keywords": "Brumen Tinctorias Alchimiste hanté par la mort de Sacha Éniripsa Ennemis Dofus Découvrez Brumen Tinctorias, Eniripsa alchimiste de génie des landes de Sidimote, prêt à tout pour ramener à la vie la Iop Sacha."
+    "summary": "Eniripsa - Ennemis - Dofus",
+    "keywords": "Brumen Tinctorias Alchimiste hanté par la mort de Sacha Eniripsa Ennemis Dofus Découvrez Brumen Tinctorias, Eniripsa alchimiste de génie des landes de Sidimote, prêt à tout pour ramener à la vie la Iop Sacha."
   },
   {
     "title": "Bump",
@@ -465,14 +465,14 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Cadence",
     "type": "Personnage",
     "href": "pages/personnages/cadence",
-    "summary": "Découvrez Cadence, personnage du Krosmoz : Le regret de Lancedur, classe, groupe, univers et biographie.",
+    "summary": "Découvrez Cadence, personnage du Krosmoz : Le regret de Lance Dur, classe, groupe, univers et biographie.",
     "keywords": "Cadence cadence Cadence Fiche personnage"
   },
   {
     "title": "Calypso di Mettronome",
     "type": "Personnage",
     "href": "pages/personnages/calypso-di-mettronome",
-    "summary": "ÉCAFLIP - Figurants - Dofus",
+    "summary": "ECAFLIP - Figurants - Dofus",
     "keywords": "Calypso di Mettronome calypso di mettronome ecaflip figurants voyante de mopsos"
   },
   {
@@ -486,7 +486,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Chaille",
     "type": "Personnage",
     "href": "pages/personnages/chaille",
-    "summary": "Découvrez Chaille, personnage du Krosmoz : L'eclaireur de Lancedur, classe, groupe, univers et biographie.",
+    "summary": "Découvrez Chaille, personnage du Krosmoz : L'eclaireur de Lance Dur, classe, groupe, univers et biographie.",
     "keywords": "Chaille chaille Chaille Fiche personnage"
   },
   {
@@ -598,7 +598,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Corruption",
     "type": "Personnage",
     "href": "pages/personnages/corruption",
-    "summary": "CAVALIER - Cavaliers de l'Éliocalypse - Dofus",
+    "summary": "CAVALIER - Cavaliers de l'Eliocalypse - Dofus",
     "keywords": "Corruption corruption cavalier cavaliers-eliocalypse cavalier de l eliocalypse"
   },
   {
@@ -672,11 +672,11 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Dathura dathura Dathura Fiche personnage"
   },
   {
-    "title": "Déesse Cra",
+    "title": "Déesse Crâ",
     "type": "Personnage",
     "href": "pages/personnages/deesse-cra",
-    "summary": "Découvrez Déesse Cra, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Déesse Cra deesse cra Déesse Cra Fiche personnage"
+    "summary": "Découvrez Déesse Crâ, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
+    "keywords": "Déesse Crâ deesse crâ Déesse Crâ Fiche personnage"
   },
   {
     "title": "Déesse Eniripsa",
@@ -693,11 +693,11 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Déesse Féca deesse feca Déesse Féca Fiche personnage"
   },
   {
-    "title": "Déesse Panda",
+    "title": "Déesse Pandawa",
     "type": "Personnage",
     "href": "pages/personnages/deesse-panda",
-    "summary": "Découvrez Déesse Panda, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Déesse Panda deesse panda Déesse Panda Fiche personnage"
+    "summary": "Découvrez Déesse Pandawa, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
+    "keywords": "Déesse Pandawa deesse panda Déesse Pandawa Fiche personnage"
   },
   {
     "title": "Déesse Sacrieur",
@@ -868,11 +868,11 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Desperia desperia Desperia Fiche personnage"
   },
   {
-    "title": "Dieu Écaflip",
+    "title": "Dieu Ecaflip",
     "type": "Personnage",
     "href": "pages/personnages/dieu-ecaflip",
-    "summary": "Découvrez Dieu Écaflip, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Dieu Écaflip dieu ecaflip Dieu Écaflip Fiche personnage"
+    "summary": "Découvrez Dieu Ecaflip, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
+    "keywords": "Dieu Ecaflip dieu ecaflip Dieu Ecaflip Fiche personnage"
   },
   {
     "title": "Dieu Enutrof",
@@ -948,8 +948,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Dodge",
     "type": "Personnage",
     "href": "pages/personnages/dodge",
-    "summary": "Écaflip - Héros - Dofus",
-    "keywords": "Dodge Marinier et joueur d'Ecaflip Écaflip Héros Dofus Découvrez Dodge, Ecaflip joueur marqué par la malchance, compagnon d'Ejipe puis membre des Gardiens aux côtés d'Arty et Goultard."
+    "summary": "Ecaflip - Héros - Dofus",
+    "keywords": "Dodge Marinier et joueur d'Ecaflip Ecaflip Héros Dofus Découvrez Dodge, Ecaflip joueur marqué par la malchance, compagnon d'Ejipe puis membre des Gardiens aux côtés d'Arty et Goultard."
   },
   {
     "title": "Dofus le film",
@@ -977,7 +977,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/draconiros",
     "summary": "Dragon - Mythe & légende - Dofus",
-    "keywords": "Draconiros Maître des rêves Dragon Mythe & légende Dofus Découvrez Draconiros, fils de Prysmaradoth, Maître des rêves et Seigneur des cauchemars, acteur majeur de la lutte contre l'Éliocalypse."
+    "keywords": "Draconiros Maître des rêves Dragon Mythe & légende Dofus Découvrez Draconiros, fils de Prysmaradoth, Maître des rêves et Seigneur des cauchemars, acteur majeur de la lutte contre l'Eliocalypse."
   },
   {
     "title": "Draegnerys",
@@ -1012,7 +1012,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Région",
     "href": "pages/regions/ecaflipus",
     "summary": "Ecaflipus est la dimension divine du Dieu Ecaflip, un royaume chaotique guidé par la chance, le jeu et les caprices du hasard.",
-    "keywords": "Ecaflipus ecaflipus Ecaflipus Personnages de la région ush galesh joueur invétéré ecaflip fratrie, demi-dieu dofus, wakfu la série ÉCAFLIP Fratrie||Demi-dieu Dofus||Wakfu la série kerubim crepin aventurier légendaire ecaflip demi-dieu, héros, crepin dofus, wakfu la série, dofus le film, dofus aux trésors de kerubim ÉCAFLIP Demi-dieu||Héros||Crépin Dofus||Wakfu la série||Dofus le film||Dofus aux trésors de Kérubim"
+    "keywords": "Ecaflipus ecaflipus Ecaflipus Personnages de la région ush galesh joueur invétéré ecaflip fratrie, demi-dieu dofus, wakfu la série ECAFLIP Fratrie||Demi-dieu Dofus||Wakfu la série kerubim crepin aventurier légendaire ecaflip demi-dieu, héros, crepin dofus, wakfu la série, dofus le film, dofus aux trésors de kerubim ECAFLIP Demi-dieu||Héros||Crépin Dofus||Wakfu la série||Dofus le film||Dofus aux trésors de Kerubim"
   },
   {
     "title": "Ecaflipus",
@@ -1043,11 +1043,11 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Ejipe ejipe sram gardiens sram des souterrains de bonta"
   },
   {
-    "title": "Elaine & Encre noir",
+    "title": "Elaine & Encre Noire",
     "type": "Personnage",
     "href": "pages/personnages/elaine-encre-noir",
-    "summary": "Découvrez Elaine & Encre noir, personnage du Krosmoz : Le rêve de pirate, classe, groupe, univers et biographie.",
-    "keywords": "Elaine & Encre noir elaine encre noir Elaine & Encre noir Fiche personnage"
+    "summary": "Découvrez Elaine & Encre Noire, personnage du Krosmoz : Le rêve de pirate, classe, groupe, univers et biographie.",
+    "keywords": "Elaine & Encre Noire elaine encre noire Elaine & Encre Noire Fiche personnage"
   },
   {
     "title": "Élante",
@@ -1068,7 +1068,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Région",
     "href": "pages/regions/emelka",
     "summary": "Emelka est un petit village de la nation d’Amakna, entouré de vastes espaces naturels et suffisamment éloigné de l’agitation des grandes cités...",
-    "keywords": "Emelka emelka Petit village de la nation d’Amakna Emelka est un petit village de la nation d’Amakna, entouré de vastes espaces naturels et suffisamment éloigné de l’agitation des grandes cités pour avoir longtemps conservé une existence paisible. Malgré sa taille modeste, il occupe une place particulièrement importante dans l’histoire récente du Monde des Douze puisqu’il est le village où Yugo grandit et où commencent les événements qui le conduiront à découvrir ses origines éliatropes."
+    "keywords": "Emelka emelka Petit village de la nation d’Amakna Emelka est un petit village de la nation d’Amakna, entouré de vastes espaces naturels et suffisamment éloigné de l’agitation des grandes cités pour avoir longtemps conservé une existence paisible. Malgré sa taille modeste, il occupe une place particulièrement importante dans l’histoire récente du Monde des Douze puisqu’il est le village où Yugo grandit et où commencent les événements qui le conduiront à découvrir ses origines eliatropes."
   },
   {
     "title": "Emelka",
@@ -1081,14 +1081,14 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Emrub",
     "type": "Région",
     "href": "pages/regions/emrub",
-    "summary": "Emrub est une dimension hors du temps devenue le dernier grand refuge des enfants éliatropes après l’effondrement de leur civilisation.",
-    "keywords": "Emrub emrub Dimension hors du temps devenue le dernier grand refuge des enfants éliatropes après l’effondrement de leur civilisation Emrub est une dimension hors du temps devenue le dernier grand refuge des enfants éliatropes après l’effondrement de leur civilisation. Lorsque la guerre contre les Méchasmes conduit leur peuple au bord de l’anéantissement, les adultes comprennent qu’ils ne pourront probablement pas survivre à l’affrontement. Dans un ultime acte de protection, ils confient alors leurs enfants à Baltazar et utilisent leurs dernières forces pour les envoyer dans cette dimension isolée du reste du Krosmoz. Tandis que leurs parents disparaissent dans la catastrophe, les plus jeunes échappent ainsi à l’extinction de leur peuple."
+    "summary": "Emrub est une dimension hors du temps devenue le dernier grand refuge des enfants eliatropes après l’effondrement de leur civilisation.",
+    "keywords": "Emrub emrub Dimension hors du temps devenue le dernier grand refuge des enfants eliatropes après l’effondrement de leur civilisation Emrub est une dimension hors du temps devenue le dernier grand refuge des enfants eliatropes après l’effondrement de leur civilisation. Lorsque la guerre contre les Méchasmes conduit leur peuple au bord de l’anéantissement, les adultes comprennent qu’ils ne pourront probablement pas survivre à l’affrontement. Dans un ultime acte de protection, ils confient alors leurs enfants à Baltazar et utilisent leurs dernières forces pour les envoyer dans cette dimension isolée du reste du Krosmoz. Tandis que leurs parents disparaissent dans la catastrophe, les plus jeunes échappent ainsi à l’extinction de leur peuple."
   },
   {
     "title": "Emrub",
     "type": "Région",
     "href": "pages/regions/emrub-biographie",
-    "summary": "Emrub est une dimension hors du temps devenue le dernier grand refuge des enfants éliatropes après l’effondrement de leur civilisation.",
+    "summary": "Emrub est une dimension hors du temps devenue le dernier grand refuge des enfants eliatropes après l’effondrement de leur civilisation.",
     "keywords": "Emrub emrub biographie Emrub"
   },
   {
@@ -1110,7 +1110,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Région",
     "href": "pages/regions/ereboria",
     "summary": "Ereboria est l’une des îles les plus dangereuses de l’Archipel de Valonia, dominée par un volcan et frappée par une malédiction condamnant les morts à l’errance.",
-    "keywords": "Ereboria ereboria Ereboria Personnages de la région cire momore la mort ineluctable maudit mythe & légende, ennemis lancedur Maudit Mythe & légende||Ennemis Lancedur"
+    "keywords": "Ereboria ereboria Ereboria Personnages de la région cire momore la mort ineluctable maudit mythe & légende, ennemis lance dur Maudit Mythe & légende||Ennemis Lance Dur"
   },
   {
     "title": "Ereboria",
@@ -1141,11 +1141,11 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Ether ether biographie Ether"
   },
   {
-    "title": "Évangelyne",
+    "title": "Evangelyne",
     "type": "Personnage",
     "href": "pages/personnages/evangelyne",
-    "summary": "Découvrez Évangelyne, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Évangelyne evangelyne Évangelyne Fiche personnage"
+    "summary": "Découvrez Evangelyne, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
+    "keywords": "Evangelyne evangelyne Evangelyne Fiche personnage"
   },
   {
     "title": "Externam",
@@ -1173,7 +1173,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Histoire",
     "href": "pages/histoire/histoire-fin-du-chaos-ogrest",
     "summary": "Découvrez la fin du Chaos d’Ogrest en l’an 988, lorsque Yugo, Tristepin et Otomaï séparent Ogrest des six Dofus Primordiaux.",
-    "keywords": "Fin du Chaos d'Ogrest histoire chaos Ogrest an 988 Yugo Tristepin Otomaï Mont Zinit Dofus Primordiaux Dofus Éliatropes Royaume Sadida Shukrute Goultard Wakfu Repère"
+    "keywords": "Fin du Chaos d'Ogrest histoire chaos Ogrest an 988 Yugo Tristepin Otomaï Mont Zinit Dofus Primordiaux Dofus Eliatropes Royaume Sadida Shukrute Goultard Wakfu Repère"
   },
   {
     "title": "Flopin de Percedal",
@@ -1208,7 +1208,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Région",
     "href": "pages/regions/frigost",
     "summary": "Frigost est une immense île gelée du Monde des Douze, célèbre pour ses terres enneigées, ses créatures hostiles et les mystères entourant le Comte Harebourg. Découpée en plusieurs épisodes narratifs, l’extension...",
-    "keywords": "Frigost frigost Frigost Personnages de la région comte harebourg comte de frigost xelor demi-dieu, fratrie wakfu la série, dofus XELOR Demi-dieu||Fratrie Wakfu la série||Dofus djaul gardien de descendre shushu brakmarien shushu dofus Shushu Brakmarien||Shushu Dofus jiva protectrice de javian gardien des mois bontarien protecteur wakfu la série, dofus Gardien des mois Bontarien||Protecteur Wakfu la série||Dofus ilyzaelle championne de jiva sentinelle d externam forgelance bontarien dofus Forgelance Bontarien Dofus amalia sheran sharm reine sadida sadida confrérie du tofu, famille sheran sharm wakfu la série SADIDA Confrérie du Tofu||Famille Sheran Sharm Wakfu la série"
+    "keywords": "Frigost frigost Frigost Personnages de la région comte harebourg comte de frigost xelor demi-dieu, fratrie wakfu la série, dofus XELOR Demi-dieu||Fratrie Wakfu la série||Dofus djaul gardien de descendre shushu brâkmarien shushu dofus Shushu Brâkmarien||Shushu Dofus jiva protectrice de javian gardien des mois bontarien protecteur wakfu la série, dofus Gardien des mois Bontarien||Protecteur Wakfu la série||Dofus ilyzaelle championne de jiva sentinelle d externam forgelance bontarien dofus Forgelance Bontarien Dofus amalia sheran sharm reine sadida sadida confrérie du tofu, famille sheran sharm wakfu la série SADIDA Confrérie du Tofu||Famille Sheran Sharm Wakfu la série"
   },
   {
     "title": "Frigost",
@@ -1347,15 +1347,15 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Guerre",
     "type": "Personnage",
     "href": "pages/personnages/guerre",
-    "summary": "CAVALIER - Cavaliers de l'Éliocalypse - Dofus",
+    "summary": "CAVALIER - Cavaliers de l'Eliocalypse - Dofus",
     "keywords": "Guerre guerre cavalier cavaliers-eliocalypse cavalier de l eliocalypse"
   },
   {
-    "title": "Guerre Mechasme Eliatrope",
+    "title": "Guerre Méchasme Eliatrope",
     "type": "Histoire",
     "href": "pages/histoire/histoire-premiere-guerre-eliatrope-mechasme",
-    "summary": "Découvrez les guerres entre les Éliatropes et les Méchasmes, de Qilby et du cœur d’Orgonax jusqu’à l’exode du Zinit, Emrub et l’explosion de Nora.",
-    "keywords": "Guerre Mechasme Eliatrope histoire guerre mechasme eliatrope méchasme éliatrope Qilby Orgonax Éliacube Zinit Emrub Nora Efrim Balthazar Yugo Éliatropes Méchasmes Repère"
+    "summary": "Découvrez les guerres entre les Eliatropes et les Méchasmes, de Qilby et du cœur d’Orgonax jusqu’à l’exode du Zinit, Emrub et l’explosion de Nora.",
+    "keywords": "Guerre Méchasme Eliatrope histoire guerre méchasme eliatrope méchasme eliatrope Qilby Orgonax Eliacube Zinit Emrub Nora Efrim Balthazar Yugo Eliatropes Méchasmes Repère"
   },
   {
     "title": "Havreport",
@@ -1523,7 +1523,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Région",
     "href": "pages/regions/ile-nowel",
     "summary": "L'Île de Nowel est une destination hivernale saisonnière du Monde des Douze, liée à Nicolas Nowel, Papa Nowel, Grozilla et Grasmera.",
-    "keywords": "Île de Nowel ile nowel Île de Nowel Personnages de la région djaul gardien de descendre shushu brakmarien shushu dofus Shushu Brakmarien||Shushu Dofus"
+    "keywords": "Île de Nowel ile nowel Île de Nowel Personnages de la région djaul gardien de descendre shushu brâkmarien shushu dofus Shushu Brâkmarien||Shushu Dofus"
   },
   {
     "title": "Île de Nowel",
@@ -1550,14 +1550,14 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Île des Brumes",
     "type": "Région",
     "href": "pages/regions/ile-des-brumes",
-    "summary": "L’Île des Brumes est une terre énigmatique entourée de légendes maritimes, de ruines antiques, de vestiges éliatropes et de secrets liés à Nox.",
+    "summary": "L’Île des Brumes est une terre énigmatique entourée de légendes maritimes, de ruines antiques, de vestiges eliatropes et de secrets liés à Nox.",
     "keywords": "Île des Brumes ile des brumes Île des Brumes"
   },
   {
     "title": "Île des Brumes",
     "type": "Région",
     "href": "pages/regions/ile-des-brumes-biographie",
-    "summary": "L’Île des Brumes est une terre énigmatique entourée de légendes maritimes, de ruines antiques, de vestiges éliatropes et de secrets liés à Nox.",
+    "summary": "L’Île des Brumes est une terre énigmatique entourée de légendes maritimes, de ruines antiques, de vestiges eliatropes et de secrets liés à Nox.",
     "keywords": "Île des Brumes ile des brumes biographie Île des Brumes"
   },
   {
@@ -1607,7 +1607,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Région",
     "href": "pages/regions/incarnam",
     "summary": "Incarnam est le plan spirituel suspendu au-dessus du Monde des Douze, où les âmes viennent s'incarner ou se réincarner avant de rejoindre le monde matériel.",
-    "keywords": "Incarnam incarnam Incarnam Personnages de la région kerubim crepin aventurier légendaire ecaflip demi-dieu, héros, crepin dofus, wakfu la série, dofus le film, dofus aux trésors de kerubim ÉCAFLIP Demi-dieu||Héros||Crépin Dofus||Wakfu la série||Dofus le film||Dofus aux trésors de Kérubim prysmaradoth dragon céleste porteur d'incarnam cycle des âmes dragon dragon dofus, wakfu Dragon Dragon Dofus||Wakfu"
+    "keywords": "Incarnam incarnam Incarnam Personnages de la région kerubim crepin aventurier légendaire ecaflip demi-dieu, héros, crepin dofus, wakfu la série, dofus le film, dofus aux trésors de kerubim ECAFLIP Demi-dieu||Héros||Crépin Dofus||Wakfu la série||Dofus le film||Dofus aux trésors de Kerubim prysmaradoth dragon céleste porteur d'incarnam cycle des âmes dragon dragon dofus, wakfu Dragon Dragon Dofus||Wakfu"
   },
   {
     "title": "Incarnam",
@@ -1628,7 +1628,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Région",
     "href": "pages/regions/inglorium",
     "summary": "L'Inglorium est le plan d'existence des dieux du Monde des Douze, domaine céleste du Panthéon et des Dimensions Divines, aujourd'hui marqué par la chute des divinités.",
-    "keywords": "Inglorium inglorium Inglorium Personnages de la région lokus mechasme puissant mechasme mechasme wakfu la série Mechasme Mechasme Wakfu la série qilby frère de shinonome éliatrope ennemis, éliatrope primordial wakfu la série ELIATROPE Ennemis||Éliatrope primordial Wakfu la série yugo cœur de la confrérie éliatrope confrérie du tofu, éliatrope primordial wakfu la série ELIATROPE Confrérie du Tofu||Éliatrope primordial Wakfu la série grand dragon entite primordiale de la stasis dragon dieu dofus, wakfu la série DRAGON Dieu Dofus||Wakfu la série nora la libératrice éliatrope éliatrope primordial wakfu la série Éliatrope Éliatrope primordial Wakfu la série"
+    "keywords": "Inglorium inglorium Inglorium Personnages de la région lokus méchasme puissant méchasme méchasme wakfu la série Méchasme Méchasme Wakfu la série qilby frère de shinonome eliatrope ennemis, eliatrope primordial wakfu la série ELIATROPE Ennemis||Eliatrope primordial Wakfu la série yugo cœur de la confrérie eliatrope confrérie du tofu, eliatrope primordial wakfu la série ELIATROPE Confrérie du Tofu||Eliatrope primordial Wakfu la série grand dragon entite primordiale de la stasis dragon dieu dofus, wakfu la série DRAGON Dieu Dofus||Wakfu la série nora la libératrice eliatrope eliatrope primordial wakfu la série Eliatrope Eliatrope primordial Wakfu la série"
   },
   {
     "title": "Inglorium",
@@ -1648,7 +1648,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Islands of Wakfu",
     "type": "Histoire",
     "href": "pages/histoire/island-of-wakfu",
-    "summary": "Découvrez Islands of Wakfu, aventure des origines éliatropes centrée sur Nora, Efrim, le monde de Vili et la menace de la Stasis.",
+    "summary": "Découvrez Islands of Wakfu, aventure des origines eliatropes centrée sur Nora, Efrim, le monde de Vili et la menace de la Stasis.",
     "keywords": "Islands of Wakfu island of wakfu Islands of Wakfu Repère"
   },
   {
@@ -1690,7 +1690,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Julith Abigor",
     "type": "Personnage",
     "href": "pages/personnages/julith-abigor",
-    "summary": "Découvrez Julith Abigor, personnage du Krosmoz : Bouchère de Brakmar, classe, groupe, univers et biographie.",
+    "summary": "Découvrez Julith Abigor, personnage du Krosmoz : Bouchère de Brâkmar, classe, groupe, univers et biographie.",
     "keywords": "Julith Abigor julith abigor Julith Abigor Fiche personnage"
   },
   {
@@ -1764,18 +1764,18 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Kelba kelba biographie Kelba"
   },
   {
-    "title": "Kérubim",
+    "title": "Kerubim",
     "type": "Histoire",
     "href": "pages/histoire/kerubim",
-    "summary": "Découvrez Kérubim, webtoon consacré au retour de Kérubim Crépin dans une aventure à Lombrocorp face au Sphincter Cell.",
-    "keywords": "Kérubim kerubim Kérubim Repère"
+    "summary": "Découvrez Kerubim, webtoon consacré au retour de Kerubim Crépin dans une aventure à Lombrocorp face au Sphincter Cell.",
+    "keywords": "Kerubim kerubim Kerubim Repère"
   },
   {
-    "title": "Kérubim Crépin",
+    "title": "Kerubim Crépin",
     "type": "Personnage",
     "href": "pages/personnages/kerubim-crepin",
-    "summary": "Découvrez Kérubim Crépin, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Kérubim Crépin kerubim crepin Kérubim Crépin Fiche personnage"
+    "summary": "Découvrez Kerubim Crépin, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
+    "keywords": "Kerubim Crépin kerubim crepin Kerubim Crépin Fiche personnage"
   },
   {
     "title": "Khan Karkass",
@@ -1823,21 +1823,21 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Kriss la Krass",
     "type": "Personnage",
     "href": "pages/personnages/kriss-la-krass",
-    "summary": "Découvrez Kriss la Krass, personnage du Krosmoz : Le plus grand Boufbowler brakmarien, classe, groupe, univers et biographie.",
+    "summary": "Découvrez Kriss la Krass, personnage du Krosmoz : Le plus grand Boufbowler brâkmarien, classe, groupe, univers et biographie.",
     "keywords": "Kriss la Krass kriss la krass Kriss la Krass Fiche personnage"
   },
   {
     "title": "Krosmoz",
     "type": "Région",
     "href": "pages/regions/krosmoz",
-    "summary": "Le Krosmoz est l'univers cosmique qui contient le Monde des Douze, les dieux, les Éliatropes, les Shushus et l'ensemble des grands plans de l'existence.",
+    "summary": "Le Krosmoz est l'univers cosmique qui contient le Monde des Douze, les dieux, les Eliatropes, les Shushus et l'ensemble des grands plans de l'existence.",
     "keywords": "Krosmoz krosmoz Krosmoz Personnages de la région grand dragon entite primordiale de la stasis dragon dieu dofus, wakfu la série DRAGON Dieu Dofus||Wakfu la série rushu roi des shushus démon démon, ennemis wakfu la série DÉMON Démon||Ennemis Wakfu la série"
   },
   {
     "title": "Krosmoz",
     "type": "Région",
     "href": "pages/regions/krosmoz-biographie",
-    "summary": "Le Krosmoz est l'univers cosmique qui contient le Monde des Douze, les dieux, les Éliatropes, les Shushus et l'ensemble des grands plans de l'existence.",
+    "summary": "Le Krosmoz est l'univers cosmique qui contient le Monde des Douze, les dieux, les Eliatropes, les Shushus et l'ensemble des grands plans de l'existence.",
     "keywords": "Krosmoz krosmoz biographie Krosmoz"
   },
   {
@@ -1893,14 +1893,14 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "L’Île d’Oma",
     "type": "Région",
     "href": "pages/regions/ile-oma",
-    "summary": "L’Île d’Oma est une terre secrète du Monde des Douze profondément liée aux derniers vestiges de la civilisation éliatrope.",
-    "keywords": "L’Île d’Oma ile oma Terre secrète du Monde des Douze profondément liée aux derniers vestiges de la civilisation éliatrope L’Île d’Oma est une terre secrète du Monde des Douze profondément liée aux derniers vestiges de la civilisation éliatrope. Dissimulée au milieu des océans par une puissante magie, elle fut pendant des siècles le refuge de Grougaloragran et l’un des lieux où furent préservés certains des héritages les plus précieux de son peuple. L’île abrite notamment les ruines d’un ancien temple éliatrope, autrefois fréquenté par des sages qui y étudiaient le Wakfu, témoignant d’une présence éliatrope remontant à une époque très ancienne."
+    "summary": "L’Île d’Oma est une terre secrète du Monde des Douze profondément liée aux derniers vestiges de la civilisation eliatrope.",
+    "keywords": "L’Île d’Oma ile oma Terre secrète du Monde des Douze profondément liée aux derniers vestiges de la civilisation eliatrope L’Île d’Oma est une terre secrète du Monde des Douze profondément liée aux derniers vestiges de la civilisation eliatrope. Dissimulée au milieu des océans par une puissante magie, elle fut pendant des siècles le refuge de Grougaloragran et l’un des lieux où furent préservés certains des héritages les plus précieux de son peuple. L’île abrite notamment les ruines d’un ancien temple eliatrope, autrefois fréquenté par des sages qui y étudiaient le Wakfu, témoignant d’une présence eliatrope remontant à une époque très ancienne."
   },
   {
     "title": "L’Île d’Oma",
     "type": "Région",
     "href": "pages/regions/ile-oma-biographie",
-    "summary": "L’Île d’Oma est une terre secrète du Monde des Douze profondément liée aux derniers vestiges de la civilisation éliatrope.",
+    "summary": "L’Île d’Oma est une terre secrète du Monde des Douze profondément liée aux derniers vestiges de la civilisation eliatrope.",
     "keywords": "L’Île d’Oma ile oma biographie L’Île d’Oma"
   },
   {
@@ -1936,7 +1936,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Groupe",
     "href": "pages/groupes/confrerie-du-tofu",
     "summary": "La Confrérie du Tofu est un groupe d'aventuriers légendaires réuni autour de Yugo durant l'ère du Wakfu.",
-    "keywords": "La Confrérie du Tofu confrerie du tofu La Confrérie du Tofu Membres de ce groupe yugo coeur confrerie tofu eliatrope Éliatrope Confrérie du Tofu||Éliatropes Wakfu la série tristepin percedal iop confrerie tofu Iop Confrérie du Tofu||Famille Percedal Wakfu la série evangelyne cra confrerie tofu Cra Confrérie du Tofu||Famille Percedal Wakfu la série amalia sheran sharm sadida confrerie tofu Sadida Confrérie du Tofu||Famille Sheran Sharm Wakfu la série ruel stroud enutrof confrerie tofu Enutrof Confrérie du Tofu Wakfu la série"
+    "keywords": "La Confrérie du Tofu confrerie du tofu La Confrérie du Tofu Membres de ce groupe yugo coeur confrerie tofu eliatrope Eliatrope Confrérie du Tofu||Eliatropes Wakfu la série tristepin percedal iop confrerie tofu Iop Confrérie du Tofu||Famille Percedal Wakfu la série evangelyne crâ confrerie tofu Crâ Confrérie du Tofu||Famille Percedal Wakfu la série amalia sheran sharm sadida confrerie tofu Sadida Confrérie du Tofu||Famille Sheran Sharm Wakfu la série ruel stroud enutrof confrerie tofu Enutrof Confrérie du Tofu Wakfu la série"
   },
   {
     "title": "La Confrérie du Tofu",
@@ -1946,18 +1946,18 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "La Confrérie du Tofu confrerie du tofu biographie La Confrérie du Tofu"
   },
   {
-    "title": "La Déesse Éliatrope",
+    "title": "La Déesse Eliatrope",
     "type": "Personnage",
     "href": "pages/personnages/grande-deesse-eliatrope",
-    "summary": "Découvrez La Déesse Éliatrope, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "La Déesse Éliatrope grande deesse eliatrope La Déesse Éliatrope Fiche personnage"
+    "summary": "Découvrez La Déesse Eliatrope, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
+    "keywords": "La Déesse Eliatrope grande deesse eliatrope La Déesse Eliatrope Fiche personnage"
   },
   {
     "title": "La Dimension d’Oropo",
     "type": "Région",
     "href": "pages/regions/dimension-oropo",
     "summary": "La Dimension d’Oropo est une dimension artificielle créée par Oropo durant les dernières années de son existence.",
-    "keywords": "La Dimension d’Oropo dimension oropo Dimension artificielle créée par Oropo durant les dernières années de son existence La Dimension d’Oropo est une dimension artificielle créée par Oropo durant les dernières années de son existence. Après avoir récupéré l’Éliacube, l’Éliotrope utilise l’immense puissance de l’artefact pour façonner un monde entièrement séparé du Monde des Douze, un refuge destiné à accueillir la Fratrie des Oubliés et à préparer l’aboutissement d’un projet mûri pendant des millénaires. L’Éliacube ne sert pas seulement à sa création, il contribue également à maintenir la cohérence de cet espace et permet à Oropo de prolonger sa propre existence devenue de plus en plus instable."
+    "keywords": "La Dimension d’Oropo dimension oropo Dimension artificielle créée par Oropo durant les dernières années de son existence La Dimension d’Oropo est une dimension artificielle créée par Oropo durant les dernières années de son existence. Après avoir récupéré l’Eliacube, l’Éliotrope utilise l’immense puissance de l’artefact pour façonner un monde entièrement séparé du Monde des Douze, un refuge destiné à accueillir la Fratrie des Oubliés et à préparer l’aboutissement d’un projet mûri pendant des millénaires. L’Eliacube ne sert pas seulement à sa création, il contribue également à maintenir la cohérence de cet espace et permet à Oropo de prolonger sa propre existence devenue de plus en plus instable."
   },
   {
     "title": "La Dimension d’Oropo",
@@ -2006,7 +2006,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Histoire",
     "href": "pages/histoire/histoire-la-grande-vague",
     "summary": "Découvrez la Grande Vague, le cataclysme qui engloutit une nouvelle partie du Monde des Douze et ouvre la voie à l’Ère de Waven.",
-    "keywords": "La Grande Vague histoire grande vague Waven Monde d'Après Monde des Douze Yugo Grougalorasalar Dofus Primordiaux Dofus Éliatropes Éliasphère Source Astrub Havres Îles cataclysme Repère"
+    "keywords": "La Grande Vague histoire grande vague Waven Monde d'Après Monde des Douze Yugo Grougalorasalar Dofus Primordiaux Dofus Eliatropes Éliasphère Source Astrub Havres Îles cataclysme Repère"
   },
   {
     "title": "La Guilde d’Allister",
@@ -2027,7 +2027,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Groupe",
     "href": "pages/groupes/guilde-des-murmures",
     "summary": "La Guilde des Murmures est une organisation familiale d'assassins, réputée pour son écoute surhumaine, sa discrétion et son efficacité.",
-    "keywords": "La Guilde des Murmures guilde des murmures La Guilde des Murmures Membres de ce groupe madagaskan guilde des murmures assassin cra ouie evangelyne flopin Cra Guilde des Murmures Wakfu la série"
+    "keywords": "La Guilde des Murmures guilde des murmures La Guilde des Murmures Membres de ce groupe madagaskan guilde des murmures assassin crâ ouie evangelyne flopin Crâ Guilde des Murmures Wakfu la série"
   },
   {
     "title": "La Guilde des Murmures",
@@ -2037,25 +2037,25 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "La Guilde des Murmures guilde des murmures biographie La Guilde des Murmures"
   },
   {
-    "title": "La Planète Éliatrope",
+    "title": "La Planète Eliatrope",
     "type": "Région",
     "href": "pages/regions/planete-eliatrope",
-    "summary": "La Planète Éliatrope fut le premier grand foyer du peuple éliatrope, bien avant son installation sur le monde qui deviendrait plus tard le Mon...",
-    "keywords": "La Planète Éliatrope planete eliatrope Région du Krosmoz La Planète Éliatrope fut le premier grand foyer du peuple éliatrope, bien avant son installation sur le monde qui deviendrait plus tard le Monde des Douze. Dans les temps primitifs du Krosmoz, la Grande Déesse Éliatrope souhaita offrir à ses enfants un monde où ils pourraient vivre sous sa protection. Elle plaça ainsi une planète entière sous son administration et y développa une civilisation exclusivement liée à elle, transgressant l’une des règles établies entre les grandes divinités afin qu’aucune d’entre elles ne puisse s’approprier seule un monde et ses habitants. Cette décision devait permettre à la Déesse de construire la famille qu’elle avait toujours désirée, mais elle participa également à la rupture qui conduirait plus tard à son bannissement."
+    "summary": "La Planète Eliatrope fut le premier grand foyer du peuple eliatrope, bien avant son installation sur le monde qui deviendrait plus tard le Mon...",
+    "keywords": "La Planète Eliatrope planete eliatrope Région du Krosmoz La Planète Eliatrope fut le premier grand foyer du peuple eliatrope, bien avant son installation sur le monde qui deviendrait plus tard le Monde des Douze. Dans les temps primitifs du Krosmoz, la Grande Déesse Eliatrope souhaita offrir à ses enfants un monde où ils pourraient vivre sous sa protection. Elle plaça ainsi une planète entière sous son administration et y développa une civilisation exclusivement liée à elle, transgressant l’une des règles établies entre les grandes divinités afin qu’aucune d’entre elles ne puisse s’approprier seule un monde et ses habitants. Cette décision devait permettre à la Déesse de construire la famille qu’elle avait toujours désirée, mais elle participa également à la rupture qui conduirait plus tard à son bannissement."
   },
   {
-    "title": "La Planète Éliatrope",
+    "title": "La Planète Eliatrope",
     "type": "Région",
     "href": "pages/regions/planete-eliatrope-biographie",
-    "summary": "La Planète Éliatrope fut le premier grand foyer du peuple éliatrope, bien avant son installation sur le monde qui deviendrait plus tard le Mon...",
-    "keywords": "La Planète Éliatrope planete eliatrope biographie La Planète Éliatrope"
+    "summary": "La Planète Eliatrope fut le premier grand foyer du peuple eliatrope, bien avant son installation sur le monde qui deviendrait plus tard le Mon...",
+    "keywords": "La Planète Eliatrope planete eliatrope biographie La Planète Eliatrope"
   },
   {
-    "title": "La Seconde Danse : Naissance des Éliatropes",
+    "title": "La Seconde Danse : Naissance des Eliatropes",
     "type": "Histoire",
     "href": "pages/histoire/histoire-seconde-danse-naissance-eliatropes",
-    "summary": "Découvrez la Seconde Danse, l’union de la Grande Déesse Éliatrope et du Grand Dragon ayant donné naissance aux six Dofus Éliatropes.",
-    "keywords": "La Seconde Danse Naissance des Éliatropes histoire seconde danse naissance eliatropes Dofus Éliatropes Yugo Adamaï Chibi Grougaloragran Mina Phaéris Qilby Shinonomé Glip Balthazar Nora Efrim Grande Déesse Grand Dragon Repère"
+    "summary": "Découvrez la Seconde Danse, l’union de la Grande Déesse Eliatrope et du Grand Dragon ayant donné naissance aux six Dofus Eliatropes.",
+    "keywords": "La Seconde Danse Naissance des Eliatropes histoire seconde danse naissance eliatropes Dofus Eliatropes Yugo Adamaï Chibi Grougaloragran Mina Phaeris Qilby Shinonomé Glip Balthazar Nora Efrim Grande Déesse Grand Dragon Repère"
   },
   {
     "title": "La Source",
@@ -2083,14 +2083,14 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/lancedur",
     "summary": "Découvrez Lance Dur, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Lance Dur lancedur Lance Dur Fiche personnage"
+    "keywords": "Lance Dur lance dur Lance Dur Fiche personnage"
   },
   {
-    "title": "Lancedur",
+    "title": "Lance Dur",
     "type": "Histoire",
     "href": "pages/histoire/lancedur",
-    "summary": "Découvrez Lancedur, récit animé consacré à l'ultime aventure de Lance Dur, vieux héros marqué par Ereboria et Cire Momore.",
-    "keywords": "Lancedur lancedur Lancedur Repère"
+    "summary": "Découvrez Lance Dur, récit animé consacré à l'ultime aventure de Lance Dur, vieux héros marqué par Ereboria et Cire Momore.",
+    "keywords": "Lance Dur lance dur Lance Dur Repère"
   },
   {
     "title": "Landes de Sidimote",
@@ -2145,15 +2145,15 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Le Nécromonde",
     "type": "Histoire",
     "href": "pages/histoire/histoire-necromonde",
-    "summary": "Découvrez le Nécromonde, planète mourante vidée de son Wakfu, royaume de Toross Mordal et prison de la Grande Déesse Éliatrope.",
+    "summary": "Découvrez le Nécromonde, planète mourante vidée de son Wakfu, royaume de Toross Mordal et prison de la Grande Déesse Eliatrope.",
     "keywords": "Le Nécromonde histoire necromonde Le Nécromonde Repère"
   },
   {
-    "title": "Le retour du Comte Harebourg et l'Éliacube",
+    "title": "Le retour du Comte Harebourg et l'Eliacube",
     "type": "Histoire",
     "href": "pages/histoire/histoire-retour-comte-harebourg-eliacube",
-    "summary": "Découvrez le retour du Comte Harebourg, sa fusion avec l’Éliacube, la montée en puissance de Frigost et la menace pesant sur Yugo et Amalia.",
-    "keywords": "Retour du Comte Harebourg Éliacube histoire comte harebourg eliacube éliacube Frigost Yugo Amalia Odessa Crocro roi Iz Royaume Sadida Xélor Nox Oropo Wakfu Repère"
+    "summary": "Découvrez le retour du Comte Harebourg, sa fusion avec l’Eliacube, la montée en puissance de Frigost et la menace pesant sur Yugo et Amalia.",
+    "keywords": "Retour du Comte Harebourg Eliacube histoire comte harebourg eliacube eliacube Frigost Yugo Amalia Odessa Crocro roi Iz Royaume Sadida Xélor Nox Oropo Wakfu Repère"
   },
   {
     "title": "Les 4 Cavaliers de l'Eliocalypse",
@@ -2198,32 +2198,32 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Les Bontariens bontariens biographie Les Bontariens"
   },
   {
-    "title": "Les Brakmariens",
+    "title": "Les Brâkmariens",
     "type": "Groupe",
     "href": "pages/groupes/brakmariens",
-    "summary": "Les Brakmariens sont les habitants de Brâkmar, cité pourpre fondée sous l'influence de Djaul, Brumaire et Rushu.",
-    "keywords": "Les Brakmariens brakmariens Les Brakmariens Membres de ce groupe djaul fondateur de brakmar gardien de descendre shushu Shushu Brakmarien||Gardiens des Mois Dofus brumaire fondateur de brakmar saigneur macabre gardien des mois Gardien des mois Brakmarien||Gardiens des Mois Dofus hyrkul champion de brakmar feca aurore pourpre Féca Brakmarien||Héros Dofus oto mustam dirigeant de brakmar chef des armees brakmarien Inconnue Brakmarien Dofus"
+    "summary": "Les Brâkmariens sont les habitants de Brâkmar, cité pourpre fondée sous l'influence de Djaul, Brumaire et Rushu.",
+    "keywords": "Les Brâkmariens brâkmariens Les Brâkmariens Membres de ce groupe djaul fondateur de brâkmar gardien de descendre shushu Shushu Brâkmarien||Gardiens des Mois Dofus brumaire fondateur de brâkmar saigneur macabre gardien des mois Gardien des mois Brâkmarien||Gardiens des Mois Dofus hyrkul champion de brâkmar feca aurore pourpre Féca Brâkmarien||Héros Dofus oto mustam dirigeant de brâkmar chef des armees brâkmarien Inconnue Brâkmarien Dofus"
   },
   {
-    "title": "Les Brakmariens",
+    "title": "Les Brâkmariens",
     "type": "Groupe",
     "href": "pages/groupes/brakmariens-biographie",
-    "summary": "Biographie complète des Brakmariens, habitants de Brâkmar, cité pourpre de l'ambition, de la guerre et de la domination.",
-    "keywords": "Les Brakmariens brakmariens biographie Les Brakmariens"
+    "summary": "Biographie complète des Brâkmariens, habitants de Brâkmar, cité pourpre de l'ambition, de la guerre et de la domination.",
+    "keywords": "Les Brâkmariens brâkmariens biographie Les Brâkmariens"
   },
   {
     "title": "Les Crâs",
     "type": "Groupe",
     "href": "pages/groupes/cras",
     "summary": "Les Crâs sont les disciples de la déesse Crâ, archers d'élite réputés pour leur précision, leur calme et leur maîtrise des flèches magiques.",
-    "keywords": "Les Crâs cras Les Crâs Membres de ce groupe deesse cra precision tir arc jugement Crâ Crâs||Dieu Dofus||Wakfu la série evangelyne cra garde du corps confrerie tofu Crâ Crâs||Confrérie du Tofu||Famille Percedal Wakfu la série cleophee fleche noire cra famille evangelyne Crâ Crâs||Famille d'Évangelyne Wakfu la série flopin percedal cra disciple madagaskan Crâ Crâs||Famille Percedal Wakfu la série madagaskan cra guilde murmures assassin mentor flopin Crâ Crâs||Guilde des Murmures Wakfu la série"
+    "keywords": "Les Crâs crâs Les Crâs Membres de ce groupe deesse crâ precision tir arc jugement Crâ Crâs||Dieu Dofus||Wakfu la série evangelyne crâ garde du corps confrerie tofu Crâ Crâs||Confrérie du Tofu||Famille Percedal Wakfu la série cleophee fleche noire crâ famille evangelyne Crâ Crâs||Famille d'Evangelyne Wakfu la série flopin percedal crâ disciple madagaskan Crâ Crâs||Famille Percedal Wakfu la série madagaskan crâ guilde murmures assassin mentor flopin Crâ Crâs||Guilde des Murmures Wakfu la série"
   },
   {
     "title": "Les Crâs",
     "type": "Groupe",
     "href": "pages/groupes/cras-biographie",
     "summary": "Biographie complète des Crâs, disciples de la déesse Crâ, archers d'élite du Monde des Douze et maîtres de la précision.",
-    "keywords": "Les Crâs cras biographie Les Crâs"
+    "keywords": "Les Crâs crâs biographie Les Crâs"
   },
   {
     "title": "Les Démons",
@@ -2265,14 +2265,14 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Groupe",
     "href": "pages/groupes/dieux",
     "summary": "Les Dieux comptent parmi les plus anciennes puissances du Krosmoz, liées à l’Inglorium, aux cultes mortels et au Monde des Douze.",
-    "keywords": "Les Dieux dieux inglorium panthéon pantheon monde des douze feca fecas osamodas enutrof sram xelor ecaflip eniripsa iop cra cras sadida sacrieur pandawa demons démons méchasmes"
+    "keywords": "Les Dieux dieux inglorium panthéon pantheon monde des douze feca fecas osamodas enutrof sram xelor ecaflip eniripsa iop crâ crâs sadida sacrieur pandawa demons démons méchasmes"
   },
   {
     "title": "Les Dieux",
     "type": "Groupe",
     "href": "pages/groupes/dieux-biographie",
     "summary": "Biographie complète des Dieux du Krosmoz, puissances de l’Inglorium, protecteurs de peuples et acteurs majeurs de l’histoire cosmique.",
-    "keywords": "Les Dieux dieux biographie dix dieux douze dieux inglorium monde des douze feca osamodas enutrof sram xelor ecaflip eniripsa iop cra sadida sacrieur pandawa demons mechasmes"
+    "keywords": "Les Dieux dieux biographie dix dieux douze dieux inglorium monde des douze feca osamodas enutrof sram xelor ecaflip eniripsa iop crâ sadida sacrieur pandawa demons méchasmes"
   },
   {
     "title": "Les Disciples d’Otomaï",
@@ -2293,7 +2293,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Groupe",
     "href": "pages/groupes/dragons",
     "summary": "Les dragons sont parmi les créatures les plus anciennes du Krosmoz, liés au Grand Dragon, aux Dofus et aux origines du Monde des Douze.",
-    "keywords": "Les Dragons dragons Les Dragons Membres de ce groupe grand dragon stasis feu noir origine krosmoz dragons eliatropes Dragon Dragons Dofus||Wakfu la série adamai dragon eliatrope frere yugo conseil des six Dragon éliatrope Dragons||Éliatropes Wakfu la série grougaloragran dragon eliatrope gardien yugo adamai Dragon éliatrope Dragons||Éliatropes Wakfu la série phaeris dragon eliatrope gardien griffes pourpres Dragon éliatrope Dragons||Éliatropes Wakfu la série grougalorasalar dragon noir dofus ebene dragon primordial Dragon Dragons||Dragon primordial Dofus||Wakfu la série||Dofus le film"
+    "keywords": "Les Dragons dragons Les Dragons Membres de ce groupe grand dragon stasis feu noir origine krosmoz dragons eliatropes Dragon Dragons Dofus||Wakfu la série adamai dragon eliatrope frere yugo conseil des six Dragon eliatrope Dragons||Eliatropes Wakfu la série grougaloragran dragon eliatrope gardien yugo adamai Dragon eliatrope Dragons||Eliatropes Wakfu la série phaeris dragon eliatrope gardien griffes pourpres Dragon eliatrope Dragons||Eliatropes Wakfu la série grougalorasalar dragon noir dofus ebene dragon primordial Dragon Dragons||Dragon primordial Dofus||Wakfu la série||Dofus le film"
   },
   {
     "title": "Les Dragons",
@@ -2303,95 +2303,95 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Les Dragons dragons biographie dragons primordiaux dofus primordiaux source aerafal aguabrial ignemikhal terrakourial dardondakal grougalorasalar ogrest yugo grougalorasalar"
   },
   {
-    "title": "Les Écaflips",
+    "title": "Les Ecaflips",
     "type": "Groupe",
     "href": "pages/groupes/ecaflips",
-    "summary": "Les Écaflips sont les disciples du dieu Ecaflip, joueurs invétérés guidés par le hasard, la chance, le risque et le goût du pari.",
-    "keywords": "Les Écaflips ecaflips Les Écaflips Membres de ce groupe dieu ecaflip hasard chance jeu Écaflip Écaflips||Dieu Dofus||Wakfu la série||Dofus aux trésors de Kérubim kerubim crepin ecaflip heros demi dieu Écaflip Écaflips||Crépin||Héros Dofus||Wakfu la série||Dofus le film||Dofus aux trésors de Kérubim atcham crepin ecaflip epeiste Écaflip Écaflips||Crépin Dofus||Wakfu la série||Dofus le film ecaron ecaflip demi dieu neuf vies Écaflip Écaflips||Demi-dieu Dofus ush galesh ecaflip joueur fratrie demi dieu Écaflip Écaflips||Fratrie des Oubliés||Demi-dieu Dofus||Wakfu la série"
+    "summary": "Les Ecaflips sont les disciples du dieu Ecaflip, joueurs invétérés guidés par le hasard, la chance, le risque et le goût du pari.",
+    "keywords": "Les Ecaflips ecaflips Les Ecaflips Membres de ce groupe dieu ecaflip hasard chance jeu Ecaflip Ecaflips||Dieu Dofus||Wakfu la série||Dofus aux trésors de Kerubim kerubim crepin ecaflip heros demi dieu Ecaflip Ecaflips||Crépin||Héros Dofus||Wakfu la série||Dofus le film||Dofus aux trésors de Kerubim atcham crepin ecaflip epeiste Ecaflip Ecaflips||Crépin Dofus||Wakfu la série||Dofus le film ecaron ecaflip demi dieu neuf vies Ecaflip Ecaflips||Demi-dieu Dofus ush galesh ecaflip joueur fratrie demi dieu Ecaflip Ecaflips||Fratrie des Oubliés||Demi-dieu Dofus||Wakfu la série"
   },
   {
-    "title": "Les Écaflips",
+    "title": "Les Ecaflips",
     "type": "Groupe",
     "href": "pages/groupes/ecaflips-biographie",
-    "summary": "Biographie complète des Écaflips, disciples du dieu Ecaflip, joueurs du hasard, de la chance, du risque et du destin.",
-    "keywords": "Les Écaflips ecaflips biographie Les Écaflips"
+    "summary": "Biographie complète des Ecaflips, disciples du dieu Ecaflip, joueurs du hasard, de la chance, du risque et du destin.",
+    "keywords": "Les Ecaflips ecaflips biographie Les Ecaflips"
   },
   {
-    "title": "Les Éliatropes",
+    "title": "Les Eliatropes",
     "type": "Groupe",
     "href": "pages/groupes/eliatropes",
-    "summary": "Les Éliatropes sont un ancien peuple lié au Wakfu, aux Dofus Éliatropes, au Conseil des Six et aux origines du Krosmoz.",
-    "keywords": "Les Éliatropes eliatropes Les Éliatropes Membres de ce groupe yugo eliatrope conseil des six roi Éliatrope Éliatropes||Conseil des Six Wakfu la série adamai dragon eliatrope jumeau yugo Dragon Éliatrope Éliatropes||Conseil des Six Wakfu la série qilby eliatrope conseil des six eliacube Éliatrope Éliatropes||Conseil des Six Wakfu la série shinonome dragonne eliatrope jumelle qilby Dragon Éliatrope Éliatropes||Conseil des Six Wakfu la série grougaloragran dragon eliatrope gardien dofus Dragon Éliatrope Éliatropes||Conseil des Six Wakfu la série"
+    "summary": "Les Eliatropes sont un ancien peuple lié au Wakfu, aux Dofus Eliatropes, au Conseil des Six et aux origines du Krosmoz.",
+    "keywords": "Les Eliatropes eliatropes Les Eliatropes Membres de ce groupe yugo eliatrope conseil des six roi Eliatrope Eliatropes||Conseil des Six Wakfu la série adamai dragon eliatrope jumeau yugo Dragon Eliatrope Eliatropes||Conseil des Six Wakfu la série qilby eliatrope conseil des six eliacube Eliatrope Eliatropes||Conseil des Six Wakfu la série shinonome dragonne eliatrope jumelle qilby Dragon Eliatrope Eliatropes||Conseil des Six Wakfu la série grougaloragran dragon eliatrope gardien dofus Dragon Eliatrope Eliatropes||Conseil des Six Wakfu la série"
   },
   {
-    "title": "Les Éliatropes",
+    "title": "Les Eliatropes",
     "type": "Groupe",
     "href": "pages/groupes/eliatropes-biographie",
-    "summary": "Biographie complète des Éliatropes, peuple primordial lié au Wakfu, au Zinit, aux Méchasmes et au Conseil des Six.",
-    "keywords": "Les Éliatropes eliatropes biographie Les Éliatropes"
+    "summary": "Biographie complète des Eliatropes, peuple primordial lié au Wakfu, au Zinit, aux Méchasmes et au Conseil des Six.",
+    "keywords": "Les Eliatropes eliatropes biographie Les Eliatropes"
   },
   {
     "title": "Le Conseil des Six",
     "type": "Groupe",
     "href": "pages/groupes/conseil-des-six",
-    "summary": "Le Conseil des Six est l’ancienne autorité dirigeante des Éliatropes, réunissant les six Premiers-Nés et leurs jumeaux Dragons.",
-    "keywords": "Le Conseil des Six conseil des six eliatropes éliatropes premiers nes premiers-nés dragons yugo adamai chibi grougaloragran mina phaeris qilby shinonome glip balthazar nora efrim dofus eliatropes wakfu"
+    "summary": "Le Conseil des Six est l’ancienne autorité dirigeante des Eliatropes, réunissant les six Premiers-Nés et leurs jumeaux Dragons.",
+    "keywords": "Le Conseil des Six conseil des six eliatropes eliatropes premiers nes premiers-nés dragons yugo adamai chibi grougaloragran mina phaeris qilby shinonome glip balthazar nora efrim dofus eliatropes wakfu"
   },
   {
     "title": "Le Conseil des Six",
     "type": "Groupe",
     "href": "pages/groupes/conseil-des-six-biographie",
-    "summary": "Biographie complète du Conseil des Six, ancienne autorité des Éliatropes Premiers-Nés et de leurs jumeaux Dragons.",
-    "keywords": "Le Conseil des Six conseil des six biographie eliatropes éliatropes dofus eliatropes seconde danse emrub mechasmes dimension blanche eliacube"
+    "summary": "Biographie complète du Conseil des Six, ancienne autorité des Eliatropes Premiers-Nés et de leurs jumeaux Dragons.",
+    "keywords": "Le Conseil des Six conseil des six biographie eliatropes eliatropes dofus eliatropes seconde danse emrub méchasmes dimension blanche eliacube"
   },
   {
     "title": "Les Éliotropes",
     "type": "Groupe",
     "href": "pages/groupes/eliotropes",
-    "summary": "Les Éliotropes sont un peuple éphémère né accidentellement de Yugo et des six Dofus Éliatropes, dispersé à travers les époques du Krosmoz.",
+    "summary": "Les Éliotropes sont un peuple éphémère né accidentellement de Yugo et des six Dofus Eliatropes, dispersé à travers les époques du Krosmoz.",
     "keywords": "Les Éliotropes eliotropes Les Éliotropes Membres de ce groupe oropo dernier des eliotropes fondateur fratrie Éliotrope Éliotropes||Fratrie des Oubliés Wakfu la série ripulse eliotrope dans l'ombre fratrie Éliotrope Éliotropes||Fratrie des Oubliés Wakfu la série atone eliotrope emotions fratrie Éliotrope Éliotropes||Fratrie des Oubliés Wakfu la série bouillon plus fort des eliotropes fratrie Éliotrope Éliotropes||Fratrie des Oubliés Wakfu la série desperia espionne oropo eliotrope fratrie Éliotrope Éliotropes||Fratrie des Oubliés Wakfu la série"
   },
   {
     "title": "Les Éliotropes",
     "type": "Groupe",
     "href": "pages/groupes/eliotropes-biographie",
-    "summary": "Biographie complète des Éliotropes, peuple né de Yugo, des Dofus Éliatropes et d’une anomalie temporelle du Krosmoz.",
+    "summary": "Biographie complète des Éliotropes, peuple né de Yugo, des Dofus Eliatropes et d’une anomalie temporelle du Krosmoz.",
     "keywords": "Les Éliotropes eliotropes biographie Les Éliotropes"
   },
   {
-    "title": "Les Éniripsas",
+    "title": "Les Eniripsas",
     "type": "Groupe",
     "href": "pages/groupes/eniripsas",
-    "summary": "Les Éniripsas sont les disciples de la déesse Eniripsa, guérisseurs ailés et maîtres des mots magiques.",
-    "keywords": "Les Éniripsas eniripsas Les Éniripsas Membres de ce groupe deesse eniripsa soin guérison mots magiques Éniripsa Éniripsas||Dieu Dofus||Wakfu la série dame echo eniripsa fratrie des oublies oropo Éniripsa Éniripsas||Fratrie des Oubliés Dofus||Wakfu la série belladone eniripsa gardienne chambre malefices lancedur Éniripsa Éniripsas||Ennemis Lancedur ladysally eniripsadida guérisseuse poupée divine Sadida Éniripsas||Poupées de Sadida Dofus"
+    "summary": "Les Eniripsas sont les disciples de la déesse Eniripsa, guérisseurs ailés et maîtres des mots magiques.",
+    "keywords": "Les Eniripsas eniripsas Les Eniripsas Membres de ce groupe deesse eniripsa soin guérison mots magiques Eniripsa Eniripsas||Dieu Dofus||Wakfu la série dame echo eniripsa fratrie des oublies oropo Eniripsa Eniripsas||Fratrie des Oubliés Dofus||Wakfu la série belladone eniripsa gardienne chambre malefices lance dur Eniripsa Eniripsas||Ennemis Lance Dur ladysally eniripsadida guérisseuse poupée divine Sadida Eniripsas||Poupées de Sadida Dofus"
   },
   {
-    "title": "Les Éniripsas",
+    "title": "Les Eniripsas",
     "type": "Groupe",
     "href": "pages/groupes/eniripsas-biographie",
-    "summary": "Biographie complète des Éniripsas, disciples de la déesse Eniripsa, guérisseurs ailés et maîtres du verbe magique.",
-    "keywords": "Les Éniripsas eniripsas biographie Les Éniripsas"
+    "summary": "Biographie complète des Eniripsas, disciples de la déesse Eniripsa, guérisseurs ailés et maîtres du verbe magique.",
+    "keywords": "Les Eniripsas eniripsas biographie Les Eniripsas"
   },
   {
-    "title": "Les Énutrofs",
+    "title": "Les Enutrofs",
     "type": "Groupe",
     "href": "pages/groupes/enutrofs",
-    "summary": "Les Énutrofs sont les disciples du dieu Enutrof, prospecteurs, mineurs et chercheurs de trésors guidés par l'or, les kamas et les richesses enfouies.",
-    "keywords": "Les Énutrofs enutrofs Les Énutrofs Membres de ce groupe dieu enutrof richesse tresors prospection Énutrof Énutrofs||Dieu Dofus||Wakfu la série ruel stroud enutrof chasseur tresor confrerie tofu Énutrof Énutrofs||Confrérie du Tofu Wakfu la série alibert enutrof pere adoptif yugo heros Énutrof Énutrofs||Héros Wakfu la série arpagone enutrof chasseuse tresors demi dieu fratrie Énutrof Énutrofs||Demi-dieu||Fratrie des Oubliés Wakfu la série meriana enutrof sorciere gardienne dofus primordiaux Énutrof Énutrofs||Demi-dieu Dofus"
+    "summary": "Les Enutrofs sont les disciples du dieu Enutrof, prospecteurs, mineurs et chercheurs de trésors guidés par l'or, les kamas et les richesses enfouies.",
+    "keywords": "Les Enutrofs enutrofs Les Enutrofs Membres de ce groupe dieu enutrof richesse tresors prospection Enutrof Enutrofs||Dieu Dofus||Wakfu la série ruel stroud enutrof chasseur tresor confrerie tofu Enutrof Enutrofs||Confrérie du Tofu Wakfu la série alibert enutrof pere adoptif yugo heros Enutrof Enutrofs||Héros Wakfu la série arpagone enutrof chasseuse tresors demi dieu fratrie Enutrof Enutrofs||Demi-dieu||Fratrie des Oubliés Wakfu la série meriana enutrof sorciere gardienne dofus primordiaux Enutrof Enutrofs||Demi-dieu Dofus"
   },
   {
-    "title": "Les Énutrofs",
+    "title": "Les Enutrofs",
     "type": "Groupe",
     "href": "pages/groupes/enutrofs-biographie",
-    "summary": "Biographie complète des Énutrofs, disciples du dieu Enutrof, prospecteurs, mineurs, marchands et chercheurs de trésors.",
-    "keywords": "Les Énutrofs enutrofs biographie Les Énutrofs"
+    "summary": "Biographie complète des Enutrofs, disciples du dieu Enutrof, prospecteurs, mineurs, marchands et chercheurs de trésors.",
+    "keywords": "Les Enutrofs enutrofs biographie Les Enutrofs"
   },
   {
     "title": "Les Fécas",
     "type": "Groupe",
     "href": "pages/groupes/fecas",
     "summary": "Les Fécas sont les disciples de la déesse Féca, maîtres des armures élémentaires, des glyphes et de la protection.",
-    "keywords": "Les Fécas fecas Les Fécas Membres de ce groupe deesse feca protection boucliers glyphes gardiens Féca Fécas||Dieu Dofus||Wakfu la série allister roi amakna berger feca uk not allag Féca Fécas||Héros Dofus arty feca ignemikhal dragon primordial berger Féca Fécas||Dragon primordial Dofus ereziah melkewel feca multiman dofus primordiaux Féca Fécas||Mythe & Légende Dofus hyrkul feca brakmar djaul champion corruption Féca Fécas||Brakmarien Dofus"
+    "keywords": "Les Fécas fecas Les Fécas Membres de ce groupe deesse feca protection boucliers glyphes gardiens Féca Fécas||Dieu Dofus||Wakfu la série allister roi amakna berger feca uk not allag Féca Fécas||Héros Dofus arty feca ignemikhal dragon primordial berger Féca Fécas||Dragon primordial Dofus ereziah melkewel feca multiman dofus primordiaux Féca Fécas||Mythe & Légende Dofus hyrkul feca brâkmar djaul champion corruption Féca Fécas||Brâkmarien Dofus"
   },
   {
     "title": "Les Fécas",
@@ -2405,7 +2405,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Groupe",
     "href": "pages/groupes/forgelances",
     "summary": "Les Forgelances sont des guerriers du Monde des Douze héritiers de la Lance Originelle, guidés par la gloire, le courage et leur refus de dépendre des dieux.",
-    "keywords": "Les Forgelances forgelances Les Forgelances Membres de ce groupe lance originelle heimer source forgelances valonia eliaclypse Forgelance Forgelances Dofus lance dur roi albuera forgelance lancedur Forgelance Forgelances Lancedur agard successeur lancedur forgelance albuera Forgelance Forgelances Lancedur bordegann gardien fontaine maudite forgelance Forgelance Forgelances Wakfu la série ilyzaelle championne jiva forgelance chevalier ciel externam Forgelance Forgelances Dofus"
+    "keywords": "Les Forgelances forgelances Les Forgelances Membres de ce groupe lance originelle heimer source forgelances valonia eliaclypse Forgelance Forgelances Dofus lance dur roi albuera forgelance lance dur Forgelance Forgelances Lance Dur agard successeur lance dur forgelance albuera Forgelance Forgelances Lance Dur bordegann gardien fontaine maudite forgelance Forgelance Forgelances Wakfu la série ilyzaelle championne jiva forgelance chevalier ciel externam Forgelance Forgelances Dofus"
   },
   {
     "title": "Les Forgelances",
@@ -2433,7 +2433,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Groupe",
     "href": "pages/groupes/gardiens-des-mois",
     "summary": "Les Gardiens des Mois sont des protecteurs liés à l'Horloge Divine, chargés de veiller sur les mois, les saisons et l'écoulement du temps.",
-    "keywords": "Les Gardiens des Mois gardiens des mois Les Gardiens des Mois Membres de ce groupe jiva protectrice javian gardiens mois horloge divine bontarien Gardien des mois Bontarien||Gardiens des Mois||Mythe & légende Dofus, Wakfu la série djaul protecteur descendre gardiens mois horloge divine brakmarien Shushu Brakmarien||Gardiens des Mois||Shushu Dofus silvosse protecteur flovor gardiens mois nature dofus sylvestre Gardien des mois Gardiens des Mois||Protecteur Dofus ulgrude protecteur martalo gardiens mois tonnerre printemps Gardien des mois Gardiens des Mois||Protecteur Dofus silouate protecteur aperirel gardiens mois familiers minotoror Gardien des mois Gardiens des Mois||Protecteur Dofus"
+    "keywords": "Les Gardiens des Mois gardiens des mois Les Gardiens des Mois Membres de ce groupe jiva protectrice javian gardiens mois horloge divine bontarien Gardien des mois Bontarien||Gardiens des Mois||Mythe & légende Dofus, Wakfu la série djaul protecteur descendre gardiens mois horloge divine brâkmarien Shushu Brâkmarien||Gardiens des Mois||Shushu Dofus silvosse protecteur flovor gardiens mois nature dofus sylvestre Gardien des mois Gardiens des Mois||Protecteur Dofus ulgrude protecteur martalo gardiens mois tonnerre printemps Gardien des mois Gardiens des Mois||Protecteur Dofus silouate protecteur aperirel gardiens mois familiers minotoror Gardien des mois Gardiens des Mois||Protecteur Dofus"
   },
   {
     "title": "Les Gardiens des Mois",
@@ -2447,7 +2447,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Groupe",
     "href": "pages/groupes/huppermages",
     "summary": "Les Huppermages sont des érudits et magiciens élémentaires du Monde des Douze, gardiens de la Balance Krosmique et de la magie des runes.",
-    "keywords": "Les Huppermages huppermages Les Huppermages Membres de ce groupe prosperus elementor premier huppermage fondateur balance krosmique omnirune Huppermage Huppermages Dofus balance krosmique gardienne equilibre huppermage omnirune brise quadramentale Huppermage Huppermages Dofus bakara jurgen huppermage genie joris bonta dofus film Huppermage Huppermages Dofus||Dofus le film jahash jurgen huppermage pere joris bonta dofus ebene ivoire Huppermage Huppermages Dofus||Dofus le film julith abigor huppermage bouchere brakmar dofus ebene jahash joris Huppermage Huppermages Dofus le film"
+    "keywords": "Les Huppermages huppermages Les Huppermages Membres de ce groupe prosperus elementor premier huppermage fondateur balance krosmique omnirune Huppermage Huppermages Dofus balance krosmique gardienne equilibre huppermage omnirune brise quadramentale Huppermage Huppermages Dofus bakara jurgen huppermage genie joris bonta dofus film Huppermage Huppermages Dofus||Dofus le film jahash jurgen huppermage pere joris bonta dofus ebene ivoire Huppermage Huppermages Dofus||Dofus le film julith abigor huppermage bouchere brâkmar dofus ebene jahash joris Huppermage Huppermages Dofus le film"
   },
   {
     "title": "Les Huppermages",
@@ -2474,22 +2474,22 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Les Méchasmes",
     "type": "Groupe",
     "href": "pages/groupes/mechasmes",
-    "summary": "Les Méchasmes sont le premier peuple connu de l'Œuf-Univers, des êtres mécaniques liés à Orgonax, Lokus, l'Éliacube et l'Éliasphère.",
-    "keywords": "Les Méchasmes mechasmes premier peuple oeuf univers orgonax lokus eliacube eliasphere eliatropes qilby nora zinit emrub stasis wakfu"
+    "summary": "Les Méchasmes sont le premier peuple connu de l'Œuf-Univers, des êtres mécaniques liés à Orgonax, Lokus, l'Eliacube et l'Éliasphère.",
+    "keywords": "Les Méchasmes méchasmes premier peuple oeuf univers orgonax lokus eliacube eliasphere eliatropes qilby nora zinit emrub stasis wakfu"
   },
   {
     "title": "Les Méchasmes",
     "type": "Groupe",
     "href": "pages/groupes/mechasmes-biographie",
-    "summary": "Biographie complète des Méchasmes, premier peuple connu de l'Œuf-Univers, lié à Orgonax, Lokus, l'Éliacube et l'Éliasphère.",
-    "keywords": "Les Méchasmes mechasmes biographie premier peuple oeuf univers orgonax lokus eliacube eliasphere eliatropes qilby nora zinit emrub"
+    "summary": "Biographie complète des Méchasmes, premier peuple connu de l'Œuf-Univers, lié à Orgonax, Lokus, l'Eliacube et l'Éliasphère.",
+    "keywords": "Les Méchasmes méchasmes biographie premier peuple oeuf univers orgonax lokus eliacube eliasphere eliatropes qilby nora zinit emrub"
   },
   {
     "title": "Les Mérydes",
     "type": "Groupe",
     "href": "pages/groupes/merydes",
     "summary": "Les Mérydes sont des divinités mineures liées aux jours du calendrier, responsables de l'Effet Méryde consigné dans l'Almanax.",
-    "keywords": "Les Mérydes merydes Les Mérydes Membres de ce groupe dieu xelor temps calendrier merydes Xélor Dieu Dofus||Wakfu jiva javian djaul jours calendrier bontarien Gardien des mois Bontarien||Gardiens des Mois Dofus djaul descendre jours voles merydes brakmarien Shushu Brakmarien||Gardiens des Mois Dofus pouchecot gardien mois merydes nature bontarien Gardien des mois Bontarien||Protecteur Dofus raval protecteur septange temps merydes Gardien des mois Protecteur Dofus"
+    "keywords": "Les Mérydes merydes Les Mérydes Membres de ce groupe dieu xelor temps calendrier merydes Xélor Dieu Dofus||Wakfu jiva javian djaul jours calendrier bontarien Gardien des mois Bontarien||Gardiens des Mois Dofus djaul descendre jours voles merydes brâkmarien Shushu Brâkmarien||Gardiens des Mois Dofus pouchecot gardien mois merydes nature bontarien Gardien des mois Bontarien||Protecteur Dofus raval protecteur septange temps merydes Gardien des mois Protecteur Dofus"
   },
   {
     "title": "Les Mérydes",
@@ -2524,7 +2524,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Groupe",
     "href": "pages/groupes/necromes",
     "summary": "Les Nécromes sont des créatures du Nécromonde, dépourvues d'émotions et guidées par une faim insatiable de Wakfu.",
-    "keywords": "Les Nécromes necromes Les Nécromes Membres de ce groupe toross mordal roi des necromes necromonde wakfu stasis Iop Nécromes Wakfu la série rotalstrom dragon necromonde necromes wakfu Dragon Nécromes Wakfu la série efrim dragon eliatrope necrome nora necromonde Dragon Éliatrope Nécromes Wakfu la série"
+    "keywords": "Les Nécromes necromes Les Nécromes Membres de ce groupe toross mordal roi des necromes necromonde wakfu stasis Iop Nécromes Wakfu la série rotalström dragon necromonde necromes wakfu Dragon Nécromes Wakfu la série efrim dragon eliatrope necrome nora necromonde Dragon Eliatrope Nécromes Wakfu la série"
   },
   {
     "title": "Les Nécromes",
@@ -2559,7 +2559,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Groupe",
     "href": "pages/groupes/ouginaks",
     "summary": "Les Ouginaks sont les disciples du dieu Ouginak, peuple guerrier organisé en meutes, marqué par la chasse, l'honneur, la loyauté et les rites shamaniques.",
-    "keywords": "Les Ouginaks ouginaks Les Ouginaks Membres de ce groupe dieu ouginak chasse meute loyaute tenacite Ouginak Ouginaks||Dieu Dofus||Wakfu la série indie delagrandaventure ouginak heros kerubim lou Ouginak Ouginaks||Héros Dofus||Dofus aux trésors de Kérubim lilotte ouginak joris indie heros Ouginak Ouginaks||Héros Dofus le film||Dofus aux trésors de Kérubim lou ouginak kerubim indie heros Ouginak Ouginaks||Héros Dofus aux trésors de Kérubim chaille ouginak lancedur eclaireur heros Ouginak Ouginaks||Héros||Lancedur Lancedur"
+    "keywords": "Les Ouginaks ouginaks Les Ouginaks Membres de ce groupe dieu ouginak chasse meute loyaute tenacite Ouginak Ouginaks||Dieu Dofus||Wakfu la série indie delagrandaventure ouginak heros kerubim lou Ouginak Ouginaks||Héros Dofus||Dofus aux trésors de Kerubim lilotte ouginak joris indie heros Ouginak Ouginaks||Héros Dofus le film||Dofus aux trésors de Kerubim lou ouginak kerubim indie heros Ouginak Ouginaks||Héros Dofus aux trésors de Kerubim chaille ouginak lance dur eclaireur heros Ouginak Ouginaks||Héros||Lance Dur Lance Dur"
   },
   {
     "title": "Les Ouginaks",
@@ -2601,7 +2601,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Groupe",
     "href": "pages/groupes/roublards",
     "summary": "Les Roublards sont une organisation de criminels, stratèges et artificiers du Monde des Douze, maîtres des explosifs et des opérations clandestines.",
-    "keywords": "Les Roublards roublards Les Roublards Membres de ce groupe raval fondateur clan roublards protecteur septange dralbour sram Gardien des mois Roublards Dofus dieu sram dralbour roublards sournoiserie manipulation clan Sram Roublards||Dieu Dofus||Wakfu la série remington smisse roublard frere smisse explosifs shushus Roublard Roublards Wakfu la série grany smisse roublard frere smisse remington Roublard Roublards Wakfu la série elaine encre noir roublard reve pirate figurants Roublard Roublards Wakfu la série"
+    "keywords": "Les Roublards roublards Les Roublards Membres de ce groupe raval fondateur clan roublards protecteur septange dralbour sram Gardien des mois Roublards Dofus dieu sram dralbour roublards sournoiserie manipulation clan Sram Roublards||Dieu Dofus||Wakfu la série remington smisse roublard frere smisse explosifs shushus Roublard Roublards Wakfu la série grany smisse roublard frere smisse remington Roublard Roublards Wakfu la série elaine encre noire roublard reve pirate figurants Roublard Roublards Wakfu la série"
   },
   {
     "title": "Les Roublards",
@@ -2615,7 +2615,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Groupe",
     "href": "pages/groupes/sacrieurs",
     "summary": "Les Sacrieurs sont les disciples de la déesse Sacrieur, guerriers du sang, du sacrifice et de l'endurance qui transforment la douleur en puissance.",
-    "keywords": "Les Sacrieurs sacrieurs Les Sacrieurs Membres de ce groupe deesse sacrieur sang sacrifice souffrance endurance Sacrieur Sacrieurs||Dieu Dofus||Wakfu la série kali kalinka cruelle muette sacrieur fratrie demi dieu Sacrieur Sacrieurs||Fratrie des Oubliés||Demi-dieu Dofus||Wakfu la série katar eternel rancunier sacrieur bontarien brakmar medoroziam Sacrieur Sacrieurs||Ennemis Dofus kriss la krass sacrieur boufbowl brakmarien heros wakfu Sacrieur Sacrieurs||Héros Wakfu la série"
+    "keywords": "Les Sacrieurs sacrieurs Les Sacrieurs Membres de ce groupe deesse sacrieur sang sacrifice souffrance endurance Sacrieur Sacrieurs||Dieu Dofus||Wakfu la série kali kalinka cruelle muette sacrieur fratrie demi dieu Sacrieur Sacrieurs||Fratrie des Oubliés||Demi-dieu Dofus||Wakfu la série katar eternel rancunier sacrieur bontarien brâkmar medoroziam Sacrieur Sacrieurs||Ennemis Dofus kriss la krass sacrieur boufbowl brâkmarien heros wakfu Sacrieur Sacrieurs||Héros Wakfu la série"
   },
   {
     "title": "Les Sacrieurs",
@@ -2699,7 +2699,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Groupe",
     "href": "pages/groupes/voyageurs-dimensionnels",
     "summary": "L'Ordre des Voyageurs Dimensionnels est une organisation d'explorateurs et de technomages dirigée par l'Explorancienne, pionnière des portails vers les Dimensions Divines.",
-    "keywords": "Les Voyageurs Dimensionnels voyageurs dimensionnels Les Voyageurs Dimensionnels Membres de ce groupe pandora explorancienne voyageurs dimensionnels portails Voyageur temporel Voyageurs Dimensionnels Dofus echo explorancienne fratrie oublies voyageurs dimensionnels Demi-déesse Voyageurs Dimensionnels||Fratrie des Oubliés Wakfu la série||Dofus gein srambad voyageurs dimensionnels assassin Sram Voyageurs Dimensionnels||Srams Dofus roi nidas enutrosor portails voyageurs dimensionnels Énutrof Énutrofs||Voyageurs Dimensionnels Dofus"
+    "keywords": "Les Voyageurs Dimensionnels voyageurs dimensionnels Les Voyageurs Dimensionnels Membres de ce groupe pandora explorancienne voyageurs dimensionnels portails Voyageur temporel Voyageurs Dimensionnels Dofus echo explorancienne fratrie oublies voyageurs dimensionnels Demi-déesse Voyageurs Dimensionnels||Fratrie des Oubliés Wakfu la série||Dofus gein srambad voyageurs dimensionnels assassin Sram Voyageurs Dimensionnels||Srams Dofus roi nidas enutrosor portails voyageurs dimensionnels Enutrof Enutrofs||Voyageurs Dimensionnels Dofus"
   },
   {
     "title": "Les Voyageurs Dimensionnels",
@@ -2713,7 +2713,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Groupe",
     "href": "pages/groupes/xelors",
     "summary": "Les Xélors sont les disciples du dieu Xélor, maîtres du temps, de la mémoire, des mécanismes et des arts spatio-temporels.",
-    "keywords": "Les Xélors xelors Les Xélors Membres de ce groupe dieu xelor temps horloge divine kontinuum mecanismes Xélor Xélors||Dieu Dofus||Wakfu la série comte harebourg frigost xelor demi dieu fratrie Xélor Xélors||Demi-dieu||Fratrie des Oubliés Dofus||Wakfu la série nox noximilien xelor eliacube temps ennemis Xélor Xélors||Ennemis Wakfu la série cadence xelor regret lancedur heros Xélor Xélors||Héros||Lancedur Lancedur"
+    "keywords": "Les Xélors xelors Les Xélors Membres de ce groupe dieu xelor temps horloge divine kontinuum mecanismes Xélor Xélors||Dieu Dofus||Wakfu la série comte harebourg frigost xelor demi dieu fratrie Xélor Xélors||Demi-dieu||Fratrie des Oubliés Dofus||Wakfu la série nox noximilien xelor eliacube temps ennemis Xélor Xélors||Ennemis Wakfu la série cadence xelor regret lance dur heros Xélor Xélors||Héros||Lance Dur Lance Dur"
   },
   {
     "title": "Les Xélors",
@@ -2754,7 +2754,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Lily",
     "type": "Personnage",
     "href": "pages/personnages/lily",
-    "summary": "ÉNIRIPSA - Gardiens - Dofus",
+    "summary": "ENIRIPSA - Gardiens - Dofus",
     "keywords": "Lily lily eniripsa gardiens soigneuse des gardiens"
   },
   {
@@ -2776,13 +2776,13 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/lotie",
     "summary": "Osamodas - Figurants - Dofus",
-    "keywords": "Lotie Recueilleuse d'animaux des Monts Kipik Osamodas Figurants Dofus Découvrez Lotie, jeune Osamodas des Monts Kipik qui recueille avec Mica les animaux blessés, dont le chienchien Igôle."
+    "keywords": "Lotie Recueilleuse d'animaux des Monts Kipik Osamodas Figurants Dofus Découvrez Lotie, jeune Osamodas des Monts Kipik qui recueille avec Mica les animaux blessés, dont le chienchien Igole."
   },
   {
     "title": "Lou",
     "type": "Personnage",
     "href": "pages/personnages/lou",
-    "summary": "Découvrez Lou, personnage du Krosmoz : Partenaire de Kérubim Crépin, classe, groupe, univers et biographie.",
+    "summary": "Découvrez Lou, personnage du Krosmoz : Partenaire de Kerubim Crépin, classe, groupe, univers et biographie.",
     "keywords": "Lou lou Lou Fiche personnage"
   },
   {
@@ -2929,7 +2929,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Misère",
     "type": "Personnage",
     "href": "pages/personnages/misere",
-    "summary": "CAVALIER - Cavaliers de l'Éliocalypse - Dofus",
+    "summary": "CAVALIER - Cavaliers de l'Eliocalypse - Dofus",
     "keywords": "Misère misere cavalier cavaliers-eliocalypse cavalier de l eliocalypse"
   },
   {
@@ -2964,14 +2964,14 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Mont Zinit",
     "type": "Région",
     "href": "pages/regions/mont-zinit",
-    "summary": "Le Mont Zinit est la plus haute montagne du Monde des Douze, dissimulant le Vaisseau Zinit et liée à Ogrest, aux Éliatropes et au Chaos d’Ogrest.",
-    "keywords": "Mont Zinit mont zinit Mont Zinit Personnages de la région dathura muse d’ogrest sadida demi-dieu, fratrie dofus, wakfu la série SADIDA Demi-dieu||Fratrie Dofus||Wakfu la série ogrest porteur des dofus primordiaux ogre ennemis dofus, wakfu la série OGRE Ennemis Dofus||Wakfu la série kali cruelle muette sacrieur fratrie, demi-dieu dofus, wakfu la série Sacrieur Fratrie||Demi-dieu Dofus||Wakfu la série tristepin de percedal gardien de rubilax iop confrérie du tofu, famille percedal wakfu la série IOP Confrérie du Tofu||Famille Percedal Wakfu la série yugo cœur de la confrérie éliatrope confrérie du tofu, éliatrope primordial wakfu la série ELIATROPE Confrérie du Tofu||Éliatrope primordial Wakfu la série"
+    "summary": "Le Mont Zinit est la plus haute montagne du Monde des Douze, dissimulant le Vaisseau Zinit et liée à Ogrest, aux Eliatropes et au Chaos d’Ogrest.",
+    "keywords": "Mont Zinit mont zinit Mont Zinit Personnages de la région dathura muse d’ogrest sadida demi-dieu, fratrie dofus, wakfu la série SADIDA Demi-dieu||Fratrie Dofus||Wakfu la série ogrest porteur des dofus primordiaux ogre ennemis dofus, wakfu la série OGRE Ennemis Dofus||Wakfu la série kali cruelle muette sacrieur fratrie, demi-dieu dofus, wakfu la série Sacrieur Fratrie||Demi-dieu Dofus||Wakfu la série tristepin de percedal gardien de rubilax iop confrérie du tofu, famille percedal wakfu la série IOP Confrérie du Tofu||Famille Percedal Wakfu la série yugo cœur de la confrérie eliatrope confrérie du tofu, eliatrope primordial wakfu la série ELIATROPE Confrérie du Tofu||Eliatrope primordial Wakfu la série"
   },
   {
     "title": "Mont Zinit",
     "type": "Région",
     "href": "pages/regions/mont-zinit-biographie",
-    "summary": "Le Mont Zinit est la plus haute montagne du Monde des Douze, dissimulant le Vaisseau Zinit et liée à Ogrest, aux Éliatropes et au Chaos d’Ogrest.",
+    "summary": "Le Mont Zinit est la plus haute montagne du Monde des Douze, dissimulant le Vaisseau Zinit et liée à Ogrest, aux Eliatropes et au Chaos d’Ogrest.",
     "keywords": "Mont Zinit mont zinit biographie Mont Zinit"
   },
   {
@@ -3014,27 +3014,27 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Histoire",
     "href": "pages/histoire/histoire-naissance-des-eliotropes",
     "summary": "Découvrez la naissance des Éliotropes, peuple créé accidentellement par Yugo lors de son affrontement contre Ogrest au sommet du Mont Zinit.",
-    "keywords": "Naissance des Éliotropes histoire eliotropes éliotropes Yugo Ogrest Dofus Éliatropes Mont Zinit Oropo Atone Bouillon Desperia Ripulse Sidaire Wakfu paradoxe temporel Repère"
+    "keywords": "Naissance des Éliotropes histoire eliotropes éliotropes Yugo Ogrest Dofus Eliatropes Mont Zinit Oropo Atone Bouillon Desperia Ripulse Sidaire Wakfu paradoxe temporel Repère"
   },
   {
     "title": "Naissance du Krosmoz",
     "type": "Histoire",
     "href": "pages/histoire/histoire-origines",
-    "summary": "Naissance du Krosmoz, pacte des Dieux, exil de la Grande Déesse et chute de l’ancienne civilisation éliatrope.",
-    "keywords": "Naissance du Krosmoz histoire origines âge primitif Krosmoz Wakfu Stasis Méchasmes Qilby Orgonax Grande Déesse Éliatrope Repère"
+    "summary": "Naissance du Krosmoz, pacte des Dieux, exil de la Grande Déesse et chute de l’ancienne civilisation eliatrope.",
+    "keywords": "Naissance du Krosmoz histoire origines âge primitif Krosmoz Wakfu Stasis Méchasmes Qilby Orgonax Grande Déesse Eliatrope Repère"
   },
   {
     "title": "Nécromonde",
     "type": "Région",
     "href": "pages/regions/necromonde",
-    "summary": "Découvrez le Nécromonde, planète mourante vidée de son Wakfu, royaume de Toross Mordal et prison de la Grande Déesse Éliatrope.",
-    "keywords": "Nécromonde necromonde Nécromonde Personnages de la région toross mordal roi des nécromes iop nécromes wakfu la série IOP Nécromes Wakfu la série efrim dragon éliatrope necrome dragon éliatrope éliatrope primordial, nécromes wakfu la série Dragon éliatrope Éliatrope primordial||Nécromes Wakfu la série nora la libératrice éliatrope éliatrope primordial wakfu la série Éliatrope Éliatrope primordial Wakfu la série"
+    "summary": "Découvrez le Nécromonde, planète mourante vidée de son Wakfu, royaume de Toross Mordal et prison de la Grande Déesse Eliatrope.",
+    "keywords": "Nécromonde necromonde Nécromonde Personnages de la région toross mordal roi des nécromes iop nécromes wakfu la série IOP Nécromes Wakfu la série efrim dragon eliatrope necrome dragon eliatrope eliatrope primordial, nécromes wakfu la série Dragon eliatrope Eliatrope primordial||Nécromes Wakfu la série nora la libératrice eliatrope eliatrope primordial wakfu la série Eliatrope Eliatrope primordial Wakfu la série"
   },
   {
     "title": "Nécromonde",
     "type": "Région",
     "href": "pages/regions/necromonde-biographie",
-    "summary": "Découvrez le Nécromonde, planète mourante vidée de son Wakfu, royaume de Toross Mordal et prison de la Grande Déesse Éliatrope.",
+    "summary": "Découvrez le Nécromonde, planète mourante vidée de son Wakfu, royaume de Toross Mordal et prison de la Grande Déesse Eliatrope.",
     "keywords": "Nécromonde necromonde biographie Nécromonde"
   },
   {
@@ -3076,15 +3076,15 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Noir Jack",
     "type": "Personnage",
     "href": "pages/personnages/noir-jack",
-    "summary": "ÉNIRIPSA - Gardiens - Dofus",
+    "summary": "ENIRIPSA - Gardiens - Dofus",
     "keywords": "Noir Jack noir jack eniripsa gardiens maitre eniripsa de bonta"
   },
   {
     "title": "Nomekop",
     "type": "Personnage",
     "href": "pages/personnages/nomekop",
-    "summary": "Écaflip - Ennemis - Dofus",
-    "keywords": "Nomekop Le Crapoteur Écaflip Ennemis Dofus Découvrez Nomekop, le Crapoteur, Ecaflip des célèbres Bandits de Cania détenteur de l'Écaille de Férocité."
+    "summary": "Ecaflip - Ennemis - Dofus",
+    "keywords": "Nomekop Le Crapoteur Ecaflip Ennemis Dofus Découvrez Nomekop, le Crapoteur, Ecaflip des célèbres Bandits de Cania détenteur de l'Écaille de Férocité."
   },
   {
     "title": "Nora",
@@ -3154,7 +3154,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Histoire",
     "href": "pages/histoire/histoire-oropo-dernier-eliotrope",
     "summary": "Découvrez Oropo, dernier survivant des Éliotropes, fondateur de la Fratrie des Oubliés et adversaire de Yugo.",
-    "keywords": "Oropo dernier Éliotrope histoire eliotrope éliotrope Yugo Fratrie des Oubliés Echo Adamaï Nox Ogrest Dathura Éliacube Hyperzaap Inglorium Dofus Éliatropes Wakfu Repère"
+    "keywords": "Oropo dernier Éliotrope histoire eliotrope éliotrope Yugo Fratrie des Oubliés Echo Adamaï Nox Ogrest Dathura Eliacube Hyperzaap Inglorium Dofus Eliatropes Wakfu Repère"
   },
   {
     "title": "Osamosa",
@@ -3287,7 +3287,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/personnages",
     "summary": "Parcourez les personnages majeurs du Krosmoz avec recherche, filtres par classe, groupe et univers.",
-    "keywords": "Personnages personnages adamai frère jumeau de yugo dragon éliatrope confrérie du tofu, éliatrope primordial wakfu la série DRAGON ELIATROPE Confrérie du Tofu||Éliatrope primordial Wakfu la série aerafal créateur du dofus emeraude dragon dragon primordial dofus, wakfu la série DRAGON Dragon primordial Dofus||Wakfu la série agard successeur de lancedur forgelance héros lancedur Forgelance Héros Lancedur aguabrial pere du dofus turquoise dragon dragon primordial dofus, wakfu la série DRAGON Dragon primordial Dofus||Wakfu la série alibert pere adoptif de yugo enutrof héros wakfu la série ENUTROF Héros Wakfu la série"
+    "keywords": "Personnages personnages adamai frère jumeau de yugo dragon eliatrope confrérie du tofu, eliatrope primordial wakfu la série DRAGON ELIATROPE Confrérie du Tofu||Eliatrope primordial Wakfu la série aerafal créateur du dofus emeraude dragon dragon primordial dofus, wakfu la série DRAGON Dragon primordial Dofus||Wakfu la série agard successeur de lance dur forgelance héros lance dur Forgelance Héros Lance Dur aguabrial pere du dofus turquoise dragon dragon primordial dofus, wakfu la série DRAGON Dragon primordial Dofus||Wakfu la série alibert pere adoptif de yugo enutrof héros wakfu la série ENUTROF Héros Wakfu la série"
   },
   {
     "title": "Phaeris le puissant",
@@ -3353,11 +3353,11 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Prince Adale prince adale Prince Adale Fiche personnage"
   },
   {
-    "title": "Prince de Brakmar",
+    "title": "Prince de Brâkmar",
     "type": "Personnage",
     "href": "pages/personnages/prince-de-brakmar",
-    "summary": "Découvrez Prince de Brakmar, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Prince de Brakmar prince de brakmar Prince de Brakmar Fiche personnage"
+    "summary": "Découvrez Prince de Brâkmar, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
+    "keywords": "Prince de Brâkmar prince de brâkmar Prince de Brâkmar Fiche personnage"
   },
   {
     "title": "Prosperus Elementor",
@@ -3409,11 +3409,11 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Quel personnage incarnez-vous ? jeu personnage Quel personnage incarnez-vous ? Partager mon résultat"
   },
   {
-    "title": "Quiz ultime d'Écaflip",
+    "title": "Quiz ultime d'Ecaflip",
     "type": "Jeu",
     "href": "pages/jeux/quiz-krosmoz",
     "summary": "Lancez un quiz aléatoire sur les personnages, les époques, les lieux, les objets, les peuples et les forces du Krosmoz.",
-    "keywords": "Quiz ultime d'Écaflip quiz krosmoz Partager mon score"
+    "keywords": "Quiz ultime d'Ecaflip quiz krosmoz Partager mon score"
   },
   {
     "title": "Rasha",
@@ -3486,11 +3486,11 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Remington Smisse remington smisse Remington Smisse Fiche personnage"
   },
   {
-    "title": "Retour des Éliatropes",
+    "title": "Retour des Eliatropes",
     "type": "Histoire",
     "href": "pages/histoire/histoire-retour-des-eliatropes",
-    "summary": "Découvrez le retour des Éliatropes durant l’Ère du Wakfu, de la réincarnation de Yugo et Adamaï à la découverte d’Emrub.",
-    "keywords": "Retour des Éliatropes histoire retour eliatropes éliatropes Yugo Adamaï Nox Qilby Emrub Balthazar Confrérie du Tofu Wakfu Repère"
+    "summary": "Découvrez le retour des Eliatropes durant l’Ère du Wakfu, de la réincarnation de Yugo et Adamaï à la découverte d’Emrub.",
+    "keywords": "Retour des Eliatropes histoire retour eliatropes eliatropes Yugo Adamaï Nox Qilby Emrub Balthazar Confrérie du Tofu Wakfu Repère"
   },
   {
     "title": "Ripulse",
@@ -3528,11 +3528,11 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Rosal rosal Rosal Fiche personnage"
   },
   {
-    "title": "Rotalstrom",
+    "title": "Rotalström",
     "type": "Personnage",
     "href": "pages/personnages/rotalstrom",
-    "summary": "Découvrez Rotalstrom, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Rotalstrom rotalstrom Rotalstrom Fiche personnage"
+    "summary": "Découvrez Rotalström, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
+    "keywords": "Rotalström rotalström Rotalström Fiche personnage"
   },
   {
     "title": "Royaume Chuchoku",
@@ -3622,14 +3622,14 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Servitude",
     "type": "Personnage",
     "href": "pages/personnages/servitude",
-    "summary": "CAVALIER - Cavaliers de l'Éliocalypse - Dofus",
+    "summary": "CAVALIER - Cavaliers de l'Eliocalypse - Dofus",
     "keywords": "Servitude servitude cavalier cavaliers-eliocalypse cavalier de l eliocalypse"
   },
   {
     "title": "Shinonomé",
     "type": "Personnage",
     "href": "pages/personnages/shinonome",
-    "summary": "Shinonomé est l’une des premières Dragonnes Éliatropes du Krosmoz, membre du Conseil des Six et sœur jumelle de Qilby. Ensemble, ils étaient les…",
+    "summary": "Shinonomé est l’une des premières Dragonnes Eliatropes du Krosmoz, membre du Conseil des Six et sœur jumelle de Qilby. Ensemble, ils étaient les…",
     "keywords": "Shinonomé shinonome Shinonomé Fiche personnage"
   },
   {
@@ -3797,8 +3797,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Théodoran Ax",
     "type": "Personnage",
     "href": "pages/personnages/theodoran-ax",
-    "summary": "Énutrof - Figurants - Dofus",
-    "keywords": "Théodoran Ax Maître du Bibliotemple Énutrof Figurants Dofus Découvrez Théodoran Ax, Énutrof maître du Bibliotemple, gardien du culte des Mérydes et de l'œuvre de son frère le Mage Ax."
+    "summary": "Enutrof - Figurants - Dofus",
+    "keywords": "Théodoran Ax Maître du Bibliotemple Enutrof Figurants Dofus Découvrez Théodoran Ax, Enutrof maître du Bibliotemple, gardien du culte des Mérydes et de l'œuvre de son frère le Mage Ax."
   },
   {
     "title": "Toross Mordal",
@@ -3909,7 +3909,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Wakfu - Saison 2",
     "type": "Histoire",
     "href": "pages/histoire/wakfu-saison-2",
-    "summary": "Découvrez Wakfu - Saison 2, aventure plus sombre où Yugo rencontre Qilby et plonge dans les secrets oubliés de la civilisation Éliatrope.",
+    "summary": "Découvrez Wakfu - Saison 2, aventure plus sombre où Yugo rencontre Qilby et plonge dans les secrets oubliés de la civilisation Eliatrope.",
     "keywords": "Wakfu - Saison 2 wakfu saison 2 Wakfu - Saison 2 Repère"
   },
   {
@@ -3937,36 +3937,36 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Wakfu OAV - Livre 1",
     "type": "Histoire",
     "href": "pages/histoire/wakfu-oav-livre-1",
-    "summary": "Découvrez Wakfu OAV - Livre 1, Le Trône de Glace, première étape de la quête des six Dofus Éliatropes.",
+    "summary": "Découvrez Wakfu OAV - Livre 1, Le Trône de Glace, première étape de la quête des six Dofus Eliatropes.",
     "keywords": "Wakfu OAV - Livre 1 wakfu oav livre 1 Wakfu OAV - Livre 1 Repère"
   },
   {
     "title": "Wakfu OAV - Livre 2",
     "type": "Histoire",
     "href": "pages/histoire/wakfu-oav-livre-2",
-    "summary": "Découvrez Wakfu OAV - Livre 2, Ush, deuxième étape de la quête des six Dofus Éliatropes dans la Dimension Ecaflip.",
+    "summary": "Découvrez Wakfu OAV - Livre 2, Ush, deuxième étape de la quête des six Dofus Eliatropes dans la Dimension Ecaflip.",
     "keywords": "Wakfu OAV - Livre 2 wakfu oav livre 2 Wakfu OAV - Livre 2 Repère"
   },
   {
     "title": "Wakfu OAV - Livre 3",
     "type": "Histoire",
     "href": "pages/histoire/wakfu-oav-livre-3",
-    "summary": "Découvrez Wakfu OAV - Livre 3, Mont Dragons, dénouement de la quête des six Dofus Éliatropes face à Ogrest.",
+    "summary": "Découvrez Wakfu OAV - Livre 3, Mont Dragons, dénouement de la quête des six Dofus Eliatropes face à Ogrest.",
     "keywords": "Wakfu OAV - Livre 3 wakfu oav livre 3 Wakfu OAV - Livre 3 Repère"
   },
   {
     "title": "Wakfu OAV Oropo",
     "type": "Histoire",
     "href": "pages/histoire/wakfu-oav-oropo",
-    "summary": "Découvrez Wakfu OAV Oropo : Bataille pour l'Éliacube, récit de l'assaut d'Oropo et des Éliotropes sur l'Île d'Oma.",
+    "summary": "Découvrez Wakfu OAV Oropo : Bataille pour l'Eliacube, récit de l'assaut d'Oropo et des Éliotropes sur l'Île d'Oma.",
     "keywords": "Wakfu OAV Oropo wakfu oav oropo Wakfu OAV Oropo Repère"
   },
   {
     "title": "One More Gate: A Wakfu Legend",
     "type": "Histoire",
     "href": "pages/histoire/one-more-gate",
-    "summary": "Découvrez One More Gate: A Wakfu Legend, jeu de deck-building roguelite où Oropo affronte l'Éliacube et cherche à retrouver Echo.",
-    "keywords": "One More Gate A Wakfu Legend one more gate archetype deck building roguelite Oropo Éliacube Echo Repère"
+    "summary": "Découvrez One More Gate: A Wakfu Legend, jeu de deck-building roguelite où Oropo affronte l'Eliacube et cherche à retrouver Echo.",
+    "keywords": "One More Gate A Wakfu Legend one more gate archetype deck building roguelite Oropo Eliacube Echo Repère"
   },
   {
     "title": "Pandala",
@@ -4042,7 +4042,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Félinor",
     "type": "Personnage",
     "href": "/pages/personnages/felinor",
-    "summary": "ÉCAFLIP - Écaflips - Wakfu la série",
+    "summary": "ECAFLIP - Ecaflips - Wakfu la série",
     "keywords": "Félinor felinor ecaflip ecaflips pirate de havreport"
   }
 ];

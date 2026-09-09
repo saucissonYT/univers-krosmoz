@@ -1,8 +1,8 @@
-import { KF_ARTIFACTS } from "../../data/krosmoz-fighting/artifacts.js?v=cde25758c5";
-import { KF_COMBATANTS } from "../../data/krosmoz-fighting/combatants.js?v=e3d63edf69";
-import { KF_LOCATIONS } from "../../data/krosmoz-fighting/locations.js?v=01067ef7cd";
-import { advanceAfterBattle, createNewGame, ensureBattleResult, isGameInProgress, normalizeGameStatus, PICK_STEPS, rerollOffers, selectOffer } from "./engine/game-state.js?v=ade98bd9be";
-import { calculateTeamProfile } from "./engine/scoring.js?v=511b520589";
+import { KF_ARTIFACTS } from "../../data/krosmoz-fighting/artifacts.js?v=15bbcf518d";
+import { KF_COMBATANTS } from "../../data/krosmoz-fighting/combatants.js?v=dfbe3c8072";
+import { KF_LOCATIONS } from "../../data/krosmoz-fighting/locations.js?v=6fe37d0314";
+import { advanceAfterBattle, createNewGame, ensureBattleResult, isGameInProgress, normalizeGameStatus, PICK_STEPS, rerollOffers, selectOffer } from "./engine/game-state.js?v=460872377c";
+import { calculateTeamProfile } from "./engine/scoring.js?v=075a7065ed";
 import { clearGame, loadChampions, loadGame, loadServerProgress, saveChampions, saveGame, saveServerProgress } from "./engine/storage.js?v=2745b158cd";
 import { describeToken, describeTokenBrief } from "./engine/synergies.js?v=277dff75c2";
 import { renderTrophyGallery } from "./trophy-gallery.js?v=9ee30ec8f0";

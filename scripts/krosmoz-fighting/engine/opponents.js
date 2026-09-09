@@ -1,8 +1,8 @@
-import { KF_COMBATANTS } from "../../../data/krosmoz-fighting/combatants.js?v=e3d63edf69";
-import { KF_LOCATIONS } from "../../../data/krosmoz-fighting/locations.js?v=01067ef7cd";
-import { KF_ARTIFACTS } from "../../../data/krosmoz-fighting/artifacts.js?v=cde25758c5";
+import { KF_COMBATANTS } from "../../../data/krosmoz-fighting/combatants.js?v=dfbe3c8072";
+import { KF_LOCATIONS } from "../../../data/krosmoz-fighting/locations.js?v=6fe37d0314";
+import { KF_ARTIFACTS } from "../../../data/krosmoz-fighting/artifacts.js?v=15bbcf518d";
 import { createRng, pickOne, shuffle, weightedPick } from "./random.js?v=bf489d0644";
-import { calculateMatchup, calculateTeamProfile } from "./scoring.js?v=511b520589";
+import { calculateMatchup, calculateTeamProfile } from "./scoring.js?v=075a7065ed";
 import { ELITE_SLOT_PROBABILITY, isTopTier } from "./tiers.js?v=b8aeea8dcb";
 
 export const STAGE_CONFIG = {

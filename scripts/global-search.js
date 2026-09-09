@@ -44,21 +44,21 @@
       title: "Bannissement de la Grande Déesse",
       type: "Histoire",
       href: "pages/histoire/histoire-bannissement-grande-deesse",
-      summary: "Condamnation de la Grande Déesse Éliatrope, captivité dans le Nécromonde et conséquences pour les Nécromes.",
+      summary: "Condamnation de la Grande Déesse Eliatrope, captivité dans le Nécromonde et conséquences pour les Nécromes.",
       keywords: "bannissement grande déesse éliatrope necromonde toross mordal nécromes wakfu nora efrim"
     },
     {
-      title: "La Seconde Danse : Naissance des Éliatropes",
+      title: "La Seconde Danse : Naissance des Eliatropes",
       type: "Histoire",
       href: "pages/histoire/histoire-seconde-danse-naissance-eliatropes",
-      summary: "Union de la Grande Déesse Éliatrope et du Grand Dragon, à l’origine des six Dofus Éliatropes.",
+      summary: "Union de la Grande Déesse Eliatrope et du Grand Dragon, à l’origine des six Dofus Eliatropes.",
       keywords: "seconde danse naissance éliatropes dofus eliatropes yugo adamai chibi grougaloragran mina phaeris qilby shinonome glip balthazar nora efrim"
     },
     {
-      title: "Guerre Mechasme Eliatrope",
+      title: "Guerre Méchasme Eliatrope",
       type: "Histoire",
       href: "pages/histoire/histoire-premiere-guerre-eliatrope-mechasme",
-      summary: "Guerres entre Éliatropes et Méchasmes, autour de Qilby, Orgonax, l’Éliacube, le Zinit, Emrub et Nora.",
+      summary: "Guerres entre Eliatropes et Méchasmes, autour de Qilby, Orgonax, l’Eliacube, le Zinit, Emrub et Nora.",
       keywords: "guerre mechasme eliatrope méchasme éliatrope qilby orgonax eliacube zinit emrub nora efrim balthazar yugo"
     },
     {
@@ -111,7 +111,7 @@
       keywords: "wakfu yugo confrérie tofu éliatrope nox qilby"
     },
     {
-      title: "Retour des Éliatropes",
+      title: "Retour des Eliatropes",
       type: "Histoire",
       href: "pages/histoire/histoire-retour-des-eliatropes",
       summary: "Yugo découvre ses origines, retrouve Adamaï et révèle l’existence des enfants éliatropes d’Emrub.",
@@ -121,7 +121,7 @@
       title: "Naissance des Éliotropes",
       type: "Histoire",
       href: "pages/histoire/histoire-naissance-des-eliotropes",
-      summary: "Yugo utilise les six Dofus Éliatropes contre Ogrest et crée accidentellement le peuple des Éliotropes.",
+      summary: "Yugo utilise les six Dofus Eliatropes contre Ogrest et crée accidentellement le peuple des Éliotropes.",
       keywords: "naissance des eliotropes éliotropes yugo ogrest dofus eliatropes mont zinit oropo paradoxe temporel wakfu"
     },
     {
@@ -146,10 +146,10 @@
       keywords: "invasion necromes nécromes toross mordal nora efrim yugo qilby lokus eliasphere royaume sadida wakfu"
     },
     {
-      title: "Le retour du Comte Harebourg et l'Éliacube",
+      title: "Le retour du Comte Harebourg et l'Eliacube",
       type: "Histoire",
       href: "pages/histoire/histoire-retour-comte-harebourg-eliacube",
-      summary: "Harebourg revient fusionné avec l’Éliacube et relance les ambitions de Frigost.",
+      summary: "Harebourg revient fusionné avec l’Eliacube et relance les ambitions de Frigost.",
       keywords: "retour comte harebourg eliacube éliacube frigost yugo amalia odessa crocro wakfu"
     },
     {
@@ -205,7 +205,7 @@
       title: "Mont Zinit",
       type: "Région",
       href: "pages/regions/mont-zinit",
-      summary: "Plus haute montagne du Monde des Douze, dissimulant le Vaisseau Zinit et liée aux Éliatropes, à Ogrest et au Chaos d’Ogrest.",
+      summary: "Plus haute montagne du Monde des Douze, dissimulant le Vaisseau Zinit et liée aux Eliatropes, à Ogrest et au Chaos d’Ogrest.",
       keywords: "mont zinit vaisseau zinit ogrest dathura chaos ogrest yugo tristepin otomai goultard éliatrope dofus éliatropes plage zinit slek smare phorreur shukrute"
     },
     {
@@ -324,7 +324,7 @@
       title: "Nécromonde",
       type: "Région",
       href: "pages/regions/necromonde",
-      summary: "Planète mourante vidée de son Wakfu, royaume de Toross Mordal et prison de la Grande Déesse Éliatrope.",
+      summary: "Planète mourante vidée de son Wakfu, royaume de Toross Mordal et prison de la Grande Déesse Eliatrope.",
       keywords: "nécromonde toross mordal nécromes wakfu grande déesse éliatrope nora efrim dofus planete mourante"
     },
     {
@@ -345,7 +345,7 @@
       title: "Enutrosor",
       type: "Région",
       href: "pages/regions/enutrosor",
-      summary: "Royaume du Dieu Énutrof, coffre-fort céleste rempli d'or, de kamas, de mines et de confréries vouées à la richesse.",
+      summary: "Royaume du Dieu Enutrof, coffre-fort céleste rempli d'or, de kamas, de mines et de confréries vouées à la richesse.",
       keywords: "enutrosor enutrof kamas or trésor quatrieme dimension koffrefors phorreurs phossile roi nidas reine des voleurs"
     },
     {
@@ -594,7 +594,7 @@
       }
 
       const script = document.createElement("script");
-      script.src = new URL("data/search/search-data.js?v=a12da56421", siteRoot).href;
+      script.src = new URL("data/search/search-data.js?v=d15a28acdd", siteRoot).href;
       script.dataset.krosmozSearchData = "true";
       script.addEventListener("load", waitForData, { once: true });
       script.addEventListener("error", resolve, { once: true });

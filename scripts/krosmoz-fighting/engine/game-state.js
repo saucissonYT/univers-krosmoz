@@ -1,9 +1,9 @@
-import { KF_ARTIFACTS } from "../../../data/krosmoz-fighting/artifacts.js?v=cde25758c5";
-import { KF_COMBATANTS } from "../../../data/krosmoz-fighting/combatants.js?v=e3d63edf69";
-import { KF_LOCATIONS } from "../../../data/krosmoz-fighting/locations.js?v=01067ef7cd";
+import { KF_ARTIFACTS } from "../../../data/krosmoz-fighting/artifacts.js?v=15bbcf518d";
+import { KF_COMBATANTS } from "../../../data/krosmoz-fighting/combatants.js?v=dfbe3c8072";
+import { KF_LOCATIONS } from "../../../data/krosmoz-fighting/locations.js?v=6fe37d0314";
 import { createRng, shuffle, weightedPick } from "./random.js?v=bf489d0644";
-import { generateEnemyTeams } from "./opponents.js?v=6d6260e6be";
-import { simulateBattle } from "./simulation.js?v=65687d9d31";
+import { generateEnemyTeams } from "./opponents.js?v=8537d0dd53";
+import { simulateBattle } from "./simulation.js?v=60e58839aa";
 import { KF_VERSION } from "./storage.js?v=2745b158cd";
 import { ELITE_SLOT_PROBABILITY, isTopTier, TOP_TIER_WEIGHTS } from "./tiers.js?v=b8aeea8dcb";
 

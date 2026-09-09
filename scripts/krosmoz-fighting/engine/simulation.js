@@ -1,5 +1,5 @@
 import { createRng, shuffle } from "./random.js?v=bf489d0644";
-import { calculateMatchup, calculateTeamProfile } from "./scoring.js?v=511b520589";
+import { calculateMatchup, calculateTeamProfile } from "./scoring.js?v=075a7065ed";
 import { describeToken } from "./synergies.js?v=277dff75c2";
 
 function randomFactor(rng) {

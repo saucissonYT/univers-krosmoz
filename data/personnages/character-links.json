@@ -250,11 +250,11 @@
       "href": "dathura"
     },
     {
-      "name": "Déesse Cra",
+      "name": "Déesse Crâ",
       "href": "deesse-cra"
     },
     {
-      "name": "Déesse Éniripsa",
+      "name": "Déesse Eniripsa",
       "href": "deesse-eniripsa"
     },
     {
@@ -262,7 +262,7 @@
       "href": "deesse-feca"
     },
     {
-      "name": "Déesse Panda",
+      "name": "Déesse Pandawa",
       "href": "deesse-panda"
     },
     {
@@ -274,11 +274,11 @@
       "href": "desperia"
     },
     {
-      "name": "Dieu Écaflip",
+      "name": "Dieu Ecaflip",
       "href": "dieu-ecaflip"
     },
     {
-      "name": "Dieu Énutrof",
+      "name": "Dieu Enutrof",
       "href": "dieu-enutrof"
     },
     {
@@ -342,7 +342,7 @@
       "href": "efrim"
     },
     {
-      "name": "Elaine &amp; Encre noir",
+      "name": "Elaine &amp; Encre Noire",
       "href": "elaine-encre-noir"
     },
     {
@@ -358,7 +358,7 @@
       "href": "ereziah-melkewel"
     },
     {
-      "name": "Évangelyne",
+      "name": "Evangelyne",
       "href": "evangelyne"
     },
     {
@@ -526,7 +526,7 @@
       "href": "katar"
     },
     {
-      "name": "Kérubim Crépin",
+      "name": "Kerubim Crépin",
       "href": "kerubim-crepin"
     },
     {
@@ -563,7 +563,7 @@
       "href": "lacrima"
     },
     {
-      "name": "La Déesse Éliatrope",
+      "name": "La Déesse Eliatrope",
       "href": "grande-deesse-eliatrope"
     },
     {
@@ -801,7 +801,7 @@
       "href": "prince-adale"
     },
     {
-      "name": "Prince de Brakmar",
+      "name": "Prince de Brâkmar",
       "href": "prince-de-brakmar"
     },
     {
@@ -869,7 +869,7 @@
       "href": "rosal"
     },
     {
-      "name": "Rotalstrom",
+      "name": "Rotalström",
       "href": "rotalstrom"
     },
     {
@@ -1040,10 +1040,10 @@
       "name": "Adamaï",
       "href": "adamai",
       "image": "../../assets/personnages/cartes/adamai.webp",
-      "classLabel": "DRAGON ÉLIATROPE",
+      "classLabel": "DRAGON ELIATROPE",
       "groups": [
         "Confrérie du Tofu",
-        "Éliatrope primordial"
+        "Eliatrope primordial"
       ]
     },
     {
@@ -1077,7 +1077,7 @@
       "name": "Alibert",
       "href": "alibert",
       "image": "../../assets/personnages/cartes/alibert.webp",
-      "classLabel": "ÉNUTROF",
+      "classLabel": "ENUTROF",
       "groups": [
         "Héros"
       ]
@@ -1134,7 +1134,7 @@
       "name": "Arpagone",
       "href": "arpagone",
       "image": "../../assets/personnages/cartes/arpagone.webp",
-      "classLabel": "ÉNUTROF",
+      "classLabel": "ENUTROF",
       "groups": [
         "Demi-dieu",
         "Fratrie"
@@ -1153,7 +1153,7 @@
       "name": "Atcham Crépin",
       "href": "atcham-crepin",
       "image": "../../assets/personnages/cartes/atcham-crepin.webp",
-      "classLabel": "ÉCAFLIP",
+      "classLabel": "ECAFLIP",
       "groups": [
         "Crépin"
       ]
@@ -1209,16 +1209,16 @@
       "name": "Baltazar",
       "href": "balthazar",
       "image": "../../assets/personnages/cartes/balthazar.webp?v=20260821-baltazar",
-      "classLabel": "DRAGON ÉLIATROPE",
+      "classLabel": "DRAGON ELIATROPE",
       "groups": [
-        "Éliatrope primordial"
+        "Eliatrope primordial"
       ]
     },
     {
       "name": "Belladone",
       "href": "belladone",
       "image": "../../assets/personnages/cartes/belladone.webp",
-      "classLabel": "ÉNIRIPSA",
+      "classLabel": "ENIRIPSA",
       "groups": [
         "Mythe & légende",
         "Ennemis"
@@ -1287,7 +1287,7 @@
       "image": "../../assets/personnages/cartes/brumaire.webp",
       "classLabel": "Gardien des mois",
       "groups": [
-        "Brakmarien",
+        "Brâkmarien",
         "Protecteur"
       ]
     },
@@ -1341,9 +1341,9 @@
       "name": "Chibi",
       "href": "chibi",
       "image": "../../assets/personnages/cartes/chibi.webp",
-      "classLabel": "ÉLIATROPE",
+      "classLabel": "ELIATROPE",
       "groups": [
-        "Éliatrope primordial"
+        "Eliatrope primordial"
       ]
     },
     {
@@ -1360,9 +1360,9 @@
       "name": "Cléophée",
       "href": "cleophee",
       "image": "../../assets/personnages/cartes/cleophee.webp",
-      "classLabel": "CRA",
+      "classLabel": "CRÂ",
       "groups": [
-        "Famille d'Évangelyne"
+        "Famille d'Evangelyne"
       ]
     },
     {
@@ -1408,7 +1408,7 @@
       "name": "Dame Echo",
       "href": "echo",
       "image": "../../assets/personnages/cartes/echo.webp",
-      "classLabel": "ÉNIRIPSA",
+      "classLabel": "ENIRIPSA",
       "groups": [
         "Demi-dieu",
         "Ennemis",
@@ -1444,19 +1444,19 @@
       ]
     },
     {
-      "name": "Déesse Cra",
+      "name": "Déesse Crâ",
       "href": "deesse-cra",
       "image": "../../assets/personnages/cartes/deesse-cra.webp",
-      "classLabel": "CRA",
+      "classLabel": "CRÂ",
       "groups": [
         "Dieu"
       ]
     },
     {
-      "name": "Déesse Éniripsa",
+      "name": "Déesse Eniripsa",
       "href": "deesse-eniripsa",
       "image": "../../assets/personnages/cartes/deesse-eniripsa.webp",
-      "classLabel": "ÉNIRIPSA",
+      "classLabel": "ENIRIPSA",
       "groups": [
         "Dieu"
       ]
@@ -1471,7 +1471,7 @@
       ]
     },
     {
-      "name": "Déesse Panda",
+      "name": "Déesse Pandawa",
       "href": "deesse-panda",
       "image": "../../assets/personnages/cartes/deesse-panda.webp",
       "classLabel": "PANDAWA",
@@ -1500,19 +1500,19 @@
       ]
     },
     {
-      "name": "Dieu Écaflip",
+      "name": "Dieu Ecaflip",
       "href": "dieu-ecaflip",
       "image": "../../assets/personnages/cartes/dieu-ecaflip.webp",
-      "classLabel": "ÉCAFLIP",
+      "classLabel": "ECAFLIP",
       "groups": [
         "Dieu"
       ]
     },
     {
-      "name": "Dieu Énutrof",
+      "name": "Dieu Enutrof",
       "href": "dieu-enutrof",
       "image": "../../assets/personnages/cartes/dieu-enutrof.webp",
-      "classLabel": "ÉNUTROF",
+      "classLabel": "ENUTROF",
       "groups": [
         "Dieu"
       ]
@@ -1577,7 +1577,7 @@
       "image": "../../assets/personnages/cartes/djaul-2026.webp",
       "classLabel": "Shushu, Gardien des mois",
       "groups": [
-        "Brakmarien",
+        "Brâkmarien",
         "Shushu",
         "Protecteur"
       ]
@@ -1596,7 +1596,7 @@
       "name": "Ecaron",
       "href": "ecaron",
       "image": "../../assets/personnages/cartes/ecaron.webp",
-      "classLabel": "ÉCAFLIP",
+      "classLabel": "ECAFLIP",
       "groups": [
         "Demi-dieu"
       ]
@@ -1605,14 +1605,14 @@
       "name": "Efrim",
       "href": "efrim",
       "image": "../../assets/personnages/cartes/efrim.webp",
-      "classLabel": "DRAGON ÉLIATROPE",
+      "classLabel": "DRAGON ELIATROPE",
       "groups": [
-        "Éliatrope primordial",
+        "Eliatrope primordial",
         "Nécromes"
       ]
     },
     {
-      "name": "Elaine & Encre noir",
+      "name": "Elaine & Encre Noire",
       "href": "elaine-encre-noir",
       "image": "../../assets/personnages/cartes/elaine-encre-noir.webp",
       "classLabel": "ROUBLARD",
@@ -1648,21 +1648,21 @@
       ]
     },
     {
-      "name": "Évangelyne",
+      "name": "Evangelyne",
       "href": "evangelyne",
       "image": "../../assets/personnages/cartes/evangelyne.webp",
-      "classLabel": "CRA",
+      "classLabel": "CRÂ",
       "groups": [
         "Confrérie du Tofu",
         "Famille Percedal",
-        "Famille d'Évangelyne"
+        "Famille d'Evangelyne"
       ]
     },
     {
       "name": "Flopin de Percedal",
       "href": "flopin-de-percedal",
       "image": "../../assets/personnages/cartes/flopin-de-percedal.webp",
-      "classLabel": "CRA",
+      "classLabel": "CRÂ",
       "groups": [
         "Famille Percedal"
       ]
@@ -1698,9 +1698,9 @@
       "name": "Glip",
       "href": "glip",
       "image": "../../assets/personnages/cartes/glip.webp",
-      "classLabel": "ÉLIATROPE",
+      "classLabel": "ELIATROPE",
       "groups": [
-        "Éliatrope primordial"
+        "Eliatrope primordial"
       ]
     },
     {
@@ -1734,9 +1734,9 @@
       "name": "Grougaloragran",
       "href": "grougaloragran",
       "image": "../../assets/personnages/cartes/grougaloragran.webp",
-      "classLabel": "DRAGON ÉLIATROPE",
+      "classLabel": "DRAGON ELIATROPE",
       "groups": [
-        "Éliatrope primordial"
+        "Eliatrope primordial"
       ]
     },
     {
@@ -1790,7 +1790,7 @@
       "image": "../../assets/personnages/cartes/hyrkul.webp",
       "classLabel": "FÉCA",
       "groups": [
-        "Brakmarien",
+        "Brâkmarien",
         "Héros",
         "Mythe & légende"
       ]
@@ -1927,10 +1927,10 @@
       ]
     },
     {
-      "name": "Kérubim Crépin",
+      "name": "Kerubim Crépin",
       "href": "kerubim-crepin",
       "image": "../../assets/personnages/cartes/kerubim-crepin.webp",
-      "classLabel": "ÉCAFLIP",
+      "classLabel": "ECAFLIP",
       "groups": [
         "Demi-dieu",
         "Héros",
@@ -1966,10 +1966,10 @@
       ]
     },
     {
-      "name": "La Déesse Éliatrope",
+      "name": "La Déesse Eliatrope",
       "href": "grande-deesse-eliatrope",
       "image": "../../assets/personnages/cartes/grande-deesse-eliatrope.webp",
-      "classLabel": "ÉLIATROPE",
+      "classLabel": "ELIATROPE",
       "groups": [
         "Dieu"
       ]
@@ -2023,9 +2023,9 @@
       "name": "Lokus",
       "href": "lokus",
       "image": "../../assets/personnages/cartes/lokus.webp",
-      "classLabel": "MECHASME",
+      "classLabel": "MÉCHASME",
       "groups": [
-        "Mechasme"
+        "Méchasme"
       ]
     },
     {
@@ -2060,9 +2060,9 @@
       "name": "Madagaskan",
       "href": "madagaskan",
       "image": "../../assets/personnages/cartes/madagaskan.webp",
-      "classLabel": "CRA",
+      "classLabel": "CRÂ",
       "groups": [
-        "Famille d'Évangelyne"
+        "Famille d'Evangelyne"
       ]
     },
     {
@@ -2125,7 +2125,7 @@
       "name": "Mériana",
       "href": "meriana",
       "image": "../../assets/personnages/cartes/meriana.webp",
-      "classLabel": "ÉNUTROF",
+      "classLabel": "ENUTROF",
       "groups": [
         "Demi-dieu"
       ]
@@ -2134,16 +2134,16 @@
       "name": "Mina",
       "href": "mina",
       "image": "../../assets/personnages/cartes/mina.webp",
-      "classLabel": "ÉLIATROPE",
+      "classLabel": "ELIATROPE",
       "groups": [
-        "Éliatrope primordial"
+        "Eliatrope primordial"
       ]
     },
     {
       "name": "Miranda",
       "href": "miranda",
       "image": "../../assets/personnages/cartes/miranda.webp",
-      "classLabel": "ÉCAFLIP",
+      "classLabel": "ECAFLIP",
       "groups": [
         "Figurants"
       ]
@@ -2181,7 +2181,7 @@
       "name": "Mouche",
       "href": "mouche",
       "image": "../../assets/personnages/cartes/mouche.webp",
-      "classLabel": "CRA",
+      "classLabel": "CRÂ",
       "groups": [
         "Héros"
       ]
@@ -2190,7 +2190,7 @@
       "name": "Moumoune Stroud",
       "href": "moumoune-stroud",
       "image": "../../assets/personnages/cartes/moumoune-stroud.webp",
-      "classLabel": "ÉNUTROF",
+      "classLabel": "ENUTROF",
       "groups": [
         "Figurants"
       ]
@@ -2218,9 +2218,9 @@
       "name": "Nora",
       "href": "nora",
       "image": "../../assets/personnages/cartes/nora.webp",
-      "classLabel": "ÉLIATROPE",
+      "classLabel": "ELIATROPE",
       "groups": [
-        "Éliatrope primordial"
+        "Eliatrope primordial"
       ]
     },
     {
@@ -2257,7 +2257,7 @@
       "image": "../../assets/personnages/cartes/oto-mustam.webp",
       "classLabel": "INCONNUE",
       "groups": [
-        "Brakmarien"
+        "Brâkmarien"
       ]
     },
     {
@@ -2283,9 +2283,9 @@
       "name": "Orgonax",
       "href": "orgonax",
       "image": "../../assets/personnages/cartes/orgonax.webp",
-      "classLabel": "MECHASME",
+      "classLabel": "MÉCHASME",
       "groups": [
-        "Mechasme"
+        "Méchasme"
       ]
     },
     {
@@ -2358,9 +2358,9 @@
       "name": "Phaeris le puissant",
       "href": "phaeris",
       "image": "../../assets/personnages/cartes/phaeris.webp",
-      "classLabel": "DRAGON ÉLIATROPE",
+      "classLabel": "DRAGON ELIATROPE",
       "groups": [
-        "Éliatrope primordial"
+        "Eliatrope primordial"
       ]
     },
     {
@@ -2402,7 +2402,7 @@
       ]
     },
     {
-      "name": "Prince de Brakmar",
+      "name": "Prince de Brâkmar",
       "href": "prince-de-brakmar",
       "image": "../../assets/personnages/cartes/prince-de-brakmar.webp",
       "classLabel": "SRAM",
@@ -2433,10 +2433,10 @@
       "name": "Qilby",
       "href": "qilby",
       "image": "../../assets/personnages/cartes/qilby.webp",
-      "classLabel": "ÉLIATROPE",
+      "classLabel": "ELIATROPE",
       "groups": [
         "Ennemis",
-        "Éliatrope primordial"
+        "Eliatrope primordial"
       ]
     },
     {
@@ -2526,7 +2526,7 @@
       "name": "Roi Nidas",
       "href": "roi-nidas",
       "image": "../../assets/personnages/cartes/roi-nidas.webp",
-      "classLabel": "ÉNUTROF",
+      "classLabel": "ENUTROF",
       "groups": [
         "Ennemis"
       ]
@@ -2550,7 +2550,7 @@
       ]
     },
     {
-      "name": "Rotalstrom",
+      "name": "Rotalström",
       "href": "rotalstrom",
       "image": "../../assets/personnages/cartes/rotalstrom.webp",
       "classLabel": "DRAGON",
@@ -2572,7 +2572,7 @@
       "name": "Ruel Stroud",
       "href": "ruel-stroud",
       "image": "../../assets/personnages/cartes/ruel-stroud.webp",
-      "classLabel": "ÉNUTROF",
+      "classLabel": "ENUTROF",
       "groups": [
         "Confrérie du Tofu"
       ]
@@ -2620,9 +2620,9 @@
       "name": "Shinonomé",
       "href": "shinonome",
       "image": "../../assets/personnages/cartes/shinonome.webp",
-      "classLabel": "DRAGON ÉLIATROPE",
+      "classLabel": "DRAGON ELIATROPE",
       "groups": [
-        "Éliatrope primordial"
+        "Eliatrope primordial"
       ]
     },
     {
@@ -2686,7 +2686,7 @@
       "name": "Sumens",
       "href": "sumens",
       "image": "../../assets/personnages/cartes/sumens.webp",
-      "classLabel": "Énutrof, Gardien des mois",
+      "classLabel": "Enutrof, Gardien des mois",
       "groups": [
         "Protecteur"
       ]
@@ -2771,7 +2771,7 @@
       "name": "Ush Galesh",
       "href": "ush-galesh",
       "image": "../../assets/personnages/cartes/ush-galesh.webp",
-      "classLabel": "ÉCAFLIP",
+      "classLabel": "ECAFLIP",
       "groups": [
         "Fratrie",
         "Demi-dieu"
@@ -2827,10 +2827,10 @@
       "name": "Yugo",
       "href": "yugo",
       "image": "../../assets/personnages/cartes/yugo.webp",
-      "classLabel": "ÉLIATROPE",
+      "classLabel": "ELIATROPE",
       "groups": [
         "Confrérie du Tofu",
-        "Éliatrope primordial"
+        "Eliatrope primordial"
       ]
     }
   ]

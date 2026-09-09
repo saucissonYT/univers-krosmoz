@@ -1,6 +1,6 @@
 import { saveLocalAsset } from "./local-asset-save.js?v=ed31c08edd";
-import { KF_COMBATANTS } from "../../data/krosmoz-fighting/combatants.js?v=e3d63edf69";
-import { KF_LOCATIONS } from "../../data/krosmoz-fighting/locations.js?v=01067ef7cd";
+import { KF_COMBATANTS } from "../../data/krosmoz-fighting/combatants.js?v=dfbe3c8072";
+import { KF_LOCATIONS } from "../../data/krosmoz-fighting/locations.js?v=6fe37d0314";
 
 const categories = {
   combatants: KF_COMBATANTS.map((item) => ({ ...item, category: "combatants" })),

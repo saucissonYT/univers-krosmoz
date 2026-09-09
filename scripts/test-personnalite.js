@@ -16,7 +16,7 @@ const characters = [
     archetype: 'Le cœur qui relie les mondes',
     href: '../personnages/yugo',
     image: '../../assets/personnages/cartes/yugo.webp',
-    traits: ['Éliatrope', 'Espoir', 'Responsabilité'],
+    traits: ['Eliatrope', 'Espoir', 'Responsabilité'],
     vector: { cœur: 5, action: 3, sagesse: 3, ambition: 1, ombre: 0, mystere: 3, liberte: 3, devoir: 4, chaos: 1, lien: 5 },
     text: "Vous avancez avec le cœur avant la couronne. Comme Yugo, vous cherchez à protéger les autres sans perdre votre part d'innocence, même lorsque vos choix pèsent sur plus grand que vous."
   },
@@ -26,7 +26,7 @@ const characters = [
     archetype: 'Le double lucide',
     href: '../personnages/adamai',
     image: '../../assets/personnages/cartes/adamai.webp',
-    traits: ['Dragon Éliatrope', 'Mesure', 'Fracture'],
+    traits: ['Dragon Eliatrope', 'Mesure', 'Fracture'],
     vector: { cœur: 3, action: 2, sagesse: 4, ambition: 2, ombre: 2, mystere: 4, liberte: 2, devoir: 4, chaos: 2, lien: 4 },
     text: "Vous êtes fait de loyauté et de recul. Comme Adamaï, vous pouvez aimer profondément sans suivre aveuglément, quitte à devenir la voix difficile que personne ne veut entendre."
   },
@@ -52,13 +52,13 @@ const characters = [
   },
   {
     id: 'evangelyne',
-    name: 'Évangelyne',
+    name: 'Evangelyne',
     archetype: 'La précision protectrice',
     href: '../personnages/evangelyne',
     image: '../../assets/personnages/cartes/evangelyne.webp',
-    traits: ['Cra', 'Lucidité', 'Protection'],
+    traits: ['Crâ', 'Lucidité', 'Protection'],
     vector: { cœur: 4, action: 3, sagesse: 4, ambition: 1, ombre: 0, mystere: 1, liberte: 2, devoir: 4, chaos: 0, lien: 4 },
-    text: "Vous ne confondez pas force et agitation. Comme Évangelyne, vous préférez viser juste, protéger sans bruit et garder la tête froide quand tout le monde s'emballe."
+    text: "Vous ne confondez pas force et agitation. Comme Evangelyne, vous préférez viser juste, protéger sans bruit et garder la tête froide quand tout le monde s'emballe."
   },
   {
     id: 'ruel',
@@ -66,7 +66,7 @@ const characters = [
     archetype: 'Le survivant au cœur tendre',
     href: '../personnages/ruel-stroud',
     image: '../../assets/personnages/cartes/ruel-stroud.webp',
-    traits: ['Énutrof', 'Instinct', 'Attachement'],
+    traits: ['Enutrof', 'Instinct', 'Attachement'],
     vector: { cœur: 3, action: 2, sagesse: 3, ambition: 3, ombre: 1, mystere: 0, liberte: 4, devoir: 2, chaos: 1, lien: 3 },
     text: "Vous avez le sens du réel, parfois rude, souvent drôle malgré vous. Comme Ruel, vous savez survivre, négocier, râler, puis rester quand cela compte vraiment."
   },
@@ -86,7 +86,7 @@ const characters = [
     archetype: 'La mémoire qui refuse les murs',
     href: '../personnages/qilby',
     image: '../../assets/personnages/cartes/qilby.webp',
-    traits: ['Éliatrope', 'Savoir', 'Errance'],
+    traits: ['Eliatrope', 'Savoir', 'Errance'],
     vector: { cœur: 1, action: 2, sagesse: 5, ambition: 4, ombre: 3, mystere: 5, liberte: 5, devoir: 1, chaos: 3, lien: 1 },
     text: "Vous êtes attiré par ce qui dépasse les frontières. Comme Qilby, vous avez soif de comprendre, de partir, de voir encore, même si cette liberté peut devenir une solitude."
   },
@@ -122,13 +122,13 @@ const characters = [
   },
   {
     id: 'kerubim',
-    name: 'Kérubim Crépin',
+    name: 'Kerubim Crépin',
     archetype: 'Le conteur aux mille vies',
     href: '../personnages/kerubim-crepin',
     image: '../../assets/personnages/cartes/kerubim-crepin.webp',
-    traits: ['Écaflip', 'Panache', 'Mémoire'],
+    traits: ['Ecaflip', 'Panache', 'Mémoire'],
     vector: { cœur: 4, action: 3, sagesse: 4, ambition: 2, ombre: 1, mystere: 3, liberte: 5, devoir: 2, chaos: 2, lien: 4 },
-    text: "Vous transformez l'expérience en récit. Comme Kérubim, vous avez le goût du risque, du souvenir et des détours qui donnent à la vie son relief."
+    text: "Vous transformez l'expérience en récit. Comme Kerubim, vous avez le goût du risque, du souvenir et des détours qui donnent à la vie son relief."
   },
   {
     id: 'ush',
@@ -136,7 +136,7 @@ const characters = [
     archetype: "Le joueur qui s'ennuie",
     href: '../personnages/ush-galesh',
     image: '../../assets/personnages/cartes/ush-galesh.webp',
-    traits: ['Écaflip', 'Jeu', 'Cruauté élégante'],
+    traits: ['Ecaflip', 'Jeu', 'Cruauté élégante'],
     vector: { cœur: 1, action: 2, sagesse: 3, ambition: 4, ombre: 5, mystere: 3, liberte: 4, devoir: 0, chaos: 4, lien: 1 },
     text: "Vous aimez les règles surtout quand vous pouvez les tordre. Comme Ush, vous cherchez l'intensité, le défi, la partie rare qui rend l'ennui supportable."
   },
@@ -236,7 +236,7 @@ const characters = [
     archetype: 'Le gardien ancestral',
     href: '../personnages/grougaloragran',
     image: '../../assets/personnages/cartes/grougaloragran.webp',
-    traits: ['Dragon Éliatrope', 'Gardien', 'Mémoire'],
+    traits: ['Dragon Eliatrope', 'Gardien', 'Mémoire'],
     vector: { cœur: 4, action: 3, sagesse: 5, ambition: 0, ombre: 1, mystere: 4, liberte: 1, devoir: 5, chaos: 1, lien: 4 },
     text: "Vous protégez sur le temps long. Comme Grougaloragran, vous portez la mémoire, la patience et cette forme d'amour qui accepte de rester dans l'ombre."
   },
@@ -297,10 +297,10 @@ const questions = [
     kicker: 'Race intérieure',
     title: 'Quelle nature du Krosmoz vous ressemble le plus ',
     answers: [
-      { label: 'Éliatrope', text: 'Je me sens lié aux autres, aux voyages et aux secrets anciens.', weights: { lien: 3, mystere: 3, cœur: 2 } },
+      { label: 'Eliatrope', text: 'Je me sens lié aux autres, aux voyages et aux secrets anciens.', weights: { lien: 3, mystere: 3, cœur: 2 } },
       { label: 'Dragon', text: 'Je me reconnais dans la patience, la mémoire et la puissance retenue.', weights: { sagesse: 4, devoir: 3, mystere: 2 } },
       { label: 'Shushu', text: 'J’ai une part de chaos, d’ironie et de provocation.', weights: { ombre: 4, chaos: 3, action: 1 } },
-      { label: 'Écaflip', text: 'J’aime le hasard, le jeu, le style et les paris risqués.', weights: { liberte: 4, ambition: 2, chaos: 2 } }
+      { label: 'Ecaflip', text: 'J’aime le hasard, le jeu, le style et les paris risqués.', weights: { liberte: 4, ambition: 2, chaos: 2 } }
     ]
   },
   {
@@ -404,7 +404,7 @@ characters.push(
     archetype: 'Le foyer qui tient bon',
     href: '../personnages/alibert',
     image: '../../assets/personnages/cartes/alibert.webp',
-    traits: ['Énutrof', 'Tendresse', 'Accueil'],
+    traits: ['Enutrof', 'Tendresse', 'Accueil'],
     vector: { cœur: 5, action: 2, sagesse: 4, ambition: 1, ombre: 0, mystere: 0, liberte: 2, devoir: 4, chaos: 0, lien: 5 },
     text: "Vous êtes de ceux qui rendent le monde habitable. Comme Alibert, votre grandeur se voit dans les gestes simples, la fidélité et cette chaleur qui donne aux autres un endroit où revenir."
   },
@@ -414,7 +414,7 @@ characters.push(
     archetype: "L'amour devenu manque",
     href: '../personnages/arpagone',
     image: '../../assets/personnages/cartes/arpagone.webp',
-    traits: ['Énutrof', 'Blessure', 'Attachement'],
+    traits: ['Enutrof', 'Blessure', 'Attachement'],
     vector: { cœur: 4, action: 2, sagesse: 3, ambition: 4, ombre: 3, mystere: 2, liberte: 1, devoir: 2, chaos: 3, lien: 4 },
     text: "Vous aimez fort, parfois au point de garder les cicatrices ouvertes. Comme Arpagone, vous pouvez transformer une perte en moteur, quitte à marcher longtemps avec elle."
   },
@@ -424,7 +424,7 @@ characters.push(
     archetype: 'La griffe élégante',
     href: '../personnages/atcham-crepin',
     image: '../../assets/personnages/cartes/atcham-crepin.webp',
-    traits: ['Écaflip', 'Adresse', 'Défi'],
+    traits: ['Ecaflip', 'Adresse', 'Défi'],
     vector: { cœur: 2, action: 4, sagesse: 3, ambition: 3, ombre: 3, mystere: 2, liberte: 5, devoir: 1, chaos: 3, lien: 2 },
     text: "Vous aimez gagner avec style. Comme Atcham, vous avez le goût du défi, de la précision et des coups qui paraissent légers seulement à ceux qui n'ont pas vu les griffes."
   },
@@ -434,7 +434,7 @@ characters.push(
     archetype: 'Le vieux gardien du savoir',
     href: '../personnages/balthazar',
     image: '../../assets/personnages/cartes/balthazar.webp',
-    traits: ['Dragon Éliatrope', 'Mémoire', 'Transmission'],
+    traits: ['Dragon Eliatrope', 'Mémoire', 'Transmission'],
     vector: { cœur: 4, action: 1, sagesse: 5, ambition: 0, ombre: 0, mystere: 4, liberte: 1, devoir: 5, chaos: 0, lien: 4 },
     text: "Vous protégez mieux en transmettant qu'en possédant. Comme Balthazar, votre force vient de la patience, du savoir et d'une fidélité qui pense àu futur des autres."
   },
@@ -444,7 +444,7 @@ characters.push(
     archetype: "L'esprit d'invention",
     href: '../personnages/chibi',
     image: '../../assets/personnages/cartes/chibi.webp',
-    traits: ['Éliatrope', 'Création', 'Curiosité'],
+    traits: ['Eliatrope', 'Création', 'Curiosité'],
     vector: { cœur: 3, action: 3, sagesse: 5, ambition: 3, ombre: 1, mystere: 4, liberte: 4, devoir: 3, chaos: 1, lien: 3 },
     text: "Vous cherchez la solution qui n'existe pas encore. Comme Chibi, vous reliez l'intelligence, l'audace et la curiosité pour ouvrir des chemins que personne n'avait envisagés."
   },
@@ -454,7 +454,7 @@ characters.push(
     archetype: 'La flèche indocile',
     href: '../personnages/cleophee',
     image: '../../assets/personnages/cartes/cleophee.webp',
-    traits: ['Cra', 'Impulsion', 'Famille'],
+    traits: ['Crâ', 'Impulsion', 'Famille'],
     vector: { cœur: 4, action: 5, sagesse: 2, ambition: 2, ombre: 1, mystere: 1, liberte: 5, devoir: 2, chaos: 3, lien: 4 },
     text: "Vous avez besoin d'air, de mouvement et de réponses franches. Comme Cléophée, vous pouvez foncer trop vite, mais rarement sans cœur."
   },
@@ -474,19 +474,19 @@ characters.push(
     archetype: 'La foi qui complote',
     href: '../personnages/echo',
     image: '../../assets/personnages/cartes/echo.webp',
-    traits: ['Éniripsa', 'Secret', 'Idéal'],
+    traits: ['Eniripsa', 'Secret', 'Idéal'],
     vector: { cœur: 3, action: 2, sagesse: 4, ambition: 5, ombre: 4, mystere: 5, liberte: 2, devoir: 4, chaos: 3, lien: 3 },
     text: "Vous savez attendre, soigner, convaincre et dissimuler. Comme Echo, vous pouvez servir une cause avec douceur en surface et une stratégie redoutable en dessous."
   },
   {
     id: 'elely-de-percedal',
-    name: 'Élely de Percedal',
+    name: 'Elely de Percedal',
     archetype: 'Le courage qui déborde',
     href: '../personnages/elely-de-percedal',
     image: '../../assets/personnages/cartes/elely-de-percedal.webp',
     traits: ['Iop', 'Énergie', 'Famille'],
     vector: { cœur: 4, action: 5, sagesse: 1, ambition: 2, ombre: 1, mystere: 0, liberte: 5, devoir: 3, chaos: 3, lien: 5 },
-    text: "Vous transformez l'amour en élan. Comme Élely, vous n'attendez pas que le monde soit prêt pour agir, surtout si quelqu'un que vous aimez est en danger."
+    text: "Vous transformez l'amour en élan. Comme Elely, vous n'attendez pas que le monde soit prêt pour agir, surtout si quelqu'un que vous aimez est en danger."
   },
   {
     id: 'flopin-de-percedal',
@@ -494,7 +494,7 @@ characters.push(
     archetype: 'La justesse discrète',
     href: '../personnages/flopin-de-percedal',
     image: '../../assets/personnages/cartes/flopin-de-percedal.webp',
-    traits: ['Cra', 'Calme', 'Famille'],
+    traits: ['Crâ', 'Calme', 'Famille'],
     vector: { cœur: 4, action: 3, sagesse: 4, ambition: 1, ombre: 0, mystere: 1, liberte: 2, devoir: 4, chaos: 0, lien: 4 },
     text: "Vous préférez viser juste plutôt que parler fort. Comme Flopin, vous observez, vous comprenez, puis vous agissez au bon moment."
   },
@@ -530,13 +530,13 @@ characters.push(
   },
   {
     id: 'lancedur',
-    name: 'Lancedur',
+    name: 'Lance Dur',
     archetype: 'La droiture armée',
     href: '../personnages/lancedur',
     image: '../../assets/personnages/cartes/lancedur.webp',
     traits: ['Forgelance', 'Honneur', 'Action'],
     vector: { cœur: 3, action: 5, sagesse: 3, ambition: 2, ombre: 1, mystere: 1, liberte: 2, devoir: 5, chaos: 1, lien: 3 },
-    text: "Vous avancez avec une idée nette de ce qui se fait et ne se fait pas. Comme Lancedur, votre courage cherche une forme droite, lisible, tenue."
+    text: "Vous avancez avec une idée nette de ce qui se fait et ne se fait pas. Comme Lance Dur, votre courage cherche une forme droite, lisible, tenue."
   },
   {
     id: 'moon',
@@ -554,19 +554,19 @@ characters.push(
     archetype: 'La flamme liée',
     href: '../personnages/nora',
     image: '../../assets/personnages/cartes/nora.webp',
-    traits: ['Éliatrope', 'Lien', 'Courage'],
+    traits: ['Eliatrope', 'Lien', 'Courage'],
     vector: { cœur: 5, action: 4, sagesse: 3, ambition: 1, ombre: 1, mystere: 4, liberte: 3, devoir: 4, chaos: 2, lien: 5 },
     text: "Vous puisez votre courage dans les liens qui vous fondent. Comme Nora, vous êtes capable d'une grande douceur, puis d'une détermination totale quand tout bascule."
   },
   {
     id: 'phaeris',
-    name: 'Phaéris',
+    name: 'Phaeris',
     archetype: 'Le dragon qui veille',
     href: '../personnages/phaeris',
     image: '../../assets/personnages/cartes/phaeris.webp',
     traits: ['Dragon', 'Vigilance', 'Devoir'],
     vector: { cœur: 3, action: 4, sagesse: 5, ambition: 1, ombre: 1, mystere: 4, liberte: 1, devoir: 5, chaos: 1, lien: 3 },
-    text: "Vous savez que protéger demande parfois de tenir seul. Comme Phaéris, vous avez une vigilance grave, patiente, entièrement tournée vers ce qui ne doit pas tomber."
+    text: "Vous savez que protéger demande parfois de tenir seul. Comme Phaeris, vous avez une vigilance grave, patiente, entièrement tournée vers ce qui ne doit pas tomber."
   },
   {
     id: 'pandora',
@@ -584,7 +584,7 @@ characters.push(
     archetype: 'La mémoire jumelle',
     href: '../personnages/shinonome',
     image: '../../assets/personnages/cartes/shinonome.webp',
-    traits: ['Dragon Éliatrope', 'Lien', 'Secret'],
+    traits: ['Dragon Eliatrope', 'Lien', 'Secret'],
     vector: { cœur: 4, action: 2, sagesse: 5, ambition: 2, ombre: 2, mystere: 5, liberte: 3, devoir: 4, chaos: 1, lien: 5 },
     text: "Vous vivez les liens comme des vérités profondes. Comme Shinonome, votre présence parle de mémoire, de fidélité et de choses que l'on comprend rarement au premier regard."
   },
@@ -650,13 +650,13 @@ characters.push(
   },
   {
     id: 'grande-deesse-eliatrope',
-    name: 'Grande Déesse Éliatrope',
+    name: 'Grande Déesse Eliatrope',
     archetype: 'Le souffle qui relie',
     href: '../personnages/grande-deesse-eliatrope',
     image: '../../assets/personnages/cartes/grande-deesse-eliatrope.webp',
     traits: ['Primordiale', 'Wakfu', 'Lien'],
     vector: { cœur: 5, action: 2, sagesse: 5, ambition: 1, ombre: 0, mystere: 5, liberte: 3, devoir: 5, chaos: 0, lien: 5 },
-    text: "Vous cherchez à unir, nourrir et ouvrir. Comme la Grande Déesse Éliatrope, votre force se manifeste dans le lien, la création et l'élan vital."
+    text: "Vous cherchez à unir, nourrir et ouvrir. Comme la Grande Déesse Eliatrope, votre force se manifeste dans le lien, la création et l'élan vital."
   },
   {
     id: 'efrim',
@@ -664,7 +664,7 @@ characters.push(
     archetype: 'Le lien fragile',
     href: '../personnages/efrim',
     image: '../../assets/personnages/cartes/efrim.webp',
-    traits: ['Éliatrope', 'Sensibilité', 'Attache'],
+    traits: ['Eliatrope', 'Sensibilité', 'Attache'],
     vector: { cœur: 5, action: 2, sagesse: 3, ambition: 1, ombre: 1, mystere: 4, liberte: 2, devoir: 3, chaos: 1, lien: 5 },
     text: "Vous ressentez les séparations comme des secousses profondes. Comme Efrim, vous avez une manière intense d'aimer, de rester lié et de chercher votre place."
   },
@@ -674,7 +674,7 @@ characters.push(
     archetype: 'La douceur ancienne',
     href: '../personnages/mina',
     image: '../../assets/personnages/cartes/mina.webp',
-    traits: ['Éliatrope', 'Tendresse', 'Mémoire'],
+    traits: ['Eliatrope', 'Tendresse', 'Mémoire'],
     vector: { cœur: 5, action: 1, sagesse: 4, ambition: 0, ombre: 0, mystere: 4, liberte: 2, devoir: 4, chaos: 0, lien: 5 },
     text: "Vous avez une tendresse qui n'est pas faiblesse. Comme Mina, vous portez le lien avec délicatesse, mais aussi avec une mémoire que le temps n'efface pas."
   },
@@ -1160,13 +1160,13 @@ characters.push(
   },
   {
     id: 'rotalstrom',
-    name: 'Rotalstrom',
+    name: 'Rotalström',
     archetype: 'La spirale savante',
     href: '../personnages/rotalstrom',
     image: '../../assets/personnages/cartes/rotalstrom.webp',
     traits: ['Temps', 'Savoir', 'Vertige'],
     vector: { cœur: 1, action: 2, sagesse: 5, ambition: 4, ombre: 3, mystere: 5, liberte: 2, devoir: 3, chaos: 3, lien: 1 },
-    text: "Vous êtes attiré par les mécanismes profonds, ceux qui peuvent aussi vous aspirer. Comme Rotalstrom, vous cherchez la compréhension, même quand elle ouvre un vertige."
+    text: "Vous êtes attiré par les mécanismes profonds, ceux qui peuvent aussi vous aspirer. Comme Rotalström, vous cherchez la compréhension, même quand elle ouvre un vertige."
   },
   {
     id: 'uk-not-allag',

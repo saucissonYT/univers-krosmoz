@@ -1,7 +1,7 @@
 export const KF_ARTIFACTS = [
   {
     id: "eliacube",
-    name: "Éliacube",
+    name: "Eliacube",
     image: "/assets/artefacts/objets/eliacube.webp",
     rating: 5,
     affinities: { entrave: 1, tempo: 1 },

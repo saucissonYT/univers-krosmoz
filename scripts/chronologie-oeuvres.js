@@ -24,7 +24,7 @@ const works = [
     href: '../histoire/island-of-wakfu',
     image: '../../assets/oeuvres/island-of-wakfu.webp',
     linkLabel: 'Fiche',
-    preview: 'Un jeu situé 10 000 ans avant l\'ère des Douze, explorant les origines du peuple Éliatrope et les prémices du Krosmoz.',
+    preview: 'Un jeu situé 10 000 ans avant l\'ère des Douze, explorant les origines du peuple Eliatrope et les prémices du Krosmoz.',
     details: ['Fiche accessible depuis la chronologie des œuvres.'],
     major: true
   },
@@ -89,13 +89,13 @@ const works = [
   {
     era: 'dofus',
     date: 'Premiers récits Dofus',
-    title: 'Kérubim',
+    title: 'Kerubim',
     type: 'Webtoon',
     href: '../histoire/kerubim',
     image: '../../assets/oeuvres/kerubim.webp',
     linkLabel: 'Fiche',
-    preview: 'Kérubim Crépin infiltre Lombrocorp pour une mission périlleuse, mettant à l\'épreuve son expérience d\'aventurier légendaire d\'Astrub.',
-    details: ['Fiche dédiée à Kérubim.']
+    preview: 'Kerubim Crépin infiltre Lombrocorp pour une mission périlleuse, mettant à l\'épreuve son expérience d\'aventurier légendaire d\'Astrub.',
+    details: ['Fiche dédiée à Kerubim.']
   },
   {
     era: 'dofus',
@@ -172,7 +172,7 @@ const works = [
   {
     era: 'dofus',
     date: 'Âge des Dofus',
-    title: 'Dofus Monster - Zatoishwan',
+    title: 'Dofus Monster - Zatoïshwan',
     href: '../histoire/dofus-monster-zatoishwan',
     linkLabel: 'Fiche',
     type: 'Webtoon',
@@ -231,13 +231,13 @@ const works = [
   {
     era: 'dofus',
     date: 'Âge des Dofus',
-    title: 'Dofus aux trésors de Kérubim',
+    title: 'Dofus aux trésors de Kerubim',
     type: 'Série / film',
     href: '../histoire/dofus-aux-tresors-kerubim',
     image: '../../assets/oeuvres/dofus-aux-tresors-kerubim.webp',
     linkLabel: 'Fiche',
     preview: 'Kerubim Crépin, vieil Ecaflip installé à Astrub avec Joris, raconte ses souvenirs d\'aventures à travers les objets de sa boutique.',
-    details: ['Fiche dédiée à Aux trésors de Kérubim.']
+    details: ['Fiche dédiée à Aux trésors de Kerubim.']
   },
   {
     era: 'dofus',
@@ -490,7 +490,7 @@ const works = [
     href: '../histoire/wakfu-saison-1',
     image: '../../assets/oeuvres/wakfu-saison-1.webp',
     linkLabel: 'Fiche',
-    preview: 'Yugo découvre ses pouvoirs d\'Éliatrope et forme la Confrérie du Tofu pour affronter Nox, un Xélor prêt à tout pour remonter le temps.',
+    preview: 'Yugo découvre ses pouvoirs d\'Eliatrope et forme la Confrérie du Tofu pour affronter Nox, un Xélor prêt à tout pour remonter le temps.',
     details: ['Fiche dédiée à la première saison de Wakfu.']
   },
   {
@@ -534,7 +534,7 @@ const works = [
     href: '../histoire/wakfu-saison-2',
     image: '../../assets/oeuvres/wakfu-saison-2.webp',
     linkLabel: 'Fiche',
-    preview: 'Yugo rencontre Qilby et découvre les secrets enfouis des Éliatropes, entre mémoire absolue, dragons primitifs et trahisons.',
+    preview: 'Yugo rencontre Qilby et découvre les secrets enfouis des Eliatropes, entre mémoire absolue, dragons primitifs et trahisons.',
     details: ['Fiche dédiée à la deuxième saison de Wakfu.']
   },
   {
@@ -556,7 +556,7 @@ const works = [
     href: '../histoire/wakfu-oav-livre-2',
     image: '../../assets/oeuvres/wakfu-oav-livre-2-showcase.webp',
     linkLabel: 'Fiche',
-    preview: 'Ush et la Dimension Écaflip : la Confrérie du Tofu poursuit la quête des six Dofus Éliatropes dans les méandres du dieu du hasard.',
+    preview: 'Ush et la Dimension Ecaflip : la Confrérie du Tofu poursuit la quête des six Dofus Eliatropes dans les méandres du dieu du hasard.',
     details: ['Fiche dédiée à Wakfu OAV Livre 2.']
   },
   {
@@ -612,7 +612,7 @@ const works = [
     href: '../histoire/wakfu-oav-oropo',
     image: '../../assets/oeuvres/wakfu-oav-oropo.webp',
     linkLabel: 'Fiche',
-    preview: "OAV consacré à Oropo, à la Fratrie et à la bataille pour l'Éliacube.",
+    preview: "OAV consacré à Oropo, à la Fratrie et à la bataille pour l'Eliacube.",
     details: ['Fiche dédiée à Wakfu OAV Oropo.']
   },
   {
@@ -677,13 +677,13 @@ const works = [
   {
     era: 'waven',
     date: 'Ère du Waven',
-    title: 'Lancedur',
+    title: 'Lance Dur',
     type: 'Série / film',
     href: '../histoire/lancedur',
     image: '../../assets/oeuvres/lancedur.webp',
     linkLabel: 'Fiche',
     preview: "L'ultime aventure de Lance Dur, vieux héros marqué par Ereboria.",
-    details: ['Fiche dédiée à Lancedur.'],
+    details: ['Fiche dédiée à Lance Dur.'],
     major: true
   },
   {

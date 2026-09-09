@@ -336,7 +336,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
-        "name":  "Déesse Cra",
+        "name":  "Déesse Crâ",
         "href":  "deesse-cra",
         "slug":  "deesse-cra",
         "path":  "assets/personnages/deesse-cra.webp",
@@ -357,7 +357,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
-        "name":  "Déesse Panda",
+        "name":  "Déesse Pandawa",
         "href":  "deesse-panda",
         "slug":  "deesse-panda",
         "path":  "assets/personnages/deesse-panda.webp",
@@ -378,7 +378,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
-        "name":  "Dieu Écaflip",
+        "name":  "Dieu Ecaflip",
         "href":  "dieu-ecaflip",
         "slug":  "dieu-ecaflip",
         "path":  "assets/personnages/dieu-ecaflip.webp",
@@ -490,7 +490,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
-        "name":  "Elaine \u0026 Encre noir",
+        "name":  "Elaine \u0026 Encre Noire",
         "href":  "elaine-encre-noir",
         "slug":  "elaine-encre-noir",
         "path":  "assets/personnages/elaine-encre-noir.webp",
@@ -518,7 +518,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
-        "name":  "Évangelyne",
+        "name":  "Evangelyne",
         "href":  "evangelyne",
         "slug":  "eva",
         "path":  "assets/personnages/EVA.webp",
@@ -784,7 +784,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
-        "name":  "Kérubim Crépin",
+        "name":  "Kerubim Crépin",
         "href":  "kerubim-crepin",
         "slug":  "kerubim",
         "path":  "assets/personnages/KERUBIM.webp",
@@ -826,7 +826,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
-        "name":  "La Déesse Éliatrope",
+        "name":  "La Déesse Eliatrope",
         "href":  "grande-deesse-eliatrope",
         "slug":  "grande-deesse",
         "path":  "assets/personnages/grande-deesse.webp",
@@ -1197,7 +1197,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
-        "name":  "Prince de Brakmar",
+        "name":  "Prince de Brâkmar",
         "href":  "prince-de-brakmar",
         "slug":  "prince-de-brakmar",
         "path":  "assets/personnages/prince-de-brakmar.webp",
@@ -1316,7 +1316,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
-        "name":  "Rotalstrom",
+        "name":  "Rotalström",
         "href":  "rotalstrom",
         "slug":  "rotalstrom",
         "path":  "assets/personnages/ROTALSTROM.webp",
@@ -1624,21 +1624,21 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "regions"
     },
     {
-        "name":  "Brakmar",
+        "name":  "Brâkmar",
         "href":  "brakmar",
         "slug":  "brakmar",
         "path":  "assets/regions/brakmar/brakmar.webp",
         "category":  "regions"
     },
     {
-        "name":  "Brakmar - Arene",
+        "name":  "Brâkmar - Arene",
         "href":  "brakmar",
         "slug":  "brakmar-arene",
         "path":  "assets/regions/brakmar/brakmar-arene.webp",
         "category":  "regions"
     },
     {
-        "name":  "Brakmar - Rues",
+        "name":  "Brâkmar - Rues",
         "href":  "brakmar",
         "slug":  "brakmar-rues",
         "path":  "assets/regions/brakmar/brakmar-rues.webp",
@@ -2023,7 +2023,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "groupes"
     },
     {
-        "name":  "Les Éliatropes",
+        "name":  "Les Eliatropes",
         "href":  "eliatropes",
         "slug":  "eliatropes",
         "path":  "assets/groupes/eliatropes.webp",
@@ -2044,7 +2044,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "groupes"
     },
     {
-        "name":  "Les Écaflips",
+        "name":  "Les Ecaflips",
         "href":  "ecaflips",
         "slug":  "ecaflips",
         "path":  "assets/groupes/ecaflips.webp",
@@ -2058,14 +2058,14 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "groupes"
     },
     {
-        "name":  "Les Éniripsas",
+        "name":  "Les Eniripsas",
         "href":  "eniripsas",
         "slug":  "eniripsas",
         "path":  "assets/groupes/eniripsas.webp",
         "category":  "groupes"
     },
     {
-        "name":  "Les Énutrofs",
+        "name":  "Les Enutrofs",
         "href":  "enutrofs",
         "slug":  "enutrofs",
         "path":  "assets/groupes/enutrofs.webp",

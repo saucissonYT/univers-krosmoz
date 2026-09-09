@@ -5,17 +5,17 @@
     "image": "/assets/personnages/cartes/adamai.webp",
     "lien": "/pages/personnages/adamai",
     "sexe": "Homme",
-    "classe": "DRAGON ÉLIATROPE",
+    "classe": "DRAGON ELIATROPE",
     "role": "Frère jumeau de Yugo",
     "groupe": [
       "Confrérie du Tofu",
-      "Éliatrope primordial"
+      "Eliatrope primordial"
     ],
     "univers": [
       "Wakfu la série"
     ],
     "region": [
-      "Planète Éliatrope",
+      "Planète Eliatrope",
       "Île d'Oma"
     ]
   },
@@ -46,12 +46,12 @@
     "lien": "/pages/personnages/agard",
     "sexe": "Homme",
     "classe": "FORGELANCE",
-    "role": "Successeur de Lancedur",
+    "role": "Successeur de Lance Dur",
     "groupe": [
       "Héros"
     ],
     "univers": [
-      "Lancedur"
+      "Lance Dur"
     ],
     "region": [
       "Albuera"
@@ -83,7 +83,7 @@
     "image": "/assets/personnages/cartes/alibert.webp",
     "lien": "/pages/personnages/alibert",
     "sexe": "Homme",
-    "classe": "ÉNUTROF",
+    "classe": "ENUTROF",
     "role": "Père adoptif de Yugo",
     "groupe": [
       "Héros"
@@ -195,7 +195,7 @@
     "image": "/assets/personnages/cartes/arpagone.webp",
     "lien": "/pages/personnages/arpagone",
     "sexe": "Femme",
-    "classe": "ÉNUTROF",
+    "classe": "ENUTROF",
     "role": "philanthrope",
     "groupe": [
       "Demi-dieu",
@@ -232,7 +232,7 @@
     "image": "/assets/personnages/cartes/atcham-crepin.webp",
     "lien": "/pages/personnages/atcham-crepin",
     "sexe": "Homme",
-    "classe": "ÉCAFLIP",
+    "classe": "ECAFLIP",
     "role": "Assassin",
     "groupe": [
       "Crépin"
@@ -347,16 +347,16 @@
     "image": "/assets/personnages/cartes/balthazar.webp",
     "lien": "/pages/personnages/balthazar",
     "sexe": "Homme",
-    "classe": "DRAGON ÉLIATROPE",
-    "role": "Protecteur des enfants éliatropes",
+    "classe": "DRAGON ELIATROPE",
+    "role": "Protecteur des enfants eliatropes",
     "groupe": [
-      "Éliatrope primordial"
+      "Eliatrope primordial"
     ],
     "univers": [
       "Wakfu la série"
     ],
     "region": [
-      "Planète Éliatrope"
+      "Planète Eliatrope"
     ]
   },
   {
@@ -365,14 +365,14 @@
     "image": "/assets/personnages/cartes/belladone.webp",
     "lien": "/pages/personnages/belladone",
     "sexe": "Femme",
-    "classe": "ÉNIRIPSA",
+    "classe": "ENIRIPSA",
     "role": "Gardienne de la chambre des maléfices",
     "groupe": [
       "Mythe & légende",
       "Ennemis"
     ],
     "univers": [
-      "Lancedur"
+      "Lance Dur"
     ],
     "region": [
       "Ereboria"
@@ -426,7 +426,7 @@
       "Héros"
     ],
     "univers": [
-      "Lancedur"
+      "Lance Dur"
     ],
     "region": [
       "Albuera"
@@ -534,7 +534,7 @@
     "classe": "Gardien des mois",
     "role": "Protecteur du mois de Novamaire",
     "groupe": [
-      "Brakmarien",
+      "Brâkmarien",
       "Protecteur"
     ],
     "univers": [
@@ -550,7 +550,7 @@
     "image": "/assets/personnages/cartes/brumen-tinctorias.webp",
     "lien": "/pages/personnages/brumen-tinctorias",
     "sexe": "Homme",
-    "classe": "ÉNIRIPSA",
+    "classe": "ENIRIPSA",
     "role": "Alchimiste hanté par la mort de Sacha",
     "groupe": [
       "Ennemis"
@@ -589,12 +589,12 @@
     "lien": "/pages/personnages/cadence",
     "sexe": "Femme",
     "classe": "XÉLOR",
-    "role": "Le regret de Lancedur",
+    "role": "Le regret de Lance Dur",
     "groupe": [
       "Héros"
     ],
     "univers": [
-      "Lancedur"
+      "Lance Dur"
     ],
     "region": [
       "Albuera"
@@ -625,12 +625,12 @@
     "lien": "/pages/personnages/chaille",
     "sexe": "Homme",
     "classe": "OUGINAK",
-    "role": "L'eclaireur de Lancedur",
+    "role": "L'eclaireur de Lance Dur",
     "groupe": [
       "Héros"
     ],
     "univers": [
-      "Lancedur"
+      "Lance Dur"
     ],
     "region": [
       "Albuera"
@@ -679,10 +679,10 @@
     "image": "/assets/personnages/cartes/chibi.webp",
     "lien": "/pages/personnages/chibi",
     "sexe": "Homme",
-    "classe": "ÉLIATROPE",
-    "role": "Premier roi des Éliatropes",
+    "classe": "ELIATROPE",
+    "role": "Premier roi des Eliatropes",
     "groupe": [
-      "Éliatrope primordial"
+      "Eliatrope primordial"
     ],
     "univers": [
       "Wakfu la série"
@@ -706,7 +706,7 @@
       "Ennemis"
     ],
     "univers": [
-      "Lancedur"
+      "Lance Dur"
     ],
     "region": [
       "Ereboria"
@@ -718,10 +718,10 @@
     "image": "/assets/personnages/cartes/cleophee.webp",
     "lien": "/pages/personnages/cleophee",
     "sexe": "Femme",
-    "classe": "CRA",
-    "role": "Archère Cra",
+    "classe": "CRÂ",
+    "role": "Archère Crâ",
     "groupe": [
-      "Famille d'Évangelyne"
+      "Famille d'Evangelyne"
     ],
     "univers": [
       "Wakfu la série"
@@ -849,7 +849,7 @@
     "image": "/assets/personnages/cartes/echo.webp",
     "lien": "/pages/personnages/echo",
     "sexe": "Femme",
-    "classe": "ÉNIRIPSA",
+    "classe": "ENIRIPSA",
     "role": "Amante d’Oropo",
     "groupe": [
       "Demi-dieu",
@@ -944,11 +944,11 @@
   },
   {
     "slug": "deesse-cra",
-    "nom": "Déesse Cra",
+    "nom": "Déesse Crâ",
     "image": "/assets/personnages/cartes/deesse-cra.webp",
     "lien": "/pages/personnages/deesse-cra",
     "sexe": "Femme",
-    "classe": "CRA",
+    "classe": "CRÂ",
     "role": "Déesse du jugement et de la précision",
     "groupe": [
       "Dieu"
@@ -963,11 +963,11 @@
   },
   {
     "slug": "deesse-eniripsa",
-    "nom": "Déesse Éniripsa",
+    "nom": "Déesse Eniripsa",
     "image": "/assets/personnages/cartes/deesse-eniripsa.webp",
     "lien": "/pages/personnages/deesse-eniripsa",
     "sexe": "Femme",
-    "classe": "ÉNIRIPSA",
+    "classe": "ENIRIPSA",
     "role": "Déesse du soin",
     "groupe": [
       "Dieu"
@@ -1001,7 +1001,7 @@
   },
   {
     "slug": "deesse-panda",
-    "nom": "Déesse Panda",
+    "nom": "Déesse Pandawa",
     "image": "/assets/personnages/cartes/deesse-panda.webp",
     "lien": "/pages/personnages/deesse-panda",
     "sexe": "Femme",
@@ -1059,11 +1059,11 @@
   },
   {
     "slug": "dieu-ecaflip",
-    "nom": "Dieu Écaflip",
+    "nom": "Dieu Ecaflip",
     "image": "/assets/personnages/cartes/dieu-ecaflip.webp",
     "lien": "/pages/personnages/dieu-ecaflip",
     "sexe": "Homme",
-    "classe": "ÉCAFLIP",
+    "classe": "ECAFLIP",
     "role": "Dieu du hasard",
     "groupe": [
       "Dieu"
@@ -1071,7 +1071,7 @@
     "univers": [
       "Wakfu la série",
       "Dofus",
-      "Dofus aux trésors de Kérubim"
+      "Dofus aux trésors de Kerubim"
     ],
     "region": [
       "Inglorium"
@@ -1079,11 +1079,11 @@
   },
   {
     "slug": "dieu-enutrof",
-    "nom": "Dieu Énutrof",
+    "nom": "Dieu Enutrof",
     "image": "/assets/personnages/cartes/dieu-enutrof.webp",
     "lien": "/pages/personnages/dieu-enutrof",
     "sexe": "Homme",
-    "classe": "ÉNUTROF",
+    "classe": "ENUTROF",
     "role": "Dieu de la richesse",
     "groupe": [
       "Dieu"
@@ -1219,7 +1219,7 @@
     "classe": "Shushu, Gardien des mois",
     "role": "Gardien de Descendre",
     "groupe": [
-      "Brakmarien",
+      "Brâkmarien",
       "Shushu",
       "Protecteur"
     ],
@@ -1236,7 +1236,7 @@
     "image": "/assets/personnages/cartes/dodge.webp",
     "lien": "/pages/personnages/dodge",
     "sexe": "Homme",
-    "classe": "ÉCAFLIP",
+    "classe": "ECAFLIP",
     "role": "Marinier et joueur d'Ecaflip",
     "groupe": [
       "Héros"
@@ -1346,7 +1346,7 @@
     "image": "/assets/personnages/cartes/ecaron.webp",
     "lien": "/pages/personnages/ecaron",
     "sexe": "Homme",
-    "classe": "ÉCAFLIP",
+    "classe": "ECAFLIP",
     "role": "Voyageur aux neuf vies",
     "groupe": [
       "Demi-dieu"
@@ -1364,22 +1364,22 @@
     "image": "/assets/personnages/cartes/efrim.webp",
     "lien": "/pages/personnages/efrim",
     "sexe": "Homme",
-    "classe": "DRAGON ÉLIATROPE",
-    "role": "Dragon Éliatrope nécrome",
+    "classe": "DRAGON ELIATROPE",
+    "role": "Dragon Eliatrope nécrome",
     "groupe": [
-      "Éliatrope primordial",
+      "Eliatrope primordial",
       "Nécromes"
     ],
     "univers": [
       "Wakfu la série"
     ],
     "region": [
-      "Planète Éliatrope"
+      "Planète Eliatrope"
     ]
   },
   {
     "slug": "elaine-encre-noir",
-    "nom": "Elaine & Encre noir",
+    "nom": "Elaine & Encre Noire",
     "image": "/assets/personnages/cartes/elaine-encre-noir.webp",
     "lien": "/pages/personnages/elaine-encre-noir",
     "sexe": "Femme",
@@ -1452,16 +1452,16 @@
   },
   {
     "slug": "evangelyne",
-    "nom": "Évangelyne",
+    "nom": "Evangelyne",
     "image": "/assets/personnages/cartes/evangelyne.webp",
     "lien": "/pages/personnages/evangelyne",
     "sexe": "Femme",
-    "classe": "CRA",
+    "classe": "CRÂ",
     "role": "Archère",
     "groupe": [
       "Confrérie du Tofu",
       "Famille Percedal",
-      "Famille d'Évangelyne"
+      "Famille d'Evangelyne"
     ],
     "univers": [
       "Wakfu la série"
@@ -1495,8 +1495,8 @@
     "image": "/assets/personnages/cartes/flopin-de-percedal.webp",
     "lien": "/pages/personnages/flopin-de-percedal",
     "sexe": "Homme",
-    "classe": "CRA",
-    "role": "Apprenti Cra",
+    "classe": "CRÂ",
+    "role": "Apprenti Crâ",
     "groupe": [
       "Famille Percedal"
     ],
@@ -1621,16 +1621,16 @@
     "image": "/assets/personnages/cartes/glip.webp",
     "lien": "/pages/personnages/glip",
     "sexe": "Homme",
-    "classe": "ÉLIATROPE",
+    "classe": "ELIATROPE",
     "role": "Frère de Balthazar",
     "groupe": [
-      "Éliatrope primordial"
+      "Eliatrope primordial"
     ],
     "univers": [
       "Wakfu la série"
     ],
     "region": [
-      "Planète Éliatrope"
+      "Planète Eliatrope"
     ]
   },
   {
@@ -1713,16 +1713,16 @@
     "image": "/assets/personnages/cartes/grougaloragran.webp",
     "lien": "/pages/personnages/grougaloragran",
     "sexe": "Homme",
-    "classe": "DRAGON ÉLIATROPE",
+    "classe": "DRAGON ELIATROPE",
     "role": "Gardien de Yugo et d'Adamaï",
     "groupe": [
-      "Éliatrope primordial"
+      "Eliatrope primordial"
     ],
     "univers": [
       "Wakfu la série"
     ],
     "region": [
-      "Planète Éliatrope",
+      "Planète Eliatrope",
       "Île d'Oma"
     ]
   },
@@ -1898,9 +1898,9 @@
     "lien": "/pages/personnages/hyrkul",
     "sexe": "Homme",
     "classe": "FÉCA",
-    "role": "Champion de Brakmar",
+    "role": "Champion de Brâkmar",
     "groupe": [
-      "Brakmarien",
+      "Brâkmarien",
       "Héros",
       "Mythe & légende"
     ],
@@ -2015,7 +2015,7 @@
     ],
     "univers": [
       "Dofus",
-      "Dofus aux trésors de Kérubim"
+      "Dofus aux trésors de Kerubim"
     ],
     "region": [
       "Astrub"
@@ -2077,7 +2077,7 @@
       "Dofus",
       "Wakfu la série",
       "Dofus le film",
-      "Dofus aux trésors de Kérubim"
+      "Dofus aux trésors de Kerubim"
     ],
     "region": [
       "Astrub",
@@ -2091,7 +2091,7 @@
     "lien": "/pages/personnages/julith-abigor",
     "sexe": "Femme",
     "classe": "HUPPERMAGE",
-    "role": "Bouchère de Brakmar",
+    "role": "Bouchère de Brâkmar",
     "groupe": [
       "Ennemis"
     ],
@@ -2198,11 +2198,11 @@
   },
   {
     "slug": "kerubim-crepin",
-    "nom": "Kérubim Crépin",
+    "nom": "Kerubim Crépin",
     "image": "/assets/personnages/cartes/kerubim-crepin.webp",
     "lien": "/pages/personnages/kerubim-crepin",
     "sexe": "Homme",
-    "classe": "ÉCAFLIP",
+    "classe": "ECAFLIP",
     "role": "Aventurier légendaire",
     "groupe": [
       "Demi-dieu",
@@ -2213,7 +2213,7 @@
       "Dofus",
       "Wakfu la série",
       "Dofus le film",
-      "Dofus aux trésors de Kérubim"
+      "Dofus aux trésors de Kerubim"
     ],
     "region": [
       "Astrub",
@@ -2303,7 +2303,7 @@
     "lien": "/pages/personnages/kriss-la-krass",
     "sexe": "Homme",
     "classe": "SACRIEUR",
-    "role": "Le plus grand Boufbowler brakmarien",
+    "role": "Le plus grand Boufbowler brâkmarien",
     "groupe": [
       "Héros"
     ],
@@ -2316,12 +2316,12 @@
   },
   {
     "slug": "grande-deesse-eliatrope",
-    "nom": "La Déesse Éliatrope",
+    "nom": "La Déesse Eliatrope",
     "image": "/assets/personnages/cartes/grande-deesse-eliatrope.webp",
     "lien": "/pages/personnages/grande-deesse-eliatrope",
     "sexe": "Femme",
-    "classe": "ÉLIATROPE",
-    "role": "Déesse créatrice du peuple Éliatrope",
+    "classe": "ELIATROPE",
+    "role": "Déesse créatrice du peuple Eliatrope",
     "groupe": [
       "Dieu"
     ],
@@ -2380,7 +2380,7 @@
       "Héros"
     ],
     "univers": [
-      "Lancedur",
+      "Lance Dur",
       "Wakfu la série"
     ],
     "region": [
@@ -2438,7 +2438,7 @@
     ],
     "univers": [
       "Dofus le film",
-      "Dofus aux trésors de Kérubim"
+      "Dofus aux trésors de Kerubim"
     ],
     "region": [
       "Astrub"
@@ -2450,7 +2450,7 @@
     "image": "/assets/personnages/cartes/lokus.webp",
     "lien": "/pages/personnages/lokus",
     "sexe": "Autre",
-    "classe": "MECHASME",
+    "classe": "MÉCHASME",
     "role": "Méchasme puissant",
     "groupe": [
       "Méchasmes"
@@ -2505,12 +2505,12 @@
     "lien": "/pages/personnages/lou",
     "sexe": "Femme",
     "classe": "OUGINAK",
-    "role": "Partenaire de Kérubim Crépin",
+    "role": "Partenaire de Kerubim Crépin",
     "groupe": [
       "Héros"
     ],
     "univers": [
-      "Dofus aux trésors de Kérubim"
+      "Dofus aux trésors de Kerubim"
     ],
     "region": [
       "Astrub"
@@ -2529,7 +2529,7 @@
       "Shushu"
     ],
     "univers": [
-      "Dofus aux trésors de Kérubim",
+      "Dofus aux trésors de Kerubim",
       "Dofus le film",
       "Wakfu la série",
       "Dofus"
@@ -2546,11 +2546,11 @@
     "image": "/assets/personnages/cartes/madagaskan.webp",
     "lien": "/pages/personnages/madagaskan",
     "sexe": "Homme",
-    "classe": "CRA",
+    "classe": "CRÂ",
     "role": "Assassin et mentor",
     "groupe": [
       "Guilde des Murmures",
-      "Famille d'Évangelyne"
+      "Famille d'Evangelyne"
     ],
     "univers": [
       "Wakfu la série"
@@ -2694,7 +2694,7 @@
     "image": "/assets/personnages/cartes/meriana.webp",
     "lien": "/pages/personnages/meriana",
     "sexe": "Femme",
-    "classe": "ÉNUTROF",
+    "classe": "ENUTROF",
     "role": "Gardienne des Dofus Primordiaux",
     "groupe": [
       "Demi-dieu"
@@ -2730,16 +2730,16 @@
     "image": "/assets/personnages/cartes/mina.webp",
     "lien": "/pages/personnages/mina",
     "sexe": "Femme",
-    "classe": "ÉLIATROPE",
+    "classe": "ELIATROPE",
     "role": "Sœur de Phaeris",
     "groupe": [
-      "Éliatrope primordial"
+      "Eliatrope primordial"
     ],
     "univers": [
       "Wakfu la série"
     ],
     "region": [
-      "Planète Éliatrope"
+      "Planète Eliatrope"
     ]
   },
   {
@@ -2766,7 +2766,7 @@
     "image": "/assets/personnages/cartes/miranda.webp",
     "lien": "/pages/personnages/miranda",
     "sexe": "Femme",
-    "classe": "ÉCAFLIP",
+    "classe": "ECAFLIP",
     "role": "Brocanteuse de Kelba",
     "groupe": [
       "Figurants"
@@ -2841,13 +2841,13 @@
     "image": "/assets/personnages/cartes/mouche.webp",
     "lien": "/pages/personnages/mouche",
     "sexe": "Homme",
-    "classe": "CRA",
+    "classe": "CRÂ",
     "role": "Ses tirs font mouche",
     "groupe": [
       "Héros"
     ],
     "univers": [
-      "Lancedur"
+      "Lance Dur"
     ],
     "region": [
       "Albuera"
@@ -2859,7 +2859,7 @@
     "image": "/assets/personnages/cartes/moumoune-stroud.webp",
     "lien": "/pages/personnages/moumoune-stroud",
     "sexe": "Femme",
-    "classe": "ÉNUTROF",
+    "classe": "ENUTROF",
     "role": "La force de l'âge",
     "groupe": [
       "Figurants"
@@ -2933,7 +2933,7 @@
     "image": "/assets/personnages/cartes/nomekop.webp",
     "lien": "/pages/personnages/nomekop",
     "sexe": "Homme",
-    "classe": "ÉCAFLIP",
+    "classe": "ECAFLIP",
     "role": "Le Crapoteur",
     "groupe": [
       "Ennemis"
@@ -2951,16 +2951,16 @@
     "image": "/assets/personnages/cartes/nora.webp",
     "lien": "/pages/personnages/nora",
     "sexe": "Femme",
-    "classe": "ÉLIATROPE",
+    "classe": "ELIATROPE",
     "role": "La libératrice",
     "groupe": [
-      "Éliatrope primordial"
+      "Eliatrope primordial"
     ],
     "univers": [
       "Wakfu la série"
     ],
     "region": [
-      "Planète Éliatrope"
+      "Planète Eliatrope"
     ]
   },
   {
@@ -2970,7 +2970,7 @@
     "lien": "/pages/personnages/nox",
     "sexe": "Homme",
     "classe": "XÉLOR",
-    "role": "Maître de l'Éliacube",
+    "role": "Maître de l'Eliacube",
     "groupe": [
       "Ennemis"
     ],
@@ -3046,7 +3046,7 @@
     "image": "/assets/personnages/cartes/orgonax.webp",
     "lien": "/pages/personnages/orgonax",
     "sexe": "Autre",
-    "classe": "MECHASME",
+    "classe": "MÉCHASME",
     "role": "Le plus jeune des Méchasmes",
     "groupe": [
       "Méchasmes"
@@ -3087,7 +3087,7 @@
     "classe": "Inconnu",
     "role": "Dirigeant de Brâkmar",
     "groupe": [
-      "Brakmarien"
+      "Brâkmarien"
     ],
     "univers": [
       "Dofus"
@@ -3232,16 +3232,16 @@
     "image": "/assets/personnages/cartes/phaeris.webp",
     "lien": "/pages/personnages/phaeris",
     "sexe": "Homme",
-    "classe": "DRAGON ÉLIATROPE",
+    "classe": "DRAGON ELIATROPE",
     "role": "Frere jumeau de Mina",
     "groupe": [
-      "Éliatrope primordial"
+      "Eliatrope primordial"
     ],
     "univers": [
       "Wakfu la série"
     ],
     "region": [
-      "Planète Éliatrope",
+      "Planète Eliatrope",
       "Archipel des Griffes Pourpres"
     ]
   },
@@ -3323,7 +3323,7 @@
   },
   {
     "slug": "prince-de-brakmar",
-    "nom": "Prince de Brakmar",
+    "nom": "Prince de Brâkmar",
     "image": "/assets/personnages/cartes/prince-de-brakmar.webp",
     "lien": "/pages/personnages/prince-de-brakmar",
     "sexe": "Homme",
@@ -3383,17 +3383,17 @@
     "image": "/assets/personnages/cartes/qilby.webp",
     "lien": "/pages/personnages/qilby",
     "sexe": "Homme",
-    "classe": "ÉLIATROPE",
-    "role": "Gardien du savoir Éliatrope",
+    "classe": "ELIATROPE",
+    "role": "Gardien du savoir Eliatrope",
     "groupe": [
       "Ennemis",
-      "Éliatrope primordial"
+      "Eliatrope primordial"
     ],
     "univers": [
       "Wakfu la série"
     ],
     "region": [
-      "Planète Éliatrope",
+      "Planète Eliatrope",
       "Dimension Blanche"
     ]
   },
@@ -3569,7 +3569,7 @@
     "image": "/assets/personnages/cartes/roi-nidas.webp",
     "lien": "/pages/personnages/roi-nidas",
     "sexe": "Homme",
-    "classe": "ÉNUTROF",
+    "classe": "ENUTROF",
     "role": "Souverain d’Enutrosor",
     "groupe": [
       "Ennemis"
@@ -3637,7 +3637,7 @@
   },
   {
     "slug": "rotalstrom",
-    "nom": "Rotalstrom",
+    "nom": "Rotalström",
     "image": "/assets/personnages/cartes/rotalstrom.webp",
     "lien": "/pages/personnages/rotalstrom",
     "sexe": "Homme",
@@ -3679,7 +3679,7 @@
     "image": "/assets/personnages/cartes/ruel-stroud.webp",
     "lien": "/pages/personnages/ruel-stroud",
     "sexe": "Homme",
-    "classe": "ÉNUTROF",
+    "classe": "ENUTROF",
     "role": "Chasseur de trésors",
     "groupe": [
       "Confrérie du Tofu"
@@ -3717,17 +3717,17 @@
     "image": "/assets/personnages/cartes/shinonome.webp",
     "lien": "/pages/personnages/shinonome",
     "sexe": "Femme",
-    "classe": "DRAGON ÉLIATROPE",
+    "classe": "DRAGON ELIATROPE",
     "role": "Dragonne à la mémoire éternelle",
     "groupe": [
-      "Éliatrope primordial"
+      "Eliatrope primordial"
     ],
     "univers": [
       "Dofus",
       "Wakfu la série"
     ],
     "region": [
-      "Planète Éliatrope"
+      "Planète Eliatrope"
     ]
   },
   {
@@ -3798,7 +3798,7 @@
       "Figurants"
     ],
     "univers": [
-      "Dofus aux trésors de Kérubim"
+      "Dofus aux trésors de Kerubim"
     ],
     "region": [
       "Astrub"
@@ -3866,7 +3866,7 @@
     "image": "/assets/personnages/cartes/sumens.webp",
     "lien": "/pages/personnages/sumens",
     "sexe": "Homme",
-    "classe": "Énutrof, Gardien des mois",
+    "classe": "Enutrof, Gardien des mois",
     "role": "Protecteur du mois de Juinssidor",
     "groupe": [
       "Protecteur"
@@ -3959,7 +3959,7 @@
     "image": "/assets/personnages/cartes/theodoran-ax.webp",
     "lien": "/pages/personnages/theodoran-ax",
     "sexe": "Homme",
-    "classe": "ÉNUTROF",
+    "classe": "ENUTROF",
     "role": "Maître du Bibliotemple",
     "groupe": [
       "Figurants"
@@ -4109,7 +4109,7 @@
     "image": "/assets/personnages/cartes/ush-galesh.webp",
     "lien": "/pages/personnages/ush-galesh",
     "sexe": "Homme",
-    "classe": "ÉCAFLIP",
+    "classe": "ECAFLIP",
     "role": "Joueur invétéré",
     "groupe": [
       "Fratrie",
@@ -4278,18 +4278,18 @@
     "image": "/assets/personnages/cartes/yugo.webp",
     "lien": "/pages/personnages/yugo",
     "sexe": "Homme",
-    "classe": "ÉLIATROPE",
-    "role": "Roi Éliatrope",
+    "classe": "ELIATROPE",
+    "role": "Roi Eliatrope",
     "groupe": [
       "Confrérie du Tofu",
-      "Éliatrope primordial"
+      "Eliatrope primordial"
     ],
     "univers": [
       "Wakfu la série"
     ],
     "region": [
       "Amakna",
-      "Planète Éliatrope",
+      "Planète Eliatrope",
       "Royaume Sadida"
     ]
   },

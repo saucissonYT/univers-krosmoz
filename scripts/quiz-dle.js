@@ -176,7 +176,7 @@
 
   // ---- sources vérifiées / libellés ----
   const artifactSourceLabels = {
-    eliacube: "Voir l’Éliacube",
+    eliacube: "Voir l’Eliacube",
     eliasphere: "Voir l’Éliasphère",
     "dofus-emeraude": "Voir le Dofus Émeraude",
     "dofus-ocre": "Voir le Dofus Ocre",

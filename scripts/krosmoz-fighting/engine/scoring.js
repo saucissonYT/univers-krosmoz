@@ -1,4 +1,4 @@
-import { KF_RELATIONSHIPS } from "../../../data/krosmoz-fighting/relationships.js?v=8fd6c70242";
+import { KF_RELATIONSHIPS } from "../../../data/krosmoz-fighting/relationships.js?v=910548dc56";
 import { clamp, countOccurrences, describeToken, getActiveRelationships, getCombatantTokens, getRoleContributions, unique } from "./synergies.js?v=277dff75c2";
 
 const ROLE_CORE = ["degats", "resistance", "entrave", "aide", "tempo"];

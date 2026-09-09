@@ -81,7 +81,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Archipel de Valonia",
     "category": "lieux",
     "type": "Lieux",
-    "description": "Ensemble d’îles né de la destruction de l’ancienne Valonia après la chute d’une gigantesque lance céleste. Berceau des premiers Forgelances et marqué par les prophéties de l’Éliocalypse, l’archipel abrite notamment Albuera, devenue l’un des principaux bastions du Serment."
+    "description": "Ensemble d’îles né de la destruction de l’ancienne Valonia après la chute d’une gigantesque lance céleste. Berceau des premiers Forgelances et marqué par les prophéties de l’Eliocalypse, l’archipel abrite notamment Albuera, devenue l’un des principaux bastions du Serment."
   },
   {
     "letter": "A",
@@ -246,17 +246,17 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "B",
-    "title": "Brakmar",
+    "title": "Brâkmar",
     "category": "lieux",
     "type": "Lieux",
     "description": "Cité sombre et industrielle du Monde des Douze, forgée dans les flammes, le métal et les ambitions dévorantes. Rivale historique de Bonta, elle valorise la puissance, la liberté et la survie dans un environnement marqué par les conflits, les intrigues et les influences démoniaques."
   },
   {
     "letter": "B",
-    "title": "Brakmariens",
+    "title": "Brâkmariens",
     "category": "peuples",
     "type": "Peuples",
-    "description": "Les Brakmariens sont les habitants de Brâkmar, la cité pourpre fondée par Djaul et Brumaire au cours de l'invasion démoniaque menée par Rushu. Héritiers d'une nation née dans le feu de la guerre, ils ont développé une société où la puissance, l'ambition et la domination occupent une place centrale."
+    "description": "Les Brâkmariens sont les habitants de Brâkmar, la cité pourpre fondée par Djaul et Brumaire au cours de l'invasion démoniaque menée par Rushu. Héritiers d'une nation née dans le feu de la guerre, ils ont développé une société où la puissance, l'ambition et la domination occupent une place centrale."
   },
   {
     "letter": "B",
@@ -295,10 +295,10 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "C",
-    "title": "Cavaliers de l'Éliocalypse",
+    "title": "Cavaliers de l'Eliocalypse",
     "category": "entites",
     "type": "Entités",
-    "description": "Les Cavaliers de l'Éliocalypse ne sont pas de simples conquérants venus imposer leur loi au Monde des Douze : ils incarnent ses faiblesses, ses peurs et ses pulsions les plus sombres. Guerre, Misère, Corruption et Servitude existaient presque avant d'avoir un visage, comme quatre consciences anciennes nourries par les souffrances, les ambitions et l'égoïsme des Douziens."
+    "description": "Les Cavaliers de l'Eliocalypse ne sont pas de simples conquérants venus imposer leur loi au Monde des Douze : ils incarnent ses faiblesses, ses peurs et ses pulsions les plus sombres. Guerre, Misère, Corruption et Servitude existaient presque avant d'avoir un visage, comme quatre consciences anciennes nourries par les souffrances, les ambitions et l'égoïsme des Douziens."
   },
   {
     "letter": "C",
@@ -312,7 +312,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Chacha",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Félin emblématique du Monde des Douze, apprécié pour son agilité, sa curiosité et son tempérament parfois espiègle. Très proches des aventuriers et des disciples d’Écaflip, les chachas existent sous de nombreuses variétés et accompagnent fréquemment les voyageurs."
+    "description": "Félin emblématique du Monde des Douze, apprécié pour son agilité, sa curiosité et son tempérament parfois espiègle. Très proches des aventuriers et des disciples d’Ecaflip, les chachas existent sous de nombreuses variétés et accompagnent fréquemment les voyageurs."
   },
   {
     "letter": "C",
@@ -697,21 +697,21 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Dragons",
     "category": "entites",
     "type": "Entités",
-    "description": "Les dragons comptent parmi les créatures les plus anciennes et les plus puissantes du Krosmoz. Leur histoire remonte aux origines mêmes de l'univers, lorsque le Grand Dragon, incarnation du Feu Noir ou de la Stasis, s'unit à la Grande Déesse Éliatrope."
+    "description": "Les dragons comptent parmi les créatures les plus anciennes et les plus puissantes du Krosmoz. Leur histoire remonte aux origines mêmes de l'univers, lorsque le Grand Dragon, incarnation du Feu Noir ou de la Stasis, s'unit à la Grande Déesse Eliatrope."
   },
   {
     "letter": "E",
-    "title": "Écaflip",
+    "title": "Ecaflip",
     "category": "peuples",
     "type": "Peuples",
-    "description": "Disciples du dieu Écaflip, divinité du hasard, de la chance et du jeu. Agiles et imprévisibles, ils combattent en s’appuyant sur la fortune, les coups critiques et le destin, faisant du risque et de l’audace le cœur même de leur philosophie."
+    "description": "Disciples du dieu Ecaflip, divinité du hasard, de la chance et du jeu. Agiles et imprévisibles, ils combattent en s’appuyant sur la fortune, les coups critiques et le destin, faisant du risque et de l’audace le cœur même de leur philosophie."
   },
   {
     "letter": "E",
     "title": "Écaflipus",
     "category": "lieux",
     "type": "Lieux",
-    "description": "Perdue quelque part dans les hauteurs de l'Inglorium se trouve Écaflipus, le royaume chaotique et imprévisible du Dieu Écaflip. À l'image de son créateur, la dimension entière semble guidée par la chance, les caprices et le jeu."
+    "description": "Perdue quelque part dans les hauteurs de l'Inglorium se trouve Écaflipus, le royaume chaotique et imprévisible du Dieu Ecaflip. À l'image de son créateur, la dimension entière semble guidée par la chance, les caprices et le jeu."
   },
   {
     "letter": "E",
@@ -729,10 +729,10 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "E",
-    "title": "Éliacube",
+    "title": "Eliacube",
     "category": "armes",
     "type": "Armes",
-    "description": "Constitué grâce au cœur du méchasme Orgonax et la technologie éliatrope, cet artefact offre une puissance formidable."
+    "description": "Constitué grâce au cœur du méchasme Orgonax et la technologie eliatrope, cet artefact offre une puissance formidable."
   },
   {
     "letter": "E",
@@ -743,14 +743,14 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "E",
-    "title": "Éliatropes",
+    "title": "Eliatropes",
     "category": "peuples",
     "type": "Peuples",
-    "description": "Fruits de l'amour de la Déesse Éliatrope et du Grand Dragon, ils sont capables d'utiliser des portails pour se téléporter. Particulièrement à l'aise avec le Wakfu, certains peuvent même matérialiser des armes avec cette énergie. Leur civilisation, aujourd'hui déchue, laisse en héritage les Zaaps, principal moyen de transport des Douziens, et demeure l'un des peuples les plus anciens et les plus mystérieux du Krosmoz."
+    "description": "Fruits de l'amour de la Déesse Eliatrope et du Grand Dragon, ils sont capables d'utiliser des portails pour se téléporter. Particulièrement à l'aise avec le Wakfu, certains peuvent même matérialiser des armes avec cette énergie. Leur civilisation, aujourd'hui déchue, laisse en héritage les Zaaps, principal moyen de transport des Douziens, et demeure l'un des peuples les plus anciens et les plus mystérieux du Krosmoz."
   },
   {
     "letter": "E",
-    "title": "Éliocalypse",
+    "title": "Eliocalypse",
     "category": "événements",
     "type": "Événements",
     "description": "Cataclysme provoquant la fin de l'ère Wakfu, laissant que de minuscules iles subsisté avec quelques survivants."
@@ -760,28 +760,28 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Éliotropes",
     "category": "peuples",
     "type": "Peuples",
-    "description": "Des êtres nés d'un profond voeu de Yugo de retrouver sa famille lors de l'utilisation des 6 dofus éliatropes. Dispersés à l'aube des temps, les éliotropes maîtrisent les portails de Wakfu et des techniques proches de leur créateur, marqué par la quête d’identité et l’héritage de Yugo, ils vont s'éteindre jusqu'à qu'Oropo ne soit le dernier des éliotropes."
+    "description": "Des êtres nés d'un profond voeu de Yugo de retrouver sa famille lors de l'utilisation des 6 dofus eliatropes. Dispersés à l'aube des temps, les éliotropes maîtrisent les portails de Wakfu et des techniques proches de leur créateur, marqué par la quête d’identité et l’héritage de Yugo, ils vont s'éteindre jusqu'à qu'Oropo ne soit le dernier des éliotropes."
   },
   {
     "letter": "E",
-    "title": "Éniripsa",
+    "title": "Eniripsa",
     "category": "peuples",
     "type": "Peuples",
-    "description": "Disciples de la déesse Éniripsa, réputés pour leurs pouvoirs de soin, de protection et de régénération. Maîtres des mots magiques et du soutien, ils jouent un rôle essentiel dans l’équilibre et la survie des peuples du Monde des Douze."
+    "description": "Disciples de la déesse Eniripsa, réputés pour leurs pouvoirs de soin, de protection et de régénération. Maîtres des mots magiques et du soutien, ils jouent un rôle essentiel dans l’équilibre et la survie des peuples du Monde des Douze."
   },
   {
     "letter": "E",
-    "title": "Énutrof",
+    "title": "Enutrof",
     "category": "peuples",
     "type": "Peuples",
-    "description": "Disciples du dieu Énutrof, célèbres pour leur obsession des richesses, des trésors et des ressources rares. Experts en prospection et en exploration, ils parcourent le Monde des Douze à la recherche de fortunes enfouies et de reliques oubliées."
+    "description": "Disciples du dieu Enutrof, célèbres pour leur obsession des richesses, des trésors et des ressources rares. Experts en prospection et en exploration, ils parcourent le Monde des Douze à la recherche de fortunes enfouies et de reliques oubliées."
   },
   {
     "letter": "E",
     "title": "Énutrosor",
     "category": "lieux",
     "type": "Lieux",
-    "description": "Au cœur des Dimensions Divines se cache Énutrosor, l'immense royaume du Dieu Énutrof. Véritable coffre-fort céleste, cette dimension déborde d'or, de kamas et de pierres précieuses à perte de vue, où les montagnes sont faites de richesses et les aventuriers avancent sur des mers d'or étincelantes."
+    "description": "Au cœur des Dimensions Divines se cache Énutrosor, l'immense royaume du Dieu Enutrof. Véritable coffre-fort céleste, cette dimension déborde d'or, de kamas et de pierres précieuses à perte de vue, où les montagnes sont faites de richesses et les aventuriers avancent sur des mers d'or étincelantes."
   },
   {
     "letter": "E",
@@ -858,7 +858,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Forgelancier",
     "category": "peuples",
     "type": "Peuples",
-    "description": "Ordre de guerriers né sur l’Archipel de Valonia après la chute de la Lance Originelle. Armés de lances forgées selon leurs idéaux, ils cherchent à protéger le Monde des Douze face aux catastrophes annoncées et aux bouleversements de l’Éliocalypse."
+    "description": "Ordre de guerriers né sur l’Archipel de Valonia après la chute de la Lance Originelle. Armés de lances forgées selon leurs idéaux, ils cherchent à protéger le Monde des Douze face aux catastrophes annoncées et aux bouleversements de l’Eliocalypse."
   },
   {
     "letter": "F",
@@ -900,7 +900,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Fungus",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Créatures fongiques vivant dans les cavernes humides et les forêts sombres du Monde des Douze comme dans les environs de Brakmar avec le célèbre Ougah ou encore à Saharach avec Télob. Reliés à un immense réseau de spores et de champignons, ils prolifèrent rapidement et contaminent leur environnement au fil du temps."
+    "description": "Créatures fongiques vivant dans les cavernes humides et les forêts sombres du Monde des Douze comme dans les environs de Brâkmar avec le célèbre Ougah ou encore à Saharach avec Télob. Reliés à un immense réseau de spores et de champignons, ils prolifèrent rapidement et contaminent leur environnement au fil du temps."
   },
   {
     "letter": "G",
@@ -1194,7 +1194,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Krosmoz",
     "category": "lieux",
     "type": "Lieux",
-    "description": "Le Krosmoz est l'univers dans lequel évoluent le Monde des Douze, les Éliatropes, les dieux, les Shushus et l'ensemble des grandes civilisations. Selon les récits les plus anciens, le Krosmoz serait né de la première danse entre la Grande Déesse Éliatrope et le Grand Dragon, donnant naissance au tout premier Dofus et à la création même de l'existence."
+    "description": "Le Krosmoz est l'univers dans lequel évoluent le Monde des Douze, les Eliatropes, les dieux, les Shushus et l'ensemble des grandes civilisations. Selon les récits les plus anciens, le Krosmoz serait né de la première danse entre la Grande Déesse Eliatrope et le Grand Dragon, donnant naissance au tout premier Dofus et à la création même de l'existence."
   },
   {
     "letter": "K",
@@ -1264,7 +1264,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Mallefisk",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Mallefisk est un Koffrefor pas comme les autres. Derrière son apparence de coffre vivant se cache en réalité l'âme d'une puissante sorcière Énutrof."
+    "description": "Mallefisk est un Koffrefor pas comme les autres. Derrière son apparence de coffre vivant se cache en réalité l'âme d'une puissante sorcière Enutrof."
   },
   {
     "letter": "M",
@@ -1369,7 +1369,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Mont Zinit",
     "category": "lieux",
     "type": "Lieux",
-    "description": "Plus haut sommet du Monde des Douze et le lieu où Ogrest pleure depuis des siècles après la trahison de Dathura, provoquant le Chaos d’Ogrest. À proximité de son sommet repose également le légendaire Vaisseau Zinit, ancien vestige de la civilisation éliatrope."
+    "description": "Plus haut sommet du Monde des Douze et le lieu où Ogrest pleure depuis des siècles après la trahison de Dathura, provoquant le Chaos d’Ogrest. À proximité de son sommet repose également le légendaire Vaisseau Zinit, ancien vestige de la civilisation eliatrope."
   },
   {
     "letter": "M",
@@ -1495,7 +1495,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Rat noir",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Le Rat noir est le gardien des Égouts de Brakmar et le chef des rats de la cité sombre. Ancien élevé de Sphincter Cell, il combattit autrefois aux côtés de son maître lors de la lutte contre Ali Grothor."
+    "description": "Le Rat noir est le gardien des Égouts de Brâkmar et le chef des rats de la cité sombre. Ancien élevé de Sphincter Cell, il combattit autrefois aux côtés de son maître lors de la lutte contre Ali Grothor."
   },
   {
     "letter": "N",
@@ -1628,7 +1628,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Phorreur",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Les Phorreurs sont des créatures originaires de la dimension d’Enutrosor, réputées pour leur talent naturel à creuser d’immenses galeries souterraines. Généralement pacifiques, ils deviennent toutefois extrêmement dangereux lorsqu’on menace leur territoire ou leur famille. Très liés aux Énutrofs, ils les accompagnent souvent dans l’exploration des mines et la recherche de trésors enfouis."
+    "description": "Les Phorreurs sont des créatures originaires de la dimension d’Enutrosor, réputées pour leur talent naturel à creuser d’immenses galeries souterraines. Généralement pacifiques, ils deviennent toutefois extrêmement dangereux lorsqu’on menace leur territoire ou leur famille. Très liés aux Enutrofs, ils les accompagnent souvent dans l’exploration des mines et la recherche de trésors enfouis."
   },
   {
     "letter": "P",
@@ -1824,7 +1824,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Roi Nidas",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Le Roi Nidas est le souverain d'Enutrosor, la dimension placée sous la protection du dieu Énutrof. Choisi par ce dernier pour veiller sur le royaume et ses richesses, il règne depuis la Retraite des Éternels, où il gouverne les enutrofors."
+    "description": "Le Roi Nidas est le souverain d'Enutrosor, la dimension placée sous la protection du dieu Enutrof. Choisi par ce dernier pour veiller sur le royaume et ses richesses, il règne depuis la Retraite des Éternels, où il gouverne les enutrofors."
   },
   {
     "letter": "R",
@@ -2202,7 +2202,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Zaap",
     "category": "generale",
     "type": "Générale",
-    "description": "Les Zaaps sont des arches magiques permettant de voyager instantanément à travers le Monde des Douze grâce à l’énergie des kamas. Leur origine reste débattue, certains les attribuent au dieu Xélor, tandis que d’autres pensent qu’ils furent créés par les Éliatropes, dont les runes présentes sur les Zaaps rappellent celles de leurs anciens sanctuaires."
+    "description": "Les Zaaps sont des arches magiques permettant de voyager instantanément à travers le Monde des Douze grâce à l’énergie des kamas. Leur origine reste débattue, certains les attribuent au dieu Xélor, tandis que d’autres pensent qu’ils furent créés par les Eliatropes, dont les runes présentes sur les Zaaps rappellent celles de leurs anciens sanctuaires."
   },
   {
     "letter": "Z",

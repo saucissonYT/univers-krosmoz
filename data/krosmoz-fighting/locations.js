@@ -37,7 +37,7 @@ export const KF_LOCATIONS = [
   },
   {
     id: "brakmar",
-    name: "Brakmar",
+    name: "Brâkmar",
     image: "/assets/regions/brakmar/brakmar.webp",
     rating: 3,
     affinities: { degats: 2 },
