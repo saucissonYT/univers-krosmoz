@@ -10,6 +10,7 @@ window.KROSMOZ.detailOverviewEngine({
   directorySegment: "groupes",
   fallbackTitle: "le groupe",
   membersTitle: "Membres de ce groupe",
+  membersLimit: 6,
   entityLabel: "Groupe",
   items: [
     { slug: 'bellaphones', name: 'Les Bellaphones', image: 'cartes/bellaphones-carte.webp' },

@@ -18,6 +18,7 @@
       directorySegment: "",
       fallbackTitle: "cet élément",
       membersTitle: "",
+      membersLimit: 3,
       entityLabel: "Élément",
       items: [],
       shuffleSuggestions: true,
@@ -92,7 +93,7 @@
         .map(({ card }) => card);
       memberGrid.append(...shuffledCards);
       shuffledCards.forEach((card, index) => {
-        card.hidden = index >= 3;
+        card.hidden = index >= cfg.membersLimit;
       });
     }
 

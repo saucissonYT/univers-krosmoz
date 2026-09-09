@@ -5,6 +5,35 @@
   Recherche et édition : Zaki & B.
 */
 
+body.group-overview-page .region-characters-grid {
+  --member-column-gap: clamp(0.75rem, 3.5vw, 2.6rem);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: var(--member-column-gap);
+  max-width: 740px;
+}
+
+body.group-overview-page .region-character-card {
+  flex: 0 0 calc((100% - var(--member-column-gap) - var(--member-column-gap)) / 3);
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+}
+
+body.group-overview-page .region-character-card .character-card-ring {
+  width: 100%;
+  max-width: 160px;
+  height: auto;
+  aspect-ratio: 1;
+}
+
+body.group-overview-page .region-character-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+}
+
 body.groupes-index-page::before {
   background:
     linear-gradient(180deg, rgba(2, 3, 8, 0.8), rgba(2, 3, 8, 0.88)),
