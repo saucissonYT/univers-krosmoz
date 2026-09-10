@@ -19,6 +19,8 @@
   const tabs = Array.from(document.querySelectorAll("[data-p2-mode]"));
   const grids = Array.from(document.querySelectorAll("[data-p2-grid]"));
   const searchInput = document.getElementById("p2-search");
+  const filtersContainer = document.querySelector("[data-p2-filters]");
+  const filterControls = Array.from(document.querySelectorAll("[data-p2-filter]"));
   const azSortButton = document.querySelector("[data-p2-sort='az']");
   const trendSortButton = document.querySelector("[data-p2-sort='trend']");
   const emptyState = document.querySelector("[data-p2-empty]");
@@ -91,6 +93,80 @@
 
   const cardPopularity = (card) => Number.parseInt(card.dataset.popularityCount || "0", 10) || 0;
 
+  const filterLabels = (card, key) => (card.dataset[`${key}Label`] || "")
+    .split("||").map((label) => label.trim()).filter(Boolean);
+  const matchesFilter = (card, key, value) => !value
+    || filterLabels(card, key).some((label) => normalize(label) === value);
+  const matchesFilters = (card, exceptKey) => filterControls.every((control) =>
+    control.dataset.p2Filter === exceptKey
+    || matchesFilter(card, control.dataset.p2Filter, control.dataset.value));
+
+  const closeFilters = (exceptControl) => {
+    filterControls.forEach((control) => {
+      if (control === exceptControl) return;
+      control.classList.remove("is-open");
+      control.querySelector("button").setAttribute("aria-expanded", "false");
+    });
+  };
+
+  const initFilters = () => {
+    const cards = Array.from(gridForMode("personnages")?.querySelectorAll(".character-card") || []);
+    filterControls.forEach((control) => {
+      const key = control.dataset.p2Filter;
+      const toggle = control.querySelector(".character-filter-toggle");
+      const menu = control.querySelector(".character-filter-menu");
+      const values = new Map();
+      cards.forEach((card) => filterLabels(card, key).forEach((label) => {
+        const value = normalize(label);
+        if (value) values.set(value, label);
+      }));
+      const entries = [["", key === "class" ? "Toutes" : "Tous"], ...Array.from(values)
+        .sort((a, b) => a[1].localeCompare(b[1], "fr", { sensitivity: "base" }))];
+      entries.forEach(([value, label]) => {
+        const item = document.createElement("button");
+        item.type = "button";
+        item.className = "character-filter-item nav-menu-item";
+        item.dataset.value = value;
+        item.textContent = label;
+        item.classList.toggle("active", !value);
+        item.setAttribute("aria-pressed", String(!value));
+        item.addEventListener("click", () => {
+          control.dataset.value = value;
+          toggle.querySelector("strong").textContent = label;
+          menu.querySelectorAll("button").forEach((option) => {
+            const selected = option === item;
+            option.classList.toggle("active", selected);
+            option.setAttribute("aria-pressed", String(selected));
+          });
+          closeFilters();
+          toggle.focus();
+          applySearch();
+        });
+        menu.append(item);
+      });
+      toggle.addEventListener("click", () => {
+        const open = !control.classList.contains("is-open");
+        closeFilters(control);
+        control.classList.toggle("is-open", open);
+        toggle.setAttribute("aria-expanded", String(open));
+      });
+      control.addEventListener("keydown", (event) => {
+        if (event.key !== "Escape") return;
+        closeFilters();
+        toggle.focus();
+      });
+      control.addEventListener("focusout", (event) => {
+        if (!control.contains(event.relatedTarget)) {
+          control.classList.remove("is-open");
+          toggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    });
+    document.addEventListener("click", (event) => {
+      if (!filtersContainer?.contains(event.target)) closeFilters();
+    });
+  };
+
   const ensureOriginalOrder = () => {
     grids.forEach((grid) => {
       Array.from(grid.querySelectorAll(".character-card")).forEach((card, index) => {
@@ -158,17 +234,32 @@
     const grid = gridForMode(activeMode);
     if (!grid) return;
     const query = normalize(searchInput.value);
+    const useFilters = activeMode === "personnages";
+    if (filtersContainer) filtersContainer.hidden = !useFilters;
+    if (!useFilters) closeFilters();
     applySort();
     const cards = Array.from(grid.querySelectorAll(".character-card"));
     let visibleCount = 0;
 
     cards.forEach((card) => {
-      const isVisible = !query || cardName(card).includes(query);
+      const isVisible = (!query || cardName(card).includes(query))
+        && (!useFilters || matchesFilters(card));
       card.hidden = !isVisible;
       if (isVisible) visibleCount += 1;
     });
 
     emptyState.hidden = visibleCount !== 0;
+    if (useFilters) {
+      filterControls.forEach((control) => {
+        const key = control.dataset.p2Filter;
+        const candidates = cards.filter((card) => (!query || cardName(card).includes(query))
+          && matchesFilters(card, key));
+        control.querySelectorAll(".character-filter-item").forEach((item) => {
+          item.disabled = !!item.dataset.value && item.dataset.value !== control.dataset.value
+            && !candidates.some((card) => matchesFilter(card, key, item.dataset.value));
+        });
+      });
+    }
   };
 
   const BG_IMAGE_URL = new URL("../../assets/personnages/backgrounds/bg-personnages.webp", location.href).href;
@@ -339,6 +430,7 @@
   });
 
   ensureOriginalOrder();
+  initFilters();
 
   const initialMode = window.location.hash.replace("#", "");
   if (MODE_LABELS[initialMode]) {
