@@ -26,7 +26,7 @@
 
 <link rel="stylesheet" href="../../styles/common.css?v=8e3d5f4c3f">
 <link rel="stylesheet" href="../../styles/legal-notice.css?v=ecb92a48a2">
-<link rel="stylesheet" href="../../styles/jeux/hub-dle.css?v=206ac6a5b4">
+<link rel="stylesheet" href="../../styles/jeux/hub-dle.css?v=543e463f78">
 <script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"WebApplication","name":"Krosmozdle | Jeux de l’Univers Krosmoz","headline":"Krosmozdle | Jeux de l’Univers Krosmoz","description":"Jouez aux modes DLE du Krosmoz : devinez personnages, citations, silhouettes et indices issus de Dofus, Wakfu, Waven et de l’univers Ankama.","url":"https://univers-krosmoz.fr/hub-dle","image":"https://univers-krosmoz.fr/assets/jeux/dle.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"},"publisher":{"@type":"Organization","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}}}</script>
 <script src="../../scripts/site-common.js?v=cf35859c7b" defer></script>
 </head>
@@ -35,12 +35,15 @@
 <header data-site-header></header>
 
 <main class="dle-hub-main">
-  <button class="dle-hub-howto" type="button" data-howto-open>Comment jouer</button>
-  <section class="dle-hub-hero" aria-labelledby="dle-hub-title">
+<div class="dle-hub-layout">
+  <div class="dle-hub-toolbar">
     <a class="dle-hub-back" href="/pages/explorer?category=jeux">← Retour aux jeux</a>
+  <button class="dle-hub-howto" type="button" data-howto-open>Comment jouer</button>
+  </div>
+  <section class="dle-hub-hero" aria-labelledby="dle-hub-title">
     <h1 id="dle-hub-title">Krosmozdle</h1>
     <p class="dle-hub-intro">
-      Choisissez votre défi quotidien et retrouvez les modes de devinette du Krosmoz.
+      <span class="dle-copy-full">Choisissez votre défi quotidien et retrouvez les modes de devinette du Krosmoz.</span>
     </p>
   </section>
 
@@ -51,7 +54,7 @@
       <span class="dle-hub-mode-content">
         <span class="dle-hub-mode-kicker">Mode quotidien</span>
         <strong>Classique</strong>
-        <span>Devine le personnage du Krosmoz du jour !</span>
+        <span class="dle-copy-full">Devine le personnage du Krosmoz du jour !</span>
         <em>Jouer</em>
       </span>
     </a>
@@ -62,7 +65,7 @@
       <span class="dle-hub-mode-content">
         <span class="dle-hub-mode-kicker">Mode quotidien</span>
         <strong>Citation</strong>
-        <span>Devine le personnage avec une citation de celui-ci !</span>
+        <span class="dle-copy-full">Devine le personnage avec une citation de celui-ci !</span>
         <em>Jouer</em>
       </span>
     </a>
@@ -73,7 +76,7 @@
       <span class="dle-hub-mode-content">
         <span class="dle-hub-mode-kicker">Mode quotidien</span>
         <strong>Splash</strong>
-        <span>Devine le personnage à partir d'une image progressivement dézoomée !</span>
+        <span class="dle-copy-full">Devine le personnage à partir d'une image progressivement dézoomée !</span>
         <em>Jouer</em>
       </span>
     </a>
@@ -84,7 +87,7 @@
       <span class="dle-hub-mode-content">
         <span class="dle-hub-mode-kicker">Mode quotidien</span>
         <strong>Quizdle</strong>
-        <span>Réponds chaque jour à la question du Krosmoz !</span>
+        <span class="dle-copy-full">Réponds chaque jour à la question du Krosmoz !</span>
         <em>Jouer</em>
       </span>
     </a>
@@ -94,6 +97,7 @@
     <p>Les quatre défis du jour sont terminés.</p>
     <button type="button" data-dle-global-share-open>Partager mes résultats</button>
   </section>
+</div>
 </main>
 
 <div class="dle-hub-share-modal" data-dle-global-share-modal hidden>
