@@ -7,7 +7,7 @@ import { getIp } from "../lib/server/http.mjs";
 
 let time = 0;
 const now = () => time;
-const routes = ["/api/page-likes", "/api/dle-wins", "/api/krosmoz-fighting-progress", "/api/trending/visit"];
+const routes = ["/api/page-likes", "/api/dle-wins", "/api/trending/visit"];
 function attempt(guard, path, { ip = "203.0.113.42", method = "POST", id = "visitor", headers = {} } = {}) {
   const request = { method, headers: { host: "localhost", ...headers }, socket: { remoteAddress: ip }, body: { voterId: id, visitorId: id, playerId: id } };
   const response = { req: request, setHeader() {}, writeHead(status, values) { this.status = status; this.headers = values; }, end(body) { this.body = JSON.parse(body.toString()); } };
@@ -80,7 +80,7 @@ let called = 0;
 let callback;
 const context = { URL, createServer: (fn) => { callback = fn; }, redirectWwwToCanonicalHost: () => false,
   rejectUnsafeApiWrite: () => false, rejectApiAbuse: createApiAbuseGuard({ now }), logger: { error: (message) => { throw new Error(message); } } };
-for (const name of ["handlePageLikes", "handleDleWins", "handleKrosmozFightingProgress", "handleTrendingVisit"]) context[name] = async () => { called++; };
+for (const name of ["handlePageLikes", "handleDleWins", "handleTrendingVisit"]) context[name] = async () => { called++; };
 vm.runInNewContext(dispatcher, context);
 for (let i = 0; i < 100; i++) {
   const req = { url: routes[0], method: "POST", headers: {}, socket: { remoteAddress: "203.0.113.42" } };

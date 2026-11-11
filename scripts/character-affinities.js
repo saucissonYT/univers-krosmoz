@@ -6,12 +6,6 @@
 */
 
 (function () {
-  const sections = [
-    { key: "family", title: "Famille" },
-    { key: "friends", title: "Amis" },
-    { key: "enemies", title: "Ennemis" }
-  ];
-
   function getCharacterName() {
     return cleanText(document.querySelector(".hero-name")?.textContent || document.title.replace(/\s*\|.*$/, ""));
   }
@@ -23,19 +17,22 @@
   function createLinkedName(name) {
     const item = document.createElement("li");
     const link = document.createElement("a");
-    const icon = window.KrosmozAffinities?.getIcon(name);
+    const api = window.KrosmozAffinities;
+    const caption = api.getIconCaption(name);
+    const description = caption ? `${name} · ${caption}` : name;
     link.href = `../media/arbre-affinites?personnage=${encodeURIComponent(name)}`;
     link.className = "character-affinity-token";
-    link.title = name;
-    link.setAttribute("aria-label", name);
+    link.title = description;
+    link.setAttribute("aria-label", description);
 
-    if (icon) {
-      const image = document.createElement("img");
-      image.src = icon;
-      image.alt = "";
-      image.loading = "lazy";
-      link.append(image);
-    }
+    const image = document.createElement("img");
+    image.src = api.getIcon(name);
+    image.alt = "";
+    image.loading = "lazy";
+    image.addEventListener("error", () => {
+      image.src = "../../assets/personnages/cartes/notfound.webp";
+    }, { once: true });
+    link.append(image);
 
     item.append(link);
     return item;
@@ -87,14 +84,12 @@
       return;
     }
 
+    const sections = Object.entries(api.sections);
     const relations = api.getRelations(characterName);
-    const hasAnyRelation = sections.some(({ key }) => relations[key]?.length);
-    if (!hasAnyRelation) {
-      return;
-    }
+    const hasAnyRelation = sections.some(([key]) => relations[key].length);
 
     const panel = document.createElement("section");
-    panel.className = "character-affinity-summary is-collapsed";
+    panel.className = hasAnyRelation ? "character-affinity-summary is-collapsed" : "character-affinity-summary";
     panel.setAttribute("aria-labelledby", "character-affinity-title");
 
     const header = document.createElement("div");
@@ -117,47 +112,55 @@
     iconImage.decoding = "async";
     icon.append(iconImage);
     titleGroup.append(icon, title);
+    header.append(titleGroup);
+    panel.append(header);
 
     const treeLink = document.createElement("a");
     treeLink.className = "character-affinity-tree-link";
     treeLink.href = `../media/arbre-affinites?personnage=${encodeURIComponent(characterName)}`;
     treeLink.textContent = "Arbre d'affinités";
 
-    const toggle = document.createElement("button");
-    toggle.className = "character-affinity-toggle";
-    toggle.type = "button";
-    toggle.setAttribute("aria-expanded", "false");
-    toggle.setAttribute("aria-controls", "character-affinity-content");
-    toggle.innerHTML = '<span>Afficher</span><i aria-hidden="true"></i>';
-
-    header.append(titleGroup, toggle);
-    panel.append(header);
-
     const intro = document.createElement("p");
     intro.className = "character-affinity-teaser";
-    intro.textContent = "Voir les liens de famille, d'alliés et d'ennemis de ce personnage.";
+    intro.textContent = hasAnyRelation
+      ? "Voir la famille, les unions, les amis, les alliés et les ennemis de ce personnage."
+      : "Aucune relation renseignée pour ce personnage.";
     panel.append(intro);
 
-    const content = document.createElement("div");
-    content.id = "character-affinity-content";
-    content.className = "character-affinity-content";
-    content.setAttribute("aria-hidden", "true");
+    if (hasAnyRelation) {
+      const toggle = document.createElement("button");
+      toggle.className = "character-affinity-toggle";
+      toggle.type = "button";
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-controls", "character-affinity-content");
+      toggle.innerHTML = '<span>Afficher</span><i aria-hidden="true"></i>';
+      header.append(toggle);
 
-    const grid = document.createElement("div");
-    grid.className = "character-affinity-grid";
-    sections.forEach(({ key, title: sectionTitle }) => {
-      grid.append(createRelationGroup(sectionTitle, relations[key] || []));
-    });
-    content.append(grid, treeLink);
-    panel.append(content);
+      const content = document.createElement("div");
+      content.id = "character-affinity-content";
+      content.className = "character-affinity-content";
+      content.setAttribute("aria-hidden", "true");
+      content.inert = true;
 
-    toggle.addEventListener("click", () => {
-      const isOpen = panel.classList.toggle("is-open");
-      panel.classList.toggle("is-collapsed", !isOpen);
-      toggle.setAttribute("aria-expanded", String(isOpen));
-      toggle.querySelector("span").textContent = isOpen ? "Masquer" : "Afficher";
-      content.setAttribute("aria-hidden", String(!isOpen));
-    });
+      const grid = document.createElement("div");
+      grid.className = "character-affinity-grid";
+      sections.forEach(([key, sectionTitle]) => {
+        grid.append(createRelationGroup(sectionTitle, relations[key]));
+      });
+      content.append(grid, treeLink);
+      panel.append(content);
+
+      toggle.addEventListener("click", () => {
+        const isOpen = panel.classList.toggle("is-open");
+        panel.classList.toggle("is-collapsed", !isOpen);
+        toggle.setAttribute("aria-expanded", String(isOpen));
+        toggle.querySelector("span").textContent = isOpen ? "Masquer" : "Afficher";
+        content.setAttribute("aria-hidden", String(!isOpen));
+        content.inert = !isOpen;
+      });
+    } else {
+      panel.append(treeLink);
+    }
 
     const backLink = bio.querySelector(".back-link");
     if (backLink) {

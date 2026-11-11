@@ -73,7 +73,8 @@
       match: "/bestiaire",
       items: [
         { label: "Monstres", href: "bestiaire" },
-        { label: "Boss", href: "bestiaire#boss" }
+        { label: "Boss", href: "bestiaire#boss" },
+        { label: "Créatures", href: "bestiaire#creatures" }
       ]
     },
     {

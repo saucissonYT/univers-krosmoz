@@ -1,0 +1,451 @@
+{
+  "checkedAt": "2026-11-11T17:18:08.211Z",
+  "scope": "Variantes complétant huit fiches de familles existantes, dont le Rib de DOFUS. Les archimonstres sont documentés dans leur source dédiée.",
+  "families": [
+    {
+      "key": "malter",
+      "title": "Malters",
+      "race": 245,
+      "monsters": [
+        {
+          "id": 6873,
+          "name": "Malalfa",
+          "page": "https://api.dofusdb.fr/monsters/6873",
+          "image": "/assets/bestiaire/varietes/dofus-6873.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/2262.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "63931093bc72425000f4a059a1f8206b740126b5ee7213840c0dd408165e414a"
+        },
+        {
+          "id": 6874,
+          "name": "Malbois",
+          "page": "https://api.dofusdb.fr/monsters/6874",
+          "image": "/assets/bestiaire/varietes/dofus-6874.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/2263.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "7991b7312c97aa89028e03d8728683ad62dc4e5e66f1b341506e0d09a8206af1"
+        },
+        {
+          "id": 6872,
+          "name": "Malépik",
+          "page": "https://api.dofusdb.fr/monsters/6872",
+          "image": "/assets/bestiaire/varietes/dofus-6872.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/2261.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "866ff2614f54032a42d2e27db6df4be505f3f44bcb9a1674a4d988d2429eb282"
+        },
+        {
+          "id": 6871,
+          "name": "Maltrio",
+          "page": "https://api.dofusdb.fr/monsters/6871",
+          "image": "/assets/bestiaire/varietes/dofus-6871.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/2260.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "18da1e5c1d9b172fc774768eeb19821a9ecc17a769ae0fba6e943486667ca809"
+        },
+        {
+          "id": 6864,
+          "name": "Malzerb",
+          "page": "https://api.dofusdb.fr/monsters/6864",
+          "image": "/assets/bestiaire/varietes/dofus-6864.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/2258.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "5dff9a0b8bbcd693a22c7f65d2f3c940d133e0a654dbb91ad4cc044e3635f99d"
+        }
+      ]
+    },
+    {
+      "key": "armutin",
+      "title": "Armutins",
+      "race": 106,
+      "monsters": [
+        {
+          "id": 3390,
+          "name": "Frimar",
+          "page": "https://api.dofusdb.fr/monsters/3390",
+          "image": "/assets/bestiaire/varietes/dofus-3390.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/969.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "4f2633e8ee372b06d966f481da71752a33a23ae4ec63608922a6ccebfc398ca5"
+        },
+        {
+          "id": 3387,
+          "name": "Karkanik",
+          "page": "https://api.dofusdb.fr/monsters/3387",
+          "image": "/assets/bestiaire/varietes/dofus-3387.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/967.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "d06d3325ec7258fe22486a20fcf0c3fbc2729bcb98978262d58f4972510df1fb"
+        },
+        {
+          "id": 3386,
+          "name": "Stalak",
+          "page": "https://api.dofusdb.fr/monsters/3386",
+          "image": "/assets/bestiaire/varietes/dofus-3386.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/966.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "d59ee60c8fd6df4b1d410df68b312e1d15012e5f4e5c1b682472cbff3aab99d3"
+        },
+        {
+          "id": 3385,
+          "name": "Ventrublion",
+          "page": "https://api.dofusdb.fr/monsters/3385",
+          "image": "/assets/bestiaire/varietes/dofus-3385.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/965.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "5532961c5b9ef7d67a74a37bb6fcacab4c98b41cde031ca21f6f9ed9821cede1"
+        },
+        {
+          "id": 3389,
+          "name": "Verglasseur",
+          "page": "https://api.dofusdb.fr/monsters/3389",
+          "image": "/assets/bestiaire/varietes/dofus-3389.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/968.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "76286dad3aec197d24c3d85016173e24d689ee7529d06b293b66cf8074467eed"
+        }
+      ]
+    },
+    {
+      "key": "brikolereux",
+      "title": "Brikoléreux",
+      "race": 108,
+      "monsters": [
+        {
+          "id": 3405,
+          "name": "Brikoglours",
+          "page": "https://api.dofusdb.fr/monsters/3405",
+          "image": "/assets/bestiaire/varietes/dofus-3405.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/982.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "83b572f9f01a0e1166a8321c9167d41f044c08ffb386c3ab433a5b5d6bbf8265"
+        },
+        {
+          "id": 3404,
+          "name": "Kanimate",
+          "page": "https://api.dofusdb.fr/monsters/3404",
+          "image": "/assets/bestiaire/varietes/dofus-3404.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/981.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "ed1f27179b231009277b04b4e6d22c730c6b46e3ac2dcf4b2d3b14dec8bd96de"
+        },
+        {
+          "id": 3406,
+          "name": "Mansordide",
+          "page": "https://api.dofusdb.fr/monsters/3406",
+          "image": "/assets/bestiaire/varietes/dofus-3406.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/983.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "06133cc2abd3c10a8c15cb7129d3459fba32a453f57e1faa647351e96123a0b6"
+        },
+        {
+          "id": 3407,
+          "name": "Mécanofoux",
+          "page": "https://api.dofusdb.fr/monsters/3407",
+          "image": "/assets/bestiaire/varietes/dofus-3407.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/984.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "33c1a0000ecbed1be860be9ee0c00d2172d74dfeee89758865b3c593e1f942fa"
+        },
+        {
+          "id": 3408,
+          "name": "Mérulor",
+          "page": "https://api.dofusdb.fr/monsters/3408",
+          "image": "/assets/bestiaire/varietes/dofus-3408.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/985.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "3ea9bd68099ed323948ca2182b7bcc2ffdb09a8d4fb95f0a6781c9beee354420"
+        }
+      ]
+    },
+    {
+      "key": "necrotique",
+      "title": "Nécrotiques",
+      "race": 130,
+      "monsters": [
+        {
+          "id": 3738,
+          "name": "Éperfide",
+          "page": "https://api.dofusdb.fr/monsters/3738",
+          "image": "/assets/bestiaire/varietes/dofus-3738.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/1153.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "78867ac3a97b4fd98530f7f409846df6d287468f11188ef7131cea6db4020b33"
+        },
+        {
+          "id": 3737,
+          "name": "Lucrane",
+          "page": "https://api.dofusdb.fr/monsters/3737",
+          "image": "/assets/bestiaire/varietes/dofus-3737.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/1152.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "4bfaaa78c1cf81500e9cc5b2d825baf154a3faeb6303882670e929d3c60fcdf7"
+        },
+        {
+          "id": 3739,
+          "name": "Morfrelon",
+          "page": "https://api.dofusdb.fr/monsters/3739",
+          "image": "/assets/bestiaire/varietes/dofus-3739.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/1154.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "6fbc31d2aa800a11eaa803e1d48b0a1dc4a51930455490ad155b92148dc88373"
+        },
+        {
+          "id": 3736,
+          "name": "Puceronde",
+          "page": "https://api.dofusdb.fr/monsters/3736",
+          "image": "/assets/bestiaire/varietes/dofus-3736.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/1151.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "f11f309b43e21c4283b9f238a47f8ead0ecaca372913f1e57c568511a4190b5a"
+        },
+        {
+          "id": 3735,
+          "name": "Scoliopode",
+          "page": "https://api.dofusdb.fr/monsters/3735",
+          "image": "/assets/bestiaire/varietes/dofus-3735.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/1150.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "c71d7c364d894dbe8cacc70e3384cef61c5565c36a8ee71f0fb5881922416693"
+        }
+      ]
+    },
+    {
+      "key": "sidoas",
+      "title": "Sidoas",
+      "race": 182,
+      "monsters": [
+        {
+          "id": 5230,
+          "name": "Douzdoa",
+          "page": "https://api.dofusdb.fr/monsters/5230",
+          "image": "/assets/bestiaire/varietes/dofus-5230.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/1737.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "d1d01cc0b9c1f7b4d81783d1ab83b79a9043eb99d91bc702e4360e7486a845bb"
+        },
+        {
+          "id": 5228,
+          "name": "Martoa",
+          "page": "https://api.dofusdb.fr/monsters/5228",
+          "image": "/assets/bestiaire/varietes/dofus-5228.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/1735.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "a98ec9796d47daa487defd57b7b752a82dd078137e2a3a45565a890172edc056"
+        },
+        {
+          "id": 5231,
+          "name": "Pikdoa",
+          "page": "https://api.dofusdb.fr/monsters/5231",
+          "image": "/assets/bestiaire/varietes/dofus-5231.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/1738.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "fe98ad77ed041b1e9889085d0d7481935f1ee9120048283dd555e40740ed66fa"
+        },
+        {
+          "id": 5229,
+          "name": "Sherpoa",
+          "page": "https://api.dofusdb.fr/monsters/5229",
+          "image": "/assets/bestiaire/varietes/dofus-5229.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/1736.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "326a28160c442de7d956f78fc6408d10f594042d402e097cfc0a70e1d287c310"
+        }
+      ]
+    },
+    {
+      "key": "sinistros",
+      "title": "Sinistros",
+      "race": 109,
+      "monsters": [
+        {
+          "id": 3412,
+          "name": "Cycloïde",
+          "page": "https://api.dofusdb.fr/monsters/3412",
+          "image": "/assets/bestiaire/varietes/dofus-3412.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/989.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "d86cf5404cda58f7cf00041eae3ca8fee998b98c306bb3ba00a0f73ca31a2435"
+        },
+        {
+          "id": 3410,
+          "name": "Granduk",
+          "page": "https://api.dofusdb.fr/monsters/3410",
+          "image": "/assets/bestiaire/varietes/dofus-3410.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/987.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "ea6e16c17d2ff4c4ca2f3ad2d2358c5a56c1ca6f6e592644c60036c1faa45bca"
+        },
+        {
+          "id": 3415,
+          "name": "Nocturlabe",
+          "page": "https://api.dofusdb.fr/monsters/3415",
+          "image": "/assets/bestiaire/varietes/dofus-3415.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/992.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "813e7993ef72514010e917f8363f3eabb1816a192b2463273edc9baa47a0f5c3"
+        },
+        {
+          "id": 3414,
+          "name": "Sinistrofu",
+          "page": "https://api.dofusdb.fr/monsters/3414",
+          "image": "/assets/bestiaire/varietes/dofus-3414.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/991.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "87b2911dbe7048435b322c9db1358b724c80b30aee25516f730ff8b986168c0b"
+        },
+        {
+          "id": 3411,
+          "name": "Strigide",
+          "page": "https://api.dofusdb.fr/monsters/3411",
+          "image": "/assets/bestiaire/varietes/dofus-3411.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/988.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "4910e9cdb115de34fe3d3d8ee43c37dd13125a93372cf4f9f0da4816c98a2652"
+        }
+      ]
+    },
+    {
+      "key": "goules",
+      "title": "Goules",
+      "race": 173,
+      "monsters": [
+        {
+          "id": 4877,
+          "name": "Goulafre",
+          "page": "https://api.dofusdb.fr/monsters/4877",
+          "image": "/assets/bestiaire/varietes/dofus-4877.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/1595.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "aa0a692dbe3b2ec434250f1c735f2311f05a15a57b9a4bb854de4eabb0d24c29"
+        },
+        {
+          "id": 4879,
+          "name": "Gouligane",
+          "page": "https://api.dofusdb.fr/monsters/4879",
+          "image": "/assets/bestiaire/varietes/dofus-4879.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/1597.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "2fceda25335cf89bfa9ba80fedfd5ffba2e1291f764c2fbb02b1a3664dc22f49"
+        },
+        {
+          "id": 4880,
+          "name": "Goultime",
+          "page": "https://api.dofusdb.fr/monsters/4880",
+          "image": "/assets/bestiaire/varietes/dofus-4880.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/1598.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "b687864a92c1d38b996e7f2d35668ce784cefab4aa27303137506b548fffe585"
+        },
+        {
+          "id": 4878,
+          "name": "Kérigoule",
+          "page": "https://api.dofusdb.fr/monsters/4878",
+          "image": "/assets/bestiaire/varietes/dofus-4878.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/1596.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "5628f4c3431bbc0c6b043306646289258251b8e061d864f4a92f064d11959029"
+        },
+        {
+          "id": 4881,
+          "name": "Pipisteuse",
+          "page": "https://api.dofusdb.fr/monsters/4881",
+          "image": "/assets/bestiaire/varietes/dofus-4881.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/1599.png",
+          "width": 128,
+          "height": 128,
+          "format": "webp",
+          "sha256": "3edc2fabe461ee4220079d77b474eb3fd8616d02b7500a4092fdc6996264cc5b"
+        }
+      ]
+    },
+    {
+      "key": "ribs",
+      "title": "Ribs",
+      "race": 17,
+      "classificationNote": "Rattachement à la fiche Ribs du site ; DofusDB classe le Rib parmi les Chafers.",
+      "monsters": [
+        {
+          "id": 108,
+          "name": "Rib",
+          "displayName": "Rib (Dofus)",
+          "page": "https://api.dofusdb.fr/monsters/108",
+          "image": "/assets/bestiaire/varietes/dofus-2276.webp",
+          "sourceImage": "https://api.dofusdb.fr/img/monsters/56.png",
+          "reused": false,
+          "width": 128,
+          "height": 128,
+          "alpha": true,
+          "bytes": 9888,
+          "sha256": "e9116d79b6e9be154f7a9be6c66b4f6084c47f095f42adda13f83ed1cafc5813"
+        }
+      ]
+    }
+  ]
+}

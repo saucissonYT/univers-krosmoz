@@ -46,6 +46,7 @@
       const article = document.createElement("article");
       article.className = "lexicon-entry";
       article.dataset.category = entry.category || "";
+      article.dataset.letter = currentLetter;
       article.dataset.search = buildSearchText(entry);
 
       const slug = slugifyLexiconEntry(entry.title);
@@ -155,10 +156,16 @@
     }
 
     const target = document.getElementById(targetId);
-    if (!target) {
+    if (!target || !target.classList.contains("lexicon-entry")) {
       return;
     }
 
+    if (target.hidden) {
+      if (searchInput) searchInput.value = "";
+      filters.forEach((item) => item.classList.toggle("active", item.dataset.filter === "all"));
+      refreshLexicon();
+    }
+    indexLetters.forEach((item) => item.classList.toggle("active", item.dataset.letterTarget === target.dataset.letter));
     target.scrollIntoView({ behavior: "smooth", block: "center" });
   };
 
@@ -173,5 +180,6 @@
   }
 
   refreshLexicon();
+  window.addEventListener("hashchange", scrollToTargetEntry);
   window.setTimeout(scrollToTargetEntry, 80);
 }());

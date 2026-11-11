@@ -59,7 +59,7 @@
         min-height: 42px;
         padding: 0.58rem 1.15rem;
         border: 1px solid rgba(232, 201, 122, 0.48);
-        border-radius: 6px;
+        border-radius: 0;
         background: linear-gradient(180deg, rgba(232, 201, 122, 0.15), rgba(8, 8, 16, 0.58));
         color: #fff4d6;
         font-family: "Cinzel", serif;
@@ -182,7 +182,7 @@
         height: 42px;
         padding: 0;
         border: 1px solid rgba(232, 201, 122, 0.48);
-        border-radius: 6px;
+        border-radius: 0;
         background: linear-gradient(180deg, rgba(232, 201, 122, 0.15), rgba(8, 8, 16, 0.58));
         color: #fff4d6;
         font: inherit;

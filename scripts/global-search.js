@@ -646,18 +646,28 @@
   };
 
   const buildLexiconEntries = async () => {
-    const doc = await readDocument("pages/lexique");
-    return Array.from(doc.querySelectorAll(".lexicon-entry")).map((entry) => {
-      const title = entry.querySelector("h2")?.textContent || "Entree du lexique";
-      const category = entry.querySelector(".lexicon-entry-type")?.textContent || "Lexique";
-      const summary = compactText(entry.querySelector("p")?.textContent || "");
+    if (!Array.isArray(window.KROSMOZ_LEXICON_ENTRIES)) {
+      await new Promise((resolve, reject) => {
+        const script = document.createElement("script");
+        script.src = new URL("data/lexique/entries.js?v=7462ff3b4e", siteRoot).href;
+        script.addEventListener("load", resolve, { once: true });
+        script.addEventListener("error", () => reject(new Error("Impossible de charger le lexique")), { once: true });
+        document.head.append(script);
+      });
+    }
+
+    const entries = Array.isArray(window.KROSMOZ_LEXICON_ENTRIES) ? window.KROSMOZ_LEXICON_ENTRIES : [];
+    return entries.map((entry) => {
+      const title = entry.title || "Entrée du lexique";
+      const category = entry.type || entry.category || "Lexique";
+      const description = entry.description || "";
 
       return {
         title,
         type: `Lexique - ${category}`,
         href: absoluteHref(`pages/lexique?q=${encodeURIComponent(title)}#${slugify(title)}`),
-        summary,
-        searchText: normalize(`${title} ${category} ${entry.dataset.search || ""} ${summary}`)
+        summary: compactText(description),
+        searchText: normalize(`${title} ${category} ${description}`)
       };
     });
   };

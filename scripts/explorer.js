@@ -81,96 +81,28 @@
   const jeux = [
     { title: 'Jeu personnage', kicker: 'Jeu de découverte', text: 'Découvrez quel héros du Krosmoz vous ressemble.', href: '/pages/jeux/jeu-personnage', image: '/assets/jeux/jeu-personnage.webp' },
     { title: 'Krosmozdle', kicker: 'Mode quotidien', text: '4 défis quotidiens vous attendent, saurez-vous tous les résoudre ?', href: '/pages/jeux/hub-dle', image: '/assets/jeux/dle.webp' },
-    { title: 'Krosmoz Fighting', kicker: 'Mode combat', text: 'Composez votre équipe et affrontez les champions.', href: '/pages/jeux/krosmoz-fighting', image: '/assets/jeux/krosmoz-fighting.webp?v=20260830-webp' }
   ];
 
+  const lexiqueCategory = (entry) => normalize(entry.category || entry.type).trim();
+  const canFeatureLexiqueEntry = (entry) => Boolean(entry.image)
+    && !['monstres', 'objets', 'armes'].includes(lexiqueCategory(entry));
   const lexiqueEntries = () => {
-    const all = window.KROSMOZ_LEXICON_ENTRIES || [];
-    // Sur PC, 8 mots entourent la tuile centrale de consultation dans une grille 3x3.
-    const count = window.matchMedia('(min-width: 851px)').matches ? 8 : 10;
-    return shuffle(all)
-      .slice(0, count)
-      .sort((a, b) => String(a.title || '').localeCompare(String(b.title || ''), 'fr', { sensitivity: 'base' }));
+    const all = (window.KROSMOZ_LEXICON_ENTRIES || []).filter((entry) => entry.image);
+    // Une seule fiche par catégorie ; ni monstre ni objet dans la grande fiche.
+    const featured = shuffle(all.filter(canFeatureLexiqueEntry))[0];
+    const categories = new Set(featured ? [lexiqueCategory(featured)] : []);
+    const others = [];
+    for (const entry of shuffle(all)) {
+      const category = lexiqueCategory(entry);
+      if (categories.has(category)) continue;
+      categories.add(category);
+      others.push(entry);
+      if (others.length === (featured ? 4 : 5)) break;
+    }
+    others.sort((a, b) => String(a.title || '').localeCompare(String(b.title || ''), 'fr', { sensitivity: 'base' }));
+    return featured ? [featured, ...others] : others;
   };
-  const lexiqueBackgrounds = {
-    lieux: [
-      'assets/regions/astrub/astrub.webp',
-      'assets/regions/amakna/amakna.webp',
-      'assets/regions/bonta/bonta.webp',
-      'assets/regions/brakmar/brakmar.webp',
-      'assets/regions/sufokia/sufokia.webp',
-      'assets/regions/frigost/frigost.webp',
-      'assets/regions/pandala/pandala.webp',
-      'assets/regions/xelorium/xelorium.webp',
-      'assets/regions/shukrute/shukrute.webp'
-    ],
-    monstres: [
-      'assets/regions/domaine-sauvage/domaine-sauvage.webp',
-      'assets/regions/astrub/astrub.webp',
-      'assets/regions/ile-moon/ile-de-moon.webp',
-      'assets/regions/ile-wabbits/ile-wabbits.webp',
-      'assets/regions/frigost/frigost.webp',
-      'assets/regions/cania/cania.webp',
-      'assets/regions/pandala/pandala.webp',
-      'assets/regions/ile-otomai/ile-otomai.webp'
-    ],
-    objets: [
-      'assets/regions/monde-des-douze/monde-des-douze.webp',
-      'assets/regions/krosmoz/krosmoz.webp',
-      'assets/regions/inglorium/inglorium.webp',
-      'assets/regions/externam/externam.webp',
-      'assets/regions/xelorium/xelorium.webp',
-      'assets/regions/abysses-sufokia/abysses-sufokia.webp',
-      'assets/regions/ile-moon/ile-de-moon.webp'
-    ],
-    entites: [
-      'assets/regions/inglorium/inglorium.webp',
-      'assets/regions/shukrute/shukrute.webp',
-      'assets/regions/krosmoz/krosmoz.webp',
-      'assets/regions/monde-des-douze/monde-des-douze.webp',
-      'assets/regions/incarnam/incarnam.webp',
-      'assets/regions/externam/externam.webp'
-    ],
-    default: [
-      'assets/regions/krosmoz/krosmoz.webp',
-      'assets/regions/monde-des-douze/monde-des-douze.webp',
-      'assets/regions/inglorium/inglorium.webp',
-      'assets/regions/incarnam/incarnam.webp'
-    ]
-  };
-  const lexiqueKeywordBackgrounds = [
-    [/abysses|sufokia|mer|sous-marin|abyss/i, 'assets/regions/abysses-sufokia/abysses-sufokia.webp'],
-    [/amakna/i, 'assets/regions/amakna/amakna.webp'],
-    [/astrub|foret/i, 'assets/regions/astrub/astrub.webp'],
-    [/bonta/i, 'assets/regions/bonta/bonta.webp'],
-    [/brakmar/i, 'assets/regions/brakmar/brakmar.webp'],
-    [/frigost|glace|hiver/i, 'assets/regions/frigost/frigost.webp'],
-    [/vulkania|volcan/i, 'assets/regions/vulkania/vulkania.webp'],
-    [/wabbit/i, 'assets/regions/ile-wabbits/ile-wabbits.webp'],
-    [/moon/i, 'assets/regions/ile-moon/ile-de-moon.webp'],
-    [/pandala|pandamonium/i, 'assets/regions/pandala/pandala.webp'],
-    [/xelor|temps|horloge/i, 'assets/regions/xelorium/xelorium.webp'],
-    [/shushu|shukrute|demon/i, 'assets/regions/shukrute/shukrute.webp'],
-    [/dofus|oeuf/i, 'assets/regions/monde-des-douze/monde-des-douze.webp'],
-    [/eliacube|eliatrope|wakfu/i, 'assets/regions/krosmoz/krosmoz.webp'],
-    [/abrakn|arbre|sylvestre|sadida/i, 'assets/regions/domaine-sauvage/domaine-sauvage.webp'],
-    [/arakn|toile|venin/i, 'assets/regions/astrub/astrub.webp'],
-    [/bouftou/i, 'assets/regions/amakna/amakna.webp'],
-    [/chafer|mort|necro/i, 'assets/regions/katrepat/katrepat.webp']
-  ];
-  const stableIndex = (value, length) => {
-    let hash = 0;
-    for (const char of String(value || '')) hash = ((hash << 5) - hash + char.charCodeAt(0)) | 0;
-    return Math.abs(hash) % length;
-  };
-  const lexiqueBackground = (entry) => {
-    const haystack = normalize(`${entry.title} ${entry.category} ${entry.type} ${entry.description}`);
-    const keywordMatch = lexiqueKeywordBackgrounds.find(([pattern]) => pattern.test(haystack));
-    if (keywordMatch) return keywordMatch[1];
-    const category = normalize(entry.category || entry.type);
-    const pool = lexiqueBackgrounds[category] || lexiqueBackgrounds.default;
-    return pool[stableIndex(entry.title, pool.length)];
-  };
+  const lexiqueBackground = (entry) => entry.image || "";
   const galerieImages = () => {
     const all = window.KROSMOZ_GALLERY_IMAGES || [];
     // Sur PC (grille de 3 colonnes avec carte mise en avant 2×2), 6 images forment 3 rangées complètes — la dernière ligne est retirée.
@@ -220,8 +152,14 @@
 
   const jeuxLineCard = (g) => `<a class="explorer-jeux-line" href="${escapeHtml(g.href)}"><span class="explorer-jeux-line-media"><img src="${escapeHtml(g.image)}" alt="" loading="lazy" decoding="async"></span><span class="explorer-jeux-line-content"><span class="explorer-jeux-line-kicker">${escapeHtml(g.kicker)}</span><strong>${escapeHtml(g.title)}</strong><span class="explorer-jeux-line-text">${escapeHtml(g.text)}</span><em>Jouer</em></span></a>`;
   const actualiteCard = (news, featured) => `<a class="explorer-news-card${featured ? ' explorer-news-card-featured' : ''}" href="${escapeHtml(news.href)}" target="_blank" rel="noopener noreferrer"><span class="explorer-news-media"><img src="${escapeHtml(news.image)}" alt="" loading="lazy" decoding="async"></span><span class="explorer-news-content"><span class="explorer-news-meta"><small>${escapeHtml(news.kicker)}</small><time>${escapeHtml(formatDate(news.date))}</time></span><strong>${escapeHtml(news.title)}</strong><span>${escapeHtml(news.text)}</span><b>${escapeHtml(news.source)} <i>→</i></b></span></a>`;
-  const lexiqueCard = (entry) => `<a class="explorer-tile explorer-tile-lexique" href="/pages/lexique" style="--lexique-bg: url('/${lexiqueBackground(entry)}')"><span class="explorer-tile-content"><small>${escapeHtml(entry.type || entry.category || 'Lexique')}</small><strong>${escapeHtml(entry.title)}</strong><span>${escapeHtml(entry.description)}</span><b class="explorer-tile-action-placeholder" aria-hidden="true">Consulter le lexique <i>→</i></b></span></a>`;
-  const lexiqueCtaCard = () => `<a class="explorer-tile explorer-tile-lexique explorer-tile-lexique-cta" href="/pages/lexique" style="--lexique-bg: url('/assets/regions/krosmoz/krosmoz.webp')"><span class="explorer-tile-content"><small>Lexique</small><strong>Consulter<br>le<br>lexique</strong><span>Parcourir tous les mots, lieux, peuples et notions du Krosmoz.</span><b>Ouvrir <i>→</i></b></span></a>`;
+  const lexiqueCard = (entry, featured = false) => {
+    const image = lexiqueBackground(entry);
+    const subject = image.startsWith('/assets/bestiaire/') || image.startsWith('/assets/artefacts/') || image.startsWith('/assets/almanax/');
+    const isFeatured = featured && canFeatureLexiqueEntry(entry);
+    const title = window.KROSMOZ?.helpers?.normalizeSearch?.(entry.title) ?? normalize(entry.title).replace(/[’']/g, '');
+    const slug = title.replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+    return `<a class="explorer-tile explorer-tile-lexique${isFeatured ? ' explorer-lexique-featured' : ''}${subject ? ' explorer-lexique-subject' : ''}" href="/pages/lexique#${slug}" style="--lexique-bg: ${image ? `url('${escapeHtml(image)}')` : 'none'}"><span class="explorer-tile-content"><small>${escapeHtml(entry.type || entry.category || 'Lexique')}</small><strong>${escapeHtml(entry.title)}</strong><span>${escapeHtml(entry.description)}</span><b>Consulter le lexique <i aria-hidden="true">→</i></b></span></a>`;
+  };
   const galerieCard = (img, featured) => `<a class="explorer-tile explorer-tile-galerie${featured ? ' explorer-tile-featured' : ''}" href="/pages/media/galerie"><span class="explorer-tile-image"><img src="${escapeHtml('/' + img.path.replace(/^\/+/, ''))}" alt="${escapeHtml(img.name)}" loading="lazy" decoding="async"></span><span class="explorer-tile-content"><strong>${escapeHtml(img.name)}</strong><b>Voir l’image <i>→</i></b></span></a>`;
 
   const render = () => {
@@ -278,10 +216,7 @@
       const list = lexiqueEntries();
       const filtered = query ? list.filter((e) => normalize(`${e.title} ${e.description}`).includes(query)) : list;
       total = filtered.length;
-      cards = filtered.map(lexiqueCard);
-      if (!query && window.matchMedia('(min-width: 851px)').matches) {
-        cards.splice(4, 0, lexiqueCtaCard());
-      }
+      cards = filtered.map((entry, index) => lexiqueCard(entry, index === 0));
     } else if (active === 'galerie') {
       const list = galerieImages();
       const filtered = query ? list.filter((img) => normalize(img.name).includes(query)) : list;

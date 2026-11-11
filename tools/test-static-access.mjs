@@ -19,6 +19,19 @@ async function request(path, { local = false, method = "HEAD", headers = {} } = 
   return { status, headers: responseHeaders, body: Buffer.concat(chunks).toString("utf8") };
 }
 
+
+// Les anciennes adresses publiques renvoient vers les jeux restants.
+for (const path of ["/krosmoz-fighting","/krosmoz-fighting.html","/jeux/krosmoz-fighting","/jeux/krosmoz-fighting.html","/pages/jeux/krosmoz-fighting","/pages/jeux/krosmoz-fighting.html"]) {
+  for (const method of ["GET", "HEAD"]) {
+    const result = await request(path, { method });
+    assert.equal(result.status, 301, path);
+    assert.equal(result.headers.location, "/pages/explorer?category=jeux", path);
+  }
+}
+for (const path of ["/krosmoz-fighting-cadrage", "/scripts/krosmoz-fighting/krosmoz-fighting.js", "/data/krosmoz-fighting/combatants.js", "/assets/jeux/krosmoz-fighting.webp"]) {
+  for (const local of [false, true]) assert.equal((await request(path, { local })).status, 404, path);
+}
+
 const privatePaths = [
   "/.git/HEAD", "/.git/config", "/.data/krosmoz/krosmoz.sqlite",
   "/.data/trending/trending.json", "/.env", "/server.js", "/package.json",
@@ -38,16 +51,15 @@ for (const path of ["/tools/check-assets.mjs", "/assets/..%2ftools/check-assets.
   assert.equal((await request(path)).status, 404, path);
   assert.equal((await request(path, { headers: { host: "localhost" } })).status, 404, path);
 }
-for (const path of ["/tools/check-assets.mjs", "/krosmoz-fighting-cadrage", "/scripts/krosmoz-fighting/cadrage.js"]) {
+for (const path of ["/tools/check-assets.mjs"]) {
   assert.equal((await request(path, { local: true })).status, 200, path);
 }
 assert.equal(isLocalStaticRequest({ headers: { host: "[::1]:3000" }, socket: { remoteAddress: "::1" } }), true);
 assert.equal((await request('/%ZZ')).status, 400);
-for (const path of ["/", "/favicon.ico", "/robots.txt", "/sitemap.xml", "/pages/personnages/yugo", "/result:yugo", "/result/yugo", "/assets/necromonde.webp", "/styles/common.css?v=test", "/scripts/site-common.js", "/data/krosmoz-dle.json", "/data/games/krosmoz-quiz.csv", "/data/krosmoz-fighting/combatants.js"]) {
+for (const path of ["/", "/favicon.ico", "/robots.txt", "/sitemap.xml", "/pages/personnages/yugo", "/result:yugo", "/result/yugo", "/assets/necromonde.webp", "/styles/common.css?v=test", "/scripts/site-common.js", "/data/krosmoz-dle.json", "/data/games/krosmoz-quiz.csv"]) {
   assert.equal((await request(path)).status, 200, path);
 }
 for (const [route] of cleanRouteFiles) {
-  if (route.includes("cadrage")) continue;
   assert.equal((await request(route)).status, 200, route);
 }
 assert.equal((await request('/index.html')).headers.location, '/');
@@ -63,7 +75,7 @@ async function checkPages(directory) {
   for (const entry of await readdir(directory, { withFileTypes: true })) {
     const file = directory + '/' + entry.name;
     if (entry.isDirectory()) await checkPages(file);
-    else if (file.endsWith('.html') && !file.includes('krosmoz-fighting-cadrage')) {
+    else if (file.endsWith('.html')) {
       const result = await request('/' + file.slice(0, -5));
       assert([200, 301].includes(result.status), file);
       pages++;

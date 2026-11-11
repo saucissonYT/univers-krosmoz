@@ -346,7 +346,8 @@ body::after {
   transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
 }
 
-.lexicon-entry:hover {
+.lexicon-entry:hover,
+.lexicon-entry:target {
   border-color: rgba(232,201,122,0.34);
   background:
     linear-gradient(180deg, rgba(255,247,223,0.045), transparent 36%),

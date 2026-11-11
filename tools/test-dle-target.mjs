@@ -32,7 +32,7 @@ try {
   // Exécuter le gestionnaire réel avec seulement sa base et son horloge remplacées.
   // Cela teste les paramètres HTTP sans module natif installé ni service réseau.
   const routes = await readFile(new URL("../lib/server/routes.mjs", import.meta.url), "utf8");
-  const handlerSource = routes.slice(routes.indexOf("export async function handleDleTarget("), routes.indexOf("function cleanFightingGame"));
+  const handlerSource = routes.slice(routes.indexOf("export async function handleDleTarget("), routes.indexOf("function isBotRequest"));
   let date = new Date("2026-09-05T21:59:59Z");
   let databaseReads = 0;
   const context = vm.createContext({

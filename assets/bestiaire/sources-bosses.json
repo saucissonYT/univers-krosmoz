@@ -1,0 +1,2179 @@
+{
+  "checkedAt": "2026-11-11T16:43:22.495Z",
+  "scope": "68 entrées de boss documentées dans 59 fiches : 11 entrées auparavant présentes dans les variantes de familles et 57 boss de donjon absents. Les quatre Blops Royaux, les quatre Tynrils et les quatre Gelées Royales sont regroupés dans trois fiches. Les personnages déjà couverts séparément, les archimonstres et les monstres de quête ne sont pas ajoutés.",
+  "editorialPolicy": "Textes originaux synthétisant les sources indiquées. Notices plus courtes lorsque la biographie est peu documentée ; légendes et témoignages attribués dans le récit.",
+  "bosses": [
+    {
+      "key": "boss-anerice-la-shushess",
+      "title": "Anerice la Shushess",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Landes de Sidimote",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Anerice%2C_la_Shushess",
+        "https://www.dofuspourlespros.com/entretien-avec-une-vampyre.html",
+        "https://api.dofusdb.fr/items/19068"
+      ],
+      "monster": {
+        "id": 4882,
+        "equivalentIds": [
+          4882
+        ],
+        "page": "https://api.dofusdb.fr/monsters/4882",
+        "dungeons": [
+          "Manoir des Katrepat"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1600.png",
+        "image": "/assets/bestiaire/boss/dofus-4882.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 8864,
+        "reused": false,
+        "sha256": "045931425588dbc42671822f14be889460c4fe43c673b4f5044beb20ecd50aa3"
+      }
+    },
+    {
+      "key": "boss-ben-le-ripate",
+      "title": "Ben le Ripate",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île de Frigost",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Ben_le_Ripate",
+        "https://api.dofusdb.fr/items/11322"
+      ],
+      "monster": {
+        "id": 2877,
+        "equivalentIds": [
+          2877
+        ],
+        "page": "https://api.dofusdb.fr/monsters/2877",
+        "dungeons": [
+          "Épave du Grolandais violent"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/794.png",
+        "image": "/assets/bestiaire/boss/dofus-2877.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 8948,
+        "reused": false,
+        "sha256": "f99e492d2b30f1d4300562b752f17006ec1b21440ad323d7ca4786e98a3f3efc"
+      }
+    },
+    {
+      "key": "boss-blops-royaux",
+      "title": "Blops Royaux",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Plaines de Cania",
+      "narrativeSources": [
+        "https://www.dofutheque.com/entre-quatre-blops",
+        "https://www.dofuspourlesnoobs.com/clos-des-blops.html",
+        "https://openddb.dev/monsters/1184-blop-coco-royal",
+        "https://api.dofusdb.fr/items/9385",
+        "https://api.dofusdb.fr/items/9384",
+        "https://api.dofusdb.fr/items/9386",
+        "https://api.dofusdb.fr/items/9388",
+        "https://api.dofusdb.fr/items/9387"
+      ],
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/645.png",
+        "image": "/assets/bestiaire/varietes/blop-coco-royal.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 10180,
+        "reused": true,
+        "sha256": "77351368439d0c36709c2e66f20846ef2d6364674a5d8cc62d4abae9f89d5bec"
+      },
+      "monsters": [
+        {
+          "id": 1184,
+          "equivalentIds": [
+            1184,
+            7781
+          ],
+          "page": "https://api.dofusdb.fr/monsters/1184",
+          "dungeons": [
+            "Clos des Blops"
+          ],
+          "name": "Blop Coco Royal",
+          "illustration": {
+            "sourceImage": "https://api.dofusdb.fr/img/monsters/645.png",
+            "image": "/assets/bestiaire/varietes/blop-coco-royal.webp",
+            "format": "webp",
+            "width": 128,
+            "height": 128,
+            "alpha": true,
+            "bytes": 10180,
+            "reused": true,
+            "sha256": "77351368439d0c36709c2e66f20846ef2d6364674a5d8cc62d4abae9f89d5bec"
+          }
+        },
+        {
+          "id": 1185,
+          "equivalentIds": [
+            1185,
+            7782
+          ],
+          "page": "https://api.dofusdb.fr/monsters/1185",
+          "dungeons": [
+            "Clos des Blops"
+          ],
+          "name": "Blop Griotte Royal",
+          "illustration": {
+            "sourceImage": "https://api.dofusdb.fr/img/monsters/646.png",
+            "image": "/assets/bestiaire/varietes/blop-griotte-royal.webp",
+            "format": "webp",
+            "width": 128,
+            "height": 128,
+            "alpha": true,
+            "bytes": 10096,
+            "reused": true,
+            "sha256": "b23ff989580654dfb29659560deb40f6bd0bd8115609884fa6a5b6db5db51d5a"
+          }
+        },
+        {
+          "id": 1186,
+          "equivalentIds": [
+            1186,
+            7783
+          ],
+          "page": "https://api.dofusdb.fr/monsters/1186",
+          "dungeons": [
+            "Clos des Blops"
+          ],
+          "name": "Blop Indigo Royal",
+          "illustration": {
+            "sourceImage": "https://api.dofusdb.fr/img/monsters/647.png",
+            "image": "/assets/bestiaire/varietes/blop-indigo-royal.webp",
+            "format": "webp",
+            "width": 128,
+            "height": 128,
+            "alpha": true,
+            "bytes": 9954,
+            "reused": true,
+            "sha256": "8b5f1b4a8187685e43acedb161c3963e639962596afc649320e624cf6ae138a6"
+          }
+        },
+        {
+          "id": 1187,
+          "equivalentIds": [
+            1187,
+            7784
+          ],
+          "page": "https://api.dofusdb.fr/monsters/1187",
+          "dungeons": [
+            "Clos des Blops"
+          ],
+          "name": "Blop Reinette Royal",
+          "illustration": {
+            "sourceImage": "https://api.dofusdb.fr/img/monsters/648.png",
+            "image": "/assets/bestiaire/varietes/blop-reinette-royal.webp",
+            "format": "webp",
+            "width": 128,
+            "height": 128,
+            "alpha": true,
+            "bytes": 10112,
+            "reused": true,
+            "sha256": "20b8148283ae595967061901f4c80032579d0e8b35ff0a6a6096b824f985d5da"
+          }
+        }
+      ]
+    },
+    {
+      "key": "boss-capitaine-ekarlatte",
+      "title": "Capitaine Ekarlatte",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Srambad",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Capitaine_Ekarlatte"
+      ],
+      "monster": {
+        "id": 3753,
+        "equivalentIds": [
+          3753
+        ],
+        "page": "https://api.dofusdb.fr/monsters/3753",
+        "dungeons": [
+          "Ring du Capitaine Ekarlatte"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1167.png",
+        "image": "/assets/bestiaire/boss/dofus-3753.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 4910,
+        "reused": false,
+        "sha256": "8478739a033862bff52b5175a5fcda401f040b3b5c2dbd6742b616e3b9b6d1e1"
+      }
+    },
+    {
+      "key": "boss-capitaine-meno",
+      "title": "Capitaine Meno",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Profondeurs de Sufokia",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Capitaine_Meno"
+      ],
+      "monster": {
+        "id": 4460,
+        "equivalentIds": [
+          4460
+        ],
+        "page": "https://api.dofusdb.fr/monsters/4460",
+        "dungeons": [
+          "Vaisseau du Capitaine Meno"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1430.png",
+        "image": "/assets/bestiaire/boss/dofus-4460.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 10280,
+        "reused": false,
+        "sha256": "a781f279c991a5a640e2567aaa0a3cdebdf304de551c59c30b38d1684cd22c36"
+      }
+    },
+    {
+      "key": "boss-chaloeil",
+      "title": "Chalœil",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Ecaflipus",
+      "narrativeSources": [
+        "https://www.dofuspourlesnoobs.com/defi-du-chaloeil.html",
+        "https://guidedofus.com/v2/de-lautre-cocircte-du-chaloeil",
+        "https://api.dofusdb.fr/items/17626"
+      ],
+      "monster": {
+        "id": 4263,
+        "equivalentIds": [
+          4263
+        ],
+        "page": "https://api.dofusdb.fr/monsters/4263",
+        "dungeons": [
+          "Défi du Chalœil"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1345.png",
+        "image": "/assets/bestiaire/boss/dofus-4263.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 8328,
+        "reused": false,
+        "sha256": "2f6bf30b318b39cc53fdce380eda6c8875e4a81de65f0b4e29a4da2a647c25dd"
+      }
+    },
+    {
+      "key": "boss-choudini",
+      "title": "Choudini",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Landes de Sidimote",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Choudini",
+        "https://dofus-rp.fandom.com/fr/wiki/Clan_Magik_Riktus",
+        "https://api.dofusdb.fr/items/1691"
+      ],
+      "monster": {
+        "id": 4860,
+        "equivalentIds": [
+          4860
+        ],
+        "page": "https://api.dofusdb.fr/monsters/4860",
+        "dungeons": [
+          "Chapiteau des Magik Riktus"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1585.png",
+        "image": "/assets/bestiaire/boss/dofus-4860.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 4910,
+        "reused": false,
+        "sha256": "a3cb632a52a4583bd0c6c0828af1274a7154e9693ab8e373733a9d029b63e8eb"
+      }
+    },
+    {
+      "key": "boss-coffre-des-forgerons",
+      "title": "Coffre des Forgerons",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Amakna",
+      "narrativeSources": [
+        "https://dofus2.org/donjons/Donjon-des-Forgerons-73.html",
+        "https://api.dofusdb.fr/items/543",
+        "https://api.dofusdb.fr/items/544"
+      ],
+      "monster": {
+        "id": 252,
+        "equivalentIds": [
+          252,
+          7795
+        ],
+        "page": "https://api.dofusdb.fr/monsters/252",
+        "dungeons": [
+          "Donjon des Forgerons"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/98.png",
+        "image": "/assets/bestiaire/boss/dofus-252.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 8560,
+        "reused": false,
+        "sha256": "723db2a07ef4518debef4d40598c43de2bf212558354e00932a297e76bbf66c2"
+      }
+    },
+    {
+      "key": "boss-comte-razof",
+      "title": "Comte Razof",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Nimotopia",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Comte_Razof",
+        "https://dofus.jeuxonline.info/article/14652/camp-comte-razof"
+      ],
+      "monster": {
+        "id": 4803,
+        "equivalentIds": [
+          4803
+        ],
+        "page": "https://api.dofusdb.fr/monsters/4803",
+        "dungeons": [
+          "Camp du Comte Razof"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1565.png",
+        "image": "/assets/bestiaire/boss/dofus-4803.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 10774,
+        "reused": false,
+        "sha256": "71e3e620fb7429772965f0ad8b193a9bb1ba398eac06f1944e17726e50789d4b"
+      }
+    },
+    {
+      "key": "boss-croqueleur",
+      "title": "Croqueleur",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île de Pwâk",
+      "narrativeSources": [
+        "https://dofus.jeuxonline.info/article/14722/croquanterie",
+        "https://api.dofusdb.fr/items/20939",
+        "https://api.dofusdb.fr/items/20941"
+      ],
+      "monster": {
+        "id": 5664,
+        "equivalentIds": [
+          5664
+        ],
+        "page": "https://api.dofusdb.fr/monsters/5664",
+        "dungeons": [
+          "Croquanterie"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1844.png",
+        "image": "/assets/bestiaire/boss/dofus-5664.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 10770,
+        "reused": false,
+        "sha256": "c0284c1bdef3e24f8062002ab7092e40eb07a756efd070267d61144acb8dd3b5"
+      }
+    },
+    {
+      "key": "boss-damadrya",
+      "title": "Damadrya",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île de Pandala",
+      "narrativeSources": [
+        "https://guidedofus.com/v2/sous-le-bois-de-sa-colere",
+        "https://doflex.fr/fr/encyclopedia/items/15699-feuille-de-damadrya"
+      ],
+      "monster": {
+        "id": 6326,
+        "equivalentIds": [
+          6326
+        ],
+        "page": "https://api.dofusdb.fr/monsters/6326",
+        "dungeons": [
+          "Bambusaie de Damadrya"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/2088.png",
+        "image": "/assets/bestiaire/boss/dofus-6326.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 8264,
+        "reused": false,
+        "sha256": "fbfe3a6ec22bac349afe99fe032fe8126f0395b69a6a5ba61c1b5097cdc94e7c"
+      }
+    },
+    {
+      "key": "boss-fraktale",
+      "title": "Fraktale",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Xélorium",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/X%C3%A9lorium",
+        "https://www.dofuspourlesnoobs.com/prisonniers-du-temps.html"
+      ],
+      "monster": {
+        "id": 3852,
+        "equivalentIds": [
+          3852
+        ],
+        "page": "https://api.dofusdb.fr/monsters/3852",
+        "dungeons": [
+          "Mégalithe de Fraktale"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1224.png",
+        "image": "/assets/bestiaire/boss/dofus-3852.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 4298,
+        "reused": false,
+        "sha256": "d8b943dcbfa0eaab4e5bfa30d0f33f6c8fab163ee0e7b09323cb72feb8fa7967"
+      }
+    },
+    {
+      "key": "boss-fuji-givrefoux-nourriciere",
+      "title": "Fuji Givrefoux Nourricière",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île de Frigost",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Fuji_Givrefoux",
+        "https://dofus-rp.fandom.com/fr/wiki/Tengu_Givrefoux",
+        "https://dofus-rp.fandom.com/fr/wiki/Village_enseveli",
+        "https://api.dofusdb.fr/items/12001"
+      ],
+      "monster": {
+        "id": 3234,
+        "equivalentIds": [
+          3234
+        ],
+        "page": "https://api.dofusdb.fr/monsters/3234",
+        "dungeons": [
+          "Tanière Givrefoux"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/843.png",
+        "image": "/assets/bestiaire/varietes/fuji-givrefoux-nourriciere.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 9690,
+        "reused": true,
+        "sha256": "d0a0d823bf934092bb5c53f61a62f8d3a1c37c8f353d7ab2f64dbdbd47f8cefa"
+      }
+    },
+    {
+      "key": "boss-gelees-royales",
+      "title": "Gelées Royales",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Gelaxième dimension",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Gelaxi%C3%A8me_dimension",
+        "https://api.dofusdb.fr/items/370",
+        "https://api.dofusdb.fr/items/757",
+        "https://www.dofuspourlesnoobs.com/gelaxieme-dimension.html",
+        "https://api.dofusdb.fr/items/2436",
+        "https://api.dofusdb.fr/items/2437",
+        "https://api.dofusdb.fr/items/368",
+        "https://api.dofusdb.fr/items/2242",
+        "https://api.dofusdb.fr/items/369",
+        "https://api.dofusdb.fr/items/2241"
+      ],
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/20.png",
+        "image": "/assets/bestiaire/boss/dofus-58.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 10964,
+        "reused": false,
+        "sha256": "96afe811f7dd2c7a5101af91a8db08e148934b9ee1ad6492a240b9c8e9e0e56d"
+      },
+      "monsters": [
+        {
+          "id": 58,
+          "equivalentIds": [
+            58
+          ],
+          "page": "https://api.dofusdb.fr/monsters/58",
+          "dungeons": [
+            "Gelaxième Dimension"
+          ],
+          "name": "Gelée Royale Bleuet",
+          "illustration": {
+            "sourceImage": "https://api.dofusdb.fr/img/monsters/20.png",
+            "image": "/assets/bestiaire/boss/dofus-58.webp",
+            "format": "webp",
+            "width": 128,
+            "height": 128,
+            "alpha": true,
+            "bytes": 10964,
+            "reused": false,
+            "sha256": "96afe811f7dd2c7a5101af91a8db08e148934b9ee1ad6492a240b9c8e9e0e56d"
+          }
+        },
+        {
+          "id": 430,
+          "equivalentIds": [
+            430
+          ],
+          "page": "https://api.dofusdb.fr/monsters/430",
+          "dungeons": [
+            "Gelaxième Dimension"
+          ],
+          "name": "Gelée Royale Citron",
+          "illustration": {
+            "sourceImage": "https://api.dofusdb.fr/img/monsters/232.png",
+            "image": "/assets/bestiaire/boss/dofus-430.webp",
+            "format": "webp",
+            "width": 128,
+            "height": 128,
+            "alpha": true,
+            "bytes": 11100,
+            "reused": false,
+            "sha256": "501961ffae770f40c9815bc4e12561605ce1137346cacb5ba3b119fa22f50b91"
+          }
+        },
+        {
+          "id": 86,
+          "equivalentIds": [
+            86
+          ],
+          "page": "https://api.dofusdb.fr/monsters/86",
+          "dungeons": [
+            "Gelaxième Dimension"
+          ],
+          "name": "Gelée Royale Fraise",
+          "illustration": {
+            "sourceImage": "https://api.dofusdb.fr/img/monsters/39.png",
+            "image": "/assets/bestiaire/boss/dofus-86.webp",
+            "format": "webp",
+            "width": 128,
+            "height": 128,
+            "alpha": true,
+            "bytes": 11328,
+            "reused": false,
+            "sha256": "cac8c68adf463f1aeb0874b3a3f9ddd5b04246fea175a9346bec9f9d0146f778"
+          }
+        },
+        {
+          "id": 85,
+          "equivalentIds": [
+            85
+          ],
+          "page": "https://api.dofusdb.fr/monsters/85",
+          "dungeons": [
+            "Gelaxième Dimension"
+          ],
+          "name": "Gelée Royale Menthe",
+          "illustration": {
+            "sourceImage": "https://api.dofusdb.fr/img/monsters/38.png",
+            "image": "/assets/bestiaire/boss/dofus-85.webp",
+            "format": "webp",
+            "width": 128,
+            "height": 128,
+            "alpha": true,
+            "bytes": 10484,
+            "reused": false,
+            "sha256": "80ef2883b40d38e8f4641d8fe0f37275f65eb1818b094ddc902988a1f43e1f22"
+          }
+        }
+      ]
+    },
+    {
+      "key": "boss-halouine",
+      "title": "Halouine",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Forêt Maléfique",
+      "narrativeSources": [
+        "https://www.dofuspourlesnoobs.com/potager-dhalouine.html",
+        "https://www.dofuspourlesnoobs.com/halouine.html",
+        "https://api.dofusdb.fr/items/13334"
+      ],
+      "monster": {
+        "id": 3306,
+        "equivalentIds": [
+          3306
+        ],
+        "page": "https://api.dofusdb.fr/monsters/3306",
+        "dungeons": [
+          "Potager d'Halouine"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/937.png",
+        "image": "/assets/bestiaire/boss/dofus-3306.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 6796,
+        "reused": false,
+        "sha256": "9666cf75de4b433f31d28839f8d006d7549d30bd06c1216fc939e392d7c6cec3"
+      }
+    },
+    {
+      "key": "boss-hanshi",
+      "title": "Hanshi",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île de Pandala",
+      "narrativeSources": [
+        "https://www.dofuserie.com/quetes/l-equilibre-des-forces/",
+        "https://dofus.jeuxonline.info/article/14905/dojo-vent-hanshi-shihan"
+      ],
+      "monster": {
+        "id": 6212,
+        "equivalentIds": [
+          6212
+        ],
+        "page": "https://api.dofusdb.fr/monsters/6212",
+        "dungeons": [
+          "Dojo du Vent"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/2038.png",
+        "image": "/assets/bestiaire/boss/dofus-6212.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 12378,
+        "reused": false,
+        "sha256": "17f4e81088f307e819fa3b4d5c925a5d96823e322ceb37ab6dcae1b4f311f477"
+      }
+    },
+    {
+      "key": "boss-haute-truche",
+      "title": "Haute Truche",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Plaines de Cania",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Haute_Truche",
+        "https://dofus-rp.fandom.com/fr/wiki/Truches",
+        "https://api.dofusdb.fr/items/15066"
+      ],
+      "monster": {
+        "id": 3618,
+        "equivalentIds": [
+          3618
+        ],
+        "page": "https://api.dofusdb.fr/monsters/3618",
+        "dungeons": [
+          "Volière de la Haute Truche"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1096.png",
+        "image": "/assets/bestiaire/varietes/haute-truche.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 7120,
+        "reused": true,
+        "sha256": "c53556f8bd0ea8ae127b402a492df2fb7bc27ade686d0e9d5cd9b1518f27cf5f"
+      }
+    },
+    {
+      "key": "boss-kabahal",
+      "title": "Kabahal",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Atoll des Possédés",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Kabahal",
+        "https://www.dofuspourlesnoobs.com/quetes-du-pandamonium.html"
+      ],
+      "monster": {
+        "id": 6654,
+        "equivalentIds": [
+          6654
+        ],
+        "page": "https://api.dofusdb.fr/monsters/6654",
+        "dungeons": [
+          "Rituel de Kabahal"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/2192.png",
+        "image": "/assets/bestiaire/boss/dofus-6654.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 10928,
+        "reused": false,
+        "sha256": "b61f0cbe8f5b9141f44df37ff208f5080398fba9a3c1a0f90e61992a4c444aee"
+      }
+    },
+    {
+      "key": "boss-kankreblath",
+      "title": "Kankreblath",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Astrub",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Kankreblath",
+        "https://dofus-rp.fandom.com/fr/wiki/Vilinsekts",
+        "https://www.dofuspourlesnoobs.com/aventure-miniature.html"
+      ],
+      "monster": {
+        "id": 3945,
+        "equivalentIds": [
+          3945
+        ],
+        "page": "https://api.dofusdb.fr/monsters/3945",
+        "dungeons": [
+          "Cache de Kankreblath"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1245.png",
+        "image": "/assets/bestiaire/boss/dofus-3945.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 9996,
+        "reused": false,
+        "sha256": "90ca92222dc8f94579f9e7f37170b6b1cce9b259b52aea512a5614ce60023906"
+      }
+    },
+    {
+      "key": "boss-kanniboul-ebil",
+      "title": "Kanniboul Ebil",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île de Moon",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Kanniboul_Ebil",
+        "https://api.dofusdb.fr/items/11695",
+        "https://api.dofusdb.fr/items/11696"
+      ],
+      "monster": {
+        "id": 2960,
+        "equivalentIds": [
+          2960
+        ],
+        "page": "https://api.dofusdb.fr/monsters/2960",
+        "dungeons": [
+          "Village Kanniboul"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/837.png",
+        "image": "/assets/bestiaire/boss/dofus-2960.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 9116,
+        "reused": false,
+        "sha256": "d3bbc0c27c895928adf406e187c7deae299a17153a5b8b61c8f3757ec12f2a9c"
+      }
+    },
+    {
+      "key": "boss-kardorim",
+      "title": "Kardorim",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Incarnam",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Kardorim",
+        "https://api.dofusdb.fr/items/16524",
+        "https://api.dofusdb.fr/items/16525"
+      ],
+      "monster": {
+        "id": 4051,
+        "equivalentIds": [
+          4051
+        ],
+        "page": "https://api.dofusdb.fr/monsters/4051",
+        "dungeons": [
+          "Crypte de Kardorim"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1287.png",
+        "image": "/assets/bestiaire/boss/dofus-4051.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 12088,
+        "reused": false,
+        "sha256": "5513e18e1348c9e9659ef8220db44984bd3fed7cdd54ca65356cdb78224706c4"
+      }
+    },
+    {
+      "key": "boss-kharnozor",
+      "title": "Kharnozor",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Amakna",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Kharnozor",
+        "https://dofus.jeuxonline.info/article/14748/repaire-kharnozor",
+        "https://api.dofusdb.fr/items/21265",
+        "https://api.dofusdb.fr/items/21268"
+      ],
+      "monster": {
+        "id": 5819,
+        "equivalentIds": [
+          5819
+        ],
+        "page": "https://api.dofusdb.fr/monsters/5819",
+        "dungeons": [
+          "Repaire du Kharnozor"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1911.png",
+        "image": "/assets/bestiaire/boss/dofus-5819.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 10294,
+        "reused": false,
+        "sha256": "355960b154c7b50397f101161462b86df8e47c9a3d62a3508fc7937e41c0f7d1"
+      }
+    },
+    {
+      "key": "boss-kolosso",
+      "title": "Kolosso",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île de Frigost",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Kolosso",
+        "https://dofus-rp.fandom.com/fr/wiki/Professeur_Xa",
+        "https://api.dofusdb.fr/items/11931",
+        "https://api.dofusdb.fr/items/11932"
+      ],
+      "monster": {
+        "id": 2986,
+        "equivalentIds": [
+          2986
+        ],
+        "page": "https://api.dofusdb.fr/monsters/2986",
+        "dungeons": [
+          "Cavernes du Kolosso"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/849.png",
+        "image": "/assets/bestiaire/varietes/kolosso.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 10288,
+        "reused": true,
+        "sha256": "d14a0d6f1cf6b8df7a3eb09ee360c8cf900f4682968d70af34dfaf3e9957441d"
+      }
+    },
+    {
+      "key": "boss-korriandre",
+      "title": "Korriandre",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île de Frigost",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Korriandre"
+      ],
+      "sourceContext": "Le récit du cycle saisonnier est documenté par le Wiki Role Play à partir du lore de DOFUS Touch.",
+      "monster": {
+        "id": 2968,
+        "equivalentIds": [
+          2968
+        ],
+        "page": "https://api.dofusdb.fr/monsters/2968",
+        "dungeons": [
+          "Antre du Korriandre"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/841.png",
+        "image": "/assets/bestiaire/boss/dofus-2968.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 11668,
+        "reused": false,
+        "sha256": "c33ccafe36a20e9c11e0f8e7652cb753e8b39bbc0876b945a1c6c4144804a76c"
+      }
+    },
+    {
+      "key": "boss-koulosse",
+      "title": "Koulosse",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Montagne des Koalaks",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Koulosse",
+        "https://books.apple.com/ro/book/dofus-monster-tome-9-koulosse/id6447268983",
+        "https://www.otakia.com/53118/produit/bd/dofus-monster-tome-9-koulosse-critique-analyse-test-resume/"
+      ],
+      "monster": {
+        "id": 670,
+        "equivalentIds": [
+          670,
+          7896
+        ],
+        "page": "https://api.dofusdb.fr/monsters/670",
+        "dungeons": [
+          "Caverne du Koulosse"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/358.png",
+        "image": "/assets/bestiaire/boss/dofus-670.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 11036,
+        "reused": false,
+        "sha256": "a6925bf392f53ac823ccac162e86e8351fc6857a6fc9bb00683181f34f6156f0"
+      }
+    },
+    {
+      "key": "boss-koumiho",
+      "title": "Koumiho",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île de Grobe",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Koumiho",
+        "https://dofus-rp.fandom.com/fr/wiki/Demeure_des_esprits"
+      ],
+      "monster": {
+        "id": 6394,
+        "equivalentIds": [
+          6394
+        ],
+        "page": "https://api.dofusdb.fr/monsters/6394",
+        "dungeons": [
+          "Demeure des Esprits"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/2097.png",
+        "image": "/assets/bestiaire/boss/dofus-6394.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 5260,
+        "reused": false,
+        "sha256": "9039e266b3f64a55448c1fb34afc48624d248cb2654d4a6a76a5b4d65a5d7d2c"
+      }
+    },
+    {
+      "key": "boss-kralamoure-geant",
+      "title": "Kralamoure Géant",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île d'Otomaï",
+      "narrativeSources": [
+        "https://www.dofuspourlesnoobs.com/leacuteternelle-moisson.html",
+        "https://api.dofusdb.fr/items/8812",
+        "https://api.dofusdb.fr/items/8813"
+      ],
+      "monster": {
+        "id": 423,
+        "equivalentIds": [
+          423
+        ],
+        "page": "https://api.dofusdb.fr/monsters/423",
+        "dungeons": [
+          "Antre du Kralamoure Géant"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/227.png",
+        "image": "/assets/bestiaire/boss/dofus-423.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 5608,
+        "reused": false,
+        "sha256": "8be2c50244813228bd707fe591c0a9484b27256fc2d42f10a10130251a10d826"
+      }
+    },
+    {
+      "key": "boss-kwakwa",
+      "title": "Kwakwa",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Amakna",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Kwakwa",
+        "https://dofus-rp.fandom.com/fr/wiki/Kwak",
+        "https://api.dofusdb.fr/items/12016"
+      ],
+      "monster": {
+        "id": 2995,
+        "equivalentIds": [
+          2995
+        ],
+        "page": "https://api.dofusdb.fr/monsters/2995",
+        "dungeons": [
+          "Nid du Kwakwa"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/854.png",
+        "image": "/assets/bestiaire/boss/dofus-2995.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 7358,
+        "reused": false,
+        "sha256": "b383e36c873ea42e0113e33d9c92a1af1ddce77e5f39dbc9216f56c17cd6cb9c"
+      }
+    },
+    {
+      "key": "boss-l-eternel-conflit",
+      "title": "L'Éternel Conflit",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Cauchemar des Ravageurs",
+      "narrativeSources": [
+        "https://www.dofuspourlesnoobs.com/bataille-de-l-aurore-pourpre.html",
+        "https://dofus-rp.fandom.com/fr/wiki/Ravageurs",
+        "https://api.dofusdb.fr/items/26037"
+      ],
+      "monster": {
+        "id": 6792,
+        "equivalentIds": [
+          6792
+        ],
+        "page": "https://api.dofusdb.fr/monsters/6792",
+        "dungeons": [
+          "Bataille de l'Aurore Pourpre"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/2236.png",
+        "image": "/assets/bestiaire/boss/dofus-6792.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 8260,
+        "reused": false,
+        "sha256": "587976e281b9cd84b5954f366498e63a9bcd745d8a97866a5442136b8d501402"
+      }
+    },
+    {
+      "key": "boss-larve-de-koutoulou",
+      "title": "Larve de Koutoulou",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Profondeurs de Sufokia",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Koutoulou",
+        "https://www.dofuspourlesnoobs.com/temple-de-koutoulou.html",
+        "https://api.dofusdb.fr/items/17988",
+        "https://api.dofusdb.fr/items/17989"
+      ],
+      "monster": {
+        "id": 4453,
+        "equivalentIds": [
+          4453
+        ],
+        "page": "https://api.dofusdb.fr/monsters/4453",
+        "dungeons": [
+          "Temple de Koutoulou"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1423.png",
+        "image": "/assets/bestiaire/boss/dofus-4453.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 9790,
+        "reused": false,
+        "sha256": "8249c14a8f988b4d0d172d2886dc27fd9abf93e05241205b46817a979693c8c8"
+      }
+    },
+    {
+      "key": "boss-maitre-corbac",
+      "title": "Maître Corbac",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Plaines de Cania",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Maitre_Corbac"
+      ],
+      "monster": {
+        "id": 289,
+        "equivalentIds": [
+          289,
+          7827
+        ],
+        "page": "https://api.dofusdb.fr/monsters/289",
+        "dungeons": [
+          "Bibliothèque du Maître Corbac"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/177.png",
+        "image": "/assets/bestiaire/varietes/maitre-corbac.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 6706,
+        "reused": true,
+        "sha256": "387e67fc8c649dbd957cf8b74f0f9de3ae2965cbf1362a11a0db13d1662a5c47"
+      }
+    },
+    {
+      "key": "boss-maitre-des-pantins",
+      "title": "Maître des Pantins",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Îlots de la mer d'Asse",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Dramak",
+        "https://dofus-portals.fr/donjons/theatre-de-dramak/"
+      ],
+      "monster": {
+        "id": 3476,
+        "equivalentIds": [
+          3476
+        ],
+        "page": "https://api.dofusdb.fr/monsters/3476",
+        "dungeons": [
+          "Théâtre de Dramak"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1019.png",
+        "image": "/assets/bestiaire/boss/dofus-3476.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 1928,
+        "reused": false,
+        "sha256": "b93309d956ae9c18e87afff89683155e91cb1e6b50d4ecfbb42211ae097ea118"
+      }
+    },
+    {
+      "key": "boss-mansot-royal",
+      "title": "Mansot Royal",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île de Frigost",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Mansot_Royal",
+        "https://dofus-rp.fandom.com/fr/wiki/Mansots"
+      ],
+      "monster": {
+        "id": 2848,
+        "equivalentIds": [
+          2848
+        ],
+        "page": "https://api.dofusdb.fr/monsters/2848",
+        "dungeons": [
+          "Excavation du Mansot Royal"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/769.png",
+        "image": "/assets/bestiaire/varietes/mansot-royal.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 9606,
+        "reused": true,
+        "sha256": "a1aa5453a6e861c4c7e10d0b4cce5a40fda772416666e98a5d99b49487e7ea6e"
+      }
+    },
+    {
+      "key": "boss-mawabouaino",
+      "title": "Mawabouaino",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île de Pwâk",
+      "narrativeSources": [
+        "https://www.dofutheque.com/fonderie-des-waddicts",
+        "https://guidedofus.com/v2/chocomagie-contre-chocomancie",
+        "https://api.dofusdb.fr/items/20815",
+        "https://api.dofusdb.fr/items/20820"
+      ],
+      "monster": {
+        "id": 5653,
+        "equivalentIds": [
+          5653
+        ],
+        "page": "https://api.dofusdb.fr/monsters/5653",
+        "dungeons": [
+          "Fonderie des Waddicts"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1841.png",
+        "image": "/assets/bestiaire/boss/dofus-5653.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 5136,
+        "reused": false,
+        "sha256": "142ee2348011ef4748478fb59904ee07bf28125b65bbb3377048e035b65d2697"
+      }
+    },
+    {
+      "key": "boss-merkator",
+      "title": "Merkator",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Baie de Sufokia",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Merkator",
+        "https://api.dofusdb.fr/items/14864",
+        "https://api.dofusdb.fr/items/14865"
+      ],
+      "monster": {
+        "id": 3534,
+        "equivalentIds": [
+          3534
+        ],
+        "page": "https://api.dofusdb.fr/monsters/3534",
+        "dungeons": [
+          "Aquadôme de Merkator"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1054.png",
+        "image": "/assets/bestiaire/boss/dofus-3534.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 13008,
+        "reused": false,
+        "sha256": "547e71d57e38d0307ac1b35685feae085bd23ce862d7f942d2075a141762bf5b"
+      }
+    },
+    {
+      "key": "boss-papa-nowel",
+      "title": "Papa Nowel",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île de Nowel",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Les_Chants_de_Nowel"
+      ],
+      "monster": {
+        "id": 872,
+        "equivalentIds": [
+          872
+        ],
+        "page": "https://api.dofusdb.fr/monsters/872",
+        "dungeons": [
+          "Caverne de Nowel"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/487.png",
+        "image": "/assets/bestiaire/boss/dofus-872.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 9442,
+        "reused": false,
+        "sha256": "c7d8f92010caffc91e6d86d325853636c04e4b34d00b7bc4682cd6d69625e29e"
+      }
+    },
+    {
+      "key": "boss-pere-fwetar",
+      "title": "Père Fwetar",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île de Nowel",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Les_Chants_de_Nowel"
+      ],
+      "monster": {
+        "id": 1194,
+        "equivalentIds": [
+          1194
+        ],
+        "page": "https://api.dofusdb.fr/monsters/1194",
+        "dungeons": [
+          "Maison du Papa Nowel"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/651.png",
+        "image": "/assets/bestiaire/boss/dofus-1194.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 9260,
+        "reused": false,
+        "sha256": "327ddae964b3bdfba76f76acca59cf379408fc94d241bd7e153b2f7290857f47"
+      }
+    },
+    {
+      "key": "boss-pere-ver",
+      "title": "Père Ver",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Saharach",
+      "narrativeSources": [
+        "https://www.dofuspourlesnoobs.com/le-mystere-des-vers.html",
+        "https://www.dofuspourlesnoobs.com/boyau-du-pere-ver.html",
+        "https://api.dofusdb.fr/items/18568"
+      ],
+      "monster": {
+        "id": 4726,
+        "equivalentIds": [
+          4726
+        ],
+        "page": "https://api.dofusdb.fr/monsters/4726",
+        "dungeons": [
+          "Boyau du Père Ver"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1533.png",
+        "image": "/assets/bestiaire/boss/dofus-4726.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 5490,
+        "reused": false,
+        "sha256": "dc61578c23d6ae1c2ece6c8a1fc910f48b4f4215fb4bdab406f9fb32204e4d83"
+      }
+    },
+    {
+      "key": "boss-pounicheur",
+      "title": "Pounicheur",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Ecaflipus",
+      "narrativeSources": [
+        "https://api.dofusdb.fr/items/17614",
+        "https://dofus.jeuxonline.info/article/14670/miausolee-pounicheur"
+      ],
+      "monster": {
+        "id": 4278,
+        "equivalentIds": [
+          4278
+        ],
+        "page": "https://api.dofusdb.fr/monsters/4278",
+        "dungeons": [
+          "Miausolée du Pounicheur"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1351.png",
+        "image": "/assets/bestiaire/boss/dofus-4278.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 9960,
+        "reused": false,
+        "sha256": "78fe0f36fe97fba29baf5f074a94068b27ab2b552ac1d8870afebf46e8581098"
+      }
+    },
+    {
+      "key": "boss-pretresse-de-kao",
+      "title": "Prêtresse de Kao",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île de Pwâk",
+      "narrativeSources": [
+        "https://www.dofuspourlesnoobs.com/le-cas-kao.html",
+        "https://www.dofuserie.com/donjons/temple-du-dieu-kao/",
+        "https://api.dofusdb.fr/items/20914"
+      ],
+      "monster": {
+        "id": 5666,
+        "equivalentIds": [
+          5666
+        ],
+        "page": "https://api.dofusdb.fr/monsters/5666",
+        "dungeons": [
+          "Temple du dieu Kao"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1846.png",
+        "image": "/assets/bestiaire/boss/dofus-5666.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 6828,
+        "reused": false,
+        "sha256": "5c998492f063da34fb75fbfbda5874f3c68cdd95d3d8a38b209a8b9cfbd1d2de"
+      }
+    },
+    {
+      "key": "boss-professeur-xa",
+      "title": "Professeur Xa",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île de Frigost",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Professeur_Xa",
+        "https://dofus-rp.fandom.com/fr/wiki/Kolosso"
+      ],
+      "monster": {
+        "id": 2992,
+        "equivalentIds": [
+          2992
+        ],
+        "page": "https://api.dofusdb.fr/monsters/2992",
+        "dungeons": [
+          "Cavernes du Kolosso"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/853.png",
+        "image": "/assets/bestiaire/varietes/professeur-xa.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 8524,
+        "reused": true,
+        "sha256": "09f9a54293e5fb4a7c040bc6fd8e6d2f66f11a8e0e2114ab0f47dcb665419a4c"
+      }
+    },
+    {
+      "key": "boss-reine-amirukam",
+      "title": "Reine Amirukam",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Wukin et Wukang",
+      "narrativeSources": [
+        "https://www.dofuspourlesnoobs.com/deux-souffles-une-inspiration.html"
+      ],
+      "monster": {
+        "id": 6478,
+        "equivalentIds": [
+          6478,
+          6496
+        ],
+        "page": "https://api.dofusdb.fr/monsters/6478",
+        "dungeons": [
+          "Souvenir d'Imagiro"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/2127.png",
+        "image": "/assets/bestiaire/boss/dofus-6478.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 3042,
+        "reused": false,
+        "sha256": "3276b7ed630bc6fd9f59c47440ede094c8eaa46e044c7e7dd4513cb3c7d8977c"
+      }
+    },
+    {
+      "key": "boss-roi-imagami",
+      "title": "Roi Imagami",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Wukin et Wukang",
+      "narrativeSources": [
+        "https://api.dofusdb.fr/items/23963",
+        "https://www.dofuserie.com/quetes/deux-souffles-une-inspiration/"
+      ],
+      "monster": {
+        "id": 6472,
+        "equivalentIds": [
+          6472,
+          6490
+        ],
+        "page": "https://api.dofusdb.fr/monsters/6472",
+        "dungeons": [
+          "Mémoire d'Orukam"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/2121.png",
+        "image": "/assets/bestiaire/boss/dofus-6472.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 8108,
+        "reused": false,
+        "sha256": "f877e2a05f037857d259c8c7f106ab6feb54aaa4ffbf6057a2bf803f8ec1cfaf"
+      }
+    },
+    {
+      "key": "boss-sapik",
+      "title": "Sapik",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île de Nowel",
+      "narrativeSources": [
+        "https://www.dofuspourlesnoobs.com/donjon-de-nowel.html",
+        "https://dofus.jeuxonline.info/actualite/51800/dofus-touch-ultime-mission-nicolas"
+      ],
+      "monster": {
+        "id": 1179,
+        "equivalentIds": [
+          1179
+        ],
+        "page": "https://api.dofusdb.fr/monsters/1179",
+        "dungeons": [
+          "Donjon de Nowel"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/476.png",
+        "image": "/assets/bestiaire/boss/dofus-1179.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 8204,
+        "reused": false,
+        "sha256": "6d788d248633eaa696aff588292ca81dd15a4c1aec3f518d21a080117c3e8f9d"
+      }
+    },
+    {
+      "key": "boss-shihan",
+      "title": "Shihan",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île de Pandala",
+      "narrativeSources": [
+        "https://www.dofuserie.com/quetes/l-equilibre-des-forces/",
+        "https://dofus.jeuxonline.info/article/14905/dojo-vent-hanshi-shihan"
+      ],
+      "monster": {
+        "id": 6204,
+        "equivalentIds": [
+          6204
+        ],
+        "page": "https://api.dofusdb.fr/monsters/6204",
+        "dungeons": [
+          "Dojo du Vent"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/2036.png",
+        "image": "/assets/bestiaire/boss/dofus-6204.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 9660,
+        "reused": false,
+        "sha256": "9c5ff032abeb27794d2a28b976e14167af986f1af737d2a2c77b655889b6fb09"
+      }
+    },
+    {
+      "key": "boss-silf-le-rasboul-majeur",
+      "title": "Silf le Rasboul Majeur",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île d'Otomaï",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Silf%2C_le_Rasboul_Majeur",
+        "https://api.dofusdb.fr/items/8798"
+      ],
+      "monster": {
+        "id": 1071,
+        "equivalentIds": [
+          1071
+        ],
+        "page": "https://api.dofusdb.fr/monsters/1071",
+        "dungeons": [
+          "Goulet du Rasboul"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/595.png",
+        "image": "/assets/bestiaire/boss/dofus-1071.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 6880,
+        "reused": false,
+        "sha256": "11d6a4ea2da011ced20baa114caceeacf1104aa76637c1828fe648c4782f89d8"
+      }
+    },
+    {
+      "key": "boss-skeunk",
+      "title": "Skeunk",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Montagne des Koalaks",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Skeunk"
+      ],
+      "monster": {
+        "id": 780,
+        "equivalentIds": [
+          780
+        ],
+        "page": "https://api.dofusdb.fr/monsters/780",
+        "dungeons": [
+          "Repaire de Skeunk"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/431.png",
+        "image": "/assets/bestiaire/boss/dofus-780.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 7624,
+        "reused": false,
+        "sha256": "3abda8dc06ca0371b1afffc99d52e99148076b08fbc9202a2c6c23e4097c2265"
+      }
+    },
+    {
+      "key": "boss-sphincter-cell",
+      "title": "Sphincter Cell",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Amakna",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Sphincter_Cell"
+      ],
+      "monster": {
+        "id": 943,
+        "equivalentIds": [
+          943
+        ],
+        "page": "https://api.dofusdb.fr/monsters/943",
+        "dungeons": [
+          "Repaire de Sphincter Cell"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/523.png",
+        "image": "/assets/bestiaire/boss/dofus-943.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 9904,
+        "reused": false,
+        "sha256": "85541c02d6f95e94cb4bc18a976967b3278eb44ed55bf9104d4323b037e193e1"
+      }
+    },
+    {
+      "key": "boss-supervizoeuf",
+      "title": "Supervizœuf",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Osavora",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Superviz%C5%93uf",
+        "https://api.dofusdb.fr/items/31533"
+      ],
+      "monster": {
+        "id": 8052,
+        "equivalentIds": [
+          8052
+        ],
+        "page": "https://api.dofusdb.fr/monsters/8052",
+        "dungeons": [
+          "Poste de contrôle du Supervizœuf"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/2507.png",
+        "image": "/assets/bestiaire/boss/dofus-8052.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 10420,
+        "reused": false,
+        "sha256": "33cb61cff0adf305abeef4c3f4281ee494cc0efa8e23e79e1a654a86d010c9b9"
+      }
+    },
+    {
+      "key": "boss-tanukoui-san",
+      "title": "Tanukouï San",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île de Pandala",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Tanukou%C3%AF_San",
+        "https://dofus-rp.fandom.com/fr/wiki/Tanuki"
+      ],
+      "monster": {
+        "id": 6218,
+        "equivalentIds": [
+          6218
+        ],
+        "page": "https://api.dofusdb.fr/monsters/6218",
+        "dungeons": [
+          "Atelier du Tanukouï San"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/2040.png",
+        "image": "/assets/bestiaire/boss/dofus-6218.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 10020,
+        "reused": false,
+        "sha256": "7795555bf621bdbb4d3aaf84c96f9c994610b6ad992360fbfba69ecf7715a6bb"
+      }
+    },
+    {
+      "key": "boss-tengu-givrefoux",
+      "title": "Tengu Givrefoux",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île de Frigost",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Tengu_Givrefoux",
+        "https://dofus-rp.fandom.com/fr/wiki/Village_enseveli"
+      ],
+      "monster": {
+        "id": 2967,
+        "equivalentIds": [
+          2967
+        ],
+        "page": "https://api.dofusdb.fr/monsters/2967",
+        "dungeons": [
+          "Tanière Givrefoux"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/840.png",
+        "image": "/assets/bestiaire/varietes/tengu-givrefoux.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 8222,
+        "reused": true,
+        "sha256": "d6893a619de2fab4e457850163f213c4b77150775989edaa5ea5b5e5b1418cfe"
+      }
+    },
+    {
+      "key": "boss-torkelonia",
+      "title": "Torkélonia",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Archipel des Écailles",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Tork%C3%A9lonia",
+        "https://api.dofusdb.fr/items/21207"
+      ],
+      "monster": {
+        "id": 5806,
+        "equivalentIds": [
+          5806
+        ],
+        "page": "https://api.dofusdb.fr/monsters/5806",
+        "dungeons": [
+          "Sanctuaire de Torkélonia"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1903.png",
+        "image": "/assets/bestiaire/boss/dofus-5806.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 10936,
+        "reused": false,
+        "sha256": "7e7a13986700560baeeeeb5d1bc2b91028325b796534be4f2932528c13212026"
+      }
+    },
+    {
+      "key": "boss-tournesol-affame",
+      "title": "Tournesol Affamé",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Astrub",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Tournesol_Affam%C3%A9"
+      ],
+      "monster": {
+        "id": 799,
+        "equivalentIds": [
+          799,
+          7796
+        ],
+        "page": "https://api.dofusdb.fr/monsters/799",
+        "dungeons": [
+          "Grange du Tournesol Affamé"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/445.png",
+        "image": "/assets/bestiaire/boss/dofus-799.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 9060,
+        "reused": false,
+        "sha256": "a4f79f26f2dbc70d225b33bcd5c168d5850ab8417e83d4eb04f41bccb98747d0"
+      }
+    },
+    {
+      "key": "boss-toxoliath",
+      "title": "Toxoliath",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Srambad",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Toxoliath",
+        "https://api.dofusdb.fr/items/15451"
+      ],
+      "monster": {
+        "id": 3752,
+        "equivalentIds": [
+          3752
+        ],
+        "page": "https://api.dofusdb.fr/monsters/3752",
+        "dungeons": [
+          "Cave du Toxoliath"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1166.png",
+        "image": "/assets/bestiaire/boss/dofus-3752.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 12580,
+        "reused": false,
+        "sha256": "50bdccacdea7cc9cd779be18ed7b3d07411308b804b8a5354d7b3ba7f3363fd4"
+      }
+    },
+    {
+      "key": "boss-tynrils",
+      "title": "Tynrils",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île d'Otomaï",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Tynril",
+        "https://www.dofuspourlesnoobs.com/laboratoire-du-tynril.html",
+        "https://api.dofusdb.fr/items/8916",
+        "https://api.dofusdb.fr/items/8777"
+      ],
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/596.png",
+        "image": "/assets/bestiaire/boss/dofus-1087.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 6094,
+        "reused": false,
+        "sha256": "3524bc76786211c9e2b901c802785aadfda99999b4300302945673b84aff6f8f"
+      },
+      "monsters": [
+        {
+          "id": 1087,
+          "equivalentIds": [
+            1087
+          ],
+          "page": "https://api.dofusdb.fr/monsters/1087",
+          "dungeons": [
+            "Laboratoire du Tynril"
+          ],
+          "name": "Tynril Ahuri",
+          "illustration": {
+            "sourceImage": "https://api.dofusdb.fr/img/monsters/596.png",
+            "image": "/assets/bestiaire/boss/dofus-1087.webp",
+            "format": "webp",
+            "width": 128,
+            "height": 128,
+            "alpha": true,
+            "bytes": 6094,
+            "reused": false,
+            "sha256": "3524bc76786211c9e2b901c802785aadfda99999b4300302945673b84aff6f8f"
+          }
+        },
+        {
+          "id": 1072,
+          "equivalentIds": [
+            1072
+          ],
+          "page": "https://api.dofusdb.fr/monsters/1072",
+          "dungeons": [
+            "Laboratoire du Tynril"
+          ],
+          "name": "Tynril Consterné",
+          "illustration": {
+            "sourceImage": "https://api.dofusdb.fr/img/monsters/596.png",
+            "image": "/assets/bestiaire/boss/dofus-1072.webp",
+            "format": "webp",
+            "width": 128,
+            "height": 128,
+            "alpha": true,
+            "bytes": 6094,
+            "reused": false,
+            "sha256": "3524bc76786211c9e2b901c802785aadfda99999b4300302945673b84aff6f8f"
+          }
+        },
+        {
+          "id": 1085,
+          "equivalentIds": [
+            1085
+          ],
+          "page": "https://api.dofusdb.fr/monsters/1085",
+          "dungeons": [
+            "Laboratoire du Tynril"
+          ],
+          "name": "Tynril Déconcerté",
+          "illustration": {
+            "sourceImage": "https://api.dofusdb.fr/img/monsters/596.png",
+            "image": "/assets/bestiaire/boss/dofus-1085.webp",
+            "format": "webp",
+            "width": 128,
+            "height": 128,
+            "alpha": true,
+            "bytes": 6094,
+            "reused": false,
+            "sha256": "3524bc76786211c9e2b901c802785aadfda99999b4300302945673b84aff6f8f"
+          }
+        },
+        {
+          "id": 1086,
+          "equivalentIds": [
+            1086
+          ],
+          "page": "https://api.dofusdb.fr/monsters/1086",
+          "dungeons": [
+            "Laboratoire du Tynril"
+          ],
+          "name": "Tynril Perfide",
+          "illustration": {
+            "sourceImage": "https://api.dofusdb.fr/img/monsters/596.png",
+            "image": "/assets/bestiaire/boss/dofus-1086.webp",
+            "format": "webp",
+            "width": 128,
+            "height": 128,
+            "alpha": true,
+            "bytes": 6094,
+            "reused": false,
+            "sha256": "3524bc76786211c9e2b901c802785aadfda99999b4300302945673b84aff6f8f"
+          }
+        }
+      ]
+    },
+    {
+      "key": "boss-venerable-endormi",
+      "title": "Vénérable Endormi",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Osavora",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/V%C3%A9n%C3%A9rable_endormi"
+      ],
+      "monster": {
+        "id": 8047,
+        "equivalentIds": [
+          8047
+        ],
+        "page": "https://api.dofusdb.fr/monsters/8047",
+        "dungeons": [
+          "Breuil du Vénérable"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/2488.png",
+        "image": "/assets/bestiaire/boss/dofus-8047.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 10572,
+        "reused": false,
+        "sha256": "e669531cd83bd788568e2cb15ebc3806ab369e6d7c673ce8140d87b08addba15"
+      }
+    },
+    {
+      "key": "boss-vortex",
+      "title": "Vortex",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Xélorium",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Vortex",
+        "https://dofus-rp.fandom.com/fr/wiki/X%C3%A9lorium",
+        "https://www.dofuspourlesnoobs.com/la-veacuteriteacute-est-au-fond-du-puits.html"
+      ],
+      "monster": {
+        "id": 3835,
+        "equivalentIds": [
+          3835
+        ],
+        "page": "https://api.dofusdb.fr/monsters/3835",
+        "dungeons": [
+          "Œil de Vortex"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1208.png",
+        "image": "/assets/bestiaire/boss/dofus-3835.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 10948,
+        "reused": false,
+        "sha256": "60c736bcb6bc7d6b82c906223c4a1db49c470bfbbfd3c48c24348149ff9e8130"
+      }
+    },
+    {
+      "key": "boss-wa-wobot",
+      "title": "Wa Wobot",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Île des Wabbits",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Wobots",
+        "https://dofus-rp.fandom.com/fr/wiki/Wa_wabbit"
+      ],
+      "monster": {
+        "id": 3460,
+        "equivalentIds": [
+          3460
+        ],
+        "page": "https://api.dofusdb.fr/monsters/3460",
+        "dungeons": [
+          "Terrier du Wa Wabbit"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1006.png",
+        "image": "/assets/bestiaire/boss/dofus-3460.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 10202,
+        "reused": false,
+        "sha256": "f39de75400de3d797d005111a4c17622ff5f480afae5e6f1e0079627f634b0b7"
+      }
+    },
+    {
+      "key": "boss-xlii",
+      "title": "XLII",
+      "mode": "boss",
+      "era": "dofus",
+      "location": "Xélorium",
+      "narrativeSources": [
+        "https://dofus-rp.fandom.com/fr/wiki/XLII",
+        "https://dofus-rp.fandom.com/fr/wiki/X%C3%A9lorium"
+      ],
+      "monster": {
+        "id": 3849,
+        "equivalentIds": [
+          3849
+        ],
+        "page": "https://api.dofusdb.fr/monsters/3849",
+        "dungeons": [
+          "Horologium de XLII"
+        ]
+      },
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1222.png",
+        "image": "/assets/bestiaire/boss/dofus-3849.webp",
+        "format": "webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "bytes": 11130,
+        "reused": false,
+        "sha256": "a08e73ad6b903bd3ae0d2eb282178e78dbc4474fdd9998905d37c543695f8493"
+      }
+    }
+  ]
+}

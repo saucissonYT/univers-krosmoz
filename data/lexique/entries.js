@@ -9,6 +9,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "A",
     "title": "Abraknelle",
+    "image": "/assets/bestiaire/boss/abraknelle.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "L'Abraknelle est une imposante créature vivant dans le Donjon des Abraknes, au cœur de la Forêt d'Astrub. Elle règne sur ce repaire où se côtoient Araknes et Abraknydes."
@@ -16,6 +17,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "A",
     "title": "Abraknyde",
+    "image": "/assets/bestiaire/monstres/abraknyde.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Créatures végétales et sylvestres ressemblant à des arbres vivants, profondément liées aux forêts du Monde des Douze. Protecteurs agressifs de la nature, ils attaquent quiconque menace leur territoire et comptent parmi les êtres les plus anciens des terres sauvages."
@@ -23,6 +25,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "A",
     "title": "Abraknyde Ancestral",
+    "image": "/assets/bestiaire/boss/abraknyde-ancestral.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "L'Abraknyde Ancestral est le gardien du Domaine Ancestral et l'un des plus anciens habitants de la forêt des Abraknydes. Considéré comme le plus vieux magicien de la forêt, il possède une connaissance immense des lieux et de leurs secrets."
@@ -30,6 +33,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "A",
     "title": "Abysses de Sufokia",
+    "image": "/assets/regions/abysses-sufokia/abysses-sufokia.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Sous le Palais de Sufokia s'étendent les Abysses de Sufokia, un immense territoire englouti dissimulé dans les profondeurs de la Mer d'Asse. Longtemps inaccessibles aux habitants du Monde des Douze, ces fonds marins abritent des cités englouties, des créatures abyssales et les vestiges de l'ancienne civilisation steamer."
@@ -37,6 +41,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "A",
     "title": "Agonie la Déterrée",
+    "image": "/assets/bestiaire/boss/agonie.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Agonie la Déterrée est une puissante nécromancienne qui règne au sommet de la Tour Minérale. Elle est notamment connue pour être la mère de Raval, Protecteur du mois de Septange, et pour ses recherches autour de la nécromancie."
@@ -44,6 +49,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "A",
     "title": "Almanax",
+    "image": "/assets/almanax/almanax-symbol-original-cut.webp",
     "category": "objets",
     "type": "Objets",
     "description": "Calendrier sacré du Krosmoz rythmé par les Protecteurs des Mois et les offrandes dédiées aux divinités. Chaque jour y possède sa propre bénédiction, ses croyances et ses événements, faisant de l’Almanax un pilier spirituel et culturel du Monde des Douze."
@@ -51,6 +57,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "A",
     "title": "Amakna",
+    "image": "/assets/regions/amakna/amakna.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Une des quatre grandes nations du Monde des Douze, réputée pour ses terres fertiles, ses villages paisibles et son importance historique. Berceau de nombreuses aventures et foyer de lieux emblématiques comme le village natal de Yugo, Amakna demeure une puissance centrale malgré les bouleversements du Chaos d’Ogrest."
@@ -58,6 +65,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "A",
     "title": "Arakne",
+    "image": "/assets/bestiaire/monstres/arakne.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Araignées géantes présentes dans de nombreuses régions du Monde des Douze, connues pour ses toiles, son venin et son agressivité envers les aventuriers. Certaines variétés, comme l’Arakne Majeure ou l’Araknawa, comptent parmi les créatures les plus redoutées des terres sauvages du Monde des Douze."
@@ -72,6 +80,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "A",
     "title": "Arbre des Vagabonds",
+    "image": "/assets/regions/arbre-vagabonds/arbre-vagabonds.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Perdu au cœur de l'Éther se dresse l'Arbre des Vagabonds, un immense Kaliptus servant de refuge et de point de repos aux voyageurs parcourant les dimensions et les routes du Krosmoz."
@@ -79,6 +88,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "A",
     "title": "Archipel de Valonia",
+    "image": "/assets/regions/archipel-valonia/archipel-valonia.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Ensemble d’îles né de la destruction de l’ancienne Valonia après la chute d’une gigantesque lance céleste. Berceau des premiers Forgelances et marqué par les prophéties de l’Eliocalypse, l’archipel abrite notamment Albuera, devenue l’un des principaux bastions du Serment."
@@ -86,6 +96,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "A",
     "title": "Archipel de Vulkania",
+    "image": "/assets/regions/vulkania/vulkania.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "L'Archipel de Vulkania est une destination exotique ouverte uniquement durant la période estivale, entre Joullier et Fraouctor, sous la supervision de l'Agence Touriste. Cet archipel volcanique est réputé pour ses plages tropicales, ses installations scientifiques et ses zones sauvages dominées par une intense activité volcanique."
@@ -93,6 +104,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "A",
     "title": "Armutin",
+    "image": "/assets/bestiaire/monstres/armutin.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Armutins sont des armures vivantes créées par Missiz Frizz après la glaciation de Frigost. Derrière leurs imposantes carapaces métalliques ne se cachent ni soldats ni automates, mais les âmes de Frigostiens disparus lors de l'hiver éternel."
@@ -100,6 +112,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "A",
     "title": "Astrub",
+    "image": "/assets/regions/astrub/astrub.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Cité emblématique du Monde des Douze, réputée pour son artisanat, son commerce et son héritage lié au mercenariat. Point de passage des nouveaux Incarnés autrefois spirituel, elle est désormais un symbole d’indépendance face aux dieux, demeurant un carrefour culturel majeur reliant les différentes contrées du Monde des Douze."
@@ -114,6 +127,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Barberyl Clochecuivre",
+    "image": "/assets/bestiaire/boss/barberyl-clochecuivre.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Barberyl Clochecuivre est une Nimbos du clan Boutefeu et la cheffe d'une expédition installée sur Ereboria depuis des siècles."
@@ -121,6 +135,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Batofu",
+    "image": "/assets/bestiaire/boss/batofu.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Batofu est le gardien du Donjon des Tofus et un justicier légendaire dévoué à la protection de ses congénères. Toujours masque, il veille sur les Tofus du Monde des Douze et intervient des qu'il estime que ceux-ci sont menacés."
@@ -128,6 +143,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Bellaphones",
+    "image": "/assets/groupes/bellaphones.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Créatures musicales originaires de l’univers de Wakfu, utilisant le son et les vibrations comme principal moyen d’expression et de défense. Leur comportement étrange et leurs chants envoûtants peuvent perturber aussi bien les voyageurs que les créatures alentours. Derrière leur apparence atypique se cache une espèce profondément liée à l’harmonie et aux émotions."
@@ -135,6 +151,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Bibliotemple",
+    "image": "/assets/regions/bibliotemple/bibliotemple.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Sanctuaire consacré aux Mérydes. Il abrite l'une des bibliothèques les plus vastes du Monde des Douze. Le lieu est placé sous la garde de Jenry Hones Sr., membre des disciples d'Otomaï. Il constitue un centre majeur de conservation du savoir et des archives spirituelles."
@@ -142,6 +159,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Bilbyza",
+    "image": "/assets/regions/bilbyza/bilbyza.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Île isolée par le Chaos d’Ogrest où Gelées et survivants développèrent une société entièrement tournée vers la fête et le divertissement. Transformés par la consommation de Grand Glucide, ses habitants hybrides vivent désormais sous l’influence du spectaculaire Show Gelax instauré par l’Empèreur Gelax."
@@ -149,6 +167,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Bitolder",
+    "image": "/assets/bestiaire/monstres/bitolder.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Bitolders sont des créatures légendaires dont l'existence même relève presque du mythe. Autrefois, leur espèce était suffisamment nombreuse pour former un véritable peuple, mais leur histoire fut marquée par une guerre interne particulièrement destructrice."
@@ -156,6 +175,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Bitouf",
+    "image": "/assets/bestiaire/monstres/bitouf.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Étranges créatures vivant principalement sur l’Île d’Otomaï, issues de nombreuses expérimentations et mutations biologiques. Leur apparence difforme cache une grande agressivité ainsi qu’une étonnante capacité d’adaptation à leur environnement. Chaque variété de Bitouf possède des particularités uniques, rendant cette espèce aussi imprévisible que dangereuse."
@@ -163,6 +183,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Rat blanc",
+    "image": "/assets/bestiaire/boss/blanc.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Rat blanc est le gardien des Égouts de Bonta et l'un des plus célèbres représentants du peuple des rats."
@@ -170,6 +191,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Blero",
+    "image": "/assets/bestiaire/monstres/blero.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Bléros étaient autrefois de simples animaux vivant sur l'île de Frigost. Comme de nombreuses espèces adaptées au climat rigoureux de l'île, ils passaient une partie de l'annee en hibernation afin de survivre aux périodes les plus froides."
@@ -177,6 +199,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Blop Multicolore Royal",
+    "image": "/assets/bestiaire/boss/blop-multicolore-royal.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Blop Multicolore Royal est le gardien du Donjon des Blops, dont l'entrée se situe à l'ouest du lac de Cania."
@@ -184,6 +207,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Blops",
+    "image": "/assets/bestiaire/monstres/blop.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Étranges créatures végétales et gélatineuses vivant en colonies au cœur de leur territoire. Chaque variété possède une affinité élémentaire propre, leur donnant des couleurs et capacités différentes. Sous leur allure rebondissante et maladroite, les Blops peuvent rapidement submerger les aventuriers imprudents par leur nombre."
@@ -191,6 +215,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Bonta",
+    "image": "/assets/regions/bonta/bonta.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Grande cité blanche du Monde des Douze, réputée pour son attachement à la justice, à l’ordre et à la lumière. Centre politique et militaire majeur, elle s’oppose depuis des siècles à Brâkmar tout en demeurant un symbole d’espoir et de prospérité pour de nombreux Douziens."
@@ -198,6 +223,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Bontariens",
+    "image": "/assets/groupes/bontariens.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Les Bontariens sont les habitants de Bonta, la cité blanche du Monde des Douze. Fondée par Jiva, Ménalt et Pouchecot après la défaite des forces démoniaques de Rushu, Bonta s'est construite autour d'un idéal de justice, d'ordre et de protection des peuples."
@@ -205,6 +231,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Boo",
+    "image": "/assets/bestiaire/monstres/boo.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Boos sont d'étranges créatures constituées de boue vivante que l'on rencontre dans certaines zones humides du Monde des Douze."
@@ -212,6 +239,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Boostache",
+    "image": "/assets/bestiaire/boss/boostache.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Boostache est un fantôme qui hante la Maison Fantôme de la Foire du Trool. Figure emblématique de cette attraction, il rôde dans les couloirs obscurs du bâtiment et contribue à la réputation inquiétante des lieux auprès des visiteurs."
@@ -226,6 +254,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Bouftou",
+    "image": "/assets/bestiaire/monstres/bouftou.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Créature ovine très laineuse et emblématique du Monde des Douze, élevée autant pour sa laine que pour sa viande. Présents dans de nombreuses régions comme Tainéla, ou le domaine sauvage, les bouftous existent sous plusieurs formes et comptent parmi les monstres les plus connus des aventuriers du Monde des Douze."
@@ -233,6 +262,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Bouftou Royal",
+    "image": "/assets/bestiaire/boss/bouftou-royal.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Bouftou Royal est le chef des troupeaux de Bouftous de Tainéla et règne sur la bergerie de Rotabla. Autrefois soumis aux bergers de la région, lui et ses congénères finirent par se rebeller contre le Berger Triste afin de prendre le contrôle des lieux."
@@ -240,6 +270,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Boulepique",
+    "image": "/assets/bestiaire/monstres/boulepique.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Boulepiques sont des animaux que l'on rencontre dans les étendues désertiques de Saharach."
@@ -247,6 +278,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Brâkmar",
+    "image": "/assets/regions/brakmar/brakmar.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Cité sombre et industrielle du Monde des Douze, forgée dans les flammes, le métal et les ambitions dévorantes. Rivale historique de Bonta, elle valorise la puissance, la liberté et la survie dans un environnement marqué par les conflits, les intrigues et les influences démoniaques."
@@ -254,6 +286,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Brâkmariens",
+    "image": "/assets/groupes/brakmariens.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Les Brâkmariens sont les habitants de Brâkmar, la cité pourpre fondée par Djaul et Brumaire au cours de l'invasion démoniaque menée par Rushu. Héritiers d'une nation née dans le feu de la guerre, ils ont développé une société où la puissance, l'ambition et la domination occupent une place centrale."
@@ -261,6 +294,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Brikolereux",
+    "image": "/assets/bestiaire/monstres/brikolereux.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Brikolereux sont des automates de bois créés par Sylargh durant les travaux de construction de la Clepsydre du Comte Harebourg. Dotes d'une remarquable ingéniosité mécanique, ils furent conçus pour assister les artisans mobilises sur ce gigantesque chantier."
@@ -268,6 +302,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Bwork",
+    "image": "/assets/bestiaire/monstres/bwork.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Peuple brutal et désorganisé vivant principalement dans les zones sauvages et reculées du Monde des Douze. Reconnaissables à leur langage déformé, leur culture guerrière et leurs campements chaotiques, les Bworks survivent grâce aux pillages, aux combats et à leur force physique."
@@ -275,6 +310,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Bworker",
+    "image": "/assets/bestiaire/boss/bworker.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Bworker est le chef suprême des Bworks et l'une des figures les plus célèbres de son peuple."
@@ -282,6 +318,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "B",
     "title": "Bworkette",
+    "image": "/assets/bestiaire/boss/bworkette.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "La Bworkette est la gardienne du Donjon des Bworks et la dirigeante du village des Bworks. Belle-sœur du Bworker, elle hérita du commandement de la tribu lorsque celui-ci quitta le village pour s'installer dans les landes de Sidimote."
@@ -289,6 +326,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Cacterre",
+    "image": "/assets/bestiaire/monstres/cacterre.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Créatures végétales vivant dans les régions arides et désertiques du Monde des Douze, notamment à Saharach. Recouverts d’épines et parfaitement adaptés aux climats extrêmes, ils attaquent quiconque s’aventure sur leur territoire. Malgré leur apparence immobile, les Cacterres peuvent se révéler particulièrement résistants et dangereux lorsqu’ils surgissent du sable."
@@ -296,6 +334,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Cavaliers de l'Eliocalypse",
+    "image": "/assets/groupes/cavaliers-eliocalypse.webp",
     "category": "entites",
     "type": "Entités",
     "description": "Les Cavaliers de l'Eliocalypse ne sont pas de simples conquérants venus imposer leur loi au Monde des Douze : ils incarnent ses faiblesses, ses peurs et ses pulsions les plus sombres. Guerre, Misère, Corruption et Servitude existaient presque avant d'avoir un visage, comme quatre consciences anciennes nourries par les souffrances, les ambitions et l'égoïsme des Douziens."
@@ -303,6 +342,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Centoror",
+    "image": "/assets/bestiaire/monstres/centoror.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Centorors sont des créatures mi-homme mi-cheval autrefois dirigées par le légendaire Menalt. Guerriers fiers et loyaux, ils combattirent sous sa bannière jusqu'à la bataille de l'Aurore Pourpre, un affrontement décisif au cours duquel leur chef trouva la mort."
@@ -310,6 +350,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Chacha",
+    "image": "/assets/bestiaire/monstres/chacha-cadre.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Félin emblématique du Monde des Douze, apprécié pour son agilité, sa curiosité et son tempérament parfois espiègle. Très proches des aventuriers et des disciples d’Ecaflip, les chachas existent sous de nombreuses variétés et accompagnent fréquemment les voyageurs."
@@ -317,6 +358,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Chafer",
+    "image": "/assets/bestiaire/monstres/chafer.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Chafers sont les squelettes réanimés de Douziens revenus à la vie à cause de malédictions, du feu noir ou de puissantes forces obscures liées notamment au dieu Sram. Présents dans la plupart des cimetières du Monde des Douze, ils errent aux côtés de fantômes, vampires et autres créatures de la nuit sous l’autorité de puissants chefs morts-vivants. Utilisés comme soldats à Brâkmar ou victimes de sombres malédictions comme sur l’île de Moon."
@@ -324,6 +366,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Chafer Ronin",
+    "image": "/assets/bestiaire/boss/chafer-ronin.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Chafer Ronin est un puissant Chafer qui règne sur le Donjon des Squelettes et compte parmi les plus redoutables morts-vivants du cimetière d'Amakna."
@@ -331,6 +374,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Chaos d'Ogrest",
+    "image": "/assets/histoire/illustrations/chaos-ogrest.webp",
     "category": "événements",
     "type": "Événements",
     "description": "Cataclysme provoquant la fin de l'ère des Dofus, submergeant une grande partie des terre et tuant d'innombrables douziens."
@@ -345,6 +389,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Château du Comte Harebourg",
+    "image": "/assets/regions/frigost/sous-zone/chateau-du-comte-harebourg.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Immense forteresse dominant le Mont Torrideau et le symbole du pouvoir du Comte Harebourg sur Frigost. Entre les Jardins d’Hiver, les Remparts à Vent et la Tour de la Clepsydre, le château abrite les vestiges des expériences temporelles ayant provoqué la catastrophe du continent glacé."
@@ -352,6 +397,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Chêne Mou",
+    "image": "/assets/bestiaire/boss/chene-mou.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Chêne Mou est le gardien de la clairière qui porte son nom au cœur de la forêt des Abraknydes. Autrefois simple arbre magique, son destin bascula lorsqu'il choisit de se déraciner pour sauver une jeune disciple Sadida nommée Feuille de la noyade."
@@ -359,6 +405,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Chouque",
+    "image": "/assets/bestiaire/boss/le-chouque.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Chouque est un célèbre capitaine pirate qui commande le Perlouze, un navire sillonnant les eaux entourant l'île de Moon. Connu pour son tempérament vindicatif et sa ténacité, il est aujourd'hui condamné à errer sous une forme spectrale avec son équipage."
@@ -366,6 +413,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Chtigre",
+    "image": "/assets/bestiaire/monstres/chtigre.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Chtigres sont de redoutables prédateurs originaires de Pandala. Réputés pour leur puissance, leur agilité et leur férocité, ils figurent parmi les créatures les plus emblématiques de l'île."
@@ -380,6 +428,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Claymomore",
+    "image": "/assets/artefacts/objets/claymomore.webp",
     "category": "armes",
     "type": "Armes",
     "description": "La Claymomore est l’arme du terrible Cire Momore. Selon la notice qui accompagne l’arme, elle est capable de tuer sur le coup toute personne tentant de voler les biens de son propriétaire, avant d’aspirer son âme."
@@ -387,6 +436,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Confrérie du Tofu",
+    "image": "/assets/groupes/confrerie-du-tofu.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "La Confrérie du Tofu est un groupe d'aventuriers légendaires parcourant le Monde des Douze durant l'ère du Wakfu. Réunie autour de Yugo, elle rassemble plusieurs héros issus de peuples différents qui jouent un rôle décisif dans les grands bouleversements du Krosmoz."
@@ -394,6 +444,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Corailleur Magistral",
+    "image": "/assets/bestiaire/boss/corailleur-magistral.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Corailleur Magistral est le gardien de la Grotte Hesque, sur l'île d'Otomaï. Chef des Corailleurs, il représente l'autorité suprême de son peuple et veille sur les profondeurs coralliennes qui servent de refuge à ses congénères."
@@ -401,6 +452,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Corbac",
+    "image": "/assets/bestiaire/monstres/corbac.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Oiseaux de mauvais augure présents dans de nombreuses régions du Monde des Douze, des plaines de Cania aux landes de Sidimote en passant par Kelba. Charognards et opportunistes, ils nichent parfois jusque dans les branches de l’Abraknyde Ancestral. Les plus évolués d’entre eux vivent aux côtés du Maître Corbac, au cœur de son immense bibliothèque ou au sommet de Kelba avec le Corbeau noir."
@@ -408,6 +460,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Corbeau Noir",
+    "image": "/assets/bestiaire/boss/corbeau-noir.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Corbeau Noir est l'identité adoptée par au moins deux célèbres bandits de l'ère du Wakfu."
@@ -415,6 +468,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Crâ",
+    "image": "/assets/groupes/cras.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Disciples de la déesse Crâ, réputés pour leur précision, leur calme et leur maîtrise exceptionnelle du tir à distance. Experts en archerie et en observation, ils privilégient l’agilité, la stratégie et les attaques longues portées pour dominer leurs adversaires."
@@ -429,6 +483,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Craqueleur",
+    "image": "/assets/bestiaire/monstres/craqueleur.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Créature minérale constituée de roche et de pierre vivante, réputée pour sa force colossale et sa résistance exceptionnelle. Présents dans de nombreuses régions du Monde des Douze, les craqueleurs existent sous diverses formes et entretiennent un lien particulier avec les Chuchoteurs et les pouvoirs d’Osamodas."
@@ -436,6 +491,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Craqueleur Légendaire",
+    "image": "/assets/bestiaire/boss/craqueleur-legendaire.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Craqueleur Légendaire est le gardien du Donjon des Craqueleurs et l'un des plus imposants représentants de son espèce."
@@ -443,6 +499,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Crocabulia",
+    "image": "/assets/bestiaire/boss/crocabulia.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Crocabulia est la souveraine des Dragoeufs et la gardienne du Sanctuaire des Dragoeufs. Redoutable dragonne au tempérament autoritaire, elle veille depuis des siècles sur ses protégés et sur les terres qu'ils occupent."
@@ -450,6 +507,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Crocobur",
+    "image": "/assets/artefacts/objets/crocobur.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Crocobur est une épée légendaire forgée par le redoutable Volkaragnar. Sa lame est gravée de runes de protection et sa garde abrite une gemme de résurrection."
@@ -457,6 +515,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Crocodaille",
+    "image": "/assets/bestiaire/monstres/crocodaille.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Redoutables reptiles amphibies vivant dans les marécages, jungles et zones tropicales du Monde des Douze. Rusées et extrêmement agressives, elles chassent aussi bien dans l’eau que sur la terre ferme grâce à leur puissance et leur mâchoire dévastatrice. Leur présence suffit souvent à rendre une région dangereuse pour les voyageurs imprudents."
@@ -464,6 +523,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Crocuzko",
+    "image": "/assets/regions/crocuzko/crocuzko.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Crocuzko est une île énigmatique absente des cartes amaknéennes, dont l'existence relève autant de la légende que du mystère. Selon les récits, elle ne pourrait être atteinte qu'au moyen de portails magiques ou par d'étranges voyages à travers le temps."
@@ -471,6 +531,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Crustorail",
+    "image": "/assets/bestiaire/monstres/crustorail.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Crustorails sont des créatures que l'on rencontre sur la plage de corail de l'île d'Otomaï."
@@ -478,6 +539,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "C",
     "title": "Cwabe Royal",
+    "image": "/assets/bestiaire/boss/cwabe-royal.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Cwabe Royal est le souverain du Château des Cwabes, situé au nord de la Dune Kane, à Sufokia. Entouré de ses congénères, il domine cette population de crustacés et constitue le principal danger du château."
@@ -485,6 +547,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dantinea",
+    "image": "/assets/bestiaire/boss/dantinea.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Dantinea est la gardienne du Palais de Dantinea et la souveraine des Trithons, un peuple des profondeurs marines connu pour ses relations conflictuelles avec ses voisins."
@@ -492,6 +555,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Darkli Moon",
+    "image": "/assets/bestiaire/boss/darkli-moon.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Darkli Moon est la manifestation de la part obscure de Moon, née lors de l'affrontement opposant le célèbre singe aux pirates du Chouque."
@@ -499,6 +563,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Déchireuse",
+    "image": "/assets/bestiaire/boss/la-dechireuse.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "La Déchireuse, de son vrai nom Kilthari, est la gardienne de l'Autel de la Déchireuse au sein de la dimension d'Osavora. Figure respectée parmi les Léosas, elle occupe une place centrale dans les traditions de son peuple."
@@ -513,6 +578,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dimension Obscure",
+    "image": "/assets/regions/dimension-obscure/dimension-obscure.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "La Dimension Obscure est une dimension plongée dans une obscurité permanente, située en marge du Monde des Douze. Cet univers hostile fut choisi comme lieu d'exil par l'alchimiste Ereziah Melkewel afin d'y enfermer sa création : Ombre, une entité jugée bien trop dangereuse pour le reste du Krosmoz."
@@ -527,6 +593,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dofus Argenté",
+    "image": "/assets/artefacts/reliques/dofus-argente.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Le Dofus Argenté est un œuf draconique créé par Rathrosk, le Dragon Gris, à une époque antérieure à l’existence du Monde des Douze."
@@ -534,6 +601,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dofus Cawotte",
+    "image": "/assets/artefacts/reliques/dofus-cawotte.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Le Dofus Cawotte est une fausse relique créée par le Wa Wabbit afin d’attirer les aventuriers dans son royaume."
@@ -541,6 +609,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dofus des Glaces",
+    "image": "/assets/artefacts/reliques/dofus-des-glaces.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Le Dofus des Glaces est un Dofus secondaire associé au froid et au temps, traditionnellement rattaché à Aguabrial sans être confondu avec le véritable Dofus Turquoise primordial."
@@ -555,6 +624,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dofus Ébène",
+    "image": "/assets/artefacts/reliques/dofus-ebene.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Le Dofus Ébène est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon noir Grougalorasalar, il fait partie des six œufs rassemblés dans la Source afin de rendre la vie possible sur le futur Monde des Douze."
@@ -562,6 +632,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dofus Émeraude",
+    "image": "/assets/artefacts/reliques/dofus-emeraude.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Le Dofus Émeraude est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon Aerafal, il appartient aux six œufs rassemblés dans la Source afin de rendre la vie possible sur le futur Monde des Douze."
@@ -569,6 +640,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dofus Forgelave",
+    "image": "/assets/artefacts/reliques/dofus-forgelave.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Le Dofus Forgelave est un authentique œuf de dragon connu pour la chaleur intense qu’il dégage en permanence."
@@ -576,6 +648,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dofus Ivoire",
+    "image": "/assets/artefacts/reliques/dofus-ivoire.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Le Dofus Ivoire est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon blanc Dardondakal, il fait partie des six œufs rassemblés dans la Source afin de permettre au futur Monde des Douze d’accueillir la vie."
@@ -583,6 +656,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dofus Ocre",
+    "image": "/assets/artefacts/reliques/dofus-ocre.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Le Dofus Ocre est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon Terrakourial, il appartient aux six œufs entreposés dans la Source pour terraformer le futur Monde des Douze."
@@ -590,6 +664,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dofus Pourpre",
+    "image": "/assets/artefacts/reliques/dofus-pourpre.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Le Dofus Pourpre est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon Ignemikhal, il fait partie des six œufs dont le Wakfu fut rassemblé dans la Source afin de permettre au monde de renaître."
@@ -597,6 +672,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dofus Tacheté",
+    "image": "/assets/artefacts/reliques/dofus-tachete.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Le Dofus Tacheté est un Dofus lié à Imagirorukam, le dragon protecteur de Pandala. Il rassemble les énergies du Wukin et du Wukang, deux forces intimement liées à l’histoire et à l’équilibre de l’île."
@@ -604,6 +680,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dofus Turquoise",
+    "image": "/assets/artefacts/reliques/dofus-turquoise.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Le Dofus Turquoise est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon Aguabrial, il appartient aux six œufs dont l’énergie fut utilisée dans la Source afin de rendre le futur Monde des Douze habitable."
@@ -611,6 +688,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dofus Vulbis",
+    "image": "/assets/artefacts/reliques/dofus-vulbis.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Le Dofus Vulbis est un Dofus pondu par la dragonne Tylezia à une époque reculée où les hommes vivaient encore dans le Village Primordial et élevaient des Dragœufs. Attirés par la puissance de l’œuf, les habitants tentèrent de s’en emparer, provoquant la colère du dieu Osamodas."
@@ -618,6 +696,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dokoko",
+    "image": "/assets/artefacts/reliques/dokoko.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Le Dokoko est un faux Dofus issu de l’Île de Moon. Il provient directement de l’Arbre de Moon, un immense kokotier sacré entouré de nombreuses légendes chez les Kannibouls."
@@ -625,6 +704,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dolmanax",
+    "image": "/assets/artefacts/reliques/dolmanax.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Le Dolmanax est un Dofus créé par un dragon dont l’identité s’est perdue au fil des âges. Selon la légende, il aurait façonné ces œufs par amour pour un colporteur de calendriers venu jusqu’à sa caverne."
@@ -632,6 +712,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Domaine Sauvage",
+    "image": "/assets/regions/domaine-sauvage/domaine-sauvage.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Immense pâturage préservé où prospèrent Bouftous et Bworks adaptés aux bouleversements du temps. Connu pour ses traditions atypiques comme le Bworkball et ses nombreux mystères, le territoire conserve une nature sauvage particulièrement hostile aux aventuriers."
@@ -639,6 +720,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Domakuro",
+    "image": "/assets/artefacts/reliques/domakuro.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Le Domakuro, également connu sous le nom de Dofus d’encre, est un Dofus issu du dragon Orukam. Né de la séparation du Dofus Tacheté, il représente l’une des deux reliques complémentaires créées lorsque l’âme d’Imagirorukam se divisa."
@@ -646,6 +728,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dopeul",
+    "image": "/assets/bestiaire/monstres/dopeul.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Créatures magiques prenant l’apparence et les capacités des différentes classes du Monde des Douze. Utilisés comme gardiens et partenaires d’entraînement dans les temples de classes, ils permettent aux aventuriers d’affronter une représentation des pouvoirs de chaque disciple divin."
@@ -653,6 +736,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dorigami",
+    "image": "/assets/artefacts/reliques/dorigami.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Le Dorigami, également connu sous le nom de Dofus de papier, est un Dofus issu du dragon Imagiro. Né de la séparation du Dofus Tacheté, il constitue l’une des deux reliques créées lorsque l’âme d’Imagirorukam se divisa."
@@ -660,6 +744,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dostrogo",
+    "image": "/assets/bestiaire/monstres/dostrogo.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Dostrogo est un oiseau appartenant à la famille des dodus et originaire de la Jungle Interdite de l'île de Moon. Cette espèce rare évolue au coeur de l'une des régions les plus sauvages et les plus mystérieuses de l'île, loin des zones frequentees par les aventuriers."
@@ -674,6 +759,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dragodinde",
+    "image": "/assets/bestiaire/monstres/dragodinde.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Montures emblématiques du Monde des Douze, appréciées pour leur rapidité, leur endurance et leurs nombreuses variétés. Élevées depuis des générations, elles accompagnent aussi bien les aventuriers que les armées à travers les continents. Certaines lignées rares possèdent des couleurs et capacités particulièrement convoitées."
@@ -681,6 +767,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dragœufs",
+    "image": "/assets/bestiaire/monstres/dragoeuf.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Créature draconique mystérieuse vivant principalement sur la Presqu’île des Dragœufs. Liés aux Dofus et aux anciens pouvoirs d’Osamodas, les dragœufs sont réputés pour leur agressivité, leur puissance élémentaire et les légendes entourant la naissance du Dofus Vulbis."
@@ -688,6 +775,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dragon Cochon",
+    "image": "/assets/bestiaire/boss/dragon-cochon.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Massif, fantasque et totalement imprévisible, le Dragon Cochon est une créature légendaire à l'apparence singulière, mi-dragon, mi-porcos."
@@ -695,6 +783,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dragons",
+    "image": "/assets/groupes/dragons.webp",
     "category": "entites",
     "type": "Entités",
     "description": "Les dragons comptent parmi les créatures les plus anciennes et les plus puissantes du Krosmoz. Leur histoire remonte aux origines mêmes de l'univers, lorsque le Grand Dragon, incarnation du Feu Noir ou de la Stasis, s'unit à la Grande Déesse Eliatrope."
@@ -702,6 +791,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "E",
     "title": "Ecaflip",
+    "image": "/assets/groupes/ecaflips.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Disciples du dieu Ecaflip, divinité du hasard, de la chance et du jeu. Agiles et imprévisibles, ils combattent en s’appuyant sur la fortune, les coups critiques et le destin, faisant du risque et de l’audace le cœur même de leur philosophie."
@@ -709,6 +799,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "E",
     "title": "Écaflipus",
+    "image": "/assets/regions/ecaflipus/ecaflipus.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Perdue quelque part dans les hauteurs de l'Inglorium se trouve Écaflipus, le royaume chaotique et imprévisible du Dieu Ecaflip. À l'image de son créateur, la dimension entière semble guidée par la chance, les caprices et le jeu."
@@ -716,6 +807,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "E",
     "title": "El Piko",
+    "image": "/assets/bestiaire/boss/el-piko.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "El Piko est le gardien de la Caverne d'El Piko et le chef des Cacterres, un peuple autochtone du désert de Saharach."
@@ -723,6 +815,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "E",
     "title": "El Pochito",
+    "image": "/assets/bestiaire/boss/el-pochito.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "El Pochito est un puissant Trool connu comme le champion de l'Académie Trool. Véritable combattant vedette, il s'est forgé une certaine popularité grâce à ses exploits, au point que ses équipements sont devenus étroitement associés à sa réputation."
@@ -730,6 +823,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "E",
     "title": "Eliacube",
+    "image": "/assets/artefacts/objets/eliacube.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Constitué grâce au cœur du méchasme Orgonax et la technologie eliatrope, cet artefact offre une puissance formidable."
@@ -737,6 +831,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "E",
     "title": "Éliasphère",
+    "image": "/assets/artefacts/reliques/eliasphere.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Le cœur du méchasme Lokus, capable de décupler la puissance de son propriétaire et des personnes en lien avec lui contre le Wakfu vital de la personne qui pioche dans ce pouvoir."
@@ -744,6 +839,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "E",
     "title": "Eliatropes",
+    "image": "/assets/groupes/eliatropes.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Fruits de l'amour de la Déesse Eliatrope et du Grand Dragon, ils sont capables d'utiliser des portails pour se téléporter. Particulièrement à l'aise avec le Wakfu, certains peuvent même matérialiser des armes avec cette énergie. Leur civilisation, aujourd'hui déchue, laisse en héritage les Zaaps, principal moyen de transport des Douziens, et demeure l'un des peuples les plus anciens et les plus mystérieux du Krosmoz."
@@ -758,6 +854,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "E",
     "title": "Éliotropes",
+    "image": "/assets/groupes/eliotropes.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Des êtres nés d'un profond voeu de Yugo de retrouver sa famille lors de l'utilisation des 6 dofus eliatropes. Dispersés à l'aube des temps, les éliotropes maîtrisent les portails de Wakfu et des techniques proches de leur créateur, marqué par la quête d’identité et l’héritage de Yugo, ils vont s'éteindre jusqu'à qu'Oropo ne soit le dernier des éliotropes."
@@ -765,6 +862,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "E",
     "title": "Eniripsa",
+    "image": "/assets/groupes/eniripsas.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Disciples de la déesse Eniripsa, réputés pour leurs pouvoirs de soin, de protection et de régénération. Maîtres des mots magiques et du soutien, ils jouent un rôle essentiel dans l’équilibre et la survie des peuples du Monde des Douze."
@@ -772,6 +870,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "E",
     "title": "Enutrof",
+    "image": "/assets/groupes/enutrofs.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Disciples du dieu Enutrof, célèbres pour leur obsession des richesses, des trésors et des ressources rares. Experts en prospection et en exploration, ils parcourent le Monde des Douze à la recherche de fortunes enfouies et de reliques oubliées."
@@ -779,6 +878,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "E",
     "title": "Énutrosor",
+    "image": "/assets/regions/enutrosor/enutrosor.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Au cœur des Dimensions Divines se cache Énutrosor, l'immense royaume du Dieu Enutrof. Véritable coffre-fort céleste, cette dimension déborde d'or, de kamas et de pierres précieuses à perte de vue, où les montagnes sont faites de richesses et les aventuriers avancent sur des mers d'or étincelantes."
@@ -793,6 +893,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "E",
     "title": "Épée de la Reine des Voleurs",
+    "image": "/assets/artefacts/objets/epee-reine-des-voleurs.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Cette épée vivante appartient à la Reine des Voleurs, souveraine de Srambad. Malgré sa taille imposante, elle reste parfaitement maniable et ne quitte jamais sa propriétaire."
@@ -800,6 +901,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "E",
     "title": "Ereboria",
+    "image": "/assets/regions/ereboria/ereboria.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Île maudite associée à un trésor légendaire convoité depuis des générations. Terre de tragédies, d’éruptions et de tromperies, elle est gardée par Cire Momore, une entité spirituelle condamnant quiconque cherche à s’emparer de son trésor."
@@ -807,6 +909,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "E",
     "title": "Éther",
+    "image": "/assets/regions/ether/ether.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Entre le Plan Astral et le Plan Matériel s'étend l'Éther, aussi appelé le Plan Éthéré. Cet espace mystérieux agit comme une zone de transition où certaines forces du Krosmoz semblent naturellement chercher leur équilibre."
@@ -814,6 +917,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "E",
     "title": "Excarnus",
+    "image": "/assets/bestiaire/boss/excarnus.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Excarnus est une immense créature spectrale appartenant à la famille des Bouftous. Considéré comme un Boss Ultime, il règne dans son antre et combat entouré de son troupeau, dont il tire une partie de sa puissance."
@@ -821,6 +925,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "E",
     "title": "Externam",
+    "image": "/assets/regions/externam/externam.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Aux frontières les plus sombres du Krosmoz se trouve Externam, le plan où sont envoyées les âmes ayant achevé leur cycle de réincarnation. Contrairement à Incarnam, qui marque le commencement d'une existence, Externam représente la destination finale des âmes expulsées définitivement du cycle de la vie."
@@ -828,6 +933,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "F",
     "title": "Féca",
+    "image": "/assets/groupes/fecas.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Disciples de la déesse Féca, protectrice des foyers et des boucliers. Spécialistes de la défense, des glyphes et des protections magiques, ils consacrent leur savoir à protéger leurs alliés et à maintenir l’équilibre face aux dangers du Monde des Douze."
@@ -835,6 +941,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "F",
     "title": "Fennex",
+    "image": "/assets/bestiaire/monstres/fennex.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Fennex sont des animaux du désert que l'on rencontre principalement dans les Dunes des Ossements, a Saharach."
@@ -849,6 +956,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "F",
     "title": "Foire du Trool",
+    "image": "/assets/regions/foire-du-trool/foire-du-trool.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Une immense fête foraine indépendante réputée pour ses attractions extravagantes, ses arènes et son ambiance festive permanente. Fondée par Léonzi Trool, elle est notamment célèbre pour le Gladiatrool, une arène mythique où les aventuriers affrontent des vagues de monstres toujours plus redoutables."
@@ -863,6 +971,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "F",
     "title": "Foul Moon",
+    "image": "/assets/bestiaire/boss/foul-moon.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Foul Moon est une créature divine qui règne sur l'Île de Moon. Autrefois maître des Kannibouls, il fait partie des Boss Ultimes les plus redoutables du Monde des Douze."
@@ -870,6 +979,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "F",
     "title": "Founoroshi",
+    "image": "/assets/bestiaire/boss/founoroshi.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Founoroshi est le gardien de la Fabrique des Foux d'Artifice de Feudala et le chef des Firefoux. Rusé et imprévisible, il s'est emparé de l'atelier de fabrication des célèbres feux d'artifice pandaliens afin de participer à sa manière aux célébrations de Feudala."
@@ -877,6 +987,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "F",
     "title": "Fratrie des Oubliés",
+    "image": "/assets/groupes/fratrie-des-oublies.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "La Fratrie des Oubliés est une organisation secrète réunissant des demi-dieux, des enfants de dragons et des êtres abandonnés par les divinités du Krosmoz. Derrière l'image bienveillante d'Echo, véritable visage public du groupe, se cache en réalité Oropo, cerveau de la Fratrie."
@@ -884,6 +995,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "F",
     "title": "Fricochères",
+    "image": "/assets/bestiaire/monstres/fricocheres.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Fricochères sont des créatures vivant dans la forêt des Pins Perdus sur l'île de Frigost. Cousins des Sanglaciers, ils occupent les étendues enneigees de cette région hostile où ils ont développé une culture guerrière particulièrement marquée."
@@ -891,6 +1003,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "F",
     "title": "Frigost",
+    "image": "/assets/regions/frigost/frigost.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Immense île glacée réputée pour ses terres enneigées, ses créatures hostiles et les mystères entourant le Comte Harebourg. Entre villages ensevelis, laboratoires gelés et donjons emblématiques, Frigost demeure l’une des régions les plus dangereuses et marquantes du Monde des Douze."
@@ -898,6 +1011,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "F",
     "title": "Fungus",
+    "image": "/assets/bestiaire/varietes/dofus-1158.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Créatures fongiques vivant dans les cavernes humides et les forêts sombres du Monde des Douze comme dans les environs de Brâkmar avec le célèbre Ougah ou encore à Saharach avec Télob. Reliés à un immense réseau de spores et de champignons, ils prolifèrent rapidement et contaminent leur environnement au fil du temps."
@@ -905,6 +1019,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "G",
     "title": "Gankr",
+    "image": "/assets/bestiaire/boss/gankr.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Gankr est le mystérieux chef du Culte d'Ogrest, une organisation qui s'oppose régulièrement aux aventuriers durant la Quête des Nations. À la tête de plusieurs groupes de sbires, il cherche notamment à s'emparer des précieux artefacts découverts au cours de cette aventure."
@@ -912,6 +1027,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "G",
     "title": "Gardiens des Mois",
+    "image": "/assets/groupes/gardiens-des-mois.webp",
     "category": "entites",
     "type": "Entités",
     "description": "Les Protecteurs des Mois, aussi appelés Gardiens des Mois, sont des entités liées à l'Horloge Divine. Chacun veille sur un mois de l'année et influence le climat, les saisons ainsi que l'écoulement du temps sur le Monde des Douze."
@@ -926,6 +1042,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "G",
     "title": "Gélikans",
+    "image": "/assets/bestiaire/monstres/gelikans.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Gélikans sont de grands oiseaux que l'on rencontre principalement sur les côtés et le port de Frigost. Leur présence est bien connue des habitants de l'île, qui doivent régulièrement composer avec leur comportement particulièrement envahissant."
@@ -940,6 +1057,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "G",
     "title": "Givrefoux",
+    "image": "/assets/bestiaire/monstres/givrefoux.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Redoutables créatures vivant dans les terres gelées de Frigost, où elles rôdent au cœur des tempêtes et des forêts enneigées. Inspirés des esprits renards et des arts martiaux, ils combattent avec rapidité, ruse et une grande maîtrise du froid. Leur présence renforce l’atmosphère mystique et dangereuse des régions les plus hostiles de l’île."
@@ -947,6 +1065,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "G",
     "title": "Gligli",
+    "image": "/assets/bestiaire/monstres/gligli.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Créature porcine sauvage du Monde des Douze, reconnaissable à ses défenses imposantes et à son tempérament agressif. Vivant principalement dans les plaines et les régions forestières de Bonta, les gliglis chargent leurs adversaires avec une grande brutalité lorsqu’ils se sentent menacés."
@@ -954,6 +1073,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "G",
     "title": "Glourséleste",
+    "image": "/assets/bestiaire/boss/glourseleste.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Glourséleste est la figure tutélaire des Gloursons et veille aujourd'hui sur son peuple depuis l'antichambre de leur immense ruche. Respecté pour sa sagesse et son ancienneté, il demeure le guide de sa communauté malgré les épreuves qui ont bouleversé son histoire."
@@ -961,6 +1081,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "G",
     "title": "Gloursons",
+    "image": "/assets/bestiaire/monstres/gloursons.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Gloursons sont des créatures vivant sur Frigost, principalement dans la région du Mont Torrideau. Malgré leur apparence parfois imposante, ils sont surtout connus pour leur passion démesurée pour le miel."
@@ -968,6 +1089,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "G",
     "title": "Glutins",
+    "image": "/assets/bestiaire/monstres/glutins.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Glutins sont une variété de gobelins vivant sur l'île de Nowel. Connus pour leur tempérament facétieux et leur goût prononcé pour les plaisanteries, ils occupent une place importante dans les traditions de l'île."
@@ -975,6 +1097,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "G",
     "title": "Gobelins",
+    "image": "/assets/bestiaire/monstres/gobelins.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Gobelins, souvent appelés Gobs, sont de petites créatures connues pour leur intelligence limitée et leur comportement parfois absurde. Présents dans de nombreuses régions du Monde des Douze, ils constituent l'un des peuples les plus anciens connus."
@@ -982,6 +1105,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "G",
     "title": "Goël le Golem",
+    "image": "/assets/bestiaire/boss/goel-le-golem.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Goël le Golem est une imposante créature appartenant aux Marteaux-Aigris, un clan installé dans les cavernes d'Ereboria. Il constitue le boss de leur donjon et l'un des adversaires les plus redoutables de cette partie de l'île."
@@ -989,6 +1113,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "G",
     "title": "Goules",
+    "image": "/assets/bestiaire/monstres/goules.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Créature morte-vivante née de malédictions, de corruptions démoniaques ou d’expériences interdites. Présentes dans plusieurs régions sombres du Monde des Douze comme Katrepat, les goules errent entre folie et faim insatiable, attaquant tout être vivant croisant leur route."
@@ -996,6 +1121,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "G",
     "title": "Gourlo le Terrible",
+    "image": "/assets/bestiaire/boss/gourlo-le-terrible.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Gourlo le Terrible est un bwork devenu célèbre pour avoir pris le contrôle de l'Arche d'Otomaï à la suite d'une mutinerie menee par des pirates."
@@ -1003,6 +1129,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "G",
     "title": "Grolloum",
+    "image": "/assets/bestiaire/boss/grolloum.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Grolloum règne sur les mines de Sakaï, un territoire qu'il a repris avec son gang après le départ de N, l'ancien maître de l'île. Depuis lors, il exerce son autorité sur les profondeurs minières, où sa réputation s'est bâtie autant sur sa force que sur son avidité."
@@ -1010,6 +1137,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "G",
     "title": "Grunob",
+    "image": "/assets/bestiaire/boss/grunob.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Grunob est le directeur et fondateur de l'Akadémie des Gobs, une école créée dans le but d'offrir une éducation aux jeunes Gobelins du campement."
@@ -1017,6 +1145,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "G",
     "title": "Guilde des Murmures",
+    "image": "/assets/groupes/guilde-des-murmures.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "La Guilde des Murmures est une organisation familiale regroupant certains des assassins les plus redoutés du Monde des Douze. Réputée pour son efficacité, sa discrétion et son taux de réussite exceptionnel, elle est devenue au fil des générations une référence dans l'art de l'assassinat ciblé."
@@ -1024,6 +1153,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "H",
     "title": "Hormonde",
+    "image": "/assets/regions/hormonde/hormonde.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Dissimulé hors du temps et du monde matériel, Hormonde est une dimension parallèle créée par le Dieu Xélor afin d'y enfermer les terribles Démons des Heures. Ces créatures, capables de manipuler le temps lui-même, avaient autrefois plongé le Monde des Douze dans le chaos en abusant de leurs pouvoirs."
@@ -1031,6 +1161,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "H",
     "title": "Huppermage",
+    "image": "/assets/groupes/huppermages.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Érudits et mages du Monde des Douze maîtrisant l’équilibre entre les quatre éléments: l’eau, le feu, la terre et l’air. Réunis autour de l’École d’Huppermagie sur l’Île de Rok, ils consacrent leur savoir à l’étude du Wakfu, de la magie et des lois qui régissent le Krosmoz."
@@ -1038,6 +1169,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "I",
     "title": "Île aux Moines",
+    "image": "/assets/regions/ile-aux-moines/ile-aux-moines.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Territoire isolé de l'ère wakfu, imprégné de mysticisme et hanté par les conséquences d’anciennes trahisons. Dominée par la mystérieuse Nonne du Sliptorium, l’île abrite des moines au dialecte singulier ainsi que le Vignoble Ignoble exploité par les Viticultistes de Sydonia."
@@ -1045,6 +1177,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "I",
     "title": "Île d’Otomaï",
+    "image": "/assets/regions/ile-otomai/ile-otomai.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Île tropicale découverte par Otomaï, devenue un immense centre de recherches consacré à l’alchimie, aux mutations et aux sciences naturelles. Entre jungles, marécages et ruines d’une ancienne civilisation, l’île conserve encore de nombreux mystères enfouis sous ses laboratoires et vestiges oubliés."
@@ -1059,6 +1192,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "I",
     "title": "Île de Moon",
+    "image": "/assets/regions/ile-de-moon.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Île tropicale en forme de croissant lunaire, célèbre pour ses jungles sauvages et les tribus Kannibouls qui y vénèrent Moon comme une divinité. Marquée par l’affrontement entre Moon et son double obscur Darkli Moon, l’île demeure un territoire mystérieux imprégné de légendes anciennes."
@@ -1066,6 +1200,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "I",
     "title": "Île de Nowel",
+    "image": "/assets/regions/ile-nowel/ile-nowel.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Île saisonnière apparaissant durant Descendre et Javian, célèbre pour ses festivités hivernales et la présence du légendaire Papa Nowel. Ancien fragment de Frigost dérivant sur la mer Kantil, elle fut marquée par l’invasion de Grozilla, Grasmera et des krokilles qui plongèrent l’île dans le chaos."
@@ -1073,6 +1208,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "I",
     "title": "Île de Rok",
+    "image": "/assets/regions/ile-de-rok/ile-de-rok.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Refuge historique des Huppermages, abritant le Temple de l’Équilibre et la prestigieuse École d’Huppermagie dédiée à l’étude des éléments et du savoir. Gravement touchée durant le Chaos d’Ogrest après l’explosion de son cœur, l’île fut partiellement engloutie avant de renaître avec l’ouverture de l’école à une nouvelle génération de disciples."
@@ -1080,6 +1216,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "I",
     "title": "Île des Brumes",
+    "image": "/assets/regions/ile-des-brumes/ile-des-brumes.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Île fantomatique de l'ère Wakfu apparaissant puis disparaissant dans une épaisse brume, alimentant d’innombrables légendes maritimes. Convoitée par Nox pour le Wakfu qu’elle renfermerait, elle serait le refuge de certaines des créatures les plus dangereuses du Monde des Douze."
@@ -1087,6 +1224,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "I",
     "title": "Île des Wabbits",
+    "image": "/assets/regions/ile-wabbits/ile-wabbits.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Archipel autrefois dominé par les Lenalds avant d’être conquis par Wa Wabbit et son armée en l’an 634. Désormais célèbre pour ses galeries souterraines, ses laboratoires abandonnés et la terrible myxomawose, l’île demeure un territoire instable marqué par les conflits, les mutations et les anciennes malédictions."
@@ -1094,6 +1232,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "I",
     "title": "Île du Minotoror",
+    "image": "/assets/regions/ile-minotoror/ile-minotoror.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Île énigmatique dominée par le célèbre Labyrinthe du Minotoror, refuge du redoutable Minotoror et du puissant Minotot. Entre pièges, créatures légendaires et secrets anciens, l’île est surtout connue pour les rumeurs entourant le mythique Dofus Pourpre caché au cœur du sanctuaire."
@@ -1108,6 +1247,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "I",
     "title": "Incarnam",
+    "image": "/assets/regions/incarnam/incarnam.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Suspendu au-dessus du Monde des Douze se trouve Incarnam, le plan spirituel où les âmes viennent s'incarner ou se réincarner avant de rejoindre le monde matériel. Qu'il s'agisse d'aventuriers, de Bouftous, de Chachas ou d'autres créatures, tous les êtres envoyés depuis Incarnam possèdent une origine divine et sont directement guidés par leur dieu protecteur."
@@ -1115,6 +1255,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "I",
     "title": "Inglorium",
+    "image": "/assets/regions/inglorium/inglorium.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Dimension où les divinités majeurs du Krosmoz ont élus domicile pour y conduire leurs conseils, érigeant chacun leur propre temple dans son enceinte et leurs dimensions autour d'elle."
@@ -1122,6 +1263,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "I",
     "title": "Iop",
+    "image": "/assets/groupes/iops.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Disciples du dieu Iop, connus pour leur courage, leur force brute et leur goût du combat. Guerriers impulsifs mais déterminés, ils privilégient l’affrontement direct et considèrent l’honneur ainsi que la bravoure comme les valeurs centrales de leur mode de vie."
@@ -1143,6 +1285,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "K",
     "title": "Katrepat",
+    "image": "/assets/regions/katrepat/katrepat.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Contrée maudite de l'ère Wakfu où Ombrage, un puissant Shushu, transforma le comte Wagnar en Vampyro et plongea la région dans l’horreur. Entre disparitions, goules et expérimentations menées au Mausolée, les derniers survivants luttent pour résister à la corruption qui ravage l’île."
@@ -1150,6 +1293,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "K",
     "title": "Kelba",
+    "image": "/assets/regions/kelba/kelba.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Région reculée d’Amakna durant l'ère wakfu, célèbre pour ses marchés, ses caravanes marchandes et son commerce animé. Entre la menace constante des Riktus et les Kroapules dominant les hauteurs, Kelba demeure un territoire aussi prospère que dangereux pour les voyageurs."
@@ -1157,6 +1301,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "K",
     "title": "Koalaks",
+    "image": "/assets/bestiaire/monstres/koalak.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Peuple sauvage vivant dans le Canyon Sauvage et les terres reculées bordant le massif de Cania. Organisés en différentes tribus, ils mêlent traditions primitives, violence et adaptation à un environnement hostile. Malgré leur apparence parfois étrange ou comique, les Koalaks représentent une menace sérieuse pour quiconque s’aventure sur leurs territoires."
@@ -1171,6 +1316,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "K",
     "title": "Kolizéum",
+    "image": "/assets/regions/kolizeum/kolizeum.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Principale arène compétitive de Dofus, dédiée aux affrontements entre joueurs à travers des combats équilibrés, principalement en 3 contre 3. Grâce à son système de ligues, de cotes et de récompenses en Kolizétons, il est devenu le symbole du PvP et de la compétition dans le Monde des Douze."
@@ -1178,6 +1324,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "K",
     "title": "Kralaboss",
+    "image": "/assets/bestiaire/boss/kralaboss.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Kralaboss est une imposante créature marine qui règne sur le Donjon Mollusky, situé sur la Plage Sauvage du Mont Zinit. Entouré de Kralamours, de Dark Moules et de Kaskargos, il domine cet étrange écosystème de mollusques."
@@ -1192,6 +1339,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "K",
     "title": "Krosmoz",
+    "image": "/assets/regions/krosmoz/krosmoz.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Le Krosmoz est l'univers dans lequel évoluent le Monde des Douze, les Eliatropes, les dieux, les Shushus et l'ensemble des grandes civilisations. Selon les récits les plus anciens, le Krosmoz serait né de la première danse entre la Grande Déesse Eliatrope et le Grand Dragon, donnant naissance au tout premier Dofus et à la création même de l'existence."
@@ -1206,6 +1354,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "K",
     "title": "Kwapa",
+    "image": "/assets/bestiaire/varietes/dofus-6230.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Créatures aquatiques de Pandala vivant principalement autour des lacs d’Akwadala. Redoutés par les Pandawas et les Lénalds, ils sont connus pour entraîner leurs victimes dans l’eau afin de les noyer. L’eau qu’ils portent sur leur tête possède des propriétés magiques essentielles à leur survie, au point qu’ils dépérissent lorsqu’ils en sont privés."
@@ -1213,6 +1362,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "L",
     "title": "La Bourgade",
+    "image": "/assets/regions/frigost/sous-zone/la-bourgade.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Principal refuge des voyageurs arrivant sur le continent gelé de Frigost. Dirigée par Cantile, la cité résiste à la malédiction de Djaul, aux menaces du Comte Harebourg et au Rube, tout en restant un centre vital grâce à ses artisans, sa milice et le Port de Givre reliant l’île au reste du Monde des Douze."
@@ -1220,6 +1370,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "L",
     "title": "Larve",
+    "image": "/assets/bestiaire/monstres/larves.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Créatures vivant aussi bien dans les galeries souterraines que dans certaines zones des plaines au sud d’Astrub. Réparties en différentes variétés élémentaires, elles évoluent souvent en groupes autour de leurs nids qu’elles défendent avec agressivité. Malgré leur apparence fragile, leur nombre et leur capacité d’adaptation en font une menace bien connue des jeunes aventuriers."
@@ -1227,6 +1378,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "L",
     "title": "Lémure",
+    "image": "/assets/bestiaire/monstres/lemure.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Lémures sont des créatures spectrales originaires de l’Éther, nées de la corruption des Lumes. Dotés de longues griffes et d’une apparence grimaçante, ils se nourrissent de l’énergie spirituelle des êtres vivants."
@@ -1241,6 +1393,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "L",
     "title": "Leohyene",
+    "image": "/assets/bestiaire/monstres/leohyene.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Léohyènes sont des prédateurs qui peuplent les étendues arides de Saharach. Adaptés aux conditions extrêmes du désert, ces chasseurs parcourent les dunes et les terres rocailleuses à la recherche de proies, faisant d'eux l'une des créatures les plus redoutées de la région."
@@ -1248,6 +1401,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Magmog",
+    "image": "/assets/bestiaire/boss/magmog.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Magmog le Boufrog est une gigantesque créature de feu vivant dans un antre situé au cœur du volcan qui surplombe Brâkmar. Considéré comme l'un des Boss Ultimes du Monde des Douze, il représente une menace capable de mettre à l'épreuve les aventuriers les plus aguerris."
@@ -1255,6 +1409,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Maître Pandore",
+    "image": "/assets/bestiaire/boss/maitre-pandore.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Maitre Pandore est le chef des Pandissidants, plus connus sous le nom de Pandikazes. Longtemps gardien de leur repaire, il dirige ce mouvement indépendantiste qui refuse l'autorité du Grandapan et s'oppose à l'influence grandissante du continent sur Pandala."
@@ -1262,6 +1417,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Mallefisk",
+    "image": "/assets/bestiaire/boss/mallefisk.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Mallefisk est un Koffrefor pas comme les autres. Derrière son apparence de coffre vivant se cache en réalité l'âme d'une puissante sorcière Enutrof."
@@ -1269,6 +1425,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Malters",
+    "image": "/assets/bestiaire/monstres/malter.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Mystérieux esprits végétaux vivant dans la Forêt Maléfique, où ils se dissimulent parmi les feuilles pour attirer les aventuriers égarés. Maintenus en vie par la magie de Terrakourial, leurs pétales ne se fanent jamais tant qu’ils restent dans la forêt. Derrière leur apparence inoffensive, les Malters servent cependant un sombre objectif: conduire leurs victimes jusqu’à Hell Mina afin de les sacrifier."
@@ -1276,6 +1433,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Mansots",
+    "image": "/assets/bestiaire/monstres/mansot.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Ancien peuple migrateur de Frigost qui venait autrefois envahir les plages et les lacs durant les saisons froides. Après la glaciation de l’île, ils se sont définitivement installés sur le lac gelé, profitant de l’abondance de poisskailles et de la disparition des Mini Nuits, leurs anciens prédateurs. Malgré leur apparence étrange et parfois comique, les Mansots restent des créatures parfaitement adaptées aux conditions extrêmes de Frigost."
@@ -1283,6 +1441,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Mantiscore",
+    "image": "/assets/bestiaire/boss/mantiscore.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Mantiscore est le gardien du Cimetière des Mastodontes, une immense necropole de Saharach où reposent les ossements de créatures gigantesques. Guerrier redouté, il règne sur ces terres desolees avec un tempérament aussi tranchant que les armés qu'il manie."
@@ -1290,6 +1449,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Marteau de Moon",
+    "image": "/assets/artefacts/objets/marteau-de-moon.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Le Marteau de Moon est un marteau magique capable de déclencher des tempêtes et de provoquer de puissants tremblements de terre. Moon le découvre alors qu’il est capturé par un pirate braconnier."
@@ -1297,6 +1457,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Méchasmes",
+    "image": "/assets/groupes/mechasmes.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Les Méchasmes constituent le premier peuple connu à s’être incarné dans l’Œuf-Univers. Ces entités mécaniques et organiques forment une civilisation extrêmement avancée, capable de manipuler des énergies colossales et d’échapper à l’ordre établi par les Dieux et les Démons."
@@ -1304,6 +1465,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Mer d'Asse",
+    "image": "/assets/regions/mer-dasse/mer-dasse.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Les profondeurs de la Mer d'Asse abritent les abysses de Sufokia ainsi que le temple Éliotrope, vestige d'un passé lointain."
@@ -1311,6 +1473,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Méryde",
+    "image": "/assets/groupes/merydes.webp",
     "category": "entites",
     "type": "Entités",
     "description": "Puissantes entités liées au temps et aux jours de l’Almanax, chacune influençant un aspect précis du Monde des Douze. Serviteurs des Protecteurs des Mois, ils rythment le quotidien du monde à travers leurs bénédictions, leurs malédictions et les événements associés à chaque date."
@@ -1318,6 +1481,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Meulou",
+    "image": "/assets/bestiaire/boss/meulou.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Meulou est le gardien de la Tanière du Meulou, située dans les Hauts des Hurlements au nord des landes de Sidimote. Plus grand, plus féroce et plus rusé que les autres Mulous, il se distingue également par sa fourrure violette, devenue sa marque la plus reconnaissable."
@@ -1325,6 +1489,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Milimulous",
+    "image": "/assets/bestiaire/monstres/milimulous.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Milimulous sont des créatures qui peuplent principalement les forêts d'Astrub et d'Amakna."
@@ -1332,6 +1497,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Milkar",
+    "image": "/assets/bestiaire/boss/milkar.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Milkar le Meulou est une gigantesque créature lupine qui rôde dans la Clairière des Mulous, au nord du Royaume Sadida. Classé parmi les Boss Ultimes, il compte parmi les Meulous les plus redoutables du Monde des Douze."
@@ -1339,6 +1505,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Minotoror",
+    "image": "/assets/bestiaire/boss/minotoror.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Minotoror est le gardien du Labyrinthe du Minotoror. Bien qu'il soit souvent présenté comme une créature sanguinaire et invincible, la réalité semble bien différente."
@@ -1346,6 +1513,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Minotot",
+    "image": "/assets/bestiaire/boss/minotot.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Minotot est le gardien de l'Antichambre du Labyrinthe du Minotoror et le véritable maître des lieux. Bien plus puissant et mystérieux que son disciple, il considère le labyrinthe comme un immense jeu dont il modifie les règles selon son bon vouloir."
@@ -1353,6 +1521,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Mob l'Eponge",
+    "image": "/assets/bestiaire/boss/mob-l-eponge.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Mob l'Eponge est le gardien du Château de Sable, autrefois connu sous le nom de Donjon Ensable. Cette gigantesque éponge de mer vit dans les calanques d'Astrub, où elle règne sur un domaine entièrement façonné à partir de sable."
@@ -1360,6 +1529,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Monde des Douze",
+    "image": "/assets/regions/monde-des-douze/monde-des-douze.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Parmi toutes les planètes du Krosmoz, aucune n'a autant marqué l'histoire que le Monde des Douze. Gouvernée par les douze dieux du panthéon, cette terre immense et fertile est devenue le foyer d'innombrables peuples, royaumes et civilisations ayant façonné l'histoire du monde au fil des siècles."
@@ -1367,6 +1537,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Mont Zinit",
+    "image": "/assets/regions/mont-zinit/mont-zinit.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Plus haut sommet du Monde des Douze et le lieu où Ogrest pleure depuis des siècles après la trahison de Dathura, provoquant le Chaos d’Ogrest. À proximité de son sommet repose également le légendaire Vaisseau Zinit, ancien vestige de la civilisation eliatrope."
@@ -1374,6 +1545,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Montagnes des Koalaks",
+    "image": "/assets/regions/montagnes-koalaks/montagnes-koalaks.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Au cœur du continent amaknéen s'élèvent les Montagnes des Koalaks, une vaste région sauvage principalement habitée par les Koalaks. Réputées pour leurs reliefs abrupts, leurs vallées isolées et leurs immenses forêts de Kaliptus, ces montagnes comptent parmi les territoires les plus atypiques du Monde des Douze."
@@ -1381,6 +1553,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Moogrr Royale",
+    "image": "/assets/bestiaire/boss/moogr-royale.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "La Moogrr Royale est une imposante créature qui règne sur le Papaturage Royal, situé dans les Champs qui Chantent d'Amakna. Entourée de nombreuses Moogrr, elle constitue la principale menace de ce vaste troupeau."
@@ -1388,6 +1561,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Moon",
+    "image": "/assets/bestiaire/boss/moon.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Moon est un petit singe vénéré comme une divinité par les Kannibouls de l'île qui porte aujourd'hui son nom. Échoué sur les rivages de l'ancienne île d'Oom après un naufrage, il s'installa au sommet du plus grand arbre de l'île."
@@ -1395,6 +1569,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Moskito",
+    "image": "/assets/bestiaire/monstres/moskito.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Moskitos sont de grands insectes que l'on rencontre dans de nombreuses régions du Monde des Douze."
@@ -1402,6 +1577,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Mufafah",
+    "image": "/assets/bestiaire/monstres/mufafah.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Mufafahs sont des prédateurs originaires de l'île d'Otomaï, où ils arpentent les vastes plaines couvertes d'herbes hautes. Discrets et patients, ils privilégient l'embuscade à la poursuite, attendant qu'une proie s'approche suffisamment avant de surgir de leur cachette."
@@ -1409,6 +1585,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Muldos",
+    "image": "/assets/bestiaire/compagnons/muldo.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Robustes montures aquatiques originaires des profondeurs et des côtes du Monde des Douze, particulièrement appréciées pour leur endurance et leur adaptation aux environnements marins. Élevés par certaines populations insulaires et navigateurs, ils permettent de traverser aussi bien les terres difficiles que les zones humides. Leurs nombreuses variétés et couleurs en font des créatures aussi utiles que prestigieuses."
@@ -1416,6 +1593,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Mulou",
+    "image": "/assets/bestiaire/monstres/mulous.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Créatures emblématiques du Monde des Douze frappées par la malédiction de la mulanthropie, transformant peu à peu leur nature en celle de bêtes féroces. Installés dans les Hauts des Hurlements, au nord des landes de Sidimote, leurs cris résonnent jusque dans Brâkmar et nourrissent de nombreuses légendes terrifiantes. Souvent utilisés dans les contes pour effrayer les enfants, les Mulous incarnent l’une des menaces sauvages les plus redoutées du Krosmoz."
@@ -1423,6 +1601,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "M",
     "title": "Multiman",
+    "image": "/assets/groupes/multiman.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Les Multiman sont de puissants justiciers créés par Ereziah Melkewel afin de restaurer l'harmonie du Monde des Douze après la naissance de Bolgrot."
@@ -1430,6 +1609,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "N",
     "title": "Nagate",
+    "image": "/assets/bestiaire/boss/nagate.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Nagate est la gardienne de la Vallée de la Dame des Eaux, à Akwadala. Entité aquatique intimement liée à l'esprit de l'Eau, elle affirme être le reflet de ses désirs et agit en son nom au sein des terres pandaliennes."
@@ -1437,6 +1617,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "N",
     "title": "Nécromes",
+    "image": "/assets/groupes/necromes.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Peuple d'un monde maudit par Toross Mordal dû à l'utilisation des Dofus primordiaux du nécromonde, capables de consumer le Wakfu et de transformer les êtres vivants en entités mortes-vivantes. Apparues comme une menace majeure du Krosmoz, elles incarnent une force destructrice opposée à l’équilibre naturel du cycle de la vie."
@@ -1444,6 +1625,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "N",
     "title": "Nécromonde",
+    "image": "/assets/regions/necromonde/necromonde.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Le Nécromonde est une planète située dans les confins les plus reculés du Krosmoz, au cœur d'une galaxie entièrement vidée de son Wakfu. Monde mourant baigné dans une éternelle pénombre, il est gouverné par le redoutable Toross Mordal et peuplé des Nécromes, des créatures condamnées à se nourrir du Wakfu des êtres vivants pour survivre."
@@ -1451,6 +1633,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "N",
     "title": "Necrotique",
+    "image": "/assets/bestiaire/monstres/necrotique.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Nécrotiques sont d'étranges insectes géants originaires des catacombes de Srambad. Adaptés aux profondeurs obscures de la dimension du dieu Sram, ils prosperent dans les galeries souterraines et les lieux où la mort est omnipresente."
@@ -1458,6 +1641,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "N",
     "title": "Nelween",
+    "image": "/assets/bestiaire/boss/nelween.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Nelween était autrefois un simple Croc Gland vivant dans les landes de Sidimote. Son destin bascula lorsque l'alchimiste Brumen Tinctorias mit au point une potion de résurrection à partir de la Manolia, une fleur réputée capable de ramener les morts à la vie."
@@ -1465,6 +1649,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "N",
     "title": "Neuf Queues",
+    "image": "/assets/artefacts/objets/neuf-queues.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Neuf Queues est l’épée utilisée par Ecaflip lors du combat contre l’Hydre qui l’éleva au rang de divinité. Il la conçut lui-même afin qu’elle puisse résister aux fortes chaleurs de l’affrontement."
@@ -1479,6 +1664,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "N",
     "title": "Nimotopia",
+    "image": "/assets/regions/nimotopia/nimotopia.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Île sanctuaire créée par Coqueline, fille d’Osamodas, afin de protéger les espèces menacées du Monde des Douze. Véritable paradis naturel où prédateurs et proies coexistent en harmonie, l’île est cependant menacée par les Chassouilleurs venus traquer ses créatures rares."
@@ -1486,6 +1672,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "N",
     "title": "Nogord l'Ézarélé",
+    "image": "/assets/bestiaire/boss/nogord-lezarele.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Nogord l'Ézarélé est un puissant dragon prismatique installé dans l'Inglorium. Boss Ultime de WAKFU, il maîtrise parfaitement les quatre éléments, une particularité qui constitue le cœur même de sa puissance et de son style de combat."
@@ -1493,6 +1680,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "N",
     "title": "Rat noir",
+    "image": "/assets/bestiaire/boss/noir.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Rat noir est le gardien des Égouts de Brâkmar et le chef des rats de la cité sombre. Ancien élevé de Sphincter Cell, il combattit autrefois aux côtés de son maître lors de la lutte contre Ali Grothor."
@@ -1500,6 +1688,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "N",
     "title": "Nonne",
+    "image": "/assets/bestiaire/boss/la-nonne.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "La Nonne est le fantôme qui règne d'une poigne de fer sur le Sliptorium, au cœur de l'Île aux Moines. Autrefois liée à Dhan Sominik Kraust, elle vivait avec lui une idylle jusqu'au jour où elle le surprit avec une jeune bibliothécaire."
@@ -1507,6 +1696,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "O",
     "title": "Obsidiantre",
+    "image": "/assets/bestiaire/boss/obsidiantre.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "L'Obsidiantre est le gardien de l'Hypogée de l'Obsidiantre, dans les profondeurs du Mont Torrideau sur Frigost."
@@ -1514,6 +1704,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "O",
     "title": "Obvijevans",
+    "image": "/assets/bestiaire/monstres/obvijevan.webp",
     "category": "objets",
     "type": "Objets",
     "description": "Équipements vivants grâce à la plasmogrine capable de se nourrir et prendre l'apparence d'autres pièces d'équipements."
@@ -1528,6 +1719,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "O",
     "title": "Ondine",
+    "image": "/assets/bestiaire/monstres/ondine.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Ondines sont des créatures aquatiques à l'apparence singulière, possédant un buste de femme et une queue de poisson. Très peu d'informations fiables circulent à leur sujet, car elles demeurent discrètes et mystérieuses."
@@ -1535,6 +1727,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "O",
     "title": "Oni",
+    "image": "/assets/bestiaire/monstres/oni.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Onis sont des créatures maléfiques reconnaissables à leur unique et immense œil."
@@ -1542,6 +1735,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "O",
     "title": "Ordre du Cœur Vaillant",
+    "image": "/assets/groupes/ordre-du-coeur-vaillant.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "L'Ordre du Cœur Vaillant est un ancien ordre de chevalerie fondé peu après l'édification des temples des dieux. Craignant l'influence grandissante de Djaul et de Rushu, Xélor créa cette organisation pour défendre les croyances divines et les grandes voies du Monde des Douze."
@@ -1549,6 +1743,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "O",
     "title": "Osamodas",
+    "image": "/assets/groupes/osamodas.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Disciples du dieu Osamodas, maître des créatures et de la vie animale. Capables d’invoquer, de contrôler ou de renforcer de nombreuses bêtes du Monde des Douze, ils entretiennent un lien spirituel profond avec la faune et les dragons."
@@ -1556,6 +1751,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "O",
     "title": "Osavora",
+    "image": "/assets/regions/osavora/osavora.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Osavora est une mystérieuse dimension liée au Dieu Osamodas, située sur le dos de Gargandyas, une gigantesque créature récupérée par le dieu des bêtes. Longtemps restée inconnue du reste du Monde des Douze, cette terre sauvage ne fut réellement découverte qu'en l'an 655 grâce aux Voyageurs Dimensionnels, qui réussirent à ouvrir un portail vers cette contrée hostile et primitive."
@@ -1570,6 +1766,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "O",
     "title": "Ougah",
+    "image": "/assets/bestiaire/boss/ougah.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Ougah est une divinité mineure à tête de champignon, considérée comme le dieu des champignons comestibles. Son culte est particulièrement répandu chez les Porcos, qui lui vouent un profond respect."
@@ -1577,6 +1774,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "O",
     "title": "Ouginak",
+    "image": "/assets/groupes/ouginaks.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Les Ouginaks sont les disciples du Ouginak, un peuple nomade et guerrier vivant selon des traditions fondées sur la chasse, l’honneur et la ténacité. Répartis en plusieurs tribus des plaines de Cania aux landes de Sidimote, ils entretiennent une forte spiritualité liée aux esprits ancestraux et aux rites shamaniques."
@@ -1584,6 +1782,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "O",
     "title": "Ouroboulos",
+    "image": "/assets/bestiaire/monstres/ouroboulos.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Ouroboulos sont des animaux que l'on rencontre dans les étendues désertiques de Saharach."
@@ -1591,6 +1790,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "P",
     "title": "Pandala",
+    "image": "/assets/regions/pandala/pandala.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Vaste région insulaire empreinte de spiritualité et de traditions, célèbre pour ses clans élémentaires, son lait de bambou et son héritage lié au dieu Pandawa. Reliée à Astrub depuis l’an 636, l’île demeure un territoire mystique marqué par ses arts martiaux, ses tensions politiques et les légendes entourant le dragon Imagirorukam."
@@ -1598,6 +1798,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "P",
     "title": "Pandalousie",
+    "image": "/assets/regions/pandalousie/pandalousie.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Île montagneuse aux paysages mystiques, autrefois issue du plan astral avant de prendre une forme matérielle dans le Monde des Douze. Gardée par le Grand Pouddah, elle est célèbre pour sa légendaire Vallée de la Pandalousie, recherchée depuis des générations par les aventuriers."
@@ -1605,6 +1806,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "P",
     "title": "Pandawa",
+    "image": "/assets/groupes/pandawas.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Disciples de la déesse Pandawa, connus pour leur maîtrise des arts martiaux, leur lien avec le lait de bambou et leur culture profondément spirituelle. Originaires de Pandala, ils privilégient l’équilibre, la souplesse et les techniques de combat imprévisibles pour vaincre leurs adversaires."
@@ -1612,6 +1814,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "P",
     "title": "Pandikaze",
+    "image": "/assets/bestiaire/monstres/pandikaze.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Pandikazes sont des guérilleros indépendantistes originaires de Pandala. Opposés à toute influence extérieure sur leur île, ils agissent dans l'ombre afin de préserver ce qu'ils considèrent comme l'héritage de leurs ancêtres."
@@ -1619,6 +1822,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "P",
     "title": "Peki-Peki",
+    "image": "/assets/bestiaire/boss/peki-peki.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Peki-Peki est un Chienchien originaire de Feudala, longtemps considéré comme l'une des créatures les plus dangereuses de Pandala."
@@ -1633,6 +1837,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "P",
     "title": "Phossile",
+    "image": "/assets/bestiaire/boss/phossile.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Phossile est le gardien de la Galerie du Phossile, dans la dimension divine d'Enutrosor. Cette imposante créature est connue pour sa puissance destructrice et pour les ravages qu'elle aurait causes au sein de la dimension."
@@ -1640,6 +1845,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "P",
     "title": "Pichons",
+    "image": "/assets/bestiaire/monstres/pichon.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Poisskailles vivant principalement dans les calanques d’Astrub, où ils évoluent aussi bien dans l’eau que sur les plages voisines. Leurs écailles glissantes leur permettent d’échapper facilement aux aventuriers, même si elles ne résistent pas aux armes. Il existe plusieurs variétés de Pichons, dont les blancs, bleus, verts, oranges et les très rares Pichons Klounes."
@@ -1647,6 +1853,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "P",
     "title": "Piou",
+    "image": "/assets/bestiaire/monstres/piou.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Petit oiseau très répandu dans le Monde des Douze, reconnaissable à ses nombreuses couleurs et à son comportement vif. Souvent considéré comme l’une des premières créatures rencontrées par les aventuriers, le piou est devenu un symbole emblématique ainsi qu'un familier du Monde des Douze."
@@ -1661,6 +1868,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "P",
     "title": "Pissenlit Diabolique",
+    "image": "/assets/bestiaire/monstres/pissenlit-diabolique.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Pissenlits Diaboliques sont des vermines que l'on rencontre principalement dans les champs d'Astrub et les pâturages de Bonta."
@@ -1668,6 +1876,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "P",
     "title": "Plaines de Cania",
+    "image": "/assets/regions/cania/cania.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Les Plaines de Cania constituent l'un des plus vastes territoires du Monde des Douze. Situées au sud de Bonta, à l'ouest d'Astrub et au nord des Landes de Sidimote, elles regroupent d'immenses plaines, des massifs rocheux, des villages isolés et de nombreuses zones sauvages."
@@ -1675,6 +1884,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "P",
     "title": "Plan Matériel",
+    "image": "/assets/regions/plan-materiel/plan-materiel.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Le Plan Matériel représente l'immense espace physique du Krosmoz, composé d'une infinité de galaxies, de systèmes solaires et de planètes. C'est au sein de ce plan que se trouvent les mondes habités, les civilisations et la majorité des aventures prenant place dans le Krosmoz."
@@ -1682,6 +1892,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "P",
     "title": "Plante Carnivore",
+    "image": "/assets/bestiaire/boss/plante-carnivore.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "La Plante Carnivore est une gigantesque créature végétale qui règne sur les Champs Pourchan, en Amakna. Boss de cette zone envahie par une flore particulièrement agressive, elle constitue la principale menace pour les aventuriers qui s'y aventurent."
@@ -1703,6 +1914,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "P",
     "title": "Porcos",
+    "image": "/assets/bestiaire/monstres/porcos.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Porcos sont des cochons réputés pour leur mauvais caractère et leur agressivité. Présents principalement au sud d'Amakna, ils forment un peuple singulier dont les origines sont entourees de légendes."
@@ -1710,6 +1922,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "P",
     "title": "Porkass",
+    "image": "/assets/bestiaire/monstres/porkass.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Cochons belliqueux vivant dans les plaines de Cania, où ils élèvent des sangliers utilisés comme montures de chasse. Armés de tridents et de fléaux, ils mènent régulièrement des raids contre les fermes de Tainéla afin de piller les habitations et voler la laine des Bouftous. Réputés pour leur mauvais caractère, les Porkass préfèrent la guerre et le pillage à toute forme de coexistence pacifique."
@@ -1724,6 +1937,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "P",
     "title": "Poupées de Sadida",
+    "image": "/assets/groupes/poupees-de-sadida.webp",
     "category": "entites",
     "type": "Entités",
     "description": "Les Poupées de Sadida sont des créatures magiques animées par le pouvoir du dieu Sadida. Elles se divisent en deux catégories : les poupées communes utilisées par les Sadidas lors de leurs combats et rituels, et les Poupées Divines, créées directement par la divinité au commencement de l'Âge des Dofus."
@@ -1731,6 +1945,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "P",
     "title": "Prespic",
+    "image": "/assets/bestiaire/monstres/prespic.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Petite créature épineuse du Monde des Douze réputée pour son tempérament farceur et sa capacité à renvoyer les attaques grâce à ses piquants. Vivant principalement dans les forêts et zones sauvages, les prespics sont connus des aventuriers pour leur agilité et leur comportement imprévisible."
@@ -1738,6 +1953,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "P",
     "title": "Protozorreur",
+    "image": "/assets/bestiaire/boss/protozorreur.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Protozorreur est le gardien du Ventre de la Baleine sur Frigost. Il est considéré comme le chef des Krobes, d'étranges macro-organismes ayant contamine la baleine Kidibom avant de se répandre dans la région du Roc des Salbatroces."
@@ -1745,6 +1961,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "P",
     "title": "Pyramide Ocre",
+    "image": "/assets/regions/pyramide-ocre/pyramide-ocre.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "La Pyramide Ocre est une immense structure mystique dérivant dans l'Éther. Elle fut construite par Prosperus Elementor afin d'y sceller une Particule de Vide."
@@ -1752,6 +1969,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "R",
     "title": "Rakoopeur",
+    "image": "/assets/bestiaire/boss/rakoopeur.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Rakoopeur est le gardien du Refuge Sylvestre de l'île d'Albuera. Roi des animaux de la futaie enneigée et chef des rebelles de la forêt, il s'oppose depuis longtemps à l'expansion de la colonie de la Nouvelle Albuera."
@@ -1766,6 +1984,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "R",
     "title": "Razielle",
+    "image": "/assets/artefacts/objets/razielle.webp",
     "category": "armes",
     "type": "Armes",
     "description": "Cette épée a été bénie par les larmes de l’ange Raziel. Dotée d’une puissance terriblement destructrice, elle permet à son porteur d’affronter les adversaires les plus redoutables."
@@ -1780,6 +1999,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "R",
     "title": "Reine Nyee",
+    "image": "/assets/bestiaire/boss/reine-nyee.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "La reine Nyee est la souveraine des Arak-Hai et la gardienne de leur repaire au cœur de la forêt des Abraknydes. Pourtant, rien ne la destinait à un tel rôle."
@@ -1787,6 +2007,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "R",
     "title": "Reine Slek",
+    "image": "/assets/bestiaire/boss/reine-slek.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "La Reine Slek est une imposante créature vivant dans la Caverne des Slekymoses, sur le Mont Zinit. Véritable pondeuse, elle constitue une apparition particulièrement rare, une Reine Slek ne semblant émerger que toutes les quelques décennies."
@@ -1794,6 +2015,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "R",
     "title": "Ribs",
+    "image": "/assets/bestiaire/monstres/ribs.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Ribs sont la version squelettique des Bouftous. Revenus à la vie sous l'effet de malédictions, de nécromancie ou d'autres phénomènes liés à la mort, ils conservent la silhouette caractéristique de leurs cousins laineux, bien que leur corps ne soit plus constitue que d'os."
@@ -1815,6 +2037,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "R",
     "title": "Roi Dazak",
+    "image": "/assets/bestiaire/boss/dazak.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le roi Dazak est le gardien de la Brasserie de Dazak et l'un des plus eminents représentants du clan Martegel, l'un des clans les plus prestigieux parmi les Nimbos."
@@ -1822,6 +2045,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "R",
     "title": "Roi Nidas",
+    "image": "/assets/bestiaire/boss/roi-nidas.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Roi Nidas est le souverain d'Enutrosor, la dimension placée sous la protection du dieu Enutrof. Choisi par ce dernier pour veiller sur le royaume et ses richesses, il règne depuis la Retraite des Éternels, où il gouverne les enutrofors."
@@ -1829,6 +2053,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "R",
     "title": "Roses Démoniaques",
+    "image": "/assets/bestiaire/monstres/roses-demoniaques.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Roses Démoniaques sont des créatures végétales que l'on rencontre principalement dans les champs du Monde des Douze. Derrière leur apparence de simples fleurs se cachent des organismes particulièrement dangereux, capables d'attaquer quiconque s'approche trop près."
@@ -1836,6 +2061,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "R",
     "title": "Roublard",
+    "image": "/assets/groupes/roublards.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Organisation de bandits et d’artificiers spécialisés dans les explosifs, les armes à feu et les braquages. Rusés et opportunistes, ils privilégient la stratégie, les bombes et les coups préparés pour imposer leur loi à travers le Monde des Douze."
@@ -1843,6 +2069,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "R",
     "title": "Royalmouth",
+    "image": "/assets/bestiaire/boss/royalmouth.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Figure dominante parmi les Boufmouths de Frigost, le Royalmouth s'est imposé au fil des années comme le chef incontesté de son espèce."
@@ -1850,6 +2077,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "R",
     "title": "Royaume Chuchoku",
+    "image": "/assets/regions/royaume-chuchoku/royaume-chuchoku.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Royaume de l'ère wakfu fondé sur la carcasse gigantesque d’un Craqueleur créé lors d’une expérimentation d’Osamodas depuis l’Inglorium. Après sa chute sur le Monde des Douze, les Chuchoteurs s’installèrent sur cette immense dépouille minérale et y développèrent leur propre civilisation liée aux Craqueleurs."
@@ -1857,6 +2085,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "R",
     "title": "Royaume Sadida",
+    "image": "/assets/regions/royaume-sadida/royaume-sadida.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Un des grands royaumes de l’Ère du Wakfu, bâti autour de l’Arbre de Vie, symbole sacré du dieu Sadida. Gouverné par la dynastie des Sheran Sharm et lié à Bonta, il possède une concentration exceptionnelle de vie et de Wakfu, faisant de son territoire un enjeu stratégique majeur du Monde des Douze."
@@ -1864,6 +2093,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "R",
     "title": "Rykaon",
+    "image": "/assets/bestiaire/monstres/rykaon.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Rykaons sont des êtres maudits originaires du nord de Saharach. Ces créatures hostiles rôdent dans les régions les plus inhospitalières du désert, où leur présence est redoutée aussi bien par les voyageurs que par les habitants des environs."
@@ -1871,6 +2101,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Sacrieur",
+    "image": "/assets/groupes/sacrieurs.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Disciples de la déesse Sacrieur, connus pour leur endurance, leur rage au combat et leur capacité à transformer la douleur en puissance. Guerriers téméraires et passionnés, ils protègent leurs alliés en affrontant directement les plus grands dangers du Monde des Douze."
@@ -1878,6 +2109,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Sadida",
+    "image": "/assets/groupes/sadidas.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Disciples du dieu Sadida, profondément liés à la nature, aux plantes et au Wakfu. Protecteurs des forêts et de l’équilibre naturel, ils utilisent des poupées magiques, la végétation et des pouvoirs spirituels pour défendre leur royaume et le vivant."
@@ -1885,6 +2117,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Saharach",
+    "image": "/assets/regions/saharach/saharach.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Immense île désertique marquée par une ancienne catastrophe temporelle ayant transformé une terre jadis luxuriante en un désert hostile. Connue pour sa Grande Pyramide, ses ruines antiques et le Temple Ouginak, Saharach demeure un territoire dangereux où l’eau est aussi précieuse que maudite."
@@ -1892,6 +2125,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Sakaï",
+    "image": "/assets/regions/frigost/sous-zone/sakai.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Île glaciale réputée pour ses mines abandonnées, ses gobelins des glaces et les légendes entourant N le Maudit. Ancien centre industriel lié au Comte Harebourg, elle demeure un territoire hostile marqué par les vestiges de l’exploitation minière et la présence du redoutable Grolloum."
@@ -1906,6 +2140,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Sanglacier",
+    "image": "/assets/bestiaire/monstres/sanglacier.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Sanglaciers sont des créatures vivant dans la forêt des Pins Perdus sur l'île de Frigost. Adaptés au climat rigoureux de la région, ils figurent parmi les nombreux prédateurs qui rôdent entre les arbres enneigés et les étendues glacées de cette partie du continent."
@@ -1913,6 +2148,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Sanglier",
+    "image": "/assets/bestiaire/monstres/sanglier.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Sangliers sont des animaux communs que l'on rencontre dans les forêts d'Astrub et d'Amakna. Robustes et parfois agressifs lorsqu'ils se sentent menacés, ils font partie des créatures les plus emblématiques des régions boisées du Monde des Douze."
@@ -1920,6 +2156,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Scarabosse Dore",
+    "image": "/assets/bestiaire/boss/scarabosse-dore.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Scarabosse Dore est le redoutable gardien du donjon des Scarafeuilles. Dominant ses semblables par sa taille et sa puissance, il veille sur les profondeurs du repaire avec une vigilance qui decourage les aventuriers les moins téméraires."
@@ -1927,6 +2164,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Scarafeuille",
+    "image": "/assets/bestiaire/varietes/scarafeuille-rouge.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Insectes emblématiques du Monde des Douze, reconnaissables à leurs carapaces colorées liées aux éléments. Vivant souvent en colonies, ils puisent leur énergie dans la nature qui les entourent. Malgré leur petite taille, certains spécimens peuvent devenir redoutablement puissants et agressifs envers les aventuriers comme le scarafeuille doré."
@@ -1934,6 +2172,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Scorbute",
+    "image": "/assets/bestiaire/monstres/scorbute.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Scorbutes sont de gigantesques scorpions que l'on rencontre dans les landes de Sidimote. Adaptés a cet environnement hostile et désolé, ils comptent parmi les créatures les plus redoutées de la région."
@@ -1941,6 +2180,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Scordion",
+    "image": "/assets/bestiaire/monstres/scordion.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Scordions sont des monstres que l'on rencontre dans le désert de Saharach. Adaptés aux conditions extrêmes de cette région aride, ils figurent parmi les nombreuses créatures qui se disputent les ressources rares du désert."
@@ -1948,6 +2188,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Serre d'Acier",
+    "image": "/assets/bestiaire/boss/serre-dacier.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Serre d'Acier est un redoutable combattant des Pics de Kelba et l'un des Boss Ultimes de WAKFU. Disciple de Korvus, l'ancien Corbeau Noir, il s'est imposé comme le grand rival du nouveau Corbeau Noir."
@@ -1955,6 +2196,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Shin Larve",
+    "image": "/assets/bestiaire/boss/shin-larve.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "La Shin Larve est la souveraine incontestée des larves, une créature gigantesque dont l'apparence visqueuse et inquiétante suffit à repousser la plupart des curieux."
@@ -1962,6 +2204,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Shogun Tofugawa",
+    "image": "/assets/bestiaire/boss/shogun-tofugawa.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Shogun Tofugawa est le gardien de la tombe qui porte son nom, mais également l'un des nombreux esprits condamnés à errer sur l'île de Grobe."
@@ -1969,6 +2212,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Shukrute",
+    "image": "/assets/regions/shukrute/shukrute.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Aux confins du Plan Inférieur du Krosmoz s'étend Shukrute, une dimension chaotique et infernale gouvernée par Rushu. Monde de destruction, de souffrance et de folie, la Shukrute est le foyer des Shushus et des plus anciennes entités démoniaques du Krosmoz."
@@ -1976,6 +2220,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Shushu",
+    "image": "/assets/groupes/shushus.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Âme capturée par un démon pour en faire un soldat à la solde de Rushu dans la shukrute."
@@ -1983,6 +2228,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Sidoas",
+    "image": "/assets/bestiaire/monstres/sidoas.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Sidoas sont d’étranges créatures poilues rappelant les Shushus, réputées pour leurs talents de constructeurs et de mineurs. Installés dans les carrières d’Astrub, ils ont progressivement chassé les habitants afin d’y développer leurs propres installations et machines. Ambitieux et dangereux, les Sidoas allèrent jusqu’à capturer Rathrosk pour utiliser les flammes du dragon dans leurs inventions."
@@ -1997,6 +2243,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Sinistros",
+    "image": "/assets/bestiaire/monstres/sinistros.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Sinistros sont des oiseaux mécaniques créés par le Comte Harebourg afin de le servir et de protéger la Clepsydre. Entièrement artificiels, ces automates ailés patrouillent autour des installations du Comte et participent à la défense des territoires placés sous son contrôle."
@@ -2004,6 +2251,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Sram",
+    "image": "/assets/groupes/srams.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Disciples du dieu Sram, maîtres de la discrétion, des pièges et de l’assassinat. Manipulateurs et imprévisibles, ils privilégient les attaques furtives, les poisons et la ruse pour éliminer leurs adversaires dans l’ombre."
@@ -2011,6 +2259,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Srambad",
+    "image": "/assets/regions/srambad/srambad.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Dans les profondeurs de l'Inglorium se cache Srambad, la cité du mal associée au Dieu Sram. Véritable royaume des criminels, assassins et conspirateurs, Srambad est une dimension où la trahison et le meurtre font partie intégrante de la vie quotidienne."
@@ -2025,6 +2274,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Steamer",
+    "image": "/assets/groupes/steamers.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Peuple de technomages originaires de Sufokia, spécialisés dans l’alliance entre mécanique, vapeur et magie élémentaire. Grâce à leurs inventions, leurs scaphandres et leurs machines sous-marines, ils comptent parmi les civilisations les plus avancées technologiquement du Monde des Douze."
@@ -2032,6 +2282,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "S",
     "title": "Sufokia",
+    "image": "/assets/regions/sufokia/sufokia.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Grande cité portuaire bâtie sur des îlots artificiels, réputée pour la technomagie des Steamers et ses avancées maritimes. Reconstruite après le Chaos d’Ogrest, la nation allie ingénierie, exploration sous-marine et équilibre avec l’océan."
@@ -2039,6 +2290,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "T",
     "title": "Tainéla",
+    "image": "/assets/regions/tainela/tainela.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Région pastorale réputée pour ses élevages de bouftous et son ancien rôle d’accueil des nouveaux aventuriers avant la découverte d’Incarnam. Aujourd’hui dominée par les troupeaux du Bouftou Royal, elle reste régulièrement menacée par les attaques des Porkass venus des plaines de Cania."
@@ -2046,6 +2298,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "T",
     "title": "Tanuki",
+    "image": "/assets/bestiaire/varietes/dofus-6220.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Mystérieuses créatures de Pandala inspirées des esprits farceurs et métamorphes des légendes orientales. Rusés et imprévisibles, ils utilisent illusions, ruses et transformations pour tromper les voyageurs ou protéger leurs territoires. Derrière leur apparence parfois comique se cachent des êtres profondément liés aux traditions spirituelles et à l’équilibre naturel de Pandala."
@@ -2067,6 +2320,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "T",
     "title": "Tofu",
+    "image": "/assets/bestiaire/monstres/tofu.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Petite créature aviaire emblématique du Monde des Douze, reconnaissable à son plumage jaune et son tempérament agité. Très répandus à travers le Monde des Douze surtout dans les contrées d'Amakna, les tofus sont connus pour leur rapidité et leur reproduction abondante."
@@ -2074,6 +2328,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "T",
     "title": "Tofu Royal",
+    "image": "/assets/bestiaire/boss/tofu-royal.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Tofu Royal est le souverain des Tofus et le protecteur de son peuple. Plus grand que ses congénères, il conserve toutefois l'agilité, la vivacité et le caractère espiègle caractéristiques de son espèce."
@@ -2088,6 +2343,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "T",
     "title": "Trool",
+    "image": "/assets/bestiaire/monstres/trooll.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Créature gigantesque et brutale du Monde des Douze, réputée pour sa force colossale et son tempérament imprévisible. Présents dans plusieurs régions sauvages et arènes comme la Foire du Trool, les trools comptent parmi les monstres les plus emblématiques et redoutés du Monde des Douze."
@@ -2095,6 +2351,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "T",
     "title": "Trooll",
+    "image": "/assets/bestiaire/monstres/trooll.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Les Troolls sont de gigantesques créatures humanoïdes couvertes d'une épaisse fourrure que l'on rencontre dans de nombreuses régions du Monde des Douze."
@@ -2102,6 +2359,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "T",
     "title": "Truche",
+    "image": "/assets/bestiaire/monstres/truche.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Grandes créatures à plumes rappelant les dragodindes, reconnaissables à leurs longues pattes, leur long cou et leur puissant bec utilisé comme arme. Autrefois proches de l’extinction, elles survivent désormais principalement au Cirque de Cania grâce à l’Association des Gardiens de Truches. Derrière leur préservation se cacheraient cependant de mystérieuses expériences, notamment autour de la redoutable Haute Truche."
@@ -2109,6 +2367,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "V",
     "title": "Veuve Noire",
+    "image": "/assets/bestiaire/boss/veuve-noire.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "La Veuve Noire est une redoutable Arakne qui règne sur le Donjon Arakne. Maîtresse des toiles et du venin, elle attire ses victimes avant de les emprisonner progressivement dans un cocon."
@@ -2137,6 +2396,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "V",
     "title": "Volkornes",
+    "image": "/assets/bestiaire/compagnons/volkorne.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Puissantes montures créées par le dragon Volkaragnar afin de prouver aux Nimbos que la monture du roi Dazak n’avait rien d’unique. Il existe plusieurs formes sauvages réparties à travers le Krosmoz, comme les Volkornes Indigo de Frigost, Orchidée de Pandala, Ébène des dimensions divines ou Pourpre d’Otomaï. Leur apparition provoqua la colère du roi Dazak, furieux de voir sa monture légendaire devenir aussi répandue qu’une simple Dragodinde."
@@ -2144,6 +2404,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "V",
     "title": "Voyageurs Dimensionnels",
+    "image": "/assets/groupes/voyageurs-dimensionnels.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "L'Ordre des Voyageurs Dimensionnels est une organisation d'explorateurs, de chercheurs et de technomages dirigée par l'Explorancienne, pionnière des portails vers les Dimensions Divines."
@@ -2151,6 +2412,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "V",
     "title": "Vulkania",
+    "image": "/assets/regions/vulkania/vulkania.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Île volcanique accessible uniquement durant l’été, célèbre pour ses plages exotiques et son immense volcan abritant les dragons Grozilla et Grasmera. Entre attraction touristique et territoire dangereux peuplé de créatures préhistoriques, Vulkania attire chaque année de nombreux aventuriers en quête de défis."
@@ -2158,6 +2420,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "W",
     "title": "Wa Wabbit",
+    "image": "/assets/bestiaire/boss/wa-wabbit.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Wa Wabbit est le souverain des Wabbits et l'un des dirigeants les plus tyranniques du Monde des Douze. Derrière son apparence ridicule se cache un personnage perfide, manipulateur et particulièrement opportuniste."
@@ -2165,6 +2428,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "W",
     "title": "Wabbit",
+    "image": "/assets/bestiaire/monstres/wabbit.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Étranges créatures lapines vivant sur l’Île des Wabbits, un territoire aussi absurde que dangereux. Derrière leur langage maladroit et leur comportement excentrique se cachent des habitants capables de défendre férocement leur île et ses secrets. Leur culture unique, mêlant inventions improbables et traditions farfelues, est devenue légendaire dans le Monde des Douze."
@@ -2172,6 +2436,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "W",
     "title": "Wakfu",
+    "image": "/assets/histoire/WAKFU.webp",
     "category": "energies",
     "type": "Énergies",
     "description": "Le Wakfu est l’énergie créatrice qui traverse toute forme de vie dans le Krosmoz, en contact avec les éléments il se transforme en ogrine et lorsqu'il stagne, il devient de la stasis, une énergie qui elle est instable et destructrice."
@@ -2179,6 +2444,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "X",
     "title": "Xélor",
+    "image": "/assets/groupes/xelors.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Disciples du dieu Xélor, maîtres du temps, des mécanismes et du savoir ancien. Capables de manipuler les instants, de ralentir leurs ennemis ou d’accélérer leurs alliés, ils consacrent leur existence à l’étude des horloges, du Wakfu et des mystères temporels."
@@ -2186,6 +2452,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "X",
     "title": "Xélorium",
+    "image": "/assets/regions/xelorium/xelorium.webp",
     "category": "lieux",
     "type": "Lieux",
     "description": "Perdu hors du temps au cœur des Dimensions Divines, Xélorium est le royaume du Dieu Xélor. Contrairement aux autres dimensions, le Xélorium ne suit pas un unique cours temporel mais se divise en trois époques distinctes accessibles grâce aux mystérieuses montres des Archiducs : les Chemins d'Hier, les Jours Présents et les Lendemains Incertains."
@@ -2193,6 +2460,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "Y",
     "title": "Yech'Ti'Wawa",
+    "image": "/assets/bestiaire/boss/yechti-wawa.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Yech'Ti'Wawa est une mystérieuse créature vivant sur l'Île de Sberg, au cœur du Village Enseveli. Sa légende se transmet depuis des générations, bien que rares soient les aventuriers ayant réellement pu l'approcher."
@@ -2207,6 +2475,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "Z",
     "title": "Zobals",
+    "image": "/assets/groupes/zobals.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "Guerriers masqués liés aux pouvoirs mystiques des masques magiques et aux émotions qu’ils incarnent. Changeant de personnalité et de style de combat selon le masque porté, ils utilisent des techniques imprévisibles mêlant agilité, protection et brutalité."
@@ -2214,6 +2483,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "Z",
     "title": "Zoths",
+    "image": "/assets/bestiaire/varietes/dofus-1055.webp",
     "category": "monstres",
     "type": "Monstres",
     "description": "Anciens habitants de l’île d’Otomaï ayant sombré dans la folie après avoir consommé l’eau contaminée de la tourbière nauséabonde. Installés dans le Village de la Canopée, ces guerriers hostiles consacrent désormais leur existence à protéger l’île et repousser les étrangers par tous les moyens. Leur territoire est placé sous la protection de Darma, une mystérieuse entité semi-divine vénérée par le peuple zoth."

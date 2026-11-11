@@ -1081,7 +1081,7 @@
 
         const nextMode = isArtifactIndex
           ? (targetUrl.hash === "#objets" ? "objets" : "reliques")
-          : (targetUrl.hash === "#boss" ? "boss" : "monsters");
+          : (cfg.modeFromHash?.(targetUrl.hash) || "monsters");
         if (!cfg.modes.includes(nextMode)) return;
 
         event.preventDefault();

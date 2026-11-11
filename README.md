@@ -39,7 +39,7 @@ Le site regroupe actuellement plusieurs grandes sections de contenu :
 - 131 pages de régions ;
 - 86 pages d'histoire et de récits ;
 - des pages dédiées à l'Almanax, aux artefacts, au bestiaire, aux chronologies, au lexique et aux médias ;
-- 9 pages de jeux, dont Classique DLE, Citation DLE, Splash DLE, QuizDLE, le jeu des personnages et Krosmoz Fighting.
+- 6 pages de jeux, dont Classique DLE, Citation DLE, Splash DLE, QuizDLE, le jeu des personnages et le hub DLE.
 
 Le projet utilise aussi :
 
@@ -61,8 +61,7 @@ Avant une publication, les contrôles principaux sont :
 - `npm run test:static-access` pour vérifier le blocage des fichiers internes et les routes publiques, sans démarrer de serveur ;
 - `npm run check:assets` pour vérifier les références d'assets ;
 - `npm run version:assets` pour mettre à jour le versionnement des fichiers statiques ;
-- `npm run check:versions` pour vérifier que toutes les versions sont à jour ;
-- `npm run test:krosmoz-fighting` pour contrôler les données et règles de Krosmoz Fighting.
+- `npm run check:versions` pour vérifier que toutes les versions sont à jour.
 
 Le détail des changements publiés est suivi dans `CHANGELOG.md`.
 
@@ -76,13 +75,7 @@ Les images, polices et médias servis par Node utilisent `Cache-Control: public,
 
 Les réponses reçues avant ce correctif peuvent encore rester dans les anciens caches longue durée. Pour imposer immédiatement une nouvelle image à ces visiteurs, modifier son URL (nom ou version) et, si nécessaire, purger le cache du proxy/CDN. Le changement d’en-têtes s’applique aux nouvelles réponses du serveur Node.
 
-### Sauvegarde locale des images
-
-L’écriture des outils de cadrage reste désactivée par défaut. Pour l’activer, définir `KROSMOZ_ENABLE_LOCAL_ASSET_SAVE=true` et `KROSMOZ_LOCAL_ASSET_TOKEN` avec une clé aléatoire de 64 caractères hexadécimaux. Une clé peut être générée localement avec `node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"`. La conserver hors du dépôt et la fournir dans l’environnement du processus.
-
-Dans ce mode, le serveur écoute obligatoirement `127.0.0.1`, même si `HOST` demande une autre adresse. Ouvrir l’outil directement depuis `http://localhost:3000` (ou le port configuré) et saisir la clé lors du premier enregistrement. Elle reste uniquement en mémoire dans l’onglet. La route exige une connexion loopback, un hôte local et la clé ; les en-têtes de proxy et les origines étrangères sont refusés avant lecture du corps. Ne pas exposer ce mode par un tunnel ou un proxy. Test ciblé sans écriture d’image : `npm run test:local-asset-access`.
-
-Le serveur sert uniquement les pages HTML, les ressources des dossiers `assets/`, `styles/` et `scripts/`, les fichiers publics de la racine et les données explicitement déclarées dans `lib/server/static-access.mjs`. Tout nouveau fichier de données utilisé par le navigateur doit être ajouté à cette liste. Les bases, fichiers Git, configurations et rapports restent privés, y compris en local. Les outils de cadrage nécessitent une connexion loopback et un hôte local. Le chemin réel des fichiers est aussi contrôlé pour bloquer les liens symboliques vers des fichiers privés.
+Le serveur sert uniquement les pages HTML, les ressources des dossiers `assets/`, `styles/` et `scripts/`, les fichiers publics de la racine et les données explicitement déclarées dans `lib/server/static-access.mjs`. Tout nouveau fichier de données utilisé par le navigateur doit être ajouté à cette liste. Les bases, fichiers Git, configurations et rapports restent privés, y compris en local. Le chemin réel des fichiers est aussi contrôlé pour bloquer les liens symboliques vers des fichiers privés.
 
 ## Cible quotidienne de Classique DLE
 
@@ -94,13 +87,12 @@ Toutes les écritures `/api/*` exigent `Content-Type: application/json`. Les req
 
 ### Protection contre les rafales
 
-Les POST de likes, victoires DLE, progression Fighting et visites de tendances, ainsi que les proxys YouTube en lecture, sont limités avant tout traitement coûteux. Changer de voterId, playerId ou visitorId ne recrée pas de quota. Les limites par IP utilisent une réserve qui se recharge progressivement :
+Les POST de likes, victoires DLE et visites de tendances, ainsi que les proxys YouTube en lecture, sont limités avant tout traitement coûteux. Changer de voterId ou visitorId ne recrée pas de quota. Les limites par IP utilisent une réserve qui se recharge progressivement :
 
 | Route | Réserve initiale | Recharge |
 | --- | --- | --- |
 | Likes | 20 actions | 1 action/seconde |
 | Victoires DLE | 10 actions | 1 action/2 secondes |
-| Sauvegardes Fighting | 40 actions | 2 actions/seconde |
 | Visites de tendances | 40 actions | 2 actions/seconde |
 | Flux YouTube | 10 requêtes | 1 requête/10 secondes |
 | Miniatures YouTube | 60 requêtes | 2 requêtes/seconde |
@@ -145,9 +137,9 @@ Vérification ciblée : `npm run test:dle-midnight` (horloge simulée et base en
 
 ### Stockage des jeux indisponible
 
-Les DLE et Krosmoz Fighting utilisent `scripts/safe-storage.js`. Si le stockage local est bloqué ou plein, les dernières valeurs et les suppressions restent en mémoire pendant la session. Un message unique prévient du risque de perte en quittant la page. Aucune sauvegarde existante n’est supprimée pour libérer de la place.
+Les DLE utilisent `scripts/safe-storage.js`. Si le stockage local est bloqué ou plein, les dernières valeurs et les suppressions restent en mémoire pendant la session. Un message unique prévient du risque de perte en quittant la page. Aucune sauvegarde existante n’est supprimée pour libérer de la place.
 
-Fighting continue de tenter la sauvegarde serveur avec un identifiant stable pendant la session. Si cet identifiant n’a pas pu être conservé localement, sa récupération après fermeture n’est pas garantie. Contrôle ciblé : `npm run test:game-storage`.
+Contrôle ciblé : `npm run test:game-storage`.
 
 Le compte à rebours partage un formateur de date, calcule son échéance une fois et la réévalue au retour de visibilité. Vérification des journées de 23/25 heures et du coût des rafraîchissements : `npm run test:dle-countdown`.
 

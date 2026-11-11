@@ -7,7 +7,6 @@
     "start": "node server.js",
     "test:server-startup": "node tools/test-server-startup.mjs",
     "test:security-headers": "node tools/test-security-headers.mjs",
-    "test:local-asset-access": "node tools/test-local-asset-access.mjs",
     "test:proxy-headers": "node tools/test-proxy-headers.mjs",
     "test:image-cache": "node tools/test-image-cache.mjs",
     "check:search": "node tools/check-search-links.mjs",
@@ -26,9 +25,7 @@
     "test:dle-calendar": "node tools/test-dle-calendar.mjs",
     "test:dle-target": "node tools/test-dle-target.mjs",
     "test:static-access": "node tools/test-static-access.mjs",
-    "test:youtube-proxy": "node tools/test-youtube-proxy.mjs",
-    "test:krosmoz-fighting": "node tools/test-krosmoz-fighting.mjs",
-    "simulate:krosmoz-fighting": "node tools/simulate-krosmoz-fighting.js"
+    "test:youtube-proxy": "node tools/test-youtube-proxy.mjs"
   },
   "engines": {
     "node": ">=22.19.0 <23"

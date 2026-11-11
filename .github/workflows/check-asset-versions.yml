@@ -21,7 +21,6 @@ jobs:
         run: |
           npm run test:server-startup
           npm run test:security-headers
-          npm run test:local-asset-access
           npm run test:proxy-headers
           npm run test:image-cache
           npm run check:search
@@ -38,4 +37,3 @@ jobs:
           npm run test:dle-target
           npm run test:static-access
           npm run test:youtube-proxy
-          npm run test:krosmoz-fighting

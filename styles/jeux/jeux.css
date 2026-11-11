@@ -157,12 +157,6 @@ body::after {
   height: clamp(380px, calc(100vh - 500px), 480px);
 }
 
-.game-card-fighting {
-  grid-column: 1 / -1;
-  justify-self: center;
-  width: calc(50% - 0.5rem);
-}
-
 .game-card {
   min-height: 0;
 }
@@ -422,12 +416,6 @@ body.games-page .krosmoz-legal-notice {
     gap: 1.4rem;
   }
 
-  .game-card-fighting {
-    grid-column: auto;
-    justify-self: stretch;
-    width: 100%;
-  }
-
   .game-card a {
     min-height: clamp(300px, 62vw, 430px);
   }
@@ -509,9 +497,4 @@ body.games-page .krosmoz-legal-notice {
 .game-card-dle .game-card-media {
   background-image: url('../../assets/jeux/assets-dle/splash-chronologies.webp');
   background-position: center 38%;
-}
-
-.game-card-fighting .game-card-media {
-  background-image: url('../../assets/jeux/krosmoz-fighting.webp');
-  background-position: center;
 }

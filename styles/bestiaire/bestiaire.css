@@ -511,10 +511,10 @@ body.bestiary-index-page .back-to-top:focus-visible::after {
     left: auto;
     z-index: 6;
     display: grid;
-    grid-template-columns: repeat(2, 150px);
+    grid-template-columns: repeat(3, 150px);
     justify-content: center;
     gap: clamp(0.5rem, 1.1vw, 0.85rem);
-    width: min(100%, 320px);
+    width: min(100%, 480px);
     height: auto;
     margin: 0 auto clamp(1.35rem, 2.8vh, 2.3rem);
     padding: 0;
@@ -3550,14 +3550,6 @@ body.bestiary-index-page .bestiary-hunter-list::-webkit-scrollbar {
     padding: calc(var(--mobile-tile-size) * 0.12) calc(var(--mobile-tile-size) * 0.08) !important;
   }
 
-  body.bestiary-index-page .bestiary-side-tab-family {
-    grid-column: 2 / span 2 !important;
-  }
-
-  body.bestiary-index-page .bestiary-side-tab-boss {
-    grid-column: 4 / span 2 !important;
-  }
-
   body.bestiary-index-page .bestiary-side-tab-link span:last-child {
     z-index: 4 !important;
     font-size: clamp(0.7rem, 3.2vw, 0.86rem) !important;
@@ -4953,15 +4945,16 @@ body.is-bestiary-popup-open {
 .bestiary-hunter-popup-varieties {
   grid-area: varieties;
   display: none;
+  box-sizing: border-box;
   min-width: 0;
   min-height: 0;
+  max-height: min(590px, calc(100dvh - 5rem));
   flex-direction: column;
   align-items: center;
   padding: 3.2rem 1.8rem 1.4rem;
   color: rgba(242, 230, 208, 0.94);
   text-align: center;
-  overflow-y: auto;
-  overscroll-behavior: contain;
+  overflow: hidden;
 }
 
 .bestiary-hunter-popup-varieties:not([hidden]) {
@@ -4969,8 +4962,15 @@ body.is-bestiary-popup-open {
 }
 
 .bestiary-hunter-popup-card.is-varieties-open {
+  min-height: 0;
   grid-template-columns: 1fr;
+  grid-template-rows: minmax(0, 1fr);
   grid-template-areas: "varieties";
+  overflow: hidden;
+}
+
+.bestiary-hunter-popup-varieties > :not(.bestiary-varieties-grid) {
+  flex-shrink: 0;
 }
 
 .bestiary-hunter-popup-card.is-varieties-open .bestiary-hunter-popup-copy,
@@ -5043,12 +5043,20 @@ body.is-bestiary-popup-open {
 .bestiary-varieties-grid {
   list-style: none;
   margin: 0;
-  padding: 0;
+  padding: 0 0.45rem 0.3rem;
   width: 100%;
+  min-height: 0;
+  flex: 1 1 auto;
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
   gap: 0.9rem;
   justify-items: center;
+  align-content: start;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(205, 170, 95, 0.65) rgba(8, 9, 14, 0.38);
 }
 
 .bestiary-variety-item {
@@ -5194,6 +5202,7 @@ body.is-bestiary-popup-open {
 
   .bestiary-hunter-popup-varieties {
     padding: 3rem 1rem 1.1rem;
+    max-height: min(590px, calc(92dvh - 2px));
   }
 
   .bestiary-hunter-popup-panel-title {

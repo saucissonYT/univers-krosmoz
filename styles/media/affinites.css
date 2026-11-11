@@ -24,6 +24,7 @@
   --affinity-muted: rgba(246, 242, 231, 0.72);
   --affinity-token-neutral: #c9a84c;
   --affinity-family: #ff6fb7;
+  --affinity-couples: #b8a2ff;
   --affinity-friends: #ffd447;
   --affinity-enemies: #ff4b4b;
 }
@@ -43,7 +44,7 @@ body.affinities-page::before {
 .affinities-main {
   width: min(1680px, calc(100% - 36px));
   margin: 0 auto;
-  padding: 112px 0 24px;
+  padding: 32px 0 24px;
 }
 
 .affinities-hero {
@@ -143,7 +144,7 @@ body.affinities-page::before {
   min-height: 42px;
   padding: 0.58rem 1.15rem;
   border: 1px solid rgba(232, 201, 122, 0.48);
-  border-radius: 6px;
+  border-radius: 0;
   background: linear-gradient(180deg, rgba(232, 201, 122, 0.15), rgba(8, 8, 16, 0.58));
   color: #fff4d6;
   font-family: "Cinzel", serif;
@@ -267,6 +268,11 @@ body.affinities-page::before {
   background: var(--affinity-family);
 }
 
+.affinity-relation-legend .is-couples {
+  color: var(--affinity-couples);
+  background: var(--affinity-couples);
+}
+
 .affinity-relation-legend .is-friends {
   color: var(--affinity-friends);
   background: var(--affinity-friends);
@@ -279,8 +285,20 @@ body.affinities-page::before {
 
 .affinity-details-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
   gap: 0.8rem;
+}
+
+.affinity-context {
+  margin: 0 0 1rem;
+  color: var(--affinity-cream);
+  line-height: 1.45;
+}
+
+.affinity-context a {
+  margin-inline-start: 0.35em;
+  color: var(--affinity-gold);
+  text-decoration: underline;
 }
 
 .affinity-relation-block {
@@ -348,6 +366,10 @@ body.affinities-page::before {
 
 .affinity-relation-icon.is-family {
   --relation-color: var(--affinity-family);
+}
+
+.affinity-relation-icon.is-couples {
+  --relation-color: var(--affinity-couples);
 }
 
 .affinity-relation-icon.is-friends {
@@ -418,16 +440,6 @@ body.affinities-page::before {
 .affinity-relation-icon:focus-visible .affinity-relation-hover-name {
   opacity: 1;
   transform: translate(-50%, 0);
-}
-
-.affinity-relation-icon.is-initials {
-  display: inline-grid;
-  place-items: center;
-  color: #fff7df;
-  font-family: "Cinzel", serif;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
 }
 
 .affinity-relation-empty {
@@ -913,6 +925,17 @@ body.affinities-page::before {
   transform: translate(-50%, -118%);
 }
 
+.affinity-title-overlay .affinity-family-title-html.is-affinity-section-title:is(.is-left-column, .is-right-column, .is-center-column) {
+  min-height: clamp(37px, 4vw, 58px);
+  padding-block: clamp(0.2rem, 0.4vw, 0.36rem);
+  font-size: clamp(14px, 1.28vw, 23px);
+  transform: translate(-50%, -118%);
+}
+
+.affinity-family-title-html.is-affinity-section-title.is-center-column .affinity-family-title-text {
+  max-width: 100%;
+}
+
 .affinity-person-name-html,
 .affinity-person-class-html {
   position: absolute;
@@ -955,7 +978,7 @@ body.affinities-page::before {
   transition: opacity 0.22s ease, filter 0.22s ease, stroke-opacity 0.22s ease, stroke-width 0.22s ease;
 }
 
-.affinities-svg-host svg path[fill="none"][stroke] {
+.affinities-svg-host svg path[fill="none"][stroke]:not([data-affinity-from]) {
   stroke: var(--affinity-token-neutral) !important;
 }
 
@@ -979,6 +1002,7 @@ body.affinities-page::before {
 }
 
 .affinity-map.has-selection .affinity-node.is-relation-family,
+.affinity-map.has-selection .affinity-node.is-relation-couples,
 .affinity-map.has-selection .affinity-node.is-relation-friends,
 .affinity-map.has-selection .affinity-node.is-relation-enemies {
   opacity: 1;
@@ -987,6 +1011,10 @@ body.affinities-page::before {
 
 .affinity-map.has-selection .affinity-node.is-relation-family {
   --relation-glow: var(--affinity-family);
+}
+
+.affinity-map.has-selection .affinity-node.is-relation-couples {
+  --relation-glow: var(--affinity-couples);
 }
 
 .affinity-map.has-selection .affinity-node.is-relation-friends {
@@ -999,6 +1027,10 @@ body.affinities-page::before {
 
 .affinity-map.has-selection .affinity-node.is-relation-family > circle[stroke] {
   stroke: var(--affinity-family) !important;
+}
+
+.affinity-map.has-selection .affinity-node.is-relation-couples > circle[stroke] {
+  stroke: var(--affinity-couples) !important;
 }
 
 .affinity-map.has-selection .affinity-node.is-relation-friends > circle[stroke] {
@@ -1153,8 +1185,6 @@ body.affinity-editor-active .affinity-editor-svg .is-editor-selected {
 
 @media (min-width: 761px) {
   .affinities-svg-host {
-    --krosmoz-extras-shift: 360px;
-    --krosmoz-extras-title-lift: 170px;
     isolation: isolate;
     padding-bottom: 0;
   }
@@ -1163,44 +1193,12 @@ body.affinity-editor-active .affinity-editor-svg .is-editor-selected {
     position: relative;
     z-index: 1;
   }
-
-  .affinities-svg-host svg .affinity-node.is-krosmoz-extra {
-    transform: translateY(var(--krosmoz-extras-shift));
-    transform-box: fill-box;
-    transform-origin: center;
-  }
-
-  .affinity-title-overlay .affinity-family-title-html.is-krosmoz-extras-title {
-    transform: translate(-50%, calc(-118% + var(--krosmoz-extras-shift) - var(--krosmoz-extras-title-lift)));
-  }
-
-  .affinity-hotspot.is-krosmoz-extra {
-    transform: translate(-50%, -50%);
-  }
-
-  .affinity-tooltip.is-krosmoz-extra {
-    transform: translate(-50%, calc(-100% - 20px));
-  }
-
-  .affinity-tooltip.is-krosmoz-extra.is-visible {
-    transform: translate(-50%, calc(-100% - 28px));
-  }
-}
-
-@media (min-width: 1600px) and (max-width: 2100px) and (min-height: 900px) and (max-height: 1200px) {
-  .affinity-title-overlay .affinity-family-title-html:nth-child(7) {
-    transform: translate(-58%, calc(-118% + 155px));
-  }
-
-  .affinity-title-overlay .affinity-family-title-html:nth-child(8) {
-    transform: translate(-42%, calc(-118% + 155px));
-  }
 }
 
 @media (max-width: 760px) {
   .affinities-main {
     width: 100%;
-    padding-top: 92px;
+    padding-top: 24px;
     padding-bottom: 22px;
   }
 
@@ -1314,6 +1312,11 @@ body.affinity-editor-active .affinity-editor-svg .is-editor-selected {
 
   .affinities-svg-host svg .affinity-family-title {
     visibility: visible !important;
+  }
+
+  .affinities-svg-host svg .affinity-family-title.is-affinity-section-title {
+    font-size: 42px;
+    letter-spacing: 0.05em !important;
   }
 
   .affinity-mobile-family {

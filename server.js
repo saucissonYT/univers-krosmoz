@@ -11,7 +11,6 @@ import { sendJson } from "./lib/server/http.mjs";
 import { redirectWwwToCanonicalHost } from "./lib/server/redirects.mjs";
 import { serveStatic, sendErrorPage } from "./lib/server/static.mjs";
 import {
-  handleKrosmozFightingAssetSave,
   handleSplashDleCatalog,
   handleSplashDleTodayImage
 } from "./lib/server/splash.mjs";
@@ -21,7 +20,6 @@ import {
   handleDleWins,
   handleYouTubeFeed,
   handleYouTubeThumb,
-  handleKrosmozFightingProgress,
   handlePageLikeCounts,
   handlePageLikes,
   handleTrendingGet,
@@ -78,11 +76,6 @@ const server = createServer(async (request, response) => {
       return;
     }
 
-    if ((request.method === "GET" || request.method === "POST") && url.pathname === "/api/krosmoz-fighting-progress") {
-      await handleKrosmozFightingProgress(request, response, url);
-      return;
-    }
-
     if (url.pathname === "/api/splash-dle-today/image") {
       await handleSplashDleTodayImage(request, response);
       return;
@@ -90,11 +83,6 @@ const server = createServer(async (request, response) => {
 
     if (url.pathname === "/api/splash-dle-catalog") {
       await handleSplashDleCatalog(request, response);
-      return;
-    }
-
-    if (url.pathname === "/api/krosmoz-fighting-asset") {
-      await handleKrosmozFightingAssetSave(request, response);
       return;
     }
 

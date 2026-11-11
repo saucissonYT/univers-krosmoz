@@ -439,7 +439,7 @@
     "lien": "/pages/personnages/bolgrot",
     "sexe": "Homme",
     "classe": "DRAGON",
-    "role": "De monstre héros",
+    "role": "De monstre à héros",
     "groupe": [
       "Héros",
       "Mythe & légende"
@@ -1622,7 +1622,7 @@
     "lien": "/pages/personnages/glip",
     "sexe": "Homme",
     "classe": "ELIATROPE",
-    "role": "Frère de Balthazar",
+    "role": "Frère de Baltazar",
     "groupe": [
       "Eliatrope primordial"
     ],
@@ -3052,7 +3052,7 @@
       "Méchasmes"
     ],
     "univers": [
-      "Dofus"
+      "Wakfu la série"
     ],
     "region": [
       "Krosmoz"
