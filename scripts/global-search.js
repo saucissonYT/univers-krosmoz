@@ -947,7 +947,9 @@
       return groups;
     }, new Map());
 
-    const sections = Array.from(grouped.entries()).map(([type, groupEntries]) => {
+    const orderedGroups = Array.from(grouped.entries())
+      .sort(([a], [b]) => Number(a === "Lexique") - Number(b === "Lexique"));
+    const sections = orderedGroups.map(([type, groupEntries]) => {
       const section = document.createElement("section");
       section.className = "krosmoz-search-group";
       section.setAttribute("aria-label", type);
