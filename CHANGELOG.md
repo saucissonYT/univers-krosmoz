@@ -1,5 +1,39 @@
 petit changelog pour expliquer les modifications du site et les corrections :
 
+17/11/2026 — Personnages de Wakfu, visuels HD et nouveautés automatiques
+
+### Personnages
+
+- Ajout de la fiche de Gonard, avec sa description, sa biographie, ses capacités et ses visuels.
+- Ajout de neuf autres fiches : Actator, Deserboss, Jactance Alamogorda, Mandhal, Nauséa, Riglesse, Sybannak, Tendynite et les Pantins de Nox.
+- Regroupement de Marama, Frisco et Tartufo sur une seule page, avec un portrait et une présentation pour chacun : Féca, Crâ et Sacrieur respectivement.
+- Ajout des descriptions, biographies, classes ou espèces, rôles, affiliations, apparitions et sources. Les classes non établies restent indiquées comme non précisées.
+- Intégration des fiches aux cartes de personnages, à la recherche globale, à la navigation précédente/suivante et au sitemap.
+- Recherche de la fiche commune des pantins par les noms Marama, Frisco ou Tartufo, ainsi que prise en charge des variantes de noms renseignées sur les nouvelles cartes.
+
+### Visuels
+
+- Sélection de portraits et de grandes images issus de captures de la série, conservés comme références.
+- Régénération par IA de 19 visuels HD pour les neuf fiches, puis intégration en WebP sans perte. Jactance et Tendynite partagent la même grande scène.
+- Conservation des originaux et indication de la nature des recréations HD dans les crédits des fiches.
+- Ajout du visuel HD de Gonard et ajustement du cadrage de son visage.
+- Ajustement des cadrages d’Actator et de Jactance ; remplissage de la carte des Pantins de Nox avec une image centrée sur le personnage du milieu.
+- Reprise du portrait de Deserboss d’après la capture fournie, avec son buste visible, et correction du masque de Nox dans l’image des pantins à l’aide de son portrait de référence.
+
+### Nouveautés et navigation
+
+- Remplacement de la sélection fixe des nouveautés de l’accueil par une détection des fiches réellement présentes sur le site.
+- Conservation des dates d’ajout en base pour que les fiches existantes ne redeviennent pas nouvelles à chaque redémarrage.
+- Affichage des cinq dernières fiches et prise en compte des nouveaux personnages au démarrage du serveur.
+- Actualisation des versions des ressources concernées pour le chargement des données de recherche à jour.
+
+### Contrôles
+
+- Vérification ciblée des liens locaux, des images, des métadonnées, de la recherche, de la navigation et du sitemap.
+- Vérification de la détection des neuf nouvelles fiches par le système de nouveautés.
+- Vérification des dimensions des visuels HD et de la conservation des pixels lors de leur conversion WebP sans perte.
+- Contrôle du versionnement des ressources et des différences de fichiers ; aucun build complet ni test navigateur lancé pour ces modifications statiques.
+
 03/09/2026 — Corrections SEO invisibles
 
 ### SEO

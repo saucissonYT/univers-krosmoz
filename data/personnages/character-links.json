@@ -1,6 +1,10 @@
 {
   "characters": [
     {
+      "name": "Actator",
+      "href": "actator"
+    },
+    {
       "name": "Adamaï",
       "href": "adamai"
     },
@@ -266,6 +270,10 @@
       "href": "dathura"
     },
     {
+      "name": "Deserboss",
+      "href": "deserboss"
+    },
+    {
       "name": "Desperia",
       "href": "desperia"
     },
@@ -414,6 +422,10 @@
       "href": "glip"
     },
     {
+      "name": "Gonard",
+      "href": "gonard"
+    },
+    {
       "name": "Goultard",
       "href": "goultard"
     },
@@ -500,6 +512,10 @@
     {
       "name": "Indie Delagrandaventure",
       "href": "indie-delagrandaventure"
+    },
+    {
+      "name": "Jactance Alamogorda",
+      "href": "jactance-alamogorda"
     },
     {
       "name": "Jahash Jurgen",
@@ -591,6 +607,10 @@
       "href": "les-miss-moches"
     },
     {
+      "name": "Les Pantins de Nox",
+      "href": "pantins-de-nox"
+    },
+    {
       "name": "Lilotte",
       "href": "lilotte"
     },
@@ -638,6 +658,10 @@
     {
       "name": "Maminala",
       "href": "maminala"
+    },
+    {
+      "name": "Mandhal",
+      "href": "mandhal"
     },
     {
       "name": "Marmiton",
@@ -715,6 +739,10 @@
     {
       "name": "Mériana",
       "href": "meriana"
+    },
+    {
+      "name": "Nauséa",
+      "href": "nausea"
     },
     {
       "name": "Nileza",
@@ -869,6 +897,10 @@
       "href": "remington-smisse"
     },
     {
+      "name": "Riglesse",
+      "href": "riglesse"
+    },
+    {
       "name": "Ripulse",
       "href": "ripulse"
     },
@@ -971,6 +1003,10 @@
       "href": "sumens"
     },
     {
+      "name": "Sybannak",
+      "href": "sybannak"
+    },
+    {
       "name": "Sylargh",
       "href": "sylargh"
     },
@@ -981,6 +1017,10 @@
     {
       "name": "Tal Kasha",
       "href": "tal-kasha"
+    },
+    {
+      "name": "Tendynite",
+      "href": "tendynite"
     },
     {
       "name": "Terrakourial",
@@ -2965,6 +3005,89 @@
       "classLabel": "ÉCAFLIP",
       "groups": [
         "Les Ecaflips"
+      ]
+    },
+    {
+      "name": "Actator",
+      "href": "actator",
+      "image": "../../assets/personnages/actator-portrait-hd.webp",
+      "classLabel": "PANDAWA",
+      "groups": [
+        "Brak’n’Black",
+        "Les Pandawas"
+      ]
+    },
+    {
+      "name": "Deserboss",
+      "href": "deserboss",
+      "image": "../../assets/personnages/deserboss-portrait-hd-v3.webp",
+      "classLabel": "SADIDA",
+      "groups": [
+        "Armée de Nox",
+        "Les Sadidas"
+      ]
+    },
+    {
+      "name": "Jactance Alamogorda",
+      "href": "jactance-alamogorda",
+      "image": "../../assets/personnages/jactance-alamogorda-portrait-hd.webp",
+      "classLabel": "NON PRÉCISÉE",
+      "groups": [
+        "Milieu du Boufbowl"
+      ]
+    },
+    {
+      "name": "Mandhal",
+      "href": "mandhal",
+      "image": "../../assets/personnages/mandhal-portrait-hd.webp",
+      "classLabel": "TAURE",
+      "groups": [
+        "Bande de Taures"
+      ]
+    },
+    {
+      "name": "Nauséa",
+      "href": "nausea",
+      "image": "../../assets/personnages/nausea-portrait-hd.webp",
+      "classLabel": "ENIRIPSA",
+      "groups": [
+        "Les Eniripsas"
+      ]
+    },
+    {
+      "name": "Riglesse",
+      "href": "riglesse",
+      "image": "../../assets/personnages/riglesse-portrait-hd.webp",
+      "classLabel": "NON PRÉCISÉE",
+      "groups": [
+        "Magik Riktus"
+      ]
+    },
+    {
+      "name": "Sybannak",
+      "href": "sybannak",
+      "image": "../../assets/personnages/sybannak-portrait-hd.webp",
+      "classLabel": "SADIDA",
+      "groups": [
+        "Les Sadidas"
+      ]
+    },
+    {
+      "name": "Tendynite",
+      "href": "tendynite",
+      "image": "../../assets/personnages/tendynite-portrait-hd.webp",
+      "classLabel": "NON PRÉCISÉE",
+      "groups": [
+        "Milieu du Boufbowl"
+      ]
+    },
+    {
+      "name": "Les Pantins de Nox",
+      "href": "pantins-de-nox",
+      "image": "../../assets/personnages/pantins-de-nox-hd-v2.webp",
+      "classLabel": "FÉCA · CRÂ · SACRIEUR",
+      "groups": [
+        "Armée de Nox"
       ]
     }
   ]

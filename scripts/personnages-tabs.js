@@ -83,7 +83,8 @@
 
   const cardName = (card) => {
     const title = card.querySelector(".character-card-copy strong");
-    return normalize(title ? title.textContent : card.textContent);
+    const name = title ? title.textContent : card.textContent;
+    return normalize(`${name} ${card.dataset.searchAliases || ""}`);
   };
 
   const cardSortName = (card) => {
