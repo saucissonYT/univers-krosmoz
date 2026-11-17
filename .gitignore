@@ -32,3 +32,8 @@ dist/
 build/
 .cache/
 .vite/
+
+# Python build cache
+__pycache__/
+*.pyc
+*.pyo

@@ -47,6 +47,7 @@
     { slug: 'montagnes-koalaks', name: 'Montagnes des Koalaks', image: '../../assets/regions/montagnes-koalaks/montagnes-koalaks.webp' },
     { slug: 'kelba', name: 'Kelba', image: '../../assets/regions/kelba/kelba.webp' },
     { slug: 'astrub', name: 'Astrub', image: '../../assets/regions/astrub/astrub.webp' },
+    { slug: 'brassica', name: 'Brassica', image: '../../assets/regions/brassica/brassica.png' },
     { slug: 'mer-dasse', name: "Mer d'Asse", image: '../../assets/regions/mer-dasse/mer-dasse.webp' },
     { slug: 'ile-des-brumes', name: 'Île des Brumes', image: '../../assets/regions/ile-des-brumes/ile-des-brumes.webp' },
     { slug: 'ile-de-rok', name: 'Île de Rok', image: '../../assets/regions/ile-de-rok/ile-de-rok.webp' },

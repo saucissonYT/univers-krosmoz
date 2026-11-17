@@ -286,7 +286,7 @@
           "name": "Sousouris Agressive",
           "page": "https://dofusdb.fr/fr/database/monsters/2791",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/188.png",
-          "image": "/assets/bestiaire/varietes/dofus-2791.webp",
+          "image": "/assets/bestiaire/varietes/dofus-4819.webp",
           "locations": [
             {
               "id": 525,
@@ -866,7 +866,7 @@
           "name": "Krtek",
           "page": "https://dofusdb.fr/fr/database/monsters/2793",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/65.png",
-          "image": "/assets/bestiaire/varietes/dofus-2793.webp",
+          "image": "/assets/bestiaire/varietes/dofus-2796.webp",
           "locations": [
             {
               "id": 525,
@@ -884,7 +884,7 @@
           "name": "Mineur Sombre",
           "page": "https://dofusdb.fr/fr/database/monsters/118",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/65.png",
-          "image": "/assets/bestiaire/varietes/dofus-118.webp",
+          "image": "/assets/bestiaire/varietes/dofus-2796.webp",
           "locations": [
             {
               "id": 29,
@@ -4255,7 +4255,7 @@
           "name": "Ramane",
           "page": "https://dofusdb.fr/fr/database/monsters/3345",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/241.png",
-          "image": "/assets/bestiaire/varietes/dofus-3345.webp",
+          "image": "/assets/bestiaire/varietes/dofus-3205.webp",
           "locations": [
             {
               "id": 339,
@@ -4345,7 +4345,7 @@
           "name": "Rat Goûtant",
           "page": "https://dofusdb.fr/fr/database/monsters/3346",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/239.png",
-          "image": "/assets/bestiaire/varietes/dofus-3346.webp",
+          "image": "/assets/bestiaire/varietes/dofus-475.webp",
           "locations": [
             {
               "id": 339,
@@ -4381,7 +4381,7 @@
           "name": "Rat Pine",
           "page": "https://dofusdb.fr/fr/database/monsters/3349",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/950.png",
-          "image": "/assets/bestiaire/varietes/dofus-3349.webp",
+          "image": "/assets/bestiaire/varietes/dofus-4825.webp",
           "locations": [
             {
               "id": 339,
@@ -6044,7 +6044,7 @@
           "name": "Krokille Novice Crue",
           "page": "https://dofusdb.fr/fr/database/monsters/3165",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/83.png",
-          "image": "/assets/bestiaire/varietes/dofus-3165.webp",
+          "image": "/assets/bestiaire/varietes/dofus-3144.webp",
           "locations": [
             {
               "id": 768,
@@ -6202,7 +6202,7 @@
           "name": "Krokille Mature Crue",
           "page": "https://dofusdb.fr/fr/database/monsters/3166",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/83.png",
-          "image": "/assets/bestiaire/varietes/dofus-3166.webp",
+          "image": "/assets/bestiaire/varietes/dofus-3144.webp",
           "locations": [
             {
               "id": 769,
@@ -6360,7 +6360,7 @@
           "name": "Krokille Vénérable Crue",
           "page": "https://dofusdb.fr/fr/database/monsters/3167",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/83.png",
-          "image": "/assets/bestiaire/varietes/dofus-3167.webp",
+          "image": "/assets/bestiaire/varietes/dofus-3144.webp",
           "locations": [
             {
               "id": 770,
@@ -7550,7 +7550,7 @@
           "name": "Poupée Affamée",
           "page": "https://dofusdb.fr/fr/database/monsters/676",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/362.png",
-          "image": "/assets/bestiaire/varietes/dofus-676.webp",
+          "image": "/assets/bestiaire/varietes/dofus-674.webp",
           "locations": [
             {
               "id": 254,
@@ -8511,7 +8511,7 @@
           "name": "Croc gland de Nowel",
           "page": "https://dofusdb.fr/fr/database/monsters/2622",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/187.png",
-          "image": "/assets/bestiaire/varietes/dofus-2622.webp",
+          "image": "/assets/bestiaire/varietes/dofus-299.webp",
           "locations": [
             {
               "id": 757,
@@ -8622,7 +8622,7 @@
           "name": "Sousouris Touriste",
           "page": "https://dofusdb.fr/fr/database/monsters/3172",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/188.png",
-          "image": "/assets/bestiaire/varietes/dofus-3172.webp",
+          "image": "/assets/bestiaire/varietes/dofus-4819.webp",
           "locations": [
             {
               "id": 762,
@@ -9039,7 +9039,7 @@
           "name": "Le Ouassingue Entourbé",
           "page": "https://dofusdb.fr/fr/database/monsters/1096",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/279.png",
-          "image": "/assets/bestiaire/varietes/dofus-1096.webp",
+          "image": "/assets/bestiaire/varietes/dofus-495.webp",
           "locations": [
             {
               "id": 457,
@@ -9342,7 +9342,7 @@
           "name": "Muldo indigo sauvage",
           "page": "https://dofusdb.fr/fr/database/monsters/4434",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/1405.png",
-          "image": "/assets/bestiaire/varietes/dofus-4434.webp",
+          "image": "/assets/bestiaire/compagnons/muldo.webp",
           "locations": [
             {
               "id": 1119,
@@ -10053,7 +10053,7 @@
           "name": "Boomba",
           "page": "https://dofusdb.fr/fr/database/monsters/228",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/124.png",
-          "image": "/assets/bestiaire/varietes/dofus-228.webp",
+          "image": "/assets/bestiaire/varietes/dofus-1229.webp",
           "locations": [
             {
               "id": 167,
@@ -10081,7 +10081,7 @@
           "name": "Canondorf",
           "page": "https://dofusdb.fr/fr/database/monsters/231",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/127.png",
-          "image": "/assets/bestiaire/varietes/dofus-231.webp",
+          "image": "/assets/bestiaire/varietes/dofus-1230.webp",
           "locations": [
             {
               "id": 167,
@@ -10127,7 +10127,7 @@
           "name": "Nakunbra",
           "page": "https://dofusdb.fr/fr/database/monsters/229",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/125.png",
-          "image": "/assets/bestiaire/varietes/dofus-229.webp",
+          "image": "/assets/bestiaire/varietes/dofus-1231.webp",
           "locations": [
             {
               "id": 167,
@@ -10226,7 +10226,7 @@
           "name": "Coffre Maudit du Flib",
           "page": "https://dofusdb.fr/fr/database/monsters/1078",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/98.png",
-          "image": "/assets/bestiaire/varietes/dofus-1078.webp",
+          "image": "/assets/bestiaire/boss/dofus-252.webp",
           "locations": [
             {
               "id": 451,
@@ -11108,7 +11108,7 @@
           "name": "Ramane d'Égoutant",
           "page": "https://dofusdb.fr/fr/database/monsters/447",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/241.png",
-          "image": "/assets/bestiaire/varietes/dofus-447.webp",
+          "image": "/assets/bestiaire/varietes/dofus-3205.webp",
           "locations": [
             {
               "id": 181,
@@ -11126,7 +11126,7 @@
           "name": "Rat d'Égoutant",
           "page": "https://dofusdb.fr/fr/database/monsters/442",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/239.png",
-          "image": "/assets/bestiaire/varietes/dofus-442.webp",
+          "image": "/assets/bestiaire/varietes/dofus-475.webp",
           "locations": [
             {
               "id": 181,
@@ -12134,7 +12134,7 @@
           "name": "Kolérat",
           "page": "https://dofusdb.fr/fr/database/monsters/300",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/188.png",
-          "image": "/assets/bestiaire/varietes/dofus-300.webp",
+          "image": "/assets/bestiaire/varietes/dofus-4819.webp",
           "locations": [
             {
               "id": 57,
@@ -13329,7 +13329,7 @@
           "name": "Volkorne indigo sauvage",
           "page": "https://dofusdb.fr/fr/database/monsters/5309",
           "sourceImage": "https://api.dofusdb.fr/img/monsters/1763.png",
-          "image": "/assets/bestiaire/varietes/dofus-5309.webp",
+          "image": "/assets/bestiaire/compagnons/volkorne.webp",
           "locations": [
             {
               "id": 886,

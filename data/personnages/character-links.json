@@ -37,6 +37,10 @@
       "href": "anathar"
     },
     {
+      "name": "Annette Sheran Sharm",
+      "href": "annette-sheran-sharm"
+    },
+    {
       "name": "Armant Sheran Sharm",
       "href": "armant-sheran-sharm"
     },
@@ -75,6 +79,10 @@
     {
       "name": "Baltazar",
       "href": "balthazar"
+    },
+    {
+      "name": "Barak Zar",
+      "href": "barak-zar"
     },
     {
       "name": "Belladone",
@@ -125,8 +133,16 @@
       "href": "bump"
     },
     {
+      "name": "Béchamel",
+      "href": "bechamel"
+    },
+    {
       "name": "Cadence",
       "href": "cadence"
+    },
+    {
+      "name": "Canelle Sheran Sharm",
+      "href": "canelle-sheran-sharm"
     },
     {
       "name": "Captain Amakna",
@@ -135,10 +151,6 @@
     {
       "name": "Chaille",
       "href": "chaille"
-    },
-    {
-      "name": "Chêne Mou",
-      "href": "chene-mou"
     },
     {
       "name": "Chevalier Feuille",
@@ -194,16 +206,20 @@
       "href": "chibi"
     },
     {
+      "name": "Chêne Mou",
+      "href": "chene-mou"
+    },
+    {
       "name": "Cire Momore",
       "href": "cire-momore"
     },
     {
-      "name": "Cléophée",
-      "href": "cleophee"
-    },
-    {
       "name": "Clustus Sheran Sharm",
       "href": "clustus-sheran-sharm"
+    },
+    {
+      "name": "Cléophée",
+      "href": "cleophee"
     },
     {
       "name": "Comte Harebourg",
@@ -248,26 +264,6 @@
     {
       "name": "Dathura",
       "href": "dathura"
-    },
-    {
-      "name": "Déesse Crâ",
-      "href": "deesse-cra"
-    },
-    {
-      "name": "Déesse Eniripsa",
-      "href": "deesse-eniripsa"
-    },
-    {
-      "name": "Déesse Féca",
-      "href": "deesse-feca"
-    },
-    {
-      "name": "Déesse Pandawa",
-      "href": "deesse-panda"
-    },
-    {
-      "name": "Déesse Sacrieur",
-      "href": "deesse-sacrieur"
     },
     {
       "name": "Desperia",
@@ -334,6 +330,26 @@
       "href": "drill"
     },
     {
+      "name": "Déesse Crâ",
+      "href": "deesse-cra"
+    },
+    {
+      "name": "Déesse Eniripsa",
+      "href": "deesse-eniripsa"
+    },
+    {
+      "name": "Déesse Féca",
+      "href": "deesse-feca"
+    },
+    {
+      "name": "Déesse Pandawa",
+      "href": "deesse-panda"
+    },
+    {
+      "name": "Déesse Sacrieur",
+      "href": "deesse-sacrieur"
+    },
+    {
       "name": "Ecaron",
       "href": "ecaron"
     },
@@ -344,10 +360,6 @@
     {
       "name": "Elaine &amp; Encre Noire",
       "href": "elaine-encre-noir"
-    },
-    {
-      "name": "Élante",
-      "href": "elante"
     },
     {
       "name": "Elely de Percedal",
@@ -366,16 +378,16 @@
       "href": "fallanster"
     },
     {
-      "name": "Félinor",
-      "href": "felinor"
-    },
-    {
       "name": "Flopin de Percedal",
       "href": "flopin-de-percedal"
     },
     {
       "name": "Frida Mofette",
       "href": "frida-mofette"
+    },
+    {
+      "name": "Félinor",
+      "href": "felinor"
     },
     {
       "name": "Galanthe",
@@ -434,8 +446,8 @@
       "href": "hazieff-taroun"
     },
     {
-      "name": "Hécate",
-      "href": "hecate"
+      "name": "Hel Munster",
+      "href": "hel-munster"
     },
     {
       "name": "Helioboros",
@@ -444,10 +456,6 @@
     {
       "name": "Hell Mina",
       "href": "hell-mina"
-    },
-    {
-      "name": "Hel Munster",
-      "href": "hel-munster"
     },
     {
       "name": "Helséphine",
@@ -464,6 +472,10 @@
     {
       "name": "Hyrkul",
       "href": "hyrkul"
+    },
+    {
+      "name": "Hécate",
+      "href": "hecate"
     },
     {
       "name": "Ibago",
@@ -559,12 +571,12 @@
       "href": "kriss-la-krass"
     },
     {
-      "name": "Lacrima",
-      "href": "lacrima"
-    },
-    {
       "name": "La Déesse Eliatrope",
       "href": "grande-deesse-eliatrope"
+    },
+    {
+      "name": "Lacrima",
+      "href": "lacrima"
     },
     {
       "name": "Ladysally",
@@ -577,10 +589,6 @@
     {
       "name": "Les Miss Moches",
       "href": "les-miss-moches"
-    },
-    {
-      "name": "Léthaline Sigisbul",
-      "href": "lethaline-sigisbul"
     },
     {
       "name": "Lilotte",
@@ -616,12 +624,12 @@
       ]
     },
     {
-      "name": "Madagaskan",
-      "href": "madagaskan"
+      "name": "Léthaline Sigisbul",
+      "href": "lethaline-sigisbul"
     },
     {
-      "name": "Maïmane",
-      "href": "maimane"
+      "name": "Madagaskan",
+      "href": "madagaskan"
     },
     {
       "name": "Major Qiu",
@@ -630,6 +638,10 @@
     {
       "name": "Maminala",
       "href": "maminala"
+    },
+    {
+      "name": "Marmiton",
+      "href": "marmiton"
     },
     {
       "name": "Maskemane",
@@ -649,16 +661,8 @@
       "href": "maude"
     },
     {
-      "name": "Médoroziam",
-      "href": "medoroziam"
-    },
-    {
-      "name": "Ménalt",
-      "href": "menalt"
-    },
-    {
-      "name": "Mériana",
-      "href": "meriana"
+      "name": "Maïmane",
+      "href": "maimane"
     },
     {
       "name": "Mica",
@@ -689,12 +693,28 @@
       "href": "moon"
     },
     {
+      "name": "Mou",
+      "href": "mou"
+    },
+    {
       "name": "Mouche",
       "href": "mouche"
     },
     {
       "name": "Moumoune Stroud",
       "href": "moumoune-stroud"
+    },
+    {
+      "name": "Médoroziam",
+      "href": "medoroziam"
+    },
+    {
+      "name": "Ménalt",
+      "href": "menalt"
+    },
+    {
+      "name": "Mériana",
+      "href": "meriana"
     },
     {
       "name": "Nileza",
@@ -741,12 +761,12 @@
       "href": "oropo"
     },
     {
-      "name": "Otomaï",
-      "href": "otomai"
-    },
-    {
       "name": "Oto Mustam",
       "href": "oto-mustam"
+    },
+    {
+      "name": "Otomaï",
+      "href": "otomai"
     },
     {
       "name": "Ouronigride",
@@ -902,6 +922,10 @@
       ]
     },
     {
+      "name": "Shedar Sheran Sharm",
+      "href": "shedar-sheran-sharm"
+    },
+    {
       "name": "Shinonomé",
       "href": "shinonome"
     },
@@ -949,6 +973,10 @@
     {
       "name": "Sylargh",
       "href": "sylargh"
+    },
+    {
+      "name": "Sœurs Grimalkine",
+      "href": "soeurs-grimalkine"
     },
     {
       "name": "Tal Kasha",
@@ -1019,12 +1047,12 @@
       "href": "wa-wabbit"
     },
     {
-      "name": "Xav le Boulanger",
-      "href": "xav-le-boulanger"
+      "name": "Welsh Sheran Sharm",
+      "href": "welsh-sheran-sharm"
     },
     {
-      "name": "Yôpo",
-      "href": "yopo"
+      "name": "Xav le Boulanger",
+      "href": "xav-le-boulanger"
     },
     {
       "name": "Yrehn",
@@ -1033,6 +1061,18 @@
     {
       "name": "Yugo",
       "href": "yugo"
+    },
+    {
+      "name": "Yôpo",
+      "href": "yopo"
+    },
+    {
+      "name": "Zabel Sheran Sharm",
+      "href": "zabel-sheran-sharm"
+    },
+    {
+      "name": "Élante",
+      "href": "elante"
     }
   ],
   "relatedCharacters": [
@@ -2831,6 +2871,100 @@
       "groups": [
         "Confrérie du Tofu",
         "Eliatrope primordial"
+      ]
+    },
+    {
+      "name": "Sœurs Grimalkine",
+      "href": "soeurs-grimalkine",
+      "image": "../../assets/personnages/soeurs-grimalkine.png?v=a6aa0c8fbf",
+      "classLabel": "HUPPERMAGES",
+      "groups": [
+        "La Fratrie des Oubliés",
+        "Les Huppermages"
+      ]
+    },
+    {
+      "name": "Marmiton",
+      "href": "marmiton",
+      "image": "../../assets/personnages/marmiton.png",
+      "classLabel": "IOP",
+      "groups": [
+        "Les Iops"
+      ]
+    },
+    {
+      "name": "Zabel Sheran Sharm",
+      "href": "zabel-sheran-sharm",
+      "image": "../../assets/personnages/zabel-sheran-sharm.png",
+      "classLabel": "HUPPERMAGE",
+      "groups": [
+        "Les Huppermages",
+        "Famille Sheran Sharm"
+      ]
+    },
+    {
+      "name": "Canelle Sheran Sharm",
+      "href": "canelle-sheran-sharm",
+      "image": "../../assets/personnages/canelle-sheran-sharm.png",
+      "classLabel": "HUPPERMAGE",
+      "groups": [
+        "Les Huppermages",
+        "Famille Sheran Sharm"
+      ]
+    },
+    {
+      "name": "Mou",
+      "href": "mou",
+      "image": "../../assets/personnages/mou.png",
+      "classLabel": "CHACHA",
+      "groups": [
+        "Les Monstres"
+      ]
+    },
+    {
+      "name": "Barak Zar",
+      "href": "barak-zar",
+      "image": "../../assets/personnages/barak-zar.png",
+      "classLabel": "OUGINAK",
+      "groups": [
+        "Les Ouginaks"
+      ]
+    },
+    {
+      "name": "Annette Sheran Sharm",
+      "href": "annette-sheran-sharm",
+      "image": "../../assets/personnages/annette-sheran-sharm.png",
+      "classLabel": "BELLAPHONE",
+      "groups": [
+        "Les Bellaphones",
+        "Famille Sheran Sharm"
+      ]
+    },
+    {
+      "name": "Welsh Sheran Sharm",
+      "href": "welsh-sheran-sharm",
+      "image": "../../assets/personnages/welsh-sheran-sharm.png",
+      "classLabel": "NON PRÉCISÉE",
+      "groups": [
+        "Famille Sheran Sharm"
+      ]
+    },
+    {
+      "name": "Shedar Sheran Sharm",
+      "href": "shedar-sheran-sharm",
+      "image": "../../assets/personnages/shedar-sheran-sharm.png",
+      "classLabel": "NON PRÉCISÉE",
+      "groups": [
+        "Famille Sheran Sharm"
+      ]
+    },
+    {
+      "name": "Béchamel",
+      "href": "bechamel",
+      "image": "../../assets/personnages/bechamel.png",
+      "classLabel": "ÉCAFLIP",
+      "groups": [
+        "Les Ecaflips"
       ]
     }
   ]

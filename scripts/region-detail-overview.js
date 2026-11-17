@@ -52,6 +52,7 @@ window.KROSMOZ.detailOverviewEngine({
     { slug: 'montagnes-koalaks', name: 'Montagnes des Koalaks', image: 'montagnes-koalaks/montagnes-koalaks.webp' },
     { slug: 'kelba', name: 'Kelba', image: 'kelba/kelba.webp' },
     { slug: 'astrub', name: 'Astrub', image: 'astrub/astrub.webp' },
+    { slug: 'brassica', name: 'Brassica', image: 'brassica/brassica.png' },
     { slug: 'mer-dasse', name: "Mer d'Asse", image: 'mer-dasse/mer-dasse.webp' },
     { slug: 'ile-des-brumes', name: 'Île des Brumes', image: 'ile-des-brumes/ile-des-brumes.webp' },
     { slug: 'ile-de-rok', name: 'Île de Rok', image: 'ile-de-rok/ile-de-rok.webp' },

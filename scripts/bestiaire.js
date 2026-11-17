@@ -208,7 +208,7 @@
         },
         {
           "name": "Sousouris Agressive",
-          "image": "/assets/bestiaire/varietes/dofus-2791.webp"
+          "image": "/assets/bestiaire/varietes/dofus-4819.webp"
         },
         {"name":"Bourde le Maladroit","image":"/assets/bestiaire/varietes/dofus-4547.webp"},
         {"name":"Larvaloeil l'Émue","image":"/assets/bestiaire/varietes/dofus-2448.webp"},
@@ -336,11 +336,11 @@
         },
         {
           "name": "Krtek",
-          "image": "/assets/bestiaire/varietes/dofus-2793.webp"
+          "image": "/assets/bestiaire/varietes/dofus-2796.webp"
         },
         {
           "name": "Mineur Sombre",
-          "image": "/assets/bestiaire/varietes/dofus-118.webp"
+          "image": "/assets/bestiaire/varietes/dofus-2796.webp"
         },
         {
           "name": "Mineur Sombre de Krtek",
@@ -493,7 +493,7 @@
         },
         {"name":"Chamdblé le Cultivé","image":"/assets/bestiaire/varietes/dofus-653.webp"},
         {"name":"Chamflay le Ballonné","image":"/assets/bestiaire/varietes/dofus-655.webp"},
-        {"name":"Champayr le Disjoncté","image":"/assets/bestiaire/varietes/dofus-1178.webp"},
+        {"name":"Champayr le Disjoncté","image":"/assets/bestiaire/varietes/dofus-652.webp"},
         {"name":"Champayt l'Odorant","image":"/assets/bestiaire/varietes/dofus-654.webp"}
       ]
     },
@@ -1033,7 +1033,7 @@
       "items": [
         {
           "name": "Ramane",
-          "image": "/assets/bestiaire/varietes/dofus-3345.webp"
+          "image": "/assets/bestiaire/varietes/dofus-3205.webp"
         },
         {
           "name": "Rat Botteur",
@@ -1053,7 +1053,7 @@
         },
         {
           "name": "Rat Goûtant",
-          "image": "/assets/bestiaire/varietes/dofus-3346.webp"
+          "image": "/assets/bestiaire/varietes/dofus-475.webp"
         },
         {
           "name": "Rat Masseur",
@@ -1061,7 +1061,7 @@
         },
         {
           "name": "Rat Pine",
-          "image": "/assets/bestiaire/varietes/dofus-3349.webp"
+          "image": "/assets/bestiaire/varietes/dofus-4825.webp"
         }
       ]
     },
@@ -1375,7 +1375,7 @@
         },
         {
           "name": "Krokille Novice Crue",
-          "image": "/assets/bestiaire/varietes/dofus-3165.webp"
+          "image": "/assets/bestiaire/varietes/dofus-3144.webp"
         },
         {
           "name": "Krokille Novice Humide",
@@ -1399,7 +1399,7 @@
         },
         {
           "name": "Krokille Mature Crue",
-          "image": "/assets/bestiaire/varietes/dofus-3166.webp"
+          "image": "/assets/bestiaire/varietes/dofus-3144.webp"
         },
         {
           "name": "Krokille Mature Humide",
@@ -1423,7 +1423,7 @@
         },
         {
           "name": "Krokille Vénérable Crue",
-          "image": "/assets/bestiaire/varietes/dofus-3167.webp"
+          "image": "/assets/bestiaire/varietes/dofus-3144.webp"
         },
         {
           "name": "Krokille Vénérable Humide",
@@ -1695,7 +1695,7 @@
         },
         {
           "name": "Poupée Affamée",
-          "image": "/assets/bestiaire/varietes/dofus-676.webp"
+          "image": "/assets/bestiaire/varietes/dofus-674.webp"
         },
         {
           "name": "Poupée Émeraude",
@@ -1879,7 +1879,7 @@
         },
         {
           "name": "Croc gland de Nowel",
-          "image": "/assets/bestiaire/varietes/dofus-2622.webp"
+          "image": "/assets/bestiaire/varietes/dofus-299.webp"
         },
         {
           "name": "Kanigrou hivernal",
@@ -1900,7 +1900,7 @@
         },
         {
           "name": "Sousouris Touriste",
-          "image": "/assets/bestiaire/varietes/dofus-3172.webp"
+          "image": "/assets/bestiaire/varietes/dofus-4819.webp"
         }
       ]
     },
@@ -1981,7 +1981,7 @@
         },
         {
           "name": "Le Ouassingue Entourbé",
-          "image": "/assets/bestiaire/varietes/dofus-1096.webp"
+          "image": "/assets/bestiaire/varietes/dofus-495.webp"
         },
         {
           "name": "Roissingue",
@@ -2052,7 +2052,7 @@
         },
         {
           "name": "Muldo indigo sauvage",
-          "image": "/assets/bestiaire/varietes/dofus-4434.webp"
+          "image": "/assets/bestiaire/compagnons/muldo.webp"
         },
         {
           "name": "Muldo orchidée sauvage",
@@ -2188,11 +2188,11 @@
       "items": [
         {
           "name": "Boomba",
-          "image": "/assets/bestiaire/varietes/dofus-228.webp"
+          "image": "/assets/bestiaire/varietes/dofus-1229.webp"
         },
         {
           "name": "Canondorf",
-          "image": "/assets/bestiaire/varietes/dofus-231.webp"
+          "image": "/assets/bestiaire/varietes/dofus-1230.webp"
         },
         {
           "name": "Ivremor",
@@ -2200,7 +2200,7 @@
         },
         {
           "name": "Nakunbra",
-          "image": "/assets/bestiaire/varietes/dofus-229.webp"
+          "image": "/assets/bestiaire/varietes/dofus-1231.webp"
         },
         {
           "name": "Ricanif",
@@ -2224,7 +2224,7 @@
         },
         {
           "name": "Coffre Maudit du Flib",
-          "image": "/assets/bestiaire/varietes/dofus-1078.webp"
+          "image": "/assets/bestiaire/boss/dofus-252.webp"
         },
         {
           "name": "Nakunbra esseulé",
@@ -2412,11 +2412,11 @@
         },
         {
           "name": "Ramane d'Égoutant",
-          "image": "/assets/bestiaire/varietes/dofus-447.webp"
+          "image": "/assets/bestiaire/varietes/dofus-3205.webp"
         },
         {
           "name": "Rat d'Égoutant",
-          "image": "/assets/bestiaire/varietes/dofus-442.webp"
+          "image": "/assets/bestiaire/varietes/dofus-475.webp"
         },
         {
           "name": "Rat d'Hyoactif",
@@ -2601,7 +2601,7 @@
         },
         {
           "name": "Kolérat",
-          "image": "/assets/bestiaire/varietes/dofus-300.webp"
+          "image": "/assets/bestiaire/varietes/dofus-4819.webp"
         },
         {
           "name": "Macien",
@@ -2842,7 +2842,7 @@
         },
         {
           "name": "Volkorne indigo sauvage",
-          "image": "/assets/bestiaire/varietes/dofus-5309.webp"
+          "image": "/assets/bestiaire/compagnons/volkorne.webp"
         },
         {
           "name": "Volkorne orchidée sauvage",
@@ -3060,9 +3060,9 @@
         { name: "Tronknyde Sombre", image: "/assets/bestiaire/varietes/tronknyde-sombre.webp" },
         { name: "Abraknyde Sombre", image: "/assets/bestiaire/varietes/abraknyde-sombre.webp" },
         { name: "Abraknyde Sombre Dominant", image: "/assets/bestiaire/varietes/abraknyde-sombre-dominant.webp" },
-        { name: "Abraknyde Vénérable", image: "/assets/bestiaire/varietes/abraknyde-venerable.webp" },
+        { name: "Abraknyde Vénérable", image: "/assets/bestiaire/varietes/dofus-2309.webp" },
         { name: "Abraknyde Sombre Irascible", image: "/assets/bestiaire/varietes/abraknyde-sombre-irascible.webp" },
-        { name: "Tronknyde", image: "/assets/bestiaire/varietes/tronknyde.webp" },
+        { name: "Tronknyde", image: "/assets/bestiaire/varietes/dofus-2299.webp" },
         { name: "Chêne Mou", image: "/assets/bestiaire/varietes/chene-mou.webp" },
         {"name":"Abrakadnuzar","image":"/assets/bestiaire/varietes/dofus-2385.webp"},
         {"name":"Abrakanette l'Encapsulé","image":"/assets/bestiaire/varietes/dofus-2388.webp"},
@@ -3086,12 +3086,12 @@
         { name: "Arakmutée", image: "/assets/bestiaire/varietes/arakmutee.webp" },
         { name: "Arakne Céleste", image: "/assets/bestiaire/varietes/arakne-celeste.webp" },
         { name: "Araknelle", image: "/assets/bestiaire/varietes/araknelle.webp" },
-        { name: "Arakne des Égouts", image: "/assets/bestiaire/varietes/arakne-des-egouts.webp" },
+        { name: "Arakne des Égouts", image: "/assets/bestiaire/varietes/dofus-2393.webp" },
         { name: "Araknesprit", image: "/assets/bestiaire/varietes/araknesprit.webp" },
-        { name: "Arakne Gardienne", image: "/assets/bestiaire/varietes/arakne-gardienne.webp" },
-        { name: "Arakne Alchimique", image: "/assets/bestiaire/varietes/arakne-alchimique.webp" },
+        { name: "Arakne Gardienne", image: "/assets/bestiaire/varietes/dofus-2311.webp" },
+        { name: "Arakne Alchimique", image: "/assets/bestiaire/varietes/dofus-2310.webp" },
         { name: "Arakne Minuscule", image: "/assets/bestiaire/varietes/arakne-minuscule.webp" },
-        { name: "Abrakne Sombre", image: "/assets/bestiaire/varietes/abrakne-sombre.webp" },
+        { name: "Abrakne Sombre", image: "/assets/bestiaire/varietes/dofus-2386.webp" },
         { name: "Gardienne des Égouts", image: "/assets/bestiaire/varietes/gardienne-des-egouts.webp" },
         {"name":"Abraklette le Fondant","image":"/assets/bestiaire/varietes/dofus-2386.webp"},
         {"name":"Arabord la Cruche","image":"/assets/bestiaire/varietes/dofus-2311.webp"},
@@ -3100,10 +3100,10 @@
     },
     bouftou: {
       items: [
-        { name: "Boufton Blanc", image: "/assets/bestiaire/varietes/boufton-blanc.webp" },
-        { name: "Boufton Noir", image: "/assets/bestiaire/varietes/boufton-noir.webp" },
+        { name: "Boufton Blanc", image: "/assets/bestiaire/varietes/dofus-2315.webp" },
+        { name: "Boufton Noir", image: "/assets/bestiaire/varietes/dofus-2316.webp" },
         { name: "Bouftou Royal", image: "/assets/bestiaire/varietes/bouftou-royal.webp" },
-        { name: "Chef de Guerre Bouftou", image: "/assets/bestiaire/varietes/chef-de-guerre-bouftou.webp" },
+        { name: "Chef de Guerre Bouftou", image: "/assets/bestiaire/varietes/dofus-2324.webp" },
         { name: "Bouftou des cavernes", image: "/assets/bestiaire/varietes/bouftou-des-cavernes.webp" },
         { name: "Bouftou d'Halouine", image: "/assets/bestiaire/varietes/bouftou-d-halouine.webp" },
         { name: "Bouftou Céleste", image: "/assets/bestiaire/varietes/bouftou-celeste.webp" },
@@ -3117,14 +3117,14 @@
     },
     tofu: {
       items: [
-        { name: "Tofu Maléfique", image: "/assets/bestiaire/varietes/tofu-malefique.webp" },
+        { name: "Tofu Maléfique", image: "/assets/bestiaire/varietes/dofus-2357.webp" },
         { name: "Tofu Royal", image: "/assets/bestiaire/varietes/tofu-royal.webp" },
         { name: "Tofu d'Halouine", image: "/assets/bestiaire/varietes/tofu-d-halouine.webp" },
         { name: "Tofu Noir", image: "/assets/bestiaire/varietes/tofu-noir.webp" },
-        { name: "Tofu Dégénéré", image: "/assets/bestiaire/varietes/tofu-degenere.webp" },
+        { name: "Tofu Dégénéré", image: "/assets/bestiaire/varietes/dofus-2356.webp" },
         { name: "Tofu Mutant", image: "/assets/bestiaire/varietes/tofu-mutant.webp" },
-        { name: "Tofu Ventripotent", image: "/assets/bestiaire/varietes/tofu-ventripotent.webp" },
-        { name: "Tofu Peintourlouré", image: "/assets/bestiaire/varietes/tofu-peintourloure.webp" },
+        { name: "Tofu Ventripotent", image: "/assets/bestiaire/varietes/papa-tofu-obese.webp" },
+        { name: "Tofu Peintourlouré", image: "/assets/bestiaire/varietes/dofus-2355.webp" },
         { name: "Batofu", image: "/assets/bestiaire/varietes/batofu.webp" },
         { name: "Bomberfu", image: "/assets/bestiaire/varietes/bomberfu.webp" },
         { name: "Tofoune", image: "/assets/bestiaire/varietes/tofoune.webp" },
@@ -3141,23 +3141,23 @@
     scarafeuille: {
       items: [
         { name: "Scarafeuille Rouge", image: "/assets/bestiaire/varietes/scarafeuille-rouge.webp" },
-        { name: "Scarafeuille Bleu", image: "/assets/bestiaire/varietes/scarafeuille-bleu.webp" },
-        { name: "Scarafeuille Vert", image: "/assets/bestiaire/varietes/scarafeuille-vert.webp" },
-        { name: "Scarafeuille Blanc", image: "/assets/bestiaire/varietes/scarafeuille-blanc.webp" },
+        { name: "Scarafeuille Bleu", image: "/assets/bestiaire/varietes/dofus-2281.webp" },
+        { name: "Scarafeuille Vert", image: "/assets/bestiaire/varietes/dofus-2283.webp" },
+        { name: "Scarafeuille Blanc", image: "/assets/bestiaire/varietes/dofus-2280.webp" },
         { name: "Scarafeuille Noir", image: "/assets/bestiaire/varietes/scarafeuille-noir.webp" },
         { name: "Scarafeuille Immature", image: "/assets/bestiaire/varietes/scarafeuille-immature.webp" },
         { name: "Scarabosse Doré", image: "/assets/bestiaire/varietes/scarabosse-dore.webp" },
         {"name":"Scapé l'Epée","image":"/assets/bestiaire/varietes/dofus-2280.webp"},
         {"name":"Scaramel le Fondant","image":"/assets/bestiaire/varietes/dofus-2283.webp"},
         {"name":"Scarfayss le Balafré","image":"/assets/bestiaire/varietes/dofus-2281.webp"},
-        {"name":"Scarouarze l'Epopée","image":"/assets/bestiaire/varietes/dofus-2282.webp"}
+        {"name":"Scarouarze l'Epopée","image":"/assets/bestiaire/varietes/scarafeuille-rouge.webp"}
       ]
     },
     wabbit: {
       items: [
-        { name: "Black Wabbit", image: "/assets/bestiaire/varietes/black-wabbit.webp" },
+        { name: "Black Wabbit", image: "/assets/bestiaire/varietes/dofus-2403.webp" },
         { name: "Wo Wabbit", image: "/assets/bestiaire/varietes/wo-wabbit.webp" },
-        { name: "Grand Pa Wabbit", image: "/assets/bestiaire/varietes/grand-pa-wabbit.webp" },
+        { name: "Grand Pa Wabbit", image: "/assets/bestiaire/varietes/dofus-2498.webp" },
         { name: "Wabbit Squelette", image: "/assets/bestiaire/varietes/wabbit-squelette.webp" },
         { name: "Wa Wabbit", image: "/assets/bestiaire/varietes/wa-wabbit.webp" },
         { name: "Black Wo Wabbit", image: "/assets/bestiaire/varietes/black-wo-wabbit.webp" },
@@ -3166,8 +3166,8 @@
         { name: "Wabbit Fluo", image: "/assets/bestiaire/varietes/wabbit-fluo.webp" },
         { name: "Wabbit Céphale", image: "/assets/bestiaire/varietes/wabbit-cephale.webp" },
         { name: "Wabbit Garou", image: "/assets/bestiaire/varietes/wabbit-garou.webp" },
-        { name: "Black Tiwabbit", image: "/assets/bestiaire/varietes/black-tiwabbit.webp" },
-        { name: "Tiwabbit Kiafin", image: "/assets/bestiaire/varietes/tiwabbit-kiafin.webp" },
+        { name: "Black Tiwabbit", image: "/assets/bestiaire/varietes/dofus-2402.webp" },
+        { name: "Tiwabbit Kiafin", image: "/assets/bestiaire/varietes/dofus-2294.webp" },
         { name: "Tiwabbit", image: "/assets/bestiaire/varietes/tiwabbit.webp" },
         { name: "Black Wabbit Squelette", image: "/assets/bestiaire/varietes/black-wabbit-squelette.webp" },
         {"name":"Grandilok le Clameur","image":"/assets/bestiaire/varietes/dofus-2498.webp"},
@@ -3182,15 +3182,15 @@
     },
     bwork: {
       items: [
-        { name: "Bwork Mage", image: "/assets/bestiaire/varietes/bwork-mage.webp" },
-        { name: "Bwork Archer", image: "/assets/bestiaire/varietes/bwork-archer.webp" },
+        { name: "Bwork Mage", image: "/assets/bestiaire/varietes/dofus-2418.webp" },
+        { name: "Bwork Archer", image: "/assets/bestiaire/varietes/dofus-2417.webp" },
         { name: "Bworker", image: "/assets/bestiaire/varietes/bworker.webp" },
         { name: "Mama Bwork", image: "/assets/bestiaire/varietes/mama-bwork.webp" },
         { name: "Bwork Élémental de Feu", image: "/assets/bestiaire/varietes/bwork-elemental-de-feu.webp" },
         { name: "Bwork Élémental d'Eau", image: "/assets/bestiaire/varietes/bwork-elemental-d-eau.webp" },
         { name: "Bwork Élémental d'Air", image: "/assets/bestiaire/varietes/bwork-elemental-d-air.webp" },
         { name: "Bwork Élémental de Terre", image: "/assets/bestiaire/varietes/bwork-elemental-de-terre.webp" },
-        { name: "Kreuvète la Bwork Ingénue", image: "/assets/bestiaire/varietes/kreuvete-la-bwork-ingenue.webp" },
+        { name: "Kreuvète la Bwork Ingénue", image: "/assets/bestiaire/varietes/bwork-elemental-de-feu.webp" },
         { name: "Cybwork", image: "/assets/bestiaire/varietes/cybwork.webp" },
         {"name":"Barchwork le Multicolore","image":"/assets/bestiaire/varietes/dofus-2417.webp"},
         {"name":"Bworkasse le Dégoutant","image":"/assets/bestiaire/varietes/dofus-2416.webp"},
@@ -3199,22 +3199,22 @@
     },
     crocodaille: {
       items: [
-        { name: "Chef Crocodaille", image: "/assets/bestiaire/varietes/chef-crocodaille.webp" },
+        { name: "Chef Crocodaille", image: "/assets/bestiaire/varietes/dofus-2428.webp" },
         {"name":"Crok le Beau","image":"/assets/bestiaire/varietes/dofus-2428.webp"},
         {"name":"Crolnareff l'Exilé","image":"/assets/bestiaire/varietes/dofus-2439.webp"}
       ]
     },
     chafer: {
       items: [
-        { name: "Chafer Invisible", image: "/assets/bestiaire/varietes/chafer-invisible.webp" },
-        { name: "Chafer Lancier", image: "/assets/bestiaire/varietes/chafer-lancier.webp" },
-        { name: "Chafer Archer", image: "/assets/bestiaire/varietes/chafer-archer.webp" },
-        { name: "Chafer d'Élite", image: "/assets/bestiaire/varietes/chafer-d-elite.webp" },
-        { name: "Chafer Fantassin", image: "/assets/bestiaire/varietes/chafer-fantassin.webp" },
+        { name: "Chafer Invisible", image: "/assets/bestiaire/varietes/dofus-2321.webp" },
+        { name: "Chafer Lancier", image: "/assets/bestiaire/varietes/dofus-2322.webp" },
+        { name: "Chafer Archer", image: "/assets/bestiaire/varietes/dofus-2320.webp" },
+        { name: "Chafer d'Élite", image: "/assets/bestiaire/varietes/dofus-2422.webp" },
+        { name: "Chafer Fantassin", image: "/assets/bestiaire/varietes/dofus-2421.webp" },
         { name: "Chafer Rōnin", image: "/assets/bestiaire/varietes/chafer-ronin.webp" },
-        { name: "Chafer Draugr", image: "/assets/bestiaire/varietes/chafer-draugr.webp" },
+        { name: "Chafer Draugr", image: "/assets/bestiaire/varietes/dofus-2589.webp" },
         { name: "Chafer Primitif", image: "/assets/bestiaire/varietes/chafer-primitif.webp" },
-        { name: "Kruorre le Chafer Haï", image: "/assets/bestiaire/varietes/kruorre-le-chafer-hai.webp" },
+        { name: "Kruorre le Chafer Haï", image: "/assets/bestiaire/varietes/dofus-2421.webp" },
         {"name":"Chafalfer l'Optimiste","image":"/assets/bestiaire/varietes/dofus-2321.webp"},
         {"name":"Chafemal le Bagarreur","image":"/assets/bestiaire/varietes/dofus-2319.webp"},
         {"name":"Chaffoin le Sournois","image":"/assets/bestiaire/varietes/dofus-2421.webp"},
@@ -3226,20 +3226,20 @@
     },
     koalak: {
       items: [
-        { name: "Koalak Sanguin", image: "/assets/bestiaire/varietes/koalak-sanguin.webp" },
-        { name: "Koalak Immature", image: "/assets/bestiaire/varietes/koalak-immature.webp" },
-        { name: "Guerrier Koalak", image: "/assets/bestiaire/varietes/guerrier-koalak.webp" },
-        { name: "Koalak Indigo", image: "/assets/bestiaire/varietes/koalak-indigo.webp" },
-        { name: "Koalak Coco", image: "/assets/bestiaire/varietes/koalak-coco.webp" },
-        { name: "Koalak Griotte", image: "/assets/bestiaire/varietes/koalak-griotte.webp" },
-        { name: "Koalak Reinette", image: "/assets/bestiaire/varietes/koalak-reinette.webp" },
-        { name: "Mama Koalak", image: "/assets/bestiaire/varietes/mama-koalak.webp" },
-        { name: "Koalak Farouche", image: "/assets/bestiaire/varietes/koalak-farouche.webp" },
-        { name: "Maître Koalak", image: "/assets/bestiaire/varietes/maitre-koalak.webp" },
-        { name: "Chevaucheur Koalak", image: "/assets/bestiaire/varietes/chevaucheur-koalak.webp" },
-        { name: "Momie Koalak", image: "/assets/bestiaire/varietes/momie-koalak.webp" },
-        { name: "Fossoyeur Koalak", image: "/assets/bestiaire/varietes/fossoyeur-koalak.webp" },
-        { name: "Koalak Forestier", image: "/assets/bestiaire/varietes/koalak-forestier.webp" },
+        { name: "Koalak Sanguin", image: "/assets/bestiaire/varietes/dofus-2519.webp" },
+        { name: "Koalak Immature", image: "/assets/bestiaire/varietes/dofus-2517.webp" },
+        { name: "Guerrier Koalak", image: "/assets/bestiaire/varietes/dofus-2497.webp" },
+        { name: "Koalak Indigo", image: "/assets/bestiaire/varietes/dofus-2509.webp" },
+        { name: "Koalak Coco", image: "/assets/bestiaire/varietes/dofus-2513.webp" },
+        { name: "Koalak Griotte", image: "/assets/bestiaire/varietes/dofus-2516.webp" },
+        { name: "Koalak Reinette", image: "/assets/bestiaire/varietes/dofus-2518.webp" },
+        { name: "Mama Koalak", image: "/assets/bestiaire/varietes/dofus-2528.webp" },
+        { name: "Koalak Farouche", image: "/assets/bestiaire/varietes/dofus-2514.webp" },
+        { name: "Maître Koalak", image: "/assets/bestiaire/varietes/dofus-2531.webp" },
+        { name: "Chevaucheur Koalak", image: "/assets/bestiaire/varietes/dofus-2429.webp" },
+        { name: "Momie Koalak", image: "/assets/bestiaire/varietes/dofus-2534.webp" },
+        { name: "Fossoyeur Koalak", image: "/assets/bestiaire/varietes/dofus-2482.webp" },
+        { name: "Koalak Forestier", image: "/assets/bestiaire/varietes/dofus-2515.webp" },
         {"name":"Doktopuss le Maléfique","image":"/assets/bestiaire/varietes/dofus-2442.webp"},
         {"name":"Drakolage le Tentateur","image":"/assets/bestiaire/varietes/dofus-2462.webp"},
         {"name":"Faufoll la Joyeuse","image":"/assets/bestiaire/varietes/dofus-2567.webp"},
@@ -3276,10 +3276,10 @@
         { name: "Blopgang Amadeus Blopzart", image: "/assets/bestiaire/varietes/blopgang-amadeus-blopzart.webp" },
         { name: "Blopale le scintillant", image: "/assets/bestiaire/varietes/blopale-le-scintillant.webp" },
         { name: "Blop Flûtiste", image: "/assets/bestiaire/varietes/blop-flutiste.webp" },
-        { name: "Biblop Indigo", image: "/assets/bestiaire/varietes/biblop-indigo.webp" },
-        { name: "Biblop Coco", image: "/assets/bestiaire/varietes/biblop-coco.webp" },
-        { name: "Biblop Griotte", image: "/assets/bestiaire/varietes/biblop-griotte.webp" },
-        { name: "Biblop Reinette", image: "/assets/bestiaire/varietes/biblop-reinette.webp" },
+        { name: "Biblop Indigo", image: "/assets/bestiaire/varietes/dofus-2396.webp" },
+        { name: "Biblop Coco", image: "/assets/bestiaire/varietes/dofus-2399.webp" },
+        { name: "Biblop Griotte", image: "/assets/bestiaire/varietes/dofus-2400.webp" },
+        { name: "Biblop Reinette", image: "/assets/bestiaire/varietes/dofus-2401.webp" },
         { name: "Gloutoblop", image: "/assets/bestiaire/varietes/gloutoblop.webp" },
         { name: "Tronkoblop", image: "/assets/bestiaire/varietes/tronkoblop.webp" },
         {"name":"Bi le Partageur","image":"/assets/bestiaire/varietes/dofus-2400.webp"},
@@ -3294,15 +3294,15 @@
     },
     craqueleur: {
       items: [
-        { name: "Craqueleur des Plaines", image: "/assets/bestiaire/varietes/craqueleur-des-plaines.webp" },
+        { name: "Craqueleur des Plaines", image: "/assets/bestiaire/varietes/dofus-2438.webp" },
         { name: "Craqueleur Légendaire", image: "/assets/bestiaire/varietes/craqueleur-legendaire.webp" },
         { name: "Craqueleur de Glace", image: "/assets/bestiaire/varietes/craqueleur-de-glace.webp" },
-        { name: "Craqueleur Poli", image: "/assets/bestiaire/varietes/craqueleur-poli.webp" },
-        { name: "Craqueleur Cavernicole", image: "/assets/bestiaire/varietes/craqueleur-cavernicole.webp" },
-        { name: "Craqueleur ancestral", image: "/assets/bestiaire/varietes/craqueleur-ancestral.webp" },
-        { name: "Craqueboule", image: "/assets/bestiaire/varietes/craqueboule.webp" },
-        { name: "Kirboule l'Érodé", image: "/assets/bestiaire/varietes/kirboule-l-erode.webp" },
-        { name: "Craquelourd", image: "/assets/bestiaire/varietes/craquelourd.webp" },
+        { name: "Craqueleur Poli", image: "/assets/bestiaire/varietes/dofus-2561.webp" },
+        { name: "Craqueleur Cavernicole", image: "/assets/bestiaire/varietes/dofus-2436.webp" },
+        { name: "Craqueleur ancestral", image: "/assets/bestiaire/varietes/dofus-2543.webp" },
+        { name: "Craqueboule", image: "/assets/bestiaire/varietes/dofus-2326.webp" },
+        { name: "Kirboule l'Érodé", image: "/assets/bestiaire/varietes/dofus-2438.webp" },
+        { name: "Craquelourd", image: "/assets/bestiaire/varietes/dofus-2543.webp" },
         { name: "Craquelope", image: "/assets/bestiaire/varietes/craquelope.webp" },
         {"name":"Crakmitaine le Faucheur","image":"/assets/bestiaire/varietes/dofus-2436.webp"},
         {"name":"Cramikaz le Suicidaire","image":"/assets/bestiaire/varietes/dofus-2438.webp"},
@@ -3312,9 +3312,9 @@
     },
     bitouf: {
       items: [
-        { name: "Bitouf des Plaines", image: "/assets/bestiaire/varietes/bitouf-des-plaines.webp" },
-        { name: "Bitouf Aérien", image: "/assets/bestiaire/varietes/bitouf-aerien.webp" },
-        { name: "Bitouf Sombre", image: "/assets/bestiaire/varietes/bitouf-sombre.webp" }
+        { name: "Bitouf des Plaines", image: "/assets/bestiaire/varietes/dofus-2547.webp" },
+        { name: "Bitouf Aérien", image: "/assets/bestiaire/varietes/dofus-2382.webp" },
+        { name: "Bitouf Sombre", image: "/assets/bestiaire/varietes/dofus-2546.webp" }
       ]
     },
     blero: {
@@ -3330,7 +3330,7 @@
     corbac: {
       items: [
         { name: "Corbac Apprivoisé", image: "/assets/bestiaire/varietes/corbac-apprivoise.webp" },
-        { name: "Corbac Chef", image: "/assets/bestiaire/varietes/corbac-chef.webp" },
+        { name: "Corbac Chef", image: "/assets/bestiaire/varietes/dofus-2437.webp" },
         { name: "Buveur", image: "/assets/bestiaire/varietes/buveur.webp" },
         { name: "Renarbo", image: "/assets/bestiaire/varietes/renarbo.webp" },
         {"name":"Corpat le Vampire","image":"/assets/bestiaire/varietes/dofus-2437.webp"}
@@ -3339,7 +3339,7 @@
     mansot: {
       items: [
         { name: "Fu Mansot", image: "/assets/bestiaire/varietes/fu-mansot.webp" },
-        { name: "Tox le Mansot", image: "/assets/bestiaire/varietes/tox-le-mansot.webp" },
+        { name: "Tox le Mansot", image: "/assets/bestiaire/varietes/shamansot.webp" },
         { name: "Timansot", image: "/assets/bestiaire/varietes/timansot.webp" },
         { name: "Shamansot", image: "/assets/bestiaire/varietes/shamansot.webp" },
         { name: "Mansobèse", image: "/assets/bestiaire/varietes/mansobese.webp" },
@@ -3348,10 +3348,10 @@
     },
     crustorail: {
       items: [
-        { name: "Crustorail Kouraçao", image: "/assets/bestiaire/varietes/crustorail-kouracao.webp" },
-        { name: "Crustorail Malibout", image: "/assets/bestiaire/varietes/crustorail-malibout.webp" },
-        { name: "Crustorail Passaoh", image: "/assets/bestiaire/varietes/crustorail-passaoh.webp" },
-        { name: "Crustorail Morito", image: "/assets/bestiaire/varietes/crustorail-morito.webp" }
+        { name: "Crustorail Kouraçao", image: "/assets/bestiaire/varietes/dofus-2557.webp" },
+        { name: "Crustorail Malibout", image: "/assets/bestiaire/varietes/dofus-2558.webp" },
+        { name: "Crustorail Passaoh", image: "/assets/bestiaire/varietes/dofus-2560.webp" },
+        { name: "Crustorail Morito", image: "/assets/bestiaire/varietes/dofus-2559.webp" }
       ]
     },
     pandikaze: {
@@ -3361,10 +3361,10 @@
     },
     pichon: {
       items: [
-        { name: "Pichon Orange", image: "/assets/bestiaire/varietes/pichon-orange.webp" },
-        { name: "Pichon Bleu", image: "/assets/bestiaire/varietes/pichon-bleu.webp" },
-        { name: "Pichon Blanc", image: "/assets/bestiaire/varietes/pichon-blanc.webp" },
-        { name: "Pichon Vert", image: "/assets/bestiaire/varietes/pichon-vert.webp" },
+        { name: "Pichon Orange", image: "/assets/bestiaire/varietes/dofus-2340.webp" },
+        { name: "Pichon Bleu", image: "/assets/bestiaire/varietes/dofus-2338.webp" },
+        { name: "Pichon Blanc", image: "/assets/bestiaire/varietes/dofus-2346.webp" },
+        { name: "Pichon Vert", image: "/assets/bestiaire/varietes/dofus-2272.webp" },
         { name: "Pichon Kloune", image: "/assets/bestiaire/varietes/pichon-kloune.webp" },
         { name: "Mob l'Éponge", image: "/assets/bestiaire/varietes/mob-l-eponge.webp" },
         {"name":"Pichakoté le Dégoutant","image":"/assets/bestiaire/varietes/dofus-2272.webp"},
@@ -3375,13 +3375,13 @@
     },
     piou: {
       items: [
-        { name: "Piou Violet", image: "/assets/bestiaire/varietes/piou-violet.webp" },
-        { name: "Piou Rouge", image: "/assets/bestiaire/varietes/piou-rouge.webp" },
-        { name: "Piou Vert", image: "/assets/bestiaire/varietes/piou-vert.webp" },
-        { name: "Piou Bleu", image: "/assets/bestiaire/varietes/piou-bleu.webp" },
-        { name: "Piou Rose", image: "/assets/bestiaire/varietes/piou-rose.webp" },
-        { name: "Piou Jaune", image: "/assets/bestiaire/varietes/piou-jaune.webp" },
-        { name: "Pioussère", image: "/assets/bestiaire/varietes/pioussere.webp" },
+        { name: "Piou Violet", image: "/assets/bestiaire/varietes/dofus-2347.webp" },
+        { name: "Piou Rouge", image: "/assets/bestiaire/varietes/dofus-2344.webp" },
+        { name: "Piou Vert", image: "/assets/bestiaire/varietes/dofus-2345.webp" },
+        { name: "Piou Bleu", image: "/assets/bestiaire/varietes/dofus-2341.webp" },
+        { name: "Piou Rose", image: "/assets/bestiaire/varietes/dofus-2343.webp" },
+        { name: "Piou Jaune", image: "/assets/bestiaire/varietes/dofus-2342.webp" },
+        { name: "Pioussère", image: "/assets/bestiaire/varietes/dofus-2344.webp" },
         {"name":"Pioufe la Maquillée","image":"/assets/bestiaire/varietes/dofus-2343.webp"},
         {"name":"Pioukas la Plante","image":"/assets/bestiaire/varietes/dofus-2345.webp"},
         {"name":"Pioulbrineur le Mercenaire","image":"/assets/bestiaire/varietes/dofus-2342.webp"},
@@ -3392,8 +3392,8 @@
     },
     dragodinde: {
       items: [
-        { name: "Dragodinde amande sauvage", image: "/assets/bestiaire/varietes/dragodinde-amande-sauvage.webp" },
-        { name: "Dragodinde rousse sauvage", image: "/assets/bestiaire/varietes/dragodinde-rousse-sauvage.webp" },
+        { name: "Dragodinde amande sauvage", image: "/assets/bestiaire/varietes/dofus-2379.webp" },
+        { name: "Dragodinde rousse sauvage", image: "/assets/bestiaire/varietes/dofus-2465.webp" },
         { name: "Dragodinde dorée sauvage", image: "/assets/bestiaire/varietes/dragodinde-doree-sauvage.webp" },
         { name: "Dragodinde de Nowel", image: "/assets/bestiaire/varietes/dragodinde-de-nowel.webp" },
         {"name":"Draglida la Disparue","image":"/assets/bestiaire/varietes/dofus-2379.webp"},
@@ -3402,14 +3402,14 @@
     },
     dragoeuf: {
       items: [
-        { name: "Dragoeuf Calcaire", image: "/assets/bestiaire/varietes/dragoeuf-calcaire.webp" },
-        { name: "Dragoeuf Argile", image: "/assets/bestiaire/varietes/dragoeuf-argile.webp" },
-        { name: "Dragoeuf Ardoise", image: "/assets/bestiaire/varietes/dragoeuf-ardoise.webp" },
-        { name: "Dragoeuf Charbon", image: "/assets/bestiaire/varietes/dragoeuf-charbon.webp" },
-        { name: "Dragoss Charbon", image: "/assets/bestiaire/varietes/dragoss-charbon.webp" },
-        { name: "Dragoss Calcaire", image: "/assets/bestiaire/varietes/dragoss-calcaire.webp" },
-        { name: "Dragoss Argile", image: "/assets/bestiaire/varietes/dragoss-argile.webp" },
-        { name: "Dragoss Ardoise", image: "/assets/bestiaire/varietes/dragoss-ardoise.webp" },
+        { name: "Dragoeuf Calcaire", image: "/assets/bestiaire/varietes/dofus-2377.webp" },
+        { name: "Dragoeuf Argile", image: "/assets/bestiaire/varietes/dofus-2450.webp" },
+        { name: "Dragoeuf Ardoise", image: "/assets/bestiaire/varietes/dofus-2372.webp" },
+        { name: "Dragoeuf Charbon", image: "/assets/bestiaire/varietes/dofus-2449.webp" },
+        { name: "Dragoss Charbon", image: "/assets/bestiaire/varietes/dofus-2458.webp" },
+        { name: "Dragoss Calcaire", image: "/assets/bestiaire/varietes/dofus-2454.webp" },
+        { name: "Dragoss Argile", image: "/assets/bestiaire/varietes/dofus-2456.webp" },
+        { name: "Dragoss Ardoise", image: "/assets/bestiaire/varietes/dofus-2460.webp" },
         { name: "Dragoeuf Albâtre", image: "/assets/bestiaire/varietes/dragoeuf-albatre.webp" },
         { name: "Dragoeuf ténébreux", image: "/assets/bestiaire/varietes/dragoeuf-tenebreux.webp" },
         { name: "Dragoeuf échaudé", image: "/assets/bestiaire/varietes/dragoeuf-echaude.webp" },
@@ -3449,21 +3449,21 @@
         { name: "Maho Givrefoux", image: "/assets/bestiaire/varietes/maho-givrefoux.webp" },
         { name: "Soryo Givrefoux", image: "/assets/bestiaire/varietes/soryo-givrefoux.webp" },
         { name: "Yomi Givrefoux", image: "/assets/bestiaire/varietes/yomi-givrefoux.webp" },
-        { name: "Fuji Givrefoux", image: "/assets/bestiaire/varietes/fuji-givrefoux.webp" },
+        { name: "Fuji Givrefoux", image: "/assets/bestiaire/varietes/fuji-givrefoux-nourriciere.webp" },
         { name: "Kami Givrefoux", image: "/assets/bestiaire/varietes/kami-givrefoux.webp" }
       ]
     },
     larves: {
       items: [
-        { name: "Larve Bleue", image: "/assets/bestiaire/varietes/larve-bleue.webp" },
-        { name: "Larve Verte", image: "/assets/bestiaire/varietes/larve-verte.webp" },
-        { name: "Larve Orange", image: "/assets/bestiaire/varietes/larve-orange.webp" },
+        { name: "Larve Bleue", image: "/assets/bestiaire/varietes/dofus-2574.webp" },
+        { name: "Larve Verte", image: "/assets/bestiaire/varietes/dofus-2332.webp" },
+        { name: "Larve Orange", image: "/assets/bestiaire/varietes/dofus-2331.webp" },
         { name: "Larve Dorée", image: "/assets/bestiaire/varietes/larve-doree.webp" },
         { name: "Shin Larve", image: "/assets/bestiaire/varietes/shin-larve.webp" },
         { name: "Larve Saphir", image: "/assets/bestiaire/varietes/larve-saphir.webp" },
         { name: "Larve Rubis", image: "/assets/bestiaire/varietes/larve-rubis.webp" },
         { name: "Larve Émeraude", image: "/assets/bestiaire/varietes/larve-emeraude.webp" },
-        { name: "Larve Jaune", image: "/assets/bestiaire/varietes/larve-jaune.webp" },
+        { name: "Larve Jaune", image: "/assets/bestiaire/varietes/dofus-2339.webp" },
         {"name":"Larchimaide la Poussée","image":"/assets/bestiaire/varietes/dofus-2332.webp"},
         {"name":"Larvapstrè le Subjectif","image":"/assets/bestiaire/varietes/dofus-2331.webp"},
         {"name":"Larvomatik le Propre","image":"/assets/bestiaire/varietes/dofus-2339.webp"},
@@ -3472,8 +3472,8 @@
     },
     sanglier: {
       items: [
-        { name: "Sanglier des Plaines", image: "/assets/bestiaire/varietes/sanglier-des-plaines.webp" },
-        { name: "Sanglier fouisseur", image: "/assets/bestiaire/varietes/sanglier-fouisseur.webp" }
+        { name: "Sanglier des Plaines", image: "/assets/bestiaire/varietes/dofus-2279.webp" },
+        { name: "Sanglier fouisseur", image: "/assets/bestiaire/varietes/dofus-2353.webp" }
       ]
     },
     gligli: {
@@ -3491,14 +3491,14 @@
     },
     moskito: {
       items: [
-        { name: "Moskito Parasite", image: "/assets/bestiaire/varietes/moskito-parasite.webp" }
+        { name: "Moskito Parasite", image: "/assets/bestiaire/varietes/dofus-2336.webp" }
       ]
     },
     truche: {
       items: [
         { name: "Léo Truche", image: "/assets/bestiaire/varietes/leo-truche.webp" },
         { name: "Gruche", image: "/assets/bestiaire/varietes/gruche.webp" },
-        { name: "Truchmuche", image: "/assets/bestiaire/varietes/truchmuche.webp" },
+        { name: "Truchmuche", image: "/assets/bestiaire/varietes/leo-truche.webp" },
         { name: "Truchideur", image: "/assets/bestiaire/varietes/truchideur.webp" },
         { name: "Truchtine", image: "/assets/bestiaire/varietes/truchtine.webp" },
         { name: "Truchon", image: "/assets/bestiaire/varietes/truchon.webp" }
@@ -3506,9 +3506,9 @@
     },
     porkass: {
       items: [
-        { name: "Cavalier Porkass", image: "/assets/bestiaire/varietes/cavalier-porkass.webp" },
-        { name: "Berger Porkass", image: "/assets/bestiaire/varietes/berger-porkass.webp" },
-        { name: "Éclaireur Porkass", image: "/assets/bestiaire/varietes/eclaireur-porkass.webp" },
+        { name: "Cavalier Porkass", image: "/assets/bestiaire/varietes/dofus-2420.webp" },
+        { name: "Berger Porkass", image: "/assets/bestiaire/varietes/dofus-2397.webp" },
+        { name: "Éclaireur Porkass", image: "/assets/bestiaire/varietes/dofus-2325.webp" },
         {"name":"Cavordemal le Sorcier","image":"/assets/bestiaire/varietes/dofus-2420.webp"},
         {"name":"Chonstip la Passagère","image":"/assets/bestiaire/varietes/dofus-2325.webp"},
         {"name":"Porfavor le Quémandeur","image":"/assets/bestiaire/varietes/dofus-2397.webp"},
@@ -3517,7 +3517,7 @@
     },
     porcos: {
       items: [
-        { name: "Trafiquant Porcos", image: "/assets/bestiaire/varietes/eclaireur-porkass.webp" },
+        { name: "Trafiquant Porcos", image: "/assets/bestiaire/varietes/dofus-2325.webp" },
         { name: "Porcos pandalien", image: "/assets/bestiaire/varietes/porcos-pandalien.webp" },
         {"name":"Farlon l'Enfant","image":"/assets/bestiaire/varietes/dofus-2432.webp"},
         {"name":"Porsalé le Râleur","image":"/assets/bestiaire/varietes/dofus-2325.webp"}
@@ -3535,7 +3535,7 @@
     },
     gobelins: {
       items: [
-        { name: "Marzwel le Gobelin", image: "/assets/bestiaire/varietes/marzwel-le-gobelin.webp" },
+        { name: "Marzwel le Gobelin", image: "/assets/bestiaire/varietes/dofus-2494.webp" },
         { name: "Gobelin Sapeur", image: "/assets/bestiaire/varietes/gobelin-sapeur.webp" },
         { name: "Gobelin Ouilleur", image: "/assets/bestiaire/varietes/gobelin-ouilleur.webp" },
         { name: "Gobelin Piocheur", image: "/assets/bestiaire/varietes/gobelin-piocheur.webp" },

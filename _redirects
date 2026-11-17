@@ -1,3 +1,21 @@
+/pages/personnages/lance-originelle /pages/regions/archipel-valonia-biographie#lance-originelle 301
+/pages/personnages/lance-originelle.html /pages/regions/archipel-valonia-biographie#lance-originelle 301
+/personnages-html/lance-originelle /pages/regions/archipel-valonia-biographie#lance-originelle 301
+/personnages-html/lance-originelle.html /pages/regions/archipel-valonia-biographie#lance-originelle 301
+/lance-originelle.html /pages/regions/archipel-valonia-biographie#lance-originelle 301
+/pages/histoire/histoire-ere-piraterie /pages/histoire/histoire-la-grande-vague#la-stropia 301
+/pages/histoire/histoire-ere-piraterie.html /pages/histoire/histoire-la-grande-vague#la-stropia 301
+/pages/chronologies/oeuvre/histoire-ere-piraterie /pages/histoire/histoire-la-grande-vague#la-stropia 301
+/pages/chronologies/oeuvre/histoire-ere-piraterie.html /pages/histoire/histoire-la-grande-vague#la-stropia 301
+/histoire-html/histoire-ere-piraterie.html /pages/histoire/histoire-la-grande-vague#la-stropia 301
+/pages/histoire-html/histoire-ere-piraterie.html /pages/histoire/histoire-la-grande-vague#la-stropia 301
+/histoire-ere-piraterie.html /pages/histoire/histoire-la-grande-vague#la-stropia 301
+/ere-piraterie.html /pages/histoire/histoire-la-grande-vague#la-stropia 301
+/piraterie.html /pages/histoire/histoire-la-grande-vague#la-stropia 301
+/pages/chronologies/oeuvre-detail work=histoire-ere-piraterie /pages/histoire/histoire-la-grande-vague#la-stropia 301
+/pages/chronologies/oeuvre-detail work=pandala-2 /pages/chronologies/oeuvre-detail?work=pandala 301
+/pages/chronologies/oeuvre-detail.html work=histoire-ere-piraterie /pages/histoire/histoire-la-grande-vague#la-stropia 301
+/pages/chronologies/oeuvre-detail.html work=pandala-2 /pages/chronologies/oeuvre-detail?work=pandala 301
 /personnages/ulgrude /pages/personnages/ulgrude 301
 /personnages/ulgrude.html /pages/personnages/ulgrude 301
 /personnages/pouchecot /pages/personnages/pouchecot 301
@@ -140,7 +158,6 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/histoire/histoire-chaos-ogrest.html /pages/histoire/histoire-chaos-ogrest 301
 /pages/histoire/histoire-ere-du-wakfu.html /pages/histoire/histoire-ere-du-wakfu 301
 /pages/histoire/histoire-ere-du-waven.html /pages/histoire/histoire-ere-du-waven 301
-/pages/histoire/histoire-ere-piraterie.html /pages/histoire/histoire-ere-piraterie 301
 /pages/histoire/histoire-krosmoz.html /pages/histoire/histoire-krosmoz 301
 /pages/histoire/histoire-la-source.html /pages/histoire/histoire-la-source 301
 /pages/histoire/histoire-necromonde.html /pages/histoire/histoire-necromonde 301
@@ -307,7 +324,6 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/personnages/kriss-la-krass.html /pages/personnages/kriss-la-krass 301
 /pages/personnages/lacrima.html /pages/personnages/lacrima 301
 /pages/personnages/ladysally.html /pages/personnages/ladysally 301
-/pages/personnages/lance-originelle.html /personnages 301
 /pages/personnages/lancedur.html /pages/personnages/lancedur 301
 /pages/personnages/les-miss-moches.html /pages/personnages/les-miss-moches 301
 /pages/personnages/lethaline-sigisbul.html /pages/personnages/lethaline-sigisbul 301
@@ -549,7 +565,6 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/histoire/histoire-chaos-ogrest /pages/histoire/histoire-chaos-ogrest.html 200
 /pages/histoire/histoire-ere-du-wakfu /pages/histoire/histoire-ere-du-wakfu.html 200
 /pages/histoire/histoire-ere-du-waven /pages/histoire/histoire-ere-du-waven.html 200
-/pages/histoire/histoire-ere-piraterie /pages/histoire/histoire-ere-piraterie.html 200
 /pages/histoire/histoire-krosmoz /pages/histoire/histoire-krosmoz.html 200
 /pages/histoire/histoire-la-source /pages/histoire/histoire-la-source.html 200
 /pages/histoire/histoire-necromonde /pages/histoire/histoire-necromonde.html 200
@@ -735,7 +750,6 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/personnages/kriss-la-krass /pages/personnages/kriss-la-krass.html 200
 /pages/personnages/lacrima /pages/personnages/lacrima.html 200
 /pages/personnages/ladysally /pages/personnages/ladysally.html 200
-/pages/personnages/lance-originelle /personnages 301
 /pages/personnages/lancedur /pages/personnages/lancedur.html 200
 /pages/personnages/les-miss-moches /pages/personnages/les-miss-moches.html 200
 /pages/personnages/lilotte /pages/personnages/lilotte.html 200
@@ -1054,9 +1068,6 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /histoire-chaos-ogrest.html /pages/histoire/histoire-chaos-ogrest 301
 /histoire-ere-du-wakfu.html /pages/histoire/histoire-ere-du-wakfu 301
 /histoire-ere-du-waven.html /pages/histoire/histoire-ere-du-waven 301
-/histoire-ere-piraterie.html /pages/histoire/histoire-ere-piraterie 301
-/ere-piraterie.html /pages/histoire/histoire-ere-piraterie 301
-/piraterie.html /pages/histoire/histoire-ere-piraterie 301
 /histoire-krosmoz.html /pages/histoire/histoire-krosmoz 301
 /histoire-la-source.html /pages/histoire/histoire-la-source 301
 /la-source.html /pages/histoire/histoire-la-source 301
@@ -1350,7 +1361,6 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /vil-smisse.html /pages/personnages/vil-smisse 301
 /volkaragnar.html /pages/personnages/volkaragnar 301
 /lancedur.html /pages/personnages/lancedur 301
-/lance-originelle.html /personnages 301
 /les-miss-moches.html /pages/personnages/les-miss-moches 301
 /lilotte.html /pages/personnages/lilotte 301
 /lokus.html /pages/personnages/lokus 301

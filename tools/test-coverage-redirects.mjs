@@ -132,15 +132,47 @@ for (const slug of regions) {
   assert.ok(!sitemap.includes("<loc>" + origin + biographyPath + "</loc>"), biographyPath);
 }
 
-// Les suppressions confirmées et les URL inconnues restent de vraies 404.
+// Adresses signalées le 17 novembre et passages effectivement accessibles.
+const lance = "/pages/regions/archipel-valonia-biographie#lance-originelle";
+const piraterie = "/pages/histoire/histoire-la-grande-vague#la-stropia";
+const pandala = "/pages/chronologies/oeuvre-detail?work=pandala";
+const anciensLiens = [
+  ["/pages/personnages/lance-originelle", lance],
+  ["/histoire-html/histoire-ere-piraterie.html", piraterie],
+  ["/pages/histoire-html/histoire-ere-piraterie.html", piraterie],
+  ["/pages/histoire/histoire-ere-piraterie", piraterie],
+  ["/pages/chronologies/oeuvre/histoire-ere-piraterie", piraterie],
+  ["/pages/chronologies/oeuvre-detail?work=histoire-ere-piraterie", piraterie],
+  ["/pages/chronologies/oeuvre-detail.html?work=pandala-2", pandala]
+];
+for (const [source, destination] of anciensLiens) {
+  const ancienne = new URL(source, origin);
+  const cible = new URL(destination, origin);
+  const regle = ancienne.search ? [ancienne.pathname, ancienne.search.slice(1)] : [ancienne.pathname];
+  assert.deepEqual(staticRules.find((r) => regle.every((v, i) => r[i] === v)), [...regle, destination, "301"]);
+  const reponse = await request(source, "HEAD");
+  assert.equal(reponse.status, 301, source);
+  assert.equal(reponse.headers.location, destination, source);
+  ancienne.searchParams.append("utm_source", "test");
+  cible.searchParams.append("utm_source", "test");
+  assert.equal((await request(ancienne.pathname + ancienne.search, "HEAD")).headers.location,
+    cible.pathname + cible.search + cible.hash);
+}
+
+for (const destination of [lance, piraterie, pandala]) {
+  const url = new URL(destination, origin);
+  const page = await request(url.pathname + url.search);
+  assert.equal(page.status, 200, destination);
+  assert.ok(page.body.includes('<link rel="canonical" href="' + origin + url.pathname + url.search + '">'), destination);
+  if (url.hash) assert.ok(page.body.includes('id="' + url.hash.slice(1) + '"'), destination);
+}
+
 for (const path of [
-  "/pages/histoire/histoire-ere-piraterie",
-  "/pages/personnages/lance-originelle",
   "/cartes-html/carte-interactive",
-  "/pages/chronologies/oeuvre-detail?work=pandala-2",
+  "/cdn-cgi/l/email-protection",
+  "/pages/chronologies/oeuvre-detail?work=oeuvre-inexistante",
   "/personnages/personnage-inexistant"
 ]) {
   assert.equal((await request(path, "HEAD")).status, 404, path);
 }
-console.log("19 anciennes URL et leurs variantes HTML redirigées, destinations et paramètres vérifiés ; 7 canoniques consolidées ; suppressions conservées.");
-
+console.log("Anciennes URL, destinations, ancres, paramètres et canoniques vérifiés.");

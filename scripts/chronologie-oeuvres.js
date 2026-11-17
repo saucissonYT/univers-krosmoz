@@ -259,7 +259,7 @@ const works = [
     image: '../../assets/oeuvres/welsh-shedar.webp',
     linkLabel: 'Fiche',
     preview: 'Une prophétie ancienne, une reine tyrannique, un dragon noir et un jeune cuisinier lié au destin du Monde des Douze.',
-    details: ['Fiche dédiée à Welsh & Shedar.']
+    details: ['Fiche dédiée à Welsh & Shedar.', "Shedar Sheran Sharm, prince de Bonta et fils de Zabel, reçoit une vision de Dardondakal et poursuit Welsh aux côtés de Sipho grâce au Dofus Émeraude.", "Béchamel, surnommée Bécha, est une jeune marchande de Brassica et une amie fidèle de Welsh, prête à accompagner son voyage.", 'Welsh Sheran Sharm, élevé par Marmiton à Brassica, découvre à seize ans qu’il est l’héritier légitime de Bonta et doit retrouver le Dofus Ivoire.', 'Annette Sheran Sharm, reine de Bonta et Bellaphone, confie son fils Welsh à Joris avant de mourir après son époux Canelle.', 'Barak Zar, souverain Ouginak et demi-dieu, perd le Dofus Pourpre après son duel contre Zabel.', 'Mou est le chacha gourmand et facétieux qui accompagne Welsh depuis sa naissance.', 'Canelle Sheran Sharm, roi de Bonta et gardien du Dofus Ivoire, est le frère jumeau de Zabel, le mari d’Annette et le père de Welsh.', 'Zabel Sheran Sharm, la Reine Noire et gardienne du Dofus Ébène, poursuit ses conquêtes et cherche à empêcher la prophétie annonçant sa chute.', 'Marmiton, cuisinière Iop de Brassica, protège Welsh face au Dragon Noir Grougalorasalar, qui utilise son fils Sipho pour le traquer.']
   },
   {
     era: 'dofus',

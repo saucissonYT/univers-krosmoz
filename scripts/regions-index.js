@@ -68,6 +68,7 @@
         "montagnes-koalaks",
         "kelba",
         "astrub",
+        "brassica",
         "mer-dasse",
         "ile-des-brumes",
         "ile-de-rok",

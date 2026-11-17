@@ -1605,7 +1605,7 @@
       },
       "illustration": {
         "sourceImage": "https://api.dofusdb.fr/img/monsters/476.png",
-        "image": "/assets/bestiaire/boss/dofus-1179.webp",
+        "image": "/assets/bestiaire/varietes/dofus-849.webp",
         "format": "webp",
         "width": 128,
         "height": 128,
@@ -1991,7 +1991,7 @@
           "name": "Tynril Consterné",
           "illustration": {
             "sourceImage": "https://api.dofusdb.fr/img/monsters/596.png",
-            "image": "/assets/bestiaire/boss/dofus-1072.webp",
+            "image": "/assets/bestiaire/boss/dofus-1087.webp",
             "format": "webp",
             "width": 128,
             "height": 128,
@@ -2013,7 +2013,7 @@
           "name": "Tynril Déconcerté",
           "illustration": {
             "sourceImage": "https://api.dofusdb.fr/img/monsters/596.png",
-            "image": "/assets/bestiaire/boss/dofus-1085.webp",
+            "image": "/assets/bestiaire/boss/dofus-1087.webp",
             "format": "webp",
             "width": 128,
             "height": 128,
@@ -2035,7 +2035,7 @@
           "name": "Tynril Perfide",
           "illustration": {
             "sourceImage": "https://api.dofusdb.fr/img/monsters/596.png",
-            "image": "/assets/bestiaire/boss/dofus-1086.webp",
+            "image": "/assets/bestiaire/boss/dofus-1087.webp",
             "format": "webp",
             "width": 128,
             "height": 128,

@@ -855,7 +855,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
     },
     {
         "name":  "Lance Originelle",
-        "href":  "lance-originelle",
+        "href":  "/pages/regions/archipel-valonia-biographie#lance-originelle",
         "slug":  "lance-originelle",
         "path":  "assets/personnages/cartes/lance-originelle.webp",
         "category":  "personnages"

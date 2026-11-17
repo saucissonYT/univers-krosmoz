@@ -661,7 +661,7 @@ events.splice(0, events.length, ...[
     preview: "Yrehn protège la dernière Élante face à sa sœur Nimoda, prête à la sacrifier pour sauver son fils.",
     details: ["Karn, chasseur légendaire, capture l'Élante pour le compte de Nimoda.", "La naissance du petit Élante et l'intervention de Coqueline offrent une autre issue : Orbin devient son gardien.", "Le comté d'Yrehn est rétabli dans le royaume Osamodas, où les deux sœurs règnent ensemble."],
     href: "../histoire/histoire-bestiale",
-    image: "../../assets/histoire/illustrations/bestiale.webp",
+    image: "../../assets/oeuvres/bestiale.webp",
     alt: "Illustration de l'œuvre Bestiale",
     major: true
   },
@@ -798,7 +798,7 @@ const EVENT_IMAGES = {
   'Le Cornu Mollu': '../../assets/personnages/cornu-mollu.webp',
   'Djaul & Frigost': '../../assets/histoire/illustrations/djaul-condamne-frigost-au-gel.webp',
   "Noximilien trouve l'Eliacube": '../../assets/histoire/illustrations/noximilien-trouve-eliacube.webp',
-  'Bestiale': '../../assets/histoire/illustrations/bestiale.webp',
+  'Bestiale': '../../assets/oeuvres/bestiale.webp',
   'La Reconstruction': '../../assets/histoire/illustrations/waven-illu.webp',
   'Lance Dur': '../../assets/histoire/illustrations/lancedur.webp',
   'Évènements du MMO Waven': '../../assets/oeuvres/waven-jeu.webp',

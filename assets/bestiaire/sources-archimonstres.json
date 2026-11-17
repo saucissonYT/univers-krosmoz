@@ -2507,7 +2507,7 @@
       },
       "sourceImage": "https://api.dofusdb.fr/img/monsters/347.png",
       "illustration": {
-        "image": "/assets/bestiaire/varietes/dofus-1178.webp",
+        "image": "/assets/bestiaire/varietes/dofus-652.webp",
         "sourceImage": "https://api.dofusdb.fr/img/monsters/347.png",
         "reused": true,
         "width": 128,
@@ -7582,7 +7582,7 @@
       },
       "sourceImage": "https://api.dofusdb.fr/img/monsters/104.png",
       "illustration": {
-        "image": "/assets/bestiaire/varietes/dofus-2282.webp",
+        "image": "/assets/bestiaire/varietes/scarafeuille-rouge.webp",
         "sourceImage": "https://api.dofusdb.fr/img/monsters/104.png",
         "reused": false,
         "width": 128,

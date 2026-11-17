@@ -57,7 +57,7 @@
     },
     {
       name: "Lance Originelle",
-      href: "../personnages/lance-originelle",
+      href: "/pages/regions/archipel-valonia-biographie#lance-originelle",
       image: "../../assets/personnages/cartes/lance-originelle.webp",
       download: "lance-originelle.webp",
       search: "lance originelle personnage forgelance"
