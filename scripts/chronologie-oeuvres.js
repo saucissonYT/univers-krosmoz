@@ -539,6 +539,17 @@ const works = [
   },
   {
     era: 'wakfu',
+    date: 'Ère du Wakfu',
+    title: 'Wakfu - Manga',
+    href: '../histoire/wakfu-manga',
+    linkLabel: 'Fiche',
+    type: 'Manga',
+    linkType: 'webtoon',
+    preview: 'Manga WAKFU ajouté dans la chronologie des œuvres.',
+    details: ['Lien associé aux supports de lecture.']
+  },
+  {
+    era: 'wakfu',
     date: 'OAV',
     title: 'Wakfu - Livre 1',
     type: 'Série / film',
@@ -580,17 +591,6 @@ const works = [
     image: '../../assets/oeuvres/webtoons/wakfu-les-gardiens-2.webp',
     preview: 'Suite du jeu d\'action placé après la saison 2, avec de nouveaux Gardiens et de nouvelles menaces à affronter.',
     details: ['Game. Aucun lien spécifique demande.']
-  },
-  {
-    era: 'wakfu',
-    date: 'Ère du Wakfu',
-    title: 'Wakfu - Manga',
-    href: '../histoire/wakfu-manga',
-    linkLabel: 'Fiche',
-    type: 'Manga',
-    linkType: 'webtoon',
-    preview: 'Manga WAKFU ajouté dans la chronologie des œuvres.',
-    details: ['Lien associé aux supports de lecture.']
   },
   {
     era: 'wakfu',
