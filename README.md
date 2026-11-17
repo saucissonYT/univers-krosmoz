@@ -50,9 +50,13 @@ Le projet utilise aussi :
 
 ## Maintenance
 
+Les « Nouveautés » sont calculées au démarrage du serveur à partir des fiches HTML présentes dans les rubriques de contenu, puis servies par `/api/latest-fiches`. Les cinq dernières sont affichées ; les index, redirections, pages sans titre et pages `noindex` sont exclus. Une nouvelle fiche est détectée au prochain démarrage/déploiement, sans ajout manuel dans un catalogue. Une modification de fiche ne change pas sa date ; une suppression la retire de la liste.
+
+La première détection est conservée dans la table SQLite `latest_fiches`. Le fichier interne `lib/server/latest-fiches-baseline.json` initialise les dates des fiches déjà présentes avec leur premier ajout dans Git ; il ne nécessite pas de maintenance pour les nouvelles fiches. Git n'est pas requis sur le serveur. En production, `KROSMOZ_DATABASE_DIR` doit pointer vers un volume persistant pour conserver les dates des futures fiches entre déploiements. À date identique, le classement utilise l'URL.
+
 Les cartes des dernières fiches de l’accueil utilisent des miniatures WebP et `srcset`, avec chargement différé. Les recadrages existants de l’index Figures sont conservés ; ses images lourdes utilisent également des miniatures. Les originaux restent disponibles pour les fiches et la galerie.
 
-Après une modification des images concernées ou de `data/latest-fiches.js`, exécuter `python tools/generate-card-images.py` avec Pillow disponible, puis `npm run version:assets`. Les variantes sont générées dans `assets/card-thumbnails/`, avec une empreinte de leur source dans le nom. `sources.json` conserve leur provenance pour les générations suivantes ; `data/card-images.js` fournit les tailles à l’accueil.
+Pour régénérer les miniatures existantes, exécuter `python tools/generate-card-images.py` avec Pillow disponible, puis `npm run version:assets`. Les variantes sont générées dans `assets/card-thumbnails/`, avec une empreinte de leur source dans le nom. `sources.json` conserve leur provenance pour les générations suivantes ; `data/card-images.js` fournit les tailles à l’accueil. Le fichier historique `data/latest-fiches.js` reste une source pour cet outil de miniatures, mais ne pilote plus les nouveautés. Les nouvelles cartes utilisent automatiquement leur image Open Graph originale si aucune miniature n'est disponible.
 
 Avant une publication, les contrôles principaux sont :
 

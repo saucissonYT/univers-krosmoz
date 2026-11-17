@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "start": "node server.js",
+    "test:latest-fiches": "node tools/test-latest-fiches.mjs",
     "test:server-startup": "node tools/test-server-startup.mjs",
     "test:security-headers": "node tools/test-security-headers.mjs",
     "test:proxy-headers": "node tools/test-proxy-headers.mjs",

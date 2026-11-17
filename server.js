@@ -36,8 +36,10 @@ import {
 import { rejectApiAbuse } from "./lib/server/api-abuse.mjs";
 import { rejectUnsafeApiWrite } from "./lib/server/api-request.mjs";
 import { logger } from "./lib/server/logger.mjs";
+import { initializeLatestFiches } from "./lib/server/latest-fiches.mjs";
 
 await initializeRequiredDatabase({ getDatabase, closeDatabase, logger });
+const latestFiches = await initializeLatestFiches({ root, database: await getDatabase() });
 
 const server = createServer(async (request, response) => {
   try {
@@ -50,6 +52,11 @@ const server = createServer(async (request, response) => {
     // Contrôles avant lecture du corps et avant toute ouverture/écriture en base.
     if (rejectUnsafeApiWrite(request, response, url)) return;
     if (rejectApiAbuse(request, response, url)) return;
+
+    if (request.method === "GET" && url.pathname === "/api/latest-fiches") {
+      sendJson(response, 200, { items: latestFiches });
+      return;
+    }
 
     if (request.method === "POST" && url.pathname === "/api/contact") {
       await handleContact(request, response);

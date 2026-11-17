@@ -49,9 +49,9 @@
     return link;
   };
 
-  const mountLatestFiches = (root) => {
+  const mountLatestFiches = (root, fiches) => {
     const section = root.closest(".uk-new");
-    const items = (window.KROSMOZ_LATEST_FICHES || [])
+    const items = fiches
       .slice()
       .sort((a, b) => String(b.addedAt || "").localeCompare(String(a.addedAt || "")))
       .slice(0, clampLimit(root.dataset.limit));
@@ -77,8 +77,20 @@
     if (section) section.hidden = false;
   };
 
-  const init = () => {
-    document.querySelectorAll("[data-latest-fiches]").forEach(mountLatestFiches);
+  const init = async () => {
+    const roots = [...document.querySelectorAll("[data-latest-fiches]")];
+    if (!roots.length) return;
+    roots.forEach((root) => mountLatestFiches(root, []));
+    try {
+      const response = await fetch("/api/latest-fiches", { signal: AbortSignal.timeout(8000) });
+      if (!response.ok) throw new Error("Nouveautés indisponibles");
+      const data = await response.json();
+      if (!Array.isArray(data.items)) throw new Error("Liste de nouveautés invalide");
+      roots.forEach((root) => mountLatestFiches(root, data.items));
+    } catch {
+      // Ne pas présenter une ancienne liste manuelle comme les dernières publications.
+      roots.forEach((root) => mountLatestFiches(root, []));
+    }
   };
 
   if (document.readyState === "loading") {
