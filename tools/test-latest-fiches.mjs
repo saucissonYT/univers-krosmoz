@@ -59,6 +59,30 @@ try {
   assert.equal(items.length, 5);
   assert.deepEqual(items.map((item) => item.title), ["Lot 0", "Lot 1", "Lot 2", "Lot 3", "Lot 4"]);
 
+  // Les exclusions ne vident pas la liste ; l'ordre éditorial ne départage que les dates identiques.
+  const preferences = {
+    excludedUrls: ["/pages/personnages/lot-0", "/pages/personnages/lot-1"],
+    sameDateOrder: [oldUrl, "/pages/personnages/lot-6", "/pages/personnages/lot-5"]
+  };
+  items = await initializeLatestFiches({ root, database, baseline, preferences, now });
+  assert.deepEqual(items.map((item) => item.title), ["Lot 6", "Lot 5", "Lot 2", "Lot 3", "Lot 4"]);
+  const restored = await initializeLatestFiches({ root, database, baseline, preferences: {}, now });
+  assert.equal(restored[0].url, "/pages/personnages/lot-0");
+  assert.equal(restored[0].addedAt, "2026-11-20T10:00:00.000Z", "Réafficher sans changer la date d'ajout");
+  await page("future", "<h1>Publication future</h1>");
+  items = await initializeLatestFiches({ root, database, baseline, preferences, now: new Date("2026-11-21T10:00:00Z") });
+  assert.equal(items[0].url, "/pages/personnages/future", "Les futures publications passent devant la sélection éditoriale");
+  const allUrls = database.prepare("SELECT url FROM latest_fiches").all().map((row) => row.url);
+  assert.deepEqual(await initializeLatestFiches({ root, database, baseline, preferences: { excludedUrls: allUrls }, now }), []);
+
+  // La configuration livrée masque bien les dix personnages demandés.
+  const configured = JSON.parse(await readFile(new URL("../lib/server/latest-fiches-preferences.json", import.meta.url), "utf8"));
+  assert.equal(new Set(configured.excludedUrls).size, 10);
+  for (const url of configured.excludedUrls) await page(url.split("/").at(-1), "<h1>Petite mise à jour</h1>");
+  for (const url of configured.sameDateOrder) await page(url.split("/").at(-1), `<h1>${url.split("/").at(-1)}</h1>`);
+  const configuredItems = await scan(new Date("2026-11-22T10:00:00Z"));
+  assert.deepEqual(configuredItems.map((item) => item.url), configured.sameDateOrder);
+
   // Exécuter le script navigateur réel sans serveur ni navigateur.
   const source = await readFile(new URL("../scripts/latest-fiches.js", import.meta.url), "utf8");
   const element = () => ({
@@ -95,7 +119,7 @@ try {
     async () => ({ ok: true, json: async () => ({ items: [] }) }),
     async () => ({ ok: true, json: async () => ({}) })
   ]) assert.equal((await render(fetch)).section.hidden, true);
-  console.log("Nouveautés : détection, persistance, modifications, suppressions, tri et affichage validés.");
+  console.log("Nouveautés : détection, persistance, exclusions, priorité à date égale et affichage validés.");
 } finally {
   database.close();
   // Seul le répertoire temporaire explicitement créé pour ce test est supprimé.

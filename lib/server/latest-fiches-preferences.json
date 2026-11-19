@@ -1,0 +1,21 @@
+{
+  "excludedUrls": [
+    "/pages/personnages/gonard",
+    "/pages/personnages/actator",
+    "/pages/personnages/deserboss",
+    "/pages/personnages/jactance-alamogorda",
+    "/pages/personnages/mandhal",
+    "/pages/personnages/nausea",
+    "/pages/personnages/riglesse",
+    "/pages/personnages/sybannak",
+    "/pages/personnages/tendynite",
+    "/pages/personnages/pantins-de-nox"
+  ],
+  "sameDateOrder": [
+    "/pages/personnages/welsh-sheran-sharm",
+    "/pages/personnages/shedar-sheran-sharm",
+    "/pages/personnages/annette-sheran-sharm",
+    "/pages/personnages/canelle-sheran-sharm",
+    "/pages/personnages/zabel-sheran-sharm"
+  ]
+}

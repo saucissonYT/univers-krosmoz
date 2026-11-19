@@ -1,5 +1,11 @@
 petit changelog pour expliquer les modifications du site et les corrections :
 
+19/11/2026 — Sélection des nouveautés
+
+- Ajout d'une liste d'exclusion des nouveautés de l'accueil : les dix fiches de la petite mise à jour Wakfu du 17 novembre restent accessibles sur le site mais ne sont plus mises en avant dans ce bloc.
+- Priorité à Welsh, Shedar, Annette, Canelle et Zabel parmi les fiches publiées à la même date.
+- Conservation du classement automatique par date : les futures publications éligibles passent devant, et réafficher une fiche exclue ne change pas sa date d'ajout.
+
 17/11/2026 — Personnages de Wakfu, visuels HD et nouveautés automatiques
 
 ### Personnages
