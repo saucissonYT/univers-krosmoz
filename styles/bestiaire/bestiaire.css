@@ -4790,6 +4790,57 @@ body.is-bestiary-popup-open {
   filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.5));
 }
 
+.bestiary-era-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  cursor: help;
+  pointer-events: auto;
+}
+
+.bestiary-era-badge:focus-visible {
+  outline: 1px solid #edce79;
+  outline-offset: 3px;
+}
+
+a.bestiary-era-badge {
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.bestiary-era-tooltip {
+  position: absolute;
+  z-index: 5;
+  right: 0;
+  bottom: calc(100% + 10px);
+  width: 220px;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid rgba(205, 170, 95, 0.7);
+  border-radius: 6px;
+  background: #10131d;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+  color: #fff3d4;
+  font: normal 14px/1.45 Georgia, serif;
+  text-align: left;
+  text-transform: none;
+  letter-spacing: normal;
+  white-space: normal;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.bestiary-era-badge:hover .bestiary-era-tooltip,
+.bestiary-era-badge:focus .bestiary-era-tooltip {
+  visibility: visible;
+  opacity: 1;
+}
+
 .bestiary-hunter-popup-copy {
   grid-area: copy;
   min-width: 0;
@@ -4914,6 +4965,7 @@ body.is-bestiary-popup-open {
 }
 
 .bestiary-hunter-popup-era-value {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 0.55rem;

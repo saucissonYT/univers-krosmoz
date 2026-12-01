@@ -4532,6 +4532,20 @@
           waven: "WAVEN",
           "dofus-touch": "DOFUS Touch"
         },
+        links: {
+          dofus: "/pages/histoire/dofus-mmo",
+          wakfu: "/pages/histoire/wakfu-mmo",
+          waven: "/pages/histoire/waven-jeu",
+          // DOFUS Touch ne possède pas encore de fiche dédiée.
+          "dofus-touch": "/pages/histoire/dofus-mmo"
+        },
+        tooltip: (entry, game) => {
+          const subject = entry.mode === "boss" ? "Ce boss est présent"
+            : entry.mode === "familiers" ? "Ce compagnon est présent"
+            : entry.family ? "Cette famille de monstres est présente"
+            : "Ce monstre est présent";
+          return `${subject} sur ${game}.`;
+        },
         badges: (era) => {
           const games = (era || "dofus").split(/[\s,]+/)
             .flatMap((game) => game === "both" ? ["dofus", "wakfu"] : [game])

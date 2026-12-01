@@ -694,10 +694,28 @@
           const img = document.createElement("img");
           img.src = cfg.popup.eras.images[era] || cfg.popup.eras.images.dofus;
           img.alt = cfg.popup.eras.labels[era] || "";
-          img.title = cfg.popup.eras.labels[era] || "";
           img.loading = "lazy";
           img.decoding = "async";
-          popupEras.appendChild(img);
+          if (cfg.popup.eras.tooltip) {
+            const href = cfg.popup.eras.links?.[era];
+            const badge = document.createElement(href ? "a" : "button");
+            if (href) badge.href = href;
+            else badge.type = "button";
+            badge.className = "bestiary-era-badge";
+            badge.setAttribute("aria-label", img.alt);
+            const tooltip = document.createElement("span");
+            tooltip.className = "bestiary-era-tooltip";
+            tooltip.id = `bestiary-era-tooltip-${era}`;
+            tooltip.setAttribute("role", "tooltip");
+            tooltip.textContent = cfg.popup.eras.tooltip(entry, img.alt);
+            badge.setAttribute("aria-describedby", tooltip.id);
+            img.alt = "";
+            badge.append(img, tooltip);
+            popupEras.appendChild(badge);
+          } else {
+            img.title = img.alt;
+            popupEras.appendChild(img);
+          }
         });
       }
       if (popupLocation) popupLocation.textContent = entry.location || "Monde des Douze";

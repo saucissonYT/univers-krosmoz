@@ -1,5 +1,12 @@
 petit changelog pour expliquer les modifications du site et les corrections :
 
+01/12/2026 — Navigation des portraits et pictogrammes du bestiaire
+
+- Les portraits liés ouvrent désormais la fiche du personnage, même après la lecture d’une biographie.
+- Ajout d’infobulles immédiates sur les pictogrammes des jeux, adaptées aux familles de monstres, monstres, boss et compagnons.
+- Correction du positionnement des infobulles pour éviter que leur texte soit coupé.
+- Les pictogrammes ouvrent la fiche du jeu sur le site. DOFUS Touch renvoie provisoirement vers DOFUS, faute de fiche dédiée.
+
 01/12/2026 — Œuvres, personnages, bestiaire et 50 chroniques
 
 - Ajout de quatre œuvres : DOFUS Arena (les quatre tomes), Les Shushus de Rushu, La Bilbible DOFUS et Goultard Bazar.
