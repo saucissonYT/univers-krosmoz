@@ -1,0 +1,108 @@
+/* Présentation des quatre fiches manga ajoutées au catalogue. */
+body.manga-work-page .history-detail-panel > h2,
+body.manga-work-page .manga-story > h2 {
+  margin: 3.5rem 0 1rem;
+  color: var(--gold-light, #f5e9bd);
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  line-height: 1.4;
+  text-align: center;
+  scroll-margin-top: 6rem;
+}
+
+body.manga-work-page .history-detail-panel a:not(.history-back-link) {
+  color: #ded2bf;
+  text-decoration: underline;
+  text-decoration-color: rgba(232, 201, 122, .35);
+  text-underline-offset: .2em;
+}
+
+body.manga-work-page .history-detail-panel a:hover,
+body.manga-work-page .history-detail-panel a:focus-visible {
+  color: #f2dfad;
+  text-decoration-color: currentColor;
+}
+
+body.manga-work-page .history-detail-panel .manga-date {
+  margin: 0 auto 1.5rem;
+  color: #c9ad66;
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: clamp(.85rem, 1.5vw, 1rem);
+  line-height: 1.7;
+}
+
+.manga-illustration {
+  width: min(100%, 820px);
+  margin: 2rem auto 2.5rem;
+}
+
+.manga-illustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 560px;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.manga-illustration figcaption {
+  margin-top: .8rem;
+  color: #b5ac99;
+  font-size: .85rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+body.manga-work-page .history-detail-panel .manga-chronicle-link {
+  margin-bottom: 3.5rem;
+  font-size: 1.05rem;
+}
+
+.manga-story + .manga-story {
+  padding-top: .5rem;
+  border-top: 1px solid rgba(232, 201, 122, .16);
+}
+
+body.manga-work-page .history-detail-panel > ol {
+  width: fit-content;
+  max-width: 100%;
+  margin: 1.5rem auto 3rem;
+  padding-left: 1.5rem;
+  color: #ded2bf;
+  line-height: 2;
+  font-size: 1.1rem;
+}
+
+body.manga-work-page .history-detail-panel > ol li::before { display: none; }
+body.manga-work-page .history-detail-panel > ol li { padding-left: .25rem; }
+
+.manga-sources {
+  margin: 3rem 0;
+  padding: 1.25rem 0;
+  border-block: 1px solid rgba(232, 201, 122, .2);
+}
+
+.manga-sources summary {
+  color: var(--gold-light, #f5e9bd);
+  font-family: 'Cinzel', Georgia, serif;
+  cursor: pointer;
+}
+
+body.manga-work-page .manga-sources p,
+body.manga-work-page .manga-sources ul {
+  margin: 1rem 0 0;
+  color: #c8c0af;
+  font-size: 1rem;
+  line-height: 1.8;
+  text-align: left;
+}
+
+.manga-sources ul { padding-left: 1.25rem; }
+.manga-sources li + li { margin-top: .6rem; }
+
+body.manga-work-page .history-back-link { margin-bottom: 4rem; }
+
+/* La marge doit pouvoir accueillir l'indicateur sans recouvrir le récit. */
+@media (max-width: 1500px) {
+  body.manga-work-page .krosmoz-reading-progress { display: none; }
+}

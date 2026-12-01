@@ -5,6 +5,9 @@
   "type": "module",
   "scripts": {
     "start": "node server.js",
+    "generate:chronicles": "node tools/generate-character-chronicles.mjs",
+    "check:chronicles": "node tools/generate-character-chronicles.mjs --check",
+    "test:chronicles": "node tools/test-character-chronicles.mjs && node tools/test-chronicle-publication.mjs",
     "test:latest-fiches": "node tools/test-latest-fiches.mjs",
     "test:server-startup": "node tools/test-server-startup.mjs",
     "test:security-headers": "node tools/test-security-headers.mjs",

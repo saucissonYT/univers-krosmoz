@@ -620,7 +620,7 @@ content: '';
 opacity: 0.72;
 }
 
-.rail-character span {
+.rail-character > span {
 position: absolute;
   left: 1rem;
   right: 1rem;
@@ -636,9 +636,9 @@ position: absolute;
   transition: opacity 0.26s ease, transform 0.26s ease;
 }
 
-.rail-character.is-featured span,
-.rail-character:hover span,
-.rail-character:focus-visible span {
+.rail-character.is-featured > span,
+.rail-character:hover > span,
+.rail-character:focus-visible > span {
 opacity: 1;
   transform: skewX(3deg) translateY(0);
 }
@@ -689,8 +689,8 @@ flex-grow: 0.72;
 opacity: 1;
 }
 
-.character-rail:has(.rail-character:hover) .rail-character.is-featured:not(:hover) span,
-.character-rail:has(.rail-character:focus-visible) .rail-character.is-featured:not(:focus-visible) span {
+.character-rail:has(.rail-character:hover) .rail-character.is-featured:not(:hover) > span,
+.character-rail:has(.rail-character:focus-visible) .rail-character.is-featured:not(:focus-visible) > span {
 opacity: 0;
   transform: skewX(3deg) translateY(0.8rem);
 }

@@ -39,6 +39,15 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Sous le Palais de Sufokia s'étendent les Abysses de Sufokia, un immense territoire englouti dissimulé dans les profondeurs de la Mer d'Asse. Longtemps inaccessibles aux habitants du Monde des Douze, ces fonds marins abritent des cités englouties, des créatures abyssales et les vestiges de l'ancienne civilisation steamer."
   },
   {
+    "id": "acidrik-fenlapanse",
+    "letter": "A",
+    "title": "Acidrik Fenlapanse",
+    "image": "/assets/personnages/cartes/acidrik-fenlapanse.webp",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Érudit et historien installé à Astrub, Acidrik Fenlapanse est un habitué de la taverne de la ville. Il rassemble des récits sur les origines du Monde des Douze, les dieux, les dragons et les Dofus. Auteur des Fragments retrouvés, il raconte notamment l’Aurore Pourpre. Ses écrits transmettent de nombreuses légendes anciennes, même si certaines de ses théories sont contestées."
+  },
+  {
     "letter": "A",
     "title": "Agonie la Déterrée",
     "image": "/assets/bestiaire/boss/agonie.webp",
@@ -92,14 +101,6 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "lieux",
     "type": "Lieux",
     "description": "Ensemble d’îles né de la destruction de l’ancienne Valonia après la chute d’une gigantesque lance céleste. Berceau des premiers Forgelances et marqué par les prophéties de l’Eliocalypse, l’archipel abrite notamment Albuera, devenue l’un des principaux bastions du Serment."
-  },
-  {
-    "letter": "A",
-    "title": "Archipel de Vulkania",
-    "image": "/assets/regions/vulkania/vulkania.webp",
-    "category": "lieux",
-    "type": "Lieux",
-    "description": "L'Archipel de Vulkania est une destination exotique ouverte uniquement durant la période estivale, entre Joullier et Fraouctor, sous la supervision de l'Agence Touriste. Cet archipel volcanique est réputé pour ses plages tropicales, ses installations scientifiques et ses zones sauvages dominées par une intense activité volcanique."
   },
   {
     "letter": "A",
@@ -181,7 +182,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Étranges créatures vivant principalement sur l’Île d’Otomaï, issues de nombreuses expérimentations et mutations biologiques. Leur apparence difforme cache une grande agressivité ainsi qu’une étonnante capacité d’adaptation à leur environnement. Chaque variété de Bitouf possède des particularités uniques, rendant cette espèce aussi imprévisible que dangereuse."
   },
   {
-    "letter": "B",
+    "letter": "R",
     "title": "Rat blanc",
     "image": "/assets/bestiaire/boss/blanc.webp",
     "category": "monstres",
@@ -246,10 +247,16 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "B",
-    "title": "Boufbawl",
+    "title": "Boufbowl",
     "category": "generale",
     "type": "Générale",
-    "description": "Sport principal du Monde des Douze consistant à prendre la boufballe et à l'amené dans l'extremité du camp adverse, tous les coups sont permis."
+    "description": "Sport collectif populaire du Monde des Douze, le Boufbowl oppose deux équipes qui tentent de porter une boufballe dans le camp adverse. Les contacts et les coups font partie du jeu. Ses grands matchs attirent des foules de supporters, notamment à Bonta et à Brâkmar.",
+    "aliases": [
+      "Boufbawl"
+    ],
+    "sources": [
+      "WAKFU, série animée — Ankama, saisons 1 et 2, épisodes consacrés au Boufbowl."
+    ]
   },
   {
     "letter": "B",
@@ -377,7 +384,10 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/histoire/illustrations/chaos-ogrest.webp",
     "category": "événements",
     "type": "Événements",
-    "description": "Cataclysme provoquant la fin de l'ère des Dofus, submergeant une grande partie des terre et tuant d'innombrables douziens."
+    "description": "Cataclysme associé aux larmes d’Ogrest, retiré au sommet du mont Zinit après avoir réuni les six Dofus primordiaux. Les eaux submergent une grande partie des terres et bouleversent les civilisations du Monde des Douze. Cette catastrophe marque le passage de l’Ère des Dofus à l’Ère du Wakfu.",
+    "sources": [
+      "WAKFU, série animée — Ankama, introduction et épisodes spéciaux « La Quête des six Dofus Éliatropes »."
+    ]
   },
   {
     "letter": "C",
@@ -586,111 +596,114 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   {
     "letter": "D",
     "title": "Dofus",
-    "category": "armes",
-    "type": "Armes",
-    "description": "Œuf de dragon qu'il pond lorsqu'il eprouve un amour sincere pour quelqu'un, de nombreuses variantes existent mais les vrais Dofus primordiaux offrent une puissance sans pareil à leur gardien."
+    "category": "objets",
+    "type": "Objets",
+    "description": "Œuf de dragon chargé de magie, un Dofus transmet une partie de sa puissance à celui qui le porte. Il en existe plusieurs familles, dont les six Dofus primordiaux et les Dofus éliatropes. Certaines reliques portent aussi ce nom sans être de véritables œufs draconiques.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/les-dofus.html"
+    ]
   },
   {
     "letter": "D",
     "title": "Dofus Argenté",
     "image": "/assets/artefacts/reliques/dofus-argente.webp",
-    "category": "armes",
-    "type": "Armes",
+    "category": "objets",
+    "type": "Objets",
     "description": "Le Dofus Argenté est un œuf draconique créé par Rathrosk, le Dragon Gris, à une époque antérieure à l’existence du Monde des Douze."
   },
   {
     "letter": "D",
     "title": "Dofus Cawotte",
     "image": "/assets/artefacts/reliques/dofus-cawotte.webp",
-    "category": "armes",
-    "type": "Armes",
+    "category": "objets",
+    "type": "Objets",
     "description": "Le Dofus Cawotte est une fausse relique créée par le Wa Wabbit afin d’attirer les aventuriers dans son royaume."
   },
   {
     "letter": "D",
     "title": "Dofus des Glaces",
     "image": "/assets/artefacts/reliques/dofus-des-glaces.webp",
-    "category": "armes",
-    "type": "Armes",
+    "category": "objets",
+    "type": "Objets",
     "description": "Le Dofus des Glaces est un Dofus secondaire associé au froid et au temps, traditionnellement rattaché à Aguabrial sans être confondu avec le véritable Dofus Turquoise primordial."
   },
   {
     "letter": "D",
     "title": "Dofus des Veilleurs",
-    "category": "armes",
-    "type": "Armes",
+    "category": "objets",
+    "type": "Objets",
     "description": "Dofus, le toucher ravive les souvenirs. Le Dofus des Veilleurs est un faux Dofus créé artificiellement par magie à partir du souvenir nébuleux d’un véritable œuf de dragon."
   },
   {
     "letter": "D",
     "title": "Dofus Ébène",
     "image": "/assets/artefacts/reliques/dofus-ebene.webp",
-    "category": "armes",
-    "type": "Armes",
+    "category": "objets",
+    "type": "Objets",
     "description": "Le Dofus Ébène est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon noir Grougalorasalar, il fait partie des six œufs rassemblés dans la Source afin de rendre la vie possible sur le futur Monde des Douze."
   },
   {
     "letter": "D",
     "title": "Dofus Émeraude",
     "image": "/assets/artefacts/reliques/dofus-emeraude.webp",
-    "category": "armes",
-    "type": "Armes",
+    "category": "objets",
+    "type": "Objets",
     "description": "Le Dofus Émeraude est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon Aerafal, il appartient aux six œufs rassemblés dans la Source afin de rendre la vie possible sur le futur Monde des Douze."
   },
   {
     "letter": "D",
     "title": "Dofus Forgelave",
     "image": "/assets/artefacts/reliques/dofus-forgelave.webp",
-    "category": "armes",
-    "type": "Armes",
+    "category": "objets",
+    "type": "Objets",
     "description": "Le Dofus Forgelave est un authentique œuf de dragon connu pour la chaleur intense qu’il dégage en permanence."
   },
   {
     "letter": "D",
     "title": "Dofus Ivoire",
     "image": "/assets/artefacts/reliques/dofus-ivoire.webp",
-    "category": "armes",
-    "type": "Armes",
+    "category": "objets",
+    "type": "Objets",
     "description": "Le Dofus Ivoire est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon blanc Dardondakal, il fait partie des six œufs rassemblés dans la Source afin de permettre au futur Monde des Douze d’accueillir la vie."
   },
   {
     "letter": "D",
     "title": "Dofus Ocre",
     "image": "/assets/artefacts/reliques/dofus-ocre.webp",
-    "category": "armes",
-    "type": "Armes",
+    "category": "objets",
+    "type": "Objets",
     "description": "Le Dofus Ocre est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon Terrakourial, il appartient aux six œufs entreposés dans la Source pour terraformer le futur Monde des Douze."
   },
   {
     "letter": "D",
     "title": "Dofus Pourpre",
     "image": "/assets/artefacts/reliques/dofus-pourpre.webp",
-    "category": "armes",
-    "type": "Armes",
+    "category": "objets",
+    "type": "Objets",
     "description": "Le Dofus Pourpre est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon Ignemikhal, il fait partie des six œufs dont le Wakfu fut rassemblé dans la Source afin de permettre au monde de renaître."
   },
   {
     "letter": "D",
     "title": "Dofus Tacheté",
     "image": "/assets/artefacts/reliques/dofus-tachete.webp",
-    "category": "armes",
-    "type": "Armes",
+    "category": "objets",
+    "type": "Objets",
     "description": "Le Dofus Tacheté est un Dofus lié à Imagirorukam, le dragon protecteur de Pandala. Il rassemble les énergies du Wukin et du Wukang, deux forces intimement liées à l’histoire et à l’équilibre de l’île."
   },
   {
     "letter": "D",
     "title": "Dofus Turquoise",
     "image": "/assets/artefacts/reliques/dofus-turquoise.webp",
-    "category": "armes",
-    "type": "Armes",
+    "category": "objets",
+    "type": "Objets",
     "description": "Le Dofus Turquoise est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon Aguabrial, il appartient aux six œufs dont l’énergie fut utilisée dans la Source afin de rendre le futur Monde des Douze habitable."
   },
   {
     "letter": "D",
     "title": "Dofus Vulbis",
     "image": "/assets/artefacts/reliques/dofus-vulbis.webp",
-    "category": "armes",
-    "type": "Armes",
+    "category": "objets",
+    "type": "Objets",
     "description": "Le Dofus Vulbis est un Dofus pondu par la dragonne Tylezia à une époque reculée où les hommes vivaient encore dans le Village Primordial et élevaient des Dragœufs. Attirés par la puissance de l’œuf, les habitants tentèrent de s’en emparer, provoquant la colère du dieu Osamodas."
   },
   {
@@ -822,11 +835,14 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "E",
-    "title": "Eliacube",
+    "title": "Éliacube",
     "image": "/assets/artefacts/objets/eliacube.webp",
-    "category": "armes",
-    "type": "Armes",
-    "description": "Constitué grâce au cœur du méchasme Orgonax et la technologie eliatrope, cet artefact offre une puissance formidable."
+    "category": "objets",
+    "type": "Objets",
+    "description": "Artefact éliatrope façonné à partir du cœur du Méchasme Orgonax, l’Éliacube peut accumuler et libérer une quantité considérable de Wakfu. Convoité pour cette puissance, il joue un rôle majeur dans le destin de Nox, de Qilby et de Yugo. Son utilisation peut avoir des conséquences dévastatrices.",
+    "sources": [
+      "WAKFU, série animée — Ankama, saisons 1 et 2."
+    ]
   },
   {
     "letter": "E",
@@ -846,10 +862,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "E",
-    "title": "Eliocalypse",
+    "title": "Éliocalypse",
     "category": "événements",
     "type": "Événements",
-    "description": "Cataclysme provoquant la fin de l'ère Wakfu, laissant que de minuscules iles subsisté avec quelques survivants."
+    "description": "Catastrophe annoncée dans les prophéties éliotropes, l’Éliocalypse menace l’avenir du Monde des Douze. Elle est liée aux ravages de Guerre, Misère, Corruption et Servitude, ainsi qu’à la rupture de l’harmonie des Dofus. Les aventuriers tentent de comprendre cet avenir et d’en empêcher l’accomplissement.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-debut-de-la-fin.html"
+    ]
   },
   {
     "letter": "E",
@@ -963,10 +982,15 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "F",
-    "title": "Forgelancier",
+    "title": "Forgelance",
     "category": "peuples",
     "type": "Peuples",
-    "description": "Ordre de guerriers né sur l’Archipel de Valonia après la chute de la Lance Originelle. Armés de lances forgées selon leurs idéaux, ils cherchent à protéger le Monde des Douze face aux catastrophes annoncées et aux bouleversements de l’Eliocalypse."
+    "description": "Ordre de guerriers né sur l’Archipel de Valonia après la chute de la Lance Originelle. Armés de lances forgées selon leurs idéaux, ils cherchent à protéger le Monde des Douze face aux catastrophes annoncées et aux bouleversements de l’Eliocalypse.",
+    "aliases": [
+      "Forgelancier",
+      "Forgelanciers",
+      "Forgelances"
+    ]
   },
   {
     "letter": "F",
@@ -1136,19 +1160,23 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "G",
-    "title": "Grunob",
-    "image": "/assets/bestiaire/boss/grunob.webp",
-    "category": "monstres",
-    "type": "Monstres",
-    "description": "Grunob est le directeur et fondateur de l'Akadémie des Gobs, une école créée dans le but d'offrir une éducation aux jeunes Gobelins du campement."
-  },
-  {
-    "letter": "G",
     "title": "Guilde des Murmures",
     "image": "/assets/groupes/guilde-des-murmures.webp",
     "category": "peuples",
     "type": "Peuples",
     "description": "La Guilde des Murmures est une organisation familiale regroupant certains des assassins les plus redoutés du Monde des Douze. Réputée pour son efficacité, sa discrétion et son taux de réussite exceptionnel, elle est devenue au fil des générations une référence dans l'art de l'assassinat ciblé."
+  },
+  {
+    "letter": "H",
+    "id": "helzbeth",
+    "title": "Helzbeth",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Helzbeth, surnommée la Mère des Ravageurs, est une reine-démone et une sœur de Rushu. Bloquée en Externam, elle cherche à revenir en prenant possession du porteur des Dofus. Impliquée dans les cauchemars de l’Eliocalypse, elle finit condamnée par Draconiros à un sommeil sans rêve.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/descendre-aux-cendres.html",
+      "https://www.dofuspourlesnoobs.com/un-heritage-tourmente.html"
+    ]
   },
   {
     "letter": "H",
@@ -1164,7 +1192,10 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/groupes/huppermages.webp",
     "category": "peuples",
     "type": "Peuples",
-    "description": "Érudits et mages du Monde des Douze maîtrisant l’équilibre entre les quatre éléments: l’eau, le feu, la terre et l’air. Réunis autour de l’École d’Huppermagie sur l’Île de Rok, ils consacrent leur savoir à l’étude du Wakfu, de la magie et des lois qui régissent le Krosmoz."
+    "description": "Érudits et mages du Monde des Douze maîtrisant l’équilibre entre les quatre éléments: l’eau, le feu, la terre et l’air. Réunis autour de l’École d’Huppermagie sur l’Île de Rok, ils consacrent leur savoir à l’étude du Wakfu, de la magie et des lois qui régissent le Krosmoz.",
+    "aliases": [
+      "Huppermages"
+    ]
   },
   {
     "letter": "I",
@@ -1343,6 +1374,17 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "lieux",
     "type": "Lieux",
     "description": "Le Krosmoz est l'univers dans lequel évoluent le Monde des Douze, les Eliatropes, les dieux, les Shushus et l'ensemble des grandes civilisations. Selon les récits les plus anciens, le Krosmoz serait né de la première danse entre la Grande Déesse Eliatrope et le Grand Dragon, donnant naissance au tout premier Dofus et à la création même de l'existence."
+  },
+  {
+    "letter": "K",
+    "title": "Kuri",
+    "id": "kuri",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Kuri est l’une des trois Prêtresses de l’Amour, alliée de Mamie Bonbon et de Mylaise dans la tour Enfer Mâle. Reconnaissable à son immense chapeau et à son arc, elle utilise des flèches enchantées pour soumettre ses victimes. Elle blesse ainsi Bilby, poussant Arty à traverser la tour pour sauver son compagnon.",
+    "sources": [
+      "/pages/histoire/dofus-manga"
+    ]
   },
   {
     "letter": "K",
@@ -1656,6 +1698,17 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "N",
+    "id": "nihile",
+    "title": "Nihile",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Nihile est une sœur d’Helzbeth, la Mère des Ravageurs. Lors de leur confrontation, Helzbeth reproche à Draconiros de s’allier à Nihile plutôt qu’à elle. Cette accusation n’est pas confirmée dans cet échange, qui ne précise ni l’apparence ni les pouvoirs de cette sœur mystérieuse.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/un-heritage-tourmente.html"
+    ]
+  },
+  {
+    "letter": "N",
     "title": "Nimbo",
     "category": "monstres",
     "type": "Monstres",
@@ -1678,7 +1731,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Nogord l'Ézarélé est un puissant dragon prismatique installé dans l'Inglorium. Boss Ultime de WAKFU, il maîtrise parfaitement les quatre éléments, une particularité qui constitue le cœur même de sa puissance et de son style de combat."
   },
   {
-    "letter": "N",
+    "letter": "R",
     "title": "Rat noir",
     "image": "/assets/bestiaire/boss/noir.webp",
     "category": "monstres",
@@ -2223,7 +2276,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/groupes/shushus.webp",
     "category": "peuples",
     "type": "Peuples",
-    "description": "Âme capturée par un démon pour en faire un soldat à la solde de Rushu dans la shukrute."
+    "description": "Démon de la Shukrute, un Shushu peut être enfermé dans un objet tout en conservant sa conscience et ses pouvoirs. Il cherche parfois à prendre possession de son porteur. Rubilax, lié à l’épée de Tristepin, est l’un des plus connus, sous l’autorité du roi Rushu.",
+    "sources": [
+      "WAKFU, série animée — Ankama, saisons 1 et 2."
+    ],
+    "aliases": [
+      "Shushus"
+    ]
   },
   {
     "letter": "S",
@@ -2269,7 +2328,11 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Stasis",
     "category": "energies",
     "type": "Énergies",
-    "description": "Du condensé de Wakfu qui stagne devient de la stasis, une énergie instable et destructrice intimement liée au Wakfu."
+    "description": "Énergie fondamentale du Krosmoz, la Stasis est associée à la destruction et s’oppose au Wakfu, force de création. Ces deux énergies sont complémentaires : leur coexistence participe à l’équilibre de l’univers. La Stasis se manifeste notamment par une lueur violette et peut alimenter des pouvoirs destructeurs.",
+    "sources": [
+      "https://methodwakfu.com/artisanat/sources-de-wakfu-et-stasis/",
+      "https://wakfu.jeuxonline.info/article/10544/wakfu-stasis"
+    ]
   },
   {
     "letter": "S",
@@ -2346,15 +2409,12 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/bestiaire/monstres/trooll.webp",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Créature gigantesque et brutale du Monde des Douze, réputée pour sa force colossale et son tempérament imprévisible. Présents dans plusieurs régions sauvages et arènes comme la Foire du Trool, les trools comptent parmi les monstres les plus emblématiques et redoutés du Monde des Douze."
-  },
-  {
-    "letter": "T",
-    "title": "Trooll",
-    "image": "/assets/bestiaire/monstres/trooll.webp",
-    "category": "monstres",
-    "type": "Monstres",
-    "description": "Les Troolls sont de gigantesques créatures humanoïdes couvertes d'une épaisse fourrure que l'on rencontre dans de nombreuses régions du Monde des Douze."
+    "description": "Créature gigantesque et brutale du Monde des Douze, réputée pour sa force colossale et son tempérament imprévisible. Présents dans plusieurs régions sauvages et arènes comme la Foire du Trool, les trools comptent parmi les monstres les plus emblématiques et redoutés du Monde des Douze.",
+    "aliases": [
+      "Trooll",
+      "Trools",
+      "Troolls"
+    ]
   },
   {
     "letter": "T",
@@ -2363,6 +2423,18 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "Grandes créatures à plumes rappelant les dragodindes, reconnaissables à leurs longues pattes, leur long cou et leur puissant bec utilisé comme arme. Autrefois proches de l’extinction, elles survivent désormais principalement au Cirque de Cania grâce à l’Association des Gardiens de Truches. Derrière leur préservation se cacheraient cependant de mystérieuses expériences, notamment autour de la redoutable Haute Truche."
+  },
+  {
+    "letter": "V",
+    "id": "vaal-enthia",
+    "title": "Vaal’Enthia",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Vaal’Enthia est la reine-démone du Royaume du Désespoir, une région de la Shukrute. Elle règne sur les Phytomorphes, des créatures démoniaques que les aventuriers affrontent à l’ère du Wakfu. Installée dans leur donjon, elle en est l’adversaire final.",
+    "sources": [
+      "https://www.youtube.com/watch?v=hxq8KTZas_k",
+      "https://wakfustrat.wixsite.com/wakfustrat/post/phytomorphes-vaal-enthia-reine-d%C3%A9mone"
+    ]
   },
   {
     "letter": "V",
@@ -2415,7 +2487,10 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/regions/vulkania/vulkania.webp",
     "category": "lieux",
     "type": "Lieux",
-    "description": "Île volcanique accessible uniquement durant l’été, célèbre pour ses plages exotiques et son immense volcan abritant les dragons Grozilla et Grasmera. Entre attraction touristique et territoire dangereux peuplé de créatures préhistoriques, Vulkania attire chaque année de nombreux aventuriers en quête de défis."
+    "description": "Île volcanique accessible uniquement durant l’été, célèbre pour ses plages exotiques et son immense volcan abritant les dragons Grozilla et Grasmera. Entre attraction touristique et territoire dangereux peuplé de créatures préhistoriques, Vulkania attire chaque année de nombreux aventuriers en quête de défis.",
+    "aliases": [
+      "Archipel de Vulkania"
+    ]
   },
   {
     "letter": "W",
@@ -2487,5 +2562,206 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "Anciens habitants de l’île d’Otomaï ayant sombré dans la folie après avoir consommé l’eau contaminée de la tourbière nauséabonde. Installés dans le Village de la Canopée, ces guerriers hostiles consacrent désormais leur existence à protéger l’île et repousser les étrangers par tous les moyens. Leur territoire est placé sous la protection de Darma, une mystérieuse entité semi-divine vénérée par le peuple zoth."
+  },
+  {
+    "letter": "D",
+    "title": "Démons primordiaux",
+    "category": "entites",
+    "type": "Entités",
+    "description": "Les dix démons des origines du Krosmoz, parmi lesquels Rushu et Médoroziam. Ils se distinguent des nombreux Shushus apparus par la suite. Leurs rivalités ont marqué l’histoire de la Shukrute ; Rushu a cherché à éliminer ses frères et sœurs pour en devenir le maître.",
+    "sources": [
+      "DOFUS : Le Guide du Krosmoz — Fanny Laigle, Bayard Jeunesse.",
+      "https://www.dofuspourlesnoobs.com/descendre-aux-cendres.html"
+    ]
+  },
+  {
+    "letter": "D",
+    "title": "Dofus primordiaux",
+    "category": "objets",
+    "type": "Objets",
+    "description": "Les six œufs draconiques nommés Émeraude, Pourpre, Turquoise, Ocre, Ivoire et Ébène. Leur puissance et leur harmonie sont liées au destin du Monde des Douze. Les réunir confère un pouvoir exceptionnel, ce qui en fait l’objet de nombreuses convoitises, notamment celle d’Ogrest.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/les-dofus.html",
+      "https://www.dofuspourlesnoobs.com/au-detour-d-un-reve-perdu.html"
+    ]
+  },
+  {
+    "letter": "D",
+    "title": "Dofus éliatropes",
+    "category": "objets",
+    "type": "Objets",
+    "description": "Six Dofus liés aux premiers enfants de la déesse Éliatrope. Chacun abrite un Éliatrope et son jumeau dragon, comme Yugo et Adamaï, et permet leur renaissance après leur mort. Ces œufs appartiennent à une autre lignée que les six Dofus primordiaux du Monde des Douze.",
+    "sources": [
+      "https://www.ankama-shop.com/upload/visio/9782359105308_WAKFU_Manga_04.pdf"
+    ]
+  },
+  {
+    "letter": "P",
+    "title": "Plan Astral",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Plan d’existence des esprits, distinct du monde matériel des Douziens. Draconiros en est l’un des habitants et peut aider les aventuriers à entrer en contact avec des consciences anciennes. Les Songes Infinis offrent un passage vers cet univers où les rêves prennent une place essentielle.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/prise-de-conscience.html",
+      "https://www.dofuspourlesnoobs.com/jusqu-au-bout-du-reve.html"
+    ]
+  },
+  {
+    "letter": "D",
+    "title": "Dimension Blanche",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Espace entièrement blanc et vide, utilisé comme prison pour Qilby. Coupé du reste du monde, il y endure une solitude dont il ne peut s’échapper par ses propres moyens. Cette réclusion occupe une place centrale dans son conflit avec Yugo et dans l’histoire du peuple éliatrope.",
+    "sources": [
+      "WAKFU, série animée — Ankama, saison 2, épisodes 25 et 26."
+    ]
+  },
+  {
+    "letter": "H",
+    "title": "Harmonie",
+    "category": "energies",
+    "type": "Énergies",
+    "description": "Accord entre les Dofus primordiaux, l’Harmonie contribue à l’équilibre du Monde des Douze. L’affaiblir ouvre la voie à des bouleversements dont les prophéties annoncent les conséquences. Les recherches sur la Dissonance et le Cauchemar des Ravageurs montrent combien cet équilibre reste fragile.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-debut-de-la-fin.html",
+      "https://www.dofuspourlesnoobs.com/la-danse-de-la-dissonance.html"
+    ]
+  },
+  {
+    "letter": "D",
+    "title": "Dissonance",
+    "category": "energies",
+    "type": "Énergies",
+    "description": "Force opposée à l’Harmonie des Dofus, capable de troubler les équilibres magiques. Les Huppermages en étudient les manifestations sur l’île de Rok. Elle est au cœur des recherches sur les Ravageurs et sur un cauchemar qui nourrit les conflits du Monde des Douze.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-danse-de-la-dissonance.html"
+    ]
+  },
+  {
+    "letter": "A",
+    "title": "Aurore Pourpre",
+    "category": "événements",
+    "type": "Événements",
+    "description": "Grande bataille au cours de laquelle les armées d’Hyrkul attaquent Bonta. Menalt et les chevaliers du Cœur Vaillant y trouvent la mort. L’intervention de Raval renverse le cours du combat, puis Ulgrude poursuit Hyrkul. Cet affrontement marque durablement la rivalité entre Bonta et Brâkmar.",
+    "sources": [
+      "https://dofus.jeuxonline.info/article/7947/background-dofus"
+    ]
+  },
+  {
+    "letter": "L",
+    "title": "Long Descendre",
+    "category": "événements",
+    "type": "Événements",
+    "description": "Hiver prolongé provoqué par Djaul après l’assassinat de Solar, premier protecteur de Javian. Privé de son gardien, le mois suivant ne peut mettre fin normalement au règne de Descendre. Le froid et la famine frappent alors le monde, jusqu’à l’intervention de nouveaux protecteurs.",
+    "sources": [
+      "DOFUS — Ankama, « Les Larmes de la Déesse », fragments VII et VIII, attribués à Acidrik Fenlapanse."
+    ]
+  },
+  {
+    "letter": "H",
+    "title": "Horloge Divine",
+    "category": "objets",
+    "type": "Objets",
+    "description": "Horloge créée par Xélor pour organiser le temps du Monde des Douze, réglée sur les pulsations des Dofus. À ses onze mois initiaux, Rushu impose un douzième mois, Descendre, confié à Djaul. Les protecteurs des mois veillent sur les différentes périodes de ce calendrier.",
+    "sources": [
+      "https://dofus.jeuxonline.info/article/7947/background-dofus"
+    ]
+  },
+  {
+    "letter": "M",
+    "title": "Masques primordiaux",
+    "category": "objets",
+    "type": "Objets",
+    "description": "Neuf masques sacrés liés à Cornu Mollu et confiés à la garde des Zobals. Leurs pouvoirs attisent les convoitises, notamment celle de Kouto Smisse. Maskemane en protège trois après le massacre de son clan. Les réunir peut permettre le retour de la redoutable entité.",
+    "sources": [
+      "Maskemane — Ankama Éditions.",
+      "DOFUS, manga — Ankama Éditions, tomes 15 à 17."
+    ]
+  },
+  {
+    "letter": "C",
+    "title": "Cauchemar des Ravageurs",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Cauchemar façonné par Helzbeth, la Mère des Ravageurs, dont l’influence dépasse le monde des rêves. Il se nourrit des tensions et des émotions des Douziens, attisant notamment la guerre entre Bonta et Brâkmar. Les aventuriers doivent en comprendre l’origine pour combattre ses effets.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-debut-de-la-fin.html",
+      "https://www.dofuspourlesnoobs.com/la-danse-de-la-dissonance.html"
+    ]
+  },
+  {
+    "letter": "P",
+    "title": "Pierre Tourmentée",
+    "category": "objets",
+    "type": "Objets",
+    "description": "Pierre chargée d’un pouvoir lié à la Dissonance et au Cauchemar des Ravageurs. Son histoire est prise dans un paradoxe temporel impliquant les Fléaux et Helzbeth. Comprendre son origine permet aux aventuriers de remonter aux manipulations qui menacent l’Harmonie du monde.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/un-heritage-tourmente.html"
+    ]
+  },
+  {
+    "letter": "S",
+    "title": "Songes Infinis",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Domaine onirique exploré sous la conduite de Draconiros, où les rêves et les cauchemars donnent forme à des rencontres et à des combats. Au-delà des épreuves, les aventuriers peuvent y retrouver des souvenirs et des révélations, notamment ceux liés à l’épée Crocobur.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/songes-infinis.html",
+      "https://www.dofuspourlesnoobs.com/jusqu-au-bout-du-reve.html"
+    ]
+  },
+  {
+    "letter": "S",
+    "title": "Senga Egrab",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Prophète dont les visions sont conservées au temple éliotrope. Ses textes annoncent plusieurs bouleversements du Monde des Douze, dont l’arrivée des Ravageurs et l’Éliocalypse. Ces prophéties ne décrivent pas un avenir immuable : elles peuvent évoluer avec les actes accomplis dans le présent.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-debut-de-la-fin.html"
+    ]
+  },
+  {
+    "letter": "I",
+    "title": "Issering le Bricoleur",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bricoleur au service du roi Clustus, Issering recueille cinq enfants après avoir mis fin aux expériences du comte Saverne. Devenus chevaliers, ses fils adoptifs reçoivent les Tourmenteurs qu’il a fabriqués pour eux. Son histoire est ainsi liée aux origines des Chevaliers Noirs.",
+    "sources": [
+      "https://www.dofux.org/articles-218-Les-chevaliers.dx"
+    ],
+    "aliases": [
+      "Issering"
+    ]
+  },
+  {
+    "letter": "M",
+    "title": "Mamie Bonbon",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Prêtresse de l’Amour alliée à Kuri et à Mylaise, Mamie Bonbon sert les intérêts de Djaul. Installée dans une tour, elle croise la route d’Arty au cours de ses aventures. Derrière son nom rassurant se cache une adversaire capable de recourir à l’hypnose et aux mauvais tours.",
+    "sources": [
+      "https://www.planetebd.com/manga/ankama/dofus/dofus-t2/3302.html",
+      "https://planetebd.com/manga/ankama/dofus/dofus-t3/3313.html"
+    ]
+  },
+  {
+    "letter": "M",
+    "title": "Mage Ax",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Érudit et alchimiste à l’origine de l’Almanax, Mage Ax étudie les Mérydes et leur influence sur les jours de l’année. Sa nièce Yacinthe l’aide à consigner ses découvertes. Son frère Théodoran veille sur le Bibliotemple, où les Douziens peuvent suivre les indications de cet ouvrage.",
+    "sources": [
+      "https://dofus.jeuxonline.info/article/11508/almanax-merydes"
+    ]
+  },
+  {
+    "letter": "R",
+    "title": "Rish Claymore",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Guerrier du temple Iop, Rish Claymore accueille les aventuriers avec une grande confiance dans sa propre force. Il peut les renseigner sur les combattants légendaires, mais exige qu’ils fassent leurs preuves. Une visite à son temple peut ainsi se transformer en duel.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/au-dela-de-la-gloire.html"
+    ]
   }
 ];

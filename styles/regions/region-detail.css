@@ -991,7 +991,7 @@ body.region-overview-page .region-suggestion-card, body.region-biography-page .r
   transition: border-color 0.24s ease, box-shadow 0.24s ease, transform 0.24s ease;
 }
 
-body.region-overview-page .region-suggestion-card, body.region-biography-page .region-suggestion-card, body.group-biography-page .region-suggestion-card img {
+body.region-overview-page .region-suggestion-card img, body.region-biography-page .region-suggestion-card img, body.group-biography-page .region-suggestion-card img {
   display: block;
   width: 100%;
   height: 100%;
@@ -1071,24 +1071,24 @@ body.region-overview-page .region-suggestion-card:focus-visible, body.region-bio
 }
 
 body.region-overview-page .region-suggestion-card:hover img, body.region-biography-page .region-suggestion-card:hover img, body.group-biography-page .region-suggestion-card:hover img,
-body.region-overview-page .region-suggestion-card:focus-visible, body.region-biography-page .region-suggestion-card:focus-visible, body.group-biography-page .region-suggestion-card:focus-visible img {
+body.region-overview-page .region-suggestion-card:focus-visible img, body.region-biography-page .region-suggestion-card:focus-visible img, body.group-biography-page .region-suggestion-card:focus-visible img {
   filter: saturate(1.08) contrast(1.07);
   transform: scale(1.09);
 }
 
 body.region-overview-page .region-suggestion-card:hover::before, body.region-biography-page .region-suggestion-card:hover::before, body.group-biography-page .region-suggestion-card:hover::before,
-body.region-overview-page .region-suggestion-card:focus-visible, body.region-biography-page .region-suggestion-card:focus-visible, body.group-biography-page .region-suggestion-card:focus-visible::before {
+body.region-overview-page .region-suggestion-card:focus-visible::before, body.region-biography-page .region-suggestion-card:focus-visible::before, body.group-biography-page .region-suggestion-card:focus-visible::before {
   background: rgba(0,0,0,0.58);
 }
 
 body.region-overview-page .region-suggestion-card:hover::after, body.region-biography-page .region-suggestion-card:hover::after, body.group-biography-page .region-suggestion-card:hover::after,
-body.region-overview-page .region-suggestion-card:focus-visible, body.region-biography-page .region-suggestion-card:focus-visible, body.group-biography-page .region-suggestion-card:focus-visible::after {
+body.region-overview-page .region-suggestion-card:focus-visible::after, body.region-biography-page .region-suggestion-card:focus-visible::after, body.group-biography-page .region-suggestion-card:focus-visible::after {
   opacity: 1;
   transform: scale(1);
 }
 
 body.region-overview-page .region-suggestion-card:hover .character-cross-group-copy, body.region-biography-page .region-suggestion-card:hover .character-cross-group-copy, body.group-biography-page .region-suggestion-card:hover .character-cross-group-copy,
-body.region-overview-page .region-suggestion-card:focus-visible, body.region-biography-page .region-suggestion-card:focus-visible, body.group-biography-page .region-suggestion-card:focus-visible .character-cross-group-copy {
+body.region-overview-page .region-suggestion-card:focus-visible .character-cross-group-copy, body.region-biography-page .region-suggestion-card:focus-visible .character-cross-group-copy, body.group-biography-page .region-suggestion-card:focus-visible .character-cross-group-copy {
   opacity: 0.28;
   transform: translateY(0.35rem);
 }

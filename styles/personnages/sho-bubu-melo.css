@@ -1,0 +1,21 @@
+body.character-sho-bubu-melo .character-hero-bg {
+  background-image: url('../../assets/personnages/sho-bubu-melo-reunis.webp?v=9c7ff593e2');
+  background-position: center top;
+  transform: none;
+}
+
+@media (max-width: 720px) {
+  body.character-sho-bubu-melo .character-hero {
+    min-height: clamp(25rem, 100vw, 38rem);
+  }
+
+  body.character-sho-bubu-melo .character-hero-bg {
+    background-image: url('../../assets/personnages/sho-bubu-melo-reunis-mobile.webp?v=790fb3c242');
+  }
+
+  body.character-sho-bubu-melo .character-hero-content {
+    align-self: end;
+    padding: 2rem 2.5rem 4.5rem;
+    transform: none;
+  }
+}

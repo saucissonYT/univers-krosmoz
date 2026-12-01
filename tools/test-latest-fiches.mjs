@@ -3,7 +3,8 @@ import { mkdtemp, mkdir, writeFile, readFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import vm from "node:vm";
-import { initializeLatestFiches } from "../lib/server/latest-fiches.mjs";
+import { initializeLatestFiches, scanLatestFiches } from "../lib/server/latest-fiches.mjs";
+import { fileURLToPath } from "node:url";
 
 let Database;
 try { ({ default: Database } = await import("better-sqlite3")); }
@@ -50,6 +51,15 @@ try {
   assert.equal(items[1].addedAt, baseline[oldUrl]);
   assert.equal(items[1].image, "/assets/logo-krosmoz.webp");
 
+  // Une chronique reste un récit de la fiche, pas une nouveauté de l'accueil.
+  await mkdir(join(root, "data/chroniques/recits"), { recursive: true });
+  await writeFile(join(root, "data/chroniques/recits/une-chronique.html"), "<p>Une nouvelle histoire.</p>", "utf8");
+  await page("ancien", '<h1>Ancien corrigé</h1><template id="chronique-une-chronique"><h1>Une chronique</h1><p>Une nouvelle histoire.</p></template>');
+  const withChronicle = await scan(new Date("2026-11-19T09:00:00Z"));
+  assert.deepEqual(withChronicle.map((item) => item.url), items.map((item) => item.url), "Ajouter une chronique ne crée pas de nouveauté");
+  assert.equal(withChronicle.find((item) => item.url === oldUrl).addedAt, baseline[oldUrl], "Ajouter une chronique ne rajeunit pas la fiche du personnage");
+  assert.equal(withChronicle.find((item) => item.url === oldUrl).title, "Ancien corrigé");
+
   await rm(join(root, "pages/personnages/nouveau.html"));
   assert.equal((await scan()).length, 1, "Retirer les pages supprimées");
   await page("nouveau", "<h1>Restauré</h1>");
@@ -75,10 +85,12 @@ try {
   const allUrls = database.prepare("SELECT url FROM latest_fiches").all().map((row) => row.url);
   assert.deepEqual(await initializeLatestFiches({ root, database, baseline, preferences: { excludedUrls: allUrls }, now }), []);
 
-  // La configuration livrée masque bien les dix personnages demandés.
+  // Toutes les fiches actuelles sont masquées, sauf les cinq personnages de Welsh & Shedar.
   const configured = JSON.parse(await readFile(new URL("../lib/server/latest-fiches-preferences.json", import.meta.url), "utf8"));
-  assert.equal(new Set(configured.excludedUrls).size, 10);
-  for (const url of configured.excludedUrls) await page(url.split("/").at(-1), "<h1>Petite mise à jour</h1>");
+  const projectItems = await scanLatestFiches(fileURLToPath(new URL("../", import.meta.url)));
+  const excluded = new Set(configured.excludedUrls);
+  assert.deepEqual(projectItems.filter(item => !excluded.has(item.url)).map(item => item.url).sort(), [...configured.sameDateOrder].sort());
+  for (const url of configured.excludedUrls.filter(url => url.startsWith("/pages/personnages/")).slice(0, 3)) await page(url.split("/").at(-1), "<h1>Petite mise à jour</h1>");
   for (const url of configured.sameDateOrder) await page(url.split("/").at(-1), `<h1>${url.split("/").at(-1)}</h1>`);
   const configuredItems = await scan(new Date("2026-11-22T10:00:00Z"));
   assert.deepEqual(configuredItems.map((item) => item.url), configured.sameDateOrder);

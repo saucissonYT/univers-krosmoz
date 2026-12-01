@@ -1,5 +1,17 @@
 petit changelog pour expliquer les modifications du site et les corrections :
 
+01/12/2026 — Œuvres, personnages, bestiaire et 50 chroniques
+
+- Ajout de quatre œuvres : DOFUS Arena (les quatre tomes), Les Shushus de Rushu, La Bilbible DOFUS et Goultard Bazar.
+- Ajout de 18 personnages : Domen, Li Crounch del Toro, Lupa, Merkator, Roi Beldarion, Mylaise, Maître Nabur, Sho Bubu, Mélo, Crocosec, Kanigroo, Tortue Brutale, Blitz, Tess, Kara, Grivas, Chabichou et Capucine.
+- Remplacement de la fiche d’Acidrik Fenlapanse par une entrée de lexique.
+- Ajout de 88 entrées au bestiaire : 37 familles (notamment les Chuchoteurs, Gerbouilles, Bilbyboys, Taures, Vampyres et Machines de Nox) et 51 boss (notamment Grozilla, Grasmera, Maître Chuchoku, Bilby Queen, Roi Skaille, Ul’Khan et Jorbak).
+- Identification des présences dans DOFUS Touch et WAVEN dans le bestiaire.
+- Correction des règles de cadrage de certaines images.
+- Publication de 50 chroniques : 41 issues des quêtes de DOFUS, cinq tirées de Goultard Bazar et quatre issues des saisons 1 et 2 de WAKFU. Chaque récit apparaît sur les fiches des personnages concernés, avec des liens vers les personnages, le lexique et les œuvres disponibles.
+- Enrichissement du lexique et de plusieurs biographies, notamment celles de Welsh & Shedar.
+- Les chroniques d’Aux trésors de Kerubim, la carte et l’observatoire ne font pas partie de cette publication.
+
 19/11/2026 — Sélection des nouveautés
 
 - Ajout d'une liste d'exclusion des nouveautés de l'accueil : les dix fiches de la petite mise à jour Wakfu du 17 novembre restent accessibles sur le site mais ne sont plus mises en avant dans ce bloc.

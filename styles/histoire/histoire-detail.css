@@ -650,6 +650,13 @@ body::before {
   object-position: center center;
 }
 
+.work-cross-era-card img[src$="goultard-bazar-couverture.jpg"],
+.work-cross-era-card img[src$="dofus-arena-manga-couverture.jpg"],
+.work-cross-era-card img[src$="les-shushus-de-rushu-couverture.jpg"],
+.work-cross-era-card img[src$="la-bilbible-dofus-couverture.jpg"] {
+  object-fit: contain;
+}
+
 .work-cross-era-copy {
   display: grid;
   gap: 0.2rem;
@@ -1373,7 +1380,7 @@ body.history-immersive-page .history-back-link {
   display: flex;
   justify-content: center;
   width: fit-content;
-  margin: 0 auto;
+  margin: 0 auto 3rem;
 }
 
 body.history-immersive-page .work-related-panel {

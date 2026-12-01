@@ -1,0 +1,4056 @@
+{
+  "participants": {
+    "choupata": {
+      "name": "Choupata",
+      "aliases": [
+        "Choupata"
+      ],
+      "lexicon": {
+        "id": "choupata",
+        "title": "Choupata",
+        "description": "Choupata est un joueur de Boufbowl de l’équipe d’Astrub, admiré par Joris. Ses actions sur le terrain enthousiasment le garçon, qui rêve de suivre son exemple. Kerubim lui offre un jour un ballon dédicacé par ce champion pour se faire pardonner une promesse mal tenue.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2048%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "atcham-crepin": {
+      "name": "Atcham Crépin",
+      "aliases": [
+        "Atcham Crépin",
+        "Atcham"
+      ]
+    },
+    "don-groleon": {
+      "name": "Don Groléon",
+      "aliases": [
+        "Don Groléon",
+        "Groléon"
+      ],
+      "lexicon": {
+        "id": "don-groleon",
+        "title": "Don Groléon",
+        "description": "Don Groléon est un faussaire qui vend des copies d’objets précieux en les faisant passer pour des originaux. Il réalise notamment une imitation de l’Épée neuf queues. Après son arrestation, Kerubim doit distinguer cette contrefaçon de la véritable arme grâce à sa résistance au feu.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2041%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "patafiks": {
+      "name": "Patafiks",
+      "aliases": [
+        "Patafiks"
+      ],
+      "lexicon": {
+        "id": "patafiks",
+        "title": "Patafiks",
+        "description": "Patafiks est un jeune Ouginak exclu de la bande d’Indie. Il aide les Chachacripants à prendre leur cabane et s’attache excessivement à Kerubim, dont il imite les gestes et les paroles. Pour se libérer de cette amitié envahissante, l’Écaflip utilise le collier Tulamour.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2039%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "jenny-rose": {
+      "name": "Jenny",
+      "aliases": [
+        "Jenny"
+      ],
+      "lexicon": {
+        "id": "jenny-rose",
+        "title": "Jenny",
+        "description": "Jenny est une pilote de Dragokart qui participe à la course Bonta-Brâkmar avec sa monture Jolicoeur. Longtemps reléguée à l’arrière du peloton, elle trouve le moyen de la motiver et dépasse les favoris. Kerubim conserve sur son trophée le souvenir de cette championne.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2038%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "noffoub": {
+      "name": "Noffoub",
+      "aliases": [
+        "Noffoub"
+      ],
+      "lexicon": {
+        "id": "noffoub",
+        "title": "Noffoub",
+        "description": "Noffoub était un musicien et un joueur apprécié d’Ecaflip, avec lequel il échangeait des énigmes. Le dieu lui offrit un médaillon contenant un poil de chacune de ses neuf queues. Après sa mort, une fontaine d’Astrub conserva sa dernière énigme et ce porte-bonheur.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2033%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "pupuce": {
+      "name": "Pupuce",
+      "aliases": [
+        "Pupuce"
+      ],
+      "lexicon": {
+        "id": "pupuce",
+        "title": "Pupuce",
+        "description": "Pupuce est la puce apprivoisée de Joris et sa compagne de jeu dans la boutique de Kerubim. Gourmande et remuante, elle partage la vie du foyer, au grand agacement de Luis. Elle sait aussi alerter les adultes lorsque Joris se trouve en danger.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2032%20-%20Subtitles.srt",
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2034%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "gontran": {
+      "name": "Gontran",
+      "aliases": [
+        "Gontran"
+      ],
+      "lexicon": {
+        "id": "gontran",
+        "title": "Gontran",
+        "description": "Gontran est le fiancé de Ziza. Pour lui faire une demande en mariage spectaculaire, il engage l’agence S.O.S. Aventures de Kerubim. Le faux enlèvement prévu pour le transformer en héros tourne au désordre lorsque Ziza s’enfuit avec Kanigroo et que de vrais dangers surgissent.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2025%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "ziza": {
+      "name": "Ziza",
+      "aliases": [
+        "Ziza"
+      ],
+      "lexicon": {
+        "id": "ziza",
+        "title": "Ziza",
+        "description": "Ziza est une Iop dont le fiancé commande une fausse aventure pour lui demander sa main. Elle préfère pourtant l’action au mariage et se rapproche de Kanigroo pendant la mise en scène. À l’issue des événements, elle choisit de devenir chasseuse de primes.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2025%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "silena-stetson": {
+      "name": "Silena Stetson",
+      "aliases": [
+        "Silena Stetson",
+        "Silena"
+      ],
+      "lexicon": {
+        "id": "silena-stetson",
+        "title": "Silena Stetson",
+        "description": "Silena Stetson est une Roublarde qui veut retrouver le Poulpard grâce au Compass. Elle accompagne Kerubim dans le labyrinthe du Minotoror, sans savoir que le voleur se fait passer pour sa sœur. Elle combat à ses côtés avant de retrouver Nelissa et de lui laisser la boussole endommagée.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2024%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "nelissa-stetson": {
+      "name": "Nelissa Stetson",
+      "aliases": [
+        "Nelissa Stetson",
+        "Nelissa"
+      ],
+      "lexicon": {
+        "id": "nelissa-stetson",
+        "title": "Nelissa Stetson",
+        "description": "Nelissa Stetson est une Roublarde et la sœur de Silena. Le Poulpard l’enlève et prend son apparence afin de participer à la recherche du Compass. Kerubim et Silena retrouvent ensuite la véritable Nelissa attachée dans les souterrains de la ville.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2024%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "poulpard": {
+      "name": "Poulpard",
+      "aliases": [
+        "Poulpard"
+      ],
+      "lexicon": {
+        "id": "poulpard",
+        "title": "Poulpard",
+        "description": "Le Poulpard est un voleur redouté jusque parmi les Roublards. Capable de prendre une fausse identité, il manipule Kerubim pour obtenir le Compass, une boussole magique. Il préfère le vol au meurtre et cherche surtout à empêcher ses ennemis de découvrir sa cachette.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2024%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "oceane": {
+      "name": "Océane",
+      "aliases": [
+        "Océane"
+      ],
+      "lexicon": {
+        "id": "oceane",
+        "title": "Océane",
+        "description": "Océane est une sirène qui guide Kerubim sous l’eau afin de sauver sa sœur Ondine. Elle l’aide à retrouver les poissons avalés par une créature des abysses. Cette aventure noue une amitié que l’Écaflip peut rappeler grâce à la perle conservée dans sa collection.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2023%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "ondine-sirene": {
+      "name": "Ondine",
+      "aliases": [
+        "Ondine"
+      ],
+      "lexicon": {
+        "id": "ondine-sirene",
+        "title": "Ondine, la sirène",
+        "description": "Ondine est une sirène capturée par des pêcheurs privés de poisson. Kerubim promet de découvrir la cause de cette pénurie pour empêcher qu’elle soit mangée. Elle lui confie une perle d’âme qui permet à ses sœurs de reconnaître l’aventurier et de lui venir en aide.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2023%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "gulivette": {
+      "name": "Gulivette",
+      "aliases": [
+        "Gulivette"
+      ],
+      "lexicon": {
+        "id": "gulivette",
+        "title": "Gulivette",
+        "description": "Gulivette est une jeune géante solitaire qui habite une demeure au-dessus des nuages. Elle capture Kerubim et Indie pour en faire ses compagnons de jeu. Sans tenir compte de leur volonté, elle leur impose des rôles de poupées dont les deux aventuriers cherchent à s’échapper.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2022%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "glubozor": {
+      "name": "Glubozor",
+      "aliases": [
+        "Glubozor"
+      ],
+      "lexicon": {
+        "id": "glubozor",
+        "title": "Glubozor",
+        "description": "Glubozor est un dirigeant des habitants de la lune qui refuse de céder le pouvoir à son successeur. Pour empêcher l’éclipse marquant ce changement, il prévoit de détruire le Monde des Douze. Kerubim et Diane Ardant découvrent son projet pendant leur exploration lunaire.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2021%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "diane-ardant": {
+      "name": "Diane Ardant",
+      "aliases": [
+        "Diane Ardant",
+        "Diane"
+      ],
+      "lexicon": {
+        "id": "diane-ardant",
+        "title": "Diane Ardant",
+        "description": "Diane Ardant est une exploratrice du Cannon Club, admirée par Kerubim. Elle l’entraîne jusqu’à la lune et participe avec lui au sauvetage du Monde des Douze. Plutôt que de rentrer, elle choisit ensuite de poursuivre ses découvertes parmi les autres mondes du Krosmoz.",
+        "sources": [
+          "https://watch.plex.tv/fr/show/dofus-the-treasures-of-kerubim/season/1/episode/21"
+        ]
+      }
+    },
+    "durden": {
+      "name": "Durden",
+      "aliases": [
+        "Durden"
+      ],
+      "lexicon": {
+        "id": "durden",
+        "title": "Durden",
+        "description": "Durden accompagne Kerubim à Vulkania pour obtenir une dent de Dragouf-Rex. Il veut accomplir la quête à laquelle sa famille se consacre depuis de nombreuses générations. Fasciné par les créatures de l’île, il oublie souvent les précautions que lui recommande son guide.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2017%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "brutusse": {
+      "name": "Brutusse",
+      "aliases": [
+        "Brutusse"
+      ],
+      "lexicon": {
+        "id": "brutusse",
+        "title": "Brutusse",
+        "description": "Brutusse est la sœur de Brutale et sa complice dans les missions confiées par Fifi les beaux mollets. Ces deux mercenaires Iops traquent Kerubim avec acharnement. Leur attaque de sa boutique échoue lorsque Simone leur reprend la baguette qui avait réduit l’Écaflip et Joris.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2015%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "brutale": {
+      "name": "Brutale",
+      "aliases": [
+        "Brutale"
+      ],
+      "lexicon": {
+        "id": "brutale",
+        "title": "Brutale",
+        "description": "Brutale est une mercenaire Iop qui travaille avec sa sœur Brutusse pour Fifi les beaux mollets. Toutes deux poursuivent Kerubim pour se venger. À Astrub, elles se présentent comme des clientes et retournent une baguette de réduction contre le brocanteur avant d’affronter Simone.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2015%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "fifi-les-beaux-mollets": {
+      "name": "Fifi les beaux mollets",
+      "aliases": [
+        "Fifi les beaux mollets",
+        "Fifi"
+      ],
+      "lexicon": {
+        "id": "fifi-les-beaux-mollets",
+        "title": "Fifi les beaux mollets",
+        "description": "Fifi les beaux mollets est un ennemi de Kerubim qui lui garde une rancune tenace. Il envoie les sœurs Brutale et Brutusse le retrouver pour régler ses comptes. Même après des années, ses mercenaires poursuivent l’Écaflip jusque dans sa boutique d’Astrub.",
+        "sources": [
+          "https://watch.plex.tv/fr/show/dofus-the-treasures-of-kerubim/season/1/episode/15"
+        ]
+      }
+    },
+    "ruby-skube": {
+      "name": "Ruby Skube",
+      "aliases": [
+        "Ruby Skube",
+        "Ruby"
+      ],
+      "lexicon": {
+        "id": "ruby-skube",
+        "title": "Ruby Skube",
+        "description": "Ruby Skube engage des aventuriers pour retrouver un diamant capable d’invoquer un Craqueleur légendaire. Elle veut s’en servir pour se venger d’un ancien professeur qui la méprisait. Kerubim intervient lorsque sa revanche met les habitants en danger et récupère la pierre magique.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2013%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "roudoudou": {
+      "name": "Roudoudou",
+      "aliases": [
+        "Roudoudou"
+      ],
+      "lexicon": {
+        "id": "roudoudou",
+        "title": "Roudoudou",
+        "description": "Roudoudou est un pâtissier qui cherche avec Kerubim à remporter un grand concours. Il connaît un passage vers la Gelaxième Dimension et le sucre du Grand Glucid. Devenu malade à force de gourmandise, il confie à Kerubim la protection de ses petits-enfants contre les mêmes excès.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2012%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "mimi-l-arakne": {
+      "name": "Mimi",
+      "aliases": [
+        "Mimi"
+      ],
+      "lexicon": {
+        "id": "mimi-l-arakne",
+        "title": "Mimi l’Arakne",
+        "description": "Mimi est une Arakne de cirque, végétarienne et habile jongleuse. Accusée à tort d’avoir dévoré trois jeunes filles, elle aide Kerubim à les délivrer d’une famille de Troolls. L’Araknacoiffe velue permet à l’Écaflip de comprendre sa parole et de découvrir son innocence.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2011%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "vax": {
+      "name": "Vax",
+      "aliases": [
+        "Vax"
+      ],
+      "lexicon": {
+        "id": "vax",
+        "title": "Vax",
+        "description": "Vax est un peintre qui enseigne la peinture vivante à Bonta. Il accueille Kerubim parmi ses élèves et découvre un potentiel artistique dans ses débordements d’émotion. Son atelier expose ensuite une œuvre de l’Écaflip, créée dans l’espoir de toucher Lou.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2010%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "makra-l-orange": {
+      "name": "Makra l’Orange",
+      "aliases": [
+        "Makra l’Orange",
+        "Makra"
+      ],
+      "lexicon": {
+        "id": "makra-l-orange",
+        "title": "Makra l’Orange",
+        "description": "Makra l’Orange est une capitaine pirate dont Kerubim gagne le navire et l’équipage aux cartes. D’abord hostile à ce nouveau capitaine, elle l’accompagne sur l’île de la Likrône. Ils affrontent ensemble les Moskitos qui gardent les abords d’une corne capable de guérir les blessures.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%209%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "zadomachoan": {
+      "name": "Zadomachoan",
+      "aliases": [
+        "Zadomachoan",
+        "Zado"
+      ],
+      "lexicon": {
+        "id": "zadomachoan",
+        "title": "Zadomachoan",
+        "description": "Zadomachoan, surnommé Zado, est un Pandawa et un vieil ami de Kerubim. Il partage avec lui le souvenir de la fabrication de la Chichala, un lait épicé magique. Lorsqu’il vient lui rendre visite, il ne se prive pas de contester ses récits trop avantageux.",
+        "sources": [
+          "https://watch.plex.tv/fr/show/dofus-the-treasures-of-kerubim/season/1/episode/8"
+        ]
+      }
+    },
+    "yechti": {
+      "name": "Yech’ti",
+      "aliases": [
+        "Yech’ti"
+      ],
+      "lexicon": {
+        "id": "yechti",
+        "title": "Yech’ti",
+        "description": "Le Yech’ti est une créature des montagnes réputée impossible à faire rire. Kerubim relève le défi de l’amuser et découvre que ses chutes lui plaisent davantage que ses plaisanteries. Son rire est si communicatif que l’Écaflip en conserve un enregistrement magique.",
+        "sources": [
+          "https://watch.plex.tv/fr/show/dofus-the-treasures-of-kerubim/season/1/episode/5"
+        ]
+      }
+    },
+    "bob-de-bonta": {
+      "name": "Bob de Bonta",
+      "aliases": [
+        "Bob de Bonta",
+        "Bob"
+      ],
+      "lexicon": {
+        "id": "bob-de-bonta",
+        "title": "Bob de Bonta",
+        "description": "Bob de Bonta est un aventurier fier de sa célébrité et de ses victoires dans les donjons. Il vient vendre son équipement à Kerubim, persuadé d’en tirer un bon prix. Le brocanteur se montre beaucoup moins impressionné que les admirateurs auxquels Bob est habitué.",
+        "sources": [
+          "https://www.rtve.es/rtve/20150110/llega-a-clan-magica-serie-dofus-tesoros-kerubim/1081544.shtml"
+        ]
+      }
+    },
+    "kerubim-crepin": {
+      "name": "Kerubim Crépin",
+      "aliases": [
+        "Kerubim Crépin",
+        "Kerubim"
+      ]
+    },
+    "luis": {
+      "name": "Luis",
+      "aliases": [
+        "Luis",
+        "Louis"
+      ]
+    },
+    "gralahad": {
+      "name": "Gralahad",
+      "aliases": [
+        "Gralahad"
+      ],
+      "lexicon": {
+        "id": "gralahad",
+        "title": "Gralahad",
+        "description": "Gralahad est un chasseur de Shushus originaire de Bonta. Il se rend à Astrub après avoir appris qu’un démon s’y cacherait, sans savoir qu’il s’agit de Luis, la maison vivante de Kerubim. Sa venue pousse le vieux brocanteur à préparer une ruse pour protéger son compagnon.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/shushu-et-lulu.html"
+        ]
+      }
+    },
+    "joris-jurgen": {
+      "name": "Joris",
+      "aliases": [
+        "Joris"
+      ]
+    },
+    "miss-kitty": {
+      "name": "Miss Kitty",
+      "aliases": [
+        "Miss Kitty"
+      ],
+      "lexicon": {
+        "id": "miss-kitty",
+        "title": "Miss Kitty",
+        "description": "Miss Kitty est la maîtresse du Chacha Kiki. Après une coupe ratée, elle simule sa mort pour toucher une assurance et fait accuser Kerubim. Lou dévoile sa fraude à Bonta.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2026%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "kiki-chacha": {
+      "name": "Kiki",
+      "aliases": [
+        "Kiki"
+      ],
+      "lexicon": {
+        "id": "kiki-chacha",
+        "title": "Kiki",
+        "description": "Kiki est un Chacha de concours dont la disparition à Bonta fait l’objet d’une enquête de Lou. Kerubim, son amoureux, est le principal suspect de cette affaire racontée dans « Mystère et boule de poils ».",
+        "sources": [
+          "https://tv.apple.com/fr/episode/mystere-et-boule-de-poils/umc.cmc.73umknzoogqn70wy4730ielbw"
+        ]
+      }
+    },
+    "julie": {
+      "name": "Julie",
+      "aliases": [
+        "Julie"
+      ],
+      "lexicon": {
+        "id": "julie",
+        "title": "Julie",
+        "description": "Julie est une coiffeuse d’Astrub proche de Simone. En la conseillant sur une coiffure, Kerubim évoque son ancien emploi au Bonta Folie’s et ses retrouvailles avec Lou.",
+        "sources": [
+          "https://tv.apple.com/fr/episode/bonta-folies/umc.cmc.ncktal28sqyag0qrcer95to2"
+        ]
+      }
+    },
+    "nella": {
+      "name": "Nella",
+      "aliases": [
+        "Nella"
+      ],
+      "lexicon": {
+        "id": "nella",
+        "title": "Nella",
+        "description": "Nella est la compagne d’Indie durant « La Pause ». Elle accompagne Lou à sa recherche, puis tente avec elle de détourner les deux aventuriers de leur nouvelle vie de commerçants.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2031%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "bash-squale": {
+      "name": "Bash Squale",
+      "aliases": [
+        "Bash Squale",
+        "Bashi",
+        "Bash"
+      ],
+      "lexicon": {
+        "id": "bash-squale",
+        "title": "Bash Squale",
+        "description": "Bash Squale, surnommé Bashi, est un ancien pirate devenu tavernier à Astrub. Autrefois très proche de Kerubim, il lui en veut depuis une aventure autour d’Hélène, une femme possédée par un Shushu dont il était amoureux. Malgré sa nouvelle vie, il n’a pas pardonné à son vieil ami.",
+        "sources": [
+          "https://tv.apple.com/be/episode/bash-squale/umc.cmc.3ndm71e1k8hlqtdx2tgeejzoc?l=fr"
+        ]
+      }
+    },
+    "helene": {
+      "name": "Hélène",
+      "aliases": [
+        "Hélène"
+      ],
+      "lexicon": {
+        "id": "helene",
+        "title": "Hélène",
+        "description": "Hélène est la fiancée de l’amiral Cokuss. Un collier acheté dans une brocante la place sous l’emprise d’un Shushu, qui la pousse à rejoindre Bash Squale et à réclamer une bataille navale. Kerubim la libère ; elle retrouve alors ses sentiments pour Cokuss.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%207%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "amiral-cokuss": {
+      "name": "Amiral Cokuss",
+      "aliases": [
+        "l’amiral Cokuss",
+        "L’amiral Cokuss",
+        "amiral Cokuss",
+        "Cokuss",
+        "Kokuss"
+      ],
+      "lexicon": {
+        "id": "amiral-cokuss",
+        "title": "Amiral Cokuss",
+        "description": "L’amiral Cokuss est le fiancé d’Hélène. Persuadé que Bash Squale l’a enlevée à la veille de leur mariage, il menace d’attaquer avec sa flotte. Il charge Kerubim de négocier sa libération et lui accorde vingt-quatre heures pour éviter la bataille.",
+        "sources": [
+          "https://tv.apple.com/be/episode/bash-squale/umc.cmc.3ndm71e1k8hlqtdx2tgeejzoc?l=fr"
+        ]
+      }
+    },
+    "tatak": {
+      "name": "Tatak",
+      "aliases": [
+        "Tatak"
+      ],
+      "lexicon": {
+        "id": "tatak",
+        "title": "Tatak",
+        "description": "Tatak est le fils de Bash Squale et le meilleur ami de Joris. Dans « Mon pote Bashi », il se dispute avec Joris après avoir découvert que celui-ci lui a menti au sujet d’un autographe de champion de boufbowl. Leur querelle rappelle à Kerubim les débuts de sa propre amitié avec Bash.",
+        "sources": [
+          "https://watch.plex.tv/fr/show/dofus-the-treasures-of-kerubim/season/1"
+        ]
+      }
+    },
+    "mimine": {
+      "name": "Mimine",
+      "aliases": [
+        "Mimine"
+      ],
+      "lexicon": {
+        "id": "mimine",
+        "title": "Mimine",
+        "description": "Mimine est l’épouse de Bash Squale. Pour leur anniversaire de mariage, son mari lui prépare un feu d’artifice avec un Pyrofuego acheté au marché. Elle ignore que l’objet est piégé et que Kerubim et ses compagnons interviennent en secret pour sauver la fête.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2018%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "xelor-fou": {
+      "name": "Xélor Fou",
+      "aliases": [
+        "Xélor Fou",
+        "Xelor Fou"
+      ],
+      "lexicon": {
+        "id": "xelor-fou",
+        "title": "Xélor Fou",
+        "description": "Le Xélor Fou fabrique des objets magiques piégés que Kerubim sait reconnaître à leur marque. Certains se retrouvent sur un étal du marché d’Astrub. Parmi eux, un Pyrofuego acheté par Bash Squale menace de transformer son anniversaire de mariage en catastrophe.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2018%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "goultard": {
+      "name": "Goultard",
+      "aliases": [
+        "Goultard"
+      ]
+    },
+    "tristepin": {
+      "name": "Tristepin de Percedal",
+      "aliases": [
+        "Tristepin de Percedal",
+        "Tristepin"
+      ]
+    },
+    "dieu-iop": {
+      "name": "Dieu Iop",
+      "aliases": [
+        "dieu Iop",
+        "Dieu Iop"
+      ]
+    },
+    "cabotine": {
+      "name": "Cabotine",
+      "aliases": [
+        "Cabotine"
+      ],
+      "lexicon": {
+        "id": "cabotine",
+        "title": "Cabotine",
+        "description": "Cabotine est la mère de Goultard, né de sa relation avec le dieu Iop. Femme de caractère, elle ne se laisse pas impressionner par le rang divin du père de son enfant. Elle lui reproche son absence et demande au maire de garder secrète la filiation de son fils.",
+        "sources": [
+          "https://fr.scribd.com/document/747643908/Goultard-Bazaar-WT2S-1"
+        ]
+      }
+    },
+    "katar": {
+      "name": "Katar",
+      "aliases": [
+        "Katar"
+      ]
+    },
+    "minuit": {
+      "name": "Minuit",
+      "aliases": [
+        "Minuit"
+      ]
+    },
+    "rutger": {
+      "name": "Rutger",
+      "aliases": [
+        "Rutger"
+      ],
+      "lexicon": {
+        "id": "rutger",
+        "title": "Rutger",
+        "description": "Rutger est un gladiateur de l’Hormonde au service de la démone Minuit. Rival de Pépitox dans les arènes, il croise Goultard lorsque celui-ci interrompt leur rencontre. Il engage le combat contre le Iop après la défaite de Pépitox, mais le départ soudain de Goultard empêche le duel d’aller à son terme.",
+        "sources": [
+          "https://fr.scribd.com/document/747643908/Goultard-Bazaar-WT2S-1"
+        ]
+      }
+    },
+    "pepitox": {
+      "name": "Pépitox",
+      "aliases": [
+        "Pépitox",
+        "Pepitox"
+      ],
+      "lexicon": {
+        "id": "pepitox",
+        "title": "Pépitox",
+        "description": "Pépitox est un combattant des arènes de l’Hormonde, reconnaissable à son grand chapeau orné d’un crâne. Il se présente comme un champion et entretient une rivalité avec Rutger. Lorsqu’il attaque Goultard, apparu au milieu de leur rencontre, le Iop l’expédie à travers l’arène d’un seul coup.",
+        "sources": [
+          "https://fr.scribd.com/document/747643908/Goultard-Bazaar-WT2S-1"
+        ]
+      }
+    },
+    "dark-vlad": {
+      "name": "Dark Vlad",
+      "aliases": [
+        "Dark Vlad"
+      ]
+    },
+    "amalia-sheran-sharm": {
+      "name": "Amalia Sheran Sharm",
+      "aliases": [
+        "Amalia Sheran Sharm",
+        "Amalia"
+      ]
+    },
+    "evangelyne": {
+      "name": "Evangelyne",
+      "aliases": [
+        "Evangelyne",
+        "Évangelyne"
+      ]
+    },
+    "roi-sheran-sharm": {
+      "name": "Roi Sheran Sharm",
+      "aliases": [
+        "roi Sheran Sharm",
+        "Roi Sheran Sharm"
+      ]
+    },
+    "ruel-stroud": {
+      "name": "Ruel Stroud",
+      "aliases": [
+        "Ruel Stroud",
+        "Ruel"
+      ]
+    },
+    "kamasu-tar-junior": {
+      "name": "Kamasu-Tar Junior",
+      "aliases": [
+        "Kamasu-Tar Junior",
+        "Junior"
+      ],
+      "lexicon": {
+        "id": "kamasu-tar-junior",
+        "title": "Kamasu-Tar Junior",
+        "description": "Jeune phorreur adopté par Ruel Stroud au cours de ses voyages avec la Confrérie du Tofu. Affectueux et tenace, il reste auprès de l’Enutrof malgré ses refus et l’aide à sortir d’un cachot sadida. Son nom rappelle celui de l’ancien familier de Ruel.",
+        "sources": [
+          "https://www.youtube.com/watch?v=1s5Wzc2J-u8"
+        ]
+      }
+    },
+    "kamasu-tar": {
+      "name": "Kamasu-Tar",
+      "aliases": [
+        "Kamasu-Tar"
+      ],
+      "lexicon": {
+        "id": "kamasu-tar",
+        "title": "Kamasu-Tar",
+        "description": "Ancien phorreur de Ruel Stroud, avec lequel l’Enutrof a partagé ses recherches de kamas. Sa disparition a profondément marqué Ruel, qui s’était promis de ne plus avoir de familier. Il est distinct de Junior, le jeune phorreur adopté plus tard en souvenir de lui.",
+        "sources": [
+          "https://www.youtube.com/watch?v=1s5Wzc2J-u8"
+        ]
+      }
+    },
+    "yugo": {
+      "name": "Yugo",
+      "aliases": [
+        "Yugo"
+      ]
+    },
+    "phil-harmonic": {
+      "name": "Phil Harmonic",
+      "aliases": [
+        "Phil Harmonic",
+        "Phil"
+      ],
+      "lexicon": {
+        "id": "phil-harmonic",
+        "title": "Phil Harmonic",
+        "description": "Enutrof propriétaire de l’Auberge du Chaos, à Macheville. Ancien partenaire musical de Ruel Stroud, il conserve avec lui une vive rivalité sur leurs succès passés. Il organise un concours de chant dans son établissement, où son neveu Ardwin l’assiste.",
+        "sources": [
+          "https://www.youtube.com/watch?v=IzlVqXLfmJ0"
+        ]
+      }
+    },
+    "ardwin": {
+      "name": "Ardwin",
+      "aliases": [
+        "Ardwin"
+      ],
+      "lexicon": {
+        "id": "ardwin",
+        "title": "Ardwin",
+        "description": "Neveu de Phil Harmonic, qu’il aide à l’Auberge du Chaos, à Macheville. Musicien frustré de ne pas être reconnu par son oncle, il prend l’identité du Voleur de Voix pour saboter son concours de chant à l’aide d’une arme sonore.",
+        "sources": [
+          "https://www.youtube.com/watch?v=IzlVqXLfmJ0"
+        ]
+      }
+    },
+    "lethaline-sigisbul": {
+      "name": "Léthaline Sigisbul",
+      "aliases": [
+        "Léthaline Sigisbul",
+        "Léthaline"
+      ]
+    },
+    "grace-malcean": {
+      "name": "Grace Malcean",
+      "aliases": [
+        "Grace Malcean"
+      ],
+      "lexicon": {
+        "id": "grace-malcean",
+        "title": "Grace Malcean",
+        "description": "Bontarienne qui enquête sur les projets de Brâkmar à Gisgoul. Elle fait surveiller les recherches concernant Goultard et organise la riposte contre Léthaline Sigisbul, avec l’aide d’un aventurier et de l’espionne Hata Marie.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/laisse-pas-trainer-tes-fils.html"
+        ]
+      }
+    },
+    "hata-marie": {
+      "name": "Hata Marie",
+      "aliases": [
+        "Hata Marie"
+      ],
+      "lexicon": {
+        "id": "hata-marie",
+        "title": "Hata Marie",
+        "description": "Espionne bontarienne envoyée enquêter sur les projets brâkmariens autour de Goultard. Capturée par des Bworks, elle transmet après sa libération les informations qui conduisent au tombeau de Cabotine et aux manœuvres de Léthaline Sigisbul.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/laisse-pas-trainer-tes-fils.html"
+        ]
+      }
+    },
+    "tajide-ragalde": {
+      "name": "Tajide Ragalde",
+      "aliases": [
+        "Tajide Ragalde"
+      ],
+      "lexicon": {
+        "id": "tajide-ragalde",
+        "title": "Tajide Ragalde",
+        "description": "Disciple présente au temple de Iop, en Amakna. Elle prend en charge le collier maudit de Cabotine et demande conseil à son dieu. Elle participe aussi à la recherche de Léthaline Sigisbul, responsable du complot contre Goultard.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/laisse-pas-trainer-tes-fils.html"
+        ]
+      }
+    },
+    "ush-galesh": {
+      "name": "Ush Galesh",
+      "aliases": [
+        "Ush Galesh",
+        "Ush"
+      ]
+    },
+    "chagun": {
+      "name": "Chagun",
+      "aliases": [
+        "Chagun"
+      ],
+      "lexicon": {
+        "id": "chagun",
+        "title": "Chagun",
+        "description": "Chacha ambitieux installé à Ecaflipus. Il intervient dans les affaires des enfants d’Ecaflip et cherche à étendre son pouvoir dans la dimension. Ush Galesh le soupçonne de manipuler les aventuriers et les Voyageurs Dimensionnels pour écarter ses rivaux.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/tu-peux-te-brosser.html"
+        ]
+      }
+    },
+    "domino": {
+      "name": "Domino",
+      "aliases": [
+        "Domino"
+      ],
+      "lexicon": {
+        "id": "domino",
+        "title": "Domino",
+        "description": "Fille d’Ecaflip installée dans un miausolée d’Ecaflipus, où elle se présente comme l’un de ses fils. Elle dissimule son identité pour conserver une place qu’elle estime lui revenir. Kerubim connaît son secret ; elle se méfie particulièrement de son frère Ush.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/sanctuaire-de-famille.html",
+          "https://www.dofuspourlesnoobs.com/tu-peux-te-brosser.html"
+        ]
+      }
+    },
+    "chakeuspire": {
+      "name": "Chakeuspire",
+      "aliases": [
+        "Chakeuspire"
+      ],
+      "lexicon": {
+        "id": "chakeuspire",
+        "title": "Chakeuspire",
+        "description": "Chacha d’Ecaflipus inquiet des ambitions de Chagun. Il redoute que son accession au pouvoir prive les autres chachas de leurs droits. Il échange avec l’aventurier qui enquête sur la Félithropie et les conflits de la dimension.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/tu-peux-te-brosser.html"
+        ]
+      }
+    },
+    "agent-tai": {
+      "name": "Agent Taï",
+      "aliases": [
+        "Agent Taï"
+      ],
+      "lexicon": {
+        "id": "agent-tai",
+        "title": "Agent Taï",
+        "description": "Agent rencontré à Ecaflipus. Il aide un aventurier à entrer en contact avec les Ninchas et lui indique comment solliciter Nyan par une offrande. Ses renseignements permettent d’ouvrir des négociations avec leur représentant Shinobite.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/tu-peux-te-brosser.html"
+        ]
+      }
+    },
+    "nyan": {
+      "name": "Nyan",
+      "aliases": [
+        "Nyan"
+      ],
+      "lexicon": {
+        "id": "nyan",
+        "title": "Nyan",
+        "description": "Interlocuteur d’Ecaflipus que l’on peut solliciter par une offrande de chathons. Il sert notamment d’intermédiaire pour rencontrer les Ninchas. Son intervention permet à un aventurier de négocier avec Shinobite au sujet des contrats de Chagun.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/tu-peux-te-brosser.html"
+        ]
+      }
+    },
+    "shinobite": {
+      "name": "Shinobite",
+      "aliases": [
+        "Shinobite"
+      ],
+      "lexicon": {
+        "id": "shinobite",
+        "title": "Shinobite",
+        "description": "Représentant des Ninchas à Ecaflipus. Il négocie les conditions d’une rupture avec Chagun, qui rémunère leurs services. La promesse d’un territoire autonome, soumis à la seule autorité d’Ecaflip, l’amène à accepter un accord pour les siens.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/tu-peux-te-brosser.html"
+        ]
+      }
+    },
+    "rol-sterding": {
+      "name": "Rol Sterding",
+      "aliases": [
+        "Rol Sterding"
+      ],
+      "lexicon": {
+        "id": "rol-sterding",
+        "title": "Rol Sterding",
+        "description": "Interlocuteur des Voyageurs Dimensionnels qui organise des recherches sur Ecaflipus. Il confie à un aventurier le relevé des sanctuaires des enfants d’Ecaflip et reçoit son rapport par Krosmoglob. Il accepte de respecter la discrétion demandée par Domino.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/sanctuaire-de-famille.html"
+        ]
+      }
+    },
+    "jadbajlak": {
+      "name": "Jadbajlak",
+      "aliases": [
+        "Jadbajlak"
+      ],
+      "lexicon": {
+        "id": "jadbajlak",
+        "title": "Jadbajlak",
+        "description": "Félin gardien du miausolée de Domino, à Ecaflipus. Il défend le sanctuaire contre les intrus avant de se retrouver auprès de sa maîtresse dans la pièce voisine. Domino le surnomme Jad et lui reproche de s’être un peu laissé aller.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/sanctuaire-de-famille.html"
+        ]
+      }
+    },
+    "colonel-oneuil": {
+      "name": "Colonel Oneuil",
+      "aliases": [
+        "colonel Oneuil",
+        "Colonel Oneuil"
+      ],
+      "lexicon": {
+        "id": "colonel-oneuil",
+        "title": "Colonel Oneuil",
+        "description": "Officier des Voyageurs Dimensionnels que l’on contacte par Krosmoglob depuis leur tour. Il reçoit les aventuriers venus livrer des individus recherchés. C’est auprès de ce dispositif que s’achève la chasse à Atcham, dont l’avis a été suspendu après l’intervention de Kerubim.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/on-recherche-atcham.html"
+        ]
+      }
+    },
+    "adamai": {
+      "name": "Adamaï",
+      "aliases": [
+        "Adamaï"
+      ]
+    },
+    "nileza": {
+      "name": "Nileza",
+      "aliases": [
+        "Nileza"
+      ]
+    },
+    "maire-cantile": {
+      "name": "Maire Cantile",
+      "aliases": [
+        "Maire Cantile",
+        "maire Cantile",
+        "Cantile"
+      ],
+      "lexicon": {
+        "id": "maire-cantile",
+        "title": "Maire Cantile",
+        "description": "Maire de la Bourgade de Frigost, Cantile organise les recherches sur la malédiction qui frappe l’île. Informée des travaux de Nileza, elle charge un aventurier de lui rapporter sa potion de longévité. Elle finit par obtenir la fiole, sans être avertie des effets indésirables constatés sur l’alchimiste.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/chaud-et-froid.html",
+          "https://www.dofuspourlesnoobs.com/mille-et-un-jours-un-destin.html"
+        ]
+      }
+    },
+    "amayiro": {
+      "name": "Amayiro",
+      "aliases": [
+        "Amayiro"
+      ]
+    },
+    "danathor": {
+      "name": "Danathor",
+      "aliases": [
+        "Danathor"
+      ]
+    },
+    "trev-pelsantery": {
+      "name": "Trev Pelsantery",
+      "aliases": [
+        "Trev Pelsantery",
+        "Trev"
+      ],
+      "lexicon": {
+        "id": "trev-pelsantery",
+        "title": "Trev Pelsantery",
+        "description": "Bontarien et ami d’Amayiro, Trev Pelsantery est emprisonné pour trahison après la découverte de documents confidentiels dans son sac. Amayiro soupçonne un piège et fait enquêter pour le défendre. Dans DOFUS, son sort au procès dépend des réponses de l’aventurier.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/un-coupable-ideal.html",
+          "https://www.dofuspourlesnoobs.com/sram-d-egoutant.html"
+        ]
+      }
+    },
+    "ture-inge": {
+      "name": "Ture Inge",
+      "aliases": [
+        "Ture Inge"
+      ],
+      "lexicon": {
+        "id": "ture-inge",
+        "title": "Ture Inge",
+        "description": "Bontarien participant à l’enquête sur Trev Pelsantery, Ture Inge examine les indices et relève les incohérences d’un témoignage. Il est aussi chargé de faire parler le Sram Gnerah après son arrestation. Il aide ainsi Amayiro à préparer la défense de son ami.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/de-droles-de-temoins.html",
+          "https://www.dofuspourlesnoobs.com/sram-d-egoutant.html"
+        ]
+      }
+    },
+    "satirev-onivin": {
+      "name": "Satirev Onivin",
+      "aliases": [
+        "Satirev Onivin"
+      ],
+      "lexicon": {
+        "id": "satirev-onivin",
+        "title": "Satirev Onivin",
+        "description": "Juge de Bonta chargé du procès de Trev Pelsantery, Satirev Onivin préfère les affaires rapidement réglées aux longues investigations. Pour obtenir un délai, l’aventurier doit satisfaire ses demandes d’alcool et de compagnie. Son tribunal devient le lieu où se décide le sort de l’ami d’Amayiro.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/un-peu-de-juge-hot.html"
+        ]
+      }
+    },
+    "nissacram": {
+      "name": "Nissacram",
+      "aliases": [
+        "Nissacram"
+      ],
+      "lexicon": {
+        "id": "nissacram",
+        "title": "Nissacram",
+        "description": "Éleveur de sangliers et témoin dans l’affaire Trev Pelsantery, Nissacram livre d’abord un récit trompeur sous la menace d’un Sram. Amayiro fait protéger son élevage pour lui permettre de parler librement. Ses nouvelles déclarations orientent alors l’enquête vers celui qui l’a intimidé.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/de-droles-de-temoins.html"
+        ]
+      }
+    },
+    "gnerah": {
+      "name": "Gnerah",
+      "aliases": [
+        "Gnerah"
+      ],
+      "lexicon": {
+        "id": "gnerah",
+        "title": "Gnerah",
+        "description": "Sram recherché dans l’affaire Trev Pelsantery, Gnerah est identifié après les révélations d’un témoin menacé. Il se cache dans les égouts et résiste à son arrestation. Ramené auprès d’Amayiro, il reste au cœur des efforts pour éclaircir les accusations portées contre Trev.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/de-droles-de-temoins.html",
+          "https://www.dofuspourlesnoobs.com/sram-d-egoutant.html"
+        ]
+      }
+    },
+    "s-maid": {
+      "name": "S’maid",
+      "aliases": [
+        "S’maid",
+        "S'maid"
+      ],
+      "lexicon": {
+        "id": "s-maid",
+        "title": "S’maid",
+        "description": "Bontarienne rencontrée à la taverne Alakarte, S’maid accuse Trev Pelsantery après avoir, selon elle, surpris une conversation suspecte. Son témoignage fait partie des éléments examinés par l’aventurier chargé de l’enquête. Sa fiabilité peut être contestée lors du procès de Trev.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/de-droles-de-temoins.html",
+          "https://www.dofuspourlesnoobs.com/sram-d-egoutant.html"
+        ]
+      }
+    },
+    "oto-mustam": {
+      "name": "Oto Mustam",
+      "aliases": [
+        "Oto Mustam",
+        "Oto"
+      ]
+    },
+    "xephires": {
+      "name": "Xephirès",
+      "aliases": [
+        "Xephirès"
+      ],
+      "lexicon": {
+        "id": "xephires",
+        "title": "Xephirès",
+        "description": "Bontarien que les agents d’Oto Mustam rencontrent à Pandala, Xephirès apprécie les bijoux et les objets exotiques. Il refuse d’abord de collaborer avec Brâkmar, puis accepte de changer de camp en échange d’un joyau fabriqué spécialement pour le convaincre.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/rencontre-du-premier-type.html",
+          "https://www.dofuspourlesnoobs.com/le-moment-de-veacuteriteacute.html"
+        ]
+      }
+    },
+    "milone-corichel": {
+      "name": "Milone Corichel",
+      "aliases": [
+        "Milone Corichel",
+        "Milone"
+      ],
+      "lexicon": {
+        "id": "milone-corichel",
+        "title": "Milone Corichel",
+        "description": "Bijoutier de Brâkmar, Milone Corichel possède la couronne du Roi des Borins, un trésor auquel il tient beaucoup. Sollicité par Oto Mustam pour acheter une trahison, il préfère fabriquer un autre bijou. Son atelier devient ensuite la cible de voleurs attirés par cette commande.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/rencontre-du-premier-type.html",
+          "https://www.dofuspourlesnoobs.com/cambriolage.html"
+        ]
+      }
+    },
+    "captain-starky": {
+      "name": "Captain Starky",
+      "aliases": [
+        "Captain Starky",
+        "Captain Starsky",
+        "Starky"
+      ],
+      "lexicon": {
+        "id": "captain-starky",
+        "title": "Captain Starky",
+        "description": "Bontarien renommé et oncle de Sabine, le Captain Starky possède un cristal de Kain Dharyn convoité par Oto Mustam. Lorsque sa nièce est enlevée, il tente de la faire délivrer. Il finit par apporter lui-même le cristal exigé pour sa liberté.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/le-cristal-de-kain-dharyn.html"
+        ]
+      }
+    },
+    "sabine": {
+      "name": "Sabine",
+      "aliases": [
+        "Sabine"
+      ],
+      "lexicon": {
+        "id": "sabine",
+        "title": "Sabine",
+        "description": "Nièce du Captain Starky, Sabine est prise en otage sur ordre d’Oto Mustam. Elle résiste à son enlèvement avant d’être emprisonnée à Brâkmar. Le chef brâkmarien se sert de sa captivité pour réclamer à son oncle un précieux cristal.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/le-cristal-de-kain-dharyn.html"
+        ]
+      }
+    },
+    "pandalida": {
+      "name": "Pandalida",
+      "aliases": [
+        "Pandalida"
+      ],
+      "lexicon": {
+        "id": "pandalida",
+        "title": "Pandalida",
+        "description": "Chanteuse de Pandala ayant remporté Lascar Amakdémie, Pandalida fréquente Xephirès. Sa célébrité lui attire des admirateurs envahissants. Lorsqu’un agent d’Oto Mustam cherche à joindre le Bontarien par son intermédiaire, elle subit à son tour les méthodes brutales employées pour obtenir sa coopération.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/livraison-rapide.html"
+        ]
+      }
+    },
+    "jissey-pandamme": {
+      "name": "Jissey Pandamme",
+      "aliases": [
+        "Jissey Pandamme",
+        "Jissey"
+      ],
+      "lexicon": {
+        "id": "jissey-pandamme",
+        "title": "Jissey Pandamme",
+        "description": "Combattant rencontré à Pandala auprès de Pandalida, Jissey Pandamme intervient à sa demande lorsqu’un aventurier vient l’importuner. Celui-ci cherche à lui remettre un message destiné à Xephirès. Jissey l’affronte avant que la lettre puisse finalement être confiée à la chanteuse.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/livraison-rapide.html"
+        ]
+      }
+    },
+    "otomai": {
+      "name": "Otomaï",
+      "aliases": [
+        "Otomaï"
+      ]
+    },
+    "jykel": {
+      "name": "Jykel",
+      "aliases": [
+        "Jykel"
+      ],
+      "lexicon": {
+        "id": "jykel",
+        "title": "Jykel",
+        "description": "Alchimiste gobelin désireux de montrer son talent à Otomaï, Jykel mène des expériences à la base des Justiciers. Il travaille notamment sur le cybwork Bwodigardh. Il met aussi au point les archiklônes, des copies d’archimonstres destinées à faciliter leur capture.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-raison-du-plus-fort.html",
+          "https://www.dofuserie.com/quetes/la-raison-du-plus-fort/"
+        ]
+      }
+    },
+    "bwodigardh": {
+      "name": "Bwodigardh",
+      "aliases": [
+        "Bwodigardh"
+      ],
+      "lexicon": {
+        "id": "bwodigardh",
+        "title": "Bwodigardh",
+        "description": "Bwork rescapé de la Forêt Maléfique, Bwodigardh devient l’assistant de Bworknroll, puis le cobaye de Jykel. Transformé en cybwork, il conserve des souvenirs des événements qui ont chassé son clan. Il faut réactiver son cerveau pour recueillir son témoignage.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-raison-du-plus-fort.html",
+          "https://www.dofuserie.com/quetes/la-raison-du-plus-fort/"
+        ]
+      }
+    },
+    "bworknroll": {
+      "name": "Bworknroll",
+      "aliases": [
+        "Bworknroll"
+      ],
+      "lexicon": {
+        "id": "bworknroll",
+        "title": "Bworknroll",
+        "description": "Mage bwork installé dans le village des Bworks, Bworknroll se considère comme particulièrement intelligent. Il prend Bwodigardh pour assistant et s’intéresse au cerveau de Jykel. Ses recherches affichées cachent des pratiques brutales, tandis que ses Bworks menacent l’Akadémie des Gobs.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-raison-du-plus-fort.html",
+          "https://www.dofuserie.com/quetes/la-raison-du-plus-fort/"
+        ]
+      }
+    },
+    "grunob": {
+      "name": "Grunob",
+      "aliases": [
+        "Grunob",
+        "Directeur Grunob"
+      ],
+      "lexicon": {
+        "id": "grunob",
+        "title": "Grunob",
+        "image": "/assets/bestiaire/boss/grunob.webp",
+        "description": "Grunob est le directeur et fondateur de l'Akadémie des Gobs, une école créée dans le but d'offrir une éducation aux jeunes Gobelins du campement.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-raison-du-plus-fort.html",
+          "https://www.dofuserie.com/quetes/la-raison-du-plus-fort/"
+        ]
+      }
+    },
+    "zabelle": {
+      "name": "Zabelle",
+      "aliases": [
+        "Zabelle"
+      ],
+      "lexicon": {
+        "id": "zabelle",
+        "title": "Zabelle",
+        "description": "Zabelle est une reine d’Amakna, gardienne du Dofus Ébène et sœur de Cannelle. D’abord appréciée pour avoir ramené l’ordre et aidé son peuple, elle étend également son pouvoir à Sufokia. Elle est liée au dragon Grougalorasalar.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/deux-dofus-pour-trois-royaumes.html"
+        ]
+      }
+    },
+    "cannelle": {
+      "name": "Cannelle",
+      "aliases": [
+        "Cannelle"
+      ],
+      "lexicon": {
+        "id": "cannelle",
+        "title": "Cannelle",
+        "description": "Cannelle est le frère de Zabelle. Après la libération de Bonta, il devient roi de la cité et gardien du Dofus Ivoire. Kerubim conserve un souvenir heureux du couronnement des deux souverains.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/deux-dofus-pour-trois-royaumes.html"
+        ]
+      }
+    },
+    "grougalorasalar": {
+      "name": "Grougalorasalar",
+      "aliases": [
+        "Grougalorasalar"
+      ]
+    },
+    "domen": {
+      "name": "Domen",
+      "aliases": [
+        "Domen le Sombre",
+        "Domen"
+      ]
+    },
+    "malicia-misere": {
+      "name": "Malicia Misère",
+      "aliases": [
+        "Malicia Misère",
+        "Malicia"
+      ],
+      "lexicon": {
+        "id": "malicia-misere",
+        "title": "Malicia Misère",
+        "description": "Malicia Misère est une Brâkmarienne que l’on rencontre à la taverne de la Misère. Lors d’une manœuvre organisée par Domen contre les ordres de la cité, elle relaie auprès de sa clientèle une rumeur mensongère apportée par un aventurier.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/maicirctre-chanteur.html"
+        ]
+      }
+    },
+    "jiaye-djaul": {
+      "name": "Jiaye Djaul",
+      "aliases": [
+        "Jiaye Djaul",
+        "Jiaye"
+      ],
+      "lexicon": {
+        "id": "jiaye-djaul",
+        "title": "Jiaye Djaul",
+        "description": "Jiaye Djaul se trouve à la taverne de Djaul, à Brâkmar. Domen utilise cet établissement pour propager des accusations destinées à diviser les ordres. Lorsque la rumeur lui parvient, Jiaye entend réagir plutôt que se laisser faire.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/maicirctre-chanteur.html"
+        ]
+      }
+    },
+    "burno": {
+      "name": "Burno",
+      "aliases": [
+        "Burno"
+      ],
+      "lexicon": {
+        "id": "burno",
+        "title": "Burno",
+        "description": "Burno est un moine installé dans les égouts de Brâkmar. Il garde ses recettes secrètes et prépare une potion de Folle Rage pour Domen. Sa mixture sert ensuite à piéger les dirigeants de deux ordres brâkmariens.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/comploteur-malgreacute-lui.html"
+        ]
+      }
+    },
+    "kaffra-kyper": {
+      "name": "Kaffra Kyper",
+      "aliases": [
+        "Kaffra Kyper",
+        "Kaffra"
+      ],
+      "lexicon": {
+        "id": "kaffra-kyper",
+        "title": "Kaffra Kyper",
+        "description": "Kaffra Kyper est un chef d’ordre de Brâkmar qui se trouve dans la tour des ordres. Visé par un complot de Domen, il boit une potion de Folle Rage qu’un intermédiaire lui présente comme du jus d’hémoglobine.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/comploteur-malgreacute-lui.html"
+        ]
+      }
+    },
+    "divad-dleifrepok": {
+      "name": "Divad Dleifrepok",
+      "aliases": [
+        "Divad Dleifrepok",
+        "Divad"
+      ],
+      "lexicon": {
+        "id": "divad-dleifrepok",
+        "title": "Divad Dleifrepok",
+        "description": "Divad Dleifrepok dirige l’ordre de l’Esprit Malsain à Brâkmar. Domen cherche à le manipuler en faisant dissimuler une potion de Folle Rage dans ses livraisons habituelles. Le complot vise à attiser les rivalités entre les ordres.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/comploteur-malgreacute-lui.html"
+        ]
+      }
+    },
+    "dardondakal": {
+      "name": "Dardondakal",
+      "aliases": [
+        "Dardondakal"
+      ]
+    },
+    "thanatena": {
+      "name": "Thanatena",
+      "aliases": [
+        "Thanatena"
+      ]
+    },
+    "ilyzaelle": {
+      "name": "Ilyzaelle",
+      "aliases": [
+        "Ilyzaelle"
+      ]
+    },
+    "hyrkul": {
+      "name": "Hyrkul",
+      "aliases": [
+        "Hyrkul"
+      ]
+    },
+    "archonte-kebesto": {
+      "name": "Archonte Kebesto",
+      "aliases": [
+        "Archonte Kebesto"
+      ],
+      "lexicon": {
+        "id": "archonte-kebesto",
+        "title": "Archonte Kebesto",
+        "description": "Dignitaire d’Externam chargé des audiences de la reine Thanatena. Il exige une offrande à la Nécropole avant de laisser un visiteur rencontrer la souveraine.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/le-pays-gris.html",
+          "https://www.dofuspourlesnoobs.com/casse-en-enutrosor.html"
+        ]
+      }
+    },
+    "nordes": {
+      "name": "Les Nordes",
+      "aliases": [
+        "les Nordes",
+        "Nordes"
+      ],
+      "lexicon": {
+        "id": "nordes",
+        "title": "Nordes",
+        "description": "Trois sœurs qui gouvernent les fils du destin. Leur intervention peut changer le sort d’un être, mais leur accord doit être obtenu. Elles sont sollicitées pour rendre à Dardondakal une chance de renaître.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/nordalie.html"
+        ]
+      }
+    },
+    "hel-munster": {
+      "name": "Hel Munster",
+      "aliases": [
+        "Hel Munster"
+      ]
+    },
+    "silvosse": {
+      "name": "Silvosse",
+      "aliases": [
+        "Silvosse"
+      ]
+    },
+    "cornelia-granpa": {
+      "name": "Cornelia Granpa",
+      "aliases": [
+        "Cornelia Granpa",
+        "Cornelia"
+      ],
+      "lexicon": {
+        "id": "cornelia-granpa",
+        "title": "Cornelia Granpa",
+        "description": "Garde forestière à l’orée de la forêt des Abraknydes. Inquiète de la présence des Arak-haï, elle fait appel aux connaissances d’Hel Munster pour comprendre leur origine. Elle sert ensuite de relais auprès de la milice d’Amakna.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/munster-legraveve-le-mystegravere.html",
+          "https://www.gamosaurus.com/guide/solution-de-la-quete-munster-leve-le-mystere-dofus"
+        ]
+      }
+    },
+    "vil-smisse": {
+      "name": "Vil Smisse",
+      "aliases": [
+        "Vil Smisse"
+      ]
+    },
+    "allister": {
+      "name": "Allister",
+      "aliases": [
+        "Allister"
+      ]
+    },
+    "yse-vewybad": {
+      "name": "Yse Vewybad",
+      "aliases": [
+        "Yse Vewybad",
+        "Yse"
+      ],
+      "lexicon": {
+        "id": "yse-vewybad",
+        "title": "Yse Vewybad",
+        "description": "Conseiller à la cour d’Amakna, il cherche à prendre le trône d’Allister. Il s’allie à Vil Smisse pour préparer le renversement du souverain. Leur contrat peut être remis à l’intendant du roi pour révéler le complot.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/crypte-honnie.html",
+          "https://www.dofuspourlesnoobs.com/traicirctre-ou-pas-traicirctre-telle-est-la-question.html"
+        ]
+      }
+    },
+    "san-lavalss": {
+      "name": "San Lavalss",
+      "aliases": [
+        "San Lavalss"
+      ],
+      "lexicon": {
+        "id": "san-lavalss",
+        "title": "San Lavalss",
+        "description": "Intendant du roi Allister au château d’Amakna. Lorsqu’un aventurier lui apporte la preuve du complot de Yse Vewybad et de Vil Smisse, il renforce la protection du souverain et sollicite son aide pour la suite.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/traicirctre-ou-pas-traicirctre-telle-est-la-question.html"
+        ]
+      }
+    },
+    "rathrosk": {
+      "name": "Rathrosk",
+      "aliases": [
+        "Rathrosk"
+      ]
+    },
+    "dieu-enutrof": {
+      "name": "Enutrof",
+      "aliases": [
+        "Enutrof"
+      ]
+    },
+    "meriana": {
+      "name": "Mériana",
+      "aliases": [
+        "Mériana"
+      ]
+    },
+    "aure": {
+      "name": "Aure",
+      "aliases": [
+        "Aure"
+      ],
+      "lexicon": {
+        "id": "aure",
+        "title": "Aure",
+        "description": "Phénix qui guide les âmes et peut prendre une apparence humaine. Ancienne compagne de voyage de Rathrosk, elle s’éloigne de lui lorsqu’il devient le bourreau des dieux. Elle accepte de le revoir et l’encourage à épargner une vie.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/le-silence-est-d-aure.html",
+          "https://www.dofuserie.com/quetes/le-silence-est-d-aure/"
+        ]
+      }
+    },
+    "barda-yaga": {
+      "name": "Barda Yaga",
+      "aliases": [
+        "Barda Yaga"
+      ],
+      "lexicon": {
+        "id": "barda-yaga",
+        "title": "Barda Yaga",
+        "description": "Sorcière énutrof, mère de Mériana et ancienne bénéficiaire d’un cadeau d’Aure : une pierre d’étoile destinée au dieu Enutrof. Elle aide à retrouver la phénix et intervient, avec son familier, contre ceux qui la pourchassent.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/le-silence-est-d-aure.html",
+          "https://www.dofuserie.com/quetes/le-silence-est-d-aure/"
+        ]
+      }
+    },
+    "reine-des-voleurs": {
+      "name": "Reine des Voleurs",
+      "aliases": [
+        "Reine des Voleurs"
+      ]
+    },
+    "fleche-mauve": {
+      "name": "Flèche Mauve",
+      "aliases": [
+        "Flèche Mauve"
+      ],
+      "lexicon": {
+        "id": "fleche-mauve",
+        "title": "Flèche Mauve",
+        "description": "À Srambad, il aide à déjouer un attentat contre la Cour Sombre. Il perd un bras en atténuant une explosion, puis retrouve la santé grâce à une statue de la Cour des Miracles.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/bouchees-a-la-reine.html",
+          "https://www.dofuspourlesnoobs.com/la-cour-des-miracles.html"
+        ]
+      }
+    },
+    "agent-tourloupe": {
+      "name": "Agent Tourloupe",
+      "aliases": [
+        "agent Tourloupe",
+        "Agent Tourloupe",
+        "Tourloupe"
+      ],
+      "lexicon": {
+        "id": "agent-tourloupe",
+        "title": "Agent Tourloupe",
+        "description": "Agent des Voyageurs Dimensionnels présent à Srambad. Il accuse un aventurier de trahison sous prétexte de protéger sa couverture. Confronté à l’issue de l’enquête, il reconnaît être lui-même le traître.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/bouchees-a-la-reine.html",
+          "https://www.dofuspourlesnoobs.com/la-cour-des-miracles.html"
+        ]
+      }
+    },
+    "chambelle": {
+      "name": "Chambelle",
+      "aliases": [
+        "Chambelle"
+      ],
+      "lexicon": {
+        "id": "chambelle",
+        "title": "Chambelle",
+        "description": "Interlocutrice installée devant le Trône de la Cour Sombre, à Srambad. Elle reçoit les signalements de deux hommes disparus, mais laisse ensuite l’aventurier porter lui-même à la Reine des Voleurs le message de Flèche Mauve.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/bouchees-a-la-reine.html",
+          "https://www.dofuspourlesnoobs.com/la-cour-des-miracles.html"
+        ]
+      }
+    },
+    "kathy-brennan": {
+      "name": "Kathy Brennan",
+      "aliases": [
+        "Kathy Brennan"
+      ],
+      "lexicon": {
+        "id": "kathy-brennan",
+        "title": "Kathy Brennan",
+        "description": "Présente à l’avant-poste des Voyageurs Dimensionnels de Srambad. C’est auprès d’elle que l’aventurier vient dénoncer l’agent Tourloupe après avoir obtenu ses aveux, à la fin de l’affaire de la Cour des Miracles.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/bouchees-a-la-reine.html",
+          "https://www.dofuspourlesnoobs.com/la-cour-des-miracles.html"
+        ]
+      }
+    },
+    "ombre": {
+      "name": "Ombre",
+      "aliases": [
+        "Ombre"
+      ]
+    },
+    "jed-reivrepel": {
+      "name": "Jed Reivrepel",
+      "aliases": [
+        "Jed Reivrepel",
+        "Jed"
+      ],
+      "lexicon": {
+        "id": "jed-reivrepel",
+        "title": "Jed Reivrepel",
+        "description": "Huppermage du palais de Bonta et maître de Nabrisa. Il emploie la divination pour retrouver son apprentie disparue, puis entreprend de briser la malédiction qu’Ombre lui a infligée.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/lombre-et-la-proie.html",
+          "https://www.dofuserie.com/quetes/l-ombre-et-la-proie/"
+        ]
+      }
+    },
+    "nabrisa": {
+      "name": "Nabrisa",
+      "aliases": [
+        "Nabrisa"
+      ],
+      "lexicon": {
+        "id": "nabrisa",
+        "title": "Nabrisa",
+        "description": "Apprentie Eniripsa de Jed Reivrepel. En fuyant une attaque à Bonta, elle se retrouve sur Moon. Sauvée d’un gloutovore, elle aide ensuite à combattre la manifestation d’Ombre qui menace le rituel destiné à la délivrer.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/lombre-et-la-proie.html",
+          "https://www.dofuserie.com/quetes/l-ombre-et-la-proie/"
+        ]
+      }
+    },
+    "rimanda": {
+      "name": "Rimanda",
+      "aliases": [
+        "Rimanda"
+      ],
+      "lexicon": {
+        "id": "rimanda",
+        "title": "Rimanda",
+        "description": "Doyenne des Huppermages, aussi appelée la Dame de Rok. Avec Otomaï et Mériana, elle prépare la capture de l’âme d’Ombre pour protéger la pyramide de l’Éther et empêcher la libération du Vide.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/une-ombre-au-tableau.html",
+          "https://dofus.jeuxonline.info/article/14236/quete-dofus-elementaires"
+        ]
+      }
+    },
+    "kalisthe": {
+      "name": "Kalisthe",
+      "aliases": [
+        "Kalisthe"
+      ],
+      "lexicon": {
+        "id": "kalisthe",
+        "title": "Kalisthe",
+        "description": "Fille de la déesse Crâ, cette archère est rendue aveugle après avoir défié sa mère. Elle cherche un remède et peut transmettre sa malédiction. Un aventurier obtient finalement sa guérison en réussissant une épreuve imposée par Crâ.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/le-destin-de-kalisthe.html",
+          "https://dofus.jeuxonline.info/article/14236/quete-dofus-elementaires"
+        ]
+      }
+    },
+    "deesse-cra": {
+      "name": "Déesse Crâ",
+      "aliases": [
+        "déesse Crâ",
+        "Crâ"
+      ]
+    },
+    "kokillette": {
+      "name": "Kokillette",
+      "aliases": [
+        "Kokillette"
+      ],
+      "lexicon": {
+        "id": "kokillette",
+        "title": "Kokillette",
+        "description": "Ancienne amie de Kalisthe, installée dans la Forêt Sombre. Elle révèle l’origine de sa cécité et aide un aventurier à la retrouver en le transformant en corbac. Elle préconise sa guérison pour protéger les dragons.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/le-destin-de-kalisthe.html",
+          "https://dofus.jeuxonline.info/article/14236/quete-dofus-elementaires"
+        ]
+      }
+    },
+    "miss-teigne": {
+      "name": "Miss Teigne",
+      "aliases": [
+        "Miss Teigne"
+      ],
+      "lexicon": {
+        "id": "miss-teigne",
+        "title": "Miss Teigne",
+        "description": "Complice de Kalisthe avec Miss Tique. Après sa défaite en Ecaflipus, elle révèle l’existence du corbac espion de l’archère et indique que Cornelia Granpa l’a dressé.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/le-destin-de-kalisthe.html",
+          "https://dofus.jeuxonline.info/article/14236/quete-dofus-elementaires"
+        ]
+      }
+    },
+    "crocoburio": {
+      "name": "Crocoburio",
+      "aliases": [
+        "Crocoburio"
+      ]
+    },
+    "rushu": {
+      "name": "Rushu",
+      "aliases": [
+        "Rushu"
+      ]
+    },
+    "crocahualpa": {
+      "name": "Crocahualpa",
+      "aliases": [
+        "Crocahualpa"
+      ],
+      "lexicon": {
+        "id": "crocahualpa",
+        "title": "Crocahualpa",
+        "description": "Dernier empereur des Crocodailles, surnommé le Saigneur de jade. Son fantôme affirme avoir été possédé par Bulak. Il révèle comment réincarner Crocoburio en échange de la capture du démon.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-vengeance-du-dernier-empereur.html",
+          "https://www.dofuserie.com/quetes/la-vengeance-du-dernier-empereur/"
+        ]
+      }
+    },
+    "capacrascar": {
+      "name": "Capacrascar",
+      "aliases": [
+        "Capacrascar"
+      ],
+      "lexicon": {
+        "id": "capacrascar",
+        "title": "Capacrascar",
+        "description": "Présent dans le temple de Tikoltenak. Il aide à retrouver le démon qui possédait Crocahualpa et confie une urne de bannissement destinée à emprisonner son âme.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-vengeance-du-dernier-empereur.html",
+          "https://www.dofuserie.com/quetes/la-vengeance-du-dernier-empereur/"
+        ]
+      }
+    },
+    "bulak-shub-tan": {
+      "name": "Bulak’Shub’Tan",
+      "aliases": [
+        "Bulak’Shub’Tan",
+        "Bulak"
+      ],
+      "lexicon": {
+        "id": "bulak-shub-tan",
+        "title": "Bulak’Shub’Tan",
+        "description": "Démon accusé par Crocahualpa de l’avoir possédé. Recherché également par les serviteurs de Rushu, il réapparaît sous les traits d’un Iop et laisse des massacres derrière lui.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-vengeance-du-dernier-empereur.html",
+          "https://www.dofuserie.com/quetes/la-vengeance-du-dernier-empereur/"
+        ]
+      }
+    },
+    "zeurg": {
+      "name": "Zeurg",
+      "aliases": [
+        "Zeurg"
+      ],
+      "lexicon": {
+        "id": "zeurg",
+        "title": "Zeurg",
+        "description": "Interlocuteur du temple Osamodas. Il indique où est conservé l’œuf de Crocabulia et signe le document permettant de le réclamer à la banque d’Amakna.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/l-oeuf-de-crocabulia.html",
+          "https://www.dofuserie.com/quetes/l-oeuf-de-crocabulia/"
+        ]
+      }
+    },
+    "hanniboul-smisse": {
+      "name": "Hanniboul Smisse",
+      "aliases": [
+        "Hanniboul Smisse",
+        "Hanniboul"
+      ],
+      "lexicon": {
+        "id": "hanniboul-smisse",
+        "title": "Hanniboul Smisse",
+        "description": "Forgeron et membre du clan Smisse. Il organise le cambriolage de la banque d’Amakna durant lequel l’œuf de Crocabulia disparaît, puis oriente les recherches vers Srambad.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/l-oeuf-de-crocabulia.html",
+          "https://www.dofuserie.com/quetes/l-oeuf-de-crocabulia/"
+        ]
+      }
+    },
+    "franche-smisse": {
+      "name": "Franche Smisse",
+      "aliases": [
+        "Franche Smisse",
+        "Franche"
+      ],
+      "lexicon": {
+        "id": "franche-smisse",
+        "title": "Franche Smisse",
+        "description": "Membre des Smisse de Srambad. Elle demande de réconcilier Blak et Sissipie, puis négocie l’œuf de Crocabulia contre un coffret détenu par la Reine des Voleurs.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/l-oeuf-de-crocabulia.html",
+          "https://www.dofuserie.com/quetes/l-oeuf-de-crocabulia/"
+        ]
+      }
+    },
+    "blak-smisse": {
+      "name": "Blak Smisse",
+      "aliases": [
+        "Blak Smisse",
+        "Blak"
+      ],
+      "lexicon": {
+        "id": "blak-smisse",
+        "title": "Blak Smisse",
+        "description": "Roublard de Srambad qui fabrique des bombes contre les nécrotiques. Accusé après une opération ratée, il découvre qu’une mèche a été raccourcie et se réconcilie avec Sissipie.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/l-oeuf-de-crocabulia.html",
+          "https://www.dofuserie.com/quetes/l-oeuf-de-crocabulia/"
+        ]
+      }
+    },
+    "sissipie-smisse": {
+      "name": "Sissipie Smisse",
+      "aliases": [
+        "Sissipie Smisse",
+        "Sissipie"
+      ],
+      "lexicon": {
+        "id": "sissipie-smisse",
+        "title": "Sissipie Smisse",
+        "description": "Roublarde de Srambad dont les hommes subissent l’explosion des machines de Blak. Elle l’accuse d’abord, puis accepte de reprendre le dialogue quand une enquête révèle d’autres dangers dans les catacombres.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/l-oeuf-de-crocabulia.html",
+          "https://www.dofuserie.com/quetes/l-oeuf-de-crocabulia/"
+        ]
+      }
+    },
+    "charblie": {
+      "name": "Charblie",
+      "aliases": [
+        "Charblie"
+      ],
+      "lexicon": {
+        "id": "charblie",
+        "title": "Charblie",
+        "description": "Caricaturiste d’Ecaflipus recherché vivant par Ush pour ses dessins visant les fils d’Ecaflip. Sa disparition inquiète son ami Chavanna. Il revient sous les traits d’un Matougarou après une chute accidentelle et un sauvetage par des chachas volants.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/ougrave-est-charblie.html",
+          "https://guidedofus.com/v2/ou-est-charblie"
+        ]
+      }
+    },
+    "chavanna": {
+      "name": "Chavanna",
+      "aliases": [
+        "Chavanna"
+      ],
+      "lexicon": {
+        "id": "chavanna",
+        "title": "Chavanna",
+        "description": "Ami de Charblie dans la Lande Poilue d’Ecaflipus. Il lance des recherches après sa disparition et refuse de le croire mort sans preuve. Il défend la liberté de penser et l’esprit critique.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/ougrave-est-charblie.html",
+          "https://guidedofus.com/v2/ou-est-charblie"
+        ]
+      }
+    },
+    "patapay": {
+      "name": "Patapay",
+      "aliases": [
+        "Patapay"
+      ],
+      "lexicon": {
+        "id": "patapay",
+        "title": "Patapay",
+        "description": "Esprit rencontré dans la Lande Poilue. Il renseigne l’aventurier sur Charblie après l’avoir aidé à retrouver un ami défunt. Il craint qu’un fidèle offensé par ses caricatures l’ait tué.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/ougrave-est-charblie.html",
+          "https://guidedofus.com/v2/ou-est-charblie"
+        ]
+      }
+    },
+    "silouate": {
+      "name": "Silouate",
+      "aliases": [
+        "Silouate"
+      ]
+    },
+    "rosal": {
+      "name": "Rosal",
+      "aliases": [
+        "Rosal"
+      ]
+    },
+    "taurgnol": {
+      "name": "Taurgnol",
+      "aliases": [
+        "Taurgnol"
+      ],
+      "lexicon": {
+        "id": "taurgnol",
+        "title": "Taurgnol",
+        "description": "Cousin de Silouate attiré par la vie aventureuse des Ruffians de Cania. Très fort mais colérique, il se bat contre ses compagnons après une provocation. Exclu par Ruzo, il retourne chercher du réconfort auprès de sa famille.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/un-remede-draconien.html",
+          "https://dofus.jeuxonline.info/article/14236/quete-dofus-elementaires"
+        ]
+      }
+    },
+    "ruzo": {
+      "name": "Ruzo",
+      "aliases": [
+        "Ruzo"
+      ],
+      "lexicon": {
+        "id": "ruzo",
+        "title": "Ruzo",
+        "description": "Chef d’une bande de Ruffians installée dans les plaines de Cania. Il apprécie la force de Taurgnol, mais lui reproche ses accès de colère. Après une nouvelle bagarre contre des membres du clan, il finit par l’exclure.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/un-remede-draconien.html",
+          "https://dofus.jeuxonline.info/article/14236/quete-dofus-elementaires"
+        ]
+      }
+    },
+    "dejah-kob": {
+      "name": "Dejah Kob",
+      "aliases": [
+        "Dejah Kob"
+      ],
+      "lexicon": {
+        "id": "dejah-kob",
+        "title": "Dejah Kob",
+        "description": "Sénéchale du château d’Amakna, chargée notamment de l’organisation des réceptions royales. Lors de l’empoisonnement de l’ambassadeur Markofiel, elle fait emprisonner le fournisseur des cuisines, puis reconnaît son erreur quand il démasque les responsables.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/laccuseacute-de-la-reacuteception.html",
+          "https://guidedofus.com/v2/laccuse-de-la-reception"
+        ]
+      }
+    },
+    "gusta-lavotre": {
+      "name": "Gusta Lavôtre",
+      "aliases": [
+        "Gusta Lavôtre"
+      ],
+      "lexicon": {
+        "id": "gusta-lavotre",
+        "title": "Gusta Lavôtre",
+        "description": "Cuisinière du château d’Amakna, elle prépare le banquet donné par Allister pour l’ambassadeur des Kanigs. Elle réclame des ingrédients rares à la sénéchale Dejah Kob. Son aide-cuisinière Lokuste participe à la tentative d’empoisonnement de l’invité.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/laccuseacute-de-la-reacuteception.html",
+          "https://guidedofus.com/v2/laccuse-de-la-reception"
+        ]
+      }
+    },
+    "markofiel": {
+      "name": "Markofiel",
+      "aliases": [
+        "Markofiel"
+      ],
+      "lexicon": {
+        "id": "markofiel",
+        "title": "Markofiel",
+        "description": "Ambassadeur des Kanigs reçu par Allister pour resserrer les liens entre Amakna et Kanigroula. Pendant le banquet, il est victime d’une tentative d’empoisonnement après avoir mangé une oreille de Fricochère, ce qui déclenche une enquête au château.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/laccuseacute-de-la-reacuteception.html",
+          "https://guidedofus.com/v2/laccuse-de-la-reception"
+        ]
+      }
+    },
+    "lokuste": {
+      "name": "Lokuste",
+      "aliases": [
+        "Lokuste"
+      ],
+      "lexicon": {
+        "id": "lokuste",
+        "title": "Lokuste",
+        "description": "Sram employée comme aide-cuisinière de Gusta Lavôtre au château d’Amakna. Complice de Tibière dans l’empoisonnement de Markofiel, elle tente ensuite de tuer l’aventurier accusé à sa place. Une tablette gravée permet de remonter jusqu’à son commanditaire.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/laccuseacute-de-la-reacuteception.html",
+          "https://guidedofus.com/v2/laccuse-de-la-reception"
+        ]
+      }
+    },
+    "tibiere": {
+      "name": "Tibière",
+      "aliases": [
+        "Tibière"
+      ],
+      "lexicon": {
+        "id": "tibiere",
+        "title": "Tibière",
+        "description": "Chaman kanig hostile à l’alliance entre Kanigroula et Allister. Il fait empoisonner l’ambassadeur Markofiel et affirme vouloir se venger de la Matriarche, qu’il accuse d’avoir tenté de le tuer après son ascension au pouvoir.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/laccuseacute-de-la-reacuteception.html",
+          "https://guidedofus.com/v2/laccuse-de-la-reception"
+        ]
+      }
+    },
+    "kanigroula": {
+      "name": "Kanigroula",
+      "aliases": [
+        "Kanigroula"
+      ]
+    },
+    "kallishindri": {
+      "name": "Kallishindri",
+      "aliases": [
+        "Kallishindri"
+      ],
+      "lexicon": {
+        "id": "kallishindri",
+        "title": "Kallishindri",
+        "description": "Cantatrice de Frigost et sœur d’Asselo, morte lors de la bataille de la caserne. Sa voix a été conservée dans des crystaux. Nileza en possédait un, désormais brisé ; le capitaine Meno conserve un autre enregistrement recherché par Lachandi.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/une-voix-de-crystal.html",
+          "https://guidedofus.com/v2/une-voix-de-crystal"
+        ]
+      }
+    },
+    "lachandi": {
+      "name": "Lachandi",
+      "aliases": [
+        "Lachandi"
+      ],
+      "lexicon": {
+        "id": "lachandi",
+        "title": "Lachandi",
+        "description": "L’une des trois Nordes qui veillent sur le destin depuis leur caverne de Frigost. Elle demande qu’on lui rapporte la voix de Kallishindri, une chanteuse disparue, avant d’accepter de revoir sa position sur le sort de Dardondakal.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/une-voix-de-crystal.html",
+          "https://guidedofus.com/v2/une-voix-de-crystal"
+        ]
+      }
+    },
+    "asselo": {
+      "name": "Asselo",
+      "aliases": [
+        "Asselo"
+      ],
+      "lexicon": {
+        "id": "asselo",
+        "title": "Asselo",
+        "description": "Soignante de Frigost qui s’occupe notamment des villageois blessés par les Givrefoux. Sœur de la cantatrice Kallishindri, elle renseigne un aventurier sur son dernier départ vers le Mont Torrideau lors de la recherche de sa voix.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/une-voix-de-crystal.html",
+          "https://guidedofus.com/v2/une-voix-de-crystal"
+        ]
+      }
+    },
+    "baron-d-ouillard": {
+      "name": "Baron d’Ouillard",
+      "aliases": [
+        "baron d’Ouillard",
+        "Baron d’Ouillard"
+      ],
+      "lexicon": {
+        "id": "baron-d-ouillard",
+        "title": "Baron d’Ouillard",
+        "description": "Militaire rencontré à la milice du château de Harebourg, sur Frigost. Interrogé sur la cantatrice Kallishindri, il révèle qu’elle est morte pendant la bataille de la caserne, orientant les recherches vers ceux qui l’ont connue.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/une-voix-de-crystal.html",
+          "https://guidedofus.com/v2/une-voix-de-crystal"
+        ]
+      }
+    },
+    "capitaine-meno": {
+      "name": "Capitaine Meno",
+      "aliases": [
+        "capitaine Meno",
+        "Capitaine Meno",
+        "Meno"
+      ],
+      "lexicon": {
+        "id": "capitaine-meno",
+        "title": "Capitaine Meno",
+        "description": "Capitaine retiré dans un vaisseau des profondeurs de Sufokia, peu amateur de compagnie mais collectionneur de musique. Il détient un crystal reproduisant la voix de Kallishindri, qu’il accepte de céder en échange de sept partitions de concerto.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/une-voix-de-crystal.html",
+          "https://guidedofus.com/v2/une-voix-de-crystal"
+        ]
+      }
+    },
+    "coqueline": {
+      "name": "Coqueline",
+      "aliases": [
+        "Coqueline"
+      ]
+    },
+    "clothurde": {
+      "name": "Clothurde",
+      "aliases": [
+        "Clothurde"
+      ],
+      "lexicon": {
+        "id": "clothurde",
+        "title": "Clothurde",
+        "description": "La plus jeune des Nordes, rencontrée dans la Caverne du Destin. Lors des épreuves destinées à permettre le retour de Dardondakal, elle demande à l’aventurier une part de bonheur, qu’il doit obtenir auprès d’une likrone.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/le-bonheur-est-dans-le-spray.html",
+          "https://dofus.jeuxonline.info/article/14284/quetes-dofus-ivoire"
+        ]
+      }
+    },
+    "rainikrone": {
+      "name": "Rainikrone",
+      "aliases": [
+        "Rainikrone"
+      ],
+      "lexicon": {
+        "id": "rainikrone",
+        "title": "Rainikrone",
+        "description": "Likrone vivant dans un sanctuaire caché derrière une cascade de Nimotopia. Victime d’un poison qui la plonge dans la tristesse, elle retrouve sa joie grâce à un remède et offre en remerciement une part de bonheur multicolore.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/le-bonheur-est-dans-le-spray.html",
+          "https://dofus.jeuxonline.info/article/14284/quetes-dofus-ivoire"
+        ]
+      }
+    },
+    "polok-ouelo": {
+      "name": "Polok Ouelo",
+      "aliases": [
+        "Polok Ouelo"
+      ],
+      "lexicon": {
+        "id": "polok-ouelo",
+        "title": "Polok Ouelo",
+        "description": "Alchimiste installé en Amakna, près de la Forêt Maléfique. Il oriente l’aventurier vers une likrone pour trouver une part de bonheur, puis identifie le poison dont souffre Rainikrone et prépare le remède nécessaire à sa guérison.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/le-bonheur-est-dans-le-spray.html",
+          "https://dofus.jeuxonline.info/article/14284/quetes-dofus-ivoire"
+        ]
+      }
+    },
+    "compere-tifoux": {
+      "name": "Compère Tifoux",
+      "aliases": [
+        "Compère Tifoux"
+      ],
+      "lexicon": {
+        "id": "compere-tifoux",
+        "title": "Compère Tifoux",
+        "description": "Tifoux installé dans une grotte de Nimotopia avec deux compagnons. Les chasseurs le désignent comme l’un de leurs complices dans le projet de capture de Rainikrone. Après un affrontement, il cherche à écarter les soupçons qui pèsent sur eux.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/le-bonheur-est-dans-le-spray.html",
+          "https://dofus.jeuxonline.info/article/14284/quetes-dofus-ivoire"
+        ]
+      }
+    },
+    "comte-razof": {
+      "name": "Comte Razof",
+      "aliases": [
+        "Comte Razof"
+      ],
+      "lexicon": {
+        "id": "comte-razof",
+        "title": "Comte Razof",
+        "description": "Chasseur convoitant les créatures de Nimotopia pour en faire des trophées. Des hommes préparent la capture de Rainikrone afin de la lui offrir. Leur projet est découvert au cours de l’enquête menée sur la tristesse de la likrone.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/le-bonheur-est-dans-le-spray.html",
+          "https://dofus.jeuxonline.info/article/14284/quetes-dofus-ivoire"
+        ]
+      }
+    },
+    "aguabrial": {
+      "name": "Aguabrial",
+      "aliases": [
+        "Aguabrial"
+      ]
+    },
+    "maximor-decimor": {
+      "name": "Maximor Decimor",
+      "aliases": [
+        "Maximor Decimor",
+        "Maximor"
+      ],
+      "lexicon": {
+        "id": "maximor-decimor",
+        "title": "Maximor Decimor",
+        "description": "Responsable du Kolizéum, associé au démon XXV pour les combats de l’Horloge du Chaos. Interrogé au sujet des territoires disparus autour du sanctuaire d’Aguabrial, il nie en connaître la cause et renvoie l’enquête vers son allié.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/saison-turquoise-l-horloge-du-chaos.html"
+        ]
+      }
+    },
+    "xxv": {
+      "name": "XXV",
+      "aliases": [
+        "XXV"
+      ],
+      "lexicon": {
+        "id": "xxv",
+        "title": "XXV",
+        "description": "Démon des heures et seigneur de l’Hormonde, associé à l’Horloge du Chaos. Alerté par un aventurier, il recherche la responsable des ravages commis dans le domaine d’Aguabrial et promet de mieux surveiller les démons placés sous son autorité.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/saison-turquoise-l-horloge-du-chaos.html"
+        ]
+      }
+    },
+    "registre-de-xxii": {
+      "name": "Registre de XXII",
+      "aliases": [
+        "Registre de XXII"
+      ],
+      "lexicon": {
+        "id": "registre-de-xxii",
+        "title": "Registre de XXII",
+        "description": "Livre animé consulté par XXV lors de l’enquête sur les fragments disparus du sanctuaire d’Aguabrial. Il conserve des notes sur les démons chargés de construire l’arène, mais ses réponses ne permettent pas d’identifier clairement le responsable du chantier.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/saison-turquoise-l-horloge-du-chaos.html"
+        ]
+      }
+    },
+    "shuccube-revancharde": {
+      "name": "Shuccube revancharde",
+      "aliases": [
+        "Shuccube revancharde"
+      ],
+      "lexicon": {
+        "id": "shuccube-revancharde",
+        "title": "Shuccube revancharde",
+        "description": "Démone responsable de ravages dans le domaine d’Aguabrial. Invoquée par XXV, elle affirme que le dragon l’a tuée dans une autre vie et agit par vengeance. Le seigneur de l’Hormonde soupçonne qu’elle a bénéficié de complicités.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/saison-turquoise-l-horloge-du-chaos.html"
+        ]
+      }
+    },
+    "ignemikhal": {
+      "name": "Ignemikhal",
+      "aliases": [
+        "Ignemikhal"
+      ]
+    },
+    "aerafal": {
+      "name": "Aerafal",
+      "aliases": [
+        "Aerafal"
+      ]
+    },
+    "terrakourial": {
+      "name": "Terrakourial",
+      "aliases": [
+        "Terrakourial"
+      ]
+    },
+    "amine": {
+      "name": "Amine",
+      "aliases": [
+        "Amine"
+      ],
+      "lexicon": {
+        "id": "amine",
+        "title": "Amine",
+        "description": "Gardien du temple Xélor, en relation avec Joris. Lorsque celui-ci cherche un passage vers la Source, il sollicite Amine pour obtenir l’aide de Xélors capables de construire un portail et d’en préparer la traversée.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/saison-ivoire.html",
+          "https://www.dofuserie.com/saison-ivoire-lumieres-de-la-source/"
+        ]
+      }
+    },
+    "tiama": {
+      "name": "Tiama",
+      "aliases": [
+        "Tiama"
+      ],
+      "lexicon": {
+        "id": "tiama",
+        "title": "Tiama",
+        "description": "Première des Bellaphones, chargée par Aguabrial de protéger le lac sacré de la Source. Elle accueille l’élu des Dofus dans son temple et lui montre les souvenirs de ses cinq sœurs. Joris s’interroge toutefois sur la version des événements qu’elle leur présente.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/open-source.html",
+          "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html"
+        ]
+      }
+    },
+    "guira": {
+      "name": "Guira",
+      "aliases": [
+        "Guira"
+      ],
+      "lexicon": {
+        "id": "guira",
+        "title": "Guira",
+        "description": "Bellaphone de la lignée Pourpre et sœur de Tiama. Cette guerrière défendait la Source contre les créatures qui la menaçaient. Dans les souvenirs montrés par Tiama, elle apparaît au milieu de flammes devenues incontrôlables, dont l’aventurier ne parvient pas à la libérer.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html"
+        ]
+      }
+    },
+    "elil": {
+      "name": "Elil",
+      "aliases": [
+        "Elil"
+      ],
+      "lexicon": {
+        "id": "elil",
+        "title": "Elil",
+        "description": "Bellaphone de la lignée Émeraude, sœur de Tiama et voyageuse attirée par le monde des Dixiens. Elle rapportait des objets de ses explorations. Dans les visions de Tiama, ses souvenirs la retiennent captive ; une fois ses liens défaits, son apparition se dissipe dans le vent.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html"
+        ]
+      }
+    },
+    "ninma": {
+      "name": "Ninma",
+      "aliases": [
+        "Ninma"
+      ],
+      "lexicon": {
+        "id": "ninma",
+        "title": "Ninma",
+        "description": "Bellaphone de la lignée Ocre, bâtisseuse et gardienne de l’histoire de son peuple dans sa bibliothèque. Très attachée à sa sœur Elil, elle suscite la méfiance de Tiama. L’un des souvenirs de cette dernière la montre protégeant un berceau dissimulé auprès d’un palétuvier.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html"
+        ]
+      }
+    },
+    "eresh": {
+      "name": "Eresh",
+      "aliases": [
+        "Eresh"
+      ],
+      "lexicon": {
+        "id": "eresh",
+        "title": "Eresh",
+        "description": "Bellaphone de la lignée Ébène et jumelle d’Utu, née pendant une nuit sans lune. Elle guide les âmes vers l’au-delà. Solitaire, elle reste difficile à comprendre pour Tiama, qui évoque cette sœur avec méfiance lorsqu’elle raconte le passé de la Source.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html"
+        ]
+      }
+    },
+    "utu": {
+      "name": "Utu",
+      "aliases": [
+        "Utu"
+      ],
+      "lexicon": {
+        "id": "utu",
+        "title": "Utu",
+        "description": "Bellaphone de la lignée Ivoire et jumelle d’Eresh, née à la lumière du premier jour. Tiama la considère comme sa fille et souffre particulièrement de ce qu’elle décrit comme sa trahison. Dans ses visions, Utu affronte son aînée avec les autres sœurs.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html"
+        ]
+      }
+    },
+    "draconiros": {
+      "name": "Draconiros",
+      "aliases": [
+        "Draconiros"
+      ]
+    },
+    "reine-cornue": {
+      "name": "Reine Cornue",
+      "aliases": [
+        "Reine Cornue",
+        "Reine cornue"
+      ],
+      "lexicon": {
+        "id": "reine-cornue",
+        "title": "Reine Cornue",
+        "description": "Démone liée à Terrakourial, emprisonnée dans l’ambre de la Forêt Maléfique. Le dragon a obtenu que Crâ l’épargne tant qu’elle reste dans la forêt. Sans la délivrer du sceau, il lui offre ensuite de rejoindre son rêve, où elle conserve son tempérament menaçant.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-bete-au-bois-dormant.html",
+          "https://www.dofuserie.com/quetes/la-bete-au-bois-dormant/"
+        ]
+      }
+    },
+    "vieux-moussu": {
+      "name": "Vieux moussu",
+      "aliases": [
+        "Vieux moussu"
+      ],
+      "lexicon": {
+        "id": "vieux-moussu",
+        "title": "Vieux moussu",
+        "description": "Ancienne créature de la Forêt Maléfique, témoin du passé de Terrakourial et de la Reine Cornue. Elle reconnaît la présence du Dofus Ocre et attaque d’abord son porteur, avant de comprendre son erreur et de lui raconter les événements dont elle se souvient.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-bete-au-bois-dormant.html",
+          "https://www.dofuserie.com/quetes/la-bete-au-bois-dormant/"
+        ]
+      }
+    },
+    "gein": {
+      "name": "Gein",
+      "aliases": [
+        "Gein le Silencieux",
+        "Gein"
+      ]
+    },
+    "san-tress": {
+      "name": "San Tress",
+      "aliases": [
+        "San Tress"
+      ],
+      "lexicon": {
+        "id": "san-tress",
+        "title": "San Tress",
+        "description": "Voleur de Srambad qui se déguise en Gein pour récupérer des rapports d’espionnage destinés à l’assassin. Il fête son succès à la Taverne du Bourreau, mais une bagarre provoquée par Al Capote entraîne son arrestation et permet à ses rivaux de lui dérober les documents.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/semparer-des-commandes.html",
+          "https://www.dofuserie.com/quetes/s-emparer-des-commandes/"
+        ]
+      }
+    },
+    "ratelier-gris": {
+      "name": "Râtelier Gris",
+      "aliases": [
+        "Râtelier Gris"
+      ],
+      "lexicon": {
+        "id": "ratelier-gris",
+        "title": "Râtelier Gris",
+        "description": "Voleur engagé par la Reine des Voleurs pour récupérer des rapports d’espionnage convoités par plusieurs bandes de Srambad. Il subtilise les papiers à un autre voleur au marché, puis rejoint les Catacombres, où Morora évoque avec lui le paiement de sa mission.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/semparer-des-commandes.html",
+          "https://www.dofuserie.com/quetes/s-emparer-des-commandes/"
+        ]
+      }
+    },
+    "morora": {
+      "name": "Morora",
+      "aliases": [
+        "Morora"
+      ],
+      "lexicon": {
+        "id": "morora",
+        "title": "Morora",
+        "description": "Sram rencontré dans les Catacombres de Srambad lors de la recherche de rapports d’espionnage. Il discute de leur remise avec le Râtelier Gris, puis aide l’aventurier à repousser Svivomito et ses Milirats. Après le combat, il lui indique où poursuivre ses recherches.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/semparer-des-commandes.html",
+          "https://www.dofuserie.com/quetes/s-emparer-des-commandes/"
+        ]
+      }
+    },
+    "svivomito": {
+      "name": "Svivomito",
+      "aliases": [
+        "Svivomito"
+      ],
+      "lexicon": {
+        "id": "svivomito",
+        "title": "Svivomito",
+        "description": "Combattant qui intervient dans les Catacombres de Srambad pour réclamer des rapports d’espionnage volés. Accompagné de Milirats envoyés avec lui par son employeur, il menace leurs détenteurs. L’aventurier et Morora l’affrontent ensemble pendant l’enquête menée pour Gein.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/semparer-des-commandes.html",
+          "https://www.dofuserie.com/quetes/s-emparer-des-commandes/"
+        ]
+      }
+    },
+    "roi-nidas": {
+      "name": "Roi Nidas",
+      "aliases": [
+        "roi Nidas",
+        "Nidas"
+      ]
+    },
+    "agent-bloude": {
+      "name": "Agent Bloude",
+      "aliases": [
+        "agent Bloude",
+        "Bloude"
+      ],
+      "lexicon": {
+        "id": "agent-bloude",
+        "title": "Agent Bloude",
+        "description": "Sram infiltrée parmi les Voyageurs Dimensionnels, elle renseigne Gein sur l’Explorancienne et enquête sur un trafic d’orichor. Dans la raffinerie d’Enutrosor, elle obtient l’intervention du roi Nidas en attirant son attention sur les taxes impayées du responsable.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/secret-de-fabrication.html",
+          "https://www.dofuserie.com/quetes/secret-de-fabrication/"
+        ]
+      }
+    },
+    "yvan-du": {
+      "name": "Yvan Du",
+      "aliases": [
+        "Yvan Du"
+      ],
+      "lexicon": {
+        "id": "yvan-du",
+        "title": "Yvan Du",
+        "description": "Surveillant des réserves de la Tour des Voyageurs Dimensionnels. Selon l’agent Bloude, il a été soudoyé pour laisser des hommes récupérer l’orichor et le transporter clandestinement en Enutrosor. Ses horaires de garde permettent de retrouver le passage utilisé par les convois.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/secret-de-fabrication.html",
+          "https://www.dofuserie.com/quetes/secret-de-fabrication/"
+        ]
+      }
+    },
+    "zap-gobdon": {
+      "name": "Zap Gobdon",
+      "aliases": [
+        "Zap Gobdon",
+        "Zap"
+      ],
+      "lexicon": {
+        "id": "zap-gobdon",
+        "title": "Zap Gobdon",
+        "description": "Voyageur Dimensionnel qui accompagne Belle Adrenne sur la piste de l’agent Bloude. Leur filature les conduit à une raffinerie clandestine d’Enutrosor. Lorsque l’alerte est donnée, il aide à retenir les Enutrofors pour permettre à l’aventurier de récupérer une preuve du trafic.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/secret-de-fabrication.html",
+          "https://www.dofuserie.com/quetes/secret-de-fabrication/"
+        ]
+      }
+    },
+    "belle-adrenne": {
+      "name": "Belle Adrenne",
+      "aliases": [
+        "Belle Adrenne",
+        "Belle"
+      ],
+      "lexicon": {
+        "id": "belle-adrenne",
+        "title": "Belle Adrenne",
+        "description": "Voyageuse Dimensionnelle envoyée avec Zap Gobdon pour surveiller l’agent Bloude. Dans une raffinerie d’Enutrosor, elle découvre de l’orichor dérobé à l’ordre ainsi que les plans d’une mystérieuse boîte. Elle aide ensuite l’aventurier à poursuivre son enquête malgré les gardiens.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/secret-de-fabrication.html",
+          "https://www.dofuserie.com/quetes/secret-de-fabrication/"
+        ]
+      }
+    },
+    "amaurykor": {
+      "name": "Amaurykor",
+      "aliases": [
+        "Amaurykor"
+      ],
+      "lexicon": {
+        "id": "amaurykor",
+        "title": "Amaurykor",
+        "description": "Chef de la Confrérie du raffinement de l’orichor en Enutrosor. Il dirige une activité clandestine découverte lors de l’enquête de l’agent Bloude. Le roi Nidas le sanctionne pour avoir dissimulé cette activité au fisc, puis l’autorise à la poursuivre en payant les taxes exigées.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/secret-de-fabrication.html",
+          "https://www.dofuserie.com/quetes/secret-de-fabrication/"
+        ]
+      }
+    },
+    "methee": {
+      "name": "Méthée",
+      "aliases": [
+        "Méthée"
+      ],
+      "lexicon": {
+        "id": "methee",
+        "title": "Méthée",
+        "description": "Magicienne enchaînée à une pierre dans le Xélorium. Selon l’Historibus Compendium, elle a conçu le Dodécariam, des runes destinées à retenir la mémoire des dieux dans une boîte. Lorsqu’un aventurier la retrouve, elle demeure silencieuse à son égard et continue de prier.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/cest-dans-la-boicircte.html",
+          "https://www.dofuserie.com/quetes/c-est-dans-la-boite/"
+        ]
+      }
+    },
+    "olivie-frange": {
+      "name": "Olivie Frange",
+      "aliases": [
+        "Olivie Frange",
+        "Olivie",
+        "Septange"
+      ],
+      "lexicon": {
+        "id": "olivie-frange",
+        "title": "Olivie Frange (Septange)",
+        "description": "Ancienne assistante du Docteur Gaw chez les Voyageurs Dimensionnels, hantée par les symboles du Dodécariam. Après sa rencontre avec un aventurier auprès de Méthée, elle quitte l’ordre. Elle reparaît sous le nom de Septange, guide des Veilleurs au service de Xélor, et intervient pour préserver le cours des événements.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/cest-dans-la-boicircte.html",
+          "https://www.dofuspourlesnoobs.com/crise-didentiteacute.html"
+        ]
+      }
+    },
+    "hyperia-gritch": {
+      "name": "Hypéria Gritch",
+      "aliases": [
+        "Hypéria Gritch",
+        "Hypéria"
+      ],
+      "lexicon": {
+        "id": "hyperia-gritch",
+        "title": "Hypéria Gritch",
+        "description": "Habitante du Xélorium rencontrée devant le Mégalithe de Fraktale. Elle renseigne l’aventurier sur Olivie Frange et le guide vers la pierre de Méthée. Pour lui éviter de sacrifier des années de sa vie, elle lui conseille de réunir des fragments de temps auprès de chasseurs.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/cest-dans-la-boicircte.html",
+          "https://www.dofuserie.com/quetes/c-est-dans-la-boite/"
+        ]
+      }
+    },
+    "echo": {
+      "name": "Écho",
+      "aliases": [
+        "Écho",
+        "Echo"
+      ]
+    },
+    "major-qiu": {
+      "name": "Major Qiu",
+      "aliases": [
+        "Major Qiu",
+        "Qiu"
+      ]
+    },
+    "docteur-gaw": {
+      "name": "Docteur Gaw",
+      "aliases": [
+        "Docteur Gaw",
+        "Gaw"
+      ],
+      "lexicon": {
+        "id": "docteur-gaw",
+        "title": "Docteur Gaw",
+        "description": "Chercheur des Voyageurs Dimensionnels, ancien membre de la Corporation. Olivie Frange travaille comme son assistante. Lorsqu’un aventurier dévoile les projets de l’Explorancienne, il découvre qu’il a été trompé et retrouve, à son grand désarroi, les complots et les mensonges qu’il pensait avoir laissés derrière lui.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/crise-didentiteacute.html"
+        ]
+      }
+    },
+    "gladis": {
+      "name": "Gladis",
+      "aliases": [
+        "Gladis"
+      ],
+      "lexicon": {
+        "id": "gladis",
+        "title": "Gladis",
+        "description": "Membre des Voyageurs Dimensionnels, présente lorsque Gein révèle la véritable identité de l’Explorancienne. Elle se sent trahie par les ambitions de sa dirigeante : pour elle, explorer les dimensions ne signifie ni combattre les dieux ni prendre leur place. Elle redoute les conséquences de cette découverte pour l’ordre.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/crise-didentiteacute.html"
+        ]
+      }
+    },
+    "nascherite": {
+      "name": "Nascherite",
+      "aliases": [
+        "Nascherite"
+      ],
+      "lexicon": {
+        "id": "nascherite",
+        "title": "Nascherite",
+        "description": "Forgelance du Serment rencontrée dans le sanctuaire d’Albuera. Elle rassemble les porteurs des sept lances pour sauver Heimër, la Lance Originelle. Lorsque l’aventurier entre dans la conscience de l’arme, elle et ses compagnons lui transmettent leur puissance pour repousser l’Avatar du Reliquaire.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/une-derniere-volonte.html"
+        ]
+      }
+    },
+    "namuna": {
+      "name": "Namuna",
+      "aliases": [
+        "Namuna"
+      ],
+      "lexicon": {
+        "id": "namuna",
+        "title": "Namuna",
+        "description": "Kozaru devenue l’héritière de Jormun, l’une des sept lances du Serment. Elle cherche à reconstituer l’arme dans la dimension du Wukin et du Wukang. Avec l’aide d’un aventurier, elle parvient à réunir ses deux parties puis rejoint les autres Forgelances à Albuera.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/une-derniere-volonte.html"
+        ]
+      }
+    },
+    "avatar-du-reliquaire": {
+      "name": "Avatar du Reliquaire",
+      "aliases": [
+        "Avatar du Reliquaire",
+        "Avatar"
+      ],
+      "lexicon": {
+        "id": "avatar-du-reliquaire",
+        "title": "Avatar du Reliquaire",
+        "description": "Manifestation rencontrée dans la conscience d’Heimër, la Lance Originelle. Elle aspire l’énergie de sa volonté persistante pour la ramener en Externam. Un aventurier échoue d’abord à l’arrêter, puis la repousse grâce au soutien des sept Forgelances et à la puissance de leurs armes.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/une-derniere-volonte.html"
+        ]
+      }
+    },
+    "meuh-sieurchance": {
+      "name": "Meuh Sieurchance",
+      "aliases": [
+        "Meuh Sieurchance"
+      ],
+      "lexicon": {
+        "id": "meuh-sieurchance",
+        "title": "Meuh Sieurchance",
+        "description": "Énutrof connaissant les pensepillons, des créatures liées aux pensées perdues. Victime d’une perte de mémoire, il reçoit l’aide de Surivitna et d’un aventurier. Une fois rétabli, il peut renseigner ce dernier dans sa recherche d’une pensée du Protecteur Solar.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/pense-bete.html"
+        ]
+      }
+    },
+    "surivitna": {
+      "name": "Surivitna",
+      "aliases": [
+        "Surivitna"
+      ],
+      "lexicon": {
+        "id": "surivitna",
+        "title": "Surivitna",
+        "description": "Soigneur de Pandala qui tente de rendre la mémoire à Meuh Sieurchance. Ses potions ne suffisant pas, il demande l’aide d’un aventurier pour réunir de l’Eau Sacrée et une Pelle Hectrochoc. Son patient retrouve ensuite seul le chemin de sa maison.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/pense-bete.html"
+        ]
+      }
+    },
+    "greu-nouille": {
+      "name": "Greu Nouille",
+      "aliases": [
+        "Greu Nouille"
+      ],
+      "lexicon": {
+        "id": "greu-nouille",
+        "title": "Greu Nouille",
+        "description": "Ancienne aventurière féca liée à Meuh Sieurchance. Reconnaissante envers celui qui a aidé l’Énutrof à retrouver la mémoire, elle accepte de capturer un pensepillon porteur d’une pensée de Solar. Cette pensée doit servir à forger l’Éclat de l’Aube pour Jiva.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/pense-bete.html"
+        ]
+      }
+    },
+    "chaki-triss": {
+      "name": "Chaki Triss",
+      "aliases": [
+        "Chaki Triss"
+      ],
+      "lexicon": {
+        "id": "chaki-triss",
+        "title": "Chaki Triss",
+        "description": "Interlocuteur du temple Sacrieur, qui renseigne un aventurier sur les larmes de la déesse. Il lui en raconte la légende et lui indique où chercher celle qui serait tombée au sud-ouest de Brâkmar. Elle doit entrer dans la fabrication de l’Éclat de l’Aube.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/l-eclat-de-l-aube.html"
+        ]
+      }
+    },
+    "maha-shoja": {
+      "name": "Maha Shoja",
+      "aliases": [
+        "Maha Shoja",
+        "Maha"
+      ],
+      "lexicon": {
+        "id": "maha-shoja",
+        "title": "Maha Shoja",
+        "description": "Huppermage sollicitée pour la forge de l’Éclat de l’Aube, une arme destinée à Jiva. Afin de préparer cette réalisation, elle envoie un aventurier chercher des travaux de Nileza sur l’îlot Estitch et lui procure des passes pour y conduire ses compagnons.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/l-eclat-de-l-aube.html"
+        ]
+      }
+    },
+    "rob-mirbelec": {
+      "name": "Rob Mirbelec",
+      "aliases": [
+        "Rob Mirbelec",
+        "Rob"
+      ],
+      "lexicon": {
+        "id": "rob-mirbelec",
+        "title": "Rob Mirbelec",
+        "description": "Alchimiste retiré sur l’îlot Estitch, qui refuse de révéler les raisons de son isolement. Il accepte de forger l’Éclat de l’Aube en faisant participer des aventuriers à une transmutation. Une fois l’arme achevée, il leur demande de garder sa présence sur l’île secrète.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/l-eclat-de-l-aube.html"
+        ]
+      }
+    },
+    "roi-beldarion": {
+      "name": "Roi Beldarion",
+      "aliases": [
+        "Roi Beldarion",
+        "roi Beldarion",
+        "Beldarion"
+      ]
+    },
+    "commandant-imagiro": {
+      "name": "Commandant Imagiro",
+      "aliases": [
+        "commandant Imagiro",
+        "Commandant Imagiro",
+        "Imagiro"
+      ],
+      "lexicon": {
+        "id": "commandant-imagiro",
+        "title": "Commandant Imagiro",
+        "description": "Officier bontarien envoyé par Amayiro près du village d’Amakna. Après la destruction d’une patrouille, il mène un assaut contre un camp brâkmarien. La faiblesse des recrues et l’absence d’Oto Mustam lui font cependant douter de la portée de cette victoire.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/ingerence-en-amakna.html"
+        ]
+      }
+    },
+    "claudia-choufleur": {
+      "name": "Claudia Choufleur",
+      "aliases": [
+        "Claudia Choufleur",
+        "Claudia"
+      ],
+      "lexicon": {
+        "id": "claudia-choufleur",
+        "title": "Claudia Choufleur",
+        "description": "Envoyée de Danathor auprès des troupes bontariennes en Amakna. Elle fait reconnaître les mines du royaume puis ordonne l’occupation de deux d’entre elles. Lorsque les autorités amaknéennes protestent, elle leur fait transmettre un avertissement plutôt que de retirer les soldats.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/ingerence-en-amakna.html"
+        ]
+      }
+    },
+    "sergent-gracia": {
+      "name": "Sergent Gracia",
+      "aliases": [
+        "sergent Gracia",
+        "Sergent Gracia",
+        "Gracia"
+      ],
+      "lexicon": {
+        "id": "sergent-gracia",
+        "title": "Sergent Gracia",
+        "description": "Responsable de la milice d’Amakna. Il conteste la prise de contrôle des mines par les troupes bontariennes et entend en informer le roi Allister. Il transmet ensuite l’affaire à San Lavalss, qui cherche à régler le conflit sans affrontement.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/ingerence-en-amakna.html"
+        ]
+      }
+    },
+    "farle-ingalsse": {
+      "name": "Farle Ingalsse",
+      "aliases": [
+        "Farle Ingalsse",
+        "Farle"
+      ],
+      "lexicon": {
+        "id": "farle-ingalsse",
+        "title": "Farle Ingalsse",
+        "description": "Paysan d’Amakna travaillant avec Shika. Lors de l’intervention bontarienne dans le royaume, il supporte mal la présence des soldats dans ses champs. Il doute de leur volonté de protéger les récoltes contre Brâkmar et les soupçonne de servir leurs propres intérêts.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/petites-faveurs-entre-amis.html"
+        ]
+      }
+    },
+    "agride-shakoku": {
+      "name": "Agride Shakoku",
+      "aliases": [
+        "Agride Shakoku",
+        "Agride"
+      ],
+      "lexicon": {
+        "id": "agride-shakoku",
+        "title": "Agride Shakoku",
+        "description": "Bûcheron d’Amakna mécontent de la présence des troupes bontariennes dans la forêt. Il estime que les soldats surveillent les travailleurs et invoquent la menace brâkmarienne pour justifier leur intervention. Un aventurier vient recueillir son témoignage sur cette occupation.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/petites-faveurs-entre-amis.html"
+        ]
+      }
+    },
+    "servitude": {
+      "name": "Servitude",
+      "aliases": [
+        "Servitude"
+      ]
+    },
+    "guerre": {
+      "name": "Guerre",
+      "aliases": [
+        "Guerre"
+      ]
+    },
+    "misere": {
+      "name": "Misère",
+      "aliases": [
+        "Misère"
+      ]
+    },
+    "corruption": {
+      "name": "Corruption",
+      "aliases": [
+        "Corruption"
+      ]
+    },
+    "joullier": {
+      "name": "Joullier",
+      "aliases": [
+        "Joullier"
+      ],
+      "lexicon": {
+        "id": "joullier",
+        "title": "Joullier",
+        "description": "Veilleur de Xélor qui voyage à travers le temps. Capturé par Servitude après la défaite du Conseil, il cherche ensuite à atteindre la source du pouvoir des Cavaliers de l’Eliocalypse. Son Chronoglob conserve les informations permettant de retrouver cette caverne.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-source-de-tous-les-maux.html"
+        ]
+      }
+    },
+    "martalo": {
+      "name": "Martalo",
+      "aliases": [
+        "Martalo"
+      ],
+      "lexicon": {
+        "id": "martalo",
+        "title": "Martalo",
+        "description": "Veilleur rencontré dans le Sanctuaire du dernier espoir, au sein du futur ravagé par l’Eliocalypse. Il accompagne les recherches de Joullier et transmet ses projets à Xélor. Malgré les désastres déjà survenus, il cherche encore à offrir un avenir aux survivants.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-source-de-tous-les-maux.html"
+        ]
+      }
+    },
+    "lieutenant-rynwi": {
+      "name": "Lieutenant Rynwi",
+      "aliases": [
+        "lieutenant Rynwi",
+        "Lieutenant Rynwi",
+        "Rynwi"
+      ],
+      "lexicon": {
+        "id": "lieutenant-rynwi",
+        "title": "Lieutenant Rynwi",
+        "description": "Technomage des Voyageurs Dimensionnels, autrefois au service du Comte Harebourg. Xélor l’a aidée à quitter Frigost sans subir la malédiction ; elle a fabriqué en retour les Chronoglobs des Veilleurs. Elle répare celui de Joullier pour permettre son expédition auprès des Cavaliers.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-source-de-tous-les-maux.html"
+        ]
+      }
+    },
+    "kroketh": {
+      "name": "Kroketh",
+      "aliases": [
+        "Kroketh"
+      ],
+      "lexicon": {
+        "id": "kroketh",
+        "title": "Kroketh",
+        "description": "Méryde de la chasse et ancien Grand Veneur de Crâ. Sous l’apparence d’un esprit animal, il cherche à faire lever le châtiment du Vénérable Endormi en lui donnant une pomme bleue. Démasqué par la déesse, il défend sa cause lors d’une ordalie.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-proie-des-verites.html"
+        ]
+      }
+    },
+    "erenid-galeryl": {
+      "name": "Erenid Galeryl",
+      "aliases": [
+        "Erenid Galeryl",
+        "Erenid",
+        "Vénérable Endormi",
+        "Vénérable somnolent",
+        "Vénérable"
+      ],
+      "lexicon": {
+        "id": "erenid-galeryl",
+        "title": "Erenid Galeryl",
+        "description": "Ancien veneur de Crâ, transformé en bête pour avoir outrepassé ses prérogatives. Connu comme le Vénérable Endormi, il demeure dans un breuil d’Osavora. Kroketh tente de le soustraire à cette punition, qu’il juge excessive après des milliers d’années.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-proie-des-verites.html",
+          "https://www.dofuspourlesnoobs.com/devoir-de-reserve.html"
+        ]
+      }
+    },
+    "arctalante": {
+      "name": "Arctalante",
+      "aliases": [
+        "Arctalante"
+      ],
+      "lexicon": {
+        "id": "arctalante",
+        "title": "Arctalante",
+        "description": "Garde-chasse du Breuil du Vénérable, en Osavora. Elle s’oppose à un aventurier qui tente de donner une pomme bleue au dormeur. Son intervention précède celle de Crâ, qui révèle que le sommeil du Vénérable relève d’un châtiment divin.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/devoir-de-reserve.html"
+        ]
+      }
+    },
+    "marlyze-delarange": {
+      "name": "Marlyze Delarange",
+      "aliases": [
+        "Marlyze Delarange",
+        "Marlyze"
+      ],
+      "lexicon": {
+        "id": "marlyze-delarange",
+        "title": "Marlyze Delarange",
+        "description": "Spécialiste des zarbivores d’Osavora, préoccupée par leur perte d’instinct de survie. Elle aide un aventurier à étudier ce comportement inquiétant. Ses analyses l’amènent à soupçonner l’influence d’une puissance supérieure plutôt qu’une maladie touchant les animaux.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-proie-des-verites.html"
+        ]
+      }
+    },
+    "fallanster": {
+      "name": "Fallanster",
+      "aliases": [
+        "Fallanster"
+      ]
+    },
+    "deesse-feca": {
+      "name": "Déesse Féca",
+      "aliases": [
+        "déesse Féca",
+        "Féca"
+      ]
+    },
+    "allisterine": {
+      "name": "Allisterine",
+      "aliases": [
+        "Allisterine"
+      ],
+      "lexicon": {
+        "id": "allisterine",
+        "title": "Allisterine",
+        "description": "Descendante de Fallanster et petite-fille d’Allisteria. Dans un avenir ravagé par l’Eliocalypse, elle rejoint le Conseil du Dernier Espoir. Après sa mort, son âme erre dans l’entretemps. Un médaillon familial permet au porteur des Dofus de la guider jusqu’aux portes d’Onékros.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/entretemps-une-renaissance.html"
+        ]
+      }
+    },
+    "allisteria": {
+      "name": "Allisteria",
+      "aliases": [
+        "Allisteria"
+      ],
+      "lexicon": {
+        "id": "allisteria",
+        "title": "Allisteria",
+        "description": "Fille de Fallanster et nièce du roi Allister, elle vit à Astrub. Son père lui destine un médaillon contenant une mèche de cheveux de sa mère disparue. Ce souvenir familial se transmettra à sa petite-fille Allisterine, dans un avenir menacé par l’Eliocalypse.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/entretemps-une-renaissance.html"
+        ]
+      }
+    },
+    "bakujikera": {
+      "name": "Bakujikera",
+      "aliases": [
+        "Bakujikera"
+      ],
+      "lexicon": {
+        "id": "bakujikera",
+        "title": "Bakujikera",
+        "description": "Baleine spirituelle liée à Grobe et à la traversée vers Externam. Elle perçoit la voix d’Allisterine, perdue dans l’entretemps, alors que le porteur des Dofus ne peut l’entendre. Son témoignage permet d’identifier cette âme et d’entreprendre les recherches pour lui venir en aide.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/entretemps-une-renaissance.html"
+        ]
+      }
+    },
+    "entropix": {
+      "name": "Entropix",
+      "aliases": [
+        "Entropix"
+      ],
+      "lexicon": {
+        "id": "entropix",
+        "title": "Entropix",
+        "description": "Chronomorphe lié aux événements de l’Eliocalypse. Il intervient dans les recherches du porteur des Dofus pour retrouver Allisterine, puis l’accompagne dans le Long Descendre. Il l’aide à affronter les quatre Cavaliers avec la puissance de la relique du Dieu mort.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/entretemps-une-renaissance.html"
+        ]
+      }
+    },
+    "deesse-sacrieur": {
+      "name": "Déesse Sacrieur",
+      "aliases": [
+        "déesse Sacrieur",
+        "Sacrieur"
+      ]
+    },
+    "medoroziam": {
+      "name": "Médoroziam",
+      "aliases": [
+        "Rage de Médoroziam",
+        "Médoroziam"
+      ]
+    },
+    "hakamori": {
+      "name": "Hakamori",
+      "aliases": [
+        "Hakamori"
+      ],
+      "lexicon": {
+        "id": "hakamori",
+        "title": "Hakamori",
+        "description": "Sorcière de Grobe, capable de bénir un porte-bonheur pour protéger temporairement son porteur du feu de la malédiction de Dark Vlad. Le gardien des Dofus sollicite son aide avant de gagner la cime maudite et d’y accomplir l’épreuve demandée par Sacrieur.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/au-detour-d-un-reve-perdu.html"
+        ]
+      }
+    },
+    "boude-spenssour": {
+      "name": "Boude Spenssour",
+      "aliases": [
+        "Boude Spenssour",
+        "Boude"
+      ],
+      "lexicon": {
+        "id": "boude-spenssour",
+        "title": "Boude Spenssour",
+        "description": "Roublard qui garde l’accès au repaire de Vil Smisse, dans le cimetière d’Amakna. Il filtre les visiteurs et peut exiger quelques services avant de les laisser rencontrer son chef. Lors de la recherche d’un fragment de temps, il réclame un sanglier des plaines et la visite d’une serveuse.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/vol-du-temps.html"
+        ]
+      }
+    }
+  },
+  "chronicles": [
+    {
+      "slug": "shushu-et-lulu",
+      "title": "Shushu et Lulu",
+      "source": "quête DOFUS",
+      "participants": [
+        "kerubim-crepin",
+        "luis",
+        "gralahad"
+      ],
+      "image": "/assets/personnages/chroniques/shushu-et-lulu-duo-rouge.webp",
+      "hero": "/assets/personnages/chroniques/shushu-et-lulu-duo-rouge-hero.webp",
+      "alt": "Luis avec sa porte à gauche et Kerubim Crépin à droite, sur un fond rouge sombre.",
+      "story": "recits/shushu-et-lulu.html"
+    },
+    {
+      "slug": "goultard-z",
+      "title": "Goultard Z",
+      "source": "Goultard Bazar, récit d’Ancestral Z",
+      "participants": [
+        "goultard",
+        "tristepin"
+      ],
+      "image": "/assets/personnages/chroniques/goultard-z-sans-texte.webp",
+      "hero": "/assets/personnages/chroniques/goultard-z-sans-texte-hero.webp",
+      "alt": "Le jeune Tristepin et Goultard dans les dessins originaux de Goultard Z.",
+      "story": "recits/goultard-z.html"
+    },
+    {
+      "slug": "le-cadeau-du-dieu-iop",
+      "title": "Le cadeau du dieu Iop",
+      "source": "Goultard Bazar, récit de Jonat",
+      "participants": [
+        "goultard",
+        "cabotine",
+        "dieu-iop"
+      ],
+      "image": "/assets/personnages/chroniques/le-cadeau-du-dieu-iop.webp",
+      "hero": "/assets/personnages/chroniques/le-cadeau-du-dieu-iop-hero.webp",
+      "alt": "Cabotine ouvre sa porte au dieu Iop venu voir leur fils, dans le dessin original de Jonat.",
+      "story": "recits/le-cadeau-du-dieu-iop.html"
+    },
+    {
+      "slug": "la-derniere-veillee",
+      "title": "La dernière veillée",
+      "source": "Goultard Bazar, récit de Crounchann",
+      "participants": [
+        "goultard",
+        "katar"
+      ],
+      "image": "/assets/personnages/chroniques/la-derniere-veillee.webp",
+      "hero": "/assets/personnages/chroniques/la-derniere-veillee-hero.webp",
+      "alt": "Katar emporte les enfants de Goultard et leurs mères dans le dessin original de Crounchann.",
+      "story": "recits/la-derniere-veillee.html"
+    },
+    {
+      "slug": "une-escale-dans-l-hormonde",
+      "title": "Une escale dans l’Hormonde",
+      "source": "Goultard Bazar, récit dessiné par oTTami",
+      "participants": [
+        "goultard",
+        "minuit",
+        "rutger",
+        "pepitox"
+      ],
+      "image": "/assets/regions/hormonde/hormonde.webp",
+      "hero": "/assets/regions/hormonde/hormonde.webp",
+      "alt": "L’horloge de l’Hormonde et ses engrenages dorés.",
+      "story": "recits/une-escale-dans-l-hormonde.html"
+    },
+    {
+      "slug": "prisonnier-du-labyrinthe",
+      "title": "Prisonnier du labyrinthe",
+      "source": "Goultard Bazar, récit dessiné par Gilles Aris",
+      "participants": [
+        "dark-vlad",
+        "goultard"
+      ],
+      "image": "/assets/personnages/chroniques/prisonnier-du-labyrinthe-sans-texte.webp",
+      "hero": "/assets/personnages/chroniques/prisonnier-du-labyrinthe-sans-texte-hero.webp",
+      "alt": "Dark Vlad et sa Karne face aux aventuriers, dans le dessin original de Gilles Aris.",
+      "story": "recits/prisonnier-du-labyrinthe.html"
+    },
+    {
+      "slug": "le-reve-de-l-arbre-de-vie",
+      "title": "Le rêve de l’Arbre de Vie",
+      "source": "Wakfu, saison 1, épisode 20",
+      "participants": [
+        "evangelyne",
+        "amalia-sheran-sharm",
+        "joris-jurgen",
+        "roi-sheran-sharm"
+      ],
+      "image": "/assets/personnages/chroniques/le-reve-de-l-arbre-de-vie.webp",
+      "hero": "/assets/personnages/chroniques/le-reve-de-l-arbre-de-vie-hero.webp",
+      "alt": "Evangelyne au milieu des bulles du rêve de l’Arbre de Vie, dans Wakfu.",
+      "story": "recits/le-reve-de-l-arbre-de-vie.html",
+      "work": {
+        "title": "Wakfu",
+        "slug": "wakfu-saison-1"
+      }
+    },
+    {
+      "slug": "une-place-pour-junior",
+      "title": "Une place pour Junior",
+      "source": "Wakfu, saison 1, épisode 20",
+      "participants": [
+        "ruel-stroud",
+        "kamasu-tar-junior"
+      ],
+      "image": "/assets/personnages/chroniques/une-place-pour-junior.webp",
+      "hero": "/assets/personnages/chroniques/une-place-pour-junior-hero.webp",
+      "alt": "Ruel Stroud dans la série Wakfu.",
+      "story": "recits/une-place-pour-junior.html",
+      "work": {
+        "title": "Wakfu",
+        "slug": "wakfu-saison-1"
+      }
+    },
+    {
+      "slug": "le-voleur-de-voix",
+      "title": "Le voleur de voix",
+      "source": "Wakfu, saison 2, épisode 14",
+      "participants": [
+        "ruel-stroud",
+        "yugo",
+        "tristepin",
+        "evangelyne",
+        "amalia-sheran-sharm",
+        "kamasu-tar-junior",
+        "phil-harmonic",
+        "ardwin"
+      ],
+      "image": "/assets/personnages/chroniques/le-voleur-de-voix.webp",
+      "hero": "/assets/personnages/chroniques/le-voleur-de-voix-hero.webp",
+      "alt": "Le Voleur de Voix masqué, son arme sonore à la main, dans Wakfu.",
+      "story": "recits/le-voleur-de-voix.html",
+      "work": {
+        "title": "Wakfu",
+        "slug": "wakfu-saison-2"
+      }
+    },
+    {
+      "slug": "le-collier-de-cabotine",
+      "title": "Le collier de Cabotine",
+      "source": "quête DOFUS",
+      "participants": [
+        "goultard",
+        "dark-vlad",
+        "cabotine",
+        "lethaline-sigisbul",
+        "grace-malcean",
+        "hata-marie",
+        "tajide-ragalde"
+      ],
+      "image": "/assets/personnages/chroniques/le-collier-de-cabotine-original-v5.webp",
+      "hero": "/assets/personnages/chroniques/le-collier-de-cabotine-original-v5.webp",
+      "alt": "Cabotine à gauche, ajoutée à l’illustration originale de Goultard dans la Shukrute.",
+      "story": "recits/le-collier-de-cabotine.html"
+    },
+    {
+      "slug": "le-marche-des-ninchas",
+      "title": "Le marché des Ninchas",
+      "source": "quête DOFUS",
+      "participants": [
+        "ush-galesh",
+        "chagun",
+        "domino",
+        "chakeuspire",
+        "agent-tai",
+        "nyan",
+        "shinobite"
+      ],
+      "image": "/assets/personnages/chroniques/le-marche-des-ninchas.webp",
+      "hero": "/assets/personnages/chroniques/le-marche-des-ninchas-hero.webp",
+      "alt": "Les îlots et statues félines d’Ecaflipus, cadre des négociations avec les Ninchas.",
+      "story": "recits/le-marche-des-ninchas.html"
+    },
+    {
+      "slug": "le-secret-de-domino",
+      "title": "Le secret de Domino",
+      "source": "quête DOFUS",
+      "participants": [
+        "domino",
+        "kerubim-crepin",
+        "rol-sterding",
+        "jadbajlak"
+      ],
+      "image": "/assets/personnages/chroniques/le-secret-de-domino-hero.webp",
+      "hero": "/assets/personnages/chroniques/le-secret-de-domino-hero.webp",
+      "alt": "Les statues félines et les îlots suspendus d’Ecaflipus dans la brume.",
+      "story": "recits/le-secret-de-domino.html"
+    },
+    {
+      "slug": "un-frere-a-defendre",
+      "title": "Un frère à défendre",
+      "source": "quête DOFUS",
+      "participants": [
+        "atcham-crepin",
+        "kerubim-crepin",
+        "colonel-oneuil"
+      ],
+      "image": "/assets/personnages/chroniques/un-frere-a-defendre-v2.webp",
+      "hero": "/assets/personnages/chroniques/un-frere-a-defendre-v2-hero.webp",
+      "alt": "Atcham à gauche et Kerubim à droite, cadrés de près sur un fond bordeaux.",
+      "story": "recits/un-frere-a-defendre.html"
+    },
+    {
+      "slug": "les-gardiens-du-souvenir",
+      "title": "Les gardiens du souvenir",
+      "source": "Wakfu, saison 2, épisode 1",
+      "participants": [
+        "adamai",
+        "yugo",
+        "ruel-stroud",
+        "amalia-sheran-sharm",
+        "kamasu-tar-junior"
+      ],
+      "image": "/assets/personnages/chroniques/les-gardiens-du-souvenir.webp",
+      "hero": "/assets/personnages/chroniques/les-gardiens-du-souvenir-hero.webp",
+      "alt": "Yugo soutient Adamaï pendant le combat contre la gerbille géante, dans Wakfu.",
+      "story": "recits/les-gardiens-du-souvenir.html",
+      "work": {
+        "title": "Wakfu",
+        "slug": "wakfu-saison-2"
+      }
+    },
+    {
+      "slug": "la-fiole-de-nileza",
+      "title": "La fiole de Nileza",
+      "source": "quêtes DOFUS",
+      "participants": [
+        "nileza",
+        "maire-cantile"
+      ],
+      "image": "/assets/personnages/cartes/nileza.webp",
+      "hero": "/assets/personnages/cartes/nileza.webp",
+      "alt": "Nileza tenant deux fioles devant le château enneigé de Frigost.",
+      "story": "recits/la-fiole-de-nileza.html"
+    },
+    {
+      "slug": "un-coupable-ideal",
+      "title": "Un coupable idéal",
+      "source": "quêtes DOFUS",
+      "participants": [
+        "amayiro",
+        "danathor",
+        "trev-pelsantery",
+        "ture-inge",
+        "satirev-onivin",
+        "nissacram",
+        "gnerah",
+        "s-maid"
+      ],
+      "image": "/assets/chroniques/un-coupable-ideal-amayiro-danathor.webp",
+      "hero": "/assets/chroniques/un-coupable-ideal-amayiro-danathor.webp",
+      "alt": "Amayiro à gauche, épée en main sur fond bleu, et Danathor à droite, mains jointes sur fond doré.",
+      "story": "recits/un-coupable-ideal.html"
+    },
+    {
+      "slug": "le-prix-d-une-trahison",
+      "title": "Le prix d’une trahison",
+      "source": "quêtes DOFUS",
+      "participants": [
+        "oto-mustam",
+        "xephires",
+        "milone-corichel",
+        "captain-starky",
+        "sabine",
+        "pandalida",
+        "jissey-pandamme"
+      ],
+      "image": "/assets/personnages/cartes/oto-mustam.webp",
+      "hero": "/assets/personnages/cartes/oto-mustam.webp",
+      "alt": "Oto Mustam en armure, sabre levé devant un ciel rouge et orangé.",
+      "story": "recits/le-prix-d-une-trahison.html"
+    },
+    {
+      "slug": "la-memoire-d-un-cobaye",
+      "title": "La mémoire d’un cobaye",
+      "source": "quête DOFUS",
+      "participants": [
+        "otomai",
+        "jykel",
+        "bwodigardh",
+        "bworknroll",
+        "grunob"
+      ],
+      "image": "/assets/chroniques/la-memoire-d-un-cobaye-otomai.jpg",
+      "hero": "/assets/chroniques/la-memoire-d-un-cobaye-otomai.jpg",
+      "alt": "Otomaï, les bras croisés devant une végétation tropicale.",
+      "story": "recits/la-memoire-d-un-cobaye.html"
+    },
+    {
+      "slug": "la-maison-qui-s-enfuit",
+      "title": "La maison qui s’enfuit",
+      "source": "quêtes DOFUS — Welsh et Shedar",
+      "participants": [
+        "kerubim-crepin",
+        "joris-jurgen",
+        "luis",
+        "zabelle",
+        "cannelle",
+        "grougalorasalar"
+      ],
+      "image": "/assets/personnages/LUIS.webp",
+      "hero": "/assets/personnages/LUIS.webp",
+      "alt": "Luis, le Shushu de la maison de Kerubim, son œil au-dessus de la porte.",
+      "story": "recits/la-maison-qui-s-enfuit.html",
+      "work": {
+        "title": "Welsh et Shedar",
+        "slug": "welsh-shedar"
+      }
+    },
+    {
+      "slug": "les-poisons-de-la-discorde",
+      "title": "Les poisons de la discorde",
+      "source": "quêtes DOFUS",
+      "participants": [
+        "domen",
+        "oto-mustam",
+        "otomai",
+        "malicia-misere",
+        "jiaye-djaul",
+        "burno",
+        "kaffra-kyper",
+        "divad-dleifrepok"
+      ],
+      "image": "/assets/chroniques/les-poisons-de-la-discorde.webp",
+      "hero": "/assets/chroniques/les-poisons-de-la-discorde.webp",
+      "alt": "Domen seul, silhouette spectrale sombre dans un décor de Brâkmar éclairé de lueurs vertes.",
+      "story": "recits/les-poisons-de-la-discorde.html"
+    },
+    {
+      "slug": "le-refus-de-la-mort",
+      "title": "Le refus de la Mort",
+      "source": "quêtes DOFUS",
+      "participants": [
+        "dardondakal",
+        "thanatena",
+        "ilyzaelle",
+        "hyrkul",
+        "archonte-kebesto",
+        "nordes"
+      ],
+      "image": "/assets/personnages/cartes/thanatena.webp",
+      "hero": "/assets/personnages/cartes/thanatena.webp",
+      "alt": "Thanatena, souveraine d’Externam, dans une lumière bleue et violette.",
+      "story": "recits/le-refus-de-la-mort.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "munster-leve-le-mystere",
+      "title": "Munster lève le mystère",
+      "source": "quête DOFUS",
+      "participants": [
+        "hel-munster",
+        "silvosse",
+        "cornelia-granpa"
+      ],
+      "image": "/assets/personnages/cartes/hel-munster.webp",
+      "hero": "/assets/personnages/cartes/hel-munster.webp",
+      "alt": "Hel Munster coiffé de son grand chapeau, un marteau à la main, devant les lumières de sa forge.",
+      "story": "recits/munster-leve-le-mystere.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "un-contrat-contre-la-couronne",
+      "title": "Un contrat contre la couronne",
+      "source": "quêtes DOFUS",
+      "participants": [
+        "vil-smisse",
+        "allister",
+        "yse-vewybad",
+        "san-lavalss"
+      ],
+      "image": "/assets/personnages/cartes/vil-smisse.webp",
+      "hero": "/assets/personnages/cartes/vil-smisse.webp",
+      "alt": "Vil Smisse masqué, dans un décor de pierre éclairé de jaune et de vert.",
+      "story": "recits/un-contrat-contre-la-couronne.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "le-silence-est-d-aure",
+      "title": "Le silence est d’Aure",
+      "source": "quête DOFUS",
+      "participants": [
+        "rathrosk",
+        "aure",
+        "thanatena",
+        "dieu-enutrof",
+        "meriana",
+        "barda-yaga"
+      ],
+      "image": "/assets/personnages/cartes/rathrosk.webp",
+      "hero": "/assets/personnages/cartes/rathrosk.webp",
+      "alt": "Rathrosk déploie ses ailes au-dessus de toits éclairés, sous la pleine lune.",
+      "story": "recits/le-silence-est-d-aure.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "la-cour-des-miracles",
+      "title": "La cour des miracles",
+      "source": "quêtes DOFUS",
+      "participants": [
+        "reine-des-voleurs",
+        "fleche-mauve",
+        "agent-tourloupe",
+        "chambelle",
+        "kathy-brennan"
+      ],
+      "image": "/assets/personnages/cartes/reine-des-voleurs.webp",
+      "hero": "/assets/personnages/cartes/reine-des-voleurs.webp",
+      "alt": "La Reine des Voleurs surplombe Srambad sous des éclairs turquoise.",
+      "story": "recits/la-cour-des-miracles.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "l-ombre-et-la-proie",
+      "title": "L’ombre et la proie",
+      "source": "quête DOFUS",
+      "participants": [
+        "ombre",
+        "joris-jurgen",
+        "jed-reivrepel",
+        "nabrisa"
+      ],
+      "image": "/assets/personnages/chroniques/l-ombre-et-la-proie-large.webp",
+      "hero": "/assets/personnages/chroniques/l-ombre-et-la-proie-large.webp",
+      "alt": "Ombre et son îlot flottant dans une lumière turquoise.",
+      "story": "recits/l-ombre-et-la-proie.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "une-ombre-au-tableau",
+      "title": "Une ombre au tableau",
+      "source": "quête DOFUS",
+      "participants": [
+        "ombre",
+        "joris-jurgen",
+        "nabrisa",
+        "rimanda",
+        "kalisthe",
+        "meriana",
+        "otomai"
+      ],
+      "image": "/assets/personnages/cartes/meriana.webp",
+      "hero": "/assets/personnages/cartes/meriana.webp",
+      "alt": "Mériana auprès de son chaudron lumineux sur un fond violet.",
+      "story": "recits/une-ombre-au-tableau.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "le-destin-de-kalisthe",
+      "title": "Le destin de Kalisthe",
+      "source": "quête DOFUS",
+      "participants": [
+        "deesse-cra",
+        "kalisthe",
+        "kokillette",
+        "cornelia-granpa",
+        "miss-teigne",
+        "meriana"
+      ],
+      "image": "/assets/personnages/deesse-cra-banniere.webp",
+      "hero": "/assets/personnages/deesse-cra-banniere.webp",
+      "alt": "La déesse Crâ tenant une flèche lumineuse sur un fond étoilé.",
+      "story": "recits/le-destin-de-kalisthe.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "la-vengeance-du-dernier-empereur",
+      "title": "La vengeance du dernier empereur",
+      "source": "quêtes DOFUS",
+      "participants": [
+        "grougalorasalar",
+        "crocoburio",
+        "crocahualpa",
+        "capacrascar",
+        "bulak-shub-tan",
+        "rushu",
+        "meriana",
+        "reine-des-voleurs",
+        "zeurg",
+        "hanniboul-smisse",
+        "franche-smisse",
+        "blak-smisse",
+        "sissipie-smisse"
+      ],
+      "image": "/assets/personnages/GROUGALORASALAR.webp",
+      "hero": "/assets/personnages/GROUGALORASALAR.webp",
+      "alt": "Grougalorasalar auprès du Dofus Ébène entouré d’une lueur violette.",
+      "story": "recits/la-vengeance-du-dernier-empereur.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "un-remede-draconien",
+      "title": "Un remède draconien",
+      "source": "quête DOFUS",
+      "participants": [
+        "silouate",
+        "rosal",
+        "otomai",
+        "taurgnol",
+        "ruzo",
+        "kokillette"
+      ],
+      "image": "/assets/personnages/cartes/rosal.webp",
+      "hero": "/assets/personnages/cartes/rosal.webp",
+      "alt": "Rosal, le Maître des Fleurs, faisant léviter une rose.",
+      "story": "recits/un-remede-draconien.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "l-accuse-de-la-reception",
+      "title": "L’accusé de la réception",
+      "participants": [
+        "allister",
+        "dejah-kob",
+        "gusta-lavotre",
+        "markofiel",
+        "lokuste",
+        "tibiere",
+        "kanigroula"
+      ],
+      "image": "/assets/personnages/chroniques/l-accuse-de-la-reception-large.webp",
+      "alt": "Allister couronné, assis sur son trône dans la salle royale.",
+      "source": "quête DOFUS",
+      "hero": "/assets/personnages/chroniques/l-accuse-de-la-reception-large.webp",
+      "story": "recits/l-accuse-de-la-reception.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "une-voix-de-crystal",
+      "title": "Une voix de crystal",
+      "participants": [
+        "nileza",
+        "kallishindri",
+        "lachandi",
+        "asselo",
+        "baron-d-ouillard",
+        "capitaine-meno"
+      ],
+      "image": "/assets/personnages/cartes/nileza.webp",
+      "alt": "Nileza portant ses fioles devant les hauteurs enneigées de Frigost.",
+      "source": "quête DOFUS",
+      "hero": "/assets/personnages/cartes/nileza.webp",
+      "story": "recits/une-voix-de-crystal.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "le-bonheur-est-dans-le-spray",
+      "title": "Le bonheur est dans le spray",
+      "source": "quête DOFUS",
+      "participants": [
+        "coqueline",
+        "rainikrone",
+        "polok-ouelo",
+        "compere-tifoux",
+        "clothurde"
+      ],
+      "image": "/assets/regions/nimotopia/nimotopia.webp",
+      "hero": "/assets/regions/nimotopia/nimotopia.webp",
+      "alt": "Paysage rose de Nimotopia, sous un arc-en-ciel.",
+      "story": "recits/le-bonheur-est-dans-le-spray.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "les-fragments-du-sanctuaire",
+      "title": "Les fragments du sanctuaire",
+      "source": "DOFUS, L’Horloge du Chaos",
+      "participants": [
+        "aguabrial",
+        "maximor-decimor",
+        "xxv",
+        "registre-de-xxii",
+        "shuccube-revancharde"
+      ],
+      "image": "/assets/personnages/AGUABRIAL.webp",
+      "hero": "/assets/personnages/AGUABRIAL.webp",
+      "alt": "Aguabrial près d’un Dofus turquoise lumineux, dans son sanctuaire.",
+      "story": "recits/les-fragments-du-sanctuaire.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "le-passage-vers-la-source",
+      "title": "Le passage vers la Source",
+      "source": "DOFUS, Retour aux Sources",
+      "participants": [
+        "joris-jurgen",
+        "dardondakal",
+        "aguabrial",
+        "ignemikhal",
+        "aerafal",
+        "terrakourial"
+      ],
+      "image": "/assets/histoire/illustrations/la-source.webp",
+      "hero": "/assets/histoire/illustrations/la-source.webp",
+      "alt": "Les six Dofus représentés sur la fresque de la Source.",
+      "story": "recits/le-passage-vers-la-source.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "les-ruines-de-la-source",
+      "title": "Les ruines de la Source",
+      "source": "DOFUS, Open Source",
+      "participants": [
+        "joris-jurgen",
+        "tiama"
+      ],
+      "image": "/assets/histoire/illustrations/la-source.webp",
+      "hero": "/assets/histoire/illustrations/la-source.webp",
+      "alt": "La fresque des six Dofus de la Source.",
+      "story": "recits/les-ruines-de-la-source.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "les-souvenirs-de-tiama",
+      "title": "Les souvenirs de Tiama",
+      "source": "DOFUS, La Bellaphone endormie",
+      "participants": [
+        "joris-jurgen",
+        "tiama",
+        "guira",
+        "elil",
+        "ninma",
+        "eresh",
+        "utu"
+      ],
+      "image": "/assets/personnages/chroniques/les-souvenirs-de-tiama.jpg",
+      "hero": "/assets/personnages/chroniques/les-souvenirs-de-tiama.jpg",
+      "alt": "Dans une vision, Ninma protège le berceau suspendu à un palétuvier.",
+      "story": "recits/les-souvenirs-de-tiama.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "un-refuge-dans-le-reve",
+      "title": "Un refuge dans le rêve",
+      "source": "DOFUS, La bête au bois dormant",
+      "participants": [
+        "terrakourial",
+        "reine-cornue",
+        "draconiros",
+        "deesse-cra",
+        "vieux-moussu"
+      ],
+      "image": "/assets/personnages/TERRAKOURIAL.webp",
+      "hero": "/assets/personnages/TERRAKOURIAL.webp",
+      "alt": "Terrakourial auprès du Dofus Ocre lumineux, dans un décor rocheux.",
+      "story": "recits/un-refuge-dans-le-reve.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "le-faux-gein",
+      "title": "Le faux Gein",
+      "source": "DOFUS, S’emparer des commandes",
+      "participants": [
+        "gein",
+        "reine-des-voleurs",
+        "san-tress",
+        "ratelier-gris",
+        "morora",
+        "svivomito"
+      ],
+      "image": "/assets/personnages/cartes/gein.webp",
+      "hero": "/assets/personnages/cartes/gein.webp",
+      "alt": "Gein sous son grand chapeau orné d’un crâne, sur un fond violet traversé d’éclairs.",
+      "story": "recits/le-faux-gein.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "le-prix-du-silence",
+      "title": "Le prix du silence",
+      "source": "DOFUS, Secret de fabrication",
+      "participants": [
+        "gein",
+        "roi-nidas",
+        "agent-bloude",
+        "colonel-oneuil",
+        "zap-gobdon",
+        "belle-adrenne",
+        "amaurykor"
+      ],
+      "image": "/assets/personnages/cartes/roi-nidas.webp",
+      "hero": "/assets/personnages/cartes/roi-nidas.webp",
+      "alt": "Le roi Nidas sur fond rouge sombre, entouré de pièces d’or.",
+      "story": "recits/le-prix-du-silence.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "la-prison-de-methee",
+      "title": "La prison de Méthée",
+      "source": "DOFUS, C’est dans la boîte",
+      "participants": [
+        "gein",
+        "methee",
+        "olivie-frange",
+        "hyperia-gritch"
+      ],
+      "image": "/assets/personnages/cartes/gein.webp",
+      "hero": "/assets/personnages/cartes/gein.webp",
+      "alt": "Gein sous son chapeau orné d’un crâne, sur un fond violet traversé d’éclairs.",
+      "story": "recits/la-prison-de-methee.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "la-verite-effacee",
+      "title": "La vérité effacée",
+      "source": "DOFUS, Crise d’identité",
+      "participants": [
+        "gein",
+        "echo",
+        "major-qiu",
+        "olivie-frange",
+        "colonel-oneuil",
+        "zap-gobdon",
+        "belle-adrenne",
+        "docteur-gaw",
+        "gladis"
+      ],
+      "image": "/assets/personnages/cartes/gein.webp",
+      "hero": "/assets/personnages/cartes/gein.webp",
+      "alt": "Gein sous son chapeau orné d’un crâne, entouré d’éclairs violets.",
+      "story": "recits/la-verite-effacee.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "le-serment-des-sept",
+      "title": "Le serment des Sept",
+      "source": "DOFUS, Une dernière volonté",
+      "participants": [
+        "ilyzaelle",
+        "roi-beldarion",
+        "nascherite",
+        "namuna",
+        "avatar-du-reliquaire"
+      ],
+      "image": "/assets/personnages/cartes/ilyzaelle.webp",
+      "hero": "/assets/personnages/cartes/ilyzaelle.webp",
+      "alt": "Ilyzaelle en armure dorée, sa lance dressée face aux Brûlâmes.",
+      "story": "recits/le-serment-des-sept.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "l-eclat-de-l-aube",
+      "title": "L’Éclat de l’Aube",
+      "source": "DOFUS, Pense-bête et L’Éclat de l’Aube",
+      "participants": [
+        "danathor",
+        "meuh-sieurchance",
+        "surivitna",
+        "greu-nouille",
+        "chaki-triss",
+        "maha-shoja",
+        "rob-mirbelec"
+      ],
+      "image": "/assets/personnages/cartes/danathor.webp",
+      "hero": "/assets/personnages/cartes/danathor.webp",
+      "alt": "Danathor assis dans une salle à colonnes éclairée d’une lumière dorée.",
+      "story": "recits/l-eclat-de-l-aube.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "sous-pretexte-de-proteger",
+      "title": "Sous prétexte de protéger",
+      "source": "DOFUS, Ingérence en Amakna et Petites faveurs entre amis",
+      "participants": [
+        "amayiro",
+        "danathor",
+        "commandant-imagiro",
+        "claudia-choufleur",
+        "sergent-gracia",
+        "san-lavalss",
+        "farle-ingalsse",
+        "agride-shakoku"
+      ],
+      "image": "/assets/chroniques/un-coupable-ideal-amayiro-danathor.webp",
+      "hero": "/assets/chroniques/un-coupable-ideal-amayiro-danathor.webp",
+      "alt": "Amayiro à gauche, épée en main sur fond bleu, et Danathor à droite, mains jointes sur fond doré.",
+      "story": "recits/sous-pretexte-de-proteger.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "la-source-des-fleaux",
+      "title": "La source des Fléaux",
+      "source": "DOFUS, La source de tous les maux",
+      "participants": [
+        "servitude",
+        "guerre",
+        "misere",
+        "corruption",
+        "joullier",
+        "martalo",
+        "major-qiu",
+        "lieutenant-rynwi"
+      ],
+      "image": "/assets/groupes/cavaliers-eliocalypse.webp",
+      "hero": "/assets/groupes/cavaliers-eliocalypse.webp",
+      "alt": "Misère, Corruption, Servitude et Guerre réunis sur leurs montures devant une cité en flammes.",
+      "story": "recits/la-source-des-fleaux.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "le-sommeil-du-venerable",
+      "title": "Le sommeil du Vénérable",
+      "source": "DOFUS, La proie des vérités et Devoir de réserve",
+      "participants": [
+        "deesse-cra",
+        "kroketh",
+        "erenid-galeryl",
+        "arctalante",
+        "marlyze-delarange"
+      ],
+      "image": "/assets/personnages/deesse-cra-banniere.webp",
+      "hero": "/assets/personnages/deesse-cra-banniere.webp",
+      "alt": "La déesse Crâ tenant une flèche lumineuse dans un décor turquoise étoilé.",
+      "story": "recits/le-sommeil-du-venerable.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "le-medaillon-de-l-entretemps",
+      "title": "Le médaillon de l’entretemps",
+      "source": "DOFUS, Entretemps, une renaissance",
+      "participants": [
+        "fallanster",
+        "deesse-feca",
+        "draconiros",
+        "misere",
+        "corruption",
+        "servitude",
+        "guerre",
+        "allisterine",
+        "allisteria",
+        "bakujikera",
+        "entropix"
+      ],
+      "image": "/assets/personnages/deesse-feca.webp",
+      "hero": "/assets/personnages/deesse-feca.webp",
+      "alt": "Féca tenant son bâton, devant un ciel étoilé bleu et doré.",
+      "story": "recits/le-medaillon-de-l-entretemps.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "l-empreinte-de-l-enfer",
+      "title": "L’empreinte de l’enfer",
+      "source": "DOFUS, Au détour d’un rêve perdu",
+      "participants": [
+        "deesse-sacrieur",
+        "dark-vlad",
+        "draconiros",
+        "medoroziam",
+        "chaki-triss",
+        "hakamori"
+      ],
+      "image": "/assets/personnages/deesse-sacrieur.webp",
+      "hero": "/assets/personnages/deesse-sacrieur.webp",
+      "alt": "Sacrieur aux cheveux orangés, entourée de plumes noires devant un fond rouge.",
+      "story": "recits/l-empreinte-de-l-enfer.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "un-morceau-de-temps-vole",
+      "title": "Un morceau de temps volé",
+      "source": "DOFUS, Vol du Temps",
+      "participants": [
+        "vil-smisse",
+        "danathor",
+        "amayiro",
+        "maha-shoja",
+        "boude-spenssour",
+        "nissacram"
+      ],
+      "image": "/assets/personnages/cartes/vil-smisse.webp",
+      "hero": "/assets/personnages/cartes/vil-smisse.webp",
+      "alt": "Vil Smisse masqué, devant un décor de pierre et une lueur verte.",
+      "story": "recits/un-morceau-de-temps-vole.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    }
+  ]
+}

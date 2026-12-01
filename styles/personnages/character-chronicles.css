@@ -1,0 +1,280 @@
+/* Présentation commune des chroniques de personnages. */
+.character-chronicles {
+  grid-column: 1 / -1;
+  width: min(1120px, 100%);
+  min-width: 0;
+  margin: clamp(1.6rem, 3vw, 2.6rem) auto 0;
+  text-align: center;
+}
+
+.character-biography-page .character-chronicles {
+  display: none;
+}
+
+.character-chronicles[hidden],
+.history-chronicle-reading .history-detail-side {
+  display: none;
+}
+
+.history-chronicle-reading .history-detail-panel {
+  grid-column: 1 / -1;
+}
+
+.character-chronicles-work-link {
+  margin-bottom: 1.2rem;
+}
+
+.character-chronicles-work-link a {
+  color: #edce79;
+  text-underline-offset: 0.2em;
+}
+
+.character-chronicles-title {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.8rem, 2vw, 1.8rem);
+  margin: 0 0 1.2rem;
+  color: #fff7df;
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+  font-size: clamp(1.15rem, 2vw, 1.7rem);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.character-chronicles-title::before,
+.character-chronicles-title::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c9a84c);
+}
+
+.character-chronicles-title::after {
+  transform: scaleX(-1);
+}
+
+.character-chronicles-title span::before,
+.character-chronicles-title span::after {
+  content: '';
+  display: inline-block;
+  width: 1.5em;
+  height: 1.5em;
+  margin-inline: 0.65rem;
+  vertical-align: -0.35em;
+  background: url('../../assets/artefacts/objets/eliacube-640w.webp') center / contain no-repeat;
+  filter: drop-shadow(0 0 5px #36d6db40);
+}
+
+.character-chronicles-grid {
+  --chroniques-gap: clamp(0.75rem, 1.5vw, 1.2rem);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--chroniques-gap);
+}
+
+.character-chronicle-item {
+  box-sizing: border-box;
+  flex: 0 0 calc((100% - 3 * var(--chroniques-gap)) / 4);
+  min-width: 0;
+}
+
+.character-chronicle-card {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-width: 0;
+  padding: 0;
+  color: #edce79;
+  text-decoration: none;
+}
+
+.character-chronicle-media {
+  position: relative;
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid #c9a84c;
+  border-radius: 3px;
+  background:
+    radial-gradient(ellipse at 50% 28%, #b9993d38, transparent 68%),
+    linear-gradient(160deg, #51422235, transparent 40%, #050509 85%),
+    #0d0d10;
+  box-shadow: inset 0 0 0 2px #c9a84c0d;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.character-chronicle-card:hover .character-chronicle-media,
+.character-chronicle-card:focus-visible .character-chronicle-media {
+  border-color: #ffe6a1;
+  box-shadow: 0 6px 25px #c9a84c22, inset 0 0 20px #c9a84c12;
+}
+
+.character-chronicle-action {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 0.75rem;
+  background: rgb(5 5 9 / 65%);
+  color: #fff7df;
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 180ms ease;
+}
+
+.character-chronicle-card:hover .character-chronicle-action,
+.character-chronicle-card:focus-visible .character-chronicle-action {
+  opacity: 1;
+}
+
+.character-chronicle-card:focus-visible {
+  outline: 2px solid #ffe6a1;
+  outline-offset: 4px;
+}
+
+.character-chronicle-card[hidden],
+.character-chronicle-item[hidden],
+.character-chronicles-more[hidden] {
+  display: none;
+}
+
+.character-chronicle-art {
+  display: grid;
+  place-items: center;
+  width: 118px;
+  height: 110px;
+  margin-bottom: 0.25rem;
+  background: url('../../assets/bestiaire/parcho-page-v1.webp') center / 100% 100% no-repeat;
+  color: #675021;
+  filter: sepia(0.65) brightness(0.85) drop-shadow(0 0 12px #ddbc5b35);
+  transform: rotate(-7deg);
+}
+
+.character-chronicle-art svg {
+  width: 53px;
+  height: 53px;
+}
+
+.character-chronicle-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.character-chronicle-copy {
+  display: grid;
+  gap: 0.12rem;
+  padding: 0.65rem 0.25rem 0;
+}
+
+.character-chronicle-copy strong {
+  font-family: Georgia, serif;
+  font-size: clamp(1rem, 1.3vw, 1.2rem);
+  line-height: 1.15;
+}
+
+.character-chronicle-source {
+  display: block;
+  margin-top: 0.12rem;
+  color: #edce79;
+  font-family: Georgia, serif;
+  font-size: 0.875rem;
+  line-height: 1.3;
+}
+
+.character-chronicle-source a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.character-chronicle-source a:hover,
+.character-chronicle-source a:focus-visible {
+  color: #fff7df;
+}
+
+.character-chronicles-more {
+  margin-top: 1.4rem;
+  max-width: 100%;
+  padding: 0.7rem 2rem;
+  border: 1px solid #c9a84c80;
+  border-radius: 2px;
+  background: #08081066;
+  color: #cdb773;
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 0.875rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.character-chronicles-more:hover {
+  border-color: #ffe6a1;
+  color: #ffe6a1;
+}
+
+.character-chronicles-more:focus-visible {
+  outline: 2px solid #ffe6a1;
+  outline-offset: 4px;
+}
+
+body.character-chronicle-reading .character-affinity-summary {
+  display: none;
+}
+
+body.character-chronicle-reading .related-panel {
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+
+body.character-chronicle-reading .hero-subtitle {
+  text-transform: none;
+}
+
+body.character-chronicle-reading .hero-name {
+  white-space: normal;
+  text-wrap: balance;
+}
+
+body.character-chronicle-reading .krosmoz-reading-progress-title,
+body.character-chronicle-reading .krosmoz-reading-progress-subtitle {
+  white-space: normal;
+}
+
+body.character-chronicle-reading .bio-text > h2 {
+  margin: clamp(2.5rem, 4vw, 3.5rem) 0 1.25rem;
+  color: #edce79;
+  font-family: Georgia, serif;
+  font-size: clamp(1.45rem, 2.3vw, 1.9rem);
+  line-height: 1.35;
+  text-align: center;
+}
+
+body.character-chronicle-reading .bio-text > h2:first-child {
+  margin-top: 0;
+}
+
+@media (max-width: 900px) {
+  .character-chronicle-item { flex-basis: calc((100% - var(--chroniques-gap)) / 2); }
+}
+
+@media (max-width: 380px) {
+  .character-chronicle-item { flex-basis: 100%; }
+  .character-chronicles-title span::before,
+  .character-chronicles-title span::after { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .character-chronicle-media,
+  .character-chronicle-action { transition: none; }
+}

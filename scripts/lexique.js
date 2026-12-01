@@ -11,7 +11,8 @@
   const list = document.querySelector("[data-lexicon-list]");
   const indexLetters = Array.from(document.querySelectorAll("[data-letter-target]"));
   const backToTop = document.querySelector(".back-to-top");
-  const entriesData = Array.isArray(window.KROSMOZ_LEXICON_ENTRIES) ? window.KROSMOZ_LEXICON_ENTRIES : [];
+  const baseEntries = Array.isArray(window.KROSMOZ_LEXICON_ENTRIES) ? window.KROSMOZ_LEXICON_ENTRIES : [];
+  const chronicleEntries = Array.isArray(window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES) ? window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES : [];
 
   const normalizeSearch = (value) => window.KROSMOZ?.helpers?.normalizeSearch?.(value) ?? String(value || "");
 
@@ -19,8 +20,31 @@
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");
 
+  const entriesById = new Map(baseEntries.map(entry => [entry.id || slugifyLexiconEntry(entry.title), entry]));
+  chronicleEntries.forEach(entry => {
+    const id = entry.id || slugifyLexiconEntry(entry.title);
+    if (!entriesById.has(id)) entriesById.set(id, entry);
+  });
+  const entriesData = Array.from(entriesById.values())
+    .sort((a, b) => a.title.localeCompare(b.title, "fr", { sensitivity: "base" }));
+
+  // Accepte aussi les anciennes ancres et les variantes accentuées des noms.
+  const entryTargets = new Map();
+  const targetKey = value => slugifyLexiconEntry(value).replace(/-/g, "");
+  entriesData.forEach(entry => {
+    const id = entry.id || slugifyLexiconEntry(entry.title);
+    [id, entry.title, ...(entry.aliases || [])].forEach(name => entryTargets.set(targetKey(name), id));
+  });
+
+  const resolveEntryId = fragment => {
+    let decoded;
+    try { decoded = decodeURIComponent(fragment); } catch { return null; }
+    return entriesById.has(decoded) ? decoded : entryTargets.get(targetKey(decoded)) || null;
+  };
+
   const buildSearchText = (entry) => normalizeSearch([
     entry.title,
+    ...(entry.aliases || []),
     entry.type,
     entry.description
   ].join(" "));
@@ -34,8 +58,9 @@
     let currentLetter = "";
 
     entriesData.forEach((entry) => {
-      if (entry.letter && entry.letter !== currentLetter) {
-        currentLetter = entry.letter;
+      const entryLetter = normalizeSearch(entry.title).charAt(0).toUpperCase();
+      if (entryLetter && entryLetter !== currentLetter) {
+        currentLetter = entryLetter;
         const letter = document.createElement("div");
         letter.className = "lexicon-letter";
         letter.dataset.letter = currentLetter;
@@ -49,7 +74,7 @@
       article.dataset.letter = currentLetter;
       article.dataset.search = buildSearchText(entry);
 
-      const slug = slugifyLexiconEntry(entry.title);
+      const slug = entry.id || slugifyLexiconEntry(entry.title);
       if (slug) {
         article.id = slug;
       }
@@ -150,7 +175,7 @@
   }
 
   const scrollToTargetEntry = () => {
-    const targetId = window.location.hash.slice(1);
+    const targetId = resolveEntryId(window.location.hash.slice(1));
     if (!targetId) {
       return;
     }

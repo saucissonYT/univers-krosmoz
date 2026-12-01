@@ -29,6 +29,23 @@ const works = [
     major: true
   },
   {
+    era: 'primitif',
+    date: 'De l’ère primitive à l’époque Wakfu',
+    title: 'Goultard Bazar',
+    type: 'Manga',
+    href: '../histoire/goultard-bazar',
+    image: '../../assets/oeuvres/mangas/goultard-bazar-couverture.jpg',
+    linkLabel: 'Fiche',
+    preview: 'Cinq récits autour de Goultard : sa naissance, sa famille, les arènes de l’Hormonde, Dark Vlad et sa rencontre avec Tristepin.',
+    timelinePlacements: [
+      { before: 'goultard-le-barbare', era: 'primitif', date: 'Ère primitive', title: 'Goultard Bazar — Le Divin Enfant', fragment: 'le-divin-enfant', preview: 'La naissance de Goultard et la visite du dieu Iop à Cabotine.' },
+      { before: 'goultard-le-barbare', era: 'primitif', date: 'Ère primitive', title: 'Goultard Bazar — Laisse pas traîner tes fils', fragment: 'laisse-pas-trainer-tes-fils', preview: 'La dernière veillée des enfants de Goultard, avant le drame raconté dans Goultard le Barbare.' },
+      { after: 'dofus-arena-manga', era: 'dofus', date: 'Âge des Dofus', title: 'Goultard Bazar — La Théorie du K.-O.', fragment: 'la-theorie-du-ko', preview: 'Goultard affronte les combattants de l’Hormonde.' },
+      { after: 'dofus-monster-zatoishwan', era: 'dofus', date: 'Âge des Dofus', title: 'Goultard Bazar — Mauvais plan', fragment: 'mauvais-plan', preview: 'Dark Vlad cherche à quitter son labyrinthe.' },
+      { before: 'wakfu-saison-1', era: 'wakfu', date: 'Ère du Wakfu', title: 'Goultard Bazar — Goultard Z', fragment: 'goultard-z', preview: 'Goultard rencontre Tristepin dans un récit humoristique.' }
+    ]
+  },
+  {
     era: 'dofus',
     date: 'Premiers récits Dofus',
     title: 'Goultard le Barbare',
@@ -39,6 +56,16 @@ const works = [
     preview: 'La chute d\'un guerrier Iop légendaire. Possédé par Médoroziam après le massacre de sa famille, Goultard devient Dark Vlad.',
     details: ['Lien associé à l’icône écran avec symbole play.'],
     major: true
+  },
+  {
+    era: 'dofus',
+    date: 'Âge des Dofus',
+    title: 'Les Shushus de Rushu',
+    type: 'Manga',
+    href: '../histoire/les-shushus-de-rushu',
+    image: '../../assets/oeuvres/mangas/les-shushus-de-rushu-couverture.jpg',
+    linkLabel: 'Fiche',
+    preview: 'Face aux démons de Rushu, les protecteurs des Dofus font appel à Goultard. Sa rencontre avec Algathe précède la naissance de Dark Vlad.',
   },
   {
     era: 'dofus',
@@ -89,13 +116,13 @@ const works = [
   {
     era: 'dofus',
     date: 'Premiers récits Dofus',
-    title: 'Kerubim',
+    title: 'DOFUS Heroes — Kerubim',
     type: 'Webtoon',
     href: '../histoire/kerubim',
     image: '../../assets/oeuvres/kerubim.webp',
     linkLabel: 'Fiche',
     preview: 'Kerubim Crépin infiltre Lombrocorp pour une mission périlleuse, mettant à l\'épreuve son expérience d\'aventurier légendaire d\'Astrub.',
-    details: ['Fiche dédiée à Kerubim.']
+    details: ['Les deux albums Kerubim de la collection DOFUS Heroes, réunis sur cette fiche.']
   },
   {
     era: 'dofus',
@@ -148,14 +175,25 @@ const works = [
   {
     era: 'dofus',
     date: 'Âge des Dofus',
-    title: 'Dofus Arena',
+    title: 'DOFUS Arena — Jeu',
     type: 'Game',
     linkType: 'webtoon',
     href: '../histoire/dofus-arena',
     image: '../../assets/oeuvres/webtoons/dofus-arena.webp',
     linkLabel: 'Fiche',
     preview: "L'histoire des Démons des Heures, de l'Hormonde et des arènes intemporelles.",
-    details: ['Fiche dédiée à Dofus Arena.']
+    details: ['Fiche dédiée au jeu DOFUS Arena.']
+  },
+  {
+    era: 'dofus',
+    date: 'Âge des Dofus',
+    title: 'DOFUS Arena — Manga',
+    type: 'Manga',
+    href: '../histoire/dofus-arena-manga',
+    image: '../../assets/oeuvres/mangas/dofus-arena-manga-couverture.jpg',
+    linkLabel: 'Fiche',
+    preview: 'Pym part à la recherche de Wendy, enlevée par Minuit. Dans l’Hormonde, il devient entraîneur d’une équipe de gladiateurs.',
+    details: ['Les quatre tomes : Minuit et des poussières, L’Heure des Démons, L’Hormonde et Les Blacklistés.'],
   },
   {
     era: 'dofus',
@@ -227,6 +265,16 @@ const works = [
     linkType: 'webtoon',
     preview: 'Arty, un jeune berger Féca qui ignore être un dragon né du Dofus Pourpre, est entraîné dans une guerre qui embrasera Bonta, Brâkmar et le panthéon.',
     details: ['Lien associé aux supports de lecture.']
+  },
+  {
+    era: 'dofus',
+    date: 'Âge des Dofus',
+    title: 'La Bilbible DOFUS',
+    type: 'Manga',
+    href: '../histoire/la-bilbible-dofus',
+    image: '../../assets/oeuvres/mangas/la-bilbible-dofus-couverture.jpg',
+    linkLabel: 'Fiche',
+    preview: 'Les coulisses du manga DOFUS et le récit inédit Il faut sauver Li Crounch, consacré à son voyage dans les méandres du temps.',
   },
   {
     era: 'dofus',
@@ -752,6 +800,20 @@ works.forEach((work) => {
 
 window.KROSMOZ_WORKS = works;
 
+// Un recueil garde un seul hub dans Œuvres, même si ses récits traversent les ères.
+const worksTimelineData = works.filter((work) => !work.timelinePlacements);
+works.filter((work) => work.timelinePlacements).forEach((work) => {
+  work.timelinePlacements.forEach(({ before, after, fragment, ...placement }) => {
+    const anchor = worksTimelineData.findIndex((item) => item.slug === (before || after));
+    if (anchor < 0) throw new Error(`Repère de chronologie introuvable : ${before || after}`);
+    worksTimelineData.splice(anchor + (after ? 1 : 0), 0, {
+      ...work,
+      ...placement,
+      href: `${work.href}#${fragment}`
+    });
+  });
+});
+
 function escapeHtml(value) {
   return window.KROSMOZ?.helpers?.escapeHtml?.(value) ?? String(value ?? '');
 }
@@ -833,7 +895,7 @@ if (worksTimeline) {
         }
       ]
     },
-    data: works,
+    data: worksTimelineData,
     renderCard: (work, index, { escapeHtml, layout }) => {
       const url = getWorkUrl(work);
       const isInternalCard = Boolean(work.href);
@@ -848,7 +910,7 @@ if (worksTimeline) {
       // Mode frise à cartes images (.krosmoz-timeline).
       if (layout === 'horizontal-scroll') {
         const innerHtml = `
-          <span class="timeline-era">${escapeHtml(eraLabel)}</span>
+          <span class="timeline-era">${escapeHtml(eraLabel)}${work.showDate ? ` · ${escapeHtml(work.date)}` : ''}</span>
           <h3>${escapeHtml(work.title)}</h3>
           <p>${escapeHtml(work.preview)}</p>`;
 

@@ -4372,3 +4372,36 @@ body.characters-index-page.p2-page .character-card[hidden] {
 body.character-djaul .character-hero-bg {
   background-image: url('../../assets/personnages/DJAUL-2026.webp');
 }
+
+/* Même panneau Relations sur les fiches et les biographies complètes. */
+body:is(.character-overview-page, .character-biography-page) .character-affinity-summary {
+  width: min(100%, 650px);
+  margin: clamp(1.6rem, 2.6vw, 2.2rem) auto 0;
+  background: transparent !important;
+  border: 1px solid rgba(201,168,76,0.22) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  clip-path: none !important;
+}
+
+body:is(.character-overview-page, .character-biography-page) .character-affinity-toggle {
+  flex-shrink: 0;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+body:is(.character-overview-page, .character-biography-page) .character-affinity-toggle:focus-visible {
+  outline: 2px solid var(--gold-light) !important;
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  .character-affinity-header {
+    flex-wrap: wrap;
+  }
+
+  .character-affinity-toggle {
+    margin-left: auto;
+  }
+}

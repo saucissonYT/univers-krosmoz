@@ -48,7 +48,13 @@
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=island-of-wakfu</loc>
   </url>
   <url>
+    <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=goultard-bazar</loc>
+  </url>
+  <url>
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=goultard-le-barbare</loc>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=les-shushus-de-rushu</loc>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=hyrkul-le-tendancieux</loc>
@@ -81,6 +87,9 @@
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=dofus-arena</loc>
   </url>
   <url>
+    <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=dofus-arena-manga</loc>
+  </url>
+  <url>
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=krosmaga</loc>
   </url>
   <url>
@@ -97,6 +106,9 @@
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=dofus-manga</loc>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=la-bilbible-dofus</loc>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=dofus-aux-tresors-kerubim</loc>
@@ -2279,10 +2291,6 @@
     <lastmod>2026-08-18</lastmod>
   </url>
   <url>
-    <loc>https://univers-krosmoz.fr/pages/personnages/acidrik-fenlapanse</loc>
-    <lastmod>2026-08-31</lastmod>
-  </url>
-  <url>
     <loc>https://univers-krosmoz.fr/pages/personnages/ala-babi</loc>
     <lastmod>2026-08-31</lastmod>
   </url>
@@ -2777,5 +2785,59 @@
   <url>
     <loc>https://univers-krosmoz.fr/pages/personnages/pantins-de-nox</loc>
     <lastmod>2026-11-17</lastmod>
+  </url>
+  <url><loc>https://univers-krosmoz.fr/pages/personnages/blitz</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://univers-krosmoz.fr/pages/personnages/tess</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://univers-krosmoz.fr/pages/personnages/kara</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://univers-krosmoz.fr/pages/personnages/grivas</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://univers-krosmoz.fr/pages/personnages/chabichou</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://univers-krosmoz.fr/pages/personnages/capucine</loc><lastmod>2026-11-27</lastmod></url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/domen</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/li-crounch-del-toro</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/roi-beldarion</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/merkator</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/lupa</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/mylaise</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/maitre-nabur</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/sho-bubu</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/melo</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/crocosec</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/kanigroo</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/tortue-brutale</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
 </urlset>

@@ -6,6 +6,24 @@
 */
 
 window.KROSMOZ_SEARCH_DATA = [
+{"title":"Tortue Brutale","type":"Personnage","href":"pages/personnages/tortue-brutale","summary":"Tortue Brutale, expert en explosifs, accompagne Kerubim Crépin, Crocosec et Kanigroo dans leurs aventures.","keywords":"Tortue Brutale Kerubim Crocosec Kanigroo Kanigrou Tortue Brutale Dofus Aux trésors de Kerubim"},
+{"title":"Kanigroo","type":"Personnage","href":"pages/personnages/kanigroo","summary":"Kanigroo, pisteur et compagnon de Kerubim Crépin, met son flair et sa force au service de ses amis dans Aux trésors de Kerubim.","keywords":"Kanigroo Kerubim Crocosec Kanigroo Kanigrou Tortue Brutale Dofus Aux trésors de Kerubim"},
+{"title":"Crocosec","type":"Personnage","href":"pages/personnages/crocosec","summary":"Crocosec, compagnon de Kerubim Crépin, est un maître du déguisement dont les trahisons bouleversent les aventures du groupe.","keywords":"Crocosec Kerubim Crocosec Kanigroo Kanigrou Tortue Brutale Dofus Aux trésors de Kerubim"},
+{"title":"Mélo","type":"Personnage","href":"pages/personnages/melo","summary":"Mélo, gouverneure de l’île de Breta et épouse de Sho Bubu, apparaît dans Le Silence des Anneaux, un épisode de Wakfu.","keywords":"Mélo Melo Écaflip Breta Cassis Le Silence des Anneaux Wakfu"},
+{"title":"Sho Bubu","type":"Personnage","href":"pages/personnages/sho-bubu","summary":"Sho Bubu, époux de Mélo, est libéré de son anneau dans Le Silence des Anneaux, un épisode de Wakfu.","keywords":"Sho Bubu Sho-Bubu Shu Bubu Sho Boubou Écaflip Breta Cassis Le Silence des Anneaux Wakfu"},
+{"title":"Maître Nabur","type":"Personnage","href":"pages/personnages/maitre-nabur","summary":"Découvrez Maître Nabur, maître de Kerubim, Indie et Crail, de son enseignement des arts du combat à sa dernière quête pour retrouver sa famille.","keywords":"Nabur maître Kerubim Indie Crail ceinture Ding-Dong Nabura Dulcinea Una"},
+{"title":"Mylaise","type":"Personnage","href":"pages/personnages/mylaise","summary":"Découvrez Mylaise, prêtresse de l’Amour et alliée de Mamie Bonbon et Kuri, dont les chats de combat barrent la route à Arty dans la tour Enfer Mâle.","keywords":"Mylaise Écaflip Prêtresse Amour Mamie Bonbon Kuri tour Enfer Mâle DOFUS"},
+{"title":"Lupa","type":"Personnage","href":"pages/personnages/lupa","summary":"Découvrez Lupa, fille de Sacrieur, recruteuse de la Fratrie des Oubliés et protectrice d’une famille bouleversée par les événements du manga Ogrest.","keywords":"Lupa La protectrice des enfants oubliés SACRIEUR Dofus"},
+{"title":"Merkator","type":"Personnage","href":"pages/personnages/merkator","summary":"Découvrez Merkator, adversaire de Captain Amakna, maître de l’Aquadôme de Sufokia et prisonnier dangereux d’Alkatrool à l’ère du Wakfu.","keywords":"Merkator Le maître de l’Aquadôme STEAMER Dofus, Wakfu"},
+{"title":"Roi Beldarion","type":"Personnage","href":"pages/personnages/roi-beldarion","summary":"Découvrez Beldarion, roi de Bonta, souverain impliqué dans les affaires de la cité et guerrier capable de remplacer Ilyzaelle.","keywords":"Roi Beldarion Le souverain de la cité blanche INCONNUE Dofus"},
+{"title":"Li Crounch del Toro","type":"Personnage","href":"pages/personnages/li-crounch-del-toro","summary":"Découvrez Li Crounch del Toro, le Sadida dessinateur qui accompagne Arty et Vald jusque dans les coulisses du temps.","keywords":"Li Crounch del Toro L’artiste des grandes aventures SADIDA Dofus"},
+{"title":"Domen","type":"Personnage","href":"pages/personnages/domen","summary":"Découvrez Domen, esprit de Brâkmar, partisan de Brumaire, adversaire d’Oto Mustam et auteur de L’Avènement d’Hyrkul.","keywords":"Domen le Sombre esprit spectre Brâkmar Brumaire Oto Mustam Hyrkul DOFUS"},
+{"title":"Capucine","type":"Personnage","href":"pages/personnages/capucine","summary":"Capucine est une Bellaphone liée à Dardondakal, le Dragon Ivoire. Envoyée par celui-ci, elle possède des pouvoirs de guérison dans Welsh & Shedar.","keywords":"Capucine Bellaphone Dardondakal Dragon Ivoire guérisseuse guérison Source Welsh Shedar"},
+{"title":"Chabichou","type":"Personnage","href":"pages/personnages/chabichou","summary":"Chabichou, fromager de Brassica, fournit Mama Coquillette et la courtise avant l’attaque du village par Asalar dans Welsh & Shedar.","keywords":"Chabichou Fromager de Brassica Habitants de Brassica Welsh Shedar"},
+{"title":"Grivas","type":"Personnage","href":"pages/personnages/grivas","summary":"Grivas, général fidèle à Zabel Sheran Sharm, célèbre les conquêtes de la reine de Bonta et d’Amakna dans Welsh & Shedar.","keywords":"Grivas Général au service de Zabel Armée de Bonta Welsh Shedar"},
+{"title":"Kara","type":"Personnage","href":"pages/personnages/kara","summary":"Kara, fille de Khan Karkass et de Bakara, partage la passion du Boufbowl de ses sœurs Blitz et Tess dans Welsh & Shedar.","keywords":"Kara Blitz Tess Kara Khan Karkass Bakara boufbowl Welsh Shedar"},
+{"title":"Tess","type":"Personnage","href":"pages/personnages/tess","summary":"Tess, fille de Khan Karkass et de Bakara, pratique le Boufbowl avec ses sœurs Blitz et Kara dans Welsh & Shedar.","keywords":"Tess Blitz Tess Kara Khan Karkass Bakara boufbowl Welsh Shedar"},
+{"title":"Blitz","type":"Personnage","href":"pages/personnages/blitz","summary":"Blitz, fille de Khan Karkass et de Bakara, partage avec ses sœurs Tess et Kara la passion du Boufbowl dans Welsh & Shedar.","keywords":"Blitz Blitz Tess Kara Khan Karkass Bakara boufbowl Welsh Shedar"},
 {"title":"Actator","type":"Personnage","href":"pages/personnages/actator","summary":"Actator, puissant Pandawa des Brak’n’Black, affronte Kriss la Krass et ses alliés dans le tournoi de Boufbowl de Brâkmar.","keywords":"Actator La massue de Brâkmar Aktator massue Brakmar Maude Kriss Boufbowl Pandawa Brak’n’Black Les Pandawas Wakfu"},
 {"title":"Deserboss","type":"Personnage","href":"pages/personnages/deserboss","summary":"Deserboss est le Sadida corrompu qui prépare l’invasion du royaume Sadida pour Nox, grâce à ses poupées et à un portail végétal.","keywords":"Deserboss Le Sadida corrompu de Nox Déserboss Déserbos Deserbos Nox royaume Sadida arbre vie Sadida Armée de Nox Les Sadidas Wakfu"},
 {"title":"Jactance Alamogorda","type":"Personnage","href":"pages/personnages/jactance-alamogorda","summary":"Jactance Alamogorda commente le Boufbowl à Bonta puis à Brâkmar, où il retrouve son frère Tendynite et intervient en faveur de Kriss la Krass.","keywords":"Jactance Alamogorda La voix du Boufbowl Jactance commentateur Bonta Brakmar Tendynite Kriss Non précisée Milieu du Boufbowl Wakfu"},
@@ -57,10 +75,10 @@ window.KROSMOZ_SEARCH_DATA = [
   },
   {
     "title": "Acidrik Fenlapanse",
-    "type": "Personnage",
-    "href": "pages/personnages/acidrik-fenlapanse",
-    "summary": "INCONNUE - Figurants - Dofus",
-    "keywords": "Acidrik Fenlapanse acidrik fenlapanse inconnue figurants erudit d astrub"
+    "type": "Lexique",
+    "href": "pages/lexique/lexique#acidrik-fenlapanse",
+    "summary": "Érudit et historien installé à Astrub, Acidrik Fenlapanse est un habitué de la taverne de la ville. Il rassemble des récits sur les origines du Monde des Douze, les dieux, les dragons et les Dofus. Auteur des Fragments retrouvés, il raconte notamment l’Aurore Pourpre. Ses écrits transmettent de nombreuses légendes anciennes, même si certaines de ses théories sont contestées.",
+    "keywords": "Acidrik Fenlapanse historien érudit Astrub Fragments retrouvés Aurore Pourpre"
   },
   {
     "title": "Adamaï",

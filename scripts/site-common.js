@@ -588,7 +588,14 @@
   const getPageLikeTarget = () => {
     const path = currentPath.replace(/\.html$/i, "").replace(/\/+$/g, "");
     const characterMatch = path.match(/^\/pages\/personnages\/([a-z0-9-]+)$/i);
-    const isCharacterBiography = new URLSearchParams(window.location.search).get("bio") === "complete";
+    const pageParams = new URLSearchParams(window.location.search);
+    const isCharacterBiography = pageParams.get("bio") === "complete";
+    // Un récit publié ne doit pas proposer un vote pour la biographie du personnage.
+    const chronicleSlug = pageParams.get("chronique");
+    const chronicleTemplate = chronicleSlug && document.getElementById(`chronique-${chronicleSlug}`);
+    if (characterMatch && isCharacterBiography && chronicleTemplate instanceof HTMLTemplateElement) {
+      return null;
+    }
     const regionOverviewMatch = path.match(/^\/pages\/regions\/([a-z0-9-]+)$/i);
     const groupOverviewMatch = path.match(/^\/pages\/groupes\/([a-z0-9-]+)$/i);
     const workOverviewMatch = path.match(/^\/pages\/chronologies\/oeuvre-detail$/i);

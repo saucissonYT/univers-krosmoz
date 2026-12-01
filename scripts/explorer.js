@@ -157,7 +157,7 @@
     const subject = image.startsWith('/assets/bestiaire/') || image.startsWith('/assets/artefacts/') || image.startsWith('/assets/almanax/');
     const isFeatured = featured && canFeatureLexiqueEntry(entry);
     const title = window.KROSMOZ?.helpers?.normalizeSearch?.(entry.title) ?? normalize(entry.title).replace(/[’']/g, '');
-    const slug = title.replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+    const slug = entry.id || title.replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
     return `<a class="explorer-tile explorer-tile-lexique${isFeatured ? ' explorer-lexique-featured' : ''}${subject ? ' explorer-lexique-subject' : ''}" href="/pages/lexique#${slug}" style="--lexique-bg: ${image ? `url('${escapeHtml(image)}')` : 'none'}"><span class="explorer-tile-content"><small>${escapeHtml(entry.type || entry.category || 'Lexique')}</small><strong>${escapeHtml(entry.title)}</strong><span>${escapeHtml(entry.description)}</span><b>Consulter le lexique <i aria-hidden="true">→</i></b></span></a>`;
   };
   const galerieCard = (img, featured) => `<a class="explorer-tile explorer-tile-galerie${featured ? ' explorer-tile-featured' : ''}" href="/pages/media/galerie"><span class="explorer-tile-image"><img src="${escapeHtml('/' + img.path.replace(/^\/+/, ''))}" alt="${escapeHtml(img.name)}" loading="lazy" decoding="async"></span><span class="explorer-tile-content"><strong>${escapeHtml(img.name)}</strong><b>Voir l’image <i>→</i></b></span></a>`;

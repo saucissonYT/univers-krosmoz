@@ -594,7 +594,7 @@
       }
 
       const script = document.createElement("script");
-      script.src = new URL("data/search/search-data.js?v=4ee10c911b", siteRoot).href;
+      script.src = new URL("data/search/search-data.js?v=c4171eebbe", siteRoot).href;
       script.dataset.krosmozSearchData = "true";
       script.addEventListener("load", waitForData, { once: true });
       script.addEventListener("error", resolve, { once: true });
@@ -646,18 +646,30 @@
   };
 
   const buildLexiconEntries = async () => {
-    if (!Array.isArray(window.KROSMOZ_LEXICON_ENTRIES)) {
-      await new Promise((resolve, reject) => {
+    const sources = [
+      ["KROSMOZ_LEXICON_ENTRIES", "data/lexique/entries.js?v=ad0f52cb26"],
+      ["KROSMOZ_CHRONICLE_LEXICON_ENTRIES", "data/lexique/chronicle-entries.js?v=50fc24f0ab"]
+    ];
+    // Une source indisponible ne doit pas masquer les entrées de l'autre.
+    await Promise.allSettled(sources.map(([key, file]) => {
+      if (Array.isArray(window[key])) return Promise.resolve();
+      return new Promise((resolve, reject) => {
         const script = document.createElement("script");
-        script.src = new URL("data/lexique/entries.js?v=7462ff3b4e", siteRoot).href;
+        script.src = new URL(file, siteRoot).href;
         script.addEventListener("load", resolve, { once: true });
         script.addEventListener("error", () => reject(new Error("Impossible de charger le lexique")), { once: true });
         document.head.append(script);
       });
-    }
-
-    const entries = Array.isArray(window.KROSMOZ_LEXICON_ENTRIES) ? window.KROSMOZ_LEXICON_ENTRIES : [];
-    return entries.map((entry) => {
+    }));
+    if (!sources.some(([key]) => Array.isArray(window[key]))) throw new Error("Impossible de charger le lexique");
+    const entries = new Map();
+    sources.forEach(([key]) => {
+      (Array.isArray(window[key]) ? window[key] : []).forEach(entry => {
+        const id = entry.id || slugify(entry.title);
+        if (!entries.has(id)) entries.set(id, entry);
+      });
+    });
+    return Array.from(entries, ([id, entry]) => {
       const title = entry.title || "Entrée du lexique";
       const category = entry.type || entry.category || "Lexique";
       const description = entry.description || "";
@@ -665,9 +677,9 @@
       return {
         title,
         type: `Lexique - ${category}`,
-        href: absoluteHref(`pages/lexique?q=${encodeURIComponent(title)}#${slugify(title)}`),
+        href: absoluteHref(`pages/lexique?q=${encodeURIComponent(title)}#${id}`),
         summary: compactText(description),
-        searchText: normalize(`${title} ${category} ${description}`)
+        searchText: normalize(`${title} ${(entry.aliases || []).join(" ")} ${category} ${description}`)
       };
     });
   };

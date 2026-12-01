@@ -8,7 +8,7 @@ const desktopDir = path.join(sourceDir, 'crops', 'd');
 const mobileDir = path.join(sourceDir, 'crops', 'm');
 
 const slugs = [
-  'acidrik-fenlapanse', 'ala-babi', 'baraka', 'bilby', 'calypso-di-mettronome',
+  'ala-babi', 'baraka', 'bilby', 'calypso-di-mettronome',
   'corruption', 'crail', 'demon-i', 'demon-ii', 'demon-iii', 'demon-ix',
   'demon-v', 'demon-vi', 'demon-x', 'demon-xiv', 'demon-xix', 'demon-xv',
   'demon-xvi', 'demon-xvii', 'demon-xviii', 'demon-xxi', 'demon-xxii',

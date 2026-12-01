@@ -2102,6 +2102,14 @@ body.works-showcase-page .krosmoz-contribution-link * {
   scale: var(--work-crop-scale);
 }
 
+.oeuvres-index .work-card-media img[src$="goultard-bazar-couverture.jpg"] {
+  object-fit: contain;
+  object-position: center top;
+  translate: none;
+  scale: 1;
+  transform: none;
+}
+
 @media (max-width: 720px) {
   .oeuvres-index .work-card {
     --work-crop-x: var(--crop-mobile-x, var(--crop-default-x, 50%));

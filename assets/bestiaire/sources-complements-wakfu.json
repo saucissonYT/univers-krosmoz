@@ -1,0 +1,2913 @@
+{
+  "checkedAt": "2026-11-29",
+  "scope": "Trente et une familles WAKFU complétées et vingt-huit nouveaux boss ; les boss préexistants sont conservés.",
+  "editorialPolicy": "Notices originales courtes fondées sur les guides cités et sur les illustrations du jeu. Aucun récit historique non documenté ajouté.",
+  "duplicateCheck": {
+    "names": "Fiches et variantes existantes, normalisées sans accents ni ponctuation.",
+    "images": "Comparaison des 29 images candidates aux illustrations des fiches et variantes ; aucun visuel identique retrouvé. Inspection visuelle des six boss et des illustrations principales. Second lot : neuf images supplémentaires comparées et inspectées, sans doublon identifié. Troisième lot : 29 illustrations contrôlées, aucun doublon identifié. Quatrième lot : 24 illustrations contrôlées, aucun doublon identifié. Cinquième lot : 7 illustrations contrôlées, aucun doublon identifié. Sixième lot : 8 illustrations contrôlées, aucun doublon identifié. Septième lot : 8 illustrations contrôlées, aucun doublon identifié. Huitième lot : 8 illustrations contrôlées, aucun doublon identifié. Dixième lot : 4 illustrations contrôlées, aucun doublon identifié."
+  },
+  "excluded": [
+    {
+      "id": 4716,
+      "name": "Ti' Flaqueux",
+      "reason": "Invocation de la famille dans le guide actuel."
+    },
+    {
+      "id": 4721,
+      "name": "Tonneau de Pom",
+      "reason": "Invocation et élément de combat, hors des variantes retenues."
+    },
+    {
+      "id": 4245,
+      "name": "Mini Slek",
+      "reason": "Invocation de la Reine Slek."
+    },
+    {
+      "id": 4249,
+      "name": "Oeuf Slek",
+      "reason": "Invocation de la Reine Slek."
+    },
+    {
+      "id": 4250,
+      "name": "Tête de Slek",
+      "reason": "Invocation issue du Long Brick."
+    },
+    {
+      "id": 4280,
+      "name": "Le Slek Sy",
+      "reason": "Archimonstre distinct, laissé pour un éventuel lot consacré aux archimonstres ; ne pas le confondre avec la Reine Slek."
+    },
+    {
+      "id": 5660,
+      "name": "Pierre d’aile",
+      "reason": "Invocation du Cristal électrique et du Fulgurosaure, exclue des monstres ordinaires.",
+      "source": "https://wakfulabs.com/dungeons/donjon-ferociraptors/"
+    },
+    {
+      "id": 5641,
+      "name": "Mama Bwork",
+      "reason": "Variante déjà présente dans la famille bwork ; image et entrée conservées.",
+      "source": "https://wakfulabs.com/dungeons/donjon-clan-de-bworkana/#mina-5641"
+    },
+    {
+      "id": 5714,
+      "name": "Horloge",
+      "reason": "Mécanisme ou invocation, exclu des monstres ordinaires.",
+      "source": "https://wakfulabs.com/dungeons/donjon-machines-de-nox/#mina-5714"
+    },
+    {
+      "id": 5723,
+      "name": "Noxilateur",
+      "reason": "Mécanisme ou invocation, exclu des monstres ordinaires.",
+      "source": "https://wakfulabs.com/dungeons/donjon-machines-de-nox/#mina-5723"
+    },
+    {
+      "id": 5745,
+      "name": "Noxine",
+      "reason": "Mécanisme ou invocation, exclu des monstres ordinaires.",
+      "source": "https://wakfulabs.com/dungeons/donjon-machines-de-nox/#mina-5745"
+    },
+    {
+      "id": 5378,
+      "name": "Protopoulpe",
+      "reason": "Prototype optionnel de stèle retiré du bestiaire à la demande de l’utilisateur ; ne pas réintégrer.",
+      "source": "https://methodwakfu.com/pvm/donjons/donjon-steamers/"
+    },
+    {
+      "id": 5384,
+      "name": "Protosquelette",
+      "reason": "Prototype optionnel de stèle retiré du bestiaire à la demande de l’utilisateur ; ne pas réintégrer.",
+      "source": "https://methodwakfu.com/pvm/donjons/donjon-steamers/"
+    },
+    {
+      "id": 5390,
+      "name": "Protogolem",
+      "reason": "Prototype optionnel de stèle retiré du bestiaire à la demande de l’utilisateur ; ne pas réintégrer.",
+      "source": "https://methodwakfu.com/pvm/donjons/donjon-steamers/"
+    },
+    {
+      "id": 5549,
+      "name": "Papillon",
+      "reason": "Forme issue de la métamorphose des Sabléoptères en combat ; pas de fiche autonome.",
+      "source": "https://wakfulabs.com/dungeons/ruche-mere-sableoptere/"
+    }
+  ],
+  "families": [
+    {
+      "key": "famille-flaqueux",
+      "title": "Flaqueux",
+      "era": "wakfu",
+      "location": "Montagne des Flaqueux",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-flaqueux/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-4717.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/fd0010784a0ddc5046b2.webp",
+        "width": 160,
+        "height": 186,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 10444,
+        "sha256": "fd0010784a0ddc5046b20eb5e5223ddff06224e7128845150476cf52a4ed35d7"
+      },
+      "monsters": [
+        {
+          "id": 4717,
+          "name": "Chef Flaqueux",
+          "source": "https://wakfulabs.com/dungeons/donjon-flaqueux/#mina-4717",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-4717.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/fd0010784a0ddc5046b2.webp",
+            "width": 160,
+            "height": 186,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 10444,
+            "sha256": "fd0010784a0ddc5046b20eb5e5223ddff06224e7128845150476cf52a4ed35d7"
+          }
+        },
+        {
+          "id": 4718,
+          "name": "Guerrier Flaqueux",
+          "source": "https://wakfulabs.com/dungeons/donjon-flaqueux/#mina-4718",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-4718.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/c612121a83576f27700a.webp",
+            "width": 65,
+            "height": 89,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 3648,
+            "sha256": "c612121a83576f27700aea3ce5ffe8934ca14206a554495be33fbbf53fd4b847"
+          }
+        },
+        {
+          "id": 4719,
+          "name": "Mama Flaqueuse",
+          "source": "https://wakfulabs.com/dungeons/donjon-flaqueux/#mina-4719",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-4719.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/ab7eff6ba85ce3fd9860.webp",
+            "width": 91,
+            "height": 126,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 5944,
+            "sha256": "ab7eff6ba85ce3fd9860bac5d169d19c3de1c21a6e7422fb3eea403263a3ba5c"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-smares",
+      "title": "Smares",
+      "era": "wakfu",
+      "location": "Bas Flanc, Caverne Smarrante",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/caverne-smarrante/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-4230.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/123dda92bcbac13d4a41.webp",
+        "width": 93,
+        "height": 124,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 5298,
+        "sha256": "123dda92bcbac13d4a4182a52a869886c952a6edac54e7f4c413074d7cad118b"
+      },
+      "monsters": [
+        {
+          "id": 4228,
+          "name": "Smarmot",
+          "source": "https://wakfulabs.com/dungeons/caverne-smarrante/#mina-4228",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-4228.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/7b79000087853c92e591.webp",
+            "width": 55,
+            "height": 84,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 2914,
+            "sha256": "7b79000087853c92e59108c4b7f281d3d3d63a7f17cc3f555e1f22a10a90b2f8"
+          }
+        },
+        {
+          "id": 4229,
+          "name": "Gros Smare",
+          "source": "https://wakfulabs.com/dungeons/caverne-smarrante/#mina-4229",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-4229.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/8b7355abab3b8039dfe9.webp",
+            "width": 86,
+            "height": 92,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 4516,
+            "sha256": "8b7355abab3b8039dfe97a23acb5307cb8351e7fcb714c25a76007c73233ec96"
+          }
+        },
+        {
+          "id": 4230,
+          "name": "Smare Couatique",
+          "source": "https://wakfulabs.com/dungeons/caverne-smarrante/#mina-4230",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-4230.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/123dda92bcbac13d4a41.webp",
+            "width": 93,
+            "height": 124,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 5298,
+            "sha256": "123dda92bcbac13d4a4182a52a869886c952a6edac54e7f4c413074d7cad118b"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-chuchoteurs",
+      "title": "Chuchoteurs",
+      "era": "wakfu",
+      "location": "Royaume Chuchoku, Chuchoplaine",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/chuchobase/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-2076.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/4d19aee61868e8d3dabf.webp",
+        "width": 87,
+        "height": 187,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 6306,
+        "sha256": "4d19aee61868e8d3dabf462c67116e45fe1ec7e4d4d09471de227b0508ffa7c7"
+      },
+      "monsters": [
+        {
+          "id": 2074,
+          "name": "Chuchoteurs Fantassins",
+          "source": "https://wakfulabs.com/dungeons/chuchobase/#mina-2074",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-2074.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/3e6e4044a6be72ac7ff7.webp",
+            "width": 164,
+            "height": 203,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 14426,
+            "sha256": "3e6e4044a6be72ac7ff7b8f3ac942ba6fc319fe5b69a6e2657f4befb706b9841"
+          }
+        },
+        {
+          "id": 2075,
+          "name": "Chuchoteurs Arbalétriers",
+          "source": "https://wakfulabs.com/dungeons/chuchobase/#mina-2075",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-2075.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/d5249f3839bb4991a0cd.webp",
+            "width": 113,
+            "height": 105,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 5688,
+            "sha256": "d5249f3839bb4991a0cd12e2d3bc9e4a460bb2b1aea84c9af60609fcf0e435ca"
+          }
+        },
+        {
+          "id": 2076,
+          "name": "Chuchoteur Porte-Etendard",
+          "source": "https://wakfulabs.com/dungeons/chuchobase/#mina-2076",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-2076.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/4d19aee61868e8d3dabf.webp",
+            "width": 87,
+            "height": 187,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 6306,
+            "sha256": "4d19aee61868e8d3dabf462c67116e45fe1ec7e4d4d09471de227b0508ffa7c7"
+          }
+        },
+        {
+          "id": 2078,
+          "name": "Craqueleur Chuchoté",
+          "source": "https://wakfulabs.com/dungeons/chuchobase/#mina-2078",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-2078.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/2b090fd377d2ac5ee447.webp",
+            "width": 121,
+            "height": 224,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 14846,
+            "sha256": "2b090fd377d2ac5ee4478843799a79dbf9727050f5b9bed4c523cb69b03d5bc1"
+          }
+        },
+        {
+          "id": 2083,
+          "name": "Craqueboule Chuchoté",
+          "source": "https://wakfulabs.com/dungeons/chuchobase/#mina-2083",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-2083.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/c4a0c4b6301b5cfb9c40.webp",
+            "width": 122,
+            "height": 224,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 13634,
+            "sha256": "c4a0c4b6301b5cfb9c40c9fd3d1d6367a9a05750bdf6d0ba1c2d11a9f9d9f318"
+          }
+        },
+        {
+          "id": 2084,
+          "name": "Grand Craqueleur Chuchoté",
+          "source": "https://wakfulabs.com/dungeons/chuchobase/#mina-2084",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-2084.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/1623bb8713ca589af81b.webp",
+            "width": 144,
+            "height": 224,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 14910,
+            "sha256": "1623bb8713ca589af81b2eab4a16e28e872a76d4aa944b83985209b9a2afb5be"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-gerbouilles",
+      "title": "Gerbouilles",
+      "era": "wakfu",
+      "location": "Galeries des Gerbouilles",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-gerbouille/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5129.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/517a62e3c669f6045cda.webp",
+        "width": 85,
+        "height": 99,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 5174,
+        "sha256": "517a62e3c669f6045cdab0c7b817b1ab293de467c546622d3d9c2ca02a82ae96"
+      },
+      "monsters": [
+        {
+          "id": 5128,
+          "name": "Bébé Gerbouille",
+          "source": "https://wakfulabs.com/dungeons/donjon-gerbouille/#mina-5128",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5128.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/614495ec81f8552ce053.webp",
+            "width": 51,
+            "height": 57,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 2140,
+            "sha256": "614495ec81f8552ce053fbfb969b4882eef6c2ddd654380dd6766a0ec08ff887"
+          }
+        },
+        {
+          "id": 5129,
+          "name": "Gerbouille",
+          "source": "https://wakfulabs.com/dungeons/donjon-gerbouille/#mina-5129",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5129.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/517a62e3c669f6045cda.webp",
+            "width": 85,
+            "height": 99,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 5174,
+            "sha256": "517a62e3c669f6045cdab0c7b817b1ab293de467c546622d3d9c2ca02a82ae96"
+          }
+        },
+        {
+          "id": 5130,
+          "name": "Pépé Gerbouille",
+          "source": "https://wakfulabs.com/dungeons/donjon-gerbouille/#mina-5130",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5130.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/00fae0a649e31e16404c.webp",
+            "width": 156,
+            "height": 179,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 10656,
+            "sha256": "00fae0a649e31e16404c7dfdb7c335e3755d18c5fde747efdc9f6d74d6d7ca2f"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-hibourgs",
+      "title": "Hibourgs",
+      "era": "wakfu",
+      "location": "Forêt Déforestée, Usine Hibourg",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/usine-hibourg/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5136.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/f9287a3ab45447cb1e48.webp",
+        "width": 141,
+        "height": 171,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 9080,
+        "sha256": "f9287a3ab45447cb1e48c3798a110b86cbef4581c0ddd71f72706f8277c6399e"
+      },
+      "monsters": [
+        {
+          "id": 5134,
+          "name": "Minibourg",
+          "source": "https://wakfulabs.com/dungeons/usine-hibourg/#mina-5134",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5134.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/5974b10b2246844b4cb1.webp",
+            "width": 72,
+            "height": 106,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 3962,
+            "sha256": "5974b10b2246844b4cb1b21545413f02ea7006dbab382eb647a0576e485817ad"
+          }
+        },
+        {
+          "id": 5135,
+          "name": "Mage Hibourg",
+          "source": "https://wakfulabs.com/dungeons/usine-hibourg/#mina-5135",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5135.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/ac9520e683b20578cb8b.webp",
+            "width": 109,
+            "height": 185,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 7630,
+            "sha256": "ac9520e683b20578cb8baeaa6c87e22c4b46c8644cc3beae947c3746a8abf1ef"
+          }
+        },
+        {
+          "id": 5136,
+          "name": "Gentibourg",
+          "source": "https://wakfulabs.com/dungeons/usine-hibourg/#mina-5136",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5136.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/f9287a3ab45447cb1e48.webp",
+            "width": 141,
+            "height": 171,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 9080,
+            "sha256": "f9287a3ab45447cb1e48c3798a110b86cbef4581c0ddd71f72706f8277c6399e"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-bilbyboys",
+      "title": "Bilbyboys",
+      "era": "wakfu",
+      "location": "Bilbyza, Costa del Gelax",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/larene-dansante/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-2467.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/2f36948a563927f3fccc.webp",
+        "width": 50,
+        "height": 154,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 5202,
+        "sha256": "2f36948a563927f3fccc3eba7f01e49c6e9e830dc2c6d913710f46efea9986c0"
+      },
+      "monsters": [
+        {
+          "id": 2465,
+          "name": "Bilbyboy Framboise",
+          "source": "https://wakfulabs.com/dungeons/larene-dansante/#mina-2465",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-2465.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/5468935d04c99bdfb498.webp",
+            "width": 50,
+            "height": 154,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 5030,
+            "sha256": "5468935d04c99bdfb498579d8ad7e730f9d7d54b80cd7c8a474596c7e3cdaca9"
+          }
+        },
+        {
+          "id": 2466,
+          "name": "Bilbygirl Menthe",
+          "source": "https://wakfulabs.com/dungeons/larene-dansante/#mina-2466",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-2466.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/869ce391b5ed1a35151c.webp",
+            "width": 49,
+            "height": 151,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 4934,
+            "sha256": "869ce391b5ed1a35151c87a13ab123f016063ca1d296dafa2601aa9d256004e2"
+          }
+        },
+        {
+          "id": 2467,
+          "name": "Bilbyboy Fraise",
+          "source": "https://wakfulabs.com/dungeons/larene-dansante/#mina-2467",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-2467.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/2f36948a563927f3fccc.webp",
+            "width": 50,
+            "height": 154,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 5202,
+            "sha256": "2f36948a563927f3fccc3eba7f01e49c6e9e830dc2c6d913710f46efea9986c0"
+          }
+        },
+        {
+          "id": 2468,
+          "name": "Bilbygirl Citron",
+          "source": "https://wakfulabs.com/dungeons/larene-dansante/#mina-2468",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-2468.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/b2976d6f63100fc2660c.webp",
+            "width": 49,
+            "height": 146,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 4906,
+            "sha256": "b2976d6f63100fc2660cddffc52b825e5e0e20ff6062a20730ac5707e6d5a1dc"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-moogrrs",
+      "title": "Moogrrs",
+      "era": "wakfu",
+      "location": "Champs qui Chantent, Amakna",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/le-papaturage-royal/"
+      ],
+      "illustration": {
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/9c880fcca40946b90af9.webp",
+        "image": "/assets/bestiaire/varietes/wakfu-4757.webp",
+        "width": 148,
+        "height": 138,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 8340,
+        "sha256": "9c880fcca40946b90af91ab131974587a97a8451d7abe5786e9993c8feb027bd"
+      },
+      "existingBoss": {
+        "title": "Moogrr Royale",
+        "reference": "pages/bestiaire/bestiaire.html#moogr-royale-title"
+      },
+      "monsters": [
+        {
+          "id": 4755,
+          "name": "Moomouche",
+          "source": "https://wakfulabs.com/dungeons/le-papaturage-royal/#mina-4755",
+          "illustration": {
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/ccb0d852cbd7a3570b2b.webp",
+            "image": "/assets/bestiaire/varietes/wakfu-4755.webp",
+            "width": 35,
+            "height": 39,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 1610,
+            "sha256": "ccb0d852cbd7a3570b2b563bea69c2c2e19bb90c0885170aadd4ba1b40d330e7"
+          }
+        },
+        {
+          "id": 4756,
+          "name": "Moogrron",
+          "source": "https://wakfulabs.com/dungeons/le-papaturage-royal/#mina-4756",
+          "illustration": {
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/c824afe7f086eead5e39.webp",
+            "image": "/assets/bestiaire/varietes/wakfu-4756.webp",
+            "width": 100,
+            "height": 142,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 5836,
+            "sha256": "c824afe7f086eead5e39557e6f3d51b99ea256957472fc7f2643bb66e1c075f0"
+          }
+        },
+        {
+          "id": 4757,
+          "name": "Moogrr",
+          "source": "https://wakfulabs.com/dungeons/le-papaturage-royal/#mina-4757",
+          "illustration": {
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/9c880fcca40946b90af9.webp",
+            "image": "/assets/bestiaire/varietes/wakfu-4757.webp",
+            "width": 148,
+            "height": 138,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 8340,
+            "sha256": "9c880fcca40946b90af91ab131974587a97a8451d7abe5786e9993c8feb027bd"
+          }
+        }
+      ],
+      "notes": "La Moomouche peut être invoquée mais figure aussi dans les groupes de départ du Papaturage Royal ; elle est conservée comme variante."
+    },
+    {
+      "key": "famille-sleks",
+      "title": "Sleks",
+      "era": "wakfu",
+      "location": "Mont Zinit, Caverne des Slekymoses",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/caverne-des-slekymoses/"
+      ],
+      "illustration": {
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/66268557f74d27e8937d.webp",
+        "image": "/assets/bestiaire/varietes/wakfu-4248.webp",
+        "width": 204,
+        "height": 224,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 15442,
+        "sha256": "66268557f74d27e8937d5bdf7a8e863046a834c079c26cfd4d0b9df39d78bdaa"
+      },
+      "existingBoss": {
+        "title": "Reine Slek",
+        "reference": "pages/bestiaire/bestiaire.html#reine-slek-title"
+      },
+      "monsters": [
+        {
+          "id": 4246,
+          "name": "Magislek",
+          "source": "https://wakfulabs.com/dungeons/caverne-des-slekymoses/#mina-4246",
+          "illustration": {
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/ebd729b6da54b68e89d4.webp",
+            "image": "/assets/bestiaire/varietes/wakfu-4246.webp",
+            "width": 158,
+            "height": 224,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 20704,
+            "sha256": "ebd729b6da54b68e89d4d9929d329b608a471e8ce9f9fba07671017266a186fe"
+          }
+        },
+        {
+          "id": 4247,
+          "name": "Long Brick",
+          "source": "https://wakfulabs.com/dungeons/caverne-des-slekymoses/#mina-4247",
+          "illustration": {
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/8e833d4e07268946ad6f.webp",
+            "image": "/assets/bestiaire/varietes/wakfu-4247.webp",
+            "width": 167,
+            "height": 209,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 13052,
+            "sha256": "8e833d4e07268946ad6f28547133068a091e0066d480844d90810f5f25cbe916"
+          }
+        },
+        {
+          "id": 4248,
+          "name": "Crasslek",
+          "source": "https://wakfulabs.com/dungeons/caverne-des-slekymoses/#mina-4248",
+          "illustration": {
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/66268557f74d27e8937d.webp",
+            "image": "/assets/bestiaire/varietes/wakfu-4248.webp",
+            "width": 204,
+            "height": 224,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 15442,
+            "sha256": "66268557f74d27e8937d5bdf7a8e863046a834c079c26cfd4d0b9df39d78bdaa"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-moines",
+      "title": "Moines",
+      "era": "wakfu",
+      "location": "Île aux Moines, Sliptorium",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/sliptorium/"
+      ],
+      "illustration": {
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/5d0c75eef7cb16c19234.webp",
+        "image": "/assets/bestiaire/varietes/wakfu-1778.webp",
+        "width": 123,
+        "height": 189,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 9820,
+        "sha256": "5d0c75eef7cb16c192345d612481151d61858cf2d3a7c7673ecbd6134092caad"
+      },
+      "existingBoss": {
+        "title": "La Nonne",
+        "reference": "pages/bestiaire/bestiaire.html#la-nonne-title"
+      },
+      "monsters": [
+        {
+          "id": 1777,
+          "name": "Raymond Garden",
+          "source": "https://wakfulabs.com/dungeons/sliptorium/#mina-1777",
+          "illustration": {
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/253a1479f82f2e992c76.webp",
+            "image": "/assets/bestiaire/varietes/wakfu-1777.webp",
+            "width": 113,
+            "height": 150,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 8204,
+            "sha256": "253a1479f82f2e992c767de64fa4d4dd4f65e720362aead0029f1259f98903b4"
+          }
+        },
+        {
+          "id": 1778,
+          "name": "Grimm Beurguen",
+          "source": "https://wakfulabs.com/dungeons/sliptorium/#mina-1778",
+          "illustration": {
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/5d0c75eef7cb16c19234.webp",
+            "image": "/assets/bestiaire/varietes/wakfu-1778.webp",
+            "width": 123,
+            "height": 189,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 9820,
+            "sha256": "5d0c75eef7cb16c192345d612481151d61858cf2d3a7c7673ecbd6134092caad"
+          }
+        },
+        {
+          "id": 1779,
+          "name": "Gros Nambourg",
+          "source": "https://wakfulabs.com/dungeons/sliptorium/#mina-1779",
+          "illustration": {
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/2c56af40106224072d32.webp",
+            "image": "/assets/bestiaire/varietes/wakfu-1779.webp",
+            "width": 224,
+            "height": 174,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 15286,
+            "sha256": "2c56af40106224072d32b944aabeadb15f59fd47ccac56846b021977483070aa"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-noirespores",
+      "title": "Noirespores",
+      "era": "wakfu",
+      "location": "Saharach, Fungopée",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/noirespore/",
+        "https://methodwakfu.com/bien-debuter/niveau-96-170/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-2974.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/cdea3328e277f8199dcf.webp",
+        "width": 106,
+        "height": 152,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 7068,
+        "sha256": "cdea3328e277f8199dcf8629f42f74712397af74eada7da1cbf2ce6faaf9e0b9"
+      },
+      "monsters": [
+        {
+          "id": 2973,
+          "name": "Haploïde Sporulateur",
+          "source": "https://wakfulabs.com/dungeons/noirespore/#mina-2973",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-2973.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/92c63d4192fec64e3b41.webp",
+            "width": 104,
+            "height": 155,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 6190,
+            "sha256": "92c63d4192fec64e3b41bd657d2c19c4243798c0c4935602050742d06ca1190d"
+          }
+        },
+        {
+          "id": 2974,
+          "name": "Amionite Bicéphaloïde",
+          "source": "https://wakfulabs.com/dungeons/noirespore/#mina-2974",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-2974.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/cdea3328e277f8199dcf.webp",
+            "width": 106,
+            "height": 152,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 7068,
+            "sha256": "cdea3328e277f8199dcf8629f42f74712397af74eada7da1cbf2ce6faaf9e0b9"
+          }
+        },
+        {
+          "id": 2975,
+          "name": "Coulemellanche Sauteur",
+          "source": "https://wakfulabs.com/dungeons/noirespore/#mina-2975",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-2975.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/747284bb973e87d9e750.webp",
+            "width": 106,
+            "height": 214,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 9250,
+            "sha256": "747284bb973e87d9e750cc33220e8c92aef1fefcbc006cca8015f8e069540a23"
+          }
+        },
+        {
+          "id": 2988,
+          "name": "Cêpolourpode Ecrasant",
+          "source": "https://wakfulabs.com/dungeons/noirespore/#mina-2988",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-2988.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/02b481daa4a906dbc2bb.webp",
+            "width": 135,
+            "height": 222,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 10374,
+            "sha256": "02b481daa4a906dbc2bbcdcbc33bcf891d039ae6e5c9d6832583ff4325228865"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-phytomorphes",
+      "title": "Phytomorphes",
+      "era": "wakfu",
+      "location": "Shukrute, Donjon Phytomorphes",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-phytomorphes/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5274.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/a6f741ba43e23b372d0d.webp",
+        "width": 134,
+        "height": 151,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 8652,
+        "sha256": "a6f741ba43e23b372d0daa6f879dcb1869ab335d0aa8466a9760e7bb228d4007"
+      },
+      "monsters": [
+        {
+          "id": 5274,
+          "name": "Méristhaine",
+          "source": "https://wakfulabs.com/dungeons/donjon-phytomorphes/#mina-5274",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5274.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/a6f741ba43e23b372d0d.webp",
+            "width": 134,
+            "height": 151,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 8652,
+            "sha256": "a6f741ba43e23b372d0daa6f879dcb1869ab335d0aa8466a9760e7bb228d4007"
+          }
+        },
+        {
+          "id": 5275,
+          "name": "Champidiable",
+          "source": "https://wakfulabs.com/dungeons/donjon-phytomorphes/#mina-5275",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5275.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/695d0596fded08d62daf.webp",
+            "width": 57,
+            "height": 106,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 3786,
+            "sha256": "695d0596fded08d62daffe9350a8d610ab1811a344cc7cf43c70a3cc36b04772"
+          }
+        },
+        {
+          "id": 5276,
+          "name": "Virescent",
+          "source": "https://wakfulabs.com/dungeons/donjon-phytomorphes/#mina-5276",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5276.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/a7f55bfecc66878bdfd3.webp",
+            "width": 52,
+            "height": 73,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 2462,
+            "sha256": "a7f55bfecc66878bdfd3d805fafee18c9d0233c619208cc06fd322a99c74bd70"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-videants",
+      "title": "Vidéants",
+      "era": "wakfu",
+      "location": "Shukrute, Donjon Vidéants",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-videants/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5282.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/3d0a5e02f30111c81dfd.webp",
+        "width": 132,
+        "height": 210,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 10486,
+        "sha256": "3d0a5e02f30111c81dfdcd2b147cb454bf1f2b0409534d56d5d8574f6eef2043"
+      },
+      "monsters": [
+        {
+          "id": 5280,
+          "name": "Echinoidéant",
+          "source": "https://wakfulabs.com/dungeons/donjon-videants/#mina-5280",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5280.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/0ab9a44ded141f1a7513.webp",
+            "width": 147,
+            "height": 152,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 7754,
+            "sha256": "0ab9a44ded141f1a75132e3588035c3086ce2a3f9a37cf42a587b0797c27d37f"
+          }
+        },
+        {
+          "id": 5281,
+          "name": "Inanite",
+          "source": "https://wakfulabs.com/dungeons/donjon-videants/#mina-5281",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5281.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/bcf50a6c90fbff18647b.webp",
+            "width": 120,
+            "height": 195,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 11304,
+            "sha256": "bcf50a6c90fbff18647b4e1765758d06676268c99198f3970e95e4a639afc675"
+          }
+        },
+        {
+          "id": 5282,
+          "name": "Chrysavide",
+          "source": "https://wakfulabs.com/dungeons/donjon-videants/#mina-5282",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5282.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/3d0a5e02f30111c81dfd.webp",
+            "width": 132,
+            "height": 210,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 10486,
+            "sha256": "3d0a5e02f30111c81dfdcd2b147cb454bf1f2b0409534d56d5d8574f6eef2043"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-demhorribles",
+      "title": "Démhorribles",
+      "era": "wakfu",
+      "location": "Shukrute, Donjon Démhorribles",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-demhorribles/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5287.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/ea4169aac88862ff8d03.webp",
+        "width": 145,
+        "height": 131,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 7896,
+        "sha256": "ea4169aac88862ff8d03553f4b37235e921724b41d88862bfe26b007b2f8a8e7"
+      },
+      "monsters": [
+        {
+          "id": 5286,
+          "name": "Sangsure",
+          "source": "https://wakfulabs.com/dungeons/donjon-demhorribles/#mina-5286",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5286.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/524b424627de1eb66c4f.webp",
+            "width": 54,
+            "height": 80,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 2910,
+            "sha256": "524b424627de1eb66c4f867a74c54bbacc463e6bb252a5e0343c52f94ed237d7"
+          }
+        },
+        {
+          "id": 5287,
+          "name": "Rapace dépeceur",
+          "source": "https://wakfulabs.com/dungeons/donjon-demhorribles/#mina-5287",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5287.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/ea4169aac88862ff8d03.webp",
+            "width": 145,
+            "height": 131,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 7896,
+            "sha256": "ea4169aac88862ff8d03553f4b37235e921724b41d88862bfe26b007b2f8a8e7"
+          }
+        },
+        {
+          "id": 5288,
+          "name": "Condamnateur",
+          "source": "https://wakfulabs.com/dungeons/donjon-demhorribles/#mina-5288",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5288.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/658756786be3f45df1fa.webp",
+            "width": 134,
+            "height": 154,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 11080,
+            "sha256": "658756786be3f45df1fa818aecbf4d6d07742a710bd59d81fd3b2cf511a2c7b3"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-plantigardes",
+      "title": "Plantigardes",
+      "era": "wakfu",
+      "location": "Royaume Chuchoku, Toundra",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-plantigardes/",
+        "https://methodwakfu.com/pvm/donjon-plantigardes/",
+        "https://methodwakfu.com/bien-debuter/niveau-171-245/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5240.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/a8fda4ee752582b36764.webp",
+        "width": 175,
+        "height": 173,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 9548,
+        "sha256": "a8fda4ee752582b367649129fae0b572e25d0cd8f9fb734b1241e585dc767a49"
+      },
+      "monsters": [
+        {
+          "id": 5238,
+          "name": "Oursonge",
+          "source": "https://wakfulabs.com/dungeons/donjon-plantigardes/#mina-5238",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5238.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/03f8c0663b1bd156640b.webp",
+            "width": 71,
+            "height": 99,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 4222,
+            "sha256": "03f8c0663b1bd156640ba1d4c57d77b999f09f6b5176eaddd10239f22dd6e968"
+          }
+        },
+        {
+          "id": 5239,
+          "name": "Boursouflé",
+          "source": "https://wakfulabs.com/dungeons/donjon-plantigardes/#mina-5239",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5239.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/2ebbb9825966a181a78f.webp",
+            "width": 106,
+            "height": 145,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 8084,
+            "sha256": "2ebbb9825966a181a78f7f257014cde8a8e9ef54c0a2db64ef663eda6e264a58"
+          }
+        },
+        {
+          "id": 5240,
+          "name": "Koung Fours",
+          "source": "https://wakfulabs.com/dungeons/donjon-plantigardes/#mina-5240",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5240.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/a8fda4ee752582b36764.webp",
+            "width": 175,
+            "height": 173,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 9548,
+            "sha256": "a8fda4ee752582b367649129fae0b572e25d0cd8f9fb734b1241e585dc767a49"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-carapattes",
+      "title": "Carapattes",
+      "era": "wakfu",
+      "location": "Royaume Chuchoku, intérieur de Grampar",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/carapattes/",
+        "https://methodwakfu.com/bien-debuter/niveau-171-245/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5233.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/414171ddbb70ac01ea28.webp",
+        "width": 108,
+        "height": 99,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 5684,
+        "sha256": "414171ddbb70ac01ea280fb0e3a2f6e7bf2733ec5d9ff920e26c930f7bb5931d"
+      },
+      "monsters": [
+        {
+          "id": 5232,
+          "name": "Dragonorrhée",
+          "source": "https://wakfulabs.com/dungeons/carapattes/#mina-5232",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5232.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/c7add9d475532ff766c7.webp",
+            "width": 81,
+            "height": 86,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 4246,
+            "sha256": "c7add9d475532ff766c7f75e4ec5aa6ed76c5f02fadb0087b6e1d01294bcc221"
+          }
+        },
+        {
+          "id": 5233,
+          "name": "Caméléhombre",
+          "source": "https://wakfulabs.com/dungeons/carapattes/#mina-5233",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5233.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/414171ddbb70ac01ea28.webp",
+            "width": 108,
+            "height": 99,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 5684,
+            "sha256": "414171ddbb70ac01ea280fb0e3a2f6e7bf2733ec5d9ff920e26c930f7bb5931d"
+          }
+        },
+        {
+          "id": 5234,
+          "name": "Torturbulent",
+          "source": "https://wakfulabs.com/dungeons/carapattes/#mina-5234",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5234.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/1dec278ae3aefc7d18f3.webp",
+            "width": 113,
+            "height": 119,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 5502,
+            "sha256": "1dec278ae3aefc7d18f3a257187c3e670459f98a71eb63144fb0906229412f69"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-cagnardeurs",
+      "title": "Cagnardeurs",
+      "era": "wakfu",
+      "location": "Osamosa, Aile Aride",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/cagnardeurs/",
+        "https://methodwakfu.com/bien-debuter/niveau-171-245/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5173.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/de668bf6690c80c76de3.webp",
+        "width": 127,
+        "height": 131,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 6724,
+        "sha256": "de668bf6690c80c76de30aba1874c1337b7373b7b704e83269c9736c9ee08567"
+      },
+      "monsters": [
+        {
+          "id": 5173,
+          "name": "Castorbital",
+          "source": "https://wakfulabs.com/dungeons/cagnardeurs/#mina-5173",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5173.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/de668bf6690c80c76de3.webp",
+            "width": 127,
+            "height": 131,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 6724,
+            "sha256": "de668bf6690c80c76de30aba1874c1337b7373b7b704e83269c9736c9ee08567"
+          }
+        },
+        {
+          "id": 5174,
+          "name": "Tatourbillon",
+          "source": "https://wakfulabs.com/dungeons/cagnardeurs/#mina-5174",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5174.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/f7548bcb10f652c5954b.webp",
+            "width": 90,
+            "height": 102,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 4366,
+            "sha256": "f7548bcb10f652c5954bc7b200c9b642ae61a56a20df0cf43f180c8a311ba8f5"
+          }
+        },
+        {
+          "id": 5175,
+          "name": "Carabajoie",
+          "source": "https://wakfulabs.com/dungeons/cagnardeurs/#mina-5175",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5175.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/e1c50ca37e69d7fd9dad.webp",
+            "width": 81,
+            "height": 61,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 3086,
+            "sha256": "e1c50ca37e69d7fd9dad1afd4b4bd753f9793ff400c5be4ef91edb47d7d9434c"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-vandalienes",
+      "title": "Vandaliénés",
+      "era": "wakfu",
+      "location": "Osamosa, Forêt Dorsale",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-vandalienes/",
+        "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-3/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5167.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/16d8dbfa1bae00e64bc4.webp",
+        "width": 140,
+        "height": 176,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 10788,
+        "sha256": "16d8dbfa1bae00e64bc47180cb756585ce73101a076cfdfc5356e42bf2a3756b"
+      },
+      "monsters": [
+        {
+          "id": 5167,
+          "name": "Boiseux",
+          "source": "https://wakfulabs.com/dungeons/donjon-vandalienes/#mina-5167",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5167.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/16d8dbfa1bae00e64bc4.webp",
+            "width": 140,
+            "height": 176,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 10788,
+            "sha256": "16d8dbfa1bae00e64bc47180cb756585ce73101a076cfdfc5356e42bf2a3756b"
+          }
+        },
+        {
+          "id": 5168,
+          "name": "Uto-pic",
+          "source": "https://wakfulabs.com/dungeons/donjon-vandalienes/#mina-5168",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5168.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/d7b9c2603c7599735259.webp",
+            "width": 129,
+            "height": 135,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 9658,
+            "sha256": "d7b9c2603c7599735259106131fbd18e30d0cf1f22504e5c1ff62d9ec97d0cc7"
+          }
+        },
+        {
+          "id": 5169,
+          "name": "Assassinge",
+          "source": "https://wakfulabs.com/dungeons/donjon-vandalienes/#mina-5169",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5169.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/175a5a714505371949d5.webp",
+            "width": 66,
+            "height": 91,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 3414,
+            "sha256": "175a5a714505371949d54a8a9e4fabf2fdcab5ae0bc05c4dcdc8d9dd732c9483"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-toundrasoirs",
+      "title": "Toundrasoirs",
+      "era": "wakfu",
+      "location": "Osamosa, Aile Glaciaire",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/toundrasoirs/",
+        "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-3/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5185.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/42d7da7a09fa9f352b8b.webp",
+        "width": 167,
+        "height": 164,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 10488,
+        "sha256": "42d7da7a09fa9f352b8bf290945b22d124a8337b11d6525a50b8e4c21fe579dd"
+      },
+      "monsters": [
+        {
+          "id": 5185,
+          "name": "Tigris",
+          "source": "https://wakfulabs.com/dungeons/toundrasoirs/#mina-5185",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5185.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/42d7da7a09fa9f352b8b.webp",
+            "width": 167,
+            "height": 164,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 10488,
+            "sha256": "42d7da7a09fa9f352b8bf290945b22d124a8337b11d6525a50b8e4c21fe579dd"
+          }
+        },
+        {
+          "id": 5186,
+          "name": "Loupin",
+          "source": "https://wakfulabs.com/dungeons/toundrasoirs/#mina-5186",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5186.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/da1859d322a2617a01e3.webp",
+            "width": 156,
+            "height": 133,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 8912,
+            "sha256": "da1859d322a2617a01e32fc22c83d808573af71fc02303c84768e15ce90ef884"
+          }
+        },
+        {
+          "id": 5187,
+          "name": "Renard Valo",
+          "source": "https://wakfulabs.com/dungeons/toundrasoirs/#mina-5187",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5187.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/7a6082a20959dc1e0bce.webp",
+            "width": 79,
+            "height": 78,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 3288,
+            "sha256": "7a6082a20959dc1e0bce57f4e06bc139794ee7dcb33fe6d06d751a52cd28ee6c"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-crustargneux",
+      "title": "Crustargneux",
+      "era": "wakfu",
+      "location": "Osamosa, Rivage Caudal",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-crustargneux/",
+        "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-3/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5180.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/6b974d533fa1b34f0c49.webp",
+        "width": 176,
+        "height": 202,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 13344,
+        "sha256": "6b974d533fa1b34f0c49298e9788162fb275ff586fb336feb205d86e7fd5bfff"
+      },
+      "monsters": [
+        {
+          "id": 5179,
+          "name": "Cwabotteur",
+          "source": "https://wakfulabs.com/dungeons/donjon-crustargneux/#mina-5179",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5179.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/3343d7e50f1e08c494f6.webp",
+            "width": 110,
+            "height": 86,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 4722,
+            "sha256": "3343d7e50f1e08c494f6c0460f706beb34f0c1469b6e5b029bf0826f730ffbd0"
+          }
+        },
+        {
+          "id": 5180,
+          "name": "Pincision",
+          "source": "https://wakfulabs.com/dungeons/donjon-crustargneux/#mina-5180",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5180.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/6b974d533fa1b34f0c49.webp",
+            "width": 176,
+            "height": 202,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 13344,
+            "sha256": "6b974d533fa1b34f0c49298e9788162fb275ff586fb336feb205d86e7fd5bfff"
+          }
+        },
+        {
+          "id": 5181,
+          "name": "Pinsulaire",
+          "source": "https://wakfulabs.com/dungeons/donjon-crustargneux/#mina-5181",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5181.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/8c0d24f50b6021fdd368.webp",
+            "width": 115,
+            "height": 131,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 8128,
+            "sha256": "8c0d24f50b6021fdd368c5dfb117d79e5960198e5e3d433b260db76dc25a6f31"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-primassifs",
+      "title": "Primassifs",
+      "era": "wakfu",
+      "location": "Île des brumes, Cosmo Canyon",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-primassifs/",
+        "https://methodwakfu.com/quetes/annexes/quetes-dofus-primordiaux/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5629.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/d3b76f0ff73037322d60.webp",
+        "width": 131,
+        "height": 197,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 9894,
+        "sha256": "d3b76f0ff73037322d6088a6609be7af81c236b4e8052bfbaae9756eaeabf7b5"
+      },
+      "monsters": [
+        {
+          "id": 5629,
+          "name": "Teralonyx",
+          "source": "https://wakfulabs.com/dungeons/donjon-primassifs/#mina-5629",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5629.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/d3b76f0ff73037322d60.webp",
+            "width": 131,
+            "height": 197,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 9894,
+            "sha256": "d3b76f0ff73037322d6088a6609be7af81c236b4e8052bfbaae9756eaeabf7b5"
+          }
+        },
+        {
+          "id": 5630,
+          "name": "Terronite",
+          "source": "https://wakfulabs.com/dungeons/donjon-primassifs/#mina-5630",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5630.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/8d540353107474e01ee0.webp",
+            "width": 137,
+            "height": 224,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 11426,
+            "sha256": "8d540353107474e01ee037a8ad4711c62000bb984d213b16a00b504b00c1ea65"
+          }
+        },
+        {
+          "id": 5631,
+          "name": "Rhinocéroc",
+          "source": "https://wakfulabs.com/dungeons/donjon-primassifs/#mina-5631",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5631.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/6d06a18a9689ecb9e078.webp",
+            "width": 171,
+            "height": 224,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 15438,
+            "sha256": "6d06a18a9689ecb9e078f8aa9f4d05a80c62fa32a7edf020628855038b68e0ed"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-savanastraux",
+      "title": "Savanastraux",
+      "era": "wakfu",
+      "location": "Île des brumes, Savane",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-savanastraux/",
+        "https://wakfulabs.com/quests/ile-des-brumes/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5636.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/1701432238440d7e87d0.webp",
+        "width": 192,
+        "height": 181,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 10440,
+        "sha256": "1701432238440d7e87d0462447998fbba0adf52eb6bda2b53610cfa5f6e6a7fb"
+      },
+      "monsters": [
+        {
+          "id": 5635,
+          "name": "Mâle luné",
+          "source": "https://wakfulabs.com/dungeons/donjon-savanastraux/#mina-5635",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5635.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/9c3cc7cd5e15943b2e3a.webp",
+            "width": 136,
+            "height": 109,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 6804,
+            "sha256": "9c3cc7cd5e15943b2e3a89443ebb257525845d2c2f4378f9af7e93fa323a5297"
+          }
+        },
+        {
+          "id": 5636,
+          "name": "Astrompe",
+          "source": "https://wakfulabs.com/dungeons/donjon-savanastraux/#mina-5636",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5636.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/1701432238440d7e87d0.webp",
+            "width": 192,
+            "height": 181,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 10440,
+            "sha256": "1701432238440d7e87d0462447998fbba0adf52eb6bda2b53610cfa5f6e6a7fb"
+          }
+        },
+        {
+          "id": 5637,
+          "name": "Chimère veilleuse",
+          "source": "https://wakfulabs.com/dungeons/donjon-savanastraux/#mina-5637",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5637.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/f77134ffd350d49ae7d0.webp",
+            "width": 153,
+            "height": 224,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 16960,
+            "sha256": "f77134ffd350d49ae7d002c6cd901a843a83f6f8cc0c6017e87ebb164a62b36d"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-ferociraptors",
+      "title": "Férociraptors",
+      "era": "wakfu",
+      "location": "Île des brumes, Forêt primaire",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-ferociraptors/",
+        "https://methodwakfu.com/quetes/annexes/quetes-dofus-primordiaux/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5623.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/8baffca8391d17ed559e.webp",
+        "width": 150,
+        "height": 187,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 11632,
+        "sha256": "8baffca8391d17ed559e289ce89824eeffa77e66e2a045b109dcc288e97aedeb"
+      },
+      "monsters": [
+        {
+          "id": 5623,
+          "name": "Vélociraptueur",
+          "source": "https://wakfulabs.com/dungeons/donjon-ferociraptors/#mina-5623",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5623.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/8baffca8391d17ed559e.webp",
+            "width": 150,
+            "height": 187,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 11632,
+            "sha256": "8baffca8391d17ed559e289ce89824eeffa77e66e2a045b109dcc288e97aedeb"
+          }
+        },
+        {
+          "id": 5624,
+          "name": "Nabuchodonosaur",
+          "source": "https://wakfulabs.com/dungeons/donjon-ferociraptors/#mina-5624",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5624.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/f757d700a4132743b175.webp",
+            "width": 159,
+            "height": 190,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 12732,
+            "sha256": "f757d700a4132743b175fee694c9797513548e18b06806de6008f798d6e52bab"
+          }
+        },
+        {
+          "id": 5625,
+          "name": "Avalodon",
+          "source": "https://wakfulabs.com/dungeons/donjon-ferociraptors/#mina-5625",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5625.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/7f8f278104b357bbe1ce.webp",
+            "width": 156,
+            "height": 224,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 11976,
+            "sha256": "7f8f278104b357bbe1ce4d9c4d75bdb3edbc01b44cdb3c72597c8f3cd20822fc"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-machines-de-nox",
+      "title": "Machines de Nox",
+      "era": "wakfu",
+      "location": "Île des brumes, Désolation des Grouilleux",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-machines-de-nox/",
+        "https://wakfu.fandom.com/wiki/Misty_Isle_(Main_Questline)"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5647.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/9342a4333754ce2dbf64.webp",
+        "width": 204,
+        "height": 224,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 16940,
+        "sha256": "9342a4333754ce2dbf64fc95b94c0266c1121430ef589c222b966f82440b2173"
+      },
+      "monsters": [
+        {
+          "id": 5647,
+          "name": "Noxus IV",
+          "source": "https://wakfulabs.com/dungeons/donjon-machines-de-nox/#mina-5647",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5647.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/9342a4333754ce2dbf64.webp",
+            "width": 204,
+            "height": 224,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 16940,
+            "sha256": "9342a4333754ce2dbf64fc95b94c0266c1121430ef589c222b966f82440b2173"
+          }
+        },
+        {
+          "id": 5648,
+          "name": "Noxilte",
+          "source": "https://wakfulabs.com/dungeons/donjon-machines-de-nox/#mina-5648",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5648.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/4c4c18fe6911227acab3.webp",
+            "width": 148,
+            "height": 218,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 9078,
+            "sha256": "4c4c18fe6911227acab305c3aa1f7beb3758db0d72277837b6bc7eea57b2591c"
+          }
+        },
+        {
+          "id": 5649,
+          "name": "Noxelanste",
+          "source": "https://wakfulabs.com/dungeons/donjon-machines-de-nox/#mina-5649",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5649.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/260a60eb91ab5bf3ce6a.webp",
+            "width": 207,
+            "height": 193,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 11976,
+            "sha256": "260a60eb91ab5bf3ce6a8448f8cb6cff7b3a82ee6dd693db726d7b6dee645ef3"
+          }
+        }
+      ]
+    },
+    {
+      "key": "bwork",
+      "title": "Bwork",
+      "era": "wakfu",
+      "location": "Île des brumes, Marécages Bwork",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-clan-de-bworkana/",
+        "https://wakfu.wiki.gg/wiki/Misty_Isle_(questline)"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5642.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/0acbb976074f728c7152.webp",
+        "width": 146,
+        "height": 195,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 11386,
+        "sha256": "0acbb976074f728c71521d33ccab8f709496afe0998256a0d1d9457da9e1eb20"
+      },
+      "monsters": [
+        {
+          "id": 5642,
+          "name": "Big Mama Bwork",
+          "source": "https://wakfulabs.com/dungeons/donjon-clan-de-bworkana/#mina-5642",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5642.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/0acbb976074f728c7152.webp",
+            "width": 146,
+            "height": 195,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 11386,
+            "sha256": "0acbb976074f728c71521d33ccab8f709496afe0998256a0d1d9457da9e1eb20"
+          }
+        },
+        {
+          "id": 5643,
+          "name": "Vieillarde Bwork",
+          "source": "https://wakfulabs.com/dungeons/donjon-clan-de-bworkana/#mina-5643",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5643.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/542fbd2d1c3347adcc4e.webp",
+            "width": 163,
+            "height": 150,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 10672,
+            "sha256": "542fbd2d1c3347adcc4e1376cfd0dddd3299c03536abeede0c8b2cf72728963d"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-blerox",
+      "title": "Blérox",
+      "era": "wakfu",
+      "location": "Mont Zinit, Haut Flanc",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/taniere-des-blerox/",
+        "https://methodwakfu.com/pvm/taniere-des-blerox/",
+        "https://methodwakfu.com/quetes/principales/zinit-deuxieme-partie/",
+        "https://wakfu.wiki.gg/wiki/Mount_Zinit_-_Chapter_2"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-4204.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/9781f20a686d53ac80d1.webp",
+        "width": 154,
+        "height": 149,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 8718,
+        "sha256": "9781f20a686d53ac80d1a3a8fa0c15959c6984b312d2367cebd6a878ecaf82f2"
+      },
+      "monsters": [
+        {
+          "id": 4203,
+          "name": "Fouirox",
+          "source": "https://wakfulabs.com/dungeons/taniere-des-blerox/#mina-4203",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-4203.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/4111810b11ccbb250b08.webp",
+            "width": 131,
+            "height": 124,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 7276,
+            "sha256": "4111810b11ccbb250b086c2410c4ad27f03d10a7984104a1fae024d0218e2e64"
+          }
+        },
+        {
+          "id": 4204,
+          "name": "Blérage",
+          "source": "https://wakfulabs.com/dungeons/taniere-des-blerox/#mina-4204",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-4204.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/9781f20a686d53ac80d1.webp",
+            "width": 154,
+            "height": 149,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 8718,
+            "sha256": "9781f20a686d53ac80d1a3a8fa0c15959c6984b312d2367cebd6a878ecaf82f2"
+          }
+        },
+        {
+          "id": 4205,
+          "name": "Blérours",
+          "source": "https://wakfulabs.com/dungeons/taniere-des-blerox/#mina-4205",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-4205.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/765d5bb6e7da1bd406c8.webp",
+            "width": 137,
+            "height": 146,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 8654,
+            "sha256": "765d5bb6e7da1bd406c8c7801f6b9319f865ddb8c26416b569dd35458b5c3bc4"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-fleopards",
+      "title": "Fléopards",
+      "era": "wakfu",
+      "location": "Pandalousie, Forêt Calcinée",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/canyon-des-fleopards/",
+        "https://methodwakfu.com/pvm/donjons/canyon-des-fleopards/",
+        "https://methodwakfu.com/quetes/quetes-pandalousie-par-le-bambou-sacre/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5047.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/a3aba2669d83316850ac.webp",
+        "width": 179,
+        "height": 162,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 11014,
+        "sha256": "a3aba2669d83316850acb0180f5b3f3d2f7e6d0bdb187ffaa74416d1e740bda8"
+      },
+      "monsters": [
+        {
+          "id": 5047,
+          "name": "Fléroce",
+          "source": "https://wakfulabs.com/dungeons/canyon-des-fleopards/#mina-5047",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5047.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/a3aba2669d83316850ac.webp",
+            "width": 179,
+            "height": 162,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 11014,
+            "sha256": "a3aba2669d83316850acb0180f5b3f3d2f7e6d0bdb187ffaa74416d1e740bda8"
+          }
+        },
+        {
+          "id": 5048,
+          "name": "Flémard",
+          "source": "https://wakfulabs.com/dungeons/canyon-des-fleopards/#mina-5048",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5048.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/1ac8c17183a23c602cc6.webp",
+            "width": 77,
+            "height": 101,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 4342,
+            "sha256": "1ac8c17183a23c602cc6238d827f875eda763bb745df4c89273d6922e38f3b17"
+          }
+        },
+        {
+          "id": 5049,
+          "name": "Flétide",
+          "source": "https://wakfulabs.com/dungeons/canyon-des-fleopards/#mina-5049",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5049.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/8852eab6c7f647285fcc.webp",
+            "width": 224,
+            "height": 174,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 16196,
+            "sha256": "8852eab6c7f647285fcc1cd5ca87a994e298d0a8d736e48553ae411420498696"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-kannivores",
+      "title": "Kannivores",
+      "era": "wakfu",
+      "location": "Île de Moon, souterrains",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-des-kannivores/",
+        "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-moon/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-3862.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/e4da48c027ab22e3f755.webp",
+        "width": 193,
+        "height": 224,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 19054,
+        "sha256": "e4da48c027ab22e3f7553363f581357861f2f5a57068d3c38d0f6f681516974a"
+      },
+      "monsters": [
+        {
+          "id": 3861,
+          "name": "Phéromane",
+          "source": "https://wakfulabs.com/dungeons/donjon-des-kannivores/#mina-3861",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-3861.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/808d59215801beb6e94e.webp",
+            "width": 130,
+            "height": 224,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 10698,
+            "sha256": "808d59215801beb6e94e7765d442a0574b226b231d31e24ffa9c7450d29ddefd"
+          }
+        },
+        {
+          "id": 3862,
+          "name": "Dionatrape",
+          "source": "https://wakfulabs.com/dungeons/donjon-des-kannivores/#mina-3862",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-3862.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/e4da48c027ab22e3f755.webp",
+            "width": 193,
+            "height": 224,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 19054,
+            "sha256": "e4da48c027ab22e3f7553363f581357861f2f5a57068d3c38d0f6f681516974a"
+          }
+        },
+        {
+          "id": 3863,
+          "name": "Tropiliane",
+          "source": "https://wakfulabs.com/dungeons/donjon-des-kannivores/#mina-3863",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-3863.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/5941eac298fa88ea3359.webp",
+            "width": 105,
+            "height": 194,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 10106,
+            "sha256": "5941eac298fa88ea335947104f47bd8d318faf08be5cb844ab89ddef3e9b4d14"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-poisseux-abyssaux",
+      "title": "Poisseux abyssaux",
+      "era": "wakfu",
+      "location": "Ereboria, Prison maritime",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-poisseux-abyssaux/",
+        "https://methodwakfu.com/quetes/annexes/quetes-ereboria-mdc/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5392.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/dcd19f08bbe76d9a591e.webp",
+        "width": 118,
+        "height": 143,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 6602,
+        "sha256": "dcd19f08bbe76d9a591ec34d5853df52a7f198bfe75215d7f0b17ae799b669d7"
+      },
+      "monsters": [
+        {
+          "id": 5391,
+          "name": "Petit-poisseux",
+          "source": "https://wakfulabs.com/dungeons/donjon-poisseux-abyssaux/#mina-5391",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5391.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/4625588200eef25635ac.webp",
+            "width": 70,
+            "height": 93,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 3886,
+            "sha256": "4625588200eef25635accf1c96883017c81f0a86c39fb7b3db98dc1682c7e814"
+          }
+        },
+        {
+          "id": 5392,
+          "name": "Cogneur abyssal",
+          "source": "https://wakfulabs.com/dungeons/donjon-poisseux-abyssaux/#mina-5392",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5392.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/dcd19f08bbe76d9a591e.webp",
+            "width": 118,
+            "height": 143,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 6602,
+            "sha256": "dcd19f08bbe76d9a591ec34d5853df52a7f198bfe75215d7f0b17ae799b669d7"
+          }
+        },
+        {
+          "id": 5393,
+          "name": "Assassirène",
+          "source": "https://wakfulabs.com/dungeons/donjon-poisseux-abyssaux/#mina-5393",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5393.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/8cc49484330745fa80e7.webp",
+            "width": 86,
+            "height": 178,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 6350,
+            "sha256": "8cc49484330745fa80e74bf5ecb07f0026eb33201266496007d72fd902955558"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-tropikes",
+      "title": "Tropikes",
+      "era": "wakfu",
+      "location": "Île de Moon, Plage de Moon",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-des-tropikes/",
+        "https://methodwakfu.com/quetes/annexes/quetes-boss-ultime/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-3860.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/69c6eaf033934ee55729.webp",
+        "width": 164,
+        "height": 202,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 11658,
+        "sha256": "69c6eaf033934ee55729aae2e8b0ba1bec03e3f18f8ed7e4ac9a5bdf559de06d"
+      },
+      "monsters": [
+        {
+          "id": 3858,
+          "name": "Psykoko",
+          "source": "https://wakfulabs.com/dungeons/donjon-des-tropikes/#mina-3858",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-3858.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/82d14909dc8ee3292b8c.webp",
+            "width": 105,
+            "height": 123,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 7602,
+            "sha256": "82d14909dc8ee3292b8c88cc207593e18a7895aae30656c930ae81f96d9e4de0"
+          }
+        },
+        {
+          "id": 3859,
+          "name": "Kokolérik",
+          "source": "https://wakfulabs.com/dungeons/donjon-des-tropikes/#mina-3859",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-3859.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/eea3357daca309c298a0.webp",
+            "width": 115,
+            "height": 224,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 11974,
+            "sha256": "eea3357daca309c298a0f0e73b26ff92d8daa6c5471f6680ebb071397136452f"
+          }
+        },
+        {
+          "id": 3860,
+          "name": "Kokolosse",
+          "source": "https://wakfulabs.com/dungeons/donjon-des-tropikes/#mina-3860",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-3860.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/69c6eaf033934ee55729.webp",
+            "width": 164,
+            "height": 202,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 11658,
+            "sha256": "69c6eaf033934ee55729aae2e8b0ba1bec03e3f18f8ed7e4ac9a5bdf559de06d"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-steamers-ereboria",
+      "title": "Steamers d’Ereboria",
+      "era": "wakfu",
+      "location": "Ereboria, Mine néo-Sufokienne",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-steamers/",
+        "https://methodwakfu.com/pvm/donjons/donjon-steamers/",
+        "https://methodwakfu.com/quetes/annexes/quetes-ereboria-mdc/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5398.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/b73e36643644559926f6.webp",
+        "width": 212,
+        "height": 223,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 14592,
+        "sha256": "b73e36643644559926f6125ed8e8a839ea95a5c12338a76e05c44ac14f7cf578"
+      },
+      "monsters": [
+        {
+          "id": 5397,
+          "name": "Mékano",
+          "source": "https://wakfulabs.com/dungeons/donjon-steamers/#mina-5397",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5397.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/ba8a8584498cbefada40.webp",
+            "width": 101,
+            "height": 182,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 7498,
+            "sha256": "ba8a8584498cbefada4009296a123bc826d6a5c97cc109e1d0872d13aa039e78"
+          }
+        },
+        {
+          "id": 5398,
+          "name": "Artilleur d'élite",
+          "source": "https://wakfulabs.com/dungeons/donjon-steamers/#mina-5398",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5398.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/b73e36643644559926f6.webp",
+            "width": 212,
+            "height": 223,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 14592,
+            "sha256": "b73e36643644559926f6125ed8e8a839ea95a5c12338a76e05c44ac14f7cf578"
+          }
+        },
+        {
+          "id": 5399,
+          "name": "Unité stasificatrice",
+          "source": "https://wakfulabs.com/dungeons/donjon-steamers/#mina-5399",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5399.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/19567565af6d560df68f.webp",
+            "width": 209,
+            "height": 171,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 15116,
+            "sha256": "19567565af6d560df68f2107d4244f8be75aed542f9d251c36d13a9a5ad9e576"
+          }
+        }
+      ]
+    },
+    {
+      "key": "famille-sableopteres",
+      "title": "Sabléoptères",
+      "era": "wakfu",
+      "location": "Île des Wabbits, Cawotte Ensablée",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/ruche-mere-sableoptere/",
+        "https://wakfulabs.com/quests/ile-des-wabbits/"
+      ],
+      "illustration": {
+        "image": "/assets/bestiaire/varietes/wakfu-5475.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/e1b8a733fa763a22dfe9.webp",
+        "width": 168,
+        "height": 139,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 9050,
+        "sha256": "e1b8a733fa763a22dfe92228ddf93b02a67eefac91c965f29f4366967c2128e9"
+      },
+      "monsters": [
+        {
+          "id": 5475,
+          "name": "Mantueuse",
+          "source": "https://wakfulabs.com/dungeons/ruche-mere-sableoptere/#mina-5475",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5475.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/e1b8a733fa763a22dfe9.webp",
+            "width": 168,
+            "height": 139,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 9050,
+            "sha256": "e1b8a733fa763a22dfe92228ddf93b02a67eefac91c965f29f4366967c2128e9"
+          }
+        },
+        {
+          "id": 5476,
+          "name": "Scaravageur",
+          "source": "https://wakfulabs.com/dungeons/ruche-mere-sableoptere/#mina-5476",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5476.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/c59ae776b5b8616fa2ed.webp",
+            "width": 209,
+            "height": 224,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 16878,
+            "sha256": "c59ae776b5b8616fa2ed995f9b12544de25532e07439580184d696b7f51c328f"
+          }
+        },
+        {
+          "id": 5477,
+          "name": "Pillheurt",
+          "source": "https://wakfulabs.com/dungeons/ruche-mere-sableoptere/#mina-5477",
+          "illustration": {
+            "image": "/assets/bestiaire/varietes/wakfu-5477.webp",
+            "sourceImage": "https://wakfulabs.com/game-art/creature-poses/14638f3f777d91ab6172.webp",
+            "width": 209,
+            "height": 224,
+            "alpha": true,
+            "format": "webp",
+            "bytes": 21516,
+            "sha256": "14638f3f777d91ab6172e37f8bc4284d4243defa3f4d4a933300814906f8a211"
+          }
+        }
+      ]
+    }
+  ],
+  "bosses": [
+    {
+      "key": "boss-flaque-royale",
+      "title": "Flaque Royale",
+      "era": "wakfu",
+      "location": "Montagne des Flaqueux",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-flaqueux/"
+      ],
+      "monster": {
+        "id": 4720,
+        "source": "https://wakfulabs.com/dungeons/donjon-flaqueux/#mina-4720"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-4720.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/73bc8187d8c2fce6be96.webp",
+        "width": 61,
+        "height": 77,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 3480,
+        "sha256": "73bc8187d8c2fce6be96bd8817800d40dff5288aec14616f77f7d7eca3d4cda5"
+      }
+    },
+    {
+      "key": "boss-smarillion",
+      "title": "Smarillion",
+      "era": "wakfu",
+      "location": "Bas Flanc, Caverne Smarrante",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/caverne-smarrante/"
+      ],
+      "monster": {
+        "id": 4231,
+        "source": "https://wakfulabs.com/dungeons/caverne-smarrante/#mina-4231"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-4231.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/8cb32f818f973460beb7.webp",
+        "width": 96,
+        "height": 110,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 5606,
+        "sha256": "8cb32f818f973460beb7085e5272c201ec1163d0c4854fb95119a92c3b8c9445"
+      }
+    },
+    {
+      "key": "boss-maitre-chuchoku",
+      "title": "Maître Chuchoku",
+      "era": "wakfu",
+      "location": "Royaume Chuchoku, Chuchoplaine",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/chuchobase/"
+      ],
+      "monster": {
+        "id": 2100,
+        "source": "https://wakfulabs.com/dungeons/chuchobase/#mina-2100"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-2100.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/c8fcb76bd239dcaea6e7.webp",
+        "width": 107,
+        "height": 168,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 8946,
+        "sha256": "c8fcb76bd239dcaea6e752a49c67faf3bd37fee2088116e9bc75687846ee7013"
+      }
+    },
+    {
+      "key": "boss-maman-gerbouille",
+      "title": "Maman Gerbouille",
+      "era": "wakfu",
+      "location": "Galeries des Gerbouilles",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-gerbouille/"
+      ],
+      "monster": {
+        "id": 5131,
+        "source": "https://wakfulabs.com/dungeons/donjon-gerbouille/#mina-5131"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5131.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/b7e60b8b51718b333fca.webp",
+        "width": 192,
+        "height": 203,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 13050,
+        "sha256": "b7e60b8b51718b333fca2e7ee3868ab1e2e4650e3b36d57eadcb1dca435657ce"
+      }
+    },
+    {
+      "key": "boss-granduk-hibourg",
+      "title": "Granduk Hibourg",
+      "era": "wakfu",
+      "location": "Forêt Déforestée, Usine Hibourg",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/usine-hibourg/"
+      ],
+      "monster": {
+        "id": 5137,
+        "source": "https://wakfulabs.com/dungeons/usine-hibourg/#mina-5137"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5137.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/31c8e67b90a1bc058052.webp",
+        "width": 179,
+        "height": 224,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 15166,
+        "sha256": "31c8e67b90a1bc05805244a5b2abd6fef54059825a608eb7bdb80d661f27bda4"
+      }
+    },
+    {
+      "key": "boss-bilby-queen",
+      "title": "Bilby Queen",
+      "era": "wakfu",
+      "location": "Bilbyza, Costa del Gelax",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/larene-dansante/"
+      ],
+      "monster": {
+        "id": 2469,
+        "source": "https://wakfulabs.com/dungeons/larene-dansante/#mina-2469"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-2469.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/aa34409df692bf09a4b0.webp",
+        "width": 180,
+        "height": 224,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 15960,
+        "sha256": "aa34409df692bf09a4b0f5d8c863a3725db55674ebe30c1009e861f2f1c6b91d"
+      }
+    },
+    {
+      "key": "boss-telob-le-champmane",
+      "title": "Telob le Champmane",
+      "era": "wakfu",
+      "location": "Saharach, Fungopée",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/noirespore/",
+        "https://methodwakfu.com/bien-debuter/niveau-96-170/"
+      ],
+      "monster": {
+        "id": 2977,
+        "source": "https://wakfulabs.com/dungeons/noirespore/#mina-2977"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-2977.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/9c3b9100c6a1164b8723.webp",
+        "width": 201,
+        "height": 224,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 15086,
+        "sha256": "9c3b9100c6a1164b8723488d7f77c0a6c7f9b5a32f88f695cf4a864850d39b70"
+      }
+    },
+    {
+      "key": "boss-vaal-enthia",
+      "title": "Vaal'Enthia, Reine-démone",
+      "era": "wakfu",
+      "location": "Shukrute, Donjon Phytomorphes",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-phytomorphes/"
+      ],
+      "monster": {
+        "id": 5277,
+        "source": "https://wakfulabs.com/dungeons/donjon-phytomorphes/#mina-5277"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5277.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/e53805720b8cf34b051d.webp",
+        "width": 120,
+        "height": 224,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 13294,
+        "sha256": "e53805720b8cf34b051d2f72440fd1745e4c6daaf24a9773eeac702bc069e306"
+      }
+    },
+    {
+      "key": "boss-ar-nan",
+      "title": "Ar'Nan, Augure du néant",
+      "era": "wakfu",
+      "location": "Shukrute, Donjon Vidéants",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-videants/"
+      ],
+      "monster": {
+        "id": 5283,
+        "source": "https://wakfulabs.com/dungeons/donjon-videants/#mina-5283"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5283.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/6e54df0003bc07bbb596.webp",
+        "width": 146,
+        "height": 224,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 18218,
+        "sha256": "6e54df0003bc07bbb5968492915a8eb054b5fbaf79a64c6c0163fe615a90237a"
+      }
+    },
+    {
+      "key": "boss-crateros",
+      "title": "Cratéros, Bourreau de la fin",
+      "era": "wakfu",
+      "location": "Shukrute, Donjon Démhorribles",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-demhorribles/"
+      ],
+      "monster": {
+        "id": 5289,
+        "source": "https://wakfulabs.com/dungeons/donjon-demhorribles/#mina-5289"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5289.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/1b6e5d9a8317e749abdc.webp",
+        "width": 168,
+        "height": 207,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 13576,
+        "sha256": "1b6e5d9a8317e749abdc6bbcdb15bd7c1407b9b249558322e651ede1d26ee465"
+      }
+    },
+    {
+      "key": "boss-casse-cours",
+      "title": "Casse-Cours",
+      "era": "wakfu",
+      "location": "Royaume Chuchoku, Toundra",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-plantigardes/",
+        "https://methodwakfu.com/pvm/donjon-plantigardes/",
+        "https://methodwakfu.com/bien-debuter/niveau-171-245/"
+      ],
+      "monster": {
+        "id": 5241,
+        "source": "https://wakfulabs.com/dungeons/donjon-plantigardes/#mina-5241"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5241.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/786f0b04d450338f1964.webp",
+        "width": 166,
+        "height": 223,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 11526,
+        "sha256": "786f0b04d450338f1964e81254f2c8d46316284b9a6475f395a4e7ac26a4f147"
+      }
+    },
+    {
+      "key": "boss-tortumulte",
+      "title": "Tortumulte",
+      "era": "wakfu",
+      "location": "Royaume Chuchoku, intérieur de Grampar",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/carapattes/",
+        "https://methodwakfu.com/bien-debuter/niveau-171-245/"
+      ],
+      "monster": {
+        "id": 5235,
+        "source": "https://wakfulabs.com/dungeons/carapattes/#mina-5235"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5235.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/d033c07ee4269b39c94d.webp",
+        "width": 146,
+        "height": 147,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 8802,
+        "sha256": "d033c07ee4269b39c94d289c19a249d741f137f76b31bc9b8e88bdee589365a4"
+      }
+    },
+    {
+      "key": "boss-scorpietineur",
+      "title": "Scorpiétineur",
+      "era": "wakfu",
+      "location": "Osamosa, Aile Aride",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/cagnardeurs/",
+        "https://methodwakfu.com/bien-debuter/niveau-171-245/"
+      ],
+      "monster": {
+        "id": 5176,
+        "source": "https://wakfulabs.com/dungeons/cagnardeurs/#mina-5176"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5176.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/75cc1d2d9af3d411ff80.webp",
+        "width": 136,
+        "height": 182,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 8254,
+        "sha256": "75cc1d2d9af3d411ff808f92c779e5d4c9a1a29ba4906c8d07fc4e1070ebfb7d"
+      }
+    },
+    {
+      "key": "boss-phacochemar",
+      "title": "Phacochemar",
+      "era": "wakfu",
+      "location": "Osamosa, Forêt Dorsale",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-vandalienes/",
+        "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-3/"
+      ],
+      "monster": {
+        "id": 5170,
+        "source": "https://wakfulabs.com/dungeons/donjon-vandalienes/#mina-5170"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5170.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/d91a9f429d8f1ea37df6.webp",
+        "width": 218,
+        "height": 223,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 14594,
+        "sha256": "d91a9f429d8f1ea37df6a95908a952d336181ed0ca813b82a2c7ed513e033c06"
+      }
+    },
+    {
+      "key": "boss-bufflamboyant",
+      "title": "Bufflamboyant",
+      "era": "wakfu",
+      "location": "Osamosa, Aile Glaciaire",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/toundrasoirs/",
+        "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-3/"
+      ],
+      "monster": {
+        "id": 5188,
+        "source": "https://wakfulabs.com/dungeons/toundrasoirs/#mina-5188"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5188.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/e810e0d153626c7f4581.webp",
+        "width": 224,
+        "height": 203,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 16732,
+        "sha256": "e810e0d153626c7f4581f3fab37ba29c8d24d93a8ffcab3d28c3a514f0d00387"
+      }
+    },
+    {
+      "key": "boss-crustacerebro",
+      "title": "Crustacérébro",
+      "era": "wakfu",
+      "location": "Osamosa, Rivage Caudal",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-crustargneux/",
+        "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-3/"
+      ],
+      "monster": {
+        "id": 5182,
+        "source": "https://wakfulabs.com/dungeons/donjon-crustargneux/#mina-5182"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5182.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/1520f8ea513b41f74d0b.webp",
+        "width": 145,
+        "height": 169,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 10508,
+        "sha256": "1520f8ea513b41f74d0b70c08585a5f66f5406ea2e2b41ac17b120c0d0b80026"
+      }
+    },
+    {
+      "key": "boss-imagori",
+      "title": "Imagori",
+      "era": "wakfu",
+      "location": "Île des brumes, Cosmo Canyon",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-primassifs/",
+        "https://methodwakfu.com/quetes/annexes/quetes-dofus-primordiaux/"
+      ],
+      "monster": {
+        "id": 5632,
+        "source": "https://wakfulabs.com/dungeons/donjon-primassifs/#mina-5632"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5632.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/f063800600709c9ef701.webp",
+        "width": 224,
+        "height": 215,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 17688,
+        "sha256": "f063800600709c9ef70116ee2815b42bb02eb3de311d034970a8457051c44360"
+      }
+    },
+    {
+      "key": "boss-timo-le-possede",
+      "title": "Timö le possédé",
+      "era": "wakfu",
+      "location": "Île des brumes, Savane",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-savanastraux/",
+        "https://wakfulabs.com/quests/ile-des-brumes/",
+        "https://methodwakfu.com/quetes/annexes/quetes-dofus-primordiaux/"
+      ],
+      "monster": {
+        "id": 5638,
+        "source": "https://wakfulabs.com/dungeons/donjon-savanastraux/#mina-5638"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5638.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/733f8d51f17c673e94c6.webp",
+        "width": 130,
+        "height": 153,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 10206,
+        "sha256": "733f8d51f17c673e94c6893c11f006f934917b3a8ef6e38f3851dd68491cb781"
+      }
+    },
+    {
+      "key": "boss-fulgurosaure",
+      "title": "Fulgurosaure",
+      "era": "wakfu",
+      "location": "Île des brumes, Forêt primaire",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-ferociraptors/",
+        "https://methodwakfu.com/quetes/annexes/quetes-dofus-primordiaux/"
+      ],
+      "monster": {
+        "id": 5626,
+        "source": "https://wakfulabs.com/dungeons/donjon-ferociraptors/#mina-5626"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5626.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/dfdaf7295bd564e29284.webp",
+        "width": 216,
+        "height": 224,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 16522,
+        "sha256": "dfdaf7295bd564e29284204d298d84c17e4939ea7b791ca756b5d97e4346799c"
+      }
+    },
+    {
+      "key": "boss-protozortemps",
+      "title": "Protozortemps",
+      "era": "wakfu",
+      "location": "Île des brumes, Désolation des Grouilleux",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-machines-de-nox/",
+        "https://wakfu.fandom.com/wiki/Misty_Isle_(Main_Questline)"
+      ],
+      "monster": {
+        "id": 5650,
+        "source": "https://wakfulabs.com/dungeons/donjon-machines-de-nox/#mina-5650"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5650.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/85fa0bf48085c0d2dccb.webp",
+        "width": 212,
+        "height": 224,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 22344,
+        "sha256": "85fa0bf48085c0d2dccb1b171d84a43a0ff22339c003d48b53c96a98c2850c08"
+      }
+    },
+    {
+      "key": "boss-zulnara",
+      "title": "Zulnara, cheffe de guerre",
+      "era": "wakfu",
+      "location": "Île des brumes, Marécages Bwork",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-clan-de-bworkana/",
+        "https://wakfu.wiki.gg/wiki/Misty_Isle_(questline)"
+      ],
+      "monster": {
+        "id": 5644,
+        "source": "https://wakfulabs.com/dungeons/donjon-clan-de-bworkana/#mina-5644"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5644.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/afd7bc570cd8860dcbd4.webp",
+        "width": 143,
+        "height": 196,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 11242,
+        "sha256": "afd7bc570cd8860dcbd4444477527c331a23a1b3841ba510a46c461020731ddd"
+      }
+    },
+    {
+      "key": "boss-blerwitch-le-furax",
+      "title": "Blérwitch le Furax",
+      "era": "wakfu",
+      "location": "Mont Zinit, Haut Flanc",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/taniere-des-blerox/",
+        "https://methodwakfu.com/pvm/taniere-des-blerox/",
+        "https://methodwakfu.com/quetes/principales/zinit-deuxieme-partie/",
+        "https://wakfu.wiki.gg/wiki/Mount_Zinit_-_Chapter_2"
+      ],
+      "monster": {
+        "id": 4318,
+        "source": "https://wakfulabs.com/dungeons/taniere-des-blerox/#mina-4318"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-4318.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/a50796177285477b640f.webp",
+        "width": 224,
+        "height": 183,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 16016,
+        "sha256": "a50796177285477b640fba6f46c1477acd4d7ce24cdf180d63a3e65a00779521"
+      }
+    },
+    {
+      "key": "boss-fleogre",
+      "title": "Fléogre",
+      "era": "wakfu",
+      "location": "Pandalousie, Forêt Calcinée",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/canyon-des-fleopards/",
+        "https://methodwakfu.com/pvm/donjons/canyon-des-fleopards/",
+        "https://methodwakfu.com/quetes/quetes-pandalousie-par-le-bambou-sacre/"
+      ],
+      "monster": {
+        "id": 5052,
+        "source": "https://wakfulabs.com/dungeons/canyon-des-fleopards/#mina-5052"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5052.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/af4c38eb9f558e814fb2.webp",
+        "width": 224,
+        "height": 210,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 15892,
+        "sha256": "af4c38eb9f558e814fb2ab208d65a08e4d36ca12c8726e0ce4ff1fdd2a63abf7"
+      }
+    },
+    {
+      "key": "boss-grozepine",
+      "title": "Grozépine",
+      "era": "wakfu",
+      "location": "Île de Moon, souterrains",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-des-kannivores/",
+        "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-moon/"
+      ],
+      "monster": {
+        "id": 3866,
+        "source": "https://wakfulabs.com/dungeons/donjon-des-kannivores/#mina-3866"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-3866.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/7c6d6387ea50a69d58b6.webp",
+        "width": 195,
+        "height": 224,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 20872,
+        "sha256": "7c6d6387ea50a69d58b664d56601978fa1e095127f1f9295b132cb0e7fa69b2a"
+      }
+    },
+    {
+      "key": "boss-raeliss",
+      "title": "Raeliss",
+      "era": "wakfu",
+      "location": "Ereboria, Prison maritime",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-poisseux-abyssaux/",
+        "https://methodwakfu.com/quetes/annexes/quetes-ereboria-mdc/"
+      ],
+      "monster": {
+        "id": 5394,
+        "source": "https://wakfulabs.com/dungeons/donjon-poisseux-abyssaux/#mina-5394"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5394.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/6553fc02af86bc3e9d57.webp",
+        "width": 224,
+        "height": 166,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 17476,
+        "sha256": "6553fc02af86bc3e9d5732a2aaa2fbdf0239925d5cf765ad889eca4c54059002"
+      }
+    },
+    {
+      "key": "boss-koko-le-nutt",
+      "title": "Koko le Nutt",
+      "era": "wakfu",
+      "location": "Île de Moon, Plage de Moon",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-des-tropikes/",
+        "https://methodwakfu.com/quetes/annexes/quetes-boss-ultime/",
+        "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-4/"
+      ],
+      "monster": {
+        "id": 3865,
+        "source": "https://wakfulabs.com/dungeons/donjon-des-tropikes/#mina-3865"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-3865.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/a5686a529539ea3bc6c8.webp",
+        "width": 183,
+        "height": 224,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 20176,
+        "sha256": "a5686a529539ea3bc6c805c54e4a4bdb25b7b9228c9bd8302ae7c95befe034d7"
+      }
+    },
+    {
+      "key": "boss-sir-comte-flex",
+      "title": "Sir Comte Flex",
+      "era": "wakfu",
+      "location": "Ereboria, Mine néo-Sufokienne",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/donjon-steamers/",
+        "https://methodwakfu.com/pvm/donjons/donjon-steamers/",
+        "https://methodwakfu.com/quetes/annexes/quetes-ereboria-mdc/"
+      ],
+      "monster": {
+        "id": 5400,
+        "source": "https://wakfulabs.com/dungeons/donjon-steamers/#mina-5400"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5400.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/5fe111a5c0e102b2725f.webp",
+        "width": 197,
+        "height": 224,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 21150,
+        "sha256": "5fe111a5c0e102b2725f54e71979726084f3ef4e792594df6ad774b3ea56e68c"
+      }
+    },
+    {
+      "key": "boss-bombyxolite-endopterygote",
+      "title": "Bombyxolite endoptérygote",
+      "era": "wakfu",
+      "location": "Île des Wabbits, Cawotte Ensablée",
+      "narrativeSources": [
+        "https://wakfulabs.com/dungeons/ruche-mere-sableoptere/",
+        "https://wakfulabs.com/quests/ile-des-wabbits/"
+      ],
+      "monster": {
+        "id": 5478,
+        "source": "https://wakfulabs.com/dungeons/ruche-mere-sableoptere/#mina-5478"
+      },
+      "illustration": {
+        "image": "/assets/bestiaire/boss/wakfu-5478.webp",
+        "sourceImage": "https://wakfulabs.com/game-art/creature-poses/674ebda90d107fcca56b.webp",
+        "width": 82,
+        "height": 96,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 4086,
+        "sha256": "674ebda90d107fcca56b3d3bfe8adc297e37b08c6fbece5a3b3bd2ee5c9e97bd"
+      }
+    }
+  ],
+  "geographyNote": "Pour les Plantigardes et Carapattes, les localisations du Royaume Chuchoku sont retenues après recoupement avec MethodWakfu ; les en-têtes Pandalucie de certains guides ne sont pas repris."
+}

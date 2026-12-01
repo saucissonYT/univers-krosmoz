@@ -1,0 +1,1047 @@
+{
+  "checkedAt": "2026-11-29",
+  "scope": "Trois boss DOFUS et variantes distinctes ajoutés aux familles existantes. Aucun monstre de quête.",
+  "duplicatePolicy": "Comparaison des noms, des fiches et des illustrations. Les images identiques déjà présentes sont laissées de côté, y compris les cas de partage avec un archimonstre ; ce partage ne prouve pas que les monstres sont identiques.",
+  "variants": [
+    {
+      "id": 6900,
+      "name": "Gobichon",
+      "family": "gobelins",
+      "page": "https://dofusdb.fr/fr/database/monsters/6900",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1180.png",
+        "image": "/assets/bestiaire/varietes/dofus-6900.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 9158,
+        "sha256": "ea32e813eda58f3f55d494c590b5b3802711a9a720888bd61df5aa57d79480a7"
+      }
+    },
+    {
+      "id": 6901,
+      "name": "Gobaliste",
+      "family": "gobelins",
+      "page": "https://dofusdb.fr/fr/database/monsters/6901",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/2277.png",
+        "image": "/assets/bestiaire/varietes/dofus-6901.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 10484,
+        "sha256": "1064e353fb1640788ac3e8d9c152e2b98178adcbb00b34b90369576977a0f84d"
+      }
+    },
+    {
+      "id": 6902,
+      "name": "Gobaladée",
+      "family": "gobelins",
+      "page": "https://dofusdb.fr/fr/database/monsters/6902",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/2278.png",
+        "image": "/assets/bestiaire/varietes/dofus-6902.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 9992,
+        "sha256": "ab6f27f3a7549510a82fdc9597256bdc67d0ab0439206ad8245d65bc015495c0"
+      }
+    },
+    {
+      "id": 2935,
+      "name": "Marôdeur",
+      "family": "gobelins",
+      "page": "https://dofusdb.fr/fr/database/monsters/2935",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/830.png",
+        "image": "/assets/bestiaire/varietes/dofus-2935.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 5410,
+        "sha256": "396a7ecc7481b1f7440dc41bb56524fd2a589ad2130047d4c16621f089701709"
+      }
+    },
+    {
+      "id": 2936,
+      "name": "Perkü",
+      "family": "gobelins",
+      "page": "https://dofusdb.fr/fr/database/monsters/2936",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/831.png",
+        "image": "/assets/bestiaire/varietes/dofus-2936.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 8888,
+        "sha256": "55b8f02f44c95f0a409966e9bc9d65f9ac3c3f12bc52fbed49df6287dfc652bf"
+      }
+    },
+    {
+      "id": 2937,
+      "name": "Courtilieur",
+      "family": "gobelins",
+      "page": "https://dofusdb.fr/fr/database/monsters/2937",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/832.png",
+        "image": "/assets/bestiaire/varietes/dofus-2937.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 7760,
+        "sha256": "6ec8200bc3d4445379bcef5500c7eb1ec4c7280393150fe329002e63de6088f3"
+      }
+    },
+    {
+      "id": 5807,
+      "name": "Kashkaille",
+      "family": "crocodaille",
+      "page": "https://dofusdb.fr/fr/database/monsters/5807",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1904.png",
+        "image": "/assets/bestiaire/varietes/dofus-5807.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 8902,
+        "sha256": "9ea729581a0c67df372d73c176b4af5578fc82c20131e0d7e12f9ce9994125e3"
+      }
+    },
+    {
+      "id": 5808,
+      "name": "Voapah",
+      "family": "crocodaille",
+      "page": "https://dofusdb.fr/fr/database/monsters/5808",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1905.png",
+        "image": "/assets/bestiaire/varietes/dofus-5808.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 9938,
+        "sha256": "bdd079eb8d71cfe0f550182379b4396b842a59fa2a705118cd4672e9948f4c1c"
+      }
+    },
+    {
+      "id": 5809,
+      "name": "Caïguille",
+      "family": "crocodaille",
+      "page": "https://dofusdb.fr/fr/database/monsters/5809",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1906.png",
+        "image": "/assets/bestiaire/varietes/dofus-5809.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 10404,
+        "sha256": "d210fe1ee9bb32cc7fdda029e14908164ebe11e48bc5a45ce823b80965ab63b3"
+      }
+    },
+    {
+      "id": 5810,
+      "name": "Alashasss",
+      "family": "crocodaille",
+      "page": "https://dofusdb.fr/fr/database/monsters/5810",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1907.png",
+        "image": "/assets/bestiaire/varietes/dofus-5810.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 11158,
+        "sha256": "9b4b48c0d1a80c180973284a74c91390c0437e4c6a19b51b4b8ff2a399e8e24a"
+      }
+    },
+    {
+      "id": 5811,
+      "name": "Cronnibal",
+      "family": "crocodaille",
+      "page": "https://dofusdb.fr/fr/database/monsters/5811",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1908.png",
+        "image": "/assets/bestiaire/varietes/dofus-5811.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 9858,
+        "sha256": "e8c20a81a4170a77b1554e6e0f6f716c1aeb09edcd06856247d51b77a2120d1b"
+      }
+    },
+    {
+      "id": 5805,
+      "name": "Dragmatique",
+      "family": "dragoeuf",
+      "page": "https://dofusdb.fr/fr/database/monsters/5805",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1902.png",
+        "image": "/assets/bestiaire/varietes/dofus-5805.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 7388,
+        "sha256": "3ff93274584c991842ff1915efa1981edad396449abc8a77c087f382ef7156bf"
+      }
+    },
+    {
+      "id": 5820,
+      "name": "Dragoss Protéiforme",
+      "family": "dragoeuf",
+      "page": "https://dofusdb.fr/fr/database/monsters/5820",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1912.png",
+        "image": "/assets/bestiaire/varietes/dofus-5820.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 8702,
+        "sha256": "997e56df01215726e75799593598f6220581b1274929802de75fd2a5412bfa49"
+      }
+    },
+    {
+      "id": 4866,
+      "name": "Muloubard",
+      "family": "mulous",
+      "page": "https://dofusdb.fr/fr/database/monsters/4866",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1591.png",
+        "image": "/assets/bestiaire/varietes/dofus-4866.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 8060,
+        "sha256": "016022bb783f9adac509ef538926e62602daaa42f8c648c73b5451d1280a2cd4"
+      }
+    },
+    {
+      "id": 4867,
+      "name": "Cocholou",
+      "family": "mulous",
+      "page": "https://dofusdb.fr/fr/database/monsters/4867",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1592.png",
+        "image": "/assets/bestiaire/varietes/dofus-4867.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 7146,
+        "sha256": "f888039af8820df276ee3e2f07053cd9536161d66aa0188db567bc79bfc52805"
+      }
+    },
+    {
+      "id": 4868,
+      "name": "Mulounoké",
+      "family": "mulous",
+      "page": "https://dofusdb.fr/fr/database/monsters/4868",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1593.png",
+        "image": "/assets/bestiaire/varietes/dofus-4868.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 8694,
+        "sha256": "7733533cdde85fc6b7e9108a92f4c08a0e618653c92b9654515092a9d3b74ffd"
+      }
+    },
+    {
+      "id": 4869,
+      "name": "Mergranlou",
+      "family": "mulous",
+      "page": "https://dofusdb.fr/fr/database/monsters/4869",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1594.png",
+        "image": "/assets/bestiaire/varietes/dofus-4869.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 8970,
+        "sha256": "87c01150357a142e6c3710591d4450a0042a3883693a5b1fb3a26238443dfefe"
+      }
+    },
+    {
+      "id": 4538,
+      "name": "Troolligark",
+      "family": "trooll",
+      "page": "https://dofusdb.fr/fr/database/monsters/4538",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1458.png",
+        "image": "/assets/bestiaire/varietes/dofus-4538.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 7142,
+        "sha256": "e0128f3fa606d5bf78807b124bd5c63e469ece3432f0c1a0c6fe5c963c4e1d37"
+      }
+    },
+    {
+      "id": 4539,
+      "name": "Troolléolé",
+      "family": "trooll",
+      "page": "https://dofusdb.fr/fr/database/monsters/4539",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1459.png",
+        "image": "/assets/bestiaire/varietes/dofus-4539.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 11088,
+        "sha256": "113b85c63e01295a314460146545af0e10ac845e89942d6d521f948c2a4b65e1"
+      }
+    },
+    {
+      "id": 4540,
+      "name": "Troollogram",
+      "family": "trooll",
+      "page": "https://dofusdb.fr/fr/database/monsters/4540",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1460.png",
+        "image": "/assets/bestiaire/varietes/dofus-4540.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 9440,
+        "sha256": "def4702eabac73fb74ffdaf9b0c8ad1b00d4c46a516d409beaf89e2db12838df"
+      }
+    },
+    {
+      "id": 4541,
+      "name": "Mégabwork",
+      "family": "bwork",
+      "page": "https://dofusdb.fr/fr/database/monsters/4541",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/208.png",
+        "image": "/assets/bestiaire/varietes/dofus-4541.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 10670,
+        "sha256": "6712864a4a92070a7e0229c829fd750e498144dc0797a2fd688f0fe738f2d0e9"
+      }
+    },
+    {
+      "id": 4542,
+      "name": "Médibwork",
+      "family": "bwork",
+      "page": "https://dofusdb.fr/fr/database/monsters/4542",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1461.png",
+        "image": "/assets/bestiaire/varietes/dofus-4542.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 8782,
+        "sha256": "77c200ac490486a159bfa7a7c49bd857982cee350321228056239507f4761162"
+      }
+    },
+    {
+      "id": 4543,
+      "name": "Bizarbwork",
+      "family": "bwork",
+      "page": "https://dofusdb.fr/fr/database/monsters/4543",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1462.png",
+        "image": "/assets/bestiaire/varietes/dofus-4543.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 9204,
+        "sha256": "9032868bc63699ca16fca14a0ab15c38eacd8757526d6d49945e59fe703a5fef"
+      }
+    },
+    {
+      "id": 4544,
+      "name": "Krambwork",
+      "family": "bwork",
+      "page": "https://dofusdb.fr/fr/database/monsters/4544",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1463.png",
+        "image": "/assets/bestiaire/varietes/dofus-4544.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 11116,
+        "sha256": "4f186bed9cfc46166cf64a0998ca2433555e3f5d26df6d9d495e239958f684c1"
+      }
+    },
+    {
+      "id": 971,
+      "name": "Bouftou Nuageux",
+      "family": "bouftou",
+      "page": "https://dofusdb.fr/fr/database/monsters/971",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/541.png",
+        "image": "/assets/bestiaire/varietes/dofus-971.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 7548,
+        "sha256": "85854d30f6b5230e13d96e2d9274e416b77917a2502631f5165cf82e6f15d730"
+      }
+    },
+    {
+      "id": 972,
+      "name": "Boufton Pâlichon",
+      "family": "bouftou",
+      "page": "https://dofusdb.fr/fr/database/monsters/972",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/542.png",
+        "image": "/assets/bestiaire/varietes/dofus-972.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 8696,
+        "sha256": "15fc370c6a113f5c63a8763b993e7dafb10c66521a6caa0f38e92683302d9915"
+      }
+    },
+    {
+      "id": 973,
+      "name": "Boufton Orageux",
+      "family": "bouftou",
+      "page": "https://dofusdb.fr/fr/database/monsters/973",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/543.png",
+        "image": "/assets/bestiaire/varietes/dofus-973.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 9344,
+        "sha256": "9f7c52aeef2d70f4700a89c62f31c650ed8a6ab26517dd2d19249f3c6672fe88"
+      }
+    },
+    {
+      "id": 984,
+      "name": "Bouftor Éthéré",
+      "family": "bouftou",
+      "page": "https://dofusdb.fr/fr/database/monsters/984",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/551.png",
+        "image": "/assets/bestiaire/varietes/dofus-984.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 10518,
+        "sha256": "708e11e2eb1030bee732c3c9ae06289e80b6414ef1a504a53f3efbd7caed85db"
+      }
+    },
+    {
+      "id": 181,
+      "name": "Wobot",
+      "family": "wabbit",
+      "page": "https://dofusdb.fr/fr/database/monsters/181",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/102.png",
+        "image": "/assets/bestiaire/varietes/dofus-181.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 8346,
+        "sha256": "c1bcc715ccd098df894fb24b6b93f5bbfca20e79b1bf02901c271226e271a396"
+      }
+    },
+    {
+      "id": 3462,
+      "name": "Wobot Kiafin",
+      "family": "wabbit",
+      "page": "https://dofusdb.fr/fr/database/monsters/3462",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1008.png",
+        "image": "/assets/bestiaire/varietes/dofus-3462.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 7330,
+        "sha256": "77692b0870117fca0addc807f3f1dbe10bdfe8fe5e0b135e1258bf4065a0f7d5"
+      }
+    },
+    {
+      "id": 3474,
+      "name": "Tiwobot",
+      "family": "wabbit",
+      "page": "https://dofusdb.fr/fr/database/monsters/3474",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1018.png",
+        "image": "/assets/bestiaire/varietes/dofus-3474.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 6372,
+        "sha256": "2dc05c539071532430f99cd0da5fcb3ee495d679e6df7bd8da5809e22eb595b5"
+      }
+    },
+    {
+      "id": 600,
+      "name": "Don Duss Ang",
+      "family": "porcos",
+      "page": "https://dofusdb.fr/fr/database/monsters/600",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/332.png",
+        "image": "/assets/bestiaire/varietes/dofus-600.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 9254,
+        "sha256": "42c7a837323e1c646ff4b3f924e593e287eb57f4215d533a6d053d661d29a5fb"
+      }
+    },
+    {
+      "id": 601,
+      "name": "Don Dorgan",
+      "family": "porcos",
+      "page": "https://dofusdb.fr/fr/database/monsters/601",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/333.png",
+        "image": "/assets/bestiaire/varietes/dofus-601.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 10198,
+        "sha256": "372a5ba3594748a5a57b59260f7215f35ffa9abf2201f4624a8a9301ce46f6d6"
+      }
+    },
+    {
+      "id": 4572,
+      "name": "Capsaaloocke",
+      "family": "corbac",
+      "page": "https://dofusdb.fr/fr/database/monsters/4572",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/1471.png",
+        "image": "/assets/bestiaire/varietes/dofus-4572.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 7470,
+        "sha256": "b94ff48e5b7da0417fbdee9eba0ae4578bf107d93f2b831dd8b087f0799dc2d7"
+      }
+    },
+    {
+      "id": 990,
+      "name": "Araknotron Irascible",
+      "family": "abraknyde",
+      "page": "https://dofusdb.fr/fr/database/monsters/990",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/505.png",
+        "image": "/assets/bestiaire/varietes/dofus-990.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 7682,
+        "sha256": "d4c9b30a028e657bdbd24c676c311da3374f099f5be8e24c7e2a07fd7bde9b53"
+      }
+    },
+    {
+      "id": 4570,
+      "name": "Élémenterre",
+      "family": "craqueleur",
+      "page": "https://dofusdb.fr/fr/database/monsters/4570",
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/138.png",
+        "image": "/assets/bestiaire/varietes/dofus-4570.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 6478,
+        "sha256": "1cd1a442e801820fc23b3d7fefb376b08c4abe4e482f6a9954d458f408e8c2e5"
+      }
+    }
+  ],
+  "bosses": [
+    {
+      "id": 3137,
+      "key": "boss-gorgouille",
+      "title": "Gorgouille",
+      "location": "Antre du Dragon Cochon",
+      "kicker": "La sentinelle des Porcos",
+      "sources": [
+        "https://www.dofuspourlesnoobs.com/antre-du-dragon-cochon.html"
+      ],
+      "paragraphs": [
+        "La Gorgouille est une imposante créature de la famille des Porcos que les aventuriers rencontrent dans l’Antre du Dragon Cochon. Sa silhouette massive, ses défenses et ses larges épaulières la distinguent des autres occupants du labyrinthe.",
+        "Elle constitue un adversaire à part entière sur le chemin du Dragon Cochon. Sa présence ajoute une épreuve à la traversée de ce repaire : atteindre le maître des lieux ne signifie pas seulement franchir les salles de son domaine."
+      ],
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/871.png",
+        "image": "/assets/bestiaire/boss/dofus-3137.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 10258,
+        "sha256": "fc1f44a71fab7e3cc285ac539730ab7ae724e52e7d6ae5e717152e44339d7943"
+      },
+      "monster": {
+        "id": 3137,
+        "page": "https://dofusdb.fr/fr/database/monsters/3137"
+      }
+    },
+    {
+      "id": 3142,
+      "key": "boss-grozilla",
+      "title": "Grozilla",
+      "location": "Vulkania, Cratère Minus",
+      "kicker": "Le colosse du Cratère Minus",
+      "sources": [
+        "https://www.dofuspourlesnoobs.com/grozilla-et-grasmera.html"
+      ],
+      "paragraphs": [
+        "Grozilla est l’un des deux grands monstres qui occupent l’antre du Cratère Minus, sur l’archipel volcanique de Vulkania. Sa haute silhouette sombre, son ventre orangé et les pointes qui parcourent son dos permettent de le reconnaître aux côtés de Grasmera.",
+        "Les deux créatures affrontent ensemble les aventuriers venus les défier. Leur proximité joue un rôle décisif dans la rencontre : lorsque Grozilla et Grasmera sont séparés au mauvais moment, leur puissance peut provoquer une catastrophe pour leurs adversaires.",
+        "Les expéditions de Vulkania les présentent sous plusieurs états, de somnambules à pleinement éveillés. Ces différences ne désignent pas de nouvelles espèces : il s’agit toujours du même duo."
+      ],
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/874.png",
+        "image": "/assets/bestiaire/boss/dofus-3142.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 7048,
+        "sha256": "efed7cdf3af8448d54bd6247596df350cd576d1001a558ea827497176f17df25"
+      },
+      "monster": {
+        "id": 3142,
+        "page": "https://dofusdb.fr/fr/database/monsters/3142"
+      }
+    },
+    {
+      "id": 3143,
+      "key": "boss-grasmera",
+      "title": "Grasmera",
+      "location": "Vulkania, Cratère Minus",
+      "kicker": "L’autre géant de Vulkania",
+      "sources": [
+        "https://www.dofuspourlesnoobs.com/grozilla-et-grasmera.html"
+      ],
+      "paragraphs": [
+        "Grasmera partage avec Grozilla l’antre du Cratère Minus, à Vulkania. Plus ramassée que celle de son compagnon, sa silhouette est dominée par une large carapace hérissée de pointes. Ses griffes et sa gueule ouverte complètent cette allure de monstre volcanique.",
+        "Son comportement est étroitement lié à celui de Grozilla. Grasmera peut se rapprocher de lui au cours de l’affrontement et libérer une attaque dévastatrice lorsque les conditions de leur séparation sont réunies.",
+        "Les aventuriers rencontrent le duo pendant l’ouverture saisonnière de Vulkania. Les versions somnambules, épuisées ou fatiguées correspondent à différents états de ces mêmes créatures."
+      ],
+      "illustration": {
+        "sourceImage": "https://api.dofusdb.fr/img/monsters/875.png",
+        "image": "/assets/bestiaire/boss/dofus-3143.webp",
+        "width": 128,
+        "height": 128,
+        "alpha": true,
+        "format": "webp",
+        "bytes": 8876,
+        "sha256": "db3840c73b650d494ee74a3fc1cdfebd9135fad489e94f7320fd7f6f98f6a99a"
+      },
+      "monster": {
+        "id": 3143,
+        "page": "https://dofusdb.fr/fr/database/monsters/3143"
+      }
+    }
+  ],
+  "heldForReview": [
+    {
+      "id": 62,
+      "name": "Gob-trotteur",
+      "family": "gobelins",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Chevaustine le Reconstruit",
+        "image": "/assets/bestiaire/varietes/dofus-2430.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 178,
+      "name": "Gobet",
+      "family": "gobelins",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Marzwel le Gobelin",
+        "image": "/assets/bestiaire/varietes/dofus-2494.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 2932,
+      "name": "Gobosteur",
+      "family": "gobelins",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Gobelin Piocheur",
+        "image": "/assets/bestiaire/varietes/gobelin-piocheur.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 2933,
+      "name": "Sapeur",
+      "family": "gobelins",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Gobelin Sapeur",
+        "image": "/assets/bestiaire/varietes/gobelin-sapeur.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 2934,
+      "name": "Ouilleur",
+      "family": "gobelins",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Gobelin Ouilleur",
+        "image": "/assets/bestiaire/varietes/gobelin-ouilleur.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 745,
+      "name": "Warko Violet",
+      "family": "koalak",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Wara l'Amer",
+        "image": "/assets/bestiaire/varietes/dofus-2307.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 746,
+      "name": "Warko Marron",
+      "family": "koalak",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Warkolad l'Etreinte",
+        "image": "/assets/bestiaire/varietes/dofus-2306.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 747,
+      "name": "Dok Alako",
+      "family": "koalak",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Doktopuss le Maléfique",
+        "image": "/assets/bestiaire/varietes/dofus-2442.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 763,
+      "name": "Drakoalak",
+      "family": "koalak",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Drakolage le Tentateur",
+        "image": "/assets/bestiaire/varietes/dofus-2462.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 783,
+      "name": "Fauchalak",
+      "family": "koalak",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Faufoll la Joyeuse",
+        "image": "/assets/bestiaire/varietes/dofus-2567.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 784,
+      "name": "Piralak",
+      "family": "koalak",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Piradain le Pingre",
+        "image": "/assets/bestiaire/varietes/dofus-2270.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 786,
+      "name": "Pékeualak",
+      "family": "koalak",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Pékeutar le Tireur",
+        "image": "/assets/bestiaire/varietes/dofus-2271.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 853,
+      "name": "Dragnarok",
+      "family": "dragoeuf",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Dragdikal le Décisif",
+        "image": "/assets/bestiaire/varietes/dofus-2464.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 855,
+      "name": "Dragueuse",
+      "family": "dragoeuf",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Dragonienne l'Econome",
+        "image": "/assets/bestiaire/varietes/dofus-2461.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 862,
+      "name": "Draguaindrop",
+      "family": "dragoeuf",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Dragobert le Monarque",
+        "image": "/assets/bestiaire/varietes/dofus-2452.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 5804,
+      "name": "Dragacé",
+      "family": "dragoeuf",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Dragioli le Succulent",
+        "image": "/assets/bestiaire/varietes/dofus-2459.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 233,
+      "name": "Troollaraj",
+      "family": "trooll",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Trooyé l'Oxydé",
+        "image": "/assets/bestiaire/varietes/dofus-2300.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 4046,
+      "name": "Chafer Débutant",
+      "family": "chafer",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Chafemal le Bagarreur",
+        "image": "/assets/bestiaire/varietes/dofus-2319.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 4047,
+      "name": "Chafer Furtif",
+      "family": "chafer",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Chafer Invisible",
+        "image": "/assets/bestiaire/varietes/dofus-2321.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 4048,
+      "name": "Chafer Éclaireur",
+      "family": "chafer",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Chafer Archer",
+        "image": "/assets/bestiaire/varietes/dofus-2320.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 4049,
+      "name": "Chafer Piquier",
+      "family": "chafer",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Chafer Lancier",
+        "image": "/assets/bestiaire/varietes/dofus-2322.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 4050,
+      "name": "Sergent Chafer",
+      "family": "chafer",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Chafer d'Élite",
+        "image": "/assets/bestiaire/varietes/dofus-2422.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 3304,
+      "name": "Porsalu",
+      "family": "porcos",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Éclaireur Porkass",
+        "image": "/assets/bestiaire/varietes/dofus-2325.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 823,
+      "name": "Rono le Renarbo",
+      "family": "corbac",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Renarbo",
+        "image": "/assets/bestiaire/varietes/renarbo.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 824,
+      "name": "Horace le Corbac Apprivoisé",
+      "family": "corbac",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Corbac Apprivoisé",
+        "image": "/assets/bestiaire/varietes/corbac-apprivoise.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 825,
+      "name": "Kapotie le Buveur",
+      "family": "corbac",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Buveur",
+        "image": "/assets/bestiaire/varietes/buveur.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 4578,
+      "name": "Buveur de Sang",
+      "family": "corbac",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Buveur",
+        "image": "/assets/bestiaire/varietes/buveur.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 4580,
+      "name": "Corbac Dressé",
+      "family": "corbac",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Corbac Apprivoisé",
+        "image": "/assets/bestiaire/varietes/corbac-apprivoise.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 650,
+      "name": "Abrakne",
+      "family": "abraknyde",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Abrakadnuzar",
+        "image": "/assets/bestiaire/varietes/dofus-2385.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 4000,
+      "name": "Abraknyde Chétif",
+      "family": "abraknyde",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Abraknyde Vénérable",
+        "image": "/assets/bestiaire/varietes/dofus-2309.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 992,
+      "name": "Abrakne Sombre Irascible",
+      "family": "abraknyde",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Abrakne Sombre",
+        "image": "/assets/bestiaire/varietes/dofus-2386.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 259,
+      "name": "Arakne Majeure",
+      "family": "arakne",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Arakne Gardienne",
+        "image": "/assets/bestiaire/varietes/dofus-2311.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 1026,
+      "name": "Craqueboule Poli",
+      "family": "famille-herboricoles",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Craquetou le Fissuré",
+        "image": "/assets/bestiaire/varietes/dofus-2556.webp",
+        "difference": 0
+      }
+    },
+    {
+      "id": 4548,
+      "name": "Larve Champêtre",
+      "family": "famille-animaux-des-champs",
+      "reason": "Illustration déjà représentée ; alias ou partage de visuel à distinguer avant tout ajout.",
+      "existing": {
+        "name": "Larvaloeil l'Émue",
+        "image": "/assets/bestiaire/varietes/dofus-2448.webp",
+        "difference": 0
+      }
+    }
+  ]
+}

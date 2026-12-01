@@ -1546,6 +1546,18 @@ main {
   scale: var(--tl-crop-scale, 1);
 }
 
+/* Remplir les cartes en gardant le haut des couvertures visible. */
+.krosmoz-timeline .timeline-card img[src$="goultard-bazar-couverture.jpg"],
+.krosmoz-timeline .timeline-card img[src$="dofus-arena-manga-couverture.jpg"],
+.krosmoz-timeline .timeline-card img[src$="les-shushus-de-rushu-couverture.jpg"],
+.krosmoz-timeline .timeline-card img[src$="la-bilbible-dofus-couverture.jpg"] {
+  object-fit: cover;
+  object-position: center top;
+  translate: none;
+  scale: 1;
+  transform: none;
+}
+
 @media (max-width: 720px) {
   .krosmoz-timeline .timeline-card {
     height: clamp(312px, 82vw, 374px);

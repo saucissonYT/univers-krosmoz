@@ -12,6 +12,16 @@
     webtoon: 'https://www.allskreen.com/webtoon'
   };
 
+  // Visuels horizontaux réservés aux suggestions ; les couvertures des fiches restent intactes.
+  const SUGGESTION_IMAGES = {
+    // France Télévisions : https://www.francetvpro.fr/contenu-de-presse/65762658
+    'wakfu-saison-4': '../../assets/oeuvres/suggestions/wakfu-saison-4.webp',
+    // Bande-annonce Ankama : https://www.youtube.com/watch?v=lAZ830YHeMs
+    'wakfu-oav-livre-3': '../../assets/oeuvres/suggestions/wakfu-livre-3.jpg',
+    // Illustration générée à partir de la couverture, sans texte ni cases de manga.
+    'dofus-arena-manga': '../../assets/oeuvres/suggestions/dofus-arena-manga-illustration-v2.png'
+  };
+
   const getWorkSlug = () => {
     const params = new URLSearchParams(window.location.search);
     const slug = (params.get('work') || '').trim().toLowerCase();
@@ -169,7 +179,7 @@
         link.className = 'character-cross-group-card region-suggestion-card';
         link.href = `oeuvre-detail.html?work=${encodeURIComponent(item.slug)}`;
         link.innerHTML = `
-          <img src="${escapeHtml(item.image || '../../assets/oeuvres/oeuvres-bg.jpg')}" alt="">
+          <img src="${escapeHtml(SUGGESTION_IMAGES[item.slug] || item.image || '../../assets/oeuvres/oeuvres-bg.jpg')}" alt="">
           <span class="character-cross-group-copy">
             <strong>${escapeHtml(item.title || '')}</strong>
           </span>

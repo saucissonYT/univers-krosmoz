@@ -706,9 +706,9 @@
       if (cfg.popup.eras && popupEraText) {
         const eras = cfg.popup.eras.badges(entry.era);
         popupEraText.textContent =
-          eras.length === 2
+          eras.length === 2 && eras.includes("dofus") && eras.includes("wakfu") && cfg.popup.eras.labels.dofus === "Ère des Dofus"
             ? "Ère des Dofus & de Wakfu"
-            : cfg.popup.eras.labels[eras[0]] || "Ère des Dofus";
+            : eras.map((era) => cfg.popup.eras.labels[era]).filter(Boolean).join(" · ") || "Ère des Dofus";
       }
       if (popupPanelTitle) popupPanelTitle.textContent = cfg.popup.panelTitle(entry);
       if (popupNature) popupNature.textContent = entry.kicker || "Artefact";

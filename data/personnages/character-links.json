@@ -105,6 +105,10 @@
       "href": "biste"
     },
     {
+      "name": "Blitz",
+      "href": "blitz"
+    },
+    {
       "name": "Bolgrot",
       "href": "bolgrot"
     },
@@ -151,6 +155,14 @@
     {
       "name": "Captain Amakna",
       "href": "captain-amakna"
+    },
+    {
+      "name": "Capucine",
+      "href": "capucine"
+    },
+    {
+      "name": "Chabichou",
+      "href": "chabichou"
     },
     {
       "name": "Chaille",
@@ -246,6 +258,10 @@
       "href": "crocoburio"
     },
     {
+      "name": "Crocosec",
+      "href": "crocosec"
+    },
+    {
       "name": "Croulaklakoss",
       "href": "croulaklakoss"
     },
@@ -316,6 +332,10 @@
     {
       "name": "Dodge",
       "href": "dodge"
+    },
+    {
+      "name": "Domen",
+      "href": "domen"
     },
     {
       "name": "Draconiros",
@@ -442,6 +462,10 @@
       "href": "gresgaoulian"
     },
     {
+      "name": "Grivas",
+      "href": "grivas"
+    },
+    {
       "name": "Grougaloragran",
       "href": "grougaloragran"
     },
@@ -542,8 +566,16 @@
       "href": "kali"
     },
     {
+      "name": "Kanigroo",
+      "href": "kanigroo"
+    },
+    {
       "name": "Kanigroula",
       "href": "kanigroula"
+    },
+    {
+      "name": "Kara",
+      "href": "kara"
     },
     {
       "name": "Karn",
@@ -611,6 +643,10 @@
       "href": "pantins-de-nox"
     },
     {
+      "name": "Li Crounch del Toro",
+      "href": "li-crounch-del-toro"
+    },
+    {
       "name": "Lilotte",
       "href": "lilotte"
     },
@@ -648,8 +684,16 @@
       "href": "lethaline-sigisbul"
     },
     {
+      "name": "Lupa",
+      "href": "lupa"
+    },
+    {
       "name": "Madagaskan",
       "href": "madagaskan"
+    },
+    {
+      "name": "Maître Nabur",
+      "href": "maitre-nabur"
     },
     {
       "name": "Major Qiu",
@@ -687,6 +731,14 @@
     {
       "name": "Maïmane",
       "href": "maimane"
+    },
+    {
+      "name": "Mélo",
+      "href": "melo"
+    },
+    {
+      "name": "Merkator",
+      "href": "merkator"
     },
     {
       "name": "Mica",
@@ -739,6 +791,10 @@
     {
       "name": "Mériana",
       "href": "meriana"
+    },
+    {
+      "name": "Mylaise",
+      "href": "mylaise"
     },
     {
       "name": "Nauséa",
@@ -905,6 +961,10 @@
       "href": "ripulse"
     },
     {
+      "name": "Roi Beldarion",
+      "href": "roi-beldarion"
+    },
+    {
       "name": "Roi Nidas",
       "href": "roi-nidas"
     },
@@ -960,6 +1020,10 @@
     {
       "name": "Shinonomé",
       "href": "shinonome"
+    },
+    {
+      "name": "Sho Bubu",
+      "href": "sho-bubu"
     },
     {
       "name": "Sidaire",
@@ -1027,6 +1091,10 @@
       "href": "terrakourial"
     },
     {
+      "name": "Tess",
+      "href": "tess"
+    },
+    {
       "name": "Thanatena",
       "href": "thanatena"
     },
@@ -1037,6 +1105,10 @@
     {
       "name": "Toross Mordal",
       "href": "toross-mordal"
+    },
+    {
+      "name": "Tortue Brutale",
+      "href": "tortue-brutale"
     },
     {
       "name": "Toxine",
@@ -1485,6 +1557,15 @@
       ]
     },
     {
+      "name": "Crocosec",
+      "href": "crocosec",
+      "image": "../../assets/personnages/crocosec.jpg",
+      "classLabel": "NON PRÉCISÉE",
+      "groups": [
+        "Compagnons de Kerubim"
+      ]
+    },
+    {
       "name": "Dame Echo",
       "href": "echo",
       "image": "../../assets/personnages/cartes/echo.webp",
@@ -1829,6 +1910,15 @@
       ]
     },
     {
+      "name": "Domen",
+      "href": "domen",
+      "image": "../../assets/personnages/cartes/domen.webp",
+      "classLabel": "INCONNUE",
+      "groups": [
+        "Les Brâkmariens"
+      ]
+    },
+    {
       "name": "Grufon",
       "href": "gruffon",
       "image": "../../assets/personnages/cartes/gruffon.webp",
@@ -1979,6 +2069,15 @@
       ]
     },
     {
+      "name": "Kanigroo",
+      "href": "kanigroo",
+      "image": "../../assets/personnages/kanigroo.jpg",
+      "classLabel": "NON PRÉCISÉE",
+      "groups": [
+        "Compagnons de Kerubim"
+      ]
+    },
+    {
       "name": "Karn",
       "href": "karn",
       "image": "../../assets/personnages/cartes/karn.webp",
@@ -2091,6 +2190,15 @@
       ]
     },
     {
+      "name": "Li Crounch del Toro",
+      "href": "li-crounch-del-toro",
+      "image": "../../assets/personnages/cartes/li-crounch-del-toro-illustration.webp?v=4ad257259f",
+      "classLabel": "SADIDA",
+      "groups": [
+        "Les Sadidas"
+      ]
+    },
+    {
       "name": "Lilotte",
       "href": "lilotte",
       "image": "../../assets/personnages/cartes/lilotte.webp",
@@ -2137,6 +2245,16 @@
       ]
     },
     {
+      "name": "Lupa",
+      "href": "lupa",
+      "image": "../../assets/personnages/cartes/lupa-illustration.webp?v=d6a31ab0e0",
+      "classLabel": "SACRIEUR",
+      "groups": [
+        "Les Sacrieurs",
+        "La Fratrie des Oubliés"
+      ]
+    },
+    {
       "name": "Madagaskan",
       "href": "madagaskan",
       "image": "../../assets/personnages/cartes/madagaskan.webp",
@@ -2153,6 +2271,13 @@
       "groups": [
         "Protecteur"
       ]
+    },
+    {
+      "name": "Maître Nabur",
+      "href": "maitre-nabur",
+      "image": "../../assets/personnages/chroniques/la-ceinture-ding-dong-hero.webp",
+      "classLabel": "MAÎTRE D’ARMES",
+      "groups": []
     },
     {
       "name": "Maminala",
@@ -2192,6 +2317,15 @@
       ]
     },
     {
+      "name": "Mélo",
+      "href": "melo",
+      "image": "../../assets/personnages/cartes/melo.webp?v=862929b220",
+      "classLabel": "ÉCAFLIP",
+      "groups": [
+        "Les Ecaflips"
+      ]
+    },
+    {
       "name": "Ménalt",
       "href": "menalt",
       "image": "../../assets/personnages/cartes/menalt.webp",
@@ -2208,6 +2342,15 @@
       "classLabel": "ENUTROF",
       "groups": [
         "Demi-dieu"
+      ]
+    },
+    {
+      "name": "Merkator",
+      "href": "merkator",
+      "image": "../../assets/personnages/cartes/merkator.webp?v=673215e532",
+      "classLabel": "STEAMER",
+      "groups": [
+        "Les Steamers"
       ]
     },
     {
@@ -2273,6 +2416,15 @@
       "classLabel": "ENUTROF",
       "groups": [
         "Figurants"
+      ]
+    },
+    {
+      "name": "Mylaise",
+      "href": "mylaise",
+      "image": "../../assets/personnages/cartes/mylaise.webp",
+      "classLabel": "ÉCAFLIP",
+      "groups": [
+        "Les Ecaflips"
       ]
     },
     {
@@ -2603,6 +2755,15 @@
       ]
     },
     {
+      "name": "Roi Beldarion",
+      "href": "roi-beldarion",
+      "image": "../../assets/personnages/cartes/roi-beldarion.webp?v=b7fc4174c5",
+      "classLabel": "INCONNUE",
+      "groups": [
+        "Les Bontariens"
+      ]
+    },
+    {
       "name": "Roi Nidas",
       "href": "roi-nidas",
       "image": "../../assets/personnages/cartes/roi-nidas.webp",
@@ -2706,6 +2867,15 @@
       ]
     },
     {
+      "name": "Sho Bubu",
+      "href": "sho-bubu",
+      "image": "../../assets/personnages/cartes/sho-bubu.webp?v=20dc075fae",
+      "classLabel": "ÉCAFLIP",
+      "groups": [
+        "Les Ecaflips"
+      ]
+    },
+    {
       "name": "Sidaire",
       "href": "sidaire",
       "image": "../../assets/personnages/cartes/sidaire.webp",
@@ -2806,6 +2976,15 @@
       "classLabel": "IOP",
       "groups": [
         "Nécromes"
+      ]
+    },
+    {
+      "name": "Tortue Brutale",
+      "href": "tortue-brutale",
+      "image": "../../assets/personnages/tortue-brutale-portrait.jpg",
+      "classLabel": "NON PRÉCISÉE",
+      "groups": [
+        "Compagnons de Kerubim"
       ]
     },
     {
@@ -3088,6 +3267,60 @@
       "classLabel": "FÉCA · CRÂ · SACRIEUR",
       "groups": [
         "Armée de Nox"
+      ]
+    },
+    {
+      "name": "Blitz",
+      "href": "blitz",
+      "image": "../../assets/personnages/blitz.jpg",
+      "classLabel": "NON PRÉCISÉE",
+      "groups": [
+        "Milieu du Boufbowl"
+      ]
+    },
+    {
+      "name": "Tess",
+      "href": "tess",
+      "image": "../../assets/personnages/tess.jpg",
+      "classLabel": "NON PRÉCISÉE",
+      "groups": [
+        "Milieu du Boufbowl"
+      ]
+    },
+    {
+      "name": "Kara",
+      "href": "kara",
+      "image": "../../assets/personnages/kara.jpg",
+      "classLabel": "NON PRÉCISÉE",
+      "groups": [
+        "Milieu du Boufbowl"
+      ]
+    },
+    {
+      "name": "Grivas",
+      "href": "grivas",
+      "image": "../../assets/personnages/grivas.webp",
+      "classLabel": "NON PRÉCISÉE",
+      "groups": [
+        "Armée de Bonta"
+      ]
+    },
+    {
+      "name": "Chabichou",
+      "href": "chabichou",
+      "image": "../../assets/personnages/chabichou.webp",
+      "classLabel": "NON PRÉCISÉE",
+      "groups": [
+        "Habitants de Brassica"
+      ]
+    },
+    {
+      "name": "Capucine",
+      "href": "capucine",
+      "image": "../../assets/personnages/capucine.webp",
+      "classLabel": "BELLAPHONE",
+      "groups": [
+        "Les Bellaphones"
       ]
     }
   ]

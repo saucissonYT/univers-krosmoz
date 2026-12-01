@@ -50,6 +50,17 @@ body.oeuvre-detail-page .region-biography-link {
   margin-top: 1.8rem;
 }
 
+/* Conserve les proportions des visuels horizontaux comme des couvertures. */
+body.oeuvre-detail-page .region-suggestion-card img {
+  object-fit: contain;
+  transform: none;
+}
+
+body.oeuvre-detail-page .region-suggestion-card:hover img,
+body.oeuvre-detail-page .region-suggestion-card:focus-visible img {
+  transform: none;
+}
+
 /* Personnages de l'oeuvre — cartes circulaires (style related-card des fiches personnages). */
 body.oeuvre-detail-page .oeuvre-characters-section {
   grid-column: 1 / -1;

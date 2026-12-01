@@ -89,7 +89,7 @@
     const hasAnyRelation = sections.some(([key]) => relations[key].length);
 
     const panel = document.createElement("section");
-    panel.className = hasAnyRelation ? "character-affinity-summary is-collapsed" : "character-affinity-summary";
+    panel.className = "character-affinity-summary is-collapsed";
     panel.setAttribute("aria-labelledby", "character-affinity-title");
 
     const header = document.createElement("div");
@@ -127,40 +127,39 @@
       : "Aucune relation renseignée pour ce personnage.";
     panel.append(intro);
 
+    const toggle = document.createElement("button");
+    toggle.className = "character-affinity-toggle";
+    toggle.type = "button";
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.setAttribute("aria-controls", "character-affinity-content");
+    toggle.innerHTML = '<span>Afficher</span><i aria-hidden="true"></i>';
+    header.append(toggle);
+
+    const content = document.createElement("div");
+    content.id = "character-affinity-content";
+    content.className = "character-affinity-content";
+    content.setAttribute("aria-hidden", "true");
+    content.inert = true;
+
     if (hasAnyRelation) {
-      const toggle = document.createElement("button");
-      toggle.className = "character-affinity-toggle";
-      toggle.type = "button";
-      toggle.setAttribute("aria-expanded", "false");
-      toggle.setAttribute("aria-controls", "character-affinity-content");
-      toggle.innerHTML = '<span>Afficher</span><i aria-hidden="true"></i>';
-      header.append(toggle);
-
-      const content = document.createElement("div");
-      content.id = "character-affinity-content";
-      content.className = "character-affinity-content";
-      content.setAttribute("aria-hidden", "true");
-      content.inert = true;
-
       const grid = document.createElement("div");
       grid.className = "character-affinity-grid";
       sections.forEach(([key, sectionTitle]) => {
         grid.append(createRelationGroup(sectionTitle, relations[key]));
       });
-      content.append(grid, treeLink);
-      panel.append(content);
-
-      toggle.addEventListener("click", () => {
-        const isOpen = panel.classList.toggle("is-open");
-        panel.classList.toggle("is-collapsed", !isOpen);
-        toggle.setAttribute("aria-expanded", String(isOpen));
-        toggle.querySelector("span").textContent = isOpen ? "Masquer" : "Afficher";
-        content.setAttribute("aria-hidden", String(!isOpen));
-        content.inert = !isOpen;
-      });
-    } else {
-      panel.append(treeLink);
+      content.append(grid);
     }
+    content.append(treeLink);
+    panel.append(content);
+
+    toggle.addEventListener("click", () => {
+      const isOpen = panel.classList.toggle("is-open");
+      panel.classList.toggle("is-collapsed", !isOpen);
+      toggle.setAttribute("aria-expanded", String(isOpen));
+      toggle.querySelector("span").textContent = isOpen ? "Masquer" : "Afficher";
+      content.setAttribute("aria-hidden", String(!isOpen));
+      content.inert = !isOpen;
+    });
 
     const backLink = bio.querySelector(".back-link");
     if (backLink) {

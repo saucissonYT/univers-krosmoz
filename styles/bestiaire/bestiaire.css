@@ -905,6 +905,31 @@ body.bestiary-index-page .bestiary-hunter-medallion[data-creature="obsidiantre"]
   max-height: none !important;
 }
 
+/* Garder la silhouette entière des Bilbyboys dans leur vignette. */
+body.bestiary-index-page .bestiary-hunter-medallion[data-creature="bilbyboys"] img {
+  width: auto !important;
+  height: 92% !important;
+  max-width: 100% !important;
+  max-height: 92% !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  margin: auto !important;
+  transform: none !important;
+}
+
+/* Laisser une marge autour des portraits détourés dans les vignettes. */
+body.bestiary-index-page .bestiary-hunter-medallion[data-creature="taures"] img,
+body.bestiary-index-page .bestiary-hunter-medallion[data-creature="vampyres"] img,
+body.bestiary-index-page .bestiary-hunter-item[data-mode="boss"] .bestiary-hunter-medallion img[src*="/boss/waven-"] {
+  width: 78% !important;
+  height: 78% !important;
+  max-width: 78% !important;
+  max-height: 78% !important;
+  object-fit: contain !important;
+  margin: auto !important;
+  transform: none !important;
+}
+
 .bestiary-hunter-item-copy {
   position: relative;
   z-index: 2;
@@ -4754,8 +4779,8 @@ body.is-bestiary-popup-open {
 
 .bestiary-hunter-popup-eras {
   display: inline-flex;
+  flex-wrap: wrap;
   gap: 0.5rem;
-  pointer-events: none;
 }
 
 .bestiary-hunter-popup-eras img {

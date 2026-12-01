@@ -6,10 +6,22 @@
     "image": "https://univers-krosmoz.fr/assets/oeuvres/island-of-wakfu.webp"
   },
   {
+    "slug": "goultard-bazar",
+    "title": "Goultard Bazar",
+    "description": "Cinq récits autour de Goultard : sa naissance, sa famille, les arènes de l’Hormonde, Dark Vlad et sa rencontre avec Tristepin.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/mangas/goultard-bazar-couverture.jpg"
+  },
+  {
     "slug": "goultard-le-barbare",
     "title": "Goultard le Barbare",
     "description": "La chute d'un guerrier Iop légendaire. Possédé par Médoroziam après le massacre de sa famille, Goultard devient Dark Vlad.",
     "image": "https://univers-krosmoz.fr/assets/personnages/GOULTARD.webp"
+  },
+  {
+    "slug": "les-shushus-de-rushu",
+    "title": "Les Shushus de Rushu",
+    "description": "Face aux démons de Rushu, les protecteurs des Dofus font appel à Goultard. Sa rencontre avec Algathe précède la naissance de Dark Vlad.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/mangas/les-shushus-de-rushu-couverture.jpg"
   },
   {
     "slug": "hyrkul-le-tendancieux",
@@ -37,7 +49,7 @@
   },
   {
     "slug": "kerubim",
-    "title": "Kerubim",
+    "title": "DOFUS Heroes — Kerubim",
     "description": "Kerubim Crépin infiltre Lombrocorp pour une mission périlleuse, mettant à l'épreuve son expérience d'aventurier légendaire d'Astrub.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/kerubim.webp"
   },
@@ -67,9 +79,15 @@
   },
   {
     "slug": "dofus-arena",
-    "title": "Dofus Arena",
+    "title": "DOFUS Arena — Jeu",
     "description": "L'histoire des Démons des Heures, de l'Hormonde et des arènes intemporelles.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/dofus-arena.webp"
+  },
+  {
+    "slug": "dofus-arena-manga",
+    "title": "DOFUS Arena — Manga",
+    "description": "Pym part à la recherche de Wendy, enlevée par Minuit. Dans l’Hormonde, il devient entraîneur d’une équipe de gladiateurs.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/mangas/dofus-arena-manga-couverture.jpg"
   },
   {
     "slug": "krosmaga",
@@ -106,6 +124,12 @@
     "title": "Dofus - Manga",
     "description": "Arty, un jeune berger Féca qui ignore être un dragon né du Dofus Pourpre, est entraîné dans une guerre qui embrasera Bonta, Brâkmar et le panthéon.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/dofus-manga-showcase.webp"
+  },
+  {
+    "slug": "la-bilbible-dofus",
+    "title": "La Bilbible DOFUS",
+    "description": "Les coulisses du manga DOFUS et le récit inédit Il faut sauver Li Crounch, consacré à son voyage dans les méandres du temps.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/mangas/la-bilbible-dofus-couverture.jpg"
   },
   {
     "slug": "dofus-aux-tresors-kerubim",

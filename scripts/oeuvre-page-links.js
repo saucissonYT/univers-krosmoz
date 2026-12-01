@@ -7,11 +7,15 @@
 
 (function () {
   const works = [
+    { title: "DOFUS Arena — Manga", href: 'dofus-arena-manga', image: '../../assets/oeuvres/mangas/dofus-arena-manga-couverture.jpg', type: 'Manga', era: 'dofus' },
+    { title: "Les Shushus de Rushu", href: 'les-shushus-de-rushu', image: '../../assets/oeuvres/mangas/les-shushus-de-rushu-couverture.jpg', type: 'Manga', era: 'dofus' },
+    { title: "La Bilbible DOFUS", href: 'la-bilbible-dofus', image: '../../assets/oeuvres/mangas/la-bilbible-dofus-couverture.jpg', type: 'Manga', era: 'dofus' },
+    { title: "Goultard Bazar", href: 'goultard-bazar', image: '../../assets/oeuvres/mangas/goultard-bazar-couverture.jpg', type: 'Manga', era: 'primitif' },
     { title: 'Islands of Wakfu', href: 'island-of-wakfu', image: '../../assets/oeuvres/island-of-wakfu.webp', type: 'Game', era: 'primitif' },
     { title: 'Goultard le Barbare', href: 'goultard-le-barbare', image: '../../assets/personnages/GOULTARD.webp', type: 'Série / film', era: 'primitif' },
     { title: 'Hyrkul le Tendancieux', href: 'hyrkul-le-tendancieux', image: '../../assets/personnages/HYRKUL.webp', type: 'Webtoon', era: 'dofus' },
     { title: 'Cire Momore', href: 'cire-momore', image: '../../assets/personnages/cire-momore.webp', type: 'Webtoon', era: 'dofus' },
-    { title: 'Kerubim', href: 'kerubim', image: '../../assets/oeuvres/kerubim.webp', type: 'Webtoon', era: 'dofus' },
+    { title: 'DOFUS Heroes — Kerubim', href: 'kerubim', image: '../../assets/oeuvres/kerubim.webp', type: 'Webtoon', era: 'dofus' },
     { title: 'Les Dessous de Dofus', href: 'les-dessous-de-dofus', image: '../../assets/oeuvres/webtoons/les-dessous-de-dofus.webp', type: 'Webtoon', era: 'dofus' },
     { title: 'Aux trésors de Kerubim', href: 'dofus-aux-tresors-kerubim', image: '../../assets/oeuvres/dofus-aux-tresors-kerubim.webp', type: 'Série / film', era: 'dofus' },
     { title: 'Dofus le film', href: 'dofus-le-film', image: '../../assets/oeuvres/dofus-le-film.webp', type: 'Série / film', era: 'dofus' },
@@ -24,7 +28,7 @@
     { title: 'Dofus Monster - Moon', href: 'dofus-monster-moon', image: '../../assets/oeuvres/webtoons/dofus-monster-moon.webp', type: 'Webtoon', era: 'dofus' },
     { title: 'Dofus Monster - Wa Wabbit', href: 'dofus-monster-wa-wabbit', image: '../../assets/oeuvres/webtoons/dofus-monster-wa-wabbit.webp', type: 'Webtoon', era: 'dofus' },
     { title: 'Dofus Monster - Koulosse', href: 'dofus-monster-koulosse', image: '../../assets/oeuvres/webtoons/dofus-monster-koulosse.webp', type: 'Webtoon', era: 'dofus' },
-    { title: 'Dofus Arena', href: 'dofus-arena', image: '../../assets/oeuvres/webtoons/dofus-arena.webp', type: 'Game', era: 'dofus' },
+    { title: 'DOFUS Arena — Jeu', href: 'dofus-arena', image: '../../assets/oeuvres/webtoons/dofus-arena.webp', type: 'Game', era: 'dofus' },
     { title: 'Krosmaga', href: 'krosmaga', image: '../../assets/oeuvres/krosmaga.webp', type: 'Game', era: 'dofus' },
     { title: 'Dofus Pets', href: 'dofus-pets', image: '../../assets/oeuvres/dofus-pets.webp', type: 'Game', era: 'dofus' },
     { title: "Wakfu - Noximilien l'Horloger", href: 'noximilien-horloger', image: '../../assets/oeuvres/noximilien-horloger.webp', type: 'Série / film', era: 'dofus' },

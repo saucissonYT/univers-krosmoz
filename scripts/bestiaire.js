@@ -139,6 +139,724 @@
   };
 
   const FAMILY_VARIETIES = {
+    "famille-taures": {
+      "title": "Taures",
+      "items": [
+        {
+          "name": "Pubertaure",
+          "image": "/assets/bestiaire/varietes/waven-617-detoure.webp"
+        },
+        {
+          "name": "Costaure",
+          "image": "/assets/bestiaire/varietes/waven-975.webp"
+        },
+        {
+          "name": "Taurino",
+          "image": "/assets/bestiaire/varietes/waven-878.webp"
+        },
+        {
+          "name": "Grabataure",
+          "image": "/assets/bestiaire/varietes/waven-207.webp"
+        },
+        {
+          "name": "Mooman",
+          "image": "/assets/bestiaire/varietes/waven-443.webp"
+        },
+        {
+          "name": "Préhistauric",
+          "image": "/assets/bestiaire/varietes/waven-691.webp"
+        },
+        {
+          "name": "Taurrida",
+          "image": "/assets/bestiaire/varietes/waven-332.webp"
+        },
+        {
+          "name": "Gladiataure",
+          "image": "/assets/bestiaire/varietes/waven-877.webp"
+        }
+      ]
+    },
+    "famille-vampyres": {
+      "title": "Vampyres",
+      "items": [
+        {
+          "name": "Vampyre Sauvage",
+          "image": "/assets/bestiaire/varietes/waven-569-detoure.webp"
+        },
+        {
+          "name": "Vampyre Bestial",
+          "image": "/assets/bestiaire/varietes/waven-91.webp"
+        },
+        {
+          "name": "Baronne Vampyre",
+          "image": "/assets/bestiaire/varietes/waven-455.webp"
+        },
+        {
+          "name": "Comtesse Vampyre",
+          "image": "/assets/bestiaire/varietes/waven-453.webp"
+        },
+        {
+          "name": "Comte Vampyre",
+          "image": "/assets/bestiaire/varietes/waven-119.webp"
+        },
+        {
+          "name": "Baron Vampyre",
+          "image": "/assets/bestiaire/varietes/waven-743.webp"
+        }
+      ]
+    },
+    "famille-foret-albuera": {
+      "title": "Créatures de la forêt d’Albuera",
+      "items": [
+        {
+          "name": "Buzarre",
+          "image": "/assets/bestiaire/varietes/dofus-touch-4215.webp"
+        },
+        {
+          "name": "Balours",
+          "image": "/assets/bestiaire/varietes/dofus-touch-4211.webp"
+        },
+        {
+          "name": "Rakette",
+          "image": "/assets/bestiaire/varietes/dofus-touch-4213.webp"
+        }
+      ]
+    },
+    "famille-creatures-belladone": {
+      "title": "Créatures de Belladone",
+      "items": [
+        {
+          "name": "Marbmure",
+          "image": "/assets/bestiaire/varietes/dofus-touch-4221.webp"
+        },
+        {
+          "name": "Dolomain",
+          "image": "/assets/bestiaire/varietes/dofus-touch-4225.webp"
+        },
+        {
+          "name": "Caillatak",
+          "image": "/assets/bestiaire/varietes/dofus-touch-4219.webp"
+        },
+        {
+          "name": "Ragnaroche",
+          "image": "/assets/bestiaire/varietes/dofus-touch-4223.webp"
+        }
+      ]
+    },
+    "famille-nimbos-dure-tete": {
+      "title": "Nimbos Dure-Tête",
+      "items": [
+        {
+          "name": "Cavalier Brise-pierre",
+          "image": "/assets/bestiaire/varietes/dofus-touch-3582.webp"
+        },
+        {
+          "name": "Cavalier Ronimbos",
+          "image": "/assets/bestiaire/varietes/dofus-touch-3583.webp"
+        },
+        {
+          "name": "Cuirhacher",
+          "image": "/assets/bestiaire/varietes/dofus-touch-3580.webp"
+        },
+        {
+          "name": "Nimbroyeur",
+          "image": "/assets/bestiaire/varietes/dofus-touch-3584.webp"
+        },
+        {
+          "name": "Cogneroc",
+          "image": "/assets/bestiaire/varietes/dofus-touch-3581.webp"
+        }
+      ]
+    },
+    "famille-dodus": {
+      "title": "Dodus",
+      "items": [
+        {
+          "name": "Dokachu",
+          "image": "/assets/bestiaire/varietes/dofus-touch-3614.webp"
+        },
+        {
+          "name": "Dolbinos",
+          "image": "/assets/bestiaire/varietes/dofus-touch-3615.webp"
+        },
+        {
+          "name": "Dolivar",
+          "image": "/assets/bestiaire/varietes/dofus-touch-3616.webp"
+        }
+      ]
+    },
+    "famille-ames-egarees": {
+      "title": "Âmes égarées",
+      "items": [
+        {
+          "name": "Kaeneko",
+          "image": "/assets/bestiaire/varietes/dofus-touch-4401.webp"
+        },
+        {
+          "name": "Onirakam",
+          "image": "/assets/bestiaire/varietes/dofus-touch-4405.webp"
+        },
+        {
+          "name": "Yukisamara",
+          "image": "/assets/bestiaire/varietes/dofus-touch-4403.webp"
+        }
+      ]
+    },
+    "famille-corindontes": {
+      "title": "Corindontes",
+      "items": [
+        {
+          "name": "Fungus Primitif",
+          "image": "/assets/bestiaire/varietes/dofus-touch-4084.webp"
+        },
+        {
+          "name": "Golem de cristaux",
+          "image": "/assets/bestiaire/varietes/dofus-touch-4086.webp"
+        },
+        {
+          "name": "Roc d’abondance",
+          "image": "/assets/bestiaire/varietes/dofus-touch-4088.webp"
+        }
+      ]
+    },
+    "famille-sableopteres": {
+      "title": "Sabléoptères",
+      "items": [
+        {
+          "name": "Mantueuse",
+          "image": "/assets/bestiaire/varietes/wakfu-5475.webp"
+        },
+        {
+          "name": "Scaravageur",
+          "image": "/assets/bestiaire/varietes/wakfu-5476.webp"
+        },
+        {
+          "name": "Pillheurt",
+          "image": "/assets/bestiaire/varietes/wakfu-5477.webp"
+        }
+      ]
+    },
+    "famille-tropikes": {
+      "title": "Tropikes",
+      "items": [
+        {
+          "name": "Psykoko",
+          "image": "/assets/bestiaire/varietes/wakfu-3858.webp"
+        },
+        {
+          "name": "Kokolérik",
+          "image": "/assets/bestiaire/varietes/wakfu-3859.webp"
+        },
+        {
+          "name": "Kokolosse",
+          "image": "/assets/bestiaire/varietes/wakfu-3860.webp"
+        }
+      ]
+    },
+    "famille-steamers-ereboria": {
+      "title": "Steamers d’Ereboria",
+      "items": [
+        {
+          "name": "Mékano",
+          "image": "/assets/bestiaire/varietes/wakfu-5397.webp"
+        },
+        {
+          "name": "Artilleur d'élite",
+          "image": "/assets/bestiaire/varietes/wakfu-5398.webp"
+        },
+        {
+          "name": "Unité stasificatrice",
+          "image": "/assets/bestiaire/varietes/wakfu-5399.webp"
+        }
+      ]
+    },
+    "famille-kannivores": {
+      "title": "Kannivores",
+      "items": [
+        {
+          "name": "Phéromane",
+          "image": "/assets/bestiaire/varietes/wakfu-3861.webp"
+        },
+        {
+          "name": "Dionatrape",
+          "image": "/assets/bestiaire/varietes/wakfu-3862.webp"
+        },
+        {
+          "name": "Tropiliane",
+          "image": "/assets/bestiaire/varietes/wakfu-3863.webp"
+        }
+      ]
+    },
+    "famille-poisseux-abyssaux": {
+      "title": "Poisseux abyssaux",
+      "items": [
+        {
+          "name": "Petit-poisseux",
+          "image": "/assets/bestiaire/varietes/wakfu-5391.webp"
+        },
+        {
+          "name": "Cogneur abyssal",
+          "image": "/assets/bestiaire/varietes/wakfu-5392.webp"
+        },
+        {
+          "name": "Assassirène",
+          "image": "/assets/bestiaire/varietes/wakfu-5393.webp"
+        }
+      ]
+    },
+    "famille-blerox": {
+      "title": "Blérox",
+      "items": [
+        {
+          "name": "Fouirox",
+          "image": "/assets/bestiaire/varietes/wakfu-4203.webp"
+        },
+        {
+          "name": "Blérage",
+          "image": "/assets/bestiaire/varietes/wakfu-4204.webp"
+        },
+        {
+          "name": "Blérours",
+          "image": "/assets/bestiaire/varietes/wakfu-4205.webp"
+        }
+      ]
+    },
+    "famille-fleopards": {
+      "title": "Fléopards",
+      "items": [
+        {
+          "name": "Fléroce",
+          "image": "/assets/bestiaire/varietes/wakfu-5047.webp"
+        },
+        {
+          "name": "Flémard",
+          "image": "/assets/bestiaire/varietes/wakfu-5048.webp"
+        },
+        {
+          "name": "Flétide",
+          "image": "/assets/bestiaire/varietes/wakfu-5049.webp"
+        }
+      ]
+    },
+    "famille-machines-de-nox": {
+      "title": "Machines de Nox",
+      "items": [
+        {
+          "name": "Noxus IV",
+          "image": "/assets/bestiaire/varietes/wakfu-5647.webp"
+        },
+        {
+          "name": "Noxilte",
+          "image": "/assets/bestiaire/varietes/wakfu-5648.webp"
+        },
+        {
+          "name": "Noxelanste",
+          "image": "/assets/bestiaire/varietes/wakfu-5649.webp"
+        }
+      ]
+    },
+    "famille-vandalienes": {
+      "title": "Vandaliénés",
+      "items": [
+        {
+          "name": "Boiseux",
+          "image": "/assets/bestiaire/varietes/wakfu-5167.webp"
+        },
+        {
+          "name": "Uto-pic",
+          "image": "/assets/bestiaire/varietes/wakfu-5168.webp"
+        },
+        {
+          "name": "Assassinge",
+          "image": "/assets/bestiaire/varietes/wakfu-5169.webp"
+        }
+      ]
+    },
+    "famille-toundrasoirs": {
+      "title": "Toundrasoirs",
+      "items": [
+        {
+          "name": "Tigris",
+          "image": "/assets/bestiaire/varietes/wakfu-5185.webp"
+        },
+        {
+          "name": "Loupin",
+          "image": "/assets/bestiaire/varietes/wakfu-5186.webp"
+        },
+        {
+          "name": "Renard Valo",
+          "image": "/assets/bestiaire/varietes/wakfu-5187.webp"
+        }
+      ]
+    },
+    "famille-crustargneux": {
+      "title": "Crustargneux",
+      "items": [
+        {
+          "name": "Cwabotteur",
+          "image": "/assets/bestiaire/varietes/wakfu-5179.webp"
+        },
+        {
+          "name": "Pincision",
+          "image": "/assets/bestiaire/varietes/wakfu-5180.webp"
+        },
+        {
+          "name": "Pinsulaire",
+          "image": "/assets/bestiaire/varietes/wakfu-5181.webp"
+        }
+      ]
+    },
+    "famille-primassifs": {
+      "title": "Primassifs",
+      "items": [
+        {
+          "name": "Teralonyx",
+          "image": "/assets/bestiaire/varietes/wakfu-5629.webp"
+        },
+        {
+          "name": "Terronite",
+          "image": "/assets/bestiaire/varietes/wakfu-5630.webp"
+        },
+        {
+          "name": "Rhinocéroc",
+          "image": "/assets/bestiaire/varietes/wakfu-5631.webp"
+        }
+      ]
+    },
+    "famille-savanastraux": {
+      "title": "Savanastraux",
+      "items": [
+        {
+          "name": "Mâle luné",
+          "image": "/assets/bestiaire/varietes/wakfu-5635.webp"
+        },
+        {
+          "name": "Astrompe",
+          "image": "/assets/bestiaire/varietes/wakfu-5636.webp"
+        },
+        {
+          "name": "Chimère veilleuse",
+          "image": "/assets/bestiaire/varietes/wakfu-5637.webp"
+        }
+      ]
+    },
+    "famille-ferociraptors": {
+      "title": "Férociraptors",
+      "items": [
+        {
+          "name": "Vélociraptueur",
+          "image": "/assets/bestiaire/varietes/wakfu-5623.webp"
+        },
+        {
+          "name": "Nabuchodonosaur",
+          "image": "/assets/bestiaire/varietes/wakfu-5624.webp"
+        },
+        {
+          "name": "Avalodon",
+          "image": "/assets/bestiaire/varietes/wakfu-5625.webp"
+        }
+      ]
+    },
+    "famille-noirespores": {
+      "title": "Noirespores",
+      "items": [
+        {
+          "name": "Haploïde Sporulateur",
+          "image": "/assets/bestiaire/varietes/wakfu-2973.webp"
+        },
+        {
+          "name": "Amionite Bicéphaloïde",
+          "image": "/assets/bestiaire/varietes/wakfu-2974.webp"
+        },
+        {
+          "name": "Coulemellanche Sauteur",
+          "image": "/assets/bestiaire/varietes/wakfu-2975.webp"
+        },
+        {
+          "name": "Cêpolourpode Ecrasant",
+          "image": "/assets/bestiaire/varietes/wakfu-2988.webp"
+        }
+      ]
+    },
+    "famille-phytomorphes": {
+      "title": "Phytomorphes",
+      "items": [
+        {
+          "name": "Méristhaine",
+          "image": "/assets/bestiaire/varietes/wakfu-5274.webp"
+        },
+        {
+          "name": "Champidiable",
+          "image": "/assets/bestiaire/varietes/wakfu-5275.webp"
+        },
+        {
+          "name": "Virescent",
+          "image": "/assets/bestiaire/varietes/wakfu-5276.webp"
+        }
+      ]
+    },
+    "famille-videants": {
+      "title": "Vidéants",
+      "items": [
+        {
+          "name": "Echinoidéant",
+          "image": "/assets/bestiaire/varietes/wakfu-5280.webp"
+        },
+        {
+          "name": "Inanite",
+          "image": "/assets/bestiaire/varietes/wakfu-5281.webp"
+        },
+        {
+          "name": "Chrysavide",
+          "image": "/assets/bestiaire/varietes/wakfu-5282.webp"
+        }
+      ]
+    },
+    "famille-demhorribles": {
+      "title": "Démhorribles",
+      "items": [
+        {
+          "name": "Sangsure",
+          "image": "/assets/bestiaire/varietes/wakfu-5286.webp"
+        },
+        {
+          "name": "Rapace dépeceur",
+          "image": "/assets/bestiaire/varietes/wakfu-5287.webp"
+        },
+        {
+          "name": "Condamnateur",
+          "image": "/assets/bestiaire/varietes/wakfu-5288.webp"
+        }
+      ]
+    },
+    "famille-plantigardes": {
+      "title": "Plantigardes",
+      "items": [
+        {
+          "name": "Oursonge",
+          "image": "/assets/bestiaire/varietes/wakfu-5238.webp"
+        },
+        {
+          "name": "Boursouflé",
+          "image": "/assets/bestiaire/varietes/wakfu-5239.webp"
+        },
+        {
+          "name": "Koung Fours",
+          "image": "/assets/bestiaire/varietes/wakfu-5240.webp"
+        }
+      ]
+    },
+    "famille-carapattes": {
+      "title": "Carapattes",
+      "items": [
+        {
+          "name": "Dragonorrhée",
+          "image": "/assets/bestiaire/varietes/wakfu-5232.webp"
+        },
+        {
+          "name": "Caméléhombre",
+          "image": "/assets/bestiaire/varietes/wakfu-5233.webp"
+        },
+        {
+          "name": "Torturbulent",
+          "image": "/assets/bestiaire/varietes/wakfu-5234.webp"
+        }
+      ]
+    },
+    "famille-cagnardeurs": {
+      "title": "Cagnardeurs",
+      "items": [
+        {
+          "name": "Castorbital",
+          "image": "/assets/bestiaire/varietes/wakfu-5173.webp"
+        },
+        {
+          "name": "Tatourbillon",
+          "image": "/assets/bestiaire/varietes/wakfu-5174.webp"
+        },
+        {
+          "name": "Carabajoie",
+          "image": "/assets/bestiaire/varietes/wakfu-5175.webp"
+        }
+      ]
+    },
+    "famille-moogrrs": {
+      "title": "Moogrrs",
+      "items": [
+        {
+          "name": "Moomouche",
+          "image": "/assets/bestiaire/varietes/wakfu-4755.webp"
+        },
+        {
+          "name": "Moogrron",
+          "image": "/assets/bestiaire/varietes/wakfu-4756.webp"
+        },
+        {
+          "name": "Moogrr",
+          "image": "/assets/bestiaire/varietes/wakfu-4757.webp"
+        }
+      ]
+    },
+    "famille-sleks": {
+      "title": "Sleks",
+      "items": [
+        {
+          "name": "Magislek",
+          "image": "/assets/bestiaire/varietes/wakfu-4246.webp"
+        },
+        {
+          "name": "Long Brick",
+          "image": "/assets/bestiaire/varietes/wakfu-4247.webp"
+        },
+        {
+          "name": "Crasslek",
+          "image": "/assets/bestiaire/varietes/wakfu-4248.webp"
+        }
+      ]
+    },
+    "famille-moines": {
+      "title": "Moines",
+      "items": [
+        {
+          "name": "Raymond Garden",
+          "image": "/assets/bestiaire/varietes/wakfu-1777.webp"
+        },
+        {
+          "name": "Grimm Beurguen",
+          "image": "/assets/bestiaire/varietes/wakfu-1778.webp"
+        },
+        {
+          "name": "Gros Nambourg",
+          "image": "/assets/bestiaire/varietes/wakfu-1779.webp"
+        }
+      ]
+    },
+    "famille-flaqueux": {
+      "title": "Flaqueux",
+      "items": [
+        {
+          "name": "Chef Flaqueux",
+          "image": "/assets/bestiaire/varietes/wakfu-4717.webp"
+        },
+        {
+          "name": "Guerrier Flaqueux",
+          "image": "/assets/bestiaire/varietes/wakfu-4718.webp"
+        },
+        {
+          "name": "Mama Flaqueuse",
+          "image": "/assets/bestiaire/varietes/wakfu-4719.webp"
+        }
+      ]
+    },
+    "famille-smares": {
+      "title": "Smares",
+      "items": [
+        {
+          "name": "Smarmot",
+          "image": "/assets/bestiaire/varietes/wakfu-4228.webp"
+        },
+        {
+          "name": "Gros Smare",
+          "image": "/assets/bestiaire/varietes/wakfu-4229.webp"
+        },
+        {
+          "name": "Smare Couatique",
+          "image": "/assets/bestiaire/varietes/wakfu-4230.webp"
+        }
+      ]
+    },
+    "famille-chuchoteurs": {
+      "title": "Chuchoteurs",
+      "items": [
+        {"name":"Fantassins d'Argent","image":"/assets/bestiaire/varietes/waven-394.webp"},
+        {"name":"Archers d'Argent","image":"/assets/bestiaire/varietes/waven-375.webp"},
+        {"name":"Baliste argentée","image":"/assets/bestiaire/varietes/waven-851.webp"},
+        {"name":"Chuchoteur Échassier Argenté","image":"/assets/bestiaire/varietes/waven-770.webp"},
+        {"name":"Chevalier d'Argent Porté","image":"/assets/bestiaire/varietes/waven-402.webp"},
+        {"name":"Chevaliers d'Argent","image":"/assets/bestiaire/varietes/waven-976.webp"},
+        {"name":"Sentinelle Craquelée Argentée","image":"/assets/bestiaire/varietes/waven-74.webp"},
+        {"name":"Conjurateurs Chuchoteurs Argentés","image":"/assets/bestiaire/varietes/waven-657.webp"},
+        {
+          "name": "Chuchoteurs Fantassins",
+          "image": "/assets/bestiaire/varietes/wakfu-2074.webp"
+        },
+        {
+          "name": "Chuchoteurs Arbalétriers",
+          "image": "/assets/bestiaire/varietes/wakfu-2075.webp"
+        },
+        {
+          "name": "Chuchoteur Porte-Etendard",
+          "image": "/assets/bestiaire/varietes/wakfu-2076.webp"
+        },
+        {
+          "name": "Craqueleur Chuchoté",
+          "image": "/assets/bestiaire/varietes/wakfu-2078.webp"
+        },
+        {
+          "name": "Craqueboule Chuchoté",
+          "image": "/assets/bestiaire/varietes/wakfu-2083.webp"
+        },
+        {
+          "name": "Grand Craqueleur Chuchoté",
+          "image": "/assets/bestiaire/varietes/wakfu-2084.webp"
+        }
+      ]
+    },
+    "famille-gerbouilles": {
+      "title": "Gerbouilles",
+      "items": [
+        {
+          "name": "Bébé Gerbouille",
+          "image": "/assets/bestiaire/varietes/wakfu-5128.webp"
+        },
+        {
+          "name": "Gerbouille",
+          "image": "/assets/bestiaire/varietes/wakfu-5129.webp"
+        },
+        {
+          "name": "Pépé Gerbouille",
+          "image": "/assets/bestiaire/varietes/wakfu-5130.webp"
+        }
+      ]
+    },
+    "famille-hibourgs": {
+      "title": "Hibourgs",
+      "items": [
+        {
+          "name": "Minibourg",
+          "image": "/assets/bestiaire/varietes/wakfu-5134.webp"
+        },
+        {
+          "name": "Mage Hibourg",
+          "image": "/assets/bestiaire/varietes/wakfu-5135.webp"
+        },
+        {
+          "name": "Gentibourg",
+          "image": "/assets/bestiaire/varietes/wakfu-5136.webp"
+        }
+      ]
+    },
+    "famille-bilbyboys": {
+      "title": "Bilbyboys",
+      "items": [
+        {
+          "name": "Bilbyboy Framboise",
+          "image": "/assets/bestiaire/varietes/wakfu-2465.webp"
+        },
+        {
+          "name": "Bilbygirl Menthe",
+          "image": "/assets/bestiaire/varietes/wakfu-2466.webp"
+        },
+        {
+          "name": "Bilbyboy Fraise",
+          "image": "/assets/bestiaire/varietes/wakfu-2467.webp"
+        },
+        {
+          "name": "Bilbygirl Citron",
+          "image": "/assets/bestiaire/varietes/wakfu-2468.webp"
+        }
+      ]
+    },
     "famille-alchillusions": {
       "title": "Alchillusions",
       "items": [
@@ -3052,6 +3770,7 @@
     abraknyde: {
       title: "Les Abraknydes",
       items: [
+        {"name":"Araknotron Irascible","image":"/assets/bestiaire/varietes/dofus-990.webp"},
         { name: "Abrasif le décapant", image: "/assets/bestiaire/varietes/abrasif-le-decapant.webp" },
         { name: "Abribus le Protecteur", image: "/assets/bestiaire/varietes/abribus-le-protecteur.webp" },
         { name: "Abraknyde Dominant", image: "/assets/bestiaire/varietes/abraknyde-dominant.webp" },
@@ -3100,6 +3819,16 @@
     },
     bouftou: {
       items: [
+        {"name":"Boufton","image":"/assets/bestiaire/varietes/waven-484.webp"},
+        {"name":"Bouflonne","image":"/assets/bestiaire/varietes/waven-42.webp"},
+        {"name":"Boufpoux","image":"/assets/bestiaire/varietes/waven-393.webp"},
+        {"name":"Bouftounu","image":"/assets/bestiaire/varietes/waven-60.webp"},
+        {"name":"Bouflépreuse","image":"/assets/bestiaire/varietes/waven-748.webp"},
+        {"name":"Bouftou de Combat","image":"/assets/bestiaire/varietes/waven-509.webp"},
+        {"name":"Bouftou Nuageux","image":"/assets/bestiaire/varietes/dofus-971.webp"},
+        {"name":"Boufton Pâlichon","image":"/assets/bestiaire/varietes/dofus-972.webp"},
+        {"name":"Boufton Orageux","image":"/assets/bestiaire/varietes/dofus-973.webp"},
+        {"name":"Bouftor Éthéré","image":"/assets/bestiaire/varietes/dofus-984.webp"},
         { name: "Boufton Blanc", image: "/assets/bestiaire/varietes/dofus-2315.webp" },
         { name: "Boufton Noir", image: "/assets/bestiaire/varietes/dofus-2316.webp" },
         { name: "Bouftou Royal", image: "/assets/bestiaire/varietes/bouftou-royal.webp" },
@@ -3117,6 +3846,11 @@
     },
     tofu: {
       items: [
+        {"name":"Petit Tofu","image":"/assets/bestiaire/varietes/waven-921.webp"},
+        {"name":"Horde","image":"/assets/bestiaire/varietes/waven-336.webp"},
+        {"name":"Tofu Tonic","image":"/assets/bestiaire/varietes/waven-281.webp"},
+        {"name":"Tofu Enragé","image":"/assets/bestiaire/varietes/waven-543.webp"},
+        {"name":"Tofutu","image":"/assets/bestiaire/varietes/waven-49.webp"},
         { name: "Tofu Maléfique", image: "/assets/bestiaire/varietes/dofus-2357.webp" },
         { name: "Tofu Royal", image: "/assets/bestiaire/varietes/tofu-royal.webp" },
         { name: "Tofu d'Halouine", image: "/assets/bestiaire/varietes/tofu-d-halouine.webp" },
@@ -3155,6 +3889,9 @@
     },
     wabbit: {
       items: [
+        {"name":"Wobot","image":"/assets/bestiaire/varietes/dofus-181.webp"},
+        {"name":"Wobot Kiafin","image":"/assets/bestiaire/varietes/dofus-3462.webp"},
+        {"name":"Tiwobot","image":"/assets/bestiaire/varietes/dofus-3474.webp"},
         { name: "Black Wabbit", image: "/assets/bestiaire/varietes/dofus-2403.webp" },
         { name: "Wo Wabbit", image: "/assets/bestiaire/varietes/wo-wabbit.webp" },
         { name: "Grand Pa Wabbit", image: "/assets/bestiaire/varietes/dofus-2498.webp" },
@@ -3182,6 +3919,19 @@
     },
     bwork: {
       items: [
+        {"name":"Larbin","image":"/assets/bestiaire/varietes/waven-429.webp"},
+        {"name":"Larbin Monté","image":"/assets/bestiaire/varietes/waven-406.webp"},
+        {"name":"Traqueur","image":"/assets/bestiaire/varietes/waven-466.webp"},
+        {"name":"Grô Bwork","image":"/assets/bestiaire/varietes/waven-476.webp"},
+        {"name":"Bwork parle-lave","image":"/assets/bestiaire/varietes/waven-376.webp"},
+        {"name":"Bworkakorn","image":"/assets/bestiaire/varietes/waven-160.webp"},
+        {"name":"Bworkokak","image":"/assets/bestiaire/varietes/waven-760.webp"},
+        {"name":"Big Mama Bwork","image":"/assets/bestiaire/varietes/wakfu-5642.webp"},
+        {"name":"Vieillarde Bwork","image":"/assets/bestiaire/varietes/wakfu-5643.webp"},
+        {"name":"Mégabwork","image":"/assets/bestiaire/varietes/dofus-4541.webp"},
+        {"name":"Médibwork","image":"/assets/bestiaire/varietes/dofus-4542.webp"},
+        {"name":"Bizarbwork","image":"/assets/bestiaire/varietes/dofus-4543.webp"},
+        {"name":"Krambwork","image":"/assets/bestiaire/varietes/dofus-4544.webp"},
         { name: "Bwork Mage", image: "/assets/bestiaire/varietes/dofus-2418.webp" },
         { name: "Bwork Archer", image: "/assets/bestiaire/varietes/dofus-2417.webp" },
         { name: "Bworker", image: "/assets/bestiaire/varietes/bworker.webp" },
@@ -3199,6 +3949,15 @@
     },
     crocodaille: {
       items: [
+        {"name":"Crococask","image":"/assets/bestiaire/varietes/dofus-touch-3670.webp"},
+        {"name":"Ancrocodaille","image":"/assets/bestiaire/varietes/dofus-touch-3668.webp"},
+        {"name":"Crocoplumes","image":"/assets/bestiaire/varietes/dofus-touch-3669.webp"},
+        {"name":"Crokipic","image":"/assets/bestiaire/varietes/dofus-touch-3667.webp"},
+        {"name":"Kashkaille","image":"/assets/bestiaire/varietes/dofus-5807.webp"},
+        {"name":"Voapah","image":"/assets/bestiaire/varietes/dofus-5808.webp"},
+        {"name":"Caïguille","image":"/assets/bestiaire/varietes/dofus-5809.webp"},
+        {"name":"Alashasss","image":"/assets/bestiaire/varietes/dofus-5810.webp"},
+        {"name":"Cronnibal","image":"/assets/bestiaire/varietes/dofus-5811.webp"},
         { name: "Chef Crocodaille", image: "/assets/bestiaire/varietes/dofus-2428.webp" },
         {"name":"Crok le Beau","image":"/assets/bestiaire/varietes/dofus-2428.webp"},
         {"name":"Crolnareff l'Exilé","image":"/assets/bestiaire/varietes/dofus-2439.webp"}
@@ -3206,6 +3965,13 @@
     },
     chafer: {
       items: [
+        {"name":"Proctoss","image":"/assets/bestiaire/varietes/waven-191.webp"},
+        {"name":"Picoss","image":"/assets/bestiaire/varietes/waven-198.webp"},
+        {"name":"Arbatarba","image":"/assets/bestiaire/varietes/waven-121.webp"},
+        {"name":"Blockmort","image":"/assets/bestiaire/varietes/waven-845.webp"},
+        {"name":"Châtreuse","image":"/assets/bestiaire/varietes/waven-322.webp"},
+        {"name":"Crogneur","image":"/assets/bestiaire/varietes/waven-193.webp"},
+        {"name":"Kasimordo","image":"/assets/bestiaire/varietes/waven-442.webp"},
         { name: "Chafer Invisible", image: "/assets/bestiaire/varietes/dofus-2321.webp" },
         { name: "Chafer Lancier", image: "/assets/bestiaire/varietes/dofus-2322.webp" },
         { name: "Chafer Archer", image: "/assets/bestiaire/varietes/dofus-2320.webp" },
@@ -3294,6 +4060,13 @@
     },
     craqueleur: {
       items: [
+        {"name":"Craquebille","image":"/assets/bestiaire/varietes/waven-397.webp"},
+        {"name":"Craquasseur","image":"/assets/bestiaire/varietes/waven-14.webp"},
+        {"name":"Craqueroc","image":"/assets/bestiaire/varietes/waven-506.webp"},
+        {"name":"Croqueur","image":"/assets/bestiaire/varietes/waven-465.webp"},
+        {"name":"Craqueleur Erodé","image":"/assets/bestiaire/varietes/waven-48.webp"},
+        {"name":"Craquelame","image":"/assets/bestiaire/varietes/dofus-touch-3820.webp"},
+        {"name":"Élémenterre","image":"/assets/bestiaire/varietes/dofus-4570.webp"},
         { name: "Craqueleur des Plaines", image: "/assets/bestiaire/varietes/dofus-2438.webp" },
         { name: "Craqueleur Légendaire", image: "/assets/bestiaire/varietes/craqueleur-legendaire.webp" },
         { name: "Craqueleur de Glace", image: "/assets/bestiaire/varietes/craqueleur-de-glace.webp" },
@@ -3329,6 +4102,7 @@
     },
     corbac: {
       items: [
+        {"name":"Capsaaloocke","image":"/assets/bestiaire/varietes/dofus-4572.webp"},
         { name: "Corbac Apprivoisé", image: "/assets/bestiaire/varietes/corbac-apprivoise.webp" },
         { name: "Corbac Chef", image: "/assets/bestiaire/varietes/dofus-2437.webp" },
         { name: "Buveur", image: "/assets/bestiaire/varietes/buveur.webp" },
@@ -3402,6 +4176,8 @@
     },
     dragoeuf: {
       items: [
+        {"name":"Dragmatique","image":"/assets/bestiaire/varietes/dofus-5805.webp"},
+        {"name":"Dragoss Protéiforme","image":"/assets/bestiaire/varietes/dofus-5820.webp"},
         { name: "Dragoeuf Calcaire", image: "/assets/bestiaire/varietes/dofus-2377.webp" },
         { name: "Dragoeuf Argile", image: "/assets/bestiaire/varietes/dofus-2450.webp" },
         { name: "Dragoeuf Ardoise", image: "/assets/bestiaire/varietes/dofus-2372.webp" },
@@ -3517,6 +4293,15 @@
     },
     porcos: {
       items: [
+        {"name":"Disciple Cochonnet","image":"/assets/bestiaire/varietes/waven-505.webp"},
+        {"name":"Soldat Tripoux","image":"/assets/bestiaire/varietes/waven-907.webp"},
+        {"name":"Graton","image":"/assets/bestiaire/varietes/waven-126.webp"},
+        {"name":"Mortadella","image":"/assets/bestiaire/varietes/waven-677.webp"},
+        {"name":"Instructeur Cochon","image":"/assets/bestiaire/varietes/waven-172.webp"},
+        {"name":"Coppa le Copain","image":"/assets/bestiaire/varietes/waven-155.webp"},
+        {"name":"Guerrier Boudeur","image":"/assets/bestiaire/varietes/waven-857.webp"},
+        {"name":"Don Duss Ang","image":"/assets/bestiaire/varietes/dofus-600.webp"},
+        {"name":"Don Dorgan","image":"/assets/bestiaire/varietes/dofus-601.webp"},
         { name: "Trafiquant Porcos", image: "/assets/bestiaire/varietes/dofus-2325.webp" },
         { name: "Porcos pandalien", image: "/assets/bestiaire/varietes/porcos-pandalien.webp" },
         {"name":"Farlon l'Enfant","image":"/assets/bestiaire/varietes/dofus-2432.webp"},
@@ -3535,6 +4320,12 @@
     },
     gobelins: {
       items: [
+        {"name":"Gobichon","image":"/assets/bestiaire/varietes/dofus-6900.webp"},
+        {"name":"Gobaliste","image":"/assets/bestiaire/varietes/dofus-6901.webp"},
+        {"name":"Gobaladée","image":"/assets/bestiaire/varietes/dofus-6902.webp"},
+        {"name":"Marôdeur","image":"/assets/bestiaire/varietes/dofus-2935.webp"},
+        {"name":"Perkü","image":"/assets/bestiaire/varietes/dofus-2936.webp"},
+        {"name":"Courtilieur","image":"/assets/bestiaire/varietes/dofus-2937.webp"},
         { name: "Marzwel le Gobelin", image: "/assets/bestiaire/varietes/dofus-2494.webp" },
         { name: "Gobelin Sapeur", image: "/assets/bestiaire/varietes/gobelin-sapeur.webp" },
         { name: "Gobelin Ouilleur", image: "/assets/bestiaire/varietes/gobelin-ouilleur.webp" },
@@ -3593,12 +4384,19 @@
     "mulous": {
       "title": "Mulous",
       "items": [
+        {"name":"Muloubard","image":"/assets/bestiaire/varietes/dofus-4866.webp"},
+        {"name":"Cocholou","image":"/assets/bestiaire/varietes/dofus-4867.webp"},
+        {"name":"Mulounoké","image":"/assets/bestiaire/varietes/dofus-4868.webp"},
+        {"name":"Mergranlou","image":"/assets/bestiaire/varietes/dofus-4869.webp"},
         {"name":"Muloufok l'Hilarant","image":"/assets/bestiaire/varietes/dofus-2337.webp"}
       ]
     },
     "trooll": {
       "title": "Trooll",
       "items": [
+        {"name":"Troolligark","image":"/assets/bestiaire/varietes/dofus-4538.webp"},
+        {"name":"Troolléolé","image":"/assets/bestiaire/varietes/dofus-4539.webp"},
+        {"name":"Troollogram","image":"/assets/bestiaire/varietes/dofus-4540.webp"},
         {"name":"Trooyé l'Oxydé","image":"/assets/bestiaire/varietes/dofus-2300.webp"}
       ]
     },
@@ -3664,6 +4462,9 @@
     "goules": {
       title: "Goules",
       items: [
+        {"name":"Gouleton","image":"/assets/bestiaire/varietes/dofus-touch-3552.webp"},
+        {"name":"Goulvernante","image":"/assets/bestiaire/varietes/dofus-touch-3550.webp"},
+        {"name":"Goulgotier","image":"/assets/bestiaire/varietes/dofus-touch-3548.webp"},
         {"name":"Goulafre","image":"/assets/bestiaire/varietes/dofus-4877.webp"},
         {"name":"Gouligane","image":"/assets/bestiaire/varietes/dofus-4879.webp"},
         {"name":"Goultime","image":"/assets/bestiaire/varietes/dofus-4880.webp"},
@@ -3721,15 +4522,21 @@
       eras: {
         images: {
           dofus: "/assets/bestiaire/era-dofus.webp",
-          wakfu: "/assets/bestiaire/era-wakfu.webp"
+          wakfu: "/assets/bestiaire/era-wakfu.webp",
+          waven: "/assets/bestiaire/era-waven.webp",
+          "dofus-touch": "/assets/bestiaire/era-dofus-touch.webp"
         },
         labels: {
-          dofus: "Ère des Dofus",
-          wakfu: "Ère de Wakfu"
+          dofus: "DOFUS",
+          wakfu: "WAKFU",
+          waven: "WAVEN",
+          "dofus-touch": "DOFUS Touch"
         },
         badges: (era) => {
-          if (era === "both") return ["dofus", "wakfu"];
-          return [era || "dofus"];
+          const games = (era || "dofus").split(/[\s,]+/)
+            .flatMap((game) => game === "both" ? ["dofus", "wakfu"] : [game])
+            .filter((game) => ["dofus", "wakfu", "waven", "dofus-touch"].includes(game));
+          return games.length ? [...new Set(games)] : ["dofus"];
         }
       },
       varieties: {

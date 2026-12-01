@@ -3,6 +3,10 @@
   Mettre la plus récente en premier : la page d'accueil affiche la première en carte vedette.
 */
 window.KROSMOZ_LATEST_FICHES = [
+  {"title":"Mélo","category":"personnage","categoryLabel":"Personnage","url":"/pages/personnages/melo","image":"/assets/personnages/cartes/melo.webp?v=862929b220","addedAt":"2026-11-28"},
+  {"title":"Sho Bubu","category":"personnage","categoryLabel":"Personnage","url":"/pages/personnages/sho-bubu","image":"/assets/personnages/cartes/sho-bubu.webp?v=20dc075fae","addedAt":"2026-11-28"},
+  {"title":"Maître Nabur","category":"personnage","categoryLabel":"Personnage","url":"/pages/personnages/maitre-nabur","image":"/assets/personnages/chroniques/la-ceinture-ding-dong-hero.webp","addedAt":"2026-11-28"},
+  {"title":"Mylaise","category":"personnage","categoryLabel":"Personnage","url":"/pages/personnages/mylaise","image":"/assets/personnages/cartes/mylaise.webp","addedAt":"2026-11-28"},
   {
     title: "Pandawasta",
     category: "personnage",

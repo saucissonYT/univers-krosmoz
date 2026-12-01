@@ -8,13 +8,31 @@ function readProjectFile(path) {
 }
 
 function makeElement() {
-  return {
+  const element = {
     children: [],
-    addEventListener() {},
-    setAttribute() {},
-    querySelector() { return null; },
+    attributes: {},
+    listeners: {},
+    addEventListener(type, listener) { this.listeners[type] = listener; },
+    setAttribute(name, value) { this.attributes[name] = value; },
+    querySelector(selector) {
+      if (selector === "span" && this.innerHTML?.includes("<span>")) {
+        return this.label ??= { textContent: "Afficher" };
+      }
+      return null;
+    },
     append(...items) { this.children.push(...items); }
   };
+  element.classList = {
+    toggle(name, force) {
+      const classes = new Set((element.className || "").split(/\s+/).filter(Boolean));
+      const enabled = force ?? !classes.has(name);
+      if (enabled) classes.add(name);
+      else classes.delete(name);
+      element.className = [...classes].join(" ");
+      return enabled;
+    }
+  };
+  return element;
 }
 
 const biography = makeElement();
@@ -298,8 +316,25 @@ for (const file of biographyFiles) {
   assert(getLinks(panel).includes(treeHref), `${file} donne accès à l’arbre`);
   if (!Object.values(api.getRelations(name)).some((entries) => entries.length)) {
     biographiesWithoutRelations += 1;
-    assert(panel.children.some((child) => child.href === treeHref), `${file} affiche le lien sans accordéon`);
     assert.deepEqual(getLinks(panel), [treeHref], `${file} ne présente aucun lien de relation fictif`);
+  }
+  {
+    const toggle = panel.children[0].children.find((child) => child.className === "character-affinity-toggle");
+    const content = panel.children.find((child) => child.className === "character-affinity-content");
+    assert(toggle && content, `${file} possède un bouton et un panneau de relations`);
+    assert.equal(toggle.attributes["aria-controls"], content.id);
+    assert.equal(toggle.attributes["aria-expanded"], "false");
+    assert.equal(content.attributes["aria-hidden"], "true");
+    assert.equal(content.inert, true, `${file} ne laisse pas focaliser les liens repliés`);
+    for (const open of [true, false, true, false]) {
+      toggle.listeners.click();
+      assert.equal(toggle.attributes["aria-expanded"], String(open), `${file} annonce son état`);
+      assert.equal(toggle.querySelector("span").textContent, open ? "Masquer" : "Afficher");
+      assert.equal(content.attributes["aria-hidden"], String(!open));
+      assert.equal(content.inert, !open, `${file} adapte l’accès clavier`);
+      assert.equal(panel.className.split(/\s+/).includes("is-open"), open);
+      assert.equal(panel.className.split(/\s+/).includes("is-collapsed"), !open);
+    }
   }
 }
 

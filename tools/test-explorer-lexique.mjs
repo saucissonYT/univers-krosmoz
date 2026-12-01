@@ -6,6 +6,8 @@ const context = { window: {} };
 vm.createContext(context);
 vm.runInContext(readFileSync('data/lexique/entries.js', 'utf8'), context);
 const entries = context.window.KROSMOZ_LEXICON_ENTRIES;
+context.baseEntries = entries;
+context.chronicleEntries = [];
 const common = readFileSync('scripts/site-common.js', 'utf8');
 const normalizeSearch = vm.runInNewContext(common.slice(
   common.indexOf('  const sharedNormalize ='), common.indexOf('  window.KROSMOZ.helpers =')
@@ -31,7 +33,7 @@ const { lexiqueEntries, lexiqueCard, lexiqueBackground } = vm.runInContext(
 
 for (const entry of entries) {
   const href = lexiqueCard(entry).match(/href="([^"]+)"/)[1];
-  assert.equal(href, `/pages/lexique#${slugifyLexiconEntry(entry.title)}`, entry.title);
+  assert.equal(href, `/pages/lexique#${entry.id || slugifyLexiconEntry(entry.title)}`, entry.title);
   if (entry.image) assert(existsSync('.' + entry.image), `${entry.title} : ${entry.image}`);
   if (['monstres', 'objets', 'armes'].includes(entry.category)) {
     assert(!lexiqueCard(entry, true).includes('explorer-lexique-featured'), entry.title);
