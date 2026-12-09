@@ -90,8 +90,12 @@ try {
   const projectItems = await scanLatestFiches(fileURLToPath(new URL("../", import.meta.url)));
   const excluded = new Set(configured.excludedUrls);
   const visibleUrls = new Set(projectItems.filter(item => !excluded.has(item.url)).map(item => item.url));
-  for (const url of [...configured.sameDateOrder, "/pages/personnages/blair", "/pages/groupes/trepasseurs"]) {
+  for (const url of configured.sameDateOrder) {
     assert.ok(visibleUrls.has(url), `Fiche publiée visible : ${url}`);
+  }
+  for (const url of ["/pages/personnages/blair", "/pages/groupes/trepasseurs"]) {
+    assert.ok(projectItems.some(item => item.url === url), `Fiche conservée : ${url}`);
+    assert.ok(!visibleUrls.has(url), `Fiche exclue des nouveautés : ${url}`);
   }
   assert.ok(!visibleUrls.has("/pages/groupes/trepasseurs-biographie"), "La biographie ne doit pas doubler la fiche des Trépasseurs");
   for (const url of configured.excludedUrls.filter(url => url.startsWith("/pages/personnages/")).slice(0, 3)) await page(url.split("/").at(-1), "<h1>Petite mise à jour</h1>");

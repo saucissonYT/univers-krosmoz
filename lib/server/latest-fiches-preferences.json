@@ -1,5 +1,7 @@
 {
   "excludedUrls": [
+    "/pages/personnages/blair",
+    "/pages/groupes/trepasseurs",
     "/pages/groupes/trepasseurs-biographie",
     "/pages/chronologies/chronologie-historique",
     "/pages/chronologies/chronologie-oeuvres",
