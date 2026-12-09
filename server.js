@@ -37,6 +37,7 @@ import { rejectApiAbuse } from "./lib/server/api-abuse.mjs";
 import { rejectUnsafeApiWrite } from "./lib/server/api-request.mjs";
 import { logger } from "./lib/server/logger.mjs";
 import { initializeLatestFiches } from "./lib/server/latest-fiches.mjs";
+import { handleNewsFeed } from "./lib/server/news-feed.mjs";
 
 await initializeRequiredDatabase({ getDatabase, closeDatabase, logger });
 const latestFiches = await initializeLatestFiches({ root, database: await getDatabase() });
@@ -95,6 +96,11 @@ const server = createServer(async (request, response) => {
 
     if (request.method === "POST" && url.pathname === "/api/trending/visit") {
       await handleTrendingVisit(request, response);
+      return;
+    }
+
+    if (request.method === "GET" && url.pathname === "/api/news-feed") {
+      await handleNewsFeed(request, response);
       return;
     }
 

@@ -30,53 +30,11 @@
   };
   const sectionOrder = Object.keys(sections);
 
-  const actualites = [
-    {
-      title: 'WAKFU Saison 5 : Harebourg revient au premier plan',
-      kicker: 'Dernière mise à jour',
-      date: '2026-08-19',
-      text: 'La campagne Kickstarter de la saison finale met en avant le retour glacial du Comte Harebourg et confirme le suivi de production de la dernière saison animée.',
-      href: 'https://www.kickstarter.com/projects/ankamaanimations/wakfu-the-animated-series-season-5/posts/4314318',
-      image: '/assets/oeuvres/wakfu-saison-5.webp',
-      source: 'Kickstarter'
-    },
-    {
-      title: 'Welsh & Shedar se montre à Japan Expo',
-      kicker: 'Nouvelle série',
-      date: '2026-07-12',
-      text: 'Ankama présente les deux premiers épisodes en VOSTFR de cette aventure du Krosmoz produite avec le studio japonais Massket.',
-      href: 'https://paris.japan-expo.com/fr/editions/jep26/evenements/ankama-presente-welsh-shedar',
-      image: '/assets/oeuvres/welsh-shedar-showcase.webp',
-      source: 'Japan Expo'
-    },
-    {
-      title: 'Une année anniversaire très animation',
-      kicker: '25 ans Ankama',
-      date: '2026-06-13',
-      text: 'Pour ses 25 ans, Ankama met en avant ses créations transmédia avec une exposition à Annecy et une Convention au cœur de Japan Expo.',
-      href: 'https://ankama.jeuxonline.info/actualites/Ankama',
-      image: '/assets/histoire/illustrations/lancedur.webp',
-      source: 'JeuxOnLine'
-    },
-    {
-      title: 'Season Talk fait le point sur WAKFU Saison 5',
-      kicker: 'Coulisses',
-      date: '2026-05-31',
-      text: 'Le premier Season Talk revient sur la production de la saison finale avec ToT, entre avancées, réponses aux questions et coulisses du studio.',
-      href: 'https://youtu.be/1_YCOMjk3AI',
-      image: '/assets/histoire/illustrations/retour-comte-harebourg-eliacube.webp',
-      source: 'Ankama Animations'
-    },
-    {
-      title: 'Morshiken, WAKFU et Welsh & Shedar réunis à Séries Mania',
-      kicker: 'Avant-premières',
-      date: '2026-03-20',
-      text: 'La séance spéciale Ankama a réuni les nouvelles productions du studio : Morshiken, les premières minutes de WAKFU Saison 5 et Welsh & Shedar.',
-      href: 'https://seriesmania.com/festival/fiche/ankama-fete-ses-25-ans/',
-      image: '/assets/oeuvres/lancedur-showcase.webp',
-      source: 'Séries Mania'
-    }
-  ];
+  let actualites = [];
+  let newsLoading = false;
+  let newsUnavailable = false;
+  let newsStale = false;
+  let newsLoadedAt = 0;
 
   const jeux = [
     { title: 'Jeu personnage', kicker: 'Jeu de découverte', text: 'Découvrez quel héros du Krosmoz vous ressemble.', href: '/pages/jeux/jeu-personnage', image: '/assets/jeux/jeu-personnage.webp' },
@@ -230,11 +188,19 @@
         ? 'Vidéos temporairement indisponibles'
         : `${total} contenu${total > 1 ? 's' : ''}`;
     }
-    if (empty) empty.hidden = total !== 0 || (active === 'videos' && videosUnavailable);
+    if (empty) {
+      empty.hidden = active === 'actualites' ? total !== 0 && !newsStale : total !== 0 || (active === 'videos' && videosUnavailable);
+      empty.textContent = active === 'actualites'
+        ? (newsStale ? 'Dernières actualités récupérées : la source est temporairement indisponible.'
+          : newsLoading ? 'Chargement des actualités…'
+          : newsUnavailable ? 'Les actualités sont temporairement indisponibles. Réessayez dans quelques instants.' : 'Aucune actualité disponible.')
+        : 'Aucun contenu ne correspond à votre recherche.';
+    }
   };
 
   const commitCategory = (category, pushState = true) => {
     active = category;
+    if (active === 'actualites' && !newsLoading && Date.now() - newsLoadedAt >= 5 * 60 * 1000) loadNews();
     render();
     if (pushState && window.history?.pushState) {
       window.history.pushState({ explorerCategory: category }, '', categoryHref(category));
@@ -260,6 +226,27 @@
 
     applySwap();
     done();
+  };
+
+  const loadNews = async () => {
+    newsLoading = true;
+    newsUnavailable = false;
+    try {
+      const response = await fetch('/api/news-feed', { signal: AbortSignal.timeout(15_000) });
+      if (!response.ok) throw new Error('news_unavailable');
+      const payload = await response.json();
+      if (!Array.isArray(payload.items) || !payload.items.length) throw new Error('news_empty');
+      actualites = payload.items;
+      newsStale = Boolean(payload.stale);
+      newsLoadedAt = newsStale ? 0 : Date.now();
+    } catch {
+      actualites = [];
+      newsStale = false;
+      newsUnavailable = true;
+    } finally {
+      newsLoading = false;
+      if (active === 'actualites') render();
+    }
   };
 
   const parseFeed = (xmlText) => {
@@ -335,9 +322,8 @@
   search?.addEventListener('input', render);
   window.addEventListener('popstate', () => {
     const category = new URLSearchParams(window.location.search).get('category') || 'videos';
-    active = sections[category] ? category : 'videos';
-    render();
+    commitCategory(sections[category] ? category : 'videos', false);
   });
-  render();
+  commitCategory(active, false);
   loadVideos();
 })();
