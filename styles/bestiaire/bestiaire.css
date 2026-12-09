@@ -5402,6 +5402,27 @@ a.bestiary-era-badge {
 }
 
 /* ===== Style de page extrait des <style> inline (2026-08-22) ===== */
+body.artefacts-page .bestiary-hunter-list {
+  grid-template-rows: none;
+}
+
+@media (min-width: 921px) {
+  body.artefacts-page .bestiary-side-tabs {
+    grid-template-columns: repeat(2, 150px);
+  }
+
+  body.bestiary-index-page.artefacts-page .bestiary-hunter-list {
+    margin-bottom: 0 !important;
+    padding-bottom: 1.5rem !important;
+  }
+}
+
+@media (max-width: 920px) {
+  body.artefacts-page .bestiary-side-tab-link:first-child {
+    grid-column: 2 / span 2 !important;
+  }
+}
+
 body.artefacts-page {
   background:
     linear-gradient(180deg, rgba(8, 7, 5, 0.56), rgba(8, 7, 5, 0.69)),
