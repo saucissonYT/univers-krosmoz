@@ -345,9 +345,16 @@ body.explorer-chroniques-active::before {
 /* Shorts : fiche unique verticale 9/16, miniature recadrée en cover (les
    bandes latérales de la vignette 16:9 sont rognées). */
 .explorer-tile-short { aspect-ratio: 9 / 16; }
-.explorer-tile-short img {
+.explorer-tile-short .explorer-tile-image img {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  /* Le portrait 9/16 occupe le centre de la miniature YouTube 16/9.
+     320% couvre ce portrait avec une légère marge pour les arrondis. */
+  width: 320%;
+  max-width: none;
   object-position: center center;
-  transform: scale(1.22);
+  transform: translateX(-50%);
 }
 .explorer-tile-featured { grid-column: span 2; grid-row: span 2; min-height: auto; }
 .explorer-tile-galerie { aspect-ratio: 4 / 3; }
@@ -361,7 +368,7 @@ body.explorer-chroniques-active::before {
 .explorer-tile-short:hover img,
 .explorer-tile-short:focus-visible img {
   opacity: 1;
-  transform: scale(1.3);
+  transform: translateX(-50%) scale(1.05);
 }
 .explorer-tile-channel .explorer-tile-image { background: radial-gradient(circle at 30% 30%, rgba(46,207,176,.16), rgba(8,10,20,.9) 55%), linear-gradient(180deg, #0d1220, #07090f); }.explorer-tile-content { position: absolute; right: 0; bottom: 0; left: 0; display: grid; gap: .18rem; padding: 0.95rem; }
 .explorer-tile-video .explorer-tile-content,

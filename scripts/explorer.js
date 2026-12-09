@@ -244,6 +244,9 @@
           if (shorts[i * 2]) cards.push(videoCard(shorts[i * 2], false));
           if (shorts[i * 2 + 1]) cards.push(videoCard(shorts[i * 2 + 1], false));
         });
+        shorts.slice(longs.length * 2).forEach((video) => {
+          cards.push(videoCard(video, false));
+        });
         fillers.forEach((video) => {
           cards.push(videoCard(video, false));
         });
@@ -342,7 +345,7 @@
 
   const parseFeed = (xmlText) => {
     const xml = new DOMParser().parseFromString(xmlText, 'text/xml');
-    return [...xml.querySelectorAll('entry')].slice(0, 10).map((entry) => {
+    return [...xml.querySelectorAll('entry')].map((entry) => {
       const url = entry.querySelector('link[rel="alternate"]')?.getAttribute('href') || channelUrl;
       return {
         id: entry.querySelector('yt\\:videoId, videoId')?.textContent || '',
