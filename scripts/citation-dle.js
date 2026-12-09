@@ -74,7 +74,41 @@ const slugFromHref = (href = "") => {
   return clean.split("/").filter(Boolean).pop() || "";
 };
 
-const portraitForSlug = (slug) => `/assets/personnages/cartes/${slug}.webp`;
+// Certains portraits ne suivent pas le chemin historique cartes/<slug>.webp.
+const PORTRAIT_FILES = {
+  "tortue-brutale": "tortue-brutale-portrait.webp",
+  "kanigroo": "kanigroo.webp",
+  "crocosec": "crocosec.webp",
+  "maitre-nabur": "chroniques/la-ceinture-ding-dong-hero.webp",
+  "capucine": "capucine.webp",
+  "chabichou": "chabichou.webp",
+  "grivas": "grivas.webp",
+  "kara": "kara.jpg",
+  "tess": "tess.jpg",
+  "blitz": "blitz.jpg",
+  "actator": "actator-portrait-hd.webp",
+  "deserboss": "deserboss-portrait-hd-v3.webp",
+  "jactance-alamogorda": "jactance-alamogorda-portrait-hd.webp",
+  "mandhal": "mandhal-portrait-hd.webp",
+  "nausea": "nausea-portrait-hd.webp",
+  "riglesse": "riglesse-portrait-hd.webp",
+  "sybannak": "sybannak-portrait-hd.webp",
+  "tendynite": "tendynite-portrait-hd.webp",
+  "pantins-de-nox": "pantins-de-nox-hd-v2.webp",
+  "gonard": "gonard-hd.png",
+  "bechamel": "bechamel.png",
+  "shedar-sheran-sharm": "shedar-sheran-sharm.webp",
+  "welsh-sheran-sharm": "welsh-sheran-sharm.webp",
+  "annette-sheran-sharm": "annette-sheran-sharm.webp",
+  "barak-zar": "barak-zar.png",
+  "mou": "mou.webp",
+  "canelle-sheran-sharm": "canelle-sheran-sharm.webp",
+  "zabel-sheran-sharm": "zabel-sheran-sharm.webp",
+  "marmiton": "marmiton.png",
+  "soeurs-grimalkine": "soeurs-grimalkine.png?v=a6aa0c8fbf",
+  "djaul": "cartes/djaul-2026.webp"
+};
+const portraitForSlug = (slug) => `/assets/personnages/${PORTRAIT_FILES[slug] || `cartes/${slug}.webp`}`;
 
 const questionForDay = (key) => engine.selectDailyItem(questions, key, {
   namespace: DLE_GAME_KEY,
@@ -183,7 +217,7 @@ function loadCharacters() {
       href: `/${String(entry.href || "").replace(/^\/+/, "")}`,
       slug: slugFromHref(entry.href)
     }))
-    .filter((entry) => entry.name && entry.slug)
+    .filter((entry) => entry.name && entry.slug && entry.slug !== "personnages")
     .sort((a, b) => a.name.localeCompare(b.name, "fr"));
 }
 
