@@ -362,7 +362,7 @@ function drawCharacterInfo(context, character, image) {
     ["Classe", displayValue(character.classe)],
     ["Affiliation", displayValue(character.groupe)],
     ["Région", displayValue(character.region)],
-    ["Univers", displayValue(character.univers)]
+    ["Apparition", displayValue(character.univers)]
   ];
 
   infoItems.forEach(([label, value], index) => {
