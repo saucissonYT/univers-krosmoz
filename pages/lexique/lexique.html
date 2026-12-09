@@ -22,37 +22,47 @@
 <link rel="icon" href="../../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../../assets/fonts/fonts.css?v=9a47a2ce89">
-<link rel="stylesheet" href="../../styles/common.css?v=8e3d5f4c3f">
-<link rel="stylesheet" href="../../styles/legal-notice.css?v=4757412bf5">
-<link rel="stylesheet" href="../../styles/lexique/lexique.css?v=2e8b962af3">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css?v=ad48259be3">
+<link rel="stylesheet" href="../../styles/common.css?v=804972d6d7">
+<link rel="stylesheet" href="../../styles/legal-notice.css?v=2b6d38edb5">
+<link rel="stylesheet" href="../../styles/navigation-filter.css?v=7cd367d7f0">
+<link rel="stylesheet" href="../../styles/lexique/lexique.css?v=38316ed251">
 <script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"WebPage","name":"Lexique du Krosmoz | Univers Krosmoz","headline":"Lexique du Krosmoz | Univers Krosmoz","description":"Lexique de l'Univers Krosmoz : repères, peuples, forces, lieux et artefacts essentiels à compléter avec les descriptions validées.","url":"https://univers-krosmoz.fr/pages/lexique","image":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"},"publisher":{"@type":"Organization","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}},"about":["Krosmoz","lexique","Dofus","Wakfu","Waven"]}</script>
-<script src="../../scripts/site-common.js?v=e649f95f4a" defer></script>
+<script src="../../scripts/site-common.js?v=549b5325d3" defer></script>
 </head>
 <body class="lexicon-page">
 <header data-site-header></header>
+<div class="lexicon-search-band" data-navigation-band>
+  <div class="lexicon-tools" role="search" aria-label="Recherche dans le lexique">
+    <label class="lexicon-search">
+      <input class="lexicon-search-input" id="lexicon-search-input" type="search" autocomplete="off" aria-label="Rechercher dans le lexique" placeholder="Rechercher dans le lexique">
+    </label>
+    <details class="navigation-filter" id="lexicon-category">
+      <summary aria-controls="lexicon-category-options">
+        <span class="navigation-filter-caption">Catégorie</span>
+        <strong>Toutes</strong><span class="nav-caret" aria-hidden="true">▾</span>
+      </summary>
+      <div class="navigation-filter-menu" id="lexicon-category-options" role="group" aria-label="Catégories du lexique">
+        <button type="button" class="nav-menu-item" data-value="all" aria-pressed="true">Toutes</button>
+        <button type="button" class="nav-menu-item" data-value="generale" aria-pressed="false">Générale</button>
+        <button type="button" class="nav-menu-item" data-value="événements" aria-pressed="false">Événements</button>
+        <button type="button" class="nav-menu-item" data-value="energies" aria-pressed="false">Énergies</button>
+        <button type="button" class="nav-menu-item" data-value="peuples" aria-pressed="false">Peuples</button>
+        <button type="button" class="nav-menu-item" data-value="entites" aria-pressed="false">Entités</button>
+        <button type="button" class="nav-menu-item" data-value="personnages" aria-pressed="false">Personnages</button>
+        <button type="button" class="nav-menu-item" data-value="armes" aria-pressed="false">Armes</button>
+        <button type="button" class="nav-menu-item" data-value="objets" aria-pressed="false">Objets</button>
+        <button type="button" class="nav-menu-item" data-value="lieux" aria-pressed="false">Lieux</button>
+        <button type="button" class="nav-menu-item" data-value="monstres" aria-pressed="false">Monstres</button>
+      </div>
+    </details>
+  </div>
+</div>
 
 <main class="lexicon-main">
   <section class="lexicon-hero" aria-labelledby="lexicon-title">
     <h1 id="lexicon-title">Lexique</h1>
     <p>Retrouvez les mots, peuples, lieux, créatures et objets essentiels pour explorer le Krosmoz avec des repères clairs.</p>
-  </section>
-
-  <section class="lexicon-tools" aria-label="Outils du lexique">
-    <label class="lexicon-search" for="lexicon-search-input"><span>Recherche</span><input class="lexicon-search-input" id="lexicon-search-input" type="search" autocomplete="off" placeholder="Rechercher dans le lexique"></label>
-        <div class="lexicon-filter-list" aria-label="Catégories">
-      <button class="lexicon-filter active" type="button" data-filter="all">Tout</button>
-      <button class="lexicon-filter" type="button" data-filter="generale">Générale</button>
-      <button class="lexicon-filter" type="button" data-filter="événements">Événements</button>
-      <button class="lexicon-filter" type="button" data-filter="energies">Énergies</button>
-      <button class="lexicon-filter" type="button" data-filter="peuples">Peuples</button>
-      <button class="lexicon-filter" type="button" data-filter="entites">Entités</button>
-      <button class="lexicon-filter" type="button" data-filter="personnages">Personnages</button>
-      <button class="lexicon-filter" type="button" data-filter="armes">Armes</button>
-      <button class="lexicon-filter" type="button" data-filter="objets">Objets</button>
-      <button class="lexicon-filter" type="button" data-filter="lieux">Lieux</button>
-      <button class="lexicon-filter" type="button" data-filter="monstres">Monstres</button>
-    </div>
   </section>
 
   <section class="lexicon-layout">
@@ -91,9 +101,10 @@
 <button class="back-to-top" type="button" aria-label="Revenir en haut de la page" title="Revenir en haut">
   <span aria-hidden="true">↑</span>
 </button>
-<script src="../../data/lexique/entries.js?v=ad0f52cb26"></script>
-<script src="../../data/lexique/chronicle-entries.js?v=50fc24f0ab"></script>
-<script src="../../scripts/lexique.js?v=bc6067e18a" defer></script><script src="../../scripts/legal-notice.js?v=709d0dee8a"></script>
+<script src="../../data/lexique/entries.js?v=77d3f3a50a"></script>
+<script src="../../data/lexique/chronicle-entries.js?v=d0d67ea00f"></script>
+<script src="../../scripts/navigation-filter.js?v=eb9ad5ae46" defer></script>
+<script src="../../scripts/lexique.js?v=92c0738976" defer></script><script src="../../scripts/legal-notice.js?v=ce034c9f92"></script>
 <!-- Site développé par phomsay pour zaki. Contact Discord : @phomsay671. Dev web : phomsay. Admin : sauci. Recherche et édition : Zaki & B. -->
 </body>
 </html>

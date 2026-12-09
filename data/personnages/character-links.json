@@ -125,10 +125,6 @@
       "href": "bowisse"
     },
     {
-      "name": "Brouce Boulgoure",
-      "href": "brouce-boulgoure"
-    },
-    {
       "name": "Brumaire",
       "href": "brumaire"
     },
@@ -1194,8 +1190,11 @@
       "image": "../../assets/personnages/cartes/adamai.webp",
       "classLabel": "DRAGON ELIATROPE",
       "groups": [
-        "Confrérie du Tofu",
-        "Eliatrope primordial"
+        "La Confrérie du Tofu",
+        "Les Eliatropes",
+        "Les Dragons",
+        "Le Conseil des Six",
+        "La Fratrie des Oubliés"
       ]
     },
     {
@@ -1240,8 +1239,9 @@
       "image": "../../assets/personnages/cartes/allister.webp",
       "classLabel": "FÉCA",
       "groups": [
-        "Héros",
-        "Mythe & Légende"
+        "Les Fécas",
+        "Les Amaknéens",
+        "La Guilde d’Allister"
       ]
     },
     {
@@ -1298,7 +1298,9 @@
       "image": "../../assets/personnages/cartes/arty.webp",
       "classLabel": "FÉCA",
       "groups": [
-        "Dragon primordial"
+        "Les Dragons",
+        "Les Fécas",
+        "Les Gardiens"
       ]
     },
     {
@@ -1363,7 +1365,9 @@
       "image": "../../assets/personnages/cartes/balthazar.webp?v=20260821-baltazar",
       "classLabel": "DRAGON ELIATROPE",
       "groups": [
-        "Eliatrope primordial"
+        "Les Eliatropes",
+        "Les Dragons",
+        "Le Conseil des Six"
       ]
     },
     {
@@ -1391,7 +1395,8 @@
       "image": "../../assets/personnages/cartes/bethel-akarna.webp",
       "classLabel": "OSAMODAS",
       "groups": [
-        "Ennemis"
+        "Les Osamodas",
+        "Les Trépamorts"
       ]
     },
     {
@@ -1417,7 +1422,7 @@
       "name": "Bordegann",
       "href": "bordegann",
       "image": "../../assets/personnages/cartes/bordegann.webp",
-      "classLabel": "FORGELANCE",
+      "classLabel": "INCONNUE",
       "groups": [
         "Héros"
       ]
@@ -1439,8 +1444,9 @@
       "image": "../../assets/personnages/cartes/brumaire.webp",
       "classLabel": "Gardien des mois",
       "groups": [
-        "Brâkmarien",
-        "Protecteur"
+        "Les Brâkmariens",
+        "Les Gardiens des Mois",
+        "L’Armée des Morts-Croisés"
       ]
     },
     {
@@ -1495,7 +1501,8 @@
       "image": "../../assets/personnages/cartes/chibi.webp",
       "classLabel": "ELIATROPE",
       "groups": [
-        "Eliatrope primordial"
+        "Les Eliatropes",
+        "Le Conseil des Six"
       ]
     },
     {
@@ -1552,14 +1559,15 @@
       "image": "../../assets/personnages/cartes/cornu-mollu.webp",
       "classLabel": "SADIDA/IOP",
       "groups": [
-        "Demi-dieu",
-        "Ennemis"
+        "Les Iops",
+        "Les Sadidas",
+        "L’Armée des Morts-Croisés"
       ]
     },
     {
       "name": "Crocosec",
       "href": "crocosec",
-      "image": "../../assets/personnages/crocosec.jpg",
+      "image": "../../assets/personnages/crocosec.webp",
       "classLabel": "NON PRÉCISÉE",
       "groups": [
         "Compagnons de Kerubim"
@@ -1571,9 +1579,9 @@
       "image": "../../assets/personnages/cartes/echo.webp",
       "classLabel": "ENIRIPSA",
       "groups": [
-        "Demi-dieu",
-        "Ennemis",
-        "Fratrie"
+        "La Fratrie des Oubliés",
+        "Les Eniripsas",
+        "Les Voyageurs Dimensionnels"
       ]
     },
     {
@@ -1601,7 +1609,9 @@
       "image": "../../assets/personnages/cartes/dathura.webp",
       "classLabel": "SADIDA",
       "groups": [
-        "Poupée de Sadida"
+        "Les Poupées de Sadida",
+        "Les Sadidas",
+        "La Fratrie des Oubliés"
       ]
     },
     {
@@ -1610,7 +1620,8 @@
       "image": "../../assets/personnages/cartes/deesse-cra.webp",
       "classLabel": "CRÂ",
       "groups": [
-        "Dieu"
+        "Les Crâs",
+        "Les Dieux"
       ]
     },
     {
@@ -1619,7 +1630,8 @@
       "image": "../../assets/personnages/cartes/deesse-eniripsa.webp",
       "classLabel": "ENIRIPSA",
       "groups": [
-        "Dieu"
+        "Les Eniripsas",
+        "Les Dieux"
       ]
     },
     {
@@ -1628,7 +1640,8 @@
       "image": "../../assets/personnages/cartes/deesse-feca.webp",
       "classLabel": "FÉCA",
       "groups": [
-        "Dieu"
+        "Les Fécas",
+        "Les Dieux"
       ]
     },
     {
@@ -1637,7 +1650,8 @@
       "image": "../../assets/personnages/cartes/deesse-panda.webp",
       "classLabel": "PANDAWA",
       "groups": [
-        "Dieu"
+        "Les Pandawas",
+        "Les Dieux"
       ]
     },
     {
@@ -1646,7 +1660,8 @@
       "image": "../../assets/personnages/cartes/deesse-sacrieur.webp",
       "classLabel": "SACRIEUR",
       "groups": [
-        "Dieu"
+        "Les Sacrieurs",
+        "Les Dieux"
       ]
     },
     {
@@ -1666,7 +1681,8 @@
       "image": "../../assets/personnages/cartes/dieu-ecaflip.webp",
       "classLabel": "ECAFLIP",
       "groups": [
-        "Dieu"
+        "Les Ecaflips",
+        "Les Dieux"
       ]
     },
     {
@@ -1675,7 +1691,9 @@
       "image": "../../assets/personnages/cartes/dieu-enutrof.webp",
       "classLabel": "ENUTROF",
       "groups": [
-        "Dieu"
+        "Les Enutrofs",
+        "Les Dragons",
+        "Les Dieux"
       ]
     },
     {
@@ -1684,7 +1702,8 @@
       "image": "../../assets/personnages/cartes/dieu-iop.webp",
       "classLabel": "IOP",
       "groups": [
-        "Dieu"
+        "Les Iops",
+        "Les Dieux"
       ]
     },
     {
@@ -1693,7 +1712,8 @@
       "image": "../../assets/personnages/cartes/dieu-osamodas.webp",
       "classLabel": "OSAMODAS",
       "groups": [
-        "Dieu"
+        "Les Osamodas",
+        "Les Dieux"
       ]
     },
     {
@@ -1711,7 +1731,8 @@
       "image": "../../assets/personnages/cartes/dieu-sadida.webp",
       "classLabel": "SADIDA",
       "groups": [
-        "Dieu"
+        "Les Sadidas",
+        "Les Dieux"
       ]
     },
     {
@@ -1720,7 +1741,8 @@
       "image": "../../assets/personnages/cartes/dieu-sram.webp",
       "classLabel": "SRAM",
       "groups": [
-        "Dieu"
+        "Les Srams",
+        "Les Dieux"
       ]
     },
     {
@@ -1729,18 +1751,20 @@
       "image": "../../assets/personnages/cartes/dieu-xelor.webp",
       "classLabel": "XÉLOR",
       "groups": [
-        "Dieu"
+        "Les Xélors",
+        "Les Dieux"
       ]
     },
     {
       "name": "Djaul",
       "href": "djaul",
       "image": "../../assets/personnages/cartes/djaul-2026.webp",
-      "classLabel": "Shushu, Gardien des mois",
+      "classLabel": "SHUSHU",
       "groups": [
-        "Brâkmarien",
-        "Shushu",
-        "Protecteur"
+        "Les Brâkmariens",
+        "Les Shushus",
+        "Les Gardiens des Mois",
+        "L’Armée des Morts-Croisés"
       ]
     },
     {
@@ -1759,7 +1783,9 @@
       "image": "../../assets/personnages/cartes/ecaron.webp",
       "classLabel": "ECAFLIP",
       "groups": [
-        "Demi-dieu"
+        "Les Ecaflips",
+        "Les Amaknéens",
+        "La Guilde d’Allister"
       ]
     },
     {
@@ -1768,8 +1794,10 @@
       "image": "../../assets/personnages/cartes/efrim.webp",
       "classLabel": "DRAGON ELIATROPE",
       "groups": [
-        "Eliatrope primordial",
-        "Nécromes"
+        "Les Eliatropes",
+        "Les Nécromes",
+        "Les Dragons",
+        "Le Conseil des Six"
       ]
     },
     {
@@ -1861,7 +1889,8 @@
       "image": "../../assets/personnages/cartes/glip.webp",
       "classLabel": "ELIATROPE",
       "groups": [
-        "Eliatrope primordial"
+        "Les Eliatropes",
+        "Le Conseil des Six"
       ]
     },
     {
@@ -1870,7 +1899,9 @@
       "image": "../../assets/personnages/cartes/goultard.webp",
       "classLabel": "IOP",
       "groups": [
-        "Famille Percedal"
+        "famille-percedal",
+        "Les Iops",
+        "Les Gardiens"
       ]
     },
     {
@@ -1897,7 +1928,9 @@
       "image": "../../assets/personnages/cartes/grougaloragran.webp",
       "classLabel": "DRAGON ELIATROPE",
       "groups": [
-        "Eliatrope primordial"
+        "Les Eliatropes",
+        "Les Dragons",
+        "Le Conseil des Six"
       ]
     },
     {
@@ -2071,7 +2104,7 @@
     {
       "name": "Kanigroo",
       "href": "kanigroo",
-      "image": "../../assets/personnages/kanigroo.jpg",
+      "image": "../../assets/personnages/kanigroo.webp",
       "classLabel": "NON PRÉCISÉE",
       "groups": [
         "Compagnons de Kerubim"
@@ -2102,7 +2135,8 @@
       "image": "../../assets/personnages/cartes/katar.webp",
       "classLabel": "SACRIEUR",
       "groups": [
-        "Ennemis"
+        "Les Sacrieurs",
+        "L’Armée des Morts-Croisés"
       ]
     },
     {
@@ -2159,7 +2193,9 @@
       "image": "../../assets/personnages/cartes/lacrima.webp",
       "classLabel": "SADIDA",
       "groups": [
-        "Poupée de Sadida"
+        "Les Poupées de Sadida",
+        "Les Sadidas",
+        "La Fratrie des Oubliés"
       ]
     },
     {
@@ -2331,8 +2367,9 @@
       "image": "../../assets/personnages/cartes/menalt.webp",
       "classLabel": "Gardien des mois",
       "groups": [
-        "Bontarien",
-        "Protecteur"
+        "Les Bontariens",
+        "Les Gardiens des Mois",
+        "L’Ordre du Cœur Vaillant"
       ]
     },
     {
@@ -2359,7 +2396,8 @@
       "image": "../../assets/personnages/cartes/mina.webp",
       "classLabel": "ELIATROPE",
       "groups": [
-        "Eliatrope primordial"
+        "Les Eliatropes",
+        "Le Conseil des Six"
       ]
     },
     {
@@ -2452,7 +2490,8 @@
       "image": "../../assets/personnages/cartes/nora.webp",
       "classLabel": "ELIATROPE",
       "groups": [
-        "Eliatrope primordial"
+        "Les Eliatropes",
+        "Le Conseil des Six"
       ]
     },
     {
@@ -2592,7 +2631,9 @@
       "image": "../../assets/personnages/cartes/phaeris.webp",
       "classLabel": "DRAGON ELIATROPE",
       "groups": [
-        "Eliatrope primordial"
+        "Les Eliatropes",
+        "Les Dragons",
+        "Le Conseil des Six"
       ]
     },
     {
@@ -2667,8 +2708,8 @@
       "image": "../../assets/personnages/cartes/qilby.webp",
       "classLabel": "ELIATROPE",
       "groups": [
-        "Ennemis",
-        "Eliatrope primordial"
+        "Les Eliatropes",
+        "Le Conseil des Six"
       ]
     },
     {
@@ -2686,7 +2727,8 @@
       "image": "../../assets/personnages/cartes/raval.webp",
       "classLabel": "Gardien des mois",
       "groups": [
-        "Protecteur"
+        "Les Gardiens des Mois",
+        "La Fratrie des Oubliés"
       ]
     },
     {
@@ -2863,7 +2905,9 @@
       "image": "../../assets/personnages/cartes/shinonome.webp",
       "classLabel": "DRAGON ELIATROPE",
       "groups": [
-        "Eliatrope primordial"
+        "Les Eliatropes",
+        "Les Dragons",
+        "Le Conseil des Six"
       ]
     },
     {
@@ -2929,7 +2973,9 @@
       "image": "../../assets/personnages/cartes/solar.webp",
       "classLabel": "Iop, Gardien des mois",
       "groups": [
-        "Protecteur"
+        "Les Iops",
+        "Les Gardiens des Mois",
+        "Les Trépamorts"
       ]
     },
     {
@@ -2938,7 +2984,8 @@
       "image": "../../assets/personnages/cartes/sumens.webp",
       "classLabel": "Enutrof, Gardien des mois",
       "groups": [
-        "Protecteur"
+        "Les Enutrofs",
+        "Les Gardiens des Mois"
       ]
     },
     {
@@ -2981,7 +3028,7 @@
     {
       "name": "Tortue Brutale",
       "href": "tortue-brutale",
-      "image": "../../assets/personnages/tortue-brutale-portrait.jpg",
+      "image": "../../assets/personnages/tortue-brutale-portrait.webp",
       "classLabel": "NON PRÉCISÉE",
       "groups": [
         "Compagnons de Kerubim"
@@ -3088,8 +3135,9 @@
       "image": "../../assets/personnages/cartes/yugo.webp",
       "classLabel": "ELIATROPE",
       "groups": [
-        "Confrérie du Tofu",
-        "Eliatrope primordial"
+        "La Confrérie du Tofu",
+        "Les Eliatropes",
+        "Le Conseil des Six"
       ]
     },
     {
@@ -3114,7 +3162,7 @@
     {
       "name": "Zabel Sheran Sharm",
       "href": "zabel-sheran-sharm",
-      "image": "../../assets/personnages/zabel-sheran-sharm.png",
+      "image": "../../assets/personnages/zabel-sheran-sharm.webp",
       "classLabel": "HUPPERMAGE",
       "groups": [
         "Les Huppermages",
@@ -3124,7 +3172,7 @@
     {
       "name": "Canelle Sheran Sharm",
       "href": "canelle-sheran-sharm",
-      "image": "../../assets/personnages/canelle-sheran-sharm.png",
+      "image": "../../assets/personnages/canelle-sheran-sharm.webp",
       "classLabel": "HUPPERMAGE",
       "groups": [
         "Les Huppermages",
@@ -3134,7 +3182,7 @@
     {
       "name": "Mou",
       "href": "mou",
-      "image": "../../assets/personnages/mou.png",
+      "image": "../../assets/personnages/mou.webp",
       "classLabel": "CHACHA",
       "groups": [
         "Les Monstres"
@@ -3152,7 +3200,7 @@
     {
       "name": "Annette Sheran Sharm",
       "href": "annette-sheran-sharm",
-      "image": "../../assets/personnages/annette-sheran-sharm.png",
+      "image": "../../assets/personnages/annette-sheran-sharm.webp",
       "classLabel": "BELLAPHONE",
       "groups": [
         "Les Bellaphones",
@@ -3162,7 +3210,7 @@
     {
       "name": "Welsh Sheran Sharm",
       "href": "welsh-sheran-sharm",
-      "image": "../../assets/personnages/welsh-sheran-sharm.png",
+      "image": "../../assets/personnages/welsh-sheran-sharm.webp",
       "classLabel": "NON PRÉCISÉE",
       "groups": [
         "Famille Sheran Sharm"
@@ -3171,7 +3219,7 @@
     {
       "name": "Shedar Sheran Sharm",
       "href": "shedar-sheran-sharm",
-      "image": "../../assets/personnages/shedar-sheran-sharm.png",
+      "image": "../../assets/personnages/shedar-sheran-sharm.webp",
       "classLabel": "NON PRÉCISÉE",
       "groups": [
         "Famille Sheran Sharm"
@@ -3210,7 +3258,7 @@
       "name": "Jactance Alamogorda",
       "href": "jactance-alamogorda",
       "image": "../../assets/personnages/jactance-alamogorda-portrait-hd.webp",
-      "classLabel": "NON PRÉCISÉE",
+      "classLabel": "Inconnu",
       "groups": [
         "Milieu du Boufbowl"
       ]
@@ -3219,7 +3267,7 @@
       "name": "Mandhal",
       "href": "mandhal",
       "image": "../../assets/personnages/mandhal-portrait-hd.webp",
-      "classLabel": "TAURE",
+      "classLabel": "MONSTRE",
       "groups": [
         "Bande de Taures"
       ]

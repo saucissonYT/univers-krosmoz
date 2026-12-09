@@ -6,6 +6,8 @@
 */
 
 window.KROSMOZ_SEARCH_DATA = [
+{"title":"Blair","type":"Personnage","href":"pages/personnages/blair","summary":"Blair, ancienne apprentie du Maître Corbac, est une chasseuse de démons liée aux Trépasseurs dans DOFUS Touch.","keywords":"Blair Maître Corbac Trépasseurs apprentie chasseuse démons Dofus Touch"},
+{"title":"Les Trépasseurs","type":"Groupe","href":"pages/groupes/trepasseurs","summary":"Les Trépasseurs guident les âmes vers Externam au service de Thanatena. Découvrez le Maître Corbac, Blair, Karon et Itspi.","keywords":"Trépasseurs Maître Corbac Blair Karon Itspi Thanatena Externam âmes"},
 {"title":"Tortue Brutale","type":"Personnage","href":"pages/personnages/tortue-brutale","summary":"Tortue Brutale, expert en explosifs, accompagne Kerubim Crépin, Crocosec et Kanigroo dans leurs aventures.","keywords":"Tortue Brutale Kerubim Crocosec Kanigroo Kanigrou Tortue Brutale Dofus Aux trésors de Kerubim"},
 {"title":"Kanigroo","type":"Personnage","href":"pages/personnages/kanigroo","summary":"Kanigroo, pisteur et compagnon de Kerubim Crépin, met son flair et sa force au service de ses amis dans Aux trésors de Kerubim.","keywords":"Kanigroo Kerubim Crocosec Kanigroo Kanigrou Tortue Brutale Dofus Aux trésors de Kerubim"},
 {"title":"Crocosec","type":"Personnage","href":"pages/personnages/crocosec","summary":"Crocosec, compagnon de Kerubim Crépin, est un maître du déguisement dont les trahisons bouleversent les aventures du groupe.","keywords":"Crocosec Kerubim Crocosec Kanigroo Kanigrou Tortue Brutale Dofus Aux trésors de Kerubim"},
@@ -25,10 +27,10 @@ window.KROSMOZ_SEARCH_DATA = [
 {"title":"Tess","type":"Personnage","href":"pages/personnages/tess","summary":"Tess, fille de Khan Karkass et de Bakara, pratique le Boufbowl avec ses sœurs Blitz et Kara dans Welsh & Shedar.","keywords":"Tess Blitz Tess Kara Khan Karkass Bakara boufbowl Welsh Shedar"},
 {"title":"Blitz","type":"Personnage","href":"pages/personnages/blitz","summary":"Blitz, fille de Khan Karkass et de Bakara, partage avec ses sœurs Tess et Kara la passion du Boufbowl dans Welsh & Shedar.","keywords":"Blitz Blitz Tess Kara Khan Karkass Bakara boufbowl Welsh Shedar"},
 {"title":"Actator","type":"Personnage","href":"pages/personnages/actator","summary":"Actator, puissant Pandawa des Brak’n’Black, affronte Kriss la Krass et ses alliés dans le tournoi de Boufbowl de Brâkmar.","keywords":"Actator La massue de Brâkmar Aktator massue Brakmar Maude Kriss Boufbowl Pandawa Brak’n’Black Les Pandawas Wakfu"},
-{"title":"Deserboss","type":"Personnage","href":"pages/personnages/deserboss","summary":"Deserboss est le Sadida corrompu qui prépare l’invasion du royaume Sadida pour Nox, grâce à ses poupées et à un portail végétal.","keywords":"Deserboss Le Sadida corrompu de Nox Déserboss Déserbos Deserbos Nox royaume Sadida arbre vie Sadida Armée de Nox Les Sadidas Wakfu"},
-{"title":"Jactance Alamogorda","type":"Personnage","href":"pages/personnages/jactance-alamogorda","summary":"Jactance Alamogorda commente le Boufbowl à Bonta puis à Brâkmar, où il retrouve son frère Tendynite et intervient en faveur de Kriss la Krass.","keywords":"Jactance Alamogorda La voix du Boufbowl Jactance commentateur Bonta Brakmar Tendynite Kriss Non précisée Milieu du Boufbowl Wakfu"},
-{"title":"Mandhal","type":"Personnage","href":"pages/personnages/mandhal","summary":"Mandhal, chef d’une bande de Taures, terrorise les Flaqueux avant de se heurter à Yugo et à la résistance du village.","keywords":"Mandhal Le chef des Taures Mandale Mandal Taure Taures Flaqueux Percimol Mork Taure Bande de Taures Wakfu"},
-{"title":"Nauséa","type":"Personnage","href":"pages/personnages/nausea","summary":"Nauséa, soigneuse Eniripsa d’Obecalp, prend en charge Amalia empoisonnée et envoie Yugo chercher le Sévérum dans la Forêt Maléfique.","keywords":"Nauséa La soigneuse d’Obecalp Nausea Obecalp Severum Sévérum Amalia Vénéneuse Ruel Eniripsa Les Eniripsas Wakfu"},
+{"title":"Deserboss","type":"Personnage","href":"pages/personnages/deserboss","summary":"Deserboss est le Sadida corrompu qui prépare l’invasion du royaume Sadida pour Nox, grâce à ses poupées et à un portail végétal.","keywords":"Deserboss Le Sadida corrompu de Nox Déserboss Déserbos Deserbos Nox royaume Sadida arbre vie SADIDA Armée de Nox Les Sadidas Wakfu"},
+{"title":"Jactance Alamogorda","type":"Personnage","href":"pages/personnages/jactance-alamogorda","summary":"Jactance Alamogorda commente le Boufbowl à Bonta puis à Brâkmar, où il retrouve son frère Tendynite et intervient en faveur de Kriss la Krass.","keywords":"Jactance Alamogorda La voix du Boufbowl Jactance commentateur Bonta Brakmar Tendynite Kriss Inconnu Milieu du Boufbowl Wakfu"},
+{"title":"Mandhal","type":"Personnage","href":"pages/personnages/mandhal","summary":"Mandhal, chef d’une bande de Taures, terrorise les Flaqueux avant de se heurter à Yugo et à la résistance du village.","keywords":"Mandhal Le chef des Taures Mandale Mandal Taure Taures Flaqueux Percimol Mork MONSTRE Bande de Taures Wakfu"},
+{"title":"Nauséa","type":"Personnage","href":"pages/personnages/nausea","summary":"Nauséa, soigneuse Eniripsa d’Obecalp, prend en charge Amalia empoisonnée et envoie Yugo chercher le Sévérum dans la Forêt Maléfique.","keywords":"Nauséa La soigneuse d’Obecalp Nausea Obecalp Severum Sévérum Amalia Vénéneuse Ruel ENIRIPSA Les Eniripsas Wakfu"},
 {"title":"Riglesse","type":"Personnage","href":"pages/personnages/riglesse","summary":"Riglesse dirige les Magik Riktus qui attaquent la cabine de Moumoune au Passe du Grippe-sou dans l’épisode Guet-apens.","keywords":"Riglesse Le chef des Magik Riktus Magik Riktus Moumoune Orifan Passe Grippe-sou Guet-apens Non précisée Magik Riktus Wakfu"},
 {"title":"Sybannak","type":"Personnage","href":"pages/personnages/sybannak","summary":"Sybannak vit dans l’arbre qui produit le Sévérum, au cœur de la Forêt Maléfique. Yugo et Ruel la rencontrent en cherchant à sauver Amalia.","keywords":"Sybannak La Sadida de la Forêt Maléfique Sybannak Severum Sévérum Forêt Maléfique Ruel Amalia Sadida Les Sadidas Wakfu"},
 {"title":"Tendynite","type":"Personnage","href":"pages/personnages/tendynite","summary":"Tendynite commente les matchs de Boufbowl de Brâkmar aux côtés de son frère Jactance Alamogorda.","keywords":"Tendynite Le commentateur de Brâkmar Tendynite Jactance Alamogorda commentateur Boufbowl Brakmar Non précisée Milieu du Boufbowl Wakfu"},
@@ -85,7 +87,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/adamai",
     "summary": "Découvrez Adamaï, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Adamaï adamai Adamaï Fiche personnage"
+    "keywords": "Adamaï adamai Adamaï Fiche personnage La Confrérie du Tofu Les Eliatropes Les Dragons Le Conseil des Six La Fratrie des Oubliés"
   },
   {
     "title": "Aerafal",
@@ -127,7 +129,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/allister",
     "summary": "Découvrez Allister, premier roi d’Amakna, ancien berger devenu souverain après avoir libéré le royaume d’Uk'Not'Allag.",
-    "keywords": "Allister allister Allister Fiche personnage"
+    "keywords": "Allister allister Allister Fiche personnage Les Fécas Les Amaknéens La Guilde d’Allister"
   },
   {
     "title": "Almanax",
@@ -239,7 +241,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/arty",
     "summary": "Découvrez Arty, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Arty arty Arty Fiche personnage"
+    "keywords": "Arty arty Arty Fiche personnage Les Dragons Les Fécas Les Gardiens"
   },
   {
     "title": "Astrub",
@@ -309,7 +311,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/balthazar",
     "summary": "Découvrez Baltazar, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Baltazar balthazar Baltazar Fiche personnage"
+    "keywords": "Baltazar balthazar Baltazar Fiche personnage Les Eliatropes Les Dragons Le Conseil des Six"
   },
   {
     "title": "Bannissement de la Grande Déesse",
@@ -358,7 +360,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/bethel-akarna",
     "summary": "Découvrez Bethel Akarna, mage osamodas déchu du Krosmoz : serviteur de Koutoulou, père de Furye et allié funeste de la Fratrie des Oubliés.",
-    "keywords": "Bethel Akarna bethel akarna Bethel Akarna Fiche personnage"
+    "keywords": "Bethel Akarna bethel akarna Bethel Akarna Fiche personnage Les Osamodas Les Trépamorts"
   },
   {
     "title": "Bibliotemple",
@@ -473,18 +475,11 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Brâkmar et Bonta histoire aurore pourpre Brâkmar et Bonta Repère"
   },
   {
-    "title": "Brouce Boulgoure",
-    "type": "Personnage",
-    "href": "pages/personnages/brouce-boulgoure",
-    "summary": "Inconnue - Mythe & légende - Dofus",
-    "keywords": "Brouce Boulgoure Bûcheron légendaire d'Amakna Inconnue Mythe & légende Dofus Découvrez Brouce Boulgoure, bûcheron légendaire d'Amakna à la force démesurée, maudit par Sadida après avoir déraciné le Chêne Mou."
-  },
-  {
     "title": "Brumaire",
     "type": "Personnage",
     "href": "pages/personnages/brumaire",
     "summary": "Découvrez Brumaire, le Saigneur Macabre, protecteur du mois de Novamaire, lié au froid, à la brume et aux forces démoniaques.",
-    "keywords": "Brumaire brumaire Brumaire Fiche personnage"
+    "keywords": "Brumaire brumaire Brumaire Fiche personnage Les Brâkmariens Les Gardiens des Mois L’Armée des Morts-Croisés"
   },
   {
     "title": "Brumen Tinctorias",
@@ -561,7 +556,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/chibi",
     "summary": "Découvrez Chibi, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Chibi chibi Chibi Fiche personnage"
+    "keywords": "Chibi chibi Chibi Fiche personnage Les Eliatropes Le Conseil des Six"
   },
   {
     "title": "Chronologie des œuvres du Krosmoz",
@@ -631,7 +626,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/cornu-mollu",
     "summary": "Cornu Mollu est l’un des êtres les plus dangereux et instables du Krosmoz, un dieu né de l’union interdite entre le Dieu Iop et le Dieu Sadida…",
-    "keywords": "Cornu Mollu cornu mollu Cornu Mollu Fiche personnage"
+    "keywords": "Cornu Mollu cornu mollu Cornu Mollu Fiche personnage Les Iops Les Sadidas L’Armée des Morts-Croisés"
   },
   {
     "title": "Corruption",
@@ -680,7 +675,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/echo",
     "summary": "Dame Echo est une demi-déesse, fille de la déesse Eniripsa et d’un dragon. Figure centrale de la Fratrie des Oubliés, elle en fut durant des siècles la véritable organisatrice et…",
-    "keywords": "Dame Echo echo Dame Echo Fiche personnage"
+    "keywords": "Dame Echo echo Dame Echo Fiche personnage La Fratrie des Oubliés Les Eniripsas Les Voyageurs Dimensionnels"
   },
   {
     "title": "Danathor",
@@ -708,42 +703,42 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/dathura",
     "summary": "Découvrez Dathura, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Dathura dathura Dathura Fiche personnage"
+    "keywords": "Dathura dathura Dathura Fiche personnage Les Poupées de Sadida Les Sadidas La Fratrie des Oubliés"
   },
   {
     "title": "Déesse Crâ",
     "type": "Personnage",
     "href": "pages/personnages/deesse-cra",
     "summary": "Découvrez Déesse Crâ, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Déesse Crâ deesse crâ Déesse Crâ Fiche personnage"
+    "keywords": "Déesse Crâ deesse crâ Déesse Crâ Fiche personnage Les Crâs Les Dieux"
   },
   {
     "title": "Déesse Eniripsa",
     "type": "Personnage",
     "href": "pages/personnages/deesse-eniripsa",
     "summary": "Découvrez Déesse Eniripsa, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Déesse Eniripsa deesse eniripsa Déesse Eniripsa Fiche personnage"
+    "keywords": "Déesse Eniripsa deesse eniripsa Déesse Eniripsa Fiche personnage Les Eniripsas Les Dieux"
   },
   {
     "title": "Déesse Féca",
     "type": "Personnage",
     "href": "pages/personnages/deesse-feca",
     "summary": "Découvrez Déesse Féca, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Déesse Féca deesse feca Déesse Féca Fiche personnage"
+    "keywords": "Déesse Féca deesse feca Déesse Féca Fiche personnage Les Fécas Les Dieux"
   },
   {
     "title": "Déesse Pandawa",
     "type": "Personnage",
     "href": "pages/personnages/deesse-panda",
     "summary": "Découvrez Déesse Pandawa, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Déesse Pandawa deesse panda Déesse Pandawa Fiche personnage"
+    "keywords": "Déesse Pandawa deesse panda Déesse Pandawa Fiche personnage Les Pandawas Les Dieux"
   },
   {
     "title": "Déesse Sacrieur",
     "type": "Personnage",
     "href": "pages/personnages/deesse-sacrieur",
     "summary": "Découvrez Déesse Sacrieur, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Déesse Sacrieur deesse sacrieur Déesse Sacrieur Fiche personnage"
+    "keywords": "Déesse Sacrieur deesse sacrieur Déesse Sacrieur Fiche personnage Les Sacrieurs Les Dieux"
   },
   {
     "title": "Démon I",
@@ -911,28 +906,28 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/dieu-ecaflip",
     "summary": "Découvrez Dieu Ecaflip, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Dieu Ecaflip dieu ecaflip Dieu Ecaflip Fiche personnage"
+    "keywords": "Dieu Ecaflip dieu ecaflip Dieu Ecaflip Fiche personnage Les Ecaflips Les Dieux"
   },
   {
     "title": "Dieu Enutrof",
     "type": "Personnage",
     "href": "pages/personnages/dieu-enutrof",
     "summary": "Découvrez Dieu Enutrof, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Dieu Enutrof dieu enutrof Dieu Enutrof Fiche personnage"
+    "keywords": "Dieu Enutrof dieu enutrof Dieu Enutrof Fiche personnage Les Enutrofs Les Dragons Les Dieux"
   },
   {
     "title": "Dieu Iop",
     "type": "Personnage",
     "href": "pages/personnages/dieu-iop",
     "summary": "Découvrez Dieu Iop, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Dieu Iop dieu iop Dieu Iop Fiche personnage"
+    "keywords": "Dieu Iop dieu iop Dieu Iop Fiche personnage Les Iops Les Dieux"
   },
   {
     "title": "Dieu Osamodas",
     "type": "Personnage",
     "href": "pages/personnages/dieu-osamodas",
     "summary": "Découvrez Dieu Osamodas, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Dieu Osamodas dieu osamodas Dieu Osamodas Fiche personnage"
+    "keywords": "Dieu Osamodas dieu osamodas Dieu Osamodas Fiche personnage Les Osamodas Les Dieux"
   },
   {
     "title": "Dieu Ouginak",
@@ -946,21 +941,21 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/dieu-sadida",
     "summary": "Découvrez Dieu Sadida, divinité des plantes, créateur des Poupées Divines et figure majeure liée à la Source, aux Dofus et à Ogrest.",
-    "keywords": "Dieu Sadida dieu sadida plantes forêts vie végétale source dofus primordiaux poupées divines dathura lacrima cornu mollu ogrest"
+    "keywords": "Dieu Sadida dieu sadida plantes forêts vie végétale source dofus primordiaux poupées divines dathura lacrima cornu mollu ogrest Les Sadidas Les Dieux"
   },
   {
     "title": "Dieu Sram",
     "type": "Personnage",
     "href": "pages/personnages/dieu-sram",
     "summary": "Découvrez Dieu Sram, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Dieu Sram dieu sram Dieu Sram Fiche personnage"
+    "keywords": "Dieu Sram dieu sram Dieu Sram Fiche personnage Les Srams Les Dieux"
   },
   {
     "title": "Dieu Xélor",
     "type": "Personnage",
     "href": "pages/personnages/dieu-xelor",
     "summary": "Découvrez Dieu Xélor, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Dieu Xélor dieu xelor Dieu Xélor Fiche personnage"
+    "keywords": "Dieu Xélor dieu xelor Dieu Xélor Fiche personnage Les Xélors Les Dieux"
   },
   {
     "title": "Dimension Obscure",
@@ -981,14 +976,14 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/djaul",
     "summary": "Découvrez Djaul, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Djaul djaul Djaul Fiche personnage"
+    "keywords": "Djaul djaul Djaul Fiche personnage Les Brâkmariens Les Shushus Les Gardiens des Mois L’Armée des Morts-Croisés"
   },
   {
     "title": "Dodge",
     "type": "Personnage",
     "href": "pages/personnages/dodge",
     "summary": "Ecaflip - Héros - Dofus",
-    "keywords": "Dodge Marinier et joueur d'Ecaflip Ecaflip Héros Dofus Découvrez Dodge, Ecaflip joueur marqué par la malchance, compagnon d'Ejipe puis membre des Gardiens aux côtés d'Arty et Goultard."
+    "keywords": "Dodge Marinier et joueur d'Ecaflip Ecaflip Héros Dofus Découvrez Dodge, Ecaflip joueur marqué par la malchance, compagnon d'Ejipe puis membre des Gardiens aux côtés d'Arty et Goultard. Les Ecaflips Les Gardiens"
   },
   {
     "title": "Dofus le film",
@@ -1065,14 +1060,14 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/ecaron",
     "summary": "Découvrez Ecaron, demi-dieu Ecaflip du Krosmoz : aventurier, maître d'armes, voyageur et allié d'Allister dans l'histoire d'Amakna.",
-    "keywords": "Ecaron ecaron Ecaron Fiche personnage"
+    "keywords": "Ecaron ecaron Ecaron Fiche personnage Les Ecaflips Les Amaknéens La Guilde d’Allister"
   },
   {
     "title": "Efrim",
     "type": "Personnage",
     "href": "pages/personnages/efrim",
     "summary": "Découvrez Efrim, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Efrim efrim Efrim Fiche personnage"
+    "keywords": "Efrim efrim Efrim Fiche personnage Les Eliatropes Les Nécromes Les Dragons Le Conseil des Six"
   },
   {
     "title": "Ejipe",
@@ -1289,7 +1284,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/gargandyas",
     "summary": "Inconnue - Mythe & légende - Dofus",
-    "keywords": "Gargandyas Le Titan d'Osavora Inconnue Mythe & légende Dofus Découvrez Gargandyas, Titan dompté par Osamodas sur lequel repose la dimension d'Osavora."
+    "keywords": "Gargandyas Le Titan d'Osavora MONSTRE Mythe & légende Dofus Découvrez Gargandyas, Titan dompté par Osamodas sur lequel repose la dimension d'Osavora."
   },
   {
     "title": "Gargoylone",
@@ -1310,14 +1305,14 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/glip",
     "summary": "Découvrez Glip, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Glip glip Glip Fiche personnage"
+    "keywords": "Glip glip Glip Fiche personnage Les Eliatropes Le Conseil des Six"
   },
   {
     "title": "Goultard",
     "type": "Personnage",
     "href": "pages/personnages/goultard",
     "summary": "Découvrez Goultard, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Goultard goultard Goultard Fiche personnage"
+    "keywords": "Goultard goultard Goultard Fiche personnage famille-percedal Les Iops Les Gardiens"
   },
   {
     "title": "Goultard le Barbare",
@@ -1352,7 +1347,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/grougaloragran",
     "summary": "Découvrez Grougaloragran, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Grougaloragran grougaloragran Grougaloragran Fiche personnage"
+    "keywords": "Grougaloragran grougaloragran Grougaloragran Fiche personnage Les Eliatropes Les Dragons Le Conseil des Six"
   },
   {
     "title": "Grougalorasalar",
@@ -1772,7 +1767,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/katar",
     "summary": "Katar est un ancien Sacrieur bontarien devenu l’un des plus redoutables serviteurs des forces démoniaques de Brâkmar. Son nom reste à jamais lié à la…",
-    "keywords": "Katar katar Katar Fiche personnage"
+    "keywords": "Katar katar Katar Fiche personnage Les Sacrieurs L’Armée des Morts-Croisés"
   },
   {
     "title": "Katrepat",
@@ -2108,7 +2103,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/lacrima",
     "summary": "Découvrez Lacrima, Poupée Divine de Sadida, sœur de Dathura et mère de Cornu Mollu, marquée par l'exil, la Fratrie des Oubliés et le Chaos d'Ogrest.",
-    "keywords": "Lacrima lacrima Lacrima Fiche personnage"
+    "keywords": "Lacrima lacrima Lacrima Fiche personnage Les Poupées de Sadida Les Sadidas La Fratrie des Oubliés"
   },
   {
     "title": "Ladysally",
@@ -2850,7 +2845,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/major-qiu",
     "summary": "Inconnue - Figurants - Dofus",
-    "keywords": "Major Qiu Pionnier des Voyageurs Dimensionnels Inconnue Figurants Dofus Découvrez le Major Qiu, spécialiste des passages dimensionnels de l'Ordre des Voyageurs Dimensionnels et inventeur technomagique."
+    "keywords": "Major Qiu Pionnier des Voyageurs Dimensionnels Inconnue Figurants Dofus Découvrez le Major Qiu, spécialiste des passages dimensionnels de l'Ordre des Voyageurs Dimensionnels et inventeur technomagique. Les Veilleurs Les Voyageurs Dimensionnels"
   },
   {
     "title": "Maminala",
@@ -2899,7 +2894,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/menalt",
     "summary": "Découvrez Ménalt, le Centaure, premier protecteur du mois de Martalo et guerrier de Xélor tombé durant l’Aurore Pourpre.",
-    "keywords": "Ménalt menalt Ménalt Fiche personnage"
+    "keywords": "Ménalt menalt Ménalt Fiche personnage Les Bontariens Les Gardiens des Mois L’Ordre du Cœur Vaillant"
   },
   {
     "title": "Mer d'Asse",
@@ -2941,7 +2936,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/mina",
     "summary": "Découvrez Mina, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Mina mina Mina Fiche personnage"
+    "keywords": "Mina mina Mina Fiche personnage Les Eliatropes Le Conseil des Six"
   },
   {
     "title": "Mini Wakfu",
@@ -3130,7 +3125,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/nora",
     "summary": "Découvrez Nora, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Nora nora Nora Fiche personnage"
+    "keywords": "Nora nora Nora Fiche personnage Les Eliatropes Le Conseil des Six"
   },
   {
     "title": "Nox",
@@ -3333,7 +3328,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/phaeris",
     "summary": "Découvrez Phaeris le puissant, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Phaeris le puissant phaeris Phaeris le puissant Fiche personnage"
+    "keywords": "Phaeris le puissant phaeris Phaeris le puissant Fiche personnage Les Eliatropes Les Dragons Le Conseil des Six"
   },
   {
     "title": "Pin de Percedal",
@@ -3438,7 +3433,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/qilby",
     "summary": "Découvrez Qilby, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Qilby qilby Qilby Fiche personnage"
+    "keywords": "Qilby qilby Qilby Fiche personnage Les Eliatropes Le Conseil des Six"
   },
   {
     "title": "Quel personnage incarnez-vous ?",
@@ -3473,7 +3468,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/raval",
     "summary": "Découvrez Raval, protecteur du mois de Septange, nécromancien lié aux trépamorts, à l’Aurore Pourpre et à la Fratrie des Oubliés.",
-    "keywords": "Raval raval Raval Fiche personnage"
+    "keywords": "Raval raval Raval Fiche personnage Les Gardiens des Mois La Fratrie des Oubliés"
   },
   {
     "title": "Razeriane",
@@ -3669,7 +3664,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/shinonome",
     "summary": "Shinonomé est l’une des premières Dragonnes Eliatropes du Krosmoz, membre du Conseil des Six et sœur jumelle de Qilby. Ensemble, ils étaient les…",
-    "keywords": "Shinonomé shinonome Shinonomé Fiche personnage"
+    "keywords": "Shinonomé shinonome Shinonomé Fiche personnage Les Eliatropes Les Dragons Le Conseil des Six"
   },
   {
     "title": "Shukrute",
@@ -3721,25 +3716,11 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Sipho sipho Sipho Fiche personnage"
   },
   {
-    "title": "Sœurs de Dathura",
-    "type": "Groupe",
-    "href": "pages/groupes/soeurs-dathura",
-    "summary": "Les Sœurs de Dathura forment un culte secret apparu dans le Monde des Douze autour de la figure de Dathura, l’une des Poupées Divines créées p...",
-    "keywords": "Sœurs de Dathura soeurs dathura Groupe du Krosmoz Les Sœurs de Dathura forment un culte secret apparu dans le Monde des Douze autour de la figure de Dathura, l’une des Poupées Divines créées par Sadida. Leur présence est notamment attestée à partir de l’époque où Ogrest reprend sa quête des six Dofus Primordiaux, plus d’un siècle après sa disparition dans les glaces de Frigost. Pour ses adeptes, Dathura n’est pas seulement une créature divine victime des événements ayant bouleversé le monde. Elle représente celle qui pourrait rétablir l’équilibre et s’opposer à Ogrest, dont la puissance devient alors une menace croissante pour les Douziens."
-  },
-  {
-    "title": "Sœurs de Dathura",
-    "type": "Groupe",
-    "href": "pages/groupes/soeurs-dathura-biographie",
-    "summary": "Les Sœurs de Dathura forment un culte secret apparu dans le Monde des Douze autour de la figure de Dathura, l’une des Poupées Divines créées p...",
-    "keywords": "Sœurs de Dathura soeurs dathura biographie Sœurs de Dathura"
-  },
-  {
     "title": "Solar",
     "type": "Personnage",
     "href": "pages/personnages/solar",
     "summary": "Découvrez Solar, premier protecteur du mois de Javian, guerrier incandescent lié à l'ordre Iop et victime de Djaul durant le Long Descendre.",
-    "keywords": "Solar solar Solar Fiche personnage"
+    "keywords": "Solar solar Solar Fiche personnage Les Iops Les Gardiens des Mois Les Trépamorts"
   },
   {
     "title": "Spiritia",
@@ -3781,7 +3762,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/sumens",
     "summary": "Découvrez Sumens, protecteur du mois de Juinssidor, disciple d’Enutrof et figure d’abondance du cycle des saisons.",
-    "keywords": "Sumens sumens Sumens Fiche personnage"
+    "keywords": "Sumens sumens Sumens Fiche personnage Les Enutrofs Les Gardiens des Mois"
   },
   {
     "title": "Sylargh",
@@ -3914,7 +3895,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/vil-smisse",
     "summary": "Roublard - Ennemis - Dofus",
-    "keywords": "Vil Smisse Roublard de Brâkmar Roublard Ennemis Dofus Découvrez Vil Smisse, célèbre Roublard fils d'Ewesson Smisse, commandant des armées de Brâkmar et adversaire de la Reine des Voleurs."
+    "keywords": "Vil Smisse Roublard de Brâkmar Roublard Ennemis Dofus Découvrez Vil Smisse, célèbre Roublard fils d'Ewesson Smisse, commandant des armées de Brâkmar et adversaire de la Reine des Voleurs. Les Roublards Les Gardiens"
   },
   {
     "title": "Volkaragnar",
@@ -4068,7 +4049,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/yugo",
     "summary": "Découvrez Yugo, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Yugo yugo Yugo Fiche personnage"
+    "keywords": "Yugo yugo Yugo Fiche personnage La Confrérie du Tofu Les Eliatropes Le Conseil des Six"
   },
   {
     "title": "Clustus Sheran Sharm",

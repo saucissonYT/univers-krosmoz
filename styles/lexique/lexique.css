@@ -94,8 +94,7 @@ body::after {
 }
 
 .lexicon-eyebrow,
-.lexicon-entry-type,
-.lexicon-search span {
+.lexicon-entry-type {
   color: var(--gold-light);
   font-family: 'Cinzel', serif;
   font-size: 0.7rem;
@@ -152,48 +151,57 @@ body::after {
   line-height: 1.55;
 }
 
+.lexicon-search-band {
+  position: relative;
+  z-index: 18;
+  background: #07070c;
+  border-top: 1px solid rgba(201,168,76,0.18);
+}
+
 .lexicon-tools {
-  width: min(900px, 100%);
-  margin: 0 auto clamp(2rem, 4vw, 3rem);
-  padding: clamp(0.85rem, 2vw, 1.1rem);
-  border: 1px solid rgba(201,168,76,0.2);
-  background:
-    linear-gradient(135deg, rgba(201,168,76,0.08), transparent 34%),
-    rgba(7,7,13,0.72);
-  box-shadow: 0 24px 70px rgba(0,0,0,0.32), inset 0 0 0 1px rgba(255,255,255,0.025);
-  backdrop-filter: blur(10px);
+  width: min(1220px, calc(100% - 2rem));
+  min-height: 76px;
+  margin: 0 auto;
+  padding: 0.7rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
 }
 
 .lexicon-search {
-  display: grid;
-  gap: 0.55rem;
+  flex: 1 1 16rem;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  min-width: 0;
+}
+
+.lexicon-search::before {
+  content: '';
+  flex: 0 0 clamp(30px, 3vw, 40px);
+  height: clamp(30px, 3vw, 40px);
+  background: url('../../assets/personnages/ELIACUBE.webp') center / contain no-repeat;
+  filter: drop-shadow(0 0 10px rgba(46,207,176,0.62));
+}
+
+.lexicon-search-input {
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  color: #fff7df;
+  font: 600 0.76rem 'Cinzel', serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
 }
 
 .lexicon-search-input {
   width: 100%;
-  min-height: 46px;
-  padding: 0.9rem 1rem;
-  border: 1px solid rgba(201,168,76,0.24);
-  border-radius: 0;
-  background: rgba(9,9,17,0.76);
-  color: #f6f2e7;
-  font-family: 'Cinzel', serif;
-  font-size: 0.82rem;
-  letter-spacing: 0.08em;
-  text-align: center;
-  text-transform: uppercase;
-  box-shadow: 0 18px 45px rgba(0,0,0,0.24);
-  outline: none;
+  min-width: 0;
 }
 
-.lexicon-search-input::placeholder {
-  color: rgba(246,242,231,0.42);
-}
-
-.lexicon-search-input:focus {
-  border-color: rgba(232,201,122,0.58);
-  background: rgba(13,13,22,0.88);
-}
+.lexicon-search-input::placeholder { color: var(--gold); }
+.lexicon-tools :focus-visible { outline: 1px solid var(--gold-light); outline-offset: 2px; }
 
 .lexicon-placeholder-control {
   width: 100%;
@@ -207,47 +215,6 @@ body::after {
   text-align: center;
   text-transform: uppercase;
   box-shadow: 0 18px 45px rgba(0,0,0,0.24);
-}
-
-.lexicon-filter-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.55rem;
-  justify-content: center;
-  margin-top: 0.85rem;
-}
-
-.lexicon-filter {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 40px;
-  padding: 0.55rem 0.82rem;
-  border: 1px solid rgba(201,168,76,0.22);
-  border-radius: 0;
-  background: rgba(9,9,17,0.76);
-  color: #f3efe4;
-  font-family: 'Cinzel', serif;
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  cursor: pointer;
-  appearance: none;
-  transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
-}
-
-.lexicon-filter:hover,
-.lexicon-filter:focus-visible {
-  border-color: rgba(232,201,122,0.46);
-  color: var(--gold-light);
-  outline: none;
-}
-
-.lexicon-filter.active {
-  border-color: rgba(232,201,122,0.58);
-  background: rgba(201,168,76,0.09);
-  color: var(--gold-light);
 }
 
 .lexicon-layout {
@@ -556,6 +523,8 @@ body::after {
   }
 
   .lexicon-index-letter {
+    width: auto;
+    flex: 0 0 38px;
     min-width: 38px;
   }
 

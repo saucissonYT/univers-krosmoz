@@ -70,7 +70,8 @@
     razeriane: "bellodana"
   };
   const unique = new Map();
-  const renderedItems = new Set();
+  const cardsByIdentity = new Map();
+  let requestedImage = new URLSearchParams(location.search).get("image");
 
   const normalize = (value) => window.KROSMOZ?.helpers?.normalizeSearch?.(value) ?? String(value || "");
 
@@ -423,17 +424,21 @@
 
   const render = (items, replace = true) => {
     if (replace) {
-      renderedItems.clear();
+      cardsByIdentity.clear();
     }
 
     const fragment = document.createDocumentFragment();
+    let selectedItem;
     items.forEach((item) => {
       const key = getImageIdentity(item);
-      if (renderedItems.has(key)) {
-        return;
+      if (requestedImage && normalizeGalleryPath(item.image) === requestedImage) {
+        selectedItem = item;
       }
-      renderedItems.add(key);
-      fragment.append(createCard(item));
+      if (!cardsByIdentity.has(key)) {
+        const card = createCard(item);
+        cardsByIdentity.set(key, card);
+        fragment.append(card);
+      }
     });
 
     if (replace) {
@@ -442,6 +447,13 @@
       grid.append(fragment);
     }
     syncVisibility();
+    if (selectedItem) {
+      requestedImage = null;
+      const card = cardsByIdentity.get(getImageIdentity(selectedItem));
+      card.scrollIntoView({ block: "center", behavior: "instant" });
+      card.querySelector(".gallery-card-media").focus({ preventScroll: true });
+      openModal(selectedItem);
+    }
   };
 
   let baseGalleryReady;

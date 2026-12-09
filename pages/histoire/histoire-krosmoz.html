@@ -22,13 +22,14 @@
 <link rel="icon" href="../../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../../assets/fonts/fonts.css?v=9a47a2ce89">
-<link rel="stylesheet" href="../../styles/common.css?v=8e3d5f4c3f">
-<link rel="stylesheet" href="../../styles/legal-notice.css?v=4757412bf5">
-<link rel="stylesheet" href="../../styles/histoire/histoire-krosmoz.css?v=6e35b72212">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css?v=ad48259be3">
+<link rel="stylesheet" href="../../styles/common.css?v=804972d6d7">
+<link rel="stylesheet" href="../../styles/legal-notice.css?v=2b6d38edb5">
+<link rel="stylesheet" href="../../styles/navigation-filter.css?v=7cd367d7f0">
+<link rel="stylesheet" href="../../styles/histoire/histoire-krosmoz.css?v=b779630c1e">
 
 <script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"WebPage","name":"Histoire | Histoire du Krosmoz","headline":"Histoire | Histoire du Krosmoz","description":"Lisez l'histoire du Krosmoz, de l'âge primitif aux ères de Dofus, Wakfu et Waven.","url":"https://univers-krosmoz.fr/pages/histoire/histoire-krosmoz","image":"https://univers-krosmoz.fr/assets/regions/krosmoz/krosmoz.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"},"publisher":{"@type":"Organization","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}},"relatedLink":["https://univers-krosmoz.fr/pages/lexique","https://univers-krosmoz.fr/pages/histoire/histoire-origines","https://univers-krosmoz.fr/pages/histoire/histoire-incarnam-externam","https://univers-krosmoz.fr/pages/histoire/histoire-necromonde","https://univers-krosmoz.fr/pages/histoire/histoire-seconde-danse-naissance-eliatropes","https://univers-krosmoz.fr/pages/histoire/histoire-bannissement-grande-deesse","https://univers-krosmoz.fr/pages/histoire/histoire-premiere-guerre-eliatrope-mechasme","https://univers-krosmoz.fr/pages/histoire/histoire-la-source","https://univers-krosmoz.fr/pages/histoire/histoire-grande-horloge-xelor","https://univers-krosmoz.fr/pages/histoire/histoire-monde-des-10-devient-monde-des-12","https://univers-krosmoz.fr/pages/histoire/histoire-aurore-pourpre","https://univers-krosmoz.fr/pages/histoire/histoire-bolgrot-premier-detenteur-6-dofus"],"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://univers-krosmoz.fr/"},{"@type":"ListItem","position":2,"name":"Histoire","item":"https://univers-krosmoz.fr/pages/histoire/histoire-krosmoz"}]}}</script>
-<script src="../../scripts/site-common.js?v=e649f95f4a" defer></script>
+<script src="../../scripts/site-common.js?v=549b5325d3" defer></script>
 </head>
 <body class="story-reading-page" data-era="krosmoz">
 <div class="story-atmosphere" aria-hidden="true">
@@ -39,15 +40,19 @@
   <div class="story-vignette"></div>
 </div>
 
-<header data-site-header></header>
-
-<div class="story-filter-band" aria-label="Sélection d'un événement historique">
-  <div class="story-filter-tools" role="search">
-    <label class="story-event-search" for="story-event-search">
-      <span>Sélectionner un événement</span>
-      <input id="story-event-search" type="search" placeholder="NOM DE L'ÉVÉNEMENT" autocomplete="off" list="story-event-options">
-    </label>
-    <datalist id="story-event-options"></datalist>
+<div class="story-navigation" data-navigation-group>
+  <header data-site-header></header>
+  <div class="story-filter-band" aria-label="Sélection d'un événement historique">
+    <div class="story-filter-tools">
+      <details class="navigation-filter story-event-picker" id="story-event-picker">
+        <summary aria-controls="story-event-options">
+          <span class="navigation-filter-caption">Événement</span>
+          <strong id="story-event-label">Sélectionner un événement</strong>
+          <span class="nav-caret" aria-hidden="true">▾</span>
+        </summary>
+        <nav class="navigation-filter-menu story-event-options" id="story-event-options" aria-label="Événements par date ou ère"></nav>
+      </details>
+    </div>
   </div>
 </div>
 
@@ -157,7 +162,7 @@
       <a class="story-read-more story-event-link" href="histoire-la-source" data-hover="Ouvrir la page" aria-label="Ouvrir la fiche complète de La Source"><span>+</span></a>
     </section>
 
-    <section class="story-event-continuation" aria-labelledby="story-grande-horloge-title">
+    <section class="story-event-continuation" aria-labelledby="story-grande-horloge-title" data-story-date="An 0">
       <h3 id="story-grande-horloge-title">La grande Horloge de Xélor</h3>
       <p>Xélor règle une immense Horloge Divine sur les pulsations des six Dofus Primordiaux. Le temps du nouveau monde reçoit alors une mesure commune.</p>
       <figure class="story-event-illustration">
@@ -177,7 +182,7 @@
       <a class="story-read-more story-event-link" href="histoire-monde-des-10-devient-monde-des-12" data-hover="Ouvrir la page" aria-label="Ouvrir la fiche complète : Le monde des 10 devient le monde des 12"><span>+</span></a>
     </section>
 
-    <section class="story-event-continuation" aria-labelledby="story-brakmar-bonta-title">
+    <section class="story-event-continuation" aria-labelledby="story-brakmar-bonta-title" data-story-date="An 26">
       <h3 id="story-brakmar-bonta-title">Brâkmar et Bonta</h3>
       <p>Dans les premières années de l'âge des Dofus, Rushu cherche à étendre son influence sur le Monde des Douze. Tandis que Djaul érige Brâkmar à sa gloire, Jiva, Ménalt et Pouchecot fondent Bonta pour contenir la menace démoniaque.</p>
       <figure class="story-event-illustration">
@@ -187,7 +192,7 @@
       <a class="story-read-more story-event-link" href="histoire-aurore-pourpre" data-hover="Ouvrir la page" aria-label="Ouvrir la fiche complète de Brâkmar et Bonta"><span>+</span></a>
     </section>
 
-    <section class="story-event-continuation" aria-labelledby="story-bolgrot-six-dofus-title">
+    <section class="story-event-continuation" aria-labelledby="story-bolgrot-six-dofus-title" data-story-date="An 130">
       <h3 id="story-bolgrot-six-dofus-title">Bolgrot, premier détenteur des 6 Dofus</h3>
       <p>Né d’un Dofus obtenu par tromperie, Bolgrot devient un dragon d’une puissance immense. En Amakna, il se lie d’amitié avec le jeune Iop Rykke Errel.</p>
       <figure class="story-event-illustration">
@@ -207,7 +212,7 @@
       <a class="story-read-more story-event-link" href="histoire-cornu-mollu" data-hover="Ouvrir la page" aria-label="Ouvrir la fiche complète du Cornu Mollu"><span>+</span></a>
     </section>
 
-    <section class="story-event-continuation" aria-labelledby="story-frigost-gel-title">
+    <section class="story-event-continuation" aria-labelledby="story-frigost-gel-title" data-story-date="De 550 à 552">
       <h3 id="story-frigost-gel-title">Djaul &amp; Frigost</h3>
       <p>En l’an 550, le Comte Harebourg construit la Clepsydre, une machine capable de modifier les saisons, avec le Dofus des Glaces confié par Jiva. Vaincu et humilié, Djaul prépare sa revanche.</p>
       <figure class="story-event-illustration">
@@ -217,7 +222,7 @@
       <a class="story-read-more story-event-link" href="histoire-djaul-condamne-frigost-au-gel" data-hover="Ouvrir la page" aria-label="Ouvrir la fiche complète de Djaul &amp; Frigost"><span>+</span></a>
     </section>
 
-    <section class="story-event-continuation" aria-labelledby="story-jour-maudit-title">
+    <section class="story-event-continuation" aria-labelledby="story-jour-maudit-title" data-story-date="An 634">
       <h3 id="story-jour-maudit-title">Jour Maudit</h3>
       <p>Le 1er Septange 634, les sages d’Amakna découvrent que les six Dofus Primordiaux ne sont plus sous leur protection.</p>
       <figure class="story-event-illustration">
@@ -247,7 +252,7 @@
       <a class="story-read-more story-event-link" href="histoire-noximilien-trouve-eliacube" data-hover="Ouvrir la page" aria-label="Ouvrir la fiche complète : Noximilien trouve l'Eliacube"><span>+</span></a>
     </section>
 
-    <section class="story-event-continuation" aria-labelledby="story-chaos-ogrest-title">
+    <section class="story-event-continuation" aria-labelledby="story-chaos-ogrest-title" data-story-date="An 789">
       <h3 id="story-chaos-ogrest-title">Chaos d'Ogrest</h3>
       <p>En l’an 789, Ogrest réunit les six Dofus Primordiaux pour sauver Dathura. Leur puissance le transforme en une force capable de défier les Dieux.</p>
       <figure class="story-event-illustration">
@@ -267,7 +272,7 @@
       <a class="chapter-next" href="#ere-waven">Suite</a>
     </header>
 
-    <section class="story-event-continuation" aria-labelledby="story-retour-eliatropes-title">
+    <section class="story-event-continuation" aria-labelledby="story-retour-eliatropes-title" data-story-date="An 981">
       <h3 id="story-retour-eliatropes-title">Retour des Eliatropes</h3>
       <p>En l’an 981, Yugo découvre ses portails de Wakfu et part chercher ses origines. Son voyage le mène jusqu’à Adamaï, son frère dragon.</p>
       <figure class="story-event-illustration">
@@ -287,7 +292,7 @@
       <a class="story-read-more story-event-link" href="histoire-naissance-des-eliotropes" data-hover="Ouvrir la page" aria-label="Ouvrir la fiche complète de la Naissance des Éliotropes"><span>+</span></a>
     </section>
 
-    <section class="story-event-continuation" aria-labelledby="story-fin-chaos-ogrest-title">
+    <section class="story-event-continuation" aria-labelledby="story-fin-chaos-ogrest-title" data-story-date="An 988">
       <h3 id="story-fin-chaos-ogrest-title">Fin du Chaos d'Ogrest</h3>
       <p>En l’an 988, Yugo, Tristepin et Otomaï montent jusqu’au Zinit pour arrêter Ogrest alors qu’une nouvelle crise menace le Royaume Sadida.</p>
       <figure class="story-event-illustration">
@@ -337,7 +342,7 @@
       <p>Le monde devient archipel. Les refuges remplacent les continents, et les survivants s'organisent au milieu des fragments.</p>
     </header>
 
-    <section class="story-event-continuation" aria-labelledby="story-grande-vague-title">
+    <section class="story-event-continuation" aria-labelledby="story-grande-vague-title" data-story-date="Vers l’an 1000">
       <h3 id="story-grande-vague-title">La Grande Vague</h3>
       <p>Autour de l’an 1000, le cataclysme de la Grande Vague engloutit la majorité des terres du Monde des Douze. La catastrophe emporte aussi la mémoire des survivants : c’est la Grande Amnésie.</p>
       <figure class="story-event-illustration">
@@ -393,8 +398,9 @@
   <span aria-hidden="true">↑</span>
 </button>
 
-<script src="../../scripts/histoire-krosmoz.js?v=1edd440218"></script>
-<script src="../../scripts/legal-notice.js?v=709d0dee8a"></script>
+<script src="../../scripts/navigation-filter.js?v=eb9ad5ae46" defer></script>
+<script src="../../scripts/histoire-krosmoz.js?v=ff4bcbc41e"></script>
+<script src="../../scripts/legal-notice.js?v=ce034c9f92"></script>
 <!-- Site développé par phomsay pour zaki. Contact Discord : @phomsay671. Dev web : phomsay. Admin : sauci. Recherche et édition : Zaki & B. -->
 </body>
 </html>

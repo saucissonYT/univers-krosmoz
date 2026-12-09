@@ -100,10 +100,6 @@ body.bestiary-index-page::before {
     0 18px 48px rgba(0, 0, 0, 0.34);
 }
 
-body.bestiary-index-page .bestiary-filter-band {
-  margin-top: 69px;
-}
-
 .bestiary-tools {
   width: min(1220px, calc(100% - 2rem));
   min-height: 76px;
@@ -2011,10 +2007,6 @@ body.bestiary-index-page .bestiary-hunter-item[data-mode="boss"] .bestiary-hunte
   }
 
   .bestiary-index-page header {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
     z-index: 1300;
     border-bottom: 1px solid rgba(201, 168, 76, 0.22);
     background: rgba(5, 7, 15, 0.94);

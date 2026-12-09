@@ -2064,5 +2064,280 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "sources": [
       "https://www.dofuspourlesnoobs.com/vol-du-temps.html"
     ]
+  },
+  {
+    "id": "fraktale",
+    "title": "Fraktale",
+    "letter": "F",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Entité du Xélorium dont le contact fait apparaître Entropix.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/chaque-chose-en-son-temps.html"
+    ]
+  },
+  {
+    "id": "doc-emiette-borgne",
+    "title": "Doc Emiette Borgne",
+    "letter": "D",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Savant qui étudie le pixel perpétuel et Entropix au Xélorium.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/chaque-chose-en-son-temps.html"
+    ]
+  },
+  {
+    "id": "rodak-le-pagneul",
+    "title": "Rodak",
+    "letter": "R",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Chef ouginak hanté par un rêve d’esclavage.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/cauchemars-premonitoires.html"
+    ]
+  },
+  {
+    "id": "aurelia",
+    "title": "Aurelia",
+    "letter": "A",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Éliotrope qui ouvre au visiteur la bibliothèque des pages translucides.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/reves-translucides.html"
+    ]
+  },
+  {
+    "id": "maitre-hiboukin",
+    "title": "Maître Hiboukin",
+    "letter": "M",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bibliomancien qui aide à transcrire les prophéties éliotropes.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/reves-translucides.html"
+    ]
+  },
+  {
+    "id": "maisial",
+    "title": "Maisial",
+    "letter": "M",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Veilleuse qui accompagne l’enquête sur l’Éliocalypse.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/reves-translucides.html"
+    ]
+  },
+  {
+    "id": "kernuros",
+    "title": "Kernuros",
+    "letter": "K",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Dieu du Renouveau opposé à Corruption.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/mort-et-renouveau.html"
+    ]
+  },
+  {
+    "id": "chevalier-de-l-automne",
+    "title": "Chevalier de l’Automne",
+    "letter": "C",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Héroïne défunte revenue combattre Guerre dans une nouvelle enveloppe.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/voyage-au-bout-de-l-externam.html"
+    ]
+  },
+  {
+    "id": "ralag-vivargent",
+    "title": "Ralag Vivargent",
+    "letter": "R",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Forgeron nimbos qui façonne le corps du Chevalier de l’Automne.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/voyage-au-bout-de-l-externam.html"
+    ]
+  },
+  {
+    "id": "bavdur",
+    "title": "Bavdur",
+    "letter": "B",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Chien de Servitude, utilisé pour attirer son maître.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/une-boite-pour-les-asservir-tous.html"
+    ]
+  },
+  {
+    "id": "mazaithe",
+    "title": "Mazaithe",
+    "letter": "M",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Frère de Cozaithe, fugitif de l’oasis de Misère.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/avis-de-tempete.html"
+    ]
+  },
+  {
+    "id": "cozaithe",
+    "title": "Cozaithe",
+    "letter": "C",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Sœur de Mazaithe, emprisonnée par les collecteurs de Misère.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/avis-de-tempete.html"
+    ]
+  },
+  {
+    "id": "chabuz",
+    "title": "Chabuz",
+    "letter": "C",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Chacha noir recherché par Thanatena.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/l-avis-de-la-mort.html"
+    ]
+  },
+  {
+    "id": "hulos-spek",
+    "title": "Hulos Spek",
+    "letter": "H",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Pâtissier accusé d’avoir empoisonné un ambassadeur kanig.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-guerre-de-cania-n-aura-pas-lieu.html"
+    ]
+  },
+  {
+    "id": "deverar",
+    "title": "Deverar",
+    "letter": "D",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ancien apprenti de Joullier passé au service de Guerre.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-guerre-de-cania-n-aura-pas-lieu.html"
+    ]
+  },
+  {
+    "id": "shodowa",
+    "title": "Shodowa",
+    "letter": "S",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Calligraphe qui confie les trésors du lettré à l’aventurier.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/par-ce-serment-s-ecrit-le-monde.html"
+    ]
+  },
+  {
+    "id": "tanukang-jei",
+    "title": "Tanukang Jei",
+    "letter": "T",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Premier calligraphe, qui bénit les instruments des serments élémentaires.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/par-ce-serment-s-ecrit-le-monde.html"
+    ]
+  },
+  {
+    "id": "ilaster-kro-li",
+    "title": "Ilaster Kro’Li",
+    "letter": "I",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Démonologiste qui révèle le nom secret du cauchemar.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-debut-de-la-fin.html"
+    ]
+  },
+  {
+    "id": "hogion",
+    "title": "Hogion",
+    "letter": "H",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Huppermage qui tente de maîtriser le Cauchemar avec une rune.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-danse-de-la-dissonance.html"
+    ]
+  },
+  {
+    "id": "kabahal",
+    "title": "Kabahal",
+    "letter": "K",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Créateur du Dofus artificiel qui alimente le Cauchemar des Ravageurs.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-danse-de-la-dissonance.html"
+    ]
+  },
+  {
+    "id": "karon",
+    "title": "Karon",
+    "letter": "K",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Trépasseur qui explique l’origine du pouvoir d’Heimër.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-graine-de-la-revolte.html"
+    ]
+  },
+  {
+    "id": "gidrud",
+    "title": "Gidrud",
+    "letter": "G",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Jarl d’Albuera, porteuse de Muspel.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/par-l-heritage-qui-vous-lie.html"
+    ]
+  },
+  {
+    "id": "thorbjarn",
+    "title": "Thorbjarn",
+    "letter": "T",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Compagnon de Gidrud, qu’elle sauve de la corruption.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/par-l-heritage-qui-vous-lie.html"
+    ]
+  },
+  {
+    "id": "godefon-de-bouilloire",
+    "title": "Godefon de Bouilloire",
+    "letter": "G",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Forgelance emprisonné, porteur de Sigel.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/par-l-heritage-qui-vous-lie.html"
+    ]
+  },
+  {
+    "id": "edgard-coeur-de-dragon",
+    "title": "Edgard Cœur de Dragon",
+    "letter": "E",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Forgelance de Bonta, porteur d’Elding.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/par-l-heritage-qui-vous-lie.html"
+    ]
   }
 ];

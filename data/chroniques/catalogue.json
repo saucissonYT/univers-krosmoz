@@ -3372,8 +3372,8 @@
         "bworknroll",
         "grunob"
       ],
-      "image": "/assets/chroniques/la-memoire-d-un-cobaye-otomai.jpg",
-      "hero": "/assets/chroniques/la-memoire-d-un-cobaye-otomai.jpg",
+      "image": "/assets/chroniques/la-memoire-d-un-cobaye-otomai.webp",
+      "hero": "/assets/chroniques/la-memoire-d-un-cobaye-otomai.webp",
       "alt": "Otomaï, les bras croisés devant une végétation tropicale.",
       "story": "recits/la-memoire-d-un-cobaye.html"
     },
@@ -3761,8 +3761,8 @@
         "eresh",
         "utu"
       ],
-      "image": "/assets/personnages/chroniques/les-souvenirs-de-tiama.jpg",
-      "hero": "/assets/personnages/chroniques/les-souvenirs-de-tiama.jpg",
+      "image": "/assets/personnages/chroniques/les-souvenirs-de-tiama.webp",
+      "hero": "/assets/personnages/chroniques/les-souvenirs-de-tiama.webp",
       "alt": "Dans une vision, Ninma protège le berceau suspendu à un palétuvier.",
       "story": "recits/les-souvenirs-de-tiama.html",
       "work": {

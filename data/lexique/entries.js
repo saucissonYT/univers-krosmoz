@@ -7,6 +7,187 @@
 
 window.KROSMOZ_LEXICON_ENTRIES = [
   {
+    "id": "august",
+    "letter": "A",
+    "title": "August",
+    "aliases": [
+      "Auguste",
+      "Chef August",
+      "Chef Auguste"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Cuisinier de Zabel dans Welsh & Shedar, August est un ancien commis du général Marmiton devenu chef de la reine. Lorsqu’elle revient au palais avec Welsh et Béchamel, il reconnaît en Welsh l’héritier de ses anciens souverains et accepte de les aider. Il participe à la préparation des madeleines à la cannelle contenant de la poudre de Dofus Ivoire, destinées à priver temporairement Zabel de ses pouvoirs. Cette recette rappelle les anniversaires de la reine, pour lesquels Canelle faisait préparer ces gâteaux. Son rôle est décrit dans la transcription française non officielle de l’épisode 11.",
+    "sources": [
+      "https://www.subtitlecat.com/subs/1825/track1-ep11.fre.html",
+      "https://www.anime.digital/anime/welsh-shedar"
+    ]
+  },
+  {
+    "id": "soeurs-dathura",
+    "letter": "S",
+    "title": "Sœurs de Dathura",
+    "aliases": ["Soeurs de Dathura", "Les Sœurs de Dathura"],
+    "category": "generale",
+    "type": "Organisation",
+    "description": "Les Sœurs de Dathura forment un culte secret voué à la poupée divine Dathura. Leurs adeptes voient en elle la seule figure capable de rétablir l’équilibre du Monde des Douze et de s’opposer à Ogrest. Elles diffusent leur doctrine par l’infiltration et la persuasion, mais certaines recourent aussi à la violence pour imposer leurs croyances. Le pourpre et la poupée brisée sont leurs emblèmes, et elles possèdent un repaire dans les souterrains d’Astrub. Durant sa quête des Dofus, Ogrest rencontre deux de leurs membres, qu’il prend d’abord pour Dathura, avant que la rencontre ne dégénère. Les Sœurs de Dathura constituent une faction religieuse : elles ne doivent pas être confondues avec les autres Poupées Divines créées par Sadida.",
+    "sources": ["https://wakfu.jeuxonline.info/article/4886/cinq-factions", "https://wakfu-rp.fandom.com/wiki/Soeurs_de_Dathura_%28faction%29", "https://krosmoz.fandom.com/fr/wiki/Malec"]
+  },
+  {
+    "id": "major-qiu",
+    "letter": "M",
+    "title": "Major Qiu",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Chercheur et officier des Voyageurs Dimensionnels, le Major Qiu conçoit des appareils technomagiques destinés à l’exploration des dimensions divines. Ses travaux portent notamment sur les portails et les équipements utilisés par les explorateurs de l’Ordre.",
+    "sources": ["https://rpdofus.wordpress.com/livres-douziens/rapports-despionnage-de-teddy-smisse/"]
+  },
+  {
+    "id": "klobar",
+    "letter": "K",
+    "title": "Klobar",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ouginak rencontré par Ogrest à Bonta, Klobar devient son ami puis un fervent adorateur. Fondateur du Culte d’Ogrest, il accompagne également l’ogre pendant une partie de sa recherche des Dofus et de Dathura.",
+    "sources": ["https://krosmoz.fandom.com/fr/wiki/Malec", "https://www.otakia.com/69021/produit/manga/ogrest-tome-2-dofus-critique-analyse-anecdote-resume/"]
+  },
+  {
+    "id": "schredderche",
+    "letter": "S",
+    "title": "Schredderche",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Schredderche dirige les cultistes d’Ogrest retranchés dans leur temple sous Astrub. Il retient le Chevalier d’Astrub prisonnier et prépare une attaque contre la cité, jusqu’à l’intervention de l’aventurier au début de son parcours dans Wakfu.",
+    "sources": ["https://methodwakfu.com/quetes/principales/astrub/"]
+  },
+  {
+    "id": "sergent-zlatzom",
+    "letter": "S",
+    "title": "Sergent Zlatzom",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Recruteur des Voyageurs Dimensionnels, le Sergent Zlatzom accueille les aventuriers devant leur tour dans les Plaines de Cania. Il leur propose de rejoindre l’Ordre afin d’explorer les dimensions divines, puis les oriente vers le Colonel Oneuil.",
+    "sources": ["https://www.dofuserie.com/quetes/voyage-voyage/"]
+  },
+  {
+    "id": "collecteur-hystik",
+    "letter": "C",
+    "title": "Collecteur Hystik",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au sein de la tour des Voyageurs Dimensionnels, le Collecteur Hystik récupère l’orichor rapporté des dimensions divines et l’échange contre des récompenses. Cette ressource alimente les dispositifs technomagiques qui ouvrent les portails de l’Ordre.",
+    "sources": ["https://www.dofuserie.com/quetes/voyage-voyage/"]
+  },
+  {
+    "id": "razad",
+    "letter": "R",
+    "title": "Razad",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Considéré comme le premier Zobal, Razad poursuit les recherches de son père Karail sur les masques. Après avoir dérobé des masques divins et étudié leur pouvoir, il parvient à fabriquer des masques magiques et fonde le clan des Zobals.",
+    "sources": ["https://www.otakia.com/51105/dicotakia/personnage/razad-le-zobal-dofus-wakfu-analyse-biographie/", "https://krosmoz.fandom.com/fr/wiki/Razad"]
+  },
+  {
+    "id": "bravor",
+    "letter": "B",
+    "title": "Bravor",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bravor est le jeune frère de Maskemane. Il grandit avec lui parmi les Zobals et s’entraîne au sein de leur communauté. Les souvenirs de leur enfance et de l’attaque de leur village éclairent le passé de Maskemane dans le comics qui lui est consacré.",
+    "sources": ["https://www.planetebd.com/comics/ankama/maskemane/maskemane-t5/14670.html", "https://www.otakia.com/43843/dicotakia/personnage/maskemane-zobal-wakfu-ankama/"]
+  },
+  {
+    "id": "fitsef",
+    "letter": "F",
+    "title": "Fitsef",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Méryde du divertissement, Fitsef est associé au Karnaval des Tout-fous. Sa célébration dans l’Almanax change de date selon les années, au rythme de cette fête.",
+    "sources": ["https://krosmoz.fandom.com/fr/wiki/M%C3%A9rydes", "https://www.dofuspourlesnoobs.com/calendrier-de-lalmanax.html"]
+  },
+  {
+    "id": "etnop",
+    "letter": "E",
+    "title": "Etnop",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Etnop est le Méryde des œufs, célébré à l’occasion de Pwâk. Il appartient aux Mérydes dont le jour d’offrande dans l’Almanax se déplace d’une année à l’autre.",
+    "sources": ["https://krosmoz.fandom.com/fr/wiki/M%C3%A9rydes", "https://www.dofuspourlesnoobs.com/calendrier-de-lalmanax.html"]
+  },
+  {
+    "id": "alikindoy",
+    "letter": "A",
+    "title": "Alikindoy",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Alikindoy est la Méryde de la générosité, associée à la fête d’As En Soin. Comme les autres Mérydes des fêtes mobiles, elle ne conserve pas une date fixe dans l’Almanax.",
+    "sources": ["https://krosmoz.fandom.com/fr/wiki/M%C3%A9rydes", "https://www.dofuspourlesnoobs.com/calendrier-de-lalmanax.html"]
+  },
+  {
+    "id": "toun",
+    "letter": "T",
+    "title": "Toun",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Toun est le Méryde des mystères, lié à la fête de Plante-Cawotte. Son jour de célébration fait partie des dates mobiles du calendrier de l’Almanax.",
+    "sources": ["https://krosmoz.fandom.com/fr/wiki/M%C3%A9rydes", "https://www.dofuspourlesnoobs.com/calendrier-de-lalmanax.html"]
+  },
+  {
+    "id": "jerhyn-gholein",
+    "letter": "J",
+    "title": "Jerhyn Gholein",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Maître de l’Ordre du Cœur Vaillant à Bonta, Jerhyn Gholein encadre les combattants qui suivent la voie de Ménalt. Installé dans la tour des ordres, il confie les épreuves permettant de progresser dans les rangs de cette organisation.",
+    "sources": ["https://www.dofuspourlesnoobs.com/apprentissage--disciple-de-meacutenalt.html", "https://www.dofuspourlesnoobs.com/apprentissage-heros-legendaire.html"]
+  },
+  {
+    "id": "bonnie-moon-smisse",
+    "letter": "B",
+    "title": "Bonnie Moon Smisse",
+    "aliases": ["Bonnie Smisse"],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Roublarde et cousine de Remington et Grany Smisse, Bonnie Moon travaille comme mercenaire pour Ush. Dans le comics Remington, elle surveille ses cousins grâce à un masque zobal qui la rend imperceptible et cherche à récupérer le fossile de Dofus convoité par son employeur.",
+    "sources": ["https://www.otakia.com/39026/produit/comics/remington-tome-5-resume-critique-analyse/", "https://booknode.com/serie/remington"]
+  },
+  {
+    "id": "jenry-hones-sr",
+    "letter": "J",
+    "title": "Jenry Hones Sr.",
+    "aliases": [
+      "Jenry Hones, Sr."
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Gardien du Bibliotemple à l’Ère du Wakfu, Jenry Hones Sr. est membre des Disciples d’Otomaï. Il veille sur ce sanctuaire consacré aux Mérydes et sur ses collections de savoirs."
+  },
+  {
+    "id": "brouce-boulgoure",
+    "letter": "B",
+    "title": "Brouce Boulgoure",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bûcheron légendaire d’Amakna, Brouce Boulgoure est célèbre pour sa force démesurée. Il aurait arraché des ormes à mains nues et déraciné le Chêne Mou, exploit récompensé par une ceinture confectionnée par Bowisse. On lui attribue aussi la défaite du roi des Abraknydes à l’ouverture de la Foire du Trool et un concours remporté contre des Bworks nains. Rival de Lorko, il l’aurait affronté pendant trois jours et trois nuits avant que tous deux ne se retrouvent mystérieusement à Frigost. Les bûcherons de Brouce participent à la déforestation d’Amakna et au départ des Wabbits. En 627, Sadida le maudit pour ses excès et condamne la clairière portant son nom à demeurer stérile. Brouce est l’époux de l’Eniripsa Kassiopée Baine. Les descriptions de l’Anneau de Brouce et de la Balgourde des Clairettes racontent comment il la mutila après avoir marqué son aile et son bras comme des arbres à abattre, puis lui offrit une baguette pour se faire pardonner."
+  },
+  {
+    "id": "maitre-corbac",
+    "letter": "M",
+    "title": "Maître Corbac",
+    "image": "/assets/bestiaire/varietes/maitre-corbac.webp",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Trépasseur au service de Thanatena, le Maître Corbac guide les âmes vers Externam. Dans DOFUS Touch, il forme Blair pendant près de 145 ans. Leur relation se brise lorsque son apprentie interprète la dernière épreuve de sa formation comme un abandon."
+  },
+  {
+    "id": "itspi",
+    "letter": "I",
+    "title": "Itspi",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ancien passeur d’âmes désigné par Thanatena pour guider les morts vers Externam, Itspi fuit sa colère après plusieurs abus. La souveraine confie alors cette mission aux Trépasseurs. Itspi est également lié au pacte d’Éphèdre destiné à protéger le trésor d’Ereboria, signé avec le sang de sa fille."
+  },
+  {
     "letter": "A",
     "title": "Abraknelle",
     "image": "/assets/bestiaire/boss/abraknelle.webp",
@@ -2749,9 +2930,10 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Mage Ax",
     "category": "personnages",
     "type": "Personnage",
-    "description": "Érudit et alchimiste à l’origine de l’Almanax, Mage Ax étudie les Mérydes et leur influence sur les jours de l’année. Sa nièce Yacinthe l’aide à consigner ses découvertes. Son frère Théodoran veille sur le Bibliotemple, où les Douziens peuvent suivre les indications de cet ouvrage.",
+    "description": "Érudit et alchimiste à l’origine de l’Almanax, Mage Ax étudie les Mérydes et leur influence sur les jours de l’année. Sa nièce Yacinthe l’aide à consigner ses découvertes. Son frère Théodoran veille sur le Bibliotemple, où les Douziens peuvent suivre les indications de cet ouvrage. À Astrub, il est également consulté à propos des cauchemars des Douziens.",
     "sources": [
-      "https://dofus.jeuxonline.info/article/11508/almanax-merydes"
+      "https://dofus.jeuxonline.info/article/11508/almanax-merydes",
+      "https://www.dofuspourlesnoobs.com/cauchemars-premonitoires.html"
     ]
   },
   {

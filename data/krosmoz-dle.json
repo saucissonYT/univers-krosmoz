@@ -8,8 +8,11 @@
     "classe": "DRAGON ELIATROPE",
     "role": "Frère jumeau de Yugo",
     "groupe": [
-      "Confrérie du Tofu",
-      "Eliatrope primordial"
+      "La Confrérie du Tofu",
+      "Les Eliatropes",
+      "Les Dragons",
+      "Le Conseil des Six",
+      "La Fratrie des Oubliés"
     ],
     "univers": [
       "Wakfu la série"
@@ -105,8 +108,9 @@
     "classe": "FÉCA",
     "role": "Souverain du Royaume d’Amakna",
     "groupe": [
-      "Héros",
-      "Mythe & Légende"
+      "Les Fécas",
+      "Les Amaknéens",
+      "La Guilde d’Allister"
     ],
     "univers": [
       "Dofus"
@@ -217,7 +221,9 @@
     "classe": "FÉCA",
     "role": "L'identité secrète d'Ignemikhal",
     "groupe": [
-      "Dragon primordial"
+      "Les Dragons",
+      "Les Fécas",
+      "Les Gardiens"
     ],
     "univers": [
       "Dofus"
@@ -350,7 +356,9 @@
     "classe": "DRAGON ELIATROPE",
     "role": "Protecteur des enfants eliatropes",
     "groupe": [
-      "Eliatrope primordial"
+      "Les Eliatropes",
+      "Les Dragons",
+      "Le Conseil des Six"
     ],
     "univers": [
       "Wakfu la série"
@@ -405,7 +413,8 @@
     "classe": "OSAMODAS",
     "role": "Mage déchu de Koutoulou",
     "groupe": [
-      "Ennemis"
+      "Les Osamodas",
+      "Les Trépamorts"
     ],
     "univers": [
       "Dofus"
@@ -457,7 +466,7 @@
     "image": "/assets/personnages/cartes/bordegann.webp",
     "lien": "/pages/personnages/bordegann",
     "sexe": "Homme",
-    "classe": "FORGELANCE",
+    "classe": "INCONNUE",
     "role": "Gardien de la fontaine maudite",
     "groupe": [
       "Héros"
@@ -511,7 +520,7 @@
     "slug": "brouce-boulgoure",
     "nom": "Brouce Boulgoure",
     "image": "/assets/personnages/cartes/notfound.webp",
-    "lien": "/pages/personnages/brouce-boulgoure",
+    "lien": "/pages/lexique#brouce-boulgoure",
     "sexe": "Homme",
     "classe": "Inconnu",
     "role": "Bûcheron légendaire d'Amakna",
@@ -534,8 +543,9 @@
     "classe": "Gardien des mois",
     "role": "Protecteur du mois de Novamaire",
     "groupe": [
-      "Brâkmarien",
-      "Protecteur"
+      "Les Brâkmariens",
+      "Les Gardiens des Mois",
+      "L’Armée des Morts-Croisés"
     ],
     "univers": [
       "Dofus"
@@ -682,7 +692,8 @@
     "classe": "ELIATROPE",
     "role": "Premier roi des Eliatropes",
     "groupe": [
-      "Eliatrope primordial"
+      "Les Eliatropes",
+      "Le Conseil des Six"
     ],
     "univers": [
       "Wakfu la série"
@@ -797,8 +808,9 @@
     "classe": "SADIDA/IOP",
     "role": "L’Ultime dieu maudit",
     "groupe": [
-      "Dieu",
-      "Ennemis"
+      "Les Iops",
+      "Les Sadidas",
+      "L’Armée des Morts-Croisés"
     ],
     "univers": [
       "Dofus"
@@ -852,9 +864,9 @@
     "classe": "ENIRIPSA",
     "role": "Amante d’Oropo",
     "groupe": [
-      "Demi-dieu",
-      "Ennemis",
-      "Fratrie des Oubliés"
+      "La Fratrie des Oubliés",
+      "Les Eniripsas",
+      "Les Voyageurs Dimensionnels"
     ],
     "univers": [
       "Dofus",
@@ -932,7 +944,9 @@
     "classe": "SADIDA",
     "role": "Poupée Divine",
     "groupe": [
-      "Poupée de Sadida"
+      "Les Poupées de Sadida",
+      "Les Sadidas",
+      "La Fratrie des Oubliés"
     ],
     "univers": [
       "Dofus",
@@ -951,7 +965,8 @@
     "classe": "CRÂ",
     "role": "Déesse du jugement et de la précision",
     "groupe": [
-      "Dieu"
+      "Les Crâs",
+      "Les Dieux"
     ],
     "univers": [
       "Wakfu la série",
@@ -970,7 +985,8 @@
     "classe": "ENIRIPSA",
     "role": "Déesse du soin",
     "groupe": [
-      "Dieu"
+      "Les Eniripsas",
+      "Les Dieux"
     ],
     "univers": [
       "Wakfu la série",
@@ -989,7 +1005,8 @@
     "classe": "FÉCA",
     "role": "Déesse de la protection",
     "groupe": [
-      "Dieu"
+      "Les Fécas",
+      "Les Dieux"
     ],
     "univers": [
       "Wakfu la série",
@@ -1008,7 +1025,8 @@
     "classe": "PANDAWA",
     "role": "Déesse de la fête",
     "groupe": [
-      "Dieu"
+      "Les Pandawas",
+      "Les Dieux"
     ],
     "univers": [
       "Wakfu la série",
@@ -1027,7 +1045,8 @@
     "classe": "SACRIEUR",
     "role": "Déesse de la souffrance",
     "groupe": [
-      "Dieu"
+      "Les Sacrieurs",
+      "Les Dieux"
     ],
     "univers": [
       "Wakfu la série",
@@ -1066,7 +1085,8 @@
     "classe": "ECAFLIP",
     "role": "Dieu du hasard",
     "groupe": [
-      "Dieu"
+      "Les Ecaflips",
+      "Les Dieux"
     ],
     "univers": [
       "Wakfu la série",
@@ -1086,7 +1106,9 @@
     "classe": "ENUTROF",
     "role": "Dieu de la richesse",
     "groupe": [
-      "Dieu"
+      "Les Enutrofs",
+      "Les Dragons",
+      "Les Dieux"
     ],
     "univers": [
       "Wakfu la série",
@@ -1105,7 +1127,8 @@
     "classe": "IOP",
     "role": "Dieu de la bravoure et du combat",
     "groupe": [
-      "Dieu"
+      "Les Iops",
+      "Les Dieux"
     ],
     "univers": [
       "Wakfu la série",
@@ -1124,7 +1147,8 @@
     "classe": "OSAMODAS",
     "role": "Dieu des créatures",
     "groupe": [
-      "Dieu"
+      "Les Osamodas",
+      "Les Dieux"
     ],
     "univers": [
       "Wakfu la série",
@@ -1162,7 +1186,8 @@
     "classe": "SADIDA",
     "role": "Dieu des plantes",
     "groupe": [
-      "Dieu"
+      "Les Sadidas",
+      "Les Dieux"
     ],
     "univers": [
       "Wakfu la série",
@@ -1181,7 +1206,8 @@
     "classe": "SRAM",
     "role": "Dieu des ombres",
     "groupe": [
-      "Dieu"
+      "Les Srams",
+      "Les Dieux"
     ],
     "univers": [
       "Wakfu la série",
@@ -1200,7 +1226,8 @@
     "classe": "XÉLOR",
     "role": "Dieu du Temps",
     "groupe": [
-      "Dieu"
+      "Les Xélors",
+      "Les Dieux"
     ],
     "univers": [
       "Wakfu la série",
@@ -1216,12 +1243,13 @@
     "image": "/assets/personnages/cartes/djaul-2026.webp",
     "lien": "/pages/personnages/djaul",
     "sexe": "Homme",
-    "classe": "Shushu, Gardien des mois",
+    "classe": "SHUSHU",
     "role": "Gardien de Descendre",
     "groupe": [
-      "Brâkmarien",
-      "Shushu",
-      "Protecteur"
+      "Les Brâkmariens",
+      "Les Shushus",
+      "Les Gardiens des Mois",
+      "L’Armée des Morts-Croisés"
     ],
     "univers": [
       "Dofus"
@@ -1239,7 +1267,8 @@
     "classe": "ECAFLIP",
     "role": "Marinier et joueur d'Ecaflip",
     "groupe": [
-      "Héros"
+      "Les Ecaflips",
+      "Les Gardiens"
     ],
     "univers": [
       "Dofus"
@@ -1349,7 +1378,9 @@
     "classe": "ECAFLIP",
     "role": "Voyageur aux neuf vies",
     "groupe": [
-      "Demi-dieu"
+      "Les Ecaflips",
+      "Les Amaknéens",
+      "La Guilde d’Allister"
     ],
     "univers": [
       "Dofus"
@@ -1367,8 +1398,10 @@
     "classe": "DRAGON ELIATROPE",
     "role": "Dragon Eliatrope nécrome",
     "groupe": [
-      "Eliatrope primordial",
-      "Nécromes"
+      "Les Eliatropes",
+      "Les Nécromes",
+      "Les Dragons",
+      "Le Conseil des Six"
     ],
     "univers": [
       "Wakfu la série"
@@ -1567,7 +1600,7 @@
     "image": "/assets/personnages/cartes/gargandyas.webp",
     "lien": "/pages/personnages/gargandyas",
     "sexe": "Homme",
-    "classe": "Inconnu",
+    "classe": "MONSTRE",
     "role": "Le Titan d'Osavora",
     "groupe": [
       "Mythe & légende"
@@ -1624,7 +1657,8 @@
     "classe": "ELIATROPE",
     "role": "Frère de Baltazar",
     "groupe": [
-      "Eliatrope primordial"
+      "Les Eliatropes",
+      "Le Conseil des Six"
     ],
     "univers": [
       "Wakfu la série"
@@ -1642,7 +1676,9 @@
     "classe": "IOP",
     "role": "Mentor de Tristepin",
     "groupe": [
-      "Famille Percedal"
+      "famille-percedal",
+      "Les Iops",
+      "Les Gardiens"
     ],
     "univers": [
       "Wakfu la série",
@@ -1716,7 +1752,9 @@
     "classe": "DRAGON ELIATROPE",
     "role": "Gardien de Yugo et d'Adamaï",
     "groupe": [
-      "Eliatrope primordial"
+      "Les Eliatropes",
+      "Les Dragons",
+      "Le Conseil des Six"
     ],
     "univers": [
       "Wakfu la série"
@@ -2187,7 +2225,8 @@
     "classe": "SACRIEUR",
     "role": "L’éternel rancunier",
     "groupe": [
-      "Ennemis"
+      "Les Sacrieurs",
+      "L’Armée des Morts-Croisés"
     ],
     "univers": [
       "Dofus"
@@ -2341,7 +2380,9 @@
     "classe": "SADIDA",
     "role": "Poupée Divine oubliée",
     "groupe": [
-      "Poupée de Sadida"
+      "Les Poupées de Sadida",
+      "Les Sadidas",
+      "La Fratrie des Oubliés"
     ],
     "univers": [
       "Dofus"
@@ -2415,7 +2456,8 @@
     "classe": "OSAMODAS",
     "role": "Mercenaire au service de Minuit",
     "groupe": [
-      "Ennemis"
+      "Les Osamodas",
+      "L’Armée des Morts-Croisés"
     ],
     "univers": [
       "Dofus"
@@ -2586,7 +2628,8 @@
     "classe": "Inconnu",
     "role": "Pionnier des Voyageurs Dimensionnels",
     "groupe": [
-      "Figurants"
+      "Les Veilleurs",
+      "Les Voyageurs Dimensionnels"
     ],
     "univers": [
       "Dofus"
@@ -2678,8 +2721,9 @@
     "classe": "Gardien des mois",
     "role": "Premier protecteur du mois de Martalo",
     "groupe": [
-      "Bontarien",
-      "Protecteur"
+      "Les Bontariens",
+      "Les Gardiens des Mois",
+      "L’Ordre du Cœur Vaillant"
     ],
     "univers": [
       "Dofus"
@@ -2733,7 +2777,8 @@
     "classe": "ELIATROPE",
     "role": "Sœur de Phaeris",
     "groupe": [
-      "Eliatrope primordial"
+      "Les Eliatropes",
+      "Le Conseil des Six"
     ],
     "univers": [
       "Wakfu la série"
@@ -2954,7 +2999,8 @@
     "classe": "ELIATROPE",
     "role": "La libératrice",
     "groupe": [
-      "Eliatrope primordial"
+      "Les Eliatropes",
+      "Le Conseil des Six"
     ],
     "univers": [
       "Wakfu la série"
@@ -3235,7 +3281,9 @@
     "classe": "DRAGON ELIATROPE",
     "role": "Frere jumeau de Mina",
     "groupe": [
-      "Eliatrope primordial"
+      "Les Eliatropes",
+      "Les Dragons",
+      "Le Conseil des Six"
     ],
     "univers": [
       "Wakfu la série"
@@ -3386,8 +3434,8 @@
     "classe": "ELIATROPE",
     "role": "Gardien du savoir Eliatrope",
     "groupe": [
-      "Ennemis",
-      "Eliatrope primordial"
+      "Les Eliatropes",
+      "Le Conseil des Six"
     ],
     "univers": [
       "Wakfu la série"
@@ -3444,7 +3492,8 @@
     "classe": "Gardien des mois",
     "role": "Protecteur du mois de Septange",
     "groupe": [
-      "Protecteur"
+      "Les Gardiens des Mois",
+      "La Fratrie des Oubliés"
     ],
     "univers": [
       "Dofus"
@@ -3720,7 +3769,9 @@
     "classe": "DRAGON ELIATROPE",
     "role": "Dragonne à la mémoire éternelle",
     "groupe": [
-      "Eliatrope primordial"
+      "Les Eliatropes",
+      "Les Dragons",
+      "Le Conseil des Six"
     ],
     "univers": [
       "Dofus",
@@ -3833,7 +3884,9 @@
     "classe": "Iop, Gardien des mois",
     "role": "Premier protecteur du mois de Javian",
     "groupe": [
-      "Protecteur"
+      "Les Iops",
+      "Les Gardiens des Mois",
+      "Les Trépamorts"
     ],
     "univers": [
       "Dofus"
@@ -3869,7 +3922,8 @@
     "classe": "Enutrof, Gardien des mois",
     "role": "Protecteur du mois de Juinssidor",
     "groupe": [
-      "Protecteur"
+      "Les Enutrofs",
+      "Les Gardiens des Mois"
     ],
     "univers": [
       "Dofus"
@@ -4169,7 +4223,8 @@
     "classe": "ROUBLARD",
     "role": "Roublard de Brâkmar",
     "groupe": [
-      "Ennemis"
+      "Les Roublards",
+      "Les Gardiens"
     ],
     "univers": [
       "Dofus"
@@ -4281,8 +4336,9 @@
     "classe": "ELIATROPE",
     "role": "Roi Eliatrope",
     "groupe": [
-      "Confrérie du Tofu",
-      "Eliatrope primordial"
+      "La Confrérie du Tofu",
+      "Les Eliatropes",
+      "Le Conseil des Six"
     ],
     "univers": [
       "Wakfu la série"

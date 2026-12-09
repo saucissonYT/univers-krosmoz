@@ -1,5 +1,6 @@
 {
   "excludedUrls": [
+    "/pages/groupes/trepasseurs-biographie",
     "/pages/chronologies/chronologie-historique",
     "/pages/chronologies/chronologie-oeuvres",
     "/pages/groupes/amakneens",
@@ -102,8 +103,6 @@
     "/pages/groupes/sadidas-biographie",
     "/pages/groupes/shushus",
     "/pages/groupes/shushus-biographie",
-    "/pages/groupes/soeurs-dathura",
-    "/pages/groupes/soeurs-dathura-biographie",
     "/pages/groupes/srams",
     "/pages/groupes/srams-biographie",
     "/pages/groupes/steamers",

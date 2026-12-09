@@ -100,7 +100,7 @@ for (const file of files) {
     role: normalizeUnknown(info["rôle"] ?? info["role"]),
     groupe: splitMulti(info["groupe"]),
     origine: "Inconnu",
-    univers: splitMulti(info["univers"])
+    univers: splitMulti(info["apparitions"] ?? info["univers"])
   });
 }
 

@@ -7,7 +7,20 @@
 
 (function () {
   const searchInput = document.getElementById("lexicon-search-input");
-  const filters = Array.from(document.querySelectorAll("[data-filter]"));
+  const category = document.getElementById("lexicon-category");
+  const options = Array.from(category.querySelectorAll('button[data-value]'));
+  const currentLabel = category.querySelector('strong');
+  let activeCategory = "all";
+
+  const selectCategory = (value) => {
+    activeCategory = value;
+    for (const option of options) {
+      const selected = option.dataset.value === value;
+      option.setAttribute("aria-pressed", String(selected));
+      if (selected) currentLabel.textContent = option.textContent;
+    }
+  };
+
   const list = document.querySelector("[data-lexicon-list]");
   const indexLetters = Array.from(document.querySelectorAll("[data-letter-target]"));
   const backToTop = document.querySelector(".back-to-top");
@@ -111,11 +124,10 @@
   });
 
   const refreshLexicon = () => {
-    const activeFilter = document.querySelector("[data-filter].active")?.dataset.filter || "all";
     const query = normalizeSearch((searchInput?.value || "").trim());
 
     entries.forEach((entry) => {
-      const matchesFilter = activeFilter === "all" || entry.dataset.category === activeFilter;
+      const matchesFilter = activeCategory === "all" || entry.dataset.category === activeCategory;
       const matchesSearch = !query || normalizeSearch(entry.dataset.search).includes(query);
       entry.hidden = !(matchesFilter && matchesSearch);
     });
@@ -137,13 +149,14 @@
     });
   };
 
-  filters.forEach((filter) => {
-    filter.addEventListener("click", () => {
-      filters.forEach((item) => item.classList.remove("active"));
-      filter.classList.add("active");
+  for (const option of options) {
+    option.addEventListener("click", () => {
+      selectCategory(option.dataset.value);
+      category.open = false;
+      category.querySelector("summary").focus({ preventScroll: true });
       refreshLexicon();
     });
-  });
+  }
 
   indexLetters.forEach((button) => {
     button.addEventListener("click", () => {
@@ -151,7 +164,7 @@
         searchInput.value = "";
       }
 
-      filters.forEach((item) => item.classList.toggle("active", item.dataset.filter === "all"));
+      selectCategory("all");
       refreshLexicon();
 
       const target = document.querySelector(`.lexicon-letter[data-letter="${button.dataset.letterTarget}"]`);
@@ -187,7 +200,7 @@
 
     if (target.hidden) {
       if (searchInput) searchInput.value = "";
-      filters.forEach((item) => item.classList.toggle("active", item.dataset.filter === "all"));
+      selectCategory("all");
       refreshLexicon();
     }
     indexLetters.forEach((item) => item.classList.toggle("active", item.dataset.letterTarget === target.dataset.letter));

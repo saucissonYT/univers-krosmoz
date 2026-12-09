@@ -189,13 +189,6 @@
     "role": "Inconnu"
   },
   {
-    "href": "pages/personnages/brouce-boulgoure",
-    "image": "assets/personnages/cartes/notfound.webp",
-    "alt": "Brouce Boulgoure",
-    "name": "Brouce Boulgoure",
-    "role": "Inconnu"
-  },
-  {
     "href": "pages/personnages/brumaire",
     "image": "assets/personnages/cartes/brumaire.webp",
     "alt": "Brumaire",
@@ -452,7 +445,7 @@
     "image": "assets/personnages/cartes/djaul-2026.webp",
     "alt": "Djaul",
     "name": "Djaul",
-    "role": "Shushu, Gardien des mois"
+    "role": "SHUSHU"
   },
   {
     "href": "pages/personnages/dodge",
@@ -585,7 +578,7 @@
     "image": "assets/personnages/cartes/gargandyas.webp",
     "alt": "Gargandyas",
     "name": "Gargandyas",
-    "role": "Inconnu"
+    "role": "MONSTRE"
   },
   {
     "href": "pages/personnages/gargoylone",

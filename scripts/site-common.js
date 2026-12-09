@@ -917,6 +917,86 @@
     }
   };
 
+  const initNavigationPeek = () => {
+    const header = document.querySelector('header[data-site-header]');
+    if (!header) return;
+    let navigation = header.closest('[data-navigation-group]');
+    if (!navigation) {
+      const band = header.nextElementSibling;
+      navigation = document.createElement('div');
+      header.before(navigation);
+      navigation.append(header);
+      if (band?.hasAttribute('data-navigation-band')) navigation.append(band);
+    }
+    navigation.classList.add('site-navigation-peek');
+
+    // Le repère réserve la place du bandeau quand il revient au-dessus du contenu.
+    const spacer = document.createElement('div');
+    spacer.hidden = true;
+    spacer.setAttribute('aria-hidden', 'true');
+    navigation.before(spacer);
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let visible = false;
+    let fade = null;
+
+    const release = () => {
+      fade?.cancel();
+      fade = null;
+      visible = false;
+      navigation.classList.remove('is-peeking');
+      spacer.hidden = true;
+    };
+
+    const show = () => {
+      if (visible || header.inert) return;
+      if (spacer.hidden) {
+        const bounds = navigation.getBoundingClientRect();
+        if (bounds.bottom > 0) return;
+        spacer.style.height = bounds.height + 'px';
+        spacer.hidden = false;
+        navigation.classList.add('is-peeking');
+      }
+      visible = true;
+      if (fade) fade.reverse();
+      else if (!reducedMotion.matches) {
+        fade = navigation.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 140, easing: 'ease-in-out' });
+        fade.onfinish = () => { if (!visible) release(); else fade = null; };
+      }
+    };
+
+    const hide = () => {
+      if (!visible) return;
+      visible = false;
+      if (reducedMotion.matches) release();
+      else if (fade) fade.reverse();
+      else {
+        fade = navigation.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 140, easing: 'ease-in-out' });
+        fade.onfinish = () => { if (!visible) release(); else fade = null; };
+      }
+    };
+
+    document.addEventListener('pointermove', (event) => {
+      if (event.pointerType !== 'mouse') return;
+      if (event.clientY <= navigation.offsetHeight || navigation.contains(event.target)) show();
+      else if (!navigation.matches(':has(:focus-visible)')) hide();
+    }, { passive: true });
+
+    navigation.addEventListener('focusin', show);
+    navigation.addEventListener('focusout', (event) => {
+      if (!navigation.contains(event.relatedTarget) && !navigation.matches(':hover')) hide();
+    });
+    document.documentElement.addEventListener('pointerleave', hide);
+    const onPageScroll = () => {
+      if (spacer.hidden) return;
+      if (spacer.getBoundingClientRect().top >= 0) release();
+      else hide();
+    };
+    window.addEventListener('scroll', onPageScroll, { passive: true });
+    document.body.addEventListener('scroll', onPageScroll, { passive: true });
+    window.addEventListener('resize', release);
+
+  };
+
   const initMobileNavigation = () => {
     document.querySelectorAll(".site-topbar").forEach((topbar) => {
       const toggle = topbar.querySelector(".mobile-nav-toggle");
@@ -1326,6 +1406,7 @@
   ensureMobileDropdownNav();
   mountHeader();
   initMobileNavigation();
+  initNavigationPeek();
   mountPageLike();
   mountBiographyReadingEnhancements();
   trackTrendingVisit();

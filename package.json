@@ -4,6 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "generate:appearances": "node tools/generate-character-appearances.mjs",
+    "test:appearances": "node tools/test-character-appearances.mjs",
     "start": "node server.js",
     "generate:chronicles": "node tools/generate-character-chronicles.mjs",
     "check:chronicles": "node tools/generate-character-chronicles.mjs --check",
@@ -29,15 +31,14 @@
     "test:dle-calendar": "node tools/test-dle-calendar.mjs",
     "test:dle-target": "node tools/test-dle-target.mjs",
     "test:static-access": "node tools/test-static-access.mjs",
-    "test:youtube-proxy": "node tools/test-youtube-proxy.mjs"
+    "test:youtube-proxy": "node tools/test-youtube-proxy.mjs",
+    "test:news-feed": "node tools/test-news-feed.mjs && node tools/test-news-images.mjs"
   },
   "engines": {
     "node": ">=22.19.0 <23"
   },
   "dependencies": {
-    "better-sqlite3": "^12.10.0"
-  },
-  "devDependencies": {
+    "better-sqlite3": "^12.10.0",
     "sharp": "^0.35.3"
   }
 }

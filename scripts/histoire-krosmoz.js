@@ -8,7 +8,7 @@
 const storySections = Array.from(document.querySelectorAll('[data-story-era]'));
 const compassLinks = Array.from(document.querySelectorAll('[data-compass-era]'));
 const backToTop = document.querySelector('.back-to-top');
-const eventSearch = document.querySelector('#story-event-search');
+const eventPicker = document.querySelector('#story-event-picker');
 const eventOptions = document.querySelector('#story-event-options');
 
 let currentEra = '';
@@ -64,75 +64,47 @@ if (backToTop) {
   });
 }
 
-function normalizeStoryValue(value) {
-  return String(value || '')
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .replace(/[’']/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim()
-    .toLocaleLowerCase('fr-FR');
-}
+if (eventPicker && eventOptions) {
+  const label = eventPicker.querySelector('#story-event-label');
 
-function buildEventTargets() {
-  return Array.from(document.querySelectorAll('.story-chapter h2, .story-event-continuation h3'))
-    .map((title) => {
-      const target = title.closest('.story-chapter, .story-event-continuation');
-      const label = title.textContent.trim();
+  for (const chapter of storySections) {
+    const chapterLink = compassLinks.find((link) => link.dataset.compassEra === chapter.dataset.storyEra);
+    const era = chapterLink.textContent.trim();
+    const group = document.createElement('div');
+    const heading = document.createElement('a');
+    heading.className = 'nav-menu-item story-event-era';
+    heading.href = '#' + chapter.id;
+    heading.textContent = era;
+    group.append(heading);
 
-      return target && label ? {
-        label,
-        key: normalizeStoryValue(label),
-        target
-      } : null;
-    })
-    .filter(Boolean);
-}
-
-if (eventSearch && eventOptions) {
-  const eventTargets = buildEventTargets();
-
-  eventOptions.replaceChildren(...eventTargets.map((eventTarget) => {
-    const option = document.createElement('option');
-    option.value = eventTarget.label;
-    return option;
-  }));
-
-  const scrollToEvent = (target) => {
-    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  };
-
-  const findEventTarget = (value, allowPartial = false) => {
-    const searchKey = normalizeStoryValue(value);
-
-    if (!searchKey) {
-      return null;
+    for (const section of chapter.querySelectorAll('.story-event-continuation')) {
+      const title = section.querySelector('h3');
+      const link = document.createElement('a');
+      link.className = 'nav-menu-item';
+      link.href = '#' + title.id;
+      const eventTitle = title.textContent.trim();
+      const date = section.dataset.storyDate;
+      link.dataset.label = (date || era) + ' — ' + eventTitle;
+      if (date) {
+        const period = document.createElement('span');
+        period.className = 'story-event-period';
+        period.textContent = date + ' — ';
+        link.append(period);
+      }
+      link.append(eventTitle);
+      group.append(link);
     }
+    eventOptions.append(group);
+  }
 
-    return eventTargets.find((eventTarget) => eventTarget.key === searchKey)
-      || (allowPartial ? eventTargets.find((eventTarget) => eventTarget.key.includes(searchKey)) : null);
-  };
-
-  eventSearch.addEventListener('change', () => {
-    const eventTarget = findEventTarget(eventSearch.value, true);
-
-    if (eventTarget) {
-      scrollToEvent(eventTarget.target);
+  eventOptions.addEventListener('click', (event) => {
+    const link = event.target.closest('a');
+    if (link && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+      label.textContent = link.dataset.label || link.textContent;
+      eventPicker.open = false;
     }
   });
 
-  eventSearch.addEventListener('keydown', (event) => {
-    if (event.key !== 'Enter') {
-      return;
-    }
-
-    const eventTarget = findEventTarget(eventSearch.value, true);
-
-    if (eventTarget) {
-      event.preventDefault();
-      scrollToEvent(eventTarget.target);
-    }
-  });
 }
 
 syncReadingState();

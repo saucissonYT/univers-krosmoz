@@ -1,5 +1,27 @@
 petit changelog pour expliquer les modifications du site et les corrections :
 
+09/12/2026 — Recherche, personnages, lexique et optimisation des images
+
+- Recherche améliorée sur Histoire du Krosmoz et uniformisée dans la navbar, y compris pour le lexique.
+- Navbar harmonisée sur toutes les pages : masquée au scroll, visible au survol du haut de page.
+- Actualités d’animation alimentées automatiquement dans Explorer, avec conversion des images en WebP et mise en cache.
+- Ajout de Blair, de son lore et du groupe « Les Trépasseurs ».
+- Brouce Boulgoure et les Sœurs de Dathura passent au lexique, avec redirection des anciennes pages. Ajout de liens vers les membres du lexique depuis les fiches de groupes.
+- Mise à jour de Grivas et des fiches liées à Welsh & Shedar avec les derniers épisodes, ainsi que des relations dans l’arbre d’affinités.
+- Classes corrigées sur les fiches et dans les données associées : Bordegann → Inconnue ; Djaul → Shushu ; Gargandyas et Mandhal → Monstre. Fonction de Djaul et précisions Titan/Taure conservées.
+- Libellés harmonisés : Deserboss → SADIDA ; Nauséa → ENIRIPSA ; Jactance Alamogorda → Inconnu.
+- Remplacement du champ « Univers » par « Apparitions » sur les 323 fiches personnages : distinction entre jeux, livres, séries et film, liens vers les œuvres correspondantes et catégorie Savara.
+- Ajout des groupes manquants, synchronisation des données associées et correction du script d’attribution.
+- Correction de l’alphabet du lexique sur mobile.
+- Cadrages responsive améliorés pour les Trépasseurs, Nauséa, Jactance Alamogorda et Grivas.
+- Suppression du doublon des Trépasseurs dans les dernières fiches ajoutées.
+- Correction des sources bibliographiques de Pandawasta : référencement des trois tomes de Pandala.
+- Conversion en WebP et compression des illustrations concernées, références et versions de cache actualisées.
+- Depuis Explorer, cliquer sur une image ouvre désormais directement sa version agrandie dans la galerie.
+
+43 entrées de personnages ajoutées au lexique :
+Major Qiu, Klobar, Schredderche, Sergent Zlatzom, Collecteur Hystik, Razad, Bravor, Fitsef, Etnop, Alikindoy, Toun, Jerhyn Gholein, Bonnie Moon Smisse, Jenry Hones Sr., Brouce Boulgoure, Maître Corbac, Itspi, Fraktale, Doc Emiette Borgne, Rodak, Aurelia, Maître Hiboukin, Maisial, Kernuros, Chevalier de l’Automne, Ralag Vivargent, Bavdur, Mazaithe, Cozaithe, Chabuz, Hulos Spek, Deverar, Shodowa, Tanukang Jei, Ilaster Kro’Li, Hogion, Kabahal, Karon, Gidrud, Thorbjarn, Godefon de Bouilloire, Edgard Cœur de Dragon et August.
+
 01/12/2026 — Navigation des portraits et pictogrammes du bestiaire
 
 - Les portraits liés ouvrent désormais la fiche du personnage, même après la lecture d’une biographie.

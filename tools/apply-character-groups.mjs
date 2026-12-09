@@ -1,7 +1,20 @@
 import fs from "node:fs";
 import path from "node:path";
+import { applyConfirmedGroups, confirmedGroupsFor, characterClassMatches, groupLink } from "./confirmed-character-groups.mjs";
 
 const root = process.cwd();
+// Par défaut, ne traiter que les appartenances validées. L'ancienne migration
+// globale, qui réécrit toutes les grilles, exige désormais --all explicitement.
+const args = process.argv.slice(2);
+if (args.some(arg => !["--confirmed", "--check", "--all"].includes(arg)) || (args.includes("--all") && args.length > 1)) {
+  throw new Error("Usage : node tools/apply-character-groups.mjs [--confirmed] [--check] ou --all");
+}
+if (!args.includes("--all")) {
+  const check = process.argv.includes("--check");
+  const result = applyConfirmedGroups(root, { check });
+  console.log(`${result.characters} personnages contrôlés ; ${result.files.length} fichier(s) ${check ? "à synchroniser" : "synchronisé(s)"}.`);
+  if (check && result.files.length) process.exitCode = 1;
+} else {
 const charactersDir = path.join(root, "pages", "personnages");
 const groupsDir = path.join(root, "pages", "groupes");
 const indexPath = path.join(charactersDir, "personnages.html");
@@ -16,7 +29,6 @@ const labels = {
   "disciples-otomai": "Les Disciples d’Otomaï",
   "guilde-allister": "La Guilde d’Allister",
   "ordre-du-coeur-vaillant": "L’Ordre du Cœur Vaillant",
-  "soeurs-dathura": "Les Sœurs de Dathura",
   bellaphones: "Les Bellaphones",
   bontariens: "Les Bontariens",
   brakmariens: "Les Brakmariens",
@@ -36,6 +48,7 @@ const labels = {
   forgelances: "Les Forgelances",
   "fratrie-des-oublies": "La Fratrie des Oubliés",
   "gardiens-des-mois": "Les Gardiens des Mois",
+  trepamorts: "Les Trépamorts",
   gardiens: "Les Gardiens",
   "guilde-des-murmures": "La Guilde des Murmures",
   huppermages: "Les Huppermages",
@@ -116,7 +129,7 @@ const explicitFrigostiens = new Set([
   "comte-harebourg", "hazieff-taroun", "klime", "missiz-frizz", "nileza", "sylargh",
 ]);
 const explicitAmakneens = new Set([
-  "allister", "brouce-boulgoure", "captain-amakna", "ecaron", "helsephine", "meriana",
+  "allister", "captain-amakna", "ecaron", "helsephine", "meriana",
   "xav-le-boulanger", "alibert", "bowisse", "hogmeiser", "les-miss-moches",
 ]);
 const explicitSufokiens = new Set([
@@ -179,7 +192,7 @@ for (const slug of explicitFratrie) explicit.set(slug, [...(explicit.get(slug) |
 const esc = (value) => String(value).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
 const characterSectionEnd = index.indexOf('<section class="characters-grid p2-grid" data-p2-grid="groupes"');
 const characterSection = characterSectionEnd >= 0 ? index.slice(0, characterSectionEnd) : index;
-const cardRe = /<a class="character-card" href="\/pages\/personnages\/([^"]+)"(?=[\s\S]*?data-class="([^"]+)"[\s\S]*?data-group="([^"]*)"[\s\S]*?data-group-label="([^"]*)")[^>]*>/g;
+const cardRe = /<a class="character-card" href="\/pages\/personnages\/([^"]+)"(?=[^>]*data-class="([^"]+)"[^>]*data-group="([^"]*)"[^>]*data-group-label="([^"]*)")[^>]*>/g;
 const cards = [];
 let match;
 while ((match = cardRe.exec(characterSection))) cards.push({ slug: match[1], className: match[2], oldGroups: match[3].split(/\s+/).filter(Boolean), oldLabels: match[4] });
@@ -195,9 +208,7 @@ const groupFor = (card) => {
   const className = card.className.toLowerCase();
   // Class affiliations are editorial groups too; explicit removals below still win.
   for (const [classKey, ids] of Object.entries(classGroups)) {
-    const normalizedClassName = className.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-    const normalizedClassKey = classKey.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-    if (normalizedClassName === normalizedClassKey || normalizedClassName.split(/[\s-]+/).includes(normalizedClassKey)) {
+    if (characterClassMatches(className, classKey)) {
       for (const id of ids) add(id);
     }
   }
@@ -207,6 +218,7 @@ const groupFor = (card) => {
   if (explicitAmakneens.has(card.slug)) add("amakneens");
   if (explicitSufokiens.has(card.slug)) add("sufokiens");
   for (const id of explicit.get(card.slug) || []) add(id);
+  for (const id of confirmedGroupsFor(card.slug)) add(id);
   if (removeFratrie.has(card.slug)) {
     const i = result.indexOf("fratrie-des-oublies"); if (i >= 0) result.splice(i, 1);
   }
@@ -241,7 +253,7 @@ for (const card of cards) {
   if (!fs.existsSync(fichePath)) continue;
   let fiche = fs.readFileSync(fichePath, "utf8");
   const groupRe = /(<div class="info-label">Groupe<\/div>\s*<div class="info-value">)([\s\S]*?)(<\/div>)/i;
-  const groupLinks = groups.map((id) => `<a class="character-group-link" href="../groupes/${id}">${esc(labels[id] || id)}</a>`).join(", ");
+  const groupLinks = groups.map((id) => groupLink(root, card.slug, id, labels[id] || id)).join(", ");
   if (groupRe.test(fiche)) fiche = fiche.replace(groupRe, `$1${groupLinks || "Aucun groupe"}$3`);
   fs.writeFileSync(fichePath, fiche);
 }
@@ -305,3 +317,6 @@ for (const [id, label] of Object.entries(labels)) {
 
 console.log(`Updated ${cards.length} character cards and fiches.`);
 console.log(`Groups: ${[...new Set(cards.flatMap(groupFor))].sort().join(", ")}`);console.log(`Missing requested dragon fiche: ${!cardBySlug.has("crocabulia") ? "crocabulia" : "none"}`);
+// Les affiliations validées restent identiques dans les fiches et les données.
+applyConfirmedGroups(root);
+}

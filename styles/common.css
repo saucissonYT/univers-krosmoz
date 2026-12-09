@@ -694,6 +694,21 @@ header[data-site-header] {
   outline: none;
 }
 
+.site-navigation-peek {
+  display: block;
+}
+
+.site-navigation-peek > header[data-site-header] {
+  position: relative !important;
+  inset: auto;
+}
+
+.site-navigation-peek.is-peeking {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 1300;
+}
+
 /* ---- Navbar mobile : implémentation unique (site-common.js + common.css) ---- */
 @media (min-width: 1481px) {
   header.krosmoz-mobile-nav-shell {
@@ -1412,7 +1427,4 @@ body.region-biography-page .region-detail-main.krosmoz-reading-host {
     pointer-events: none !important;
   }
 
-  body.bestiary-index-page .bestiary-filter-band {
-    margin-top: 68px !important;
-  }
 }

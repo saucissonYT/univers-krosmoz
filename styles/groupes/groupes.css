@@ -5,6 +5,30 @@
   Recherche et édition : Zaki & B.
 */
 
+/* La composition large des Trépasseurs doit garder ses deux personnages. */
+@media (max-width: 900px) {
+  body.group-trepasseurs .region-hero {
+    min-height: clamp(380px, 78vw, 680px);
+    align-items: end;
+  }
+
+  body.group-trepasseurs .region-hero::before {
+    background-size: 100% auto;
+    background-position: center top;
+    background-repeat: no-repeat;
+    transform: none;
+  }
+
+  body.group-trepasseurs .region-hero::after {
+    background: linear-gradient(180deg, rgba(8, 8, 16, 0.06), rgba(8, 8, 16, 0.16) 35%, #080810 78%);
+  }
+
+  body.group-trepasseurs .region-hero-content {
+    transform: none;
+    padding-block: 2rem;
+  }
+}
+
 body.group-overview-page .region-characters-grid {
   --member-column-gap: clamp(0.75rem, 3.5vw, 2.6rem);
   display: flex;
@@ -18,6 +42,37 @@ body.group-overview-page .region-character-card {
   flex: 0 0 calc((100% - var(--member-column-gap) - var(--member-column-gap)) / 3);
   grid-template-columns: minmax(0, 1fr);
   align-content: start;
+}
+
+body.group-overview-page .region-character-card .character-card-copy > span {
+  display: none;
+}
+
+body.group-overview-page .group-lexicon-members {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 1.75rem;
+  margin: 1.5rem auto 0;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+}
+
+body.group-overview-page .group-lexicon-members a {
+  color: #d8b16a;
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+  font-size: clamp(0.82rem, 1vw, 1rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0.06em;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+body.group-overview-page .group-lexicon-members a:hover,
+body.group-overview-page .group-lexicon-members a:focus-visible {
+  color: #f5eedb;
 }
 
 body.group-overview-page .region-character-card .character-card-ring {

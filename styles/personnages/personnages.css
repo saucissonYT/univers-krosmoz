@@ -76,6 +76,37 @@ body::after {
   transform: scale(1.02);
   filter: saturate(0.98) contrast(1.04);
 }
+/* Les portraits verticaux gardent un cadrage lisible selon la largeur. */
+@media (min-width: 901px) {
+  body.character-grivas .character-hero-bg {
+    width: min(100%, 420px);
+    margin-inline: auto;
+    --character-responsive-position: center top;
+    background-size: contain;
+    background-repeat: no-repeat;
+    mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  }
+}
+
+@media (max-width: 900px) {
+  body.character-nausea .character-hero-bg,
+  body.character-jactance-alamogorda .character-hero-bg {
+    width: min(100%, 480px);
+    margin-inline: auto;
+    mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  }
+
+  body.character-nausea .character-hero-bg {
+    --character-responsive-hero: url('../../assets/personnages/nausea-portrait-hd.webp');
+    --character-responsive-position: center 35%;
+  }
+
+  body.character-jactance-alamogorda .character-hero-bg {
+    --character-responsive-hero: url('../../assets/personnages/jactance-alamogorda-portrait-hd.webp');
+    --character-responsive-position: center 30%;
+  }
+}
+
 body.character-evangelyne .character-hero-bg {
   background-image: url('../../assets/personnages/EVA.webp');
   background-position: center center;

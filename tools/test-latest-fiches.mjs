@@ -85,11 +85,15 @@ try {
   const allUrls = database.prepare("SELECT url FROM latest_fiches").all().map((row) => row.url);
   assert.deepEqual(await initializeLatestFiches({ root, database, baseline, preferences: { excludedUrls: allUrls }, now }), []);
 
-  // Toutes les fiches actuelles sont masquées, sauf les cinq personnages de Welsh & Shedar.
+  // La sélection éditoriale reste visible avec les nouvelles publications.
   const configured = JSON.parse(await readFile(new URL("../lib/server/latest-fiches-preferences.json", import.meta.url), "utf8"));
   const projectItems = await scanLatestFiches(fileURLToPath(new URL("../", import.meta.url)));
   const excluded = new Set(configured.excludedUrls);
-  assert.deepEqual(projectItems.filter(item => !excluded.has(item.url)).map(item => item.url).sort(), [...configured.sameDateOrder].sort());
+  const visibleUrls = new Set(projectItems.filter(item => !excluded.has(item.url)).map(item => item.url));
+  for (const url of [...configured.sameDateOrder, "/pages/personnages/blair", "/pages/groupes/trepasseurs"]) {
+    assert.ok(visibleUrls.has(url), `Fiche publiée visible : ${url}`);
+  }
+  assert.ok(!visibleUrls.has("/pages/groupes/trepasseurs-biographie"), "La biographie ne doit pas doubler la fiche des Trépasseurs");
   for (const url of configured.excludedUrls.filter(url => url.startsWith("/pages/personnages/")).slice(0, 3)) await page(url.split("/").at(-1), "<h1>Petite mise à jour</h1>");
   for (const url of configured.sameDateOrder) await page(url.split("/").at(-1), `<h1>${url.split("/").at(-1)}</h1>`);
   const configuredItems = await scan(new Date("2026-11-22T10:00:00Z"));

@@ -137,6 +137,7 @@ assert.equal(fallback[0].title, 'Accueil');
 // L'arrivée sur un mot sélectionne sa lettre et révèle une entrée masquée.
 const scrollCalls = [];
 const toggles = [];
+const categorySelections = [];
 const targetEntry = {
   hidden: false,
   dataset: { letter: 'R' },
@@ -149,9 +150,7 @@ const navigation = vm.createContext({
   window: { location: { hash: '#rakoopeur' } },
   document: { getElementById: id => id === 'rakoopeur' ? targetEntry : null },
   searchInput,
-  filters: ['all', 'lieux'].map(filter => ({
-    dataset: { filter }, classList: { toggle: (name, active) => toggles.push([filter, active]) }
-  })),
+  selectCategory: value => categorySelections.push(value),
   indexLetters: ['A', 'R'].map(letter => ({
     dataset: { letterTarget: letter }, classList: { toggle: (name, active) => toggles.push([letter, active]) }
   })),
@@ -166,13 +165,15 @@ assert.equal(scrollCalls.length, 1);
 assert.equal(scrollCalls[0].block, 'center');
 assert.deepEqual(toggles, [['A', false], ['R', true]]);
 assert.equal(refreshCount, 0);
+assert.deepEqual(categorySelections, []);
 targetEntry.hidden = true;
 searchInput.value = 'Bonta';
 scrollToTargetEntry();
 assert.equal(searchInput.value, '');
 assert.equal(targetEntry.hidden, false);
 assert.equal(refreshCount, 1);
-assert.deepEqual(toggles.slice(2, 4), [['all', true], ['lieux', false]]);
+assert.deepEqual(categorySelections, ['all']);
+assert.deepEqual(toggles.slice(2, 4), [['A', false], ['R', true]]);
 navigation.window.location.hash = '#inconnu';
 scrollToTargetEntry();
 assert.equal(scrollCalls.length, 2);

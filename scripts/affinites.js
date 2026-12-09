@@ -1990,6 +1990,10 @@ function getAffinityLookupKey(name) {
     ECHO: "DAME ECHO",
     "NOXIMILIEN COLXEN": "NOX",
     "SHEDAR SHERAN SHARM": "SHEDAR",
+    "WELSH SHERAN SHARM": "WELSH",
+    "CANELLE SHERAN SHARM": "CANNELLE",
+    "CANNELLE SHERAN SHARM": "CANNELLE",
+    "ZABEL SHERAN SHARM": "ZABELLE SHERAN SHARM",
     "MAMA CARONI": "MAMA COQUILLETTE",
     AZARAL: "ASALAR",
     "ELAINE & ENCRE NOIRE": "ELAINE & ENCRE NOIR"
@@ -2850,13 +2854,16 @@ function createAffinityRelations() {
   // https://welshandshedar-anime.com/#character
   // https://www.ankama-shop.com/fr/1573-welsh-shedar
   familyRelation("MAMA COQUILLETTE", "Enfant élevé", "WELSH", "Mère de cœur");
-  parent("ZABELLE SHERAN SHARM", ["SHEDAR"], "Mère");
+  // Révélations de Welsh & Shedar, épisodes 9 à 12 (transcriptions Subtitle Cat).
+  parent("ZABELLE SHERAN SHARM", ["SHEDAR"], "Tante et mère adoptive", "Neveu élevé comme son fils");
+  parent("CANNELLE", ["WELSH", "SHEDAR"], "Père");
+  familyRelation("WELSH", "Frère cadet", "SHEDAR", "Frère aîné");
   familyRelation("ZABELLE SHERAN SHARM", "Frère", "CANNELLE", "Sœur");
   relationship("friends", "WELSH", "Amie d’enfance", "BÉCHAMEL", "Ami d’enfance");
   relationship("friends", "WELSH", "Guide et mentor", "JORIS JURGEN", "Personne secourue puis guidée");
   relationship("friends", "WELSH", "Compagnon de voyage", "KHAN KARKASS");
   relationship("friends", "WELSH", "Chat du foyer", "MOU", "Compagnon du foyer");
-  relationship("enemies", "WELSH", "Le pourchasse", "SHEDAR", "Personne pourchassée");
+  relationship("friends", "WELSH", "Frère et allié", "SHEDAR");
   relationship("enemies", "WELSH", "Assaillant de Brassica", "ASALAR", "Personne attaquée");
   relationship("enemies", "WELSH", "Adversaire", "ZABELLE SHERAN SHARM");
   relationship("friends", "ZABELLE SHERAN SHARM", "Dragon protecteur", "ASALAR", "Reine protégée");
