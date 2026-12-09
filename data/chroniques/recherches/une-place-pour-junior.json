@@ -1,0 +1,29 @@
+{
+  "slug": "une-place-pour-junior",
+  "source": "Wakfu, Ankama, saison 1, épisode 20 : L’Arbre de Vie",
+  "officialEpisode": "https://www.youtube.com/watch?v=1s5Wzc2J-u8",
+  "transcript": "https://subslikescript.com/series/Wakfu-1807824/season-1/episode-20-LArbre_de_vie",
+  "method": "Transcription intégrale anglaise déjà lue dans le navigateur pour la chronique précédente ; scènes de Ruel traitées ici séparément. Vidéo officielle anglaise bloquée en France : aucun visionnage intégral prétendu.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/ruel-stroud.html",
+      "pages/personnages/moumoune-stroud.html",
+      "data/chroniques/recits/le-reve-de-l-arbre-de-vie.html"
+    ],
+    "searches": "Recherche phorreur, Kamasu-Tar, deuil et perte du familier dans les biographies, pages histoire, récits et lexique.",
+    "finding": "La biographie de Ruel mentionne son phorreur et la fusion, sans raconter son refus lié à la perte du précédent ni l’adoption au cachot. La chronique du rêve d’Evangelyne ne raconte pas cette intrigue parallèle."
+  },
+  "editorialNotes": [
+    "Ne pas inventer les circonstances de la disparition du premier phorreur ni leurs anciennes aventures.",
+    "Vieillissement et perte de cheveux rapportés comme des paroles de Ruel.",
+    "Les compagnons seulement évoqués ne sont pas crédités comme acteurs de cette histoire.",
+    "Aucun dialogue ajouté. Pas de description inventée du vol de la clé."
+  ],
+  "illustration": {
+    "source": "assets/personnages/RUEL.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Réemploi du visuel de Ruel déjà présent sur le site, issu de la série. Ce n’est pas une capture identifiée de la scène du cachot ; il ne montre pas Junior. Aucun texte ni logo ajouté, aucun agrandissement du bandeau.",
+    "rejected": "La photo AlloCiné 22067368 montre Tristepin et Yugo en prison, et non Ruel : elle n’a pas été utilisée."
+  }
+}

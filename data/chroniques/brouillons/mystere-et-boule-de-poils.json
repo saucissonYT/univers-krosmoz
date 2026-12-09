@@ -1,0 +1,46 @@
+{
+  "title": "Mystère et boule de poils",
+  "status": "Récit vérifié dans les sous-titres de l’épisode 26 et intégré au catalogue",
+  "recit": "../recits/mystere-et-boule-de-poils.html",
+  "work": {
+    "title": "Aux trésors de Kerubim",
+    "slug": "dofus-aux-tresors-kerubim",
+    "episode": 26
+  },
+  "participantsIdentifies": [
+    "Lou",
+    "Kerubim Crépin",
+    "Joris",
+    "Kiki",
+    "Miss Kitty"
+  ],
+  "faitsConfirmes": [
+    "Lou exerce comme détective privée à Bonta.",
+    "Elle enquête sur la disparition de Kiki, un Chacha de concours.",
+    "Kerubim, son amoureux, est le principal suspect.",
+    "Joris retrouve le rapport de cette enquête dans un grimoire parlant.",
+    "Le déroulement et la résolution ont été vérifiés dans les sous-titres anglais archivés de l’épisode 26."
+  ],
+  "aVerifier": [],
+  "recherche": {
+    "date": "2026-11-25",
+    "resultat": "Recherche aboutie via le catalogue public d’Internet Archive : collection episode-1-subtitles, fichier Subtitles/Episode 26 - Subtitles.srt. Le titre, les personnages et l’ouverture correspondent au synopsis Apple TV. Les sous-titres couvrent l’enquête jusqu’à sa résolution et la scène finale avec Joris. Copie déposée par un tiers, sans recours aux sites de lore exclus.",
+    "pistes": [
+      {
+        "url": "https://docs.google.com/document/d/1auc0y_pUElfZ0cwPoDkhviSmLmzsaxbx-wzT4jlbwNw/pub",
+        "note": "Ancienne liste de fansubs consultée : pour l’épisode 26, renvois vers Hotfile, Zippyshare et la vidéo YouTube NQB2Ngzs_YU. Pas de transcription séparée ; les transcriptions françaises à partir de l’épisode 8 étaient intégrées aux fichiers vidéo."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NQB2Ngzs_YU",
+        "note": "Ancienne vidéo référencée dans la liste ; contenu non accessible avec les outils utilisés."
+      }
+    ]
+  },
+  "sources": [
+    "https://tv.apple.com/fr/episode/mystere-et-boule-de-poils/umc.cmc.73umknzoogqn70wy4730ielbw",
+    "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2026%20-%20Subtitles.srt"
+  ],
+  "image": "/assets/personnages/chroniques/mystere-et-boule-de-poils-trio-vert.webp",
+  "hero": "/assets/personnages/chroniques/mystere-et-boule-de-poils-trio-vert-hero.webp",
+  "illustration": "Montage des portraits existants LOU.webp, JORIS.webp et KERUBIM.webp sur fond vert. Personnages non redessinés ; visage de Kerubim dégagé."
+}

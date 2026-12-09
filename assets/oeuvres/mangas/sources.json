@@ -1,0 +1,35 @@
+{
+  "credit": "Ankama — illustrations et couvertures des mangas, présentées par Otakia",
+  "images": [
+    {
+      "file": "dofus-arena-manga-couverture.jpg",
+      "source": "https://www.otakia.com/wp-content/uploads/2011/07/Dofus_Arena_tome_1_01_couverture.jpg"
+    },
+    {
+      "file": "dofus-arena-manga-extrait.jpg",
+      "source": "https://www.otakia.com/wp-content/uploads/2011/07/Dofus_Arena_tome_1_03.jpg"
+    },
+    {
+      "file": "les-shushus-de-rushu-couverture.jpg",
+      "source": "https://www.otakia.com/wp-content/uploads/2011/03/dofus_les_Shushus_de_rushu_01_couverture_face.jpg"
+    },
+    {
+      "file": "les-shushus-de-rushu-extrait.jpg",
+      "source": "https://www.otakia.com/wp-content/uploads/2011/03/dofus_les_Shushus_de_rushu_04.jpg"
+    },
+    {
+      "file": "la-bilbible-dofus-couverture.jpg",
+      "source": "https://www.otakia.com/wp-content/uploads/2012/04/Dofus_HS_La_Bilbible_01_couv.jpg"
+    },
+    {
+      "file": "la-bilbible-dofus-extrait.jpg",
+      "source": "https://www.otakia.com/wp-content/uploads/2012/04/Dofus_HS_La_Bilbible_09.jpg"
+    },
+    {
+      "file": "goultard-bazar-couverture.jpg",
+      "source": "https://www.bandedessinee.info/IMG/logo/4/2/2/editionon75077.jpg",
+      "page": "https://www.bandedessinee.info/DOFUS-HS-bd",
+      "credit": "Ankama Éditions"
+    }
+  ]
+}

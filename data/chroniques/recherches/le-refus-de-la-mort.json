@@ -1,0 +1,35 @@
+{
+  "slug": "le-refus-de-la-mort",
+  "source": "DOFUS — Le pays gris et Casse en Enutrosor",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/le-pays-gris.html",
+    "https://www.dofuspourlesnoobs.com/casse-en-enutrosor.html"
+  ],
+  "crossReferences": [
+    "https://www.dofuserie.com/quetes/casse-en-enutrosor/",
+    "https://www.dofuspourlesnoobs.com/nordalie.html"
+  ],
+  "method": "Lecture des guides de quête et comparaison des étapes. Aucun visionnage en jeu revendiqué.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/dardondakal.html",
+      "pages/personnages/thanatena.html",
+      "pages/personnages/ilyzaelle.html",
+      "pages/personnages/hyrkul.html",
+      "data/chroniques/recits"
+    ],
+    "finding": "La renaissance et le combat final contre Hyrkul sont évoqués dans les biographies ; le récit se limite au voyage en Externam, à l’intimidation et au refus de Thanatena."
+  },
+  "editorialNotes": [
+    "Le jugement sur la crédulité du dragon est attribué à Thanatena.",
+    "Pas de dialogue inventé, pas de résurrection racontée. Fin sur le projet de consulter les Nordes.",
+    "Le voyage en Enutrosor est condensé pour privilégier les personnages.",
+    "Illustration symbolique de la souveraine, sans prétendre représenter une rencontre physique avec Dardondakal."
+  ],
+  "illustration": {
+    "file": "assets/personnages/cartes/thanatena.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Réutilisation sans retouche du grand visuel de Thanatena déjà présent sur le site ; aucun texte incrusté."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "une-ombre-au-tableau",
+  "source": "DOFUS — Une ombre au tableau",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/une-ombre-au-tableau.html",
+    "https://dofus.jeuxonline.info/article/14236/quete-dofus-elementaires"
+  ],
+  "crossReferences": [
+    "https://guidedofus.com/v2/une-ombre-au-tableau"
+  ],
+  "method": "Lecture croisée de trois guides. Aucun parcours en jeu revendiqué.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages",
+      "pages/histoire",
+      "pages/regions",
+      "data/chroniques/recits"
+    ],
+    "finding": "Recherche ciblée sur Kalisthe, Nabrisa, l’âme d’Ombre et le titre : seul le sauvetage précédent de Nabrisa est raconté. La capture et la cécité ne sont pas déjà développées."
+  },
+  "editorialNotes": [
+    "Nabrisa attend après les salles du donjon et participe au combat contre l’âme.",
+    "Joris empêche l’utilisation de l’artefact ; ne pas lui attribuer le combat.",
+    "La capture ne signifie pas la mort définitive d’Ombre.",
+    "Mériana ne suspend la malédiction que temporairement.",
+    "La remise de l’âme à Mériana, la flèche et le départ de Kalisthe sont précisés par JeuxOnLine.",
+    "Aucun dialogue inventé ; le remède relève de la suite."
+  ],
+  "illustration": {
+    "file": "assets/personnages/cartes/meriana.webp",
+    "width": 1920,
+    "height": 1081,
+    "note": "Grand visuel existant de Mériana, réutilisé sans retouche."
+  }
+}

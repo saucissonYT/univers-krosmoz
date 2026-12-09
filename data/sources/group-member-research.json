@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-05",
+  "nouvelleEntreesLexique": 13,
+  "groupes": [
+    {
+      "id": "culte-ogrest",
+      "membresAjoutes": [
+        {
+          "id": "klobar",
+          "nom": "Klobar",
+          "type": "nouvelle-entree-lexique"
+        },
+        {
+          "id": "schredderche",
+          "nom": "Schredderche",
+          "type": "nouvelle-entree-lexique"
+        },
+        {
+          "id": "gankr",
+          "nom": "Gankr",
+          "type": "entree-lexique-existante"
+        }
+      ],
+      "sources": [
+        "https://krosmoz.fandom.com/fr/wiki/Malec",
+        "https://methodwakfu.com/quetes/principales/astrub/",
+        "https://wakfu.wiki.gg/wiki/Gankr"
+      ]
+    },
+    {
+      "id": "veilleurs",
+      "membresAjoutes": [
+        {
+          "id": "olivie-frange",
+          "nom": "Septange",
+          "type": "entree-lexique-existante"
+        },
+        {
+          "id": "martalo",
+          "nom": "Martalo",
+          "type": "entree-lexique-existante"
+        },
+        {
+          "id": "joullier",
+          "nom": "Joullier",
+          "type": "entree-lexique-existante"
+        }
+      ],
+      "sources": [
+        "https://www.dofuspourlesnoobs.com/crise-didentiteacute.html",
+        "https://www.dofuspourlesnoobs.com/ce-sera-mieux-avant.html",
+        "https://www.dofuspourlesnoobs.com/la-source-de-tous-les-maux.html"
+      ]
+    },
+    {
+      "id": "voyageurs-dimensionnels",
+      "membresAjoutes": [
+        {
+          "id": "colonel-oneuil",
+          "nom": "Colonel Oneuil",
+          "type": "entree-lexique-existante"
+        },
+        {
+          "id": "gladis",
+          "nom": "Gladis",
+          "type": "entree-lexique-existante"
+        },
+        {
+          "id": "docteur-gaw",
+          "nom": "Docteur Gaw",
+          "type": "entree-lexique-existante"
+        },
+        {
+          "id": "belle-adrenne",
+          "nom": "Belle Adrenne",
+          "type": "entree-lexique-existante"
+        },
+        {
+          "id": "zap-gobdon",
+          "nom": "Zap Gobdon",
+          "type": "entree-lexique-existante"
+        },
+        {
+          "id": "lieutenant-rynwi",
+          "nom": "Lieutenant Rynwi",
+          "type": "entree-lexique-existante"
+        },
+        {
+          "id": "sergent-zlatzom",
+          "nom": "Sergent Zlatzom",
+          "type": "nouvelle-entree-lexique"
+        },
+        {
+          "id": "collecteur-hystik",
+          "nom": "Collecteur Hystik",
+          "type": "nouvelle-entree-lexique"
+        },
+        {
+          "id": "major-qiu",
+          "nom": "Major Qiu",
+          "type": "fiche-personnage-existante",
+          "entreeLexiqueAjoutee": true
+        }
+      ],
+      "sources": [
+        "https://www.dofuserie.com/quetes/voyage-voyage/",
+        "https://www.dofuspourlesnoobs.com/secret-de-fabrication.html",
+        "https://www.dofuspourlesnoobs.com/la-source-de-tous-les-maux.html",
+        "https://rpdofus.wordpress.com/livres-douziens/rapports-despionnage-de-teddy-smisse/"
+      ]
+    },
+    {
+      "id": "zobals",
+      "membresAjoutes": [
+        {
+          "id": "razad",
+          "nom": "Razad",
+          "type": "nouvelle-entree-lexique"
+        },
+        {
+          "id": "bravor",
+          "nom": "Bravor",
+          "type": "nouvelle-entree-lexique"
+        }
+      ],
+      "sources": [
+        "https://www.otakia.com/51105/dicotakia/personnage/razad-le-zobal-dofus-wakfu-analyse-biographie/",
+        "https://www.planetebd.com/comics/ankama/maskemane/maskemane-t5/14670.html"
+      ]
+    },
+    {
+      "id": "merydes",
+      "membresAjoutes": [
+        {
+          "id": "fitsef",
+          "nom": "Fitsef",
+          "type": "nouvelle-entree-lexique"
+        },
+        {
+          "id": "etnop",
+          "nom": "Etnop",
+          "type": "nouvelle-entree-lexique"
+        },
+        {
+          "id": "alikindoy",
+          "nom": "Alikindoy",
+          "type": "nouvelle-entree-lexique"
+        },
+        {
+          "id": "toun",
+          "nom": "Toun",
+          "type": "nouvelle-entree-lexique"
+        }
+      ],
+      "sources": [
+        "https://krosmoz.fandom.com/fr/wiki/M%C3%A9rydes",
+        "https://www.dofuspourlesnoobs.com/calendrier-de-lalmanax.html"
+      ]
+    },
+    {
+      "id": "ordre-du-coeur-vaillant",
+      "membresAjoutes": [
+        {
+          "id": "jerhyn-gholein",
+          "nom": "Jerhyn Gholein",
+          "type": "nouvelle-entree-lexique"
+        }
+      ],
+      "sources": [
+        "https://www.dofuspourlesnoobs.com/apprentissage--disciple-de-meacutenalt.html",
+        "https://www.dofuspourlesnoobs.com/apprentissage-heros-legendaire.html"
+      ]
+    },
+    {
+      "id": "roublards",
+      "membresAjoutes": [
+        {
+          "id": "bonnie-moon-smisse",
+          "nom": "Bonnie Moon Smisse",
+          "type": "nouvelle-entree-lexique"
+        },
+        {
+          "id": "franche-smisse",
+          "nom": "Franche Smisse",
+          "type": "entree-lexique-existante"
+        },
+        {
+          "id": "blak-smisse",
+          "nom": "Blak Smisse",
+          "type": "entree-lexique-existante"
+        },
+        {
+          "id": "sissipie-smisse",
+          "nom": "Sissipie Smisse",
+          "type": "entree-lexique-existante"
+        }
+      ],
+      "sources": [
+        "https://www.otakia.com/39026/produit/comics/remington-tome-5-resume-critique-analyse/",
+        "https://booknode.com/serie/remington",
+        "https://www.dofuspourlesnoobs.com/l-oeuf-de-crocabulia.html"
+      ]
+    },
+    {
+      "id": "steamers",
+      "membresAjoutes": [
+        {
+          "id": "capitaine-meno",
+          "nom": "Capitaine Meno",
+          "type": "entree-lexique-existante"
+        }
+      ],
+      "sources": [
+        "https://dofus-rp.fandom.com/fr/wiki/Capitaine_Meno"
+      ]
+    }
+  ]
+}

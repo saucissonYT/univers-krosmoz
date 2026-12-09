@@ -1,0 +1,18 @@
+{
+  "character": "Mylaise",
+  "date": "2026-11-28",
+  "references": [
+    "https://www.otakia.com/29858/produit/bd/dofus-tome-1-le-peril-gelees-critique-resume/",
+    "https://www.planetebd.com/manga/ankama/dofus/dofus-t2/3302.html",
+    "https://www.otakia.com/30313/produit/bd/dofus-tome-2-la-passion-du-crail-critique-resume/",
+    "https://www.otakia.com/31534/produit/bd/dofus-tome-3-chacun-cherche-son-eca-critique-resume/"
+  ],
+  "method": "Biographie originale vérifiée dans les critiques détaillées et les extraits des tomes 1 à 3. Aucun dialogue inventé. Source affichée : lien interne vers l’œuvre.",
+  "illustration": {
+    "source": "https://nokazu.fr/images/krosllection/images_objectifs/astrub_mylaise.png",
+    "credit": "Xavier Bantegnie / Ankama — Wakfu TCG, Astrub 21/162. Adaptation panoramique par imagegen depuis la carte officielle ; le visuel adapté n’est pas une illustration officielle.",
+    "hero": "assets/personnages/mylaise.webp",
+    "card": "assets/personnages/cartes/mylaise.webp",
+    "prompt": "data/personnages/recherches/mylaise-illustration-prompt.txt"
+  }
+}

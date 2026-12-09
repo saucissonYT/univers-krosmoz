@@ -1,0 +1,42 @@
+{
+  "slug": "un-frere-a-defendre",
+  "source": "DOFUS, Ankama — On recherche Atcham",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/on-recherche-atcham.html",
+    "https://www.dofuserie.com/quetes/on-recherche-atcham/"
+  ],
+  "primaryImages": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/wanted1-4_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/wanted1-201_orig.jpg"
+  ],
+  "method": "Affiche de recherche et début du dialogue avec le Krosmoglob lus sur les captures originales du jeu. Suspension de l’avis après intervention de Kerubim recoupée dans les deux guides ; la capture du dialogue final complet n’a pas été trouvée.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/atcham-crepin.html",
+      "pages/personnages/kerubim-crepin.html",
+      "data/chroniques/recits"
+    ],
+    "searches": [
+      "avis de recherche",
+      "Colonel Oneuil",
+      "Chi Fou Mi",
+      "innocent"
+    ],
+    "finding": "L’arrestation, la défense par Kerubim et la suspension de l’avis ne sont pas racontées. Les occurrences d’innocence chez Kerubim concernent Mystère et boule de poils."
+  },
+  "editorialNotes": [
+    "L’affiche décrit Atcham en termes accusateurs : ces appréciations restent attribuées au document.",
+    "Ne pas présenter une innocence possible comme un acquittement définitif.",
+    "Ni les preuves produites par Kerubim, ni les motifs précis de l’accusation, ni une rencontre des frères, ni une réconciliation ne sont inventés.",
+    "Le récit distingue la capture obtenue au combat de la décision de ne pas emprisonner Atcham.",
+    "Les chiffres et procédures répétables du jeu sont omis ; seules les règles distinctives de l’affrontement sont évoquées."
+  ],
+  "illustration": {
+    "composition": "assets/personnages/chroniques/sources/un-frere-a-defendre-v2.svg",
+    "renderer": "tools/render-frere-illustration.cjs",
+    "atcham": "assets/personnages/ATCHAM.webp",
+    "kerubim": "assets/personnages/KERUBIM.webp",
+    "background": "Dégradé bordeaux créé pour le montage.",
+    "note": "Montage des grands portraits d’animation déjà utilisés sur le site, détourés et recadrés, sans texte ni personnage redessiné. Ces visuels remplacent les petits sprites du jeu. Miniature 960 × 540 et bandeau 1920 × 1080 ; les dimensions exportées ne constituent pas une restauration de détails."
+  }
+}

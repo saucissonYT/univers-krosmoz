@@ -11,6 +11,9 @@ petit changelog pour expliquer les modifications du site et les corrections :
 - Classes corrigées sur les fiches et dans les données associées : Bordegann → Inconnue ; Djaul → Shushu ; Gargandyas et Mandhal → Monstre. Fonction de Djaul et précisions Titan/Taure conservées.
 - Libellés harmonisés : Deserboss → SADIDA ; Nauséa → ENIRIPSA ; Jactance Alamogorda → Inconnu.
 - Remplacement du champ « Univers » par « Apparitions » sur les 323 fiches personnages : distinction entre jeux, livres, séries et film, liens vers les œuvres correspondantes et catégorie Savara.
+- Affinage des apparitions et ajout du sexe sur les fiches ; corrections de Galanthe, Gonard et Mou, avec synchronisation du DLE. Les apparitions incertaines sont conservées ; seuls les retraits validés de Dofus (Jeux) pour Sipho, Lilotte et Toross sont appliqués.
+- Ajout de chroniques, notamment autour de Kérubim, et d’un onglet « Chroniques » dans Explorer.
+- Carte et atlas réservés au travail local : exclus de la publication, retirés de la navbar et bloqués sur le serveur de production.
 - Ajout des groupes manquants, synchronisation des données associées et correction du script d’attribution.
 - Correction de l’alphabet du lexique sur mobile.
 - Cadrages responsive améliorés pour les Trépasseurs, Nauséa, Jactance Alamogorda et Grivas.
@@ -39,7 +42,7 @@ Major Qiu, Klobar, Schredderche, Sergent Zlatzom, Collecteur Hystik, Razad, Brav
 - Correction des règles de cadrage de certaines images.
 - Publication de 50 chroniques : 41 issues des quêtes de DOFUS, cinq tirées de Goultard Bazar et quatre issues des saisons 1 et 2 de WAKFU. Chaque récit apparaît sur les fiches des personnages concernés, avec des liens vers les personnages, le lexique et les œuvres disponibles.
 - Enrichissement du lexique et de plusieurs biographies, notamment celles de Welsh & Shedar.
-- Les chroniques d’Aux trésors de Kerubim, la carte et l’observatoire ne font pas partie de cette publication.
+- Les chroniques d’Aux trésors de Kerubim et la carte ne font pas partie de cette publication.
 
 19/11/2026 — Sélection des nouveautés
 

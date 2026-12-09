@@ -1,0 +1,44 @@
+{
+  "slug": "le-serment-des-sept",
+  "checkedAt": "2026-11-29",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/une-derniere-volonte.html",
+    "https://www.dofuserie.com/quetes/une-derniere-volonte/"
+  ],
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n2_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n16_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n45_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n55_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n60_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n95_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n105_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n112_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n130_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n133_orig.jpg"
+  ],
+  "method": "Guides croisés et lecture des captures de Namuna, Ilyzaelle, Nascherite, l’Avatar et la Volonté persistante d’Heimër.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/ilyzaelle.html",
+      "pages/personnages/roi-beldarion.html",
+      "pages/personnages/rathrosk.html",
+      "pages/personnages/thanatena.html",
+      "data/chroniques/recits"
+    ],
+    "finding": "La relève par Beldarion figure déjà dans sa biographie et reste une courte transition. Le récit développe la réunion des Sept, leur serment renouvelé et l’intervention dans la conscience d’Heimër, absents des récits existants."
+  },
+  "editorialNotes": [
+    "Ne pas raconter de nouveau la destruction de Valonia ni l’histoire de Sigrun.",
+    "La reconstitution de Jormun est condensée sans liste de ressources.",
+    "La première défaite contre l’Avatar est décrite comme un échec, sans inventer de résurrection.",
+    "L’interprétation des visions comme remerciement reste attribuée à Nascherite.",
+    "Les sept porteurs agissent ensemble ; seuls les personnages nommés dans cette chronique sont enregistrés dans ses participants."
+  ],
+  "illustration": {
+    "file": "assets/personnages/cartes/ilyzaelle.webp",
+    "width": 1920,
+    "height": 1200,
+    "note": "Illustration DOFUS existante d’Ilyzaelle, réutilisée sans retouche."
+  }
+}

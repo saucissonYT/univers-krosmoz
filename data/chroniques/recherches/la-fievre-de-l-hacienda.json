@@ -1,0 +1,21 @@
+{
+  "chronicle": "la-fievre-de-l-hacienda",
+  "episode": 46,
+  "consultation": "2026-11-25",
+  "references": [
+    "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2046%20-%20Subtitles.srt",
+    "https://watch.plex.tv/fr/show/dofus-the-treasures-of-kerubim/season/1"
+  ],
+  "verification": "Sous-titres complets consultés. Récit centré sur les retrouvailles de Kerubim et Lou au bal, les reproches sur leur relation adolescente et la seconde chance acceptée par Lou. Aucun vers ni dialogue reproduit. Les autres danseurs ne sont pas identifiés par supposition à partir des sous-titres. Les sources de sites de lore sont exclues. Source publique limitée à l’œuvre et à l’épisode avec lien interne généré.",
+  "illustration": {
+    "page": "https://www.csfd.cz/film/592943-dofus-kerubovy-poklady/1005254-la-fievre-de-l-hacienda/galerie/",
+    "episode": 46,
+    "source": "https://image.pmgstatic.com/cache/resized/w936/files/images/film/photos/167/549/167549262_h7lx75.jpg",
+    "asset": "sources/la-fievre-de-l-hacienda-episode.jpg",
+    "palette": [
+      "#aa799f",
+      "#452b4b"
+    ],
+    "description": "Image originale de l’épisode, avec un léger fondu coloré sur les bords. Dessins, poses et décor conservés. Exports agrandis, sans prétendre à une source HD native."
+  }
+}

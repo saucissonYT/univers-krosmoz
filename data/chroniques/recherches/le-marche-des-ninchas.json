@@ -1,0 +1,54 @@
+{
+  "slug": "le-marche-des-ninchas",
+  "source": "DOFUS, Ankama — Tu peux te brosser ; contexte : En rouge et noir",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/tu-peux-te-brosser.html",
+    "https://www.dofuspourlesnoobs.com/en-rouge-et-noir.html"
+  ],
+  "primaryDialogues": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2196334_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1612069_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8133172_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4177908_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/462102_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3872108_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9795090_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3931754_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4787878_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1689791_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9092832_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3736317_orig.jpg"
+  ],
+  "method": "Guides consultés ; captures des dialogues français du jeu téléchargées et lues visuellement. Le cœur du récit suit les propos d’Ush et les conditions négociées avec Shinobite.",
+  "duplicateReview": {
+    "read": [
+      "pages/personnages/ush-galesh.html",
+      "pages/regions/ecaflipus-biographie.html",
+      "pages/regions/ecaflipus.html"
+    ],
+    "searches": [
+      "Chagun",
+      "Shinobite",
+      "Ninchas",
+      "Tu peux te brosser",
+      "Félithropie"
+    ],
+    "scope": "Biographies, groupes, régions, bestiaire, artefacts, lexique et récits existants.",
+    "finding": "La biographie d’Ush mentionne Chagun et la Félithropie ; la région mentionne les Matougarous. L’enquête, les témoignages et la négociation d’un territoire autonome ne sont pas racontés."
+  },
+  "editorialNotes": [
+    "Défaite d’Ush et refus de lever la malédiction limités au contexte initial ; cœur du récit consacré à l’enquête et à l’accord.",
+    "Intentions et accusations de Chagun attribuées à Ush, Domino et aux témoignages, sans inventer son point de vue intérieur.",
+    "Le frère ayant réagi à la profanation du miausolée reste sans nom : Ush ne le nomme pas dans le dialogue lu.",
+    "Ush promet de convaincre ses frères ; le récit ne prétend pas que le territoire a été effectivement attribué.",
+    "Shinobite conditionne le refus des contrats à l’installation des Ninchas sur leur territoire.",
+    "Kerubim seulement évoqué : lien vers sa fiche, sans publication de la chronique chez lui.",
+    "Pas de dialogue inventé, pas de guérison de la Félithropie."
+  ],
+  "illustration": {
+    "source": "assets/regions/ecaflipus/ecaflipus.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Réemploi du visuel de la région présent sur le site. Paysage de contexte, pas une capture de la négociation. Aucun texte ajouté ni agrandissement du bandeau."
+  }
+}

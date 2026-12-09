@@ -1,0 +1,61 @@
+{
+  "slug": "la-verite-effacee",
+  "checkedAt": "2026-11-29",
+  "source": "DOFUS — Crise d’identité",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/crise-didentiteacute.html",
+    "https://www.dofuserie.com/quetes/crise-d-identite/"
+  ],
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1557432_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1618938_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6996616_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/151265_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4602907_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8517468_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2786889_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3076967_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/380127_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7588887_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/5232273_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/799380_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4635551_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/505346_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1761443_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6044553_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8442861_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/5586726_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8380684_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3835346_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3810246_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1125544_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4321797_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1823803_orig.png"
+  ],
+  "method": "Lecture directe des captures des dialogues de Gein, des six officiers, de l’Explorancienne puis Écho et de Septange. Le récit reformule ces échanges sans inventer de dialogues.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/gein.html",
+      "pages/personnages/echo.html",
+      "pages/personnages/major-qiu.html",
+      "data/chroniques/recits"
+    ],
+    "finding": "Les biographies présentent les projets de l’Explorancienne et les enquêtes ; le démasquage devant les officiers et l’effacement final des souvenirs ne sont pas racontés. La prison de Méthée s’arrête au retour de la page du Dodécariam à Gein."
+  },
+  "editorialNotes": [
+    "Gein communique par des messages lus par son allié.",
+    "L’aventurier présente les trois éléments de preuve ; ne pas raconter à nouveau les enquêtes antérieures.",
+    "Le Major Qiu distingue sa recherche en technomagie du vol des pouvoirs divins.",
+    "Écho est vaincue, sans être déclarée morte.",
+    "Septange et Olivie Frange sont une seule personne : alias et entrée lexicale partagés.",
+    "La finalité noble de la boîte et son futur retour à Xélor sont rapportés comme les annonces de Septange.",
+    "Xélor n’est pas présent : lien dans le récit, sans publication sur sa fiche.",
+    "La chorégraphie du combat est condensée à son principe, sans armes, blessures ou gestes inventés."
+  ],
+  "illustration": {
+    "file": "assets/personnages/cartes/gein.webp",
+    "width": 1920,
+    "height": 1081,
+    "note": "Visuel existant de Gein réutilisé sans texte ajouté. L’image disponible d’Écho, issue d’une autre scène de Wakfu, n’est pas utilisée pour illustrer la confrontation de DOFUS."
+  }
+}

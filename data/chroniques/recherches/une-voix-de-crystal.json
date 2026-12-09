@@ -1,0 +1,39 @@
+{
+  "slug": "une-voix-de-crystal",
+  "source": "DOFUS — Une voix de crystal",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/une-voix-de-crystal.html",
+    "https://guidedofus.com/v2/une-voix-de-crystal"
+  ],
+  "crossCheck": "https://www.dofuserie.com/quetes/une-voix-de-crystal/",
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/19_73_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/25_16_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/34_11_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/39_52_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/63_1_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/66_16_orig.jpg"
+  ],
+  "method": "Guides recoupés et lecture visuelle des captures du jeu. Les captures citées précisent les témoignages, les mobiles ou les objets sans ajouter de dialogues inventés.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/nileza.html",
+      "pages/personnages",
+      "pages/histoire",
+      "pages/regions",
+      "data/chroniques/recits"
+    ],
+    "finding": "Épisode absent lors de la vérification des biographies et chroniques existantes."
+  },
+  "editorialNotes": [
+    "La chanteuse est morte, sa voix est enregistrée ; aucune résurrection ni âme enfermée dans le crystal.",
+    "Nileza écoutait un crystal, pas la chanteuse en personne.",
+    "Les parcours de collecte sont condensés ; aucune partition ou parole de chanson inventée.",
+    "Lachandi accepte de revoir sa position sur Dardondakal, ce qui ne signifie pas sa renaissance immédiate.",
+    "Dardondakal est lié comme contexte de la mission sans publication supplémentaire sur sa fiche."
+  ],
+  "illustration": {
+    "file": "assets/personnages/cartes/nileza.webp",
+    "note": "Illustration existante du personnage réutilisée sans retouche ni texte ajouté."
+  }
+}

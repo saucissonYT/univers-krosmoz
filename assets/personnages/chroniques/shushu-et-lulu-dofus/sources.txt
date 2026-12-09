@@ -1,0 +1,149 @@
+Shushu et Lulu — composition avec les assets du jeu DOFUS
+
+Version affichée : shushu-et-lulu-duo-rouge.webp.
+Luis et sa porte à gauche, Kerubim à droite ; fond rouge sombre.
+Montage des mêmes images du site, masques manuels et harmonisation colorée.
+Script : ../shushu-et-lulu-duo-rouge.cjs.
+
+Historique du premier duo :
+Montage demandé par l'utilisateur à partir des visuels existants du site :
+assets/personnages/KERUBIM.webp à gauche et assets/personnages/LUIS.webp à droite.
+Recadrage, fondu central et éclaircissement de Luis ; aucun redessin génératif.
+Script reproductible : ../shushu-et-lulu-duo-site.cjs.
+
+Historique de la v13 :
+La v13 atténue la dominante orange : armure argentée, fond gris-vert,
+fourrure ivoire et reflets plus discrets, sans changer la composition.
+Original et prompt : ../shushu-et-lulu-plan-elargi-v13-source.png et
+../shushu-et-lulu-plan-elargi-v13.prompt.txt.
+
+Historique de la v12 :
+La v11 installe Kerubim dans son fauteuil jaune d'après la capture
+maison-kerubim-etage-dofus.png. La v12 simplifie les détails du fond.
+Référence fauteuil : https://static1.millenium.org/articles/7/38/57/87/%40/1557211-maison-de-kerubim-3-17-article_image_bd-1.png
+Originaux et prompts : ../shushu-et-lulu-plan-elargi-v11-source.png,
+../shushu-et-lulu-plan-elargi-v11.prompt.txt,
+../shushu-et-lulu-plan-elargi-v12-source.png et
+../shushu-et-lulu-plan-elargi-v12.prompt.txt.
+
+Historique de la v10 :
+À la demande explicite de l'utilisateur, la v10 supprime l'escalier et utilise
+pour Luis la référence de la série animée : assets/personnages/LUIS.webp.
+L'œil blanc entouré de violet est intégré au-dessus de la porte.
+Les trois personnages au premier plan conservent leurs références DOFUS.
+Original et prompt : ../shushu-et-lulu-plan-elargi-v10-source.png et
+../shushu-et-lulu-plan-elargi-v10.prompt.txt.
+
+Historique de la v9 :
+La v9 remplace l'œil vert sur pied, identifié à tort comme Luis dans les v7-v8,
+par une adaptation de l'œil intégré au mur à gauche dans la capture DOFUS.
+Cette référence a été explicitement identifiée par l'utilisateur.
+Capture : luis-verification-11_79_orig.jpg
+https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/11_79_orig.jpg
+Source : https://www.dofuspourlesnoobs.com/il-faut-que-cha-brille.html
+Le guide JeuxOnline nomme l'œil de Luis parmi les trois objets du rez-de-chaussée :
+https://dofus.jeuxonline.info/article/1985/quetes-astrub-dofus-argente
+Original et prompt : ../shushu-et-lulu-plan-elargi-v9-source.png et
+../shushu-et-lulu-plan-elargi-v9.prompt.txt.
+
+Historique de la v8 (identification de Luis erronée) :
+La v8 recrée la pièce à hauteur des personnages, avec Luis visible au fond
+et les trois personnages au premier plan, dans une perspective cohérente.
+Référence du décor : maison-kerubim-etage-inferieur-dofus.png.
+Original et prompt : ../shushu-et-lulu-plan-elargi-v8-source.png et
+../shushu-et-lulu-plan-elargi-v8.prompt.txt.
+
+Historique de la v7 :
+La v7 remplace le fond par l'étage inférieur de la maison, avec l'œil vert
+sur son support, selon la capture DOFUS maison-kerubim-etage-inferieur-dofus.png.
+Capture : https://static1.millenium.org/articles/9/42/01/99/%40/1814349-maison3-full-1.png
+Page : https://www.millenium.org/guide/420199.html
+Décor adapté à la perspective de l'illustration avec ImageGen.
+Original et prompt : ../shushu-et-lulu-plan-elargi-v7-source.png et
+../shushu-et-lulu-plan-elargi-v7.prompt.txt.
+
+Historique de la v6 :
+La v6 agrandit Gralahad et renforce sa carrure trapue, avec ImageGen.
+Original et prompt : ../shushu-et-lulu-plan-elargi-v6-source.png et
+../shushu-et-lulu-plan-elargi-v6.prompt.txt.
+
+Historique de la v5 :
+La v5 agrandit la hache et la place dans l'autre main de Gralahad, derrière Baka.
+Original et prompt : ../shushu-et-lulu-plan-elargi-v5-source.png et
+../shushu-et-lulu-plan-elargi-v5.prompt.txt.
+
+Historique de la v4 :
+La v4 corrige les yeux de Kerubim et ajoute la hache de Gralahad selon les mêmes
+références DOFUS, avec ImageGen.
+Original et prompt : ../shushu-et-lulu-plan-elargi-v4-source.png et
+../shushu-et-lulu-plan-elargi-v4.prompt.txt.
+
+Historique de la v3 :
+La v3 reprend les morphologies des assets DOFUS de Kerubim et Gralahad :
+Kerubim petit et rond avec des bras fins ; Gralahad trapu avec une armure large.
+Références : kerubim.png et gralahad-portrait-detoure.png, appliquées avec ImageGen.
+Original et prompt : ../shushu-et-lulu-plan-elargi-v3-source.png et
+../shushu-et-lulu-plan-elargi-v3.prompt.txt.
+
+Historique de la v2 :
+La v2 corrige uniquement le placement et la silhouette de Kerubim avec ImageGen :
+plus à gauche, épaules étroites, bras fins, tunique ample et aucun muscle saillant.
+Original et prompt : ../shushu-et-lulu-plan-elargi-v2-source.png et
+../shushu-et-lulu-plan-elargi-v2.prompt.txt.
+
+Provenance de la v1 :
+Référence choisie par l'utilisateur : codex-clipboard-2420b230-8cb9-4385-acc0-d5f16c7f7b37.png.
+Modification réalisée avec ImageGen : élargissement du cadrage de cette image.
+Original et prompt : ../shushu-et-lulu-plan-elargi-v1-source.png et
+../shushu-et-lulu-plan-elargi-v1.prompt.txt.
+
+Historique des versions précédentes (non affichées) :
+La version v8 reprend la v7 avec un très gros plan sur les trois visages,
+réalisé avec ImageGen à la demande de l'utilisateur. Original et prompt :
+../shushu-et-lulu-montage-v8-source.png et ../shushu-et-lulu-montage-v8.prompt.txt.
+
+Provenance de la version v7 utilisée pour ce recadrage :
+Illustration générée avec ImageGen à la demande explicite de l'utilisateur,
+à partir des trois références DOFUS originales de ce dossier : kerubim.png,
+gralahad-portrait-detoure.png et shushu-baka.png.
+Les montages précédents ne servent pas de référence à cette version.
+Objectifs : cadrage rapproché, bras et mains lisibles, Baka net, dessin 2D
+aux couleurs simples, sans effet brillant ni rendu cinématographique.
+Le sprite de Baka est reconstruit par génération, pas simplement agrandi.
+Ce visuel est une adaptation illustrative, pas une capture officielle du jeu.
+Original : ../shushu-et-lulu-montage-v7-source.png.
+Prompt : ../shushu-et-lulu-montage-v7.prompt.txt.
+Visuels du jeu : Ankama. Hébergeurs des copies : Huzounet et DofusDB.
+
+kerubim.png
+Portrait du PNJ Kerubim Crépin (1901), identifié dans l'annuaire Huzounet.
+Page : https://huzounet.fr/tools/pnj
+Image : https://huzounet.fr/images/tools/pnj/npcs/1901.png
+
+gralahad.png
+Sprite de combat de Gralahad, monstre 3356, gfxId 205.
+Données : https://api.dofusdb.fr/monsters/3356
+Image : https://api.dofusdb.fr/img/monsters/205.png
+
+gralahad-portrait-detoure.png et maison-marp-source.jpg
+Le portrait utilisé dans le montage v4 et le décor proviennent de cette
+capture du dialogue de Gralahad dans la maison de Marp, pendant la quête.
+Page : https://www.dofuspourlesnoobs.com/shushu-et-lulu.html
+Capture : https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/36_50_orig.jpg
+Masque manuel : gralahad-detourage.svg.
+Décor : zone x=237, y=0, largeur=225, hauteur=127 de la capture.
+
+tonneau-detoure.png et kerubim-tonneau-source.jpg
+Tonneau de Kerubim Crépin Toflé, extrait de la capture du dialogue de fin.
+Capture : https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/44_45_orig.jpg
+Masque manuel : tonneau-detourage.svg.
+
+shushu-baka.png
+Sprite de combat du Shushu Baka, monstre 3357, gfxId 246.
+Données : https://api.dofusdb.fr/monsters/3357
+Image : https://api.dofusdb.fr/img/monsters/246.png
+
+Règle éditoriale : utiliser les visuels du média dont provient la chronique.
+Pour cette quête DOFUS, ne pas substituer les versions de la série animée.
+Les assets DOFUS restent les références d'identité des personnages ; leur
+intégration par génération est autorisée pour cette version v7.

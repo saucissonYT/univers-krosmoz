@@ -1,0 +1,36 @@
+{
+  "slug": "l-oeuf-de-crocabulia",
+  "source": "DOFUS — L’œuf de Crocabulia",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/l-oeuf-de-crocabulia.html",
+    "https://www.dofuserie.com/quetes/l-oeuf-de-crocabulia/"
+  ],
+  "crossReferences": [
+    "https://guidedofus.com/v2/l-oeuf-de-crocabulia"
+  ],
+  "method": "Lecture croisée des guides ; aucun parcours en jeu revendiqué.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/crocoburio.html",
+      "pages/personnages",
+      "data/chroniques/recits",
+      "pages/histoire",
+      "pages/regions"
+    ],
+    "finding": "La renaissance figure dans la biographie de Crocoburio. Le vol de l’œuf, le sabotage des bombes et la trahison des Smisse ne sont pas racontés."
+  },
+  "editorialNotes": [
+    "La renaissance reste à accomplir après cet épisode.",
+    "La présence des Chasseuses de poison ne suffit pas à identifier les auteurs du sabotage.",
+    "Le contenu du coffret n’est pas inventé.",
+    "La Reine des Voleurs est combattue pour le coffret ; elle ne détient pas l’œuf.",
+    "Crocabulia conserve son entrée existante dans la catégorie monstres.",
+    "Aucun dialogue ni scène de combat détaillée inventés."
+  ],
+  "illustration": {
+    "file": "assets/personnages/cartes/reine-des-voleurs.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Grand visuel existant réutilisé sans retouche ni texte ajouté."
+  }
+}

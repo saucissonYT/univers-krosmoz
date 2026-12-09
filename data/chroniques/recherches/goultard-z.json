@@ -1,0 +1,34 @@
+{
+  "chronicle": "goultard-z",
+  "verifiedOn": "2026-11-26",
+  "source": {
+    "title": "Goultard Bazar — Goultard Z",
+    "publisher": "Ankama Éditions",
+    "year": 2010,
+    "consultedAt": "https://fr.scribd.com/document/747643908/Goultard-Bazaar-WT2S-1",
+    "readerPages": "51–65",
+    "note": "Planches consultées dans une traduction espagnole non officielle mise en ligne par un utilisateur. Page 51 : titre et crédit Ancestral Z ; pages 52–62 : récit complet ; pages 64–65 : illustration finale. Chronique narrative originale en français, sans reprise des dialogues ni ajout d’âge ou de date diégétique."
+  },
+  "verifiedFacts": [
+    "Goultard visite la tombe de sa famille puis retrouve le village.",
+    "Une confrérie exploite commercialement son nom ; ses membres ne le reconnaissent pas d’abord.",
+    "Le chef comprend son identité mais cherche à l’écarter ; Goultard dénonce le commerce, puis dévaste le temple.",
+    "Tristepin arrive après le combat, ne connaît pas Goultard et lui demande de lui apprendre.",
+    "Goultard promet un enseignement futur : aucun entraînement n’a encore lieu dans ce récit."
+  ],
+  "illustration": {
+    "source": "Illustrations originales des pages 64–65 du lecteur",
+    "assets": [
+      "sources/goultard-z-tristepin.jpg",
+      "sources/goultard-z-goultard.jpg"
+    ],
+    "description": "Montage des deux illustrations en regard, dessins et trames conservés. Exports 960×540 et 1920×1080 ; source numérisée, sans prétention de HD native.",
+    "cleanup": {
+      "date": "2026-11-26",
+      "method": "Retouche locale avec image_gen intégré, puis réintégration par masque des seules zones de texte sur la bannière originale. Dessins des personnages conservés.",
+      "instruction": "Supprimer uniquement les lettres des deux enseignes, conserver le reste du dessin.",
+      "master": "sources/goultard-z-sans-texte.png"
+    }
+  },
+  "workLink": "Aucune page Goultard Bazar présente dans le projet ; ne pas renvoyer vers Goultard le Barbare, qui est une autre œuvre."
+}

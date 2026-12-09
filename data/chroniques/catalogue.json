@@ -437,10 +437,22 @@
         ]
       }
     },
+    "simone": {
+      "name": "Simone",
+      "aliases": [
+        "Simone"
+      ]
+    },
     "joris-jurgen": {
       "name": "Joris",
       "aliases": [
         "Joris"
+      ]
+    },
+    "lou": {
+      "name": "Lou",
+      "aliases": [
+        "Lou"
       ]
     },
     "miss-kitty": {
@@ -485,6 +497,13 @@
         ]
       }
     },
+    "indie-delagrandaventure": {
+      "name": "Indie Delagrandaventure",
+      "aliases": [
+        "Indie Delagrandaventure",
+        "Indie"
+      ]
+    },
     "nella": {
       "name": "Nella",
       "aliases": [
@@ -496,6 +515,49 @@
         "description": "Nella est la compagne d’Indie durant « La Pause ». Elle accompagne Lou à sa recherche, puis tente avec elle de détourner les deux aventuriers de leur nouvelle vie de commerçants.",
         "sources": [
           "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2031%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "crocosec": {
+      "name": "Crocosec",
+      "aliases": [
+        "Crocosec"
+      ],
+      "lexicon": {
+        "id": "crocosec",
+        "title": "Crocosec",
+        "description": "Crocosec est un compagnon de Kerubim, de Tortue Brutale et de Kanigroo. Incapable de garder les secrets des autres, il provoque des disputes par ses indiscrétions. Kerubim le défend lors d’un procès à Bonta ; avec ses amis, Crocosec l’aide ensuite à sortir de prison.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2042%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "tortue-brutale": {
+      "name": "Tortue Brutale",
+      "aliases": [
+        "Tortue Brutale"
+      ],
+      "lexicon": {
+        "id": "tortue-brutale",
+        "title": "Tortue Brutale",
+        "description": "Tortue Brutale est un expert en explosifs et un compagnon de Kerubim. Jugé à Bonta pour avoir fait sauter des coffres de banque, il est défendu par l’Écaflip. Après sa libération, il participe avec Crocosec et Kanigroo à l’évasion de leur nouveau chef.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2042%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "kanigroo": {
+      "name": "Kanigroo",
+      "aliases": [
+        "Kanigroo",
+        "Kanigrou"
+      ],
+      "lexicon": {
+        "id": "kanigroo",
+        "title": "Kanigroo",
+        "description": "Kanigroo est un compagnon de Kerubim qui aime lire de la philosophie et se dit opposé à la violence. Jugé à Bonta après avoir frappé trois hommes, il affirme s’être défendu contre des voleurs. Sa rencontre avec Kerubim au tribunal marque le début de leur amitié.",
+        "sources": [
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2042%20-%20Subtitles.srt"
         ]
       }
     },
@@ -589,6 +651,30 @@
           "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2018%20-%20Subtitles.srt"
         ]
       }
+    },
+    "maitre-nabur": {
+      "name": "Maître Nabur",
+      "aliases": [
+        "Maître Nabur",
+        "maître Nabur",
+        "Nabur"
+      ],
+      "lexicon": {
+        "id": "maitre-nabur",
+        "title": "Maître Nabur",
+        "description": "Maître Nabur forme de futurs héros du Monde des Douze dans son école. Kerubim et Indie comptent parmi ses meilleurs élèves. Pour leur apprendre à coopérer, il leur demande de lui prendre sa ceinture Ding-Dong, un objet magique qui avertit son porteur des dangers proches.",
+        "sources": [
+          "https://watch.plex.tv/fr/show/dofus-the-treasures-of-kerubim/season/1/episode/36",
+          "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2036%20-%20Subtitles.srt"
+        ]
+      }
+    },
+    "dieu-ecaflip": {
+      "name": "Ecaflip",
+      "aliases": [
+        "dieu Ecaflip",
+        "Ecaflip"
+      ]
     },
     "goultard": {
       "name": "Goultard",
@@ -3082,6 +3168,402 @@
           "https://www.dofuspourlesnoobs.com/vol-du-temps.html"
         ]
       }
+    },
+    "fraktale": {
+      "name": "Fraktale",
+      "aliases": [
+        "Fraktale"
+      ],
+      "lexicon": {
+        "id": "fraktale",
+        "title": "Fraktale",
+        "description": "Entité du Xélorium dont le contact fait apparaître Entropix.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/chaque-chose-en-son-temps.html"
+        ]
+      }
+    },
+    "doc-emiette-borgne": {
+      "name": "Doc Emiette Borgne",
+      "aliases": [
+        "Doc Emiette Borgne"
+      ],
+      "lexicon": {
+        "id": "doc-emiette-borgne",
+        "title": "Doc Emiette Borgne",
+        "description": "Savant qui étudie le pixel perpétuel et Entropix au Xélorium.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/chaque-chose-en-son-temps.html"
+        ]
+      }
+    },
+    "mage-ax": {
+      "name": "Mage Ax",
+      "aliases": [
+        "Mage Ax"
+      ],
+      "lexicon": {
+        "id": "mage-ax",
+        "title": "Mage Ax",
+        "description": "Mage d’Astrub consulté à propos des cauchemars des Douziens.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/cauchemars-premonitoires.html"
+        ]
+      }
+    },
+    "rodak-le-pagneul": {
+      "name": "Rodak",
+      "aliases": [
+        "Rodak"
+      ],
+      "lexicon": {
+        "id": "rodak-le-pagneul",
+        "title": "Rodak",
+        "description": "Chef ouginak hanté par un rêve d’esclavage.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/cauchemars-premonitoires.html"
+        ]
+      }
+    },
+    "aurelia": {
+      "name": "Aurelia",
+      "aliases": [
+        "Aurelia"
+      ],
+      "lexicon": {
+        "id": "aurelia",
+        "title": "Aurelia",
+        "description": "Éliotrope qui ouvre au visiteur la bibliothèque des pages translucides.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/reves-translucides.html"
+        ]
+      }
+    },
+    "maitre-hiboukin": {
+      "name": "Maître Hiboukin",
+      "aliases": [
+        "Maître Hiboukin"
+      ],
+      "lexicon": {
+        "id": "maitre-hiboukin",
+        "title": "Maître Hiboukin",
+        "description": "Bibliomancien qui aide à transcrire les prophéties éliotropes.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/reves-translucides.html"
+        ]
+      }
+    },
+    "maisial": {
+      "name": "Maisial",
+      "aliases": [
+        "Maisial"
+      ],
+      "lexicon": {
+        "id": "maisial",
+        "title": "Maisial",
+        "description": "Veilleuse qui accompagne l’enquête sur l’Éliocalypse.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/reves-translucides.html"
+        ]
+      }
+    },
+    "kernuros": {
+      "name": "Kernuros",
+      "aliases": [
+        "Kernuros"
+      ],
+      "lexicon": {
+        "id": "kernuros",
+        "title": "Kernuros",
+        "description": "Dieu du Renouveau opposé à Corruption.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/mort-et-renouveau.html"
+        ]
+      }
+    },
+    "chevalier-de-l-automne": {
+      "name": "Chevalier de l’Automne",
+      "aliases": [
+        "Chevalier de l’Automne"
+      ],
+      "lexicon": {
+        "id": "chevalier-de-l-automne",
+        "title": "Chevalier de l’Automne",
+        "description": "Héroïne défunte revenue combattre Guerre dans une nouvelle enveloppe.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/voyage-au-bout-de-l-externam.html"
+        ]
+      }
+    },
+    "ralag-vivargent": {
+      "name": "Ralag Vivargent",
+      "aliases": [
+        "Ralag Vivargent"
+      ],
+      "lexicon": {
+        "id": "ralag-vivargent",
+        "title": "Ralag Vivargent",
+        "description": "Forgeron nimbos qui façonne le corps du Chevalier de l’Automne.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/voyage-au-bout-de-l-externam.html"
+        ]
+      }
+    },
+    "bavdur": {
+      "name": "Bavdur",
+      "aliases": [
+        "Bavdur"
+      ],
+      "lexicon": {
+        "id": "bavdur",
+        "title": "Bavdur",
+        "description": "Chien de Servitude, utilisé pour attirer son maître.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/une-boite-pour-les-asservir-tous.html"
+        ]
+      }
+    },
+    "mazaithe": {
+      "name": "Mazaithe",
+      "aliases": [
+        "Mazaithe"
+      ],
+      "lexicon": {
+        "id": "mazaithe",
+        "title": "Mazaithe",
+        "description": "Frère de Cozaithe, fugitif de l’oasis de Misère.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/avis-de-tempete.html"
+        ]
+      }
+    },
+    "cozaithe": {
+      "name": "Cozaithe",
+      "aliases": [
+        "Cozaithe"
+      ],
+      "lexicon": {
+        "id": "cozaithe",
+        "title": "Cozaithe",
+        "description": "Sœur de Mazaithe, emprisonnée par les collecteurs de Misère.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/avis-de-tempete.html"
+        ]
+      }
+    },
+    "chabuz": {
+      "name": "Chabuz",
+      "aliases": [
+        "Chabuz"
+      ],
+      "lexicon": {
+        "id": "chabuz",
+        "title": "Chabuz",
+        "description": "Chacha noir recherché par Thanatena.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/l-avis-de-la-mort.html"
+        ]
+      }
+    },
+    "hulos-spek": {
+      "name": "Hulos Spek",
+      "aliases": [
+        "Hulos Spek"
+      ],
+      "lexicon": {
+        "id": "hulos-spek",
+        "title": "Hulos Spek",
+        "description": "Pâtissier accusé d’avoir empoisonné un ambassadeur kanig.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-guerre-de-cania-n-aura-pas-lieu.html"
+        ]
+      }
+    },
+    "deverar": {
+      "name": "Deverar",
+      "aliases": [
+        "Deverar"
+      ],
+      "lexicon": {
+        "id": "deverar",
+        "title": "Deverar",
+        "description": "Ancien apprenti de Joullier passé au service de Guerre.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-guerre-de-cania-n-aura-pas-lieu.html"
+        ]
+      }
+    },
+    "shodowa": {
+      "name": "Shodowa",
+      "aliases": [
+        "Shodowa"
+      ],
+      "lexicon": {
+        "id": "shodowa",
+        "title": "Shodowa",
+        "description": "Calligraphe qui confie les trésors du lettré à l’aventurier.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/par-ce-serment-s-ecrit-le-monde.html"
+        ]
+      }
+    },
+    "tanukang-jei": {
+      "name": "Tanukang Jei",
+      "aliases": [
+        "Tanukang Jei"
+      ],
+      "lexicon": {
+        "id": "tanukang-jei",
+        "title": "Tanukang Jei",
+        "description": "Premier calligraphe, qui bénit les instruments des serments élémentaires.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/par-ce-serment-s-ecrit-le-monde.html"
+        ]
+      }
+    },
+    "ilaster-kro-li": {
+      "name": "Ilaster Kro’Li",
+      "aliases": [
+        "Ilaster Kro’Li"
+      ],
+      "lexicon": {
+        "id": "ilaster-kro-li",
+        "title": "Ilaster Kro’Li",
+        "description": "Démonologiste qui révèle le nom secret du cauchemar.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/le-debut-de-la-fin.html"
+        ]
+      }
+    },
+    "hogion": {
+      "name": "Hogion",
+      "aliases": [
+        "Hogion"
+      ],
+      "lexicon": {
+        "id": "hogion",
+        "title": "Hogion",
+        "description": "Huppermage qui tente de maîtriser le Cauchemar avec une rune.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-danse-de-la-dissonance.html"
+        ]
+      }
+    },
+    "kabahal": {
+      "name": "Kabahal",
+      "aliases": [
+        "Kabahal"
+      ],
+      "lexicon": {
+        "id": "kabahal",
+        "title": "Kabahal",
+        "description": "Créateur du Dofus artificiel qui alimente le Cauchemar des Ravageurs.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-danse-de-la-dissonance.html"
+        ]
+      }
+    },
+    "karon": {
+      "name": "Karon",
+      "aliases": [
+        "Karon"
+      ],
+      "lexicon": {
+        "id": "karon",
+        "title": "Karon",
+        "description": "Trépasseur qui explique l’origine du pouvoir d’Heimër.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-graine-de-la-revolte.html"
+        ]
+      }
+    },
+    "gidrud": {
+      "name": "Gidrud",
+      "aliases": [
+        "Gidrud"
+      ],
+      "lexicon": {
+        "id": "gidrud",
+        "title": "Gidrud",
+        "description": "Jarl d’Albuera, porteuse de Muspel.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/par-l-heritage-qui-vous-lie.html"
+        ]
+      }
+    },
+    "thorbjarn": {
+      "name": "Thorbjarn",
+      "aliases": [
+        "Thorbjarn"
+      ],
+      "lexicon": {
+        "id": "thorbjarn",
+        "title": "Thorbjarn",
+        "description": "Compagnon de Gidrud, qu’elle sauve de la corruption.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/par-l-heritage-qui-vous-lie.html"
+        ]
+      }
+    },
+    "godefon-de-bouilloire": {
+      "name": "Godefon de Bouilloire",
+      "aliases": [
+        "Godefon de Bouilloire"
+      ],
+      "lexicon": {
+        "id": "godefon-de-bouilloire",
+        "title": "Godefon de Bouilloire",
+        "description": "Forgelance emprisonné, porteur de Sigel.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/par-l-heritage-qui-vous-lie.html"
+        ]
+      }
+    },
+    "edgard-coeur-de-dragon": {
+      "name": "Edgard Cœur de Dragon",
+      "aliases": [
+        "Edgard Cœur de Dragon"
+      ],
+      "lexicon": {
+        "id": "edgard-coeur-de-dragon",
+        "title": "Edgard Cœur de Dragon",
+        "description": "Forgelance de Bonta, porteur d’Elding.",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/par-l-heritage-qui-vous-lie.html"
+        ]
+      }
+    },
+    "dieu-xelor": {
+      "name": "Xélor",
+      "aliases": [
+        "Xélor"
+      ]
+    },
+    "pandora": {
+      "name": "Pandora",
+      "aliases": [
+        "Pandora"
+      ]
+    },
+    "djaul": {
+      "name": "Djaul",
+      "aliases": [
+        "Djaul"
+      ]
+    },
+    "maimane": {
+      "name": "Maïmane",
+      "aliases": [
+        "Maïmane"
+      ]
+    },
+    "imagirorukam": {
+      "name": "Imagirorukam",
+      "aliases": [
+        "Imagirorukam",
+        "Imagiro",
+        "Orukam"
+      ]
     }
   },
   "chronicles": [
@@ -3098,6 +3580,870 @@
       "hero": "/assets/personnages/chroniques/shushu-et-lulu-duo-rouge-hero.webp",
       "alt": "Luis avec sa porte à gauche et Kerubim Crépin à droite, sur un fond rouge sombre.",
       "story": "recits/shushu-et-lulu.html"
+    },
+    {
+      "slug": "le-blues-de-luis",
+      "title": "Le blues de Luis",
+      "source": "Aux trésors de Kerubim, épisode 2",
+      "participants": [
+        "kerubim-crepin",
+        "luis",
+        "simone",
+        "joris-jurgen"
+      ],
+      "image": "/assets/personnages/chroniques/le-blues-de-luis.webp",
+      "hero": "/assets/personnages/chroniques/le-blues-de-luis-hero.webp",
+      "alt": "Kerubim, Joris et Simone réunis à table dans la maison de Luis.",
+      "story": "recits/le-blues-de-luis.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "les-justiciers-de-chacharme",
+      "title": "Les Justiciers de Chacharme",
+      "source": "Aux trésors de Kerubim, épisodes 37 et 45",
+      "participants": [
+        "kerubim-crepin",
+        "lou",
+        "luis",
+        "joris-jurgen",
+        "simone"
+      ],
+      "image": "/assets/personnages/chroniques/les-justiciers-de-chacharme.webp",
+      "hero": "/assets/personnages/chroniques/les-justiciers-de-chacharme-hero.webp",
+      "alt": "Lou et Kerubim en justiciers, prêts à combattre, dans une scène en noir et blanc.",
+      "story": "recits/les-justiciers-de-chacharme.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "mystere-et-boule-de-poils",
+      "title": "Mystère et boule de poils",
+      "source": "Aux trésors de Kerubim, épisode 26",
+      "participants": [
+        "lou",
+        "kerubim-crepin",
+        "joris-jurgen",
+        "miss-kitty",
+        "kiki-chacha"
+      ],
+      "image": "/assets/personnages/chroniques/mystere-et-boule-de-poils.webp",
+      "hero": "/assets/personnages/chroniques/mystere-et-boule-de-poils-hero.webp",
+      "alt": "Joris examine un livre à la lumière d’une lampe.",
+      "story": "recits/mystere-et-boule-de-poils.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "la-pause",
+      "title": "La Pause",
+      "source": "Aux trésors de Kerubim, épisode 31",
+      "participants": [
+        "kerubim-crepin",
+        "indie-delagrandaventure",
+        "lou",
+        "nella",
+        "joris-jurgen"
+      ],
+      "image": "/assets/personnages/chroniques/la-pause.webp",
+      "hero": "/assets/personnages/chroniques/la-pause-hero.webp",
+      "alt": "Indie et Kerubim se font face au milieu des ruines sous la pluie.",
+      "story": "recits/la-pause.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "le-proces",
+      "title": "Le Procès",
+      "source": "Aux trésors de Kerubim, épisode 42",
+      "participants": [
+        "kerubim-crepin",
+        "crocosec",
+        "tortue-brutale",
+        "kanigroo",
+        "lou",
+        "indie-delagrandaventure",
+        "joris-jurgen"
+      ],
+      "image": "/assets/personnages/chroniques/le-proces.webp",
+      "hero": "/assets/personnages/chroniques/le-proces-hero.webp",
+      "alt": "Kerubim plaide avec emphase devant le tribunal.",
+      "story": "recits/le-proces.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "bash-squale",
+      "title": "Bash Squale",
+      "source": "Aux trésors de Kerubim, épisode 7",
+      "participants": [
+        "kerubim-crepin",
+        "bash-squale",
+        "helene",
+        "amiral-cokuss",
+        "joris-jurgen"
+      ],
+      "image": "/assets/personnages/chroniques/bash-squale.webp",
+      "hero": "/assets/personnages/chroniques/bash-squale-hero.webp",
+      "alt": "Bash Squale installé dans son fauteuil de pirate.",
+      "story": "recits/bash-squale.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "mon-pote-bashi",
+      "title": "Mon pote Bashi",
+      "source": "Aux trésors de Kerubim, épisode 20",
+      "participants": [
+        "kerubim-crepin",
+        "bash-squale",
+        "joris-jurgen",
+        "tatak",
+        "dieu-ecaflip"
+      ],
+      "image": "/assets/personnages/chroniques/mon-pote-bashi.webp",
+      "hero": "/assets/personnages/chroniques/mon-pote-bashi-hero.webp",
+      "alt": "Kerubim et Bashi enfants, liés par leur aventure commune.",
+      "story": "recits/mon-pote-bashi.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "le-pyrofuego",
+      "title": "Le Pyrofuego",
+      "source": "Aux trésors de Kerubim, épisode 18",
+      "participants": [
+        "kerubim-crepin",
+        "bash-squale",
+        "mimine",
+        "kanigroo",
+        "tortue-brutale",
+        "crocosec",
+        "joris-jurgen",
+        "simone",
+        "xelor-fou"
+      ],
+      "image": "/assets/personnages/chroniques/le-pyrofuego.webp",
+      "hero": "/assets/personnages/chroniques/le-pyrofuego-hero.webp",
+      "alt": "Bash Squale retrouve Kerubim et ses amis dans la boutique.",
+      "story": "recits/le-pyrofuego.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "la-ceinture-ding-dong",
+      "title": "La ceinture Ding-Dong",
+      "source": "Aux trésors de Kerubim, épisode 36",
+      "participants": [
+        "kerubim-crepin",
+        "indie-delagrandaventure",
+        "maitre-nabur",
+        "joris-jurgen",
+        "simone"
+      ],
+      "image": "/assets/personnages/chroniques/la-ceinture-ding-dong.webp",
+      "hero": "/assets/personnages/chroniques/la-ceinture-ding-dong-hero.webp",
+      "alt": "Maître Nabur domine Indie et Kerubim pendant leur entraînement.",
+      "story": "recits/la-ceinture-ding-dong.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "kerubim",
+      "title": "Kerubim",
+      "source": "Aux trésors de Kerubim, épisode 1",
+      "participants": [
+        "kerubim-crepin",
+        "simone",
+        "joris-jurgen",
+        "luis",
+        "bob-de-bonta"
+      ],
+      "image": "/assets/personnages/chroniques/kerubim.webp",
+      "hero": "/assets/personnages/chroniques/kerubim-hero.webp",
+      "alt": "Simone et la boutique de Kerubim, sur un fond bleu pervenche.",
+      "story": "recits/kerubim.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "le-sablier-infernal",
+      "title": "Le Sablier infernal",
+      "source": "Aux trésors de Kerubim, épisode 4",
+      "participants": [
+        "kerubim-crepin",
+        "lou",
+        "xelor-fou",
+        "joris-jurgen"
+      ],
+      "image": "/assets/personnages/chroniques/le-sablier-infernal.webp",
+      "hero": "/assets/personnages/chroniques/le-sablier-infernal-hero.webp",
+      "alt": "Kerubim réfléchit aux pièges de la tour du Xélor.",
+      "story": "recits/le-sablier-infernal.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "bienvenue-chez-l-yechti",
+      "title": "Bienvenue chez l’Yech’ti",
+      "source": "Aux trésors de Kerubim, épisode 5",
+      "participants": [
+        "kerubim-crepin",
+        "indie-delagrandaventure",
+        "yechti",
+        "joris-jurgen",
+        "simone"
+      ],
+      "image": "/assets/personnages/chroniques/bienvenue-chez-l-yechti.webp",
+      "hero": "/assets/personnages/chroniques/bienvenue-chez-l-yechti-hero.webp",
+      "alt": "Le Yech’ti, immense créature blanche au cœur des montagnes.",
+      "story": "recits/bienvenue-chez-l-yechti.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "danse-contre-les-mulous",
+      "title": "Danse contre les Mulous",
+      "source": "Aux trésors de Kerubim, épisode 6",
+      "participants": [
+        "kerubim-crepin",
+        "lou",
+        "indie-delagrandaventure",
+        "simone",
+        "joris-jurgen"
+      ],
+      "image": "/assets/personnages/chroniques/danse-contre-les-mulous.webp",
+      "hero": "/assets/personnages/chroniques/danse-contre-les-mulous-hero.webp",
+      "alt": "Kerubim sur le terrain de Boufbowl, sur un fond prune bleuté.",
+      "story": "recits/danse-contre-les-mulous.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "la-chichala-du-pandawa",
+      "title": "La Chichala du Pandawa",
+      "source": "Aux trésors de Kerubim, épisode 8",
+      "participants": [
+        "kerubim-crepin",
+        "zadomachoan",
+        "joris-jurgen"
+      ],
+      "image": "/assets/personnages/chroniques/la-chichala-du-pandawa.webp",
+      "hero": "/assets/personnages/chroniques/la-chichala-du-pandawa-hero.webp",
+      "alt": "Kerubim et ses compagnons à Pandala, sur un fond vert bambou.",
+      "story": "recits/la-chichala-du-pandawa.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "la-legendaire-likrone",
+      "title": "La légendaire Likrône",
+      "source": "Aux trésors de Kerubim, épisode 9",
+      "participants": [
+        "kerubim-crepin",
+        "makra-l-orange",
+        "dieu-ecaflip",
+        "joris-jurgen",
+        "simone"
+      ],
+      "image": "/assets/personnages/chroniques/la-legendaire-likrone.webp",
+      "hero": "/assets/personnages/chroniques/la-legendaire-likrone-hero.webp",
+      "alt": "Kerubim capitaine pirate, sur un fond bleu marine.",
+      "story": "recits/la-legendaire-likrone.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "l-art-vivant-de-vax",
+      "title": "L’Art vivant de Vax",
+      "source": "Aux trésors de Kerubim, épisode 10",
+      "participants": [
+        "kerubim-crepin",
+        "vax",
+        "lou",
+        "indie-delagrandaventure",
+        "joris-jurgen",
+        "simone"
+      ],
+      "image": "/assets/personnages/chroniques/l-art-vivant-de-vax.webp",
+      "hero": "/assets/personnages/chroniques/l-art-vivant-de-vax-hero.webp",
+      "alt": "Kerubim peintre, sur un fond vert céladon.",
+      "story": "recits/l-art-vivant-de-vax.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "l-araknacoiffe-velue",
+      "title": "L’Araknacoiffe velue",
+      "source": "Aux trésors de Kerubim, épisode 11",
+      "participants": [
+        "kerubim-crepin",
+        "mimi-l-arakne",
+        "dieu-ecaflip",
+        "joris-jurgen",
+        "simone",
+        "luis"
+      ],
+      "image": "/assets/personnages/chroniques/l-araknacoiffe-velue.webp",
+      "hero": "/assets/personnages/chroniques/l-araknacoiffe-velue-hero.webp",
+      "alt": "Kerubim et Mimi l’Arakne, sur un fond terre de Sienne.",
+      "story": "recits/l-araknacoiffe-velue.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "le-grand-glucid",
+      "title": "Le Grand Glucid",
+      "source": "Aux trésors de Kerubim, épisode 12",
+      "participants": [
+        "kerubim-crepin",
+        "roudoudou",
+        "joris-jurgen"
+      ],
+      "image": "/assets/personnages/chroniques/le-grand-glucid.webp",
+      "hero": "/assets/personnages/chroniques/le-grand-glucid-hero.webp",
+      "alt": "Kerubim pâtissier, sur un fond framboise.",
+      "story": "recits/le-grand-glucid.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "un-diamant-pour-ruby",
+      "title": "Un diamant pour Ruby",
+      "source": "Aux trésors de Kerubim, épisode 13",
+      "participants": [
+        "kerubim-crepin",
+        "indie-delagrandaventure",
+        "ruby-skube",
+        "simone",
+        "joris-jurgen"
+      ],
+      "image": "/assets/personnages/chroniques/un-diamant-pour-ruby.webp",
+      "hero": "/assets/personnages/chroniques/un-diamant-pour-ruby-hero.webp",
+      "alt": "Kerubim et Indie à la recherche du diamant, sur un fond bleu acier.",
+      "story": "recits/un-diamant-pour-ruby.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "koalak-couac",
+      "title": "Koalak Couac",
+      "source": "Aux trésors de Kerubim, épisode 14",
+      "participants": [
+        "kerubim-crepin",
+        "joris-jurgen",
+        "simone"
+      ],
+      "image": "/assets/personnages/chroniques/koalak-couac.webp",
+      "hero": "/assets/personnages/chroniques/koalak-couac-hero.webp",
+      "alt": "Kerubim au sommet de sa chance, sur un fond mandarine.",
+      "story": "recits/koalak-couac.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "keke-rikiki",
+      "title": "Kéké Rikiki",
+      "source": "Aux trésors de Kerubim, épisode 15",
+      "participants": [
+        "kerubim-crepin",
+        "joris-jurgen",
+        "simone",
+        "luis",
+        "julie",
+        "brutale",
+        "brutusse",
+        "fifi-les-beaux-mollets"
+      ],
+      "image": "/assets/personnages/chroniques/keke-rikiki.webp",
+      "hero": "/assets/personnages/chroniques/keke-rikiki-hero.webp",
+      "alt": "Kerubim et Joris dans la boutique, avant leur mésaventure avec la baguette.",
+      "story": "recits/keke-rikiki.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "a-l-ouest-d-astrub",
+      "title": "À l’ouest d’Astrub",
+      "source": "Aux trésors de Kerubim, épisode 16",
+      "participants": [
+        "kerubim-crepin",
+        "crocosec",
+        "kanigroo",
+        "tortue-brutale",
+        "joris-jurgen",
+        "simone"
+      ],
+      "image": "/assets/personnages/chroniques/a-l-ouest-d-astrub.webp",
+      "hero": "/assets/personnages/chroniques/a-l-ouest-d-astrub-hero.webp",
+      "alt": "Kerubim et Kanigroo au temps du Crépin Express, sur un fond ocre rouge.",
+      "story": "recits/a-l-ouest-d-astrub.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "rage-de-dent",
+      "title": "Rage de dent",
+      "source": "Aux trésors de Kerubim, épisode 17",
+      "participants": [
+        "kerubim-crepin",
+        "durden",
+        "joris-jurgen",
+        "simone"
+      ],
+      "image": "/assets/personnages/chroniques/rage-de-dent.webp",
+      "hero": "/assets/personnages/chroniques/rage-de-dent-hero.webp",
+      "alt": "Kerubim et Durden en expédition, sur un fond kaki volcanique.",
+      "story": "recits/rage-de-dent.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "le-jugement-des-douze",
+      "title": "Le Jugement des Douze",
+      "source": "Aux trésors de Kerubim, épisode 19",
+      "participants": [
+        "kerubim-crepin",
+        "bash-squale",
+        "joris-jurgen",
+        "tatak",
+        "simone"
+      ],
+      "image": "/assets/personnages/chroniques/le-jugement-des-douze.webp",
+      "hero": "/assets/personnages/chroniques/le-jugement-des-douze-hero.webp",
+      "alt": "Joris et Tatak soutiennent leurs champions, sur un fond turquoise clair.",
+      "story": "recits/le-jugement-des-douze.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "un-chacha-dans-la-lune",
+      "title": "Un Chacha dans la lune",
+      "source": "Aux trésors de Kerubim, épisode 21",
+      "participants": [
+        "kerubim-crepin",
+        "diane-ardant",
+        "glubozor",
+        "joris-jurgen"
+      ],
+      "image": "/assets/personnages/chroniques/un-chacha-dans-la-lune.webp",
+      "hero": "/assets/personnages/chroniques/un-chacha-dans-la-lune-hero.webp",
+      "alt": "Diane Ardant et Kerubim voyageurs du Krosmoz, sur un fond violet stellaire.",
+      "story": "recits/un-chacha-dans-la-lune.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "la-pulotte-geante",
+      "title": "La Pulotte géante",
+      "source": "Aux trésors de Kerubim, épisode 22",
+      "participants": [
+        "kerubim-crepin",
+        "indie-delagrandaventure",
+        "gulivette",
+        "joris-jurgen",
+        "simone",
+        "lou"
+      ],
+      "image": "/assets/personnages/chroniques/la-pulotte-geante.webp",
+      "hero": "/assets/personnages/chroniques/la-pulotte-geante-hero.webp",
+      "alt": "Kerubim et Indie captifs de Gulivette, sur un fond rose pêche.",
+      "story": "recits/la-pulotte-geante.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "comme-un-pichon-dans-l-eau",
+      "title": "Comme un Pichon dans l’eau",
+      "source": "Aux trésors de Kerubim, épisode 23",
+      "participants": [
+        "kerubim-crepin",
+        "joris-jurgen",
+        "ondine-sirene",
+        "oceane"
+      ],
+      "image": "/assets/personnages/chroniques/comme-un-pichon-dans-l-eau.webp",
+      "hero": "/assets/personnages/chroniques/comme-un-pichon-dans-l-eau-hero.webp",
+      "alt": "Kerubim sous les eaux, sur un fond bleu lagon.",
+      "story": "recits/comme-un-pichon-dans-l-eau.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "arnaques-crimes-et-tentacules",
+      "title": "Arnaques, crimes et tentacules",
+      "source": "Aux trésors de Kerubim, épisode 24",
+      "participants": [
+        "kerubim-crepin",
+        "poulpard",
+        "nelissa-stetson",
+        "silena-stetson",
+        "joris-jurgen",
+        "simone",
+        "pupuce"
+      ],
+      "image": "/assets/personnages/chroniques/arnaques-crimes-et-tentacules.webp",
+      "hero": "/assets/personnages/chroniques/arnaques-crimes-et-tentacules-hero.webp",
+      "alt": "Kerubim sous un masque roublard, sur un fond encre violacée.",
+      "story": "recits/arnaques-crimes-et-tentacules.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "sos-aventures",
+      "title": "S.O.S. Aventures",
+      "source": "Aux trésors de Kerubim, épisode 25",
+      "participants": [
+        "kerubim-crepin",
+        "kanigroo",
+        "crocosec",
+        "tortue-brutale",
+        "ziza",
+        "gontran",
+        "joris-jurgen"
+      ],
+      "image": "/assets/personnages/chroniques/sos-aventures.webp",
+      "hero": "/assets/personnages/chroniques/sos-aventures-hero.webp",
+      "alt": "Kanigroo et Ziza dans une aventure devenue réelle, sur un fond mauve orchidée.",
+      "story": "recits/sos-aventures.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "la-fontaine-de-noffoub",
+      "title": "La Fontaine de Noffoub",
+      "source": "Aux trésors de Kerubim, épisode 33",
+      "participants": [
+        "kerubim-crepin",
+        "joris-jurgen",
+        "simone",
+        "julie",
+        "noffoub",
+        "dieu-ecaflip"
+      ],
+      "image": "/assets/personnages/chroniques/la-fontaine-de-noffoub.webp",
+      "hero": "/assets/personnages/chroniques/la-fontaine-de-noffoub-hero.webp",
+      "alt": "Kerubim, Joris et Simone devant l’énigme de Noffoub, sur un fond bleu nuit.",
+      "story": "recits/la-fontaine-de-noffoub.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "clics-claques",
+      "title": "Clics Claques",
+      "source": "Aux trésors de Kerubim, épisode 34",
+      "participants": [
+        "kerubim-crepin",
+        "joris-jurgen",
+        "simone",
+        "pupuce",
+        "crocosec",
+        "kanigroo",
+        "tortue-brutale"
+      ],
+      "image": "/assets/personnages/chroniques/clics-claques.webp",
+      "hero": "/assets/personnages/chroniques/clics-claques-hero.webp",
+      "alt": "Joris prisonnier des entraves magiques, sur un fond bronze clair.",
+      "story": "recits/clics-claques.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "la-panoplie-bouftou",
+      "title": "La Panoplie Bouftou",
+      "source": "Aux trésors de Kerubim, épisode 35",
+      "participants": [
+        "kerubim-crepin",
+        "joris-jurgen",
+        "simone",
+        "lou",
+        "xelor-fou",
+        "dieu-ecaflip",
+        "tortue-brutale",
+        "crocosec",
+        "pupuce"
+      ],
+      "image": "/assets/personnages/chroniques/la-panoplie-bouftou.webp",
+      "hero": "/assets/personnages/chroniques/la-panoplie-bouftou-hero.webp",
+      "alt": "Kerubim dans la Panoplie Bouftou imaginée par Joris, sur un fond crème doré.",
+      "story": "recits/la-panoplie-bouftou.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "dragodingues",
+      "title": "Dragodingues",
+      "source": "Aux trésors de Kerubim, épisode 38",
+      "participants": [
+        "kerubim-crepin",
+        "indie-delagrandaventure",
+        "jenny-rose",
+        "joris-jurgen",
+        "simone"
+      ],
+      "image": "/assets/personnages/chroniques/dragodingues.webp",
+      "hero": "/assets/personnages/chroniques/dragodingues-hero.webp",
+      "alt": "Kerubim et Indie dans la course de Dragokart, sur un fond jaune citron.",
+      "story": "recits/dragodingues.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "le-tulamour",
+      "title": "Le Tulamour",
+      "source": "Aux trésors de Kerubim, épisode 39",
+      "participants": [
+        "kerubim-crepin",
+        "patafiks",
+        "indie-delagrandaventure",
+        "lou",
+        "simone",
+        "julie",
+        "joris-jurgen",
+        "luis"
+      ],
+      "image": "/assets/personnages/chroniques/le-tulamour.webp",
+      "hero": "/assets/personnages/chroniques/le-tulamour-hero.webp",
+      "alt": "Les Chachacripants de Kerubim, sur un fond rouge braise.",
+      "story": "recits/le-tulamour.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "l-epee-neuf-queues",
+      "title": "L’Épée neuf queues",
+      "source": "Aux trésors de Kerubim, épisode 41",
+      "participants": [
+        "kerubim-crepin",
+        "joris-jurgen",
+        "dieu-ecaflip",
+        "vax",
+        "don-groleon"
+      ],
+      "image": "/assets/personnages/chroniques/l-epee-neuf-queues.webp",
+      "hero": "/assets/personnages/chroniques/l-epee-neuf-queues-hero.webp",
+      "alt": "Ecaflip et l’Épée neuf queues de la légende, sur un fond aubergine sombre.",
+      "story": "recits/l-epee-neuf-queues.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "le-melangeur-de-reves",
+      "title": "Le Mélangeur de rêves",
+      "source": "Aux trésors de Kerubim, épisode 43",
+      "participants": [
+        "kerubim-crepin",
+        "joris-jurgen",
+        "simone",
+        "julie",
+        "lou",
+        "pupuce"
+      ],
+      "image": "/assets/personnages/chroniques/le-melangeur-de-reves.webp",
+      "hero": "/assets/personnages/chroniques/le-melangeur-de-reves-hero.webp",
+      "alt": "Lou dans les rêves entremêlés du foyer, sur un fond lilas nocturne.",
+      "story": "recits/le-melangeur-de-reves.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "mon-papycha-le-brocanteur",
+      "title": "Mon papycha le brocanteur",
+      "source": "Aux trésors de Kerubim, épisode 44",
+      "participants": [
+        "kerubim-crepin",
+        "joris-jurgen",
+        "simone",
+        "tortue-brutale"
+      ],
+      "image": "/assets/personnages/chroniques/mon-papycha-le-brocanteur.webp",
+      "hero": "/assets/personnages/chroniques/mon-papycha-le-brocanteur-hero.webp",
+      "alt": "Kerubim entouré des objets de sa boutique, sur un fond miel brun.",
+      "story": "recits/mon-papycha-le-brocanteur.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "jeu-de-role",
+      "title": "Jeu de rôle",
+      "source": "Aux trésors de Kerubim, épisode 48",
+      "participants": [
+        "kerubim-crepin",
+        "crocosec",
+        "joris-jurgen",
+        "simone",
+        "choupata"
+      ],
+      "image": "/assets/personnages/chroniques/jeu-de-role.webp",
+      "hero": "/assets/personnages/chroniques/jeu-de-role-hero.webp",
+      "alt": "Crocosec et Kerubim pris dans leur échange d’identité, sur un fond vert pomme sombre.",
+      "story": "recits/jeu-de-role.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "la-gelevision",
+      "title": "La Gelévision",
+      "source": "Aux trésors de Kerubim, épisode 49",
+      "participants": [
+        "kerubim-crepin",
+        "joris-jurgen",
+        "simone",
+        "luis",
+        "bob-de-bonta",
+        "tatak",
+        "julie"
+      ],
+      "image": "/assets/personnages/chroniques/la-gelevision.webp",
+      "hero": "/assets/personnages/chroniques/la-gelevision-hero.webp",
+      "alt": "Joris, Simone et Kerubim captifs de la Gelévision, sur un fond vert électrique.",
+      "story": "recits/la-gelevision.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "charme-fatal",
+      "title": "Charme fatal",
+      "source": "Aux trésors de Kerubim, épisode 50",
+      "participants": [
+        "kerubim-crepin",
+        "lou",
+        "indie-delagrandaventure",
+        "joris-jurgen"
+      ],
+      "image": "/assets/personnages/chroniques/charme-fatal.webp",
+      "hero": "/assets/personnages/chroniques/charme-fatal-hero.webp",
+      "alt": "Lou et Indie pendant une mission secrète à Bonta, sur un fond bleu cobalt.",
+      "story": "recits/charme-fatal.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "piege-a-grande-chaleur",
+      "title": "Piège à grande chaleur",
+      "source": "Aux trésors de Kerubim, épisode 51",
+      "participants": [
+        "kerubim-crepin",
+        "indie-delagrandaventure",
+        "atcham-crepin",
+        "luis",
+        "joris-jurgen",
+        "pupuce"
+      ],
+      "image": "/assets/personnages/chroniques/piege-a-grande-chaleur.webp",
+      "hero": "/assets/personnages/chroniques/piege-a-grande-chaleur-hero.webp",
+      "alt": "Kerubim et Indie dans le sauna piégé d’Atcham, sur un fond terre cuite.",
+      "story": "recits/piege-a-grande-chaleur.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
+    },
+    {
+      "slug": "au-revoir",
+      "title": "Au revoir",
+      "source": "Aux trésors de Kerubim, épisode 52",
+      "participants": [
+        "kerubim-crepin",
+        "simone",
+        "julie",
+        "luis",
+        "joris-jurgen",
+        "pupuce",
+        "crocosec",
+        "tortue-brutale",
+        "bash-squale",
+        "tatak",
+        "bob-de-bonta"
+      ],
+      "image": "/assets/personnages/chroniques/au-revoir.webp",
+      "hero": "/assets/personnages/chroniques/au-revoir-hero.webp",
+      "alt": "Simone fait ses adieux à Kerubim et Joris, sur un fond rose aurore.",
+      "story": "recits/au-revoir.html",
+      "work": {
+        "title": "Aux trésors de Kerubim",
+        "slug": "dofus-aux-tresors-kerubim"
+      }
     },
     {
       "slug": "goultard-z",
@@ -4047,6 +5393,274 @@
       "hero": "/assets/personnages/cartes/vil-smisse.webp",
       "alt": "Vil Smisse masqué, devant un décor de pierre et une lueur verte.",
       "story": "recits/un-morceau-de-temps-vole.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "le-fragment-qui-revait",
+      "title": "Le fragment qui rêvait",
+      "source": "DOFUS, Chaque chose en son temps et Cauchemars prémonitoires",
+      "participants": [
+        "draconiros",
+        "entropix",
+        "fraktale",
+        "doc-emiette-borgne",
+        "mage-ax",
+        "rodak-le-pagneul",
+        "silouate"
+      ],
+      "image": "/assets/personnages/cartes/draconiros.webp",
+      "hero": "/assets/personnages/cartes/draconiros.webp",
+      "alt": "Illustration de Draconiros.",
+      "story": "recits/le-fragment-qui-revait.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "les-pages-qui-s-effacent",
+      "title": "Les pages qui s’effacent",
+      "source": "DOFUS, Rêves translucides",
+      "participants": [
+        "draconiros",
+        "aurelia",
+        "maitre-hiboukin",
+        "maisial",
+        "martalo",
+        "entropix"
+      ],
+      "image": "/assets/personnages/cartes/draconiros.webp",
+      "hero": "/assets/personnages/cartes/draconiros.webp",
+      "alt": "Illustration de Draconiros.",
+      "story": "recits/les-pages-qui-s-effacent.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "ce-qui-repousse-apres-la-mort",
+      "title": "Ce qui repousse après la mort",
+      "source": "DOFUS, Mort et renouveau",
+      "participants": [
+        "corruption",
+        "kernuros"
+      ],
+      "image": "/assets/personnages/cartes/corruption.webp",
+      "hero": "/assets/personnages/cartes/corruption.webp",
+      "alt": "Illustration de Corruption.",
+      "story": "recits/ce-qui-repousse-apres-la-mort.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "une-adversaire-pour-guerre",
+      "title": "Une adversaire pour Guerre",
+      "source": "DOFUS, Voyage au bout de l’Externam",
+      "participants": [
+        "guerre",
+        "chevalier-de-l-automne",
+        "otomai",
+        "ralag-vivargent"
+      ],
+      "image": "/assets/personnages/cartes/guerre.webp",
+      "hero": "/assets/personnages/cartes/guerre.webp",
+      "alt": "Illustration de Guerre.",
+      "story": "recits/une-adversaire-pour-guerre.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "le-prix-de-la-balance",
+      "title": "Le prix de la Balance",
+      "source": "DOFUS, Avis de tempête",
+      "participants": [
+        "misere",
+        "mazaithe",
+        "cozaithe"
+      ],
+      "image": "/assets/personnages/cartes/misere.webp",
+      "hero": "/assets/personnages/cartes/misere.webp",
+      "alt": "Illustration de Misère.",
+      "story": "recits/le-prix-de-la-balance.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "la-memoire-des-douze",
+      "title": "La mémoire des Douze",
+      "source": "DOFUS, Une boîte pour les asservir tous",
+      "participants": [
+        "draconiros",
+        "servitude",
+        "martalo",
+        "pandora",
+        "dieu-xelor",
+        "bavdur"
+      ],
+      "image": "/assets/personnages/cartes/pandora.webp",
+      "hero": "/assets/personnages/cartes/pandora.webp",
+      "alt": "Illustration de Pandora.",
+      "story": "recits/la-memoire-des-douze.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "la-mort-ne-chevauchera-pas",
+      "title": "La Mort ne chevauchera pas",
+      "source": "DOFUS, L’avis de la Mort et La guerre de Cania n’aura pas lieu",
+      "participants": [
+        "maisial",
+        "thanatena",
+        "chabuz",
+        "hulos-spek",
+        "deverar"
+      ],
+      "image": "/assets/personnages/cartes/thanatena.webp",
+      "hero": "/assets/personnages/cartes/thanatena.webp",
+      "alt": "Illustration de Thanatena.",
+      "story": "recits/la-mort-ne-chevauchera-pas.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "le-pacte-desuni",
+      "title": "Le pacte désuni",
+      "source": "DOFUS, Prise de conscience",
+      "participants": [
+        "dieu-xelor",
+        "draconiros",
+        "olivie-frange",
+        "pandora",
+        "guerre",
+        "servitude",
+        "misere",
+        "corruption"
+      ],
+      "image": "/assets/groupes/cavaliers-eliocalypse.webp",
+      "hero": "/assets/groupes/cavaliers-eliocalypse.webp",
+      "alt": "Les quatre Cavaliers de l’Éliocalypse.",
+      "story": "recits/le-pacte-desuni.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "le-souffle-et-les-serments",
+      "title": "Le souffle et les serments",
+      "source": "DOFUS, En ce jardin qui nous unit et Par ce serment s’écrit le monde",
+      "participants": [
+        "imagirorukam",
+        "shodowa",
+        "tanukang-jei",
+        "silvosse"
+      ],
+      "image": "/assets/personnages/cartes/imagirorukam.webp",
+      "hero": "/assets/personnages/cartes/imagirorukam.webp",
+      "alt": "Illustration de Imagirorukam.",
+      "story": "recits/le-souffle-et-les-serments.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "le-nom-du-cauchemar",
+      "title": "Le nom du cauchemar",
+      "source": "DOFUS, Le début de la fin et La danse de la dissonance",
+      "participants": [
+        "draconiros",
+        "djaul",
+        "ilaster-kro-li",
+        "rimanda",
+        "hogion",
+        "kabahal"
+      ],
+      "image": "/assets/personnages/cartes/draconiros.webp",
+      "hero": "/assets/personnages/cartes/draconiros.webp",
+      "alt": "Illustration de Draconiros.",
+      "story": "recits/le-nom-du-cauchemar.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "celle-qui-se-souvenait",
+      "title": "Celle qui se souvenait",
+      "source": "DOFUS, Descendre aux cendres",
+      "participants": [
+        "bakujikera",
+        "draconiros",
+        "guerre",
+        "servitude",
+        "misere",
+        "corruption"
+      ],
+      "image": "/assets/groupes/cavaliers-eliocalypse.webp",
+      "hero": "/assets/groupes/cavaliers-eliocalypse.webp",
+      "alt": "Les quatre Cavaliers de l’Éliocalypse.",
+      "story": "recits/celle-qui-se-souvenait.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "le-songe-qu-il-fallut-garder",
+      "title": "Le songe qu’il fallut garder",
+      "source": "DOFUS, Les totems de Maïmane et Un héritage tourmenté",
+      "participants": [
+        "maimane",
+        "draconiros",
+        "entropix",
+        "ilaster-kro-li",
+        "guerre",
+        "servitude",
+        "misere",
+        "corruption"
+      ],
+      "image": "/assets/personnages/cartes/draconiros.webp",
+      "hero": "/assets/personnages/cartes/draconiros.webp",
+      "alt": "Illustration de Draconiros.",
+      "story": "recits/le-songe-qu-il-fallut-garder.html",
+      "work": {
+        "title": "DOFUS",
+        "slug": "dofus-mmo"
+      }
+    },
+    {
+      "slug": "l-heritage-face-au-desastre",
+      "title": "L’héritage face au désastre",
+      "source": "DOFUS, La graine de la révolte et Par l’héritage qui vous lie",
+      "participants": [
+        "nascherite",
+        "rathrosk",
+        "karon",
+        "gidrud",
+        "thorbjarn",
+        "fallanster",
+        "godefon-de-bouilloire",
+        "edgard-coeur-de-dragon"
+      ],
+      "image": "/assets/groupes/forgelances.webp",
+      "hero": "/assets/groupes/forgelances.webp",
+      "alt": "Illustration des Forgelances.",
+      "story": "recits/l-heritage-face-au-desastre.html",
       "work": {
         "title": "DOFUS",
         "slug": "dofus-mmo"

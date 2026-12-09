@@ -1,0 +1,47 @@
+{
+  "slug": "un-coupable-ideal",
+  "source": "DOFUS, Ankama — Quêtes d’alignement bontarien 71 à 74",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/un-coupable-ideal.html",
+    "https://www.dofuspourlesnoobs.com/un-peu-de-juge-hot.html",
+    "https://www.dofuspourlesnoobs.com/de-droles-de-temoins.html",
+    "https://www.dofuspourlesnoobs.com/sram-d-egoutant.html"
+  ],
+  "method": "Lecture des quatre guides Dofus pour les Noobs ; déroulement regroupé en une seule enquête, de l’arrestation de Trev au procès.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/amayiro.html",
+      "pages/personnages/danathor.html",
+      "pages/personnages",
+      "pages/histoire",
+      "pages/groupes",
+      "data/chroniques",
+      "data/lexique"
+    ],
+    "searches": [
+      "Trev",
+      "Pelsantery",
+      "Satirev",
+      "Nissacram",
+      "Gnerah",
+      "Ture Inge"
+    ],
+    "finding": "La rivalité entre Amayiro et Danathor est déjà exposée, mais pas l’enquête ni le procès de Trev. Les épisodes déjà racontés dans leurs biographies ne sont pas repris."
+  },
+  "editorialNotes": [
+    "L’innocence de Trev est d’abord présentée comme la conviction d’Amayiro. Le verdict dépend du joueur : les deux issues sont explicitement distinguées.",
+    "Danathor pousse à la condamnation ; le texte ne lui attribue pas l’organisation du piège.",
+    "Aucun aveu de Gnerah ni résultat de l’hypnose n’est inventé avant le procès.",
+    "Pas de dialogues inventés. Les récoltes, déplacements et tâches sans intérêt narratif sont condensés.",
+    "Deux sources publiques ; les quatre guides de la chaîne restent consignés ici."
+  ],
+  "illustration": {
+    "source": "assets/chroniques/un-coupable-ideal-amayiro-danathor.webp",
+    "references": [
+      "assets/personnages/cartes/amayiro.webp",
+      "assets/personnages/cartes/danathor.webp"
+    ],
+    "note": "Montage réalisé avec l’outil imagegen intégré à partir des deux visuels du site : Amayiro à gauche, Danathor à droite, sans texte ajouté.",
+    "prompt": "Use case: compositing. Create one clean widescreen 16:9 website chronicle illustration, high resolution. Input 1 is the existing Amayiro illustration, input 2 is the existing Danathor illustration. Assemble THESE EXACT TWO EXISTING CHARACTER ARTWORKS in a tasteful editorial montage, Amayiro on the LEFT and Danathor on the RIGHT, both large and equally readable at thumbnail size, heads in the upper half, upper-body framing. Preserve exactly their distinctive original faces, expressions, anatomy, costumes, poses, drawing style and accessories: Amayiro white beard and ponytail, red/cream armor holding sword; Danathor angular face, dark facial hair, tall black/gold headpiece with red jewel and hands joined. Do not redesign or reinterpret them. Keep both faces unobstructed. Blend the original blue background on the left into the original warm amber background on the right with a subtle dark central transition, no hard divider. Background simple and subordinate. It is a composite portrait illustrating political opposition, not a literal combat scene. No text, no lettering, no logos, no additional characters, no extra props, no AI-style extra detail. Aim for a faithful cut-and-place montage of supplied artwork."
+  }
+}

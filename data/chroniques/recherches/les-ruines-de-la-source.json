@@ -1,0 +1,48 @@
+{
+  "slug": "les-ruines-de-la-source",
+  "checkedAt": "2026-11-29",
+  "source": "DOFUS, Open Source",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/open-source.html"
+  ],
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16p6_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16p13_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16p16_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16p29_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16p31_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16p32_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16p42_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16p49_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16p51_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16p54_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16p58_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16p70_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16p73_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16p77_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16p85_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16p86_orig.jpg"
+  ],
+  "method": "Lecture du guide et des captures des dialogues du jeu. Récit original condensant les déplacements et privilégiant les découvertes, avec les incertitudes conservées.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/joris-jurgen.html",
+      "pages/histoire/histoire-la-source.html",
+      "data/chroniques/recits"
+    ],
+    "finding": "Le prologue publié se termine avant la traversée. L’exploration avec Joris, la rencontre de Tiama et ses visions ne sont pas encore racontées."
+  },
+  "editorialNotes": [
+    "Suite directe du Passage vers la Source : commence après les réglages du portail.",
+    "La scène dans le temple suit les dialogues : Tiama paraît encore endormie et communique mentalement.",
+    "Le golem du temple n’est pas confondu avec le gardien corrompu scellé dans le lac.",
+    "Aguabrial est évoqué dans les fresques et le passé de Tiama, sans ajout à sa page : il ne participe pas à cette exploration.",
+    "La branche du dialogue avec le Dofus Turquoise est retenue."
+  ],
+  "illustration": {
+    "file": "assets/histoire/illustrations/la-source.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Fresque existante, réutilisée sans retouche."
+  }
+}

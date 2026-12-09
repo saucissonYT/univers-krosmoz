@@ -1,0 +1,58 @@
+{
+  "slug": "la-prison-de-methee",
+  "checkedAt": "2026-11-29",
+  "source": "DOFUS — C’est dans la boîte",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/cest-dans-la-boicircte.html",
+    "https://www.dofuserie.com/quetes/c-est-dans-la-boite/"
+  ],
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9946594_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3882915_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8878901_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/5804134_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/5490061_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1564789_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1039552_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6594558_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7988679_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4603374_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9841657_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1759753_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/912249_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2276301_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1331678_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6261338_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4674653_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4321401_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8724020_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1014195_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6925491_orig.png"
+  ],
+  "method": "Lecture des guides, de la page de légende dans le Compendium et des dialogues d’Hypéria, Méthée et Olivie, ainsi que de la description de l’objet Symboles du Dodécariam.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/gein.html",
+      "pages/personnages/echo.html",
+      "pages/personnages/pandora.html",
+      "data/chroniques/recits"
+    ],
+    "finding": "Les fiches évoquent un artefact pouvant sceller les pouvoirs divins. La légende de Méthée, la page disparue et la rencontre d’Olivie auprès de la prison ne sont pas racontées."
+  },
+  "editorialNotes": [
+    "La légende est annoncée comme telle : le Compendium contient à la fois des histoires réelles et imaginaires.",
+    "L’existence de Méthée enchaînée est constatée, mais elle ne raconte rien au visiteur et ne lui remet aucun objet.",
+    "Le Dodécariam retient la mémoire divine ; ne pas confondre cette propriété précise avec une capacité générique ajoutée au récit.",
+    "Les symboles proviennent de la page tenue par Olivie, pas d’une libération de Méthée.",
+    "Le trouble d’Olivie et sa perception du regard sont rapportés comme son expérience, sans identifier l’entité ni anticiper son destin ultérieur.",
+    "Les déplacements et combats contre les chasseurs sont condensés.",
+    "Gein ne parle pas oralement.",
+    "Écho et Xélor sont liés à leurs pages mais ne sont pas ajoutés comme participants, car ils ne rencontrent pas l’aventurier dans cette quête."
+  ],
+  "illustration": {
+    "file": "assets/personnages/cartes/gein.webp",
+    "width": 1920,
+    "height": 1081,
+    "note": "Grand visuel existant de Gein, commanditaire de l’enquête, réutilisé sans retouche ni texte ajouté."
+  }
+}

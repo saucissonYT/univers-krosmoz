@@ -1,0 +1,21 @@
+{
+  "chronicle": "la-ceinture-ding-dong",
+  "episode": 36,
+  "consultation": "2026-11-25",
+  "references": [
+    "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2036%20-%20Subtitles.srt",
+    "https://watch.plex.tv/fr/show/dofus-the-treasures-of-kerubim/season/1/episode/36"
+  ],
+  "verification": "Sous-titres complets consultés. Formation commune de Kerubim et Indie, épreuve imposant l’entraide, victoire des deux élèves et ceinture avertissant des dangers. Les détails visuels du geste qui termine le combat ne sont pas inventés : le récit conserve seulement le résultat explicite. Le pari de Joris avec Simone encadre le souvenir. Maître Nabur n’a pas de fiche et reçoit une entrée de lexique. Aucun dialogue reproduit.",
+  "illustration": {
+    "page": "https://www.csfd.cz/film/592943-dofus-kerubovy-poklady/1005244-la-ceinture-ding-dong/galerie/",
+    "episode": 36,
+    "source": "https://image.pmgstatic.com/cache/resized/w936/files/images/film/photos/164/729/164729794_238c44.jpg",
+    "asset": "sources/la-ceinture-ding-dong-episode.jpg",
+    "palette": [
+      "#9395a8",
+      "#36394b"
+    ],
+    "description": "Image originale de l’épisode, avec un léger fondu coloré sur les bords. Dessins, poses et décor conservés. Exports agrandis, sans prétendre à une source HD native."
+  }
+}

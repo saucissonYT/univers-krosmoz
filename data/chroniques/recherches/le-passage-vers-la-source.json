@@ -1,0 +1,60 @@
+{
+  "slug": "le-passage-vers-la-source",
+  "source": "DOFUS — Saison Ivoire : Retour aux Sources (2026)",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/saison-ivoire.html",
+    "https://www.dofuserie.com/saison-ivoire-lumieres-de-la-source/"
+  ],
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w20_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w21_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w22_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w23_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w24_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w25_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w26_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w27_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w28_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w29_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w30_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w31_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w32_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w33_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w39_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w40_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w41_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w45_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w180_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w181_orig.jpg"
+  ],
+  "method": "Lecture des dialogues du jeu, de la confrontation initiale avec les dragons au dernier entretien avec Joris devant le portail. Guide complémentaire pour l’activation des colonnes.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/joris-jurgen.html",
+      "pages/personnages/dardondakal.html",
+      "pages/personnages/aguabrial.html",
+      "pages/personnages/ignemikhal.html",
+      "pages/personnages/aerafal.html",
+      "pages/personnages/terrakourial.html",
+      "pages/histoire/histoire-la-source.html",
+      "pages/histoire/dofus-mmo.html",
+      "data/chroniques/recits"
+    ],
+    "finding": "Les origines de la Source sont déjà exposées, mais le conseil des dragons, les colonnes retrouvées et les préparatifs du portail ne sont pas racontés."
+  },
+  "editorialNotes": [
+    "Les propositions de transport par les dragons et de téléportation viennent des choix de l’aventurier.",
+    "Aguabrial ne se souvient plus clairement de la menace d’origine ; ne pas en inventer la nature.",
+    "L’auspice est paraphrasé, sans retranscription intégrale.",
+    "Le souffle de Dardondakal est rapporté par Joris, sans ajouter une scène vue directement.",
+    "Amine est lié au lexique ; il n’apparaît pas dans les dialogues consultés.",
+    "La collecte des Lumières de la Source est condensée.",
+    "Le dénouement s’arrête aux derniers réglages du portail. La traversée relève de la saison Ébène, pas de cet épisode."
+  ],
+  "illustration": {
+    "file": "assets/histoire/illustrations/la-source.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Illustration existante de la fresque des six Dofus, réutilisée sans retouche ni texte ajouté."
+  }
+}

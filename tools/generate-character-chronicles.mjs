@@ -183,6 +183,18 @@ export function buildPublication(root = defaultRoot) {
   lexiconHtml = lexiconHtml.replace(/scripts\/lexique\.js\?v=[^" ]+/g, `scripts/lexique.js?v=${hash('scripts/lexique.js')}`);
   files.set(lexiconPage, lexiconHtml);
   files.set(manifest, JSON.stringify({pages:currentPages}, null, 2) + '\n');
+  const publicIndex = [...chronicles].sort(compareChronicles).flatMap(story => {
+    const id = story.participants.find(hasPage);
+    const page = story.work?.slug === groupedWorkSlug ? `histoire/${groupedWorkSlug}` : id && `personnages/${id}`;
+    if (!page) return [];
+    return [{
+      title: story.title,
+      source: story.source,
+      image: story.image,
+      href: `/pages/${page}?bio=complete&chronique=${story.slug}`
+    }];
+  });
+  files.set('data/chroniques/index-public.json', JSON.stringify(publicIndex, null, 2) + '\n');
   return files;
 }
 

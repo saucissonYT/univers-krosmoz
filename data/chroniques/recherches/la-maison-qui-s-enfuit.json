@@ -1,0 +1,31 @@
+{
+  "slug": "la-maison-qui-s-enfuit",
+  "source": "DOFUS, Ankama — Histoire de Zabelle, chapitres 3 et 4",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/deux-dofus-pour-trois-royaumes.html",
+    "https://www.dofuspourlesnoobs.com/la-maison-qui-s-enfuit.html"
+  ],
+  "method": "Lecture des deux guides de quête. Aucun visionnage en jeu revendiqué.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/kerubim-crepin.html",
+      "pages/personnages/joris-jurgen.html",
+      "pages/personnages/luis.html",
+      "pages/histoire/welsh-shedar.html",
+      "data/chroniques/recits"
+    ],
+    "finding": "L’épisode retenu ne figure pas dans les biographies et récits vérifiés."
+  },
+  "editorialNotes": [
+    "Le récit historique est distingué du témoignage du personnage. Le conditionnel du guide est conservé.",
+    "Aucune date, scène de poursuite, parole inventée ou identité de l’employée ajoutée.",
+    "Deux sources publiques ; lien vers la page de l’œuvre associée. Paragraphes continus.",
+    "Personnages sans fiche : entrées Zabelle et Cannelle. Les trois habitants et le dragon sont reliés à leurs fiches."
+  ],
+  "illustration": {
+    "source": "assets/personnages/LUIS.webp",
+    "width": 1920,
+    "height": 1080,
+    "note": "Visuel du personnage issu de l’animation, déjà présent sur le site, réutilisé intact à la demande de l’utilisateur pour remplacer le décor. Aucun personnage redessiné ni texte ajouté."
+  }
+}

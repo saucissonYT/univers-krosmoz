@@ -1,0 +1,51 @@
+{
+  "slug": "le-sommeil-du-venerable",
+  "checkedAt": "2026-11-29",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/la-proie-des-verites.html",
+    "https://www.dofuspourlesnoobs.com/devoir-de-reserve.html"
+  ],
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w61_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w62_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w65_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w66_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w68_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w70_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w72_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w74_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w75_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w80_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w81_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w82_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w88_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w89_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w90_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w96_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w106_orig.jpg"
+  ],
+  "method": "Lecture des deux guides et des captures de la confrontation avec Crâ et Kroketh. Le récit privilégie la révélation, l’ordalie et la distinction entre maintien du jugement et possibilité de clémence.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/deesse-cra.html",
+      "pages/personnages/dieu-osamodas.html",
+      "data/chroniques/recits"
+    ],
+    "finding": "Aucune occurrence d’Erenid Galeryl, Kroketh, du Vénérable Endormi ou de la pomme bleue dans les biographies concernées et les chroniques existantes."
+  },
+  "editorialNotes": [
+    "L’empoisonnement et la responsabilité d’Arctalante sont les allégations de l’esprit animal, pas des faits confirmés.",
+    "Kroketh est le Méryde et ancien Grand Veneur ; Erenid est le veneur transformé. Leurs identités restent distinctes.",
+    "Le Vénérable ne mange pas la pomme : la garde-chasse interrompt la tentative.",
+    "Crâ maintient la sentence après la victoire de l’aventurier ; elle autorise une démarche auprès d’Osamodas.",
+    "Le discours final de la prêtresse ouvre une perspective de clémence sans montrer une levée de peine ni le réveil du Vénérable.",
+    "Osamodas intervient par sa représentante, sans apparition dans les scènes : son nom renvoie à sa fiche mais la chronique est publiée sur celle de Crâ.",
+    "Les commissions de la pomme sont condensées, sans ajouter de scènes, de paroles directes ou de motif précis au châtiment."
+  ],
+  "illustration": {
+    "file": "assets/personnages/deesse-cra-banniere.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Grande bannière existante de Crâ, réutilisée sans modification."
+  }
+}

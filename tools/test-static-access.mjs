@@ -1,10 +1,11 @@
 import assert from "node:assert/strict";
 import { readdir, readFile } from "node:fs/promises";
+import { existsSync } from "node:fs";
 import { Writable } from "node:stream";
 import { finished } from "node:stream/promises";
 import { serveStatic } from "../lib/server/static.mjs";
 import { cleanRouteFiles } from "../lib/server/redirects.mjs";
-import { isLocalStaticRequest } from "../lib/server/static-access.mjs";
+import { isLocalMapPath, isLocalStaticRequest } from "../lib/server/static-access.mjs";
 
 async function request(path, { local = false, method = "HEAD", headers = {} } = {}) {
   let status;
@@ -55,6 +56,30 @@ for (const path of ["/tools/check-assets.mjs"]) {
   assert.equal((await request(path, { local: true })).status, 200, path);
 }
 assert.equal(isLocalStaticRequest({ headers: { host: "[::1]:3000" }, socket: { remoteAddress: "::1" } }), true);
+// La carte doit rester inaccessible en production, même si ses fichiers sont présents.
+const mapPaths = ["/carte", "/cartes", "/cartes.html", "/pages/cartes", "/pages/cartes.html",
+  "/atlas", "/carte-interactive.html", "/cartes-html/cartes", "/data/cartes-atlas.js",
+  "/scripts/cartes.js", "/scripts/cartes-art.js", "/styles/cartes.css", "/assets/cartes/monde-dofus-v2.png",
+  "/assets/..%2fpages/cartes.html", "/%63artes", "/PAGES/CARTES.HTML"];
+for (const path of mapPaths) {
+  for (const method of ["GET", "HEAD"]) {
+    assert.equal((await request(path, { method })).status, 404, path);
+    assert.equal((await request(path, { method, headers: { host: "localhost" } })).status, 404, path);
+  }
+}
+const originalEnv = process.env.NODE_ENV;
+try {
+  process.env.NODE_ENV = "production";
+  for (const path of mapPaths) assert.equal((await request(path, { local: true })).status, 404, path);
+} finally {
+  if (originalEnv === undefined) delete process.env.NODE_ENV;
+  else process.env.NODE_ENV = originalEnv;
+}
+if (existsSync("pages/cartes.html")) {
+  for (const path of ["/cartes", "/pages/cartes", "/data/cartes-atlas.js", "/scripts/cartes.js", "/styles/cartes.css"]) {
+    assert.equal((await request(path, { local: true })).status, 200, path);
+  }
+}
 assert.equal((await request('/%ZZ')).status, 400);
 for (const path of ["/", "/favicon.ico", "/robots.txt", "/sitemap.xml", "/pages/personnages/yugo", "/result:yugo", "/result/yugo", "/assets/necromonde.webp", "/styles/common.css?v=test", "/scripts/site-common.js", "/data/krosmoz-dle.json", "/data/games/krosmoz-quiz.csv"]) {
   assert.equal((await request(path)).status, 200, path);
@@ -76,6 +101,7 @@ async function checkPages(directory) {
     const file = directory + '/' + entry.name;
     if (entry.isDirectory()) await checkPages(file);
     else if (file.endsWith('.html')) {
+      if (isLocalMapPath('/' + file)) continue;
       const result = await request('/' + file.slice(0, -5));
       assert([200, 301].includes(result.status), file);
       pages++;

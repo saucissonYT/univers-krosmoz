@@ -1,0 +1,20 @@
+{
+  "chronicle": "chasse-a-truche",
+  "episode": 3,
+  "consultation": "2026-11-25",
+  "references": [
+    "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%203%20-%20Subtitles.srt",
+    "https://watch.plex.tv/fr/show/dofus-the-treasures-of-kerubim/season/1/episode/3"
+  ],
+  "verification": "Sous-titres complets consultés. Récit original sans reprise des dialogues. ",
+  "illustration": {
+    "page": "https://www.csfd.cz/film/592943-dofus-kerubovy-poklady/1005211-chasse-a-truche/galerie/",
+    "description": "Composition à partir du dessin original, cadré et fondu sur un fond coloré aux bords. Visages et poses conservés, sans génération de personnages. Les exports agrandis ne sont pas des sources HD natives.",
+    "source": "https://image.pmgstatic.com/cache/resized/w936/files/images/film/photos/162/410/162410355_71e64f.png",
+    "asset": "sources/chasse-a-truche.png",
+    "palette": [
+      "#bc8e25",
+      "#453519"
+    ]
+  }
+}

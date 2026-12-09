@@ -1,0 +1,11 @@
+Perform a restrained COLOR AND LIGHTING refinement of this exact illustration, optimized to remain readable as a small 265px-wide story card. Preserve the entire composition, line drawing, poses, proportions, faces and all objects. Do not redesign anything.
+
+The current image has an excessive uniform orange cast. Separate the visual planes:
+- Gralahad's armor and helmet: restore neutral silver and slightly cool slate-grey shadows, no salmon pink or copper color. Keep readable flat cartoon light/shadow shapes, reduce glossy white streaks and bright orange rim highlights. Metal should look like softly lit silver plate, not polished pink plastic. His face keeps its original skin color.
+- Background: slightly cooler muted grey-green wall panels and desaturated brown timber, with softer lower contrast. Keep it deliberately simple as it already is. The lantern remains a small warm amber accent rather than flooding everything with orange.
+- Kerubim: preserve all features, pose and pale yellow eyes; restore his fur toward warm ivory white instead of peach pink. Keep the green tunic. His chair remains golden mustard yellow, with more subdued highlights instead of neon yellow shine.
+- Baka: keep warm natural brown fur but reduce the saturated orange glow and bright rim-light somewhat, preserving his clear silhouette and exact face, tongue and pose.
+- The plume stays ivory white with soft neutral shading. The axe remains silver, behind Baka.
+
+Aim for balanced warm characters against a subtly cooler background, clean matte 2D illustrated shading, fewer glossy highlights, better separation of yellow chair, silver armor and brown bear at thumbnail size. This is a moderate correction, not a cold blue filter, night scene, gloomy desaturation or a style replacement.
+Preserve Kerubim seated in the yellow chair at left, massive Gralahad center, Baka right, Luis's white eye/purple surround above the rear doorway, the stair-free simplified room and hanging skeleton. Do not add details, wrinkles, extra objects, text, blur or change framing. Same 16:9 composition.

@@ -1,0 +1,55 @@
+{
+  "slug": "le-faux-gein",
+  "checkedAt": "2026-11-29",
+  "source": "DOFUS — S’emparer des commandes",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/semparer-des-commandes.html",
+    "https://www.dofuserie.com/quetes/s-emparer-des-commandes/"
+  ],
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6677112_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7741467_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9127980_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1580291_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6777791_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6217967_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6340820_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/541568_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9174680_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3593376_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3109693_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8684573_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2696030_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9911931_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1373359_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7483895_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/113559_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6989351_orig.png"
+  ],
+  "method": "Lecture des guides et des captures des dialogues du jeu, dont les deux pages des rapports d’espionnage et la révélation de la Reine sous son déguisement.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/gein.html",
+      "pages/personnages/reine-des-voleurs.html",
+      "pages/personnages/echo.html",
+      "data/chroniques/recits"
+    ],
+    "finding": "Les biographies présentent le conflit entre Gein et l’Explorancienne. Ni le faux Gein, ni les vols successifs, ni la copie remise par la Reine, ni les méthodes détaillées dans ces rapports ne font l’objet d’un récit existant."
+  },
+  "editorialNotes": [
+    "Gein communique par billets : aucun dialogue oral ne lui est attribué.",
+    "La Reine révèle que les Smisse offrent une forte somme ; ne pas affirmer qu’Écho a commandité le vol.",
+    "Al Capote provoque la bagarre pour obtenir l’arrestation de San Tress, conformément au dialogue final.",
+    "Le Râtelier Gris est un voleur identifiable, pas un nom inventé pour une organisation.",
+    "La Reine conserve les originaux et remet une copie préparée par des faussaires.",
+    "Les rapports sont paraphrasés : surveillance, diversion de Qiu, falsification des résultats, agent infiltré auprès du chercheur.",
+    "Écho et le major Qiu sont liés à leurs fiches mais restent hors des participants : ils sont le sujet de documents et n’apparaissent pas dans l’action.",
+    "Colonel Oneuil utilise son entrée de lexique existante. Les intermédiaires sans rôle central sont désignés par leur fonction pour alléger la poursuite."
+  ],
+  "illustration": {
+    "file": "assets/personnages/cartes/gein.webp",
+    "width": 1920,
+    "height": 1081,
+    "note": "Illustration existante de Gein, réutilisée sans retouche ni inscription ajoutée."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "chronicle": "le-proces",
+  "episode": 42,
+  "consultation": "2026-11-25",
+  "references": [
+    "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2042%20-%20Subtitles.srt",
+    "https://tv.apple.com/be/episode/le-proces/umc.cmc.1p9di3jorz0yqaik45jr4ffqd?l=fr"
+  ],
+  "verification": "Sous-titres complets consultés. Le récit distingue la plaidoirie embellie de Kerubim de la correction apportée par ses compagnons : acquittement obtenu avec une croisière, condamnation de Kerubim pour outrage, puis évasion organisée par les trois amis. Aucun dialogue reproduit. Orthographe Kanigroo retenue d’après les crédits de distribution, malgré Kanigrou dans le synopsis et les sous-titres. Référence publique limitée à l’œuvre et à l’épisode, avec lien interne généré.",
+  "illustration": {
+    "page": "https://www.csfd.cz/film/592943-dofus-kerubovy-poklady/1005250-le-proces/galerie/",
+    "episode": 42,
+    "source": "https://image.pmgstatic.com/cache/resized/w936/files/images/film/photos/167/549/167549230_ei68ts.jpg",
+    "asset": "sources/le-proces-episode.jpg",
+    "palette": [
+      "#b28262",
+      "#493323"
+    ],
+    "description": "Image originale de l’épisode, avec un léger fondu coloré sur les bords. Dessins, poses et décor conservés. Exports agrandis, sans prétendre à une source HD native."
+  }
+}

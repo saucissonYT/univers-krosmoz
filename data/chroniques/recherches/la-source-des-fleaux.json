@@ -1,0 +1,48 @@
+{
+  "slug": "la-source-des-fleaux",
+  "checkedAt": "2026-11-29",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/la-source-de-tous-les-maux.html"
+  ],
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3t19_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3t34_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3t37_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3t54_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3t121_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3t148_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3t152_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3t155_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3t158_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3t161_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3t164_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3t169_orig.jpg"
+  ],
+  "method": "Lecture du guide et des captures de dialogue de Joullier, Martalo, Qiu, Rynwi, de chacun des quatre Cavaliers et de l’Envoyée de Xélor. Les déplacements et la réparation sont condensés ; le dénouement repose sur les propos et les effets des Cavaliers.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/servitude.html",
+      "pages/personnages/guerre.html",
+      "pages/personnages/misere.html",
+      "pages/personnages/corruption.html",
+      "pages/personnages/major-qiu.html",
+      "data/chroniques/recits"
+    ],
+    "finding": "L’expédition de Joullier et la confrontation autour de la sphère ne sont pas racontées dans ces biographies ni dans les chroniques existantes."
+  },
+  "editorialNotes": [
+    "Les scènes du sanctuaire appartiennent au futur ravagé ; l’enquête auprès de Qiu et Rynwi revient à l’Âge des Dofus.",
+    "La certitude d’une domination éternelle reste le discours de Servitude, pas une conclusion absolue du narrateur.",
+    "Aucune destruction du pacte ni victoire contre les quatre Cavaliers n’est inventée.",
+    "La disparition de l’Eliocalypse n’est pas annoncée : Martalo distingue les ravages déjà survenus de l’avenir encore possible.",
+    "Xélor et Harebourg sont seulement évoqués, liés à leurs fiches sans publication sur celles-ci.",
+    "Qiu participe à l’enquête : la chronique est aussi publiée sur sa fiche, conformément au partage par participants.",
+    "Les achats, recettes et quantités de ressources sont condensés."
+  ],
+  "illustration": {
+    "file": "assets/groupes/cavaliers-eliocalypse.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Visuel existant des quatre Cavaliers, réutilisé sans retouche ni texte ajouté."
+  }
+}

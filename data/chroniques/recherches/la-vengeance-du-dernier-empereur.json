@@ -1,0 +1,34 @@
+{
+  "slug": "la-vengeance-du-dernier-empereur",
+  "source": "DOFUS — La vengeance du dernier empereur",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/la-vengeance-du-dernier-empereur.html",
+    "https://www.dofuserie.com/quetes/la-vengeance-du-dernier-empereur/"
+  ],
+  "crossReferences": [
+    "https://guidedofus.com/v2/la-vengeance-du-dernier-empereur"
+  ],
+  "method": "Lecture croisée des guides ; aucun parcours en jeu revendiqué.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages",
+      "pages/histoire",
+      "pages/regions",
+      "data/chroniques/recits"
+    ],
+    "finding": "La biographie de Rathrosk évoque la guerre contre le Saigneur de Jade. La traque ultérieure de Bulak et le marché avec le fantôme ne sont pas racontés."
+  },
+  "editorialNotes": [
+    "La possession est présentée comme le témoignage de Crocahualpa.",
+    "Crocoburio ne ressuscite pas dans cet épisode ; seule la piste de son œuf est révélée.",
+    "Rathrosk apparaît uniquement dans le souvenir de la bataille, avec un lien vers sa fiche.",
+    "Rushu agit par ses serviteurs ; Mériana reçoit le rapport final.",
+    "Aucun dialogue inventé, ni affirmation sur le sort du Iop après la capture."
+  ],
+  "illustration": {
+    "file": "assets/personnages/cartes/grougalorasalar.webp",
+    "width": 540,
+    "height": 760,
+    "note": "Portrait existant du Dragon Noir, sans retouche."
+  }
+}

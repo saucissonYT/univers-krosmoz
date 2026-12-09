@@ -1,0 +1,206 @@
+{
+  "checkedAt": "2026-12-01",
+  "method": "Lecture des guides de quêtes cités ; aucun parcours en jeu ni contrôle de captures de dialogue revendiqué.",
+  "scope": "Cycle narratif de l’Éliocalypse, prolongé par l’héritage des Forgelances. Les épisodes déjà publiés sont conservés.",
+  "existing": [
+    "la-source-des-fleaux",
+    "le-medaillon-de-l-entretemps",
+    "le-serment-des-sept"
+  ],
+  "editorialNotes": [
+    "Senga Egrab est relié à son entrée de lexique existante. Aucune assimilation non établie au Dieu mort.",
+    "Le guide Rêves translucides présente les variantes Enga Egrab et Enga Egrabe ; la graphie Senga Egrab est conservée comme dans les quêtes ultérieures et le lexique.",
+    "Les épisodes des domaines des Cavaliers se déroulent dans le futur ravagé. Les déplacements vers le présent ou le passé sont signalés.",
+    "La boîte à douze faces appartient au projet Méthée ; la rencontre avec Pandora et Xélor se déroule dans le passé par rapport au futur de Servitude.",
+    "Les ambitions, accusations et souvenirs rapportés par Helzbeth restent attribués à Helzbeth.",
+    "La rupture du pacte et la fin du paradoxe ne suppriment pas l’Éliocalypse ni les Cavaliers.",
+    "Le rassemblement des Forgelances prolonge les mêmes thèmes et menaces ; aucune bataille commune inventée entre les Sept et les quatre Cavaliers.",
+    "Le récit déjà publié du Serment des Sept conserve le dénouement d’Heimër et les interventions de Namuna et Ilyzaelle.",
+    "Illustrations existantes réutilisées sans retouche. Chaque récit garde une ou deux sources publiques et la présentation en paragraphes."
+  ],
+  "chronicles": [
+    {
+      "slug": "le-fragment-qui-revait",
+      "references": [
+        "https://www.dofuspourlesnoobs.com/chaque-chose-en-son-temps.html",
+        "https://www.dofuspourlesnoobs.com/cauchemars-premonitoires.html"
+      ],
+      "participants": [
+        "draconiros",
+        "entropix",
+        "fraktale",
+        "doc-emiette-borgne",
+        "mage-ax",
+        "rodak-le-pagneul",
+        "silouate"
+      ]
+    },
+    {
+      "slug": "les-pages-qui-s-effacent",
+      "references": [
+        "https://www.dofuspourlesnoobs.com/reves-translucides.html"
+      ],
+      "participants": [
+        "draconiros",
+        "aurelia",
+        "maitre-hiboukin",
+        "maisial",
+        "martalo",
+        "entropix"
+      ]
+    },
+    {
+      "slug": "ce-qui-repousse-apres-la-mort",
+      "references": [
+        "https://www.dofuspourlesnoobs.com/mort-et-renouveau.html"
+      ],
+      "participants": [
+        "corruption",
+        "kernuros"
+      ]
+    },
+    {
+      "slug": "une-adversaire-pour-guerre",
+      "references": [
+        "https://www.dofuspourlesnoobs.com/voyage-au-bout-de-l-externam.html"
+      ],
+      "participants": [
+        "guerre",
+        "chevalier-de-l-automne",
+        "otomai",
+        "ralag-vivargent"
+      ]
+    },
+    {
+      "slug": "le-prix-de-la-balance",
+      "references": [
+        "https://www.dofuspourlesnoobs.com/avis-de-tempete.html"
+      ],
+      "participants": [
+        "misere",
+        "mazaithe",
+        "cozaithe"
+      ]
+    },
+    {
+      "slug": "la-memoire-des-douze",
+      "references": [
+        "https://www.dofuspourlesnoobs.com/une-boite-pour-les-asservir-tous.html"
+      ],
+      "participants": [
+        "draconiros",
+        "servitude",
+        "martalo",
+        "pandora",
+        "dieu-xelor",
+        "bavdur"
+      ]
+    },
+    {
+      "slug": "la-mort-ne-chevauchera-pas",
+      "references": [
+        "https://www.dofuspourlesnoobs.com/l-avis-de-la-mort.html",
+        "https://www.dofuspourlesnoobs.com/la-guerre-de-cania-n-aura-pas-lieu.html"
+      ],
+      "participants": [
+        "maisial",
+        "thanatena",
+        "chabuz",
+        "hulos-spek",
+        "deverar"
+      ]
+    },
+    {
+      "slug": "le-pacte-desuni",
+      "references": [
+        "https://www.dofuspourlesnoobs.com/prise-de-conscience.html"
+      ],
+      "participants": [
+        "dieu-xelor",
+        "draconiros",
+        "olivie-frange",
+        "pandora",
+        "guerre",
+        "servitude",
+        "misere",
+        "corruption"
+      ]
+    },
+    {
+      "slug": "le-souffle-et-les-serments",
+      "references": [
+        "https://www.dofuspourlesnoobs.com/en-ce-jardin-qui-nous-unit.html",
+        "https://www.dofuspourlesnoobs.com/par-ce-serment-s-ecrit-le-monde.html"
+      ],
+      "participants": [
+        "imagirorukam",
+        "shodowa",
+        "tanukang-jei",
+        "silvosse"
+      ]
+    },
+    {
+      "slug": "le-nom-du-cauchemar",
+      "references": [
+        "https://www.dofuspourlesnoobs.com/le-debut-de-la-fin.html",
+        "https://www.dofuspourlesnoobs.com/la-danse-de-la-dissonance.html"
+      ],
+      "participants": [
+        "draconiros",
+        "djaul",
+        "ilaster-kro-li",
+        "rimanda",
+        "hogion",
+        "kabahal"
+      ]
+    },
+    {
+      "slug": "celle-qui-se-souvenait",
+      "references": [
+        "https://www.dofuspourlesnoobs.com/descendre-aux-cendres.html"
+      ],
+      "participants": [
+        "bakujikera",
+        "draconiros",
+        "guerre",
+        "servitude",
+        "misere",
+        "corruption"
+      ]
+    },
+    {
+      "slug": "le-songe-qu-il-fallut-garder",
+      "references": [
+        "https://www.dofuspourlesnoobs.com/les-totems-de-maimane.html",
+        "https://www.dofuspourlesnoobs.com/un-heritage-tourmente.html"
+      ],
+      "participants": [
+        "maimane",
+        "draconiros",
+        "entropix",
+        "ilaster-kro-li",
+        "guerre",
+        "servitude",
+        "misere",
+        "corruption"
+      ]
+    },
+    {
+      "slug": "l-heritage-face-au-desastre",
+      "references": [
+        "https://www.dofuspourlesnoobs.com/la-graine-de-la-revolte.html",
+        "https://www.dofuspourlesnoobs.com/par-l-heritage-qui-vous-lie.html"
+      ],
+      "participants": [
+        "nascherite",
+        "rathrosk",
+        "karon",
+        "gidrud",
+        "thorbjarn",
+        "fallanster",
+        "godefon-de-bouilloire",
+        "edgard-coeur-de-dragon"
+      ]
+    }
+  ]
+}

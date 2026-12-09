@@ -4,6 +4,7 @@ import path from "node:path";
 const root = process.cwd();
 const charactersDir = path.join(root, "pages", "personnages");
 const outputFile = path.join(root, "data", "krosmoz-dle.json");
+const existingCharacters = new Map((fs.existsSync(outputFile) ? JSON.parse(fs.readFileSync(outputFile, "utf8")) : []).map(character => [character.slug, character]));
 
 const fixMojibake = (value = "") => {
   if (!/[ÃÂ]/.test(value)) return value;
@@ -90,16 +91,18 @@ for (const file of files) {
     }
   }
 
+  const existing = existingCharacters.get(path.basename(file, ".html"));
   characters.push({
+    ...existing,
     slug: path.basename(file, ".html"),
     nom,
     image,
     lien: `/pages/personnages/${path.basename(file, ".html")}`,
-    sexe: "Inconnu",
+    sexe: normalizeUnknown(info["sexe"] ?? existing?.sexe),
     classe: normalizeUnknown(info["classe"]),
     role: normalizeUnknown(info["rôle"] ?? info["role"]),
     groupe: splitMulti(info["groupe"]),
-    origine: "Inconnu",
+    ...(existing?.region ? {} : { origine: existing?.origine ?? "Inconnu" }),
     univers: splitMulti(info["apparitions"] ?? info["univers"])
   });
 }

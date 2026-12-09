@@ -1,0 +1,45 @@
+{
+  "slug": "le-prix-d-une-trahison",
+  "source": "DOFUS, Ankama — Quêtes d’alignement brâkmarien 44 à 49",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/rencontre-du-premier-type.html",
+    "https://www.dofuspourlesnoobs.com/joyau-ze-fecircte.html",
+    "https://www.dofuspourlesnoobs.com/le-cristal-de-kain-dharyn.html",
+    "https://www.dofuspourlesnoobs.com/cambriolage.html",
+    "https://www.dofuspourlesnoobs.com/livraison-rapide.html",
+    "https://www.dofuspourlesnoobs.com/le-moment-de-veacuteriteacute.html"
+  ],
+  "crossReference": "https://www.dofuserie.com/quetes/le-moment-de-verite/",
+  "method": "Lecture des guides de la chaîne, du refus initial de Xephirès à la révélation finale d’Oto. Le dénouement a également été recoupé avec le guide Dofuserie.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/oto-mustam.html",
+      "pages",
+      "data/chroniques/recits",
+      "data/lexique"
+    ],
+    "searches": [
+      "Xephir",
+      "Milone",
+      "Kain Dharyn",
+      "Pandalida",
+      "Sabine",
+      "Starky",
+      "Starsky"
+    ],
+    "finding": "La biographie décrit la brutalité et la corruption d’Oto, mais ne raconte pas cette affaire. Aucun récit de la chaîne trouvé dans les pages ou les chroniques existantes."
+  },
+  "editorialNotes": [
+    "Titre éditorial regroupant une chaîne de quêtes ; ce n’est pas le titre d’une quête du jeu.",
+    "Le projet de vendre le joyau et de se débarrasser de Xephirès et Milone est annoncé par Oto. Leur mort et la vente ne sont pas présentées comme accomplies.",
+    "Le cristal est remis par Starky en échange de la liberté de Sabine ; aucune scène de libération non documentée n’est ajoutée.",
+    "La branche où le joueur défend Milone contre les voleurs est retenue ; le guide permet également de fuir ce combat.",
+    "Le garde et les intermédiaires mineurs restent anonymes dans le récit. Aucun dialogue, motif secret ou scène nouvelle n’est inventé.",
+    "Les collectes répétitives sont condensées ; aucun récit indépendant du Puits sans fond n’est ajouté.",
+    "Deux sources publiques, tous les guides intermédiaires conservés dans ce dossier."
+  ],
+  "illustration": {
+    "source": "assets/personnages/cartes/oto-mustam.webp",
+    "note": "Visuel existant d’Oto Mustam réutilisé sans modification et sans écriture ajoutée."
+  }
+}

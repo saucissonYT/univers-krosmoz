@@ -1,0 +1,47 @@
+{
+  "slug": "l-empreinte-de-l-enfer",
+  "checkedAt": "2026-11-29",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/au-detour-d-un-reve-perdu.html"
+  ],
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6y2fixed_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6y13_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6y27_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6y57_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6y62_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6y82_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6y44_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6y70_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6y76_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6y80_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6y89_orig.jpg"
+  ],
+  "method": "Lecture du guide et des captures des dialogues. Vérification des variantes de départ et de la manifestation appelée Rage de Médoroziam.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/deesse-sacrieur.html",
+      "pages/personnages/dark-vlad.html",
+      "pages/personnages/draconiros.html",
+      "pages/personnages/medoroziam.html",
+      "data/chroniques/recits"
+    ],
+    "finding": "Les biographies ne racontent pas cette enquête du gardien des Dofus, sa rencontre avec Sacrieur puis la Rage de Médoroziam. Le médaillon de l’entretemps raconte un épisode ultérieur distinct."
+  },
+  "editorialNotes": [
+    "Le guide initial demeure anonyme pour conserver les variantes Mériana, Rimanda, Djaul, Nordes, Septange et Rathrosk.",
+    "Aucun choix de camp n’est présenté comme universel.",
+    "La Mère des Onigoris, la Mère des Douleurs et la Mère des Ravageurs ne sont pas arbitrairement confondues.",
+    "L’allégeance à Rushu est un soupçon de Sacrieur, pas un fait établi par le narrateur.",
+    "La Rage de Médoroziam est présentée comme une manifestation de la part d’ombre de Dark Vlad.",
+    "Le récit ne dévoile pas prématurément l’identité révélée dans Entretemps, une renaissance.",
+    "Rushu est mentionné et lié à sa fiche mais ne participe pas directement.",
+    "Aucune parole directe inventée."
+  ],
+  "illustration": {
+    "file": "assets/personnages/deesse-sacrieur.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Illustration existante de Sacrieur, réutilisée sans texte ajouté."
+  }
+}

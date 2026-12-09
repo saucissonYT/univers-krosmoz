@@ -1,0 +1,20 @@
+{
+  "chronicle": "la-pause",
+  "episode": 31,
+  "consultation": "2026-11-25",
+  "references": [
+    "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2031%20-%20Subtitles.srt"
+  ],
+  "verification": "Sous-titres complets consultés, ouverture et dénouement compris. Nella identifiée comme la compagne d’Indie à cette époque. Aucun dialogue reproduit. La référence affichée reste limitée à l’œuvre et à l’épisode, avec lien interne généré.",
+  "illustration": {
+    "page": "https://www.csfd.cz/film/592943-dofus-kerubovy-poklady/1005239-la-pause/galerie/",
+    "episode": 31,
+    "source": "https://image.pmgstatic.com/cache/resized/w936/files/images/film/photos/167/549/167549192_k2n5a1.jpg",
+    "asset": "sources/la-pause-episode.jpg",
+    "palette": [
+      "#618c95",
+      "#253e4e"
+    ],
+    "description": "Image originale de l’épisode, avec un léger fondu coloré sur les bords. Dessins, poses et décor conservés. Exports agrandis, sans prétendre à une source HD native."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "chronicle": "bienvenue-chez-l-yechti",
+  "episode": 5,
+  "consultation": "2026-11-25",
+  "references": [
+    "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%205%20-%20Subtitles.srt",
+    "https://watch.plex.tv/fr/show/dofus-the-treasures-of-kerubim/season/1/episode/5"
+  ],
+  "verification": "Sous-titres complets consultés. Récit original sans reprise des dialogues. ",
+  "illustration": {
+    "page": "https://www.csfd.cz/film/592943-dofus-kerubovy-poklady/1005213-bienvenue-chez-l-yechti/galerie/",
+    "description": "Composition à partir du dessin original, cadré et fondu sur un fond coloré aux bords. Visages et poses conservés, sans génération de personnages. Les exports agrandis ne sont pas des sources HD natives.",
+    "source": "https://image.pmgstatic.com/cache/resized/w936/files/images/film/photos/162/410/162410364_5bb4c8.png",
+    "asset": "sources/bienvenue-chez-l-yechti.png",
+    "palette": [
+      "#6e9cae",
+      "#1c3345"
+    ]
+  }
+}

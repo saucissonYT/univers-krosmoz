@@ -1,0 +1,4 @@
+/* Espacer les chroniques des œuvres proposées juste en dessous. */
+body.dofus-aux-tresors-kerubim-page.history-immersive-page .character-chronicles {
+  margin-bottom: clamp(3rem, 5vw, 5rem);
+}

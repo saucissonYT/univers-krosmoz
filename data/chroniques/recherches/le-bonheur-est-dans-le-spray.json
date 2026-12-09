@@ -1,0 +1,52 @@
+{
+  "slug": "le-bonheur-est-dans-le-spray",
+  "source": "DOFUS — Le bonheur est dans le spray",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/le-bonheur-est-dans-le-spray.html",
+    "https://dofus.jeuxonline.info/article/14284/quetes-dofus-ivoire"
+  ],
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/17_37_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/18_36_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/20_36_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/27_36_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/33_27_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/34_29_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/35_29_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/52_12_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/53_16_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/54_13_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/62_12_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/74_6_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/97_3_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/106_2_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/110_2_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/112_4_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/113_1_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/114_orig.jpg"
+  ],
+  "method": "Guides recoupés et lecture des captures des dialogues du jeu, notamment des chasseurs, de Compère Tifoux et de Rainikrone.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/coqueline.html",
+      "data/chroniques/recits",
+      "pages/histoire",
+      "pages/regions"
+    ],
+    "finding": "La biographie évoque Nimotopia et sa protection, sans raconter l’empoisonnement de Rainikrone ni l’enquête sur les Compères."
+  },
+  "editorialNotes": [
+    "Coqueline oriente l’enquête ; ne pas lui attribuer les combats ou la préparation du remède.",
+    "Le comte Razof est le destinataire prévu de la capture, pas un personnage rencontré dans cette quête. Son nom est lié au lexique sans l’ajouter aux participants.",
+    "La collecte des ingrédients et l’épreuve tactique sont condensées.",
+    "La part de bonheur est une part de tarte magique, explicitement montrée et décrite dans le jeu.",
+    "La remise à Clothurde ne ressuscite pas immédiatement Dardondakal.",
+    "Aucun dialogue inventé."
+  ],
+  "illustration": {
+    "file": "assets/regions/nimotopia/nimotopia.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Grande illustration du paysage de Nimotopia déjà présente dans le site, réutilisée sans texte ni retouche."
+  }
+}

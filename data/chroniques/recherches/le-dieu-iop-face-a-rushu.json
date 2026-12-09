@@ -1,0 +1,40 @@
+{
+  "chronicle": "le-dieu-iop-face-a-rushu",
+  "verifiedOn": "2026-11-26",
+  "source": {
+    "title": "Wakfu — saison 2, épisodes 24 à 26",
+    "publisher": "Ankama",
+    "officialEpisodes": ["https://www.youtube.com/watch?v=61pQQmEnb3Q", "https://www.youtube.com/watch?v=8rb04TlHRxc"],
+    "transcripts": [
+      "https://subslikescript.com/series/Wakfu-1807824/season-2/episode-24-Phaeris_le_puissant",
+      "https://subslikescript.com/series/Wakfu-1807824/season-2/episode-25-La_dimension_blanche",
+      "https://subslikescript.com/series/Wakfu-1807824/season-2/episode-26-Le_peuple_Eliatrope"
+    ],
+    "distributor": "https://www.canalplus.com/jeunesse/wakfu/h/4443557_40099/saison-2/",
+    "note": "Lecture des dialogues des trois épisodes, centrée sur le fil Goultard, Tristepin, Rubilax et Rushu. Les fiches du diffuseur et les mises en ligne officielles confirment les titres et le contexte. Citation publique unique de l’œuvre ; aucun wiki ou site de lore utilisé comme source du récit."
+  },
+  "verifiedFacts": [
+    "Épisode 24 : Tristepin choisit Rushu malgré les avertissements de Rubilax ; le roi menace d’effacer le démon et son gardien.",
+    "Goultard arrive, rappelle le pacte entre les mondes ; Rushu invoque l’intrusion préalable des héros dans la Shukrute.",
+    "Épisode 25 : Goultard et Tristepin combattent ensemble ; Evangelyne rejoint le groupe. Rubilax décrit Rushu comme l’égal d’un dieu.",
+    "Rushu prend sa véritable forme et rappelle que Goultard avait été aidé par un dieu lors de leur précédent duel.",
+    "Épisode 26 : Rushu reconnaît en Goultard le nouveau dieu Iop, ce que Goultard confirme. Le portail rétrécit.",
+    "Rushu appelle ses Shushus à lui ; Tristepin retourne aider son maître malgré l’avertissement d’Evangelyne.",
+    "Rubilax répond à l’accusation de trahison en rappelant que les siens l’ont livré aux Pirashus.",
+    "Goultard impose le retour de Rushu dans son monde, refuse que Tristepin les suive et l’appelle papa. Tristepin interroge ensuite Evangelyne sur ce mot sans comprendre sa portée."
+  ],
+  "editorialChoices": [
+    "Le dieu Iop face à Rushu est un titre éditorial.",
+    "Récit continu centré sur le duel ; l’affrontement Yugo-Qilby et la bataille navale ne sont évoqués que pour le contexte.",
+    "Cinq participants actifs : Goultard, Rushu, Tristepin, Rubilax et Evangelyne. Qilby est lié dans le texte sans attribution de cette chronique consacrée au duel.",
+    "Ne pas annoncer la mort de Rushu : il est renvoyé dans la Shukrute avec Goultard.",
+    "Ne pas expliquer la réincarnation de Tristepin au-delà de ce que révèle cette fin de saison."
+  ],
+  "illustration": {
+    "source": "https://www.youtube.com/watch?v=Q7OGWlw0jMI",
+    "image": "https://i.ytimg.com/vi/Q7OGWlw0jMI/maxresdefault.jpg",
+    "sourceAsset": "assets/personnages/chroniques/sources/le-dieu-iop-face-a-rushu.jpg",
+    "description": "Photogramme de l’arrivée de Goultard dans la séquence du combat, repris comme miniature d’un montage. Image de la série sans texte ni sous-titres, sans génération ou modification des personnages. Export du bandeau en 1920×1080 sans prétendre à une source native HD."
+  },
+  "workLink": "wakfu-saison-2"
+}

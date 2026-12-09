@@ -1,0 +1,46 @@
+{
+  "slug": "un-refuge-dans-le-reve",
+  "checkedAt": "2026-11-29",
+  "source": "DOFUS — La bête au bois dormant",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/la-bete-au-bois-dormant.html",
+    "https://www.dofuserie.com/quetes/la-bete-au-bois-dormant/"
+  ],
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9b13_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9b43_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9b67_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9b70_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9b86_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9b87_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9b91_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9b500_orig.jpg"
+  ],
+  "method": "Consultation des deux guides et des captures du jeu : entrée dans le rêve, rencontre de Crâ, Vieux moussu, prison, apparition de Terrakourial et présence finale du Rêve de la Reine.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/terrakourial.html",
+      "pages/personnages/draconiros.html",
+      "pages/personnages/deesse-cra.html",
+      "pages/personnages/rathrosk.html",
+      "data/chroniques/recits"
+    ],
+    "finding": "La biographie de Terrakourial raconte les anciens massacres, le combat et le scellement. La chronique ne les développe pas à nouveau : elle suit l’enquête actuelle, le souvenir incomplet et les retrouvailles débouchant sur le refuge onirique."
+  },
+  "editorialNotes": [
+    "Aucun dialogue inventé ni discours direct repris.",
+    "Le souvenir initial est présenté comme un rêve incomplet.",
+    "Le passé violent est condensé en un rappel nécessaire, sans rejouer l’affrontement déjà présent dans la biographie.",
+    "Le sceau reste intact : le Rêve de la Reine rejoint le dragon, pas une libération physique.",
+    "L’hostilité finale de la Reine est conservée ; aucune rédemption ou réconciliation totale n’est affirmée.",
+    "Draconiros et Crâ participent directement à l’enquête et partagent donc la chronique.",
+    "Rathrosk, évoqué seulement dans les faits anciens, n’est pas ajouté comme participant.",
+    "L’apparition facultative d’Hécate et l’avertissement concernant Médoroziam sont hors du récit centré sur ces retrouvailles."
+  ],
+  "illustration": {
+    "file": "assets/personnages/TERRAKOURIAL.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Grand visuel existant de Terrakourial, réutilisé sans retouche ni texte ajouté."
+  }
+}

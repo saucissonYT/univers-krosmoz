@@ -1,0 +1,21 @@
+{
+  "chronicle": "indie",
+  "episode": 47,
+  "consultation": "2026-11-25",
+  "references": [
+    "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2047%20-%20Subtitles.srt",
+    "https://www.programme-television.org/type/series/animation/dofus-aux-tresors-de-kerubim-95765513/saison-66326925"
+  ],
+  "verification": "Sous-titres complets consultés avant rédaction. Le synopsis de diffusion confirme les quarante années de rivalité et l’ultime défi. La conclusion conserve le point de vue d’Indie ; aucune identité n’est attribuée à l’enfant qui écoute son récit. Aucun dialogue reproduit. Référence affichée limitée à l’œuvre et à l’épisode, avec lien interne généré.",
+  "illustration": {
+    "page": "https://www.csfd.cz/film/592943-dofus-kerubovy-poklady/1005255-indie/galerie/",
+    "episode": 47,
+    "source": "https://image.pmgstatic.com/cache/resized/w936/files/images/film/photos/167/549/167549271_ptoobu.jpg",
+    "asset": "sources/indie-episode.jpg",
+    "palette": [
+      "#687ea1",
+      "#202d48"
+    ],
+    "description": "Image originale de l’épisode, avec un léger fondu coloré sur les bords. Dessins, poses et décor conservés. Exports agrandis, sans prétendre à une source HD native."
+  }
+}

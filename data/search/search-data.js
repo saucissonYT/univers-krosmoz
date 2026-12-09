@@ -1256,7 +1256,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/galanthe",
     "summary": "Inconnue - Figurants - Dofus",
-    "keywords": "Galanthe Épouse de Noximilien Colxen Inconnue Figurants Dofus Découvrez Galanthe Colxen, épouse de Noximilien et mère de Quartz, Aiguille et Pulsar, disparue dans le chaos d'Ogrest."
+    "keywords": "Galanthe Épouse de Noximilien Colxen IOP Figurants Dofus Découvrez Galanthe Colxen, épouse de Noximilien et mère de Quartz, Aiguille et Pulsar, disparue dans le chaos d'Ogrest."
   },
   {
     "title": "Galerie",

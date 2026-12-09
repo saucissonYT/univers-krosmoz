@@ -1,0 +1,20 @@
+{
+  "chronicle": "la-legendaire-likrone",
+  "episode": 9,
+  "consultation": "2026-11-25",
+  "references": [
+    "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%209%20-%20Subtitles.srt",
+    "https://watch.plex.tv/fr/show/dofus-the-treasures-of-kerubim/season/1/episode/9"
+  ],
+  "verification": "Sous-titres complets consultés. Récit original sans reprise des dialogues. ",
+  "illustration": {
+    "page": "https://www.csfd.cz/film/592943-dofus-kerubovy-poklady/1005217-la-legendaire-likrone/galerie/",
+    "description": "Composition à partir du dessin original, cadré et fondu sur un fond coloré aux bords. Visages et poses conservés, sans génération de personnages. Les exports agrandis ne sont pas des sources HD natives.",
+    "source": "https://image.pmgstatic.com/cache/resized/w936/files/images/film/photos/162/410/162410383_1b2cd8.jpg",
+    "asset": "sources/la-legendaire-likrone.jpg",
+    "palette": [
+      "#406477",
+      "#112f40"
+    ]
+  }
+}

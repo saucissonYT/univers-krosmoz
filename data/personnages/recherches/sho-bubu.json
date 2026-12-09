@@ -1,0 +1,19 @@
+{
+  "character": "Sho Bubu",
+  "date": "2026-11-28",
+  "references": [
+    {
+      "url": "https://www.otakia.com/39520/produit/serie-tv/serie-tv-danimation/wakfu-s2-episode-22-ep-49-le-silence-des-anneaux-resume/",
+      "title": "Le Silence des Anneaux — saison 2, épisode 22"
+    }
+  ],
+  "illustration": {
+    "source": "https://www.otakia.com/wp-content/uploads/2012/01/Wakfu_S2_episode_22_068.jpg",
+    "credit": "Ankama — personnages de Wakfu. Images recréées avec imagegen à partir de la capture, validées par l’utilisateur ; illustrations adaptées, non officielles.",
+    "method": "Imagegen intégré, puis conversion WebP et recadrage des cartes et de la bannière mobile avec Sharp.",
+    "prompt": "Conserver les personnages vivants, leurs traits et leurs tenues de mariage ; grande image du couple réuni et portraits individuels sur fond bleu-vert.",
+    "hero": "assets/personnages/sho-bubu-melo-reunis.webp",
+    "mobile": "assets/personnages/sho-bubu-melo-reunis-mobile.webp",
+    "card": "assets/personnages/cartes/sho-bubu.webp"
+  }
+}

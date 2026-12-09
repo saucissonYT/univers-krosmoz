@@ -1,0 +1,45 @@
+{
+  "slug": "les-fragments-du-sanctuaire",
+  "source": "DOFUS — L’Horloge du Chaos, saison Turquoise 2026",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/saison-turquoise-l-horloge-du-chaos.html"
+  ],
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l83_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l89_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l152_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l164_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l171_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l172_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l173_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l174_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l176_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l181_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l186_orig.jpg"
+  ],
+  "method": "Lecture du guide et des captures de dialogues du jeu. Une seule source publique retenue ; le second résultat de recherche reproduisait le même guide.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/aguabrial.html",
+      "pages/personnages/minuit.html",
+      "data/chroniques/recits",
+      "pages/histoire",
+      "pages/regions"
+    ],
+    "finding": "Épisode des fragments disparus absent. La chronique Une escale dans l’Hormonde concerne Goultard et Minuit, dans un autre récit."
+  },
+  "editorialNotes": [
+    "Les accusations initiales d’Aguabrial ne sont pas présentées comme des faits établis.",
+    "La Shuccube affirme avoir été tuée par Aguabrial dans une autre vie ; ne pas l’identifier à une créature nommée sans preuve.",
+    "L’implication de Minuit reste un soupçon : lien vers sa fiche, sans publication de la chronique sur celle-ci.",
+    "Aucune restauration du sanctuaire ni punition accomplie n’est inventée.",
+    "La menace de XXV est condensée, sans transformer ses paroles en passage à l’acte.",
+    "Le récit situe les échanges dans l’événement DOFUS, sans incorporer les dates de disponibilité dans la chronologie fictive."
+  ],
+  "illustration": {
+    "file": "assets/personnages/AGUABRIAL.webp",
+    "width": 2048,
+    "height": 1152,
+    "note": "Grande illustration existante d’Aguabrial utilisée sans retouche ni texte ajouté ; ce n’est pas une capture de l’événement."
+  }
+}

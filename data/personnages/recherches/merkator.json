@@ -1,0 +1,21 @@
+{
+  "character": "Merkator",
+  "date": "2026-11-28",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/pollution-je-dis-non.html",
+    "https://www.dofuspourlesnoobs.com/apprentissage-maitre-des-illusions.html",
+    "https://www.youtube.com/watch?v=bgMI5A_3Zjk",
+    "https://api.dofusdb.fr/npcs?name.fr=Merkator"
+  ],
+  "method": "Biographie reprise le 28 novembre 2026 : ambition cartographique, siècles sous les eaux, perte de raison, modifications du corps et Alkatrool vérifiés dans la description du trailer officiel WAKFU. Le conditionnel sur la durée de son séjour est conservé. Guides DOFUS pour l’Aquadôme, la pollution et le puits englouti. Aucune attribution directe de la pollution à Merkator. Pas de visionnage du trailer revendiqué. Répétitions et commentaires éditoriaux retirés.",
+  "illustration": {
+    "source": "https://catell-ruz.artstation.com/projects/mova",
+    "credit": "Charlène Le Scanff (Catell-Ruz) / Ankama — illustration originale DOFUS. Adaptation panoramique avec imagegen ; cadrage et fond retravaillés à partir du dessin original.",
+    "hero": "assets/personnages/merkator.webp",
+    "card": "assets/personnages/cartes/merkator.webp",
+    "method": "imagegen intégré : adaptation panoramique puis prolongement des effets de vapeur et des reflets turquoise. Conversion WebP et recadrage de la carte.",
+    "prompt": "data/personnages/recherches/merkator-illustration-prompt.txt",
+    "original": "assets/personnages/sources/nouvelles-fiches/merkator-catell-ruz.jpg",
+    "effectsPrompt": "data/personnages/recherches/merkator-effets-prompt.txt"
+  }
+}

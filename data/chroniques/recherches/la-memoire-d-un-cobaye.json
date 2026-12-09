@@ -1,0 +1,51 @@
+{
+  "slug": "la-memoire-d-un-cobaye",
+  "source": "DOFUS, Ankama — La raison du plus fort",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/la-raison-du-plus-fort.html",
+    "https://www.dofuserie.com/quetes/la-raison-du-plus-fort/"
+  ],
+  "crossReferences": [
+    "https://openddb.dev/quests/2442-la-raison-du-plus-fort",
+    "https://www.dofutheque.com/la-raison-du-plus-fort",
+    "https://www.doflex.fr/fr/encyclopedia/quests/1915-la-raison-du-plus-fort"
+  ],
+  "method": "Déroulement lu dans les deux guides et objectifs recoupés avec les données de quête. Aucun visionnage en jeu revendiqué.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/otomai.html",
+      "pages/personnages/hell-mina.html",
+      "pages/personnages/terrakourial.html",
+      "pages/personnages/dark-vlad.html",
+      "pages/bestiaire/bestiaire.html",
+      "pages",
+      "data/chroniques/recits",
+      "data/lexique"
+    ],
+    "searches": [
+      "Jykel",
+      "Bwodigardh",
+      "Bworknroll",
+      "Boutakl",
+      "La raison du plus fort"
+    ],
+    "finding": "Le bestiaire mentionne seulement les attaques de Bworknroll contre l’Akadémie. L’enquête, les expériences sur Bwodigardh, la substitution du cerveau et l’arrivée de Jykel chez Otomaï ne sont pas racontées."
+  },
+  "editorialNotes": [
+    "Titre éditorial, distinct du nom de la quête.",
+    "Les événements de la Forêt Maléfique sont présentés comme le témoignage de Bwodigardh, sans confirmer ses interprétations sur Dark Vlad.",
+    "La chronique ne prétend pas résoudre la menace de la forêt : cette enquête se poursuit dans les quêtes suivantes.",
+    "Ni guérison de Bwodigardh, ni mort explicite, ni approbation morale d’Otomaï ne sont inventées.",
+    "Otomaï, Jykel, Bwodigardh, Bworknroll et Grunob sont les participants actifs ; Terrakourial, Dark Vlad et Hell Mina sont des mentions reliées à leurs fiches.",
+    "L’entrée Grunob existante est réutilisée par son identifiant, avec sa description conservée. Trois nouvelles entrées de lexique.",
+    "Les péripéties sont rédigées en paragraphes continus, sans dialogue inventé, avec deux sources publiques."
+  ],
+  "illustration": {
+    "source": "https://www.millenium.org/guide/420377.html",
+    "imageUrl": "https://static1.millenium.org/articles/7/42/03/77/%40/1815480-jce-2024-12-17t105452587-full-1.jpg",
+    "file": "assets/chroniques/la-memoire-d-un-cobaye-otomai.jpg",
+    "width": 1200,
+    "height": 675,
+    "note": "Illustration d’Otomaï devant une végétation tropicale, reprise intacte depuis le guide DOFUS de Millenium. Remplace le portrait spatial à la demande de l’utilisateur. Aucun texte ajouté, aucune génération, aucune modification de l’image."
+  }
+}

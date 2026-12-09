@@ -1,0 +1,18 @@
+{
+  "character": "Li Crounch del Toro",
+  "date": "2026-11-28",
+  "references": [
+    "https://www.otakia.com/29858/produit/bd/dofus-tome-1-le-peril-gelees-critique-resume/",
+    "https://www.otakia.com/42622/produit/bd/dofus-hs-3-la-bilbible-critique-analyse-test-resume-anecdotes/",
+    "pages/histoire/la-bilbible-dofus.html",
+    "pages/personnages/arty.html"
+  ],
+  "method": "Biographie reprise le 28 novembre 2026 : déplacements involontaires pendant le sommeil et rencontre dans la tour vérifiés dans la critique du tome 1 ; vortex, crayon, Milol, archives et retour vérifiés dans la critique de La Bilbible et ses extraits dessinés. Aucun dialogue inventé. Les références publiques pointent vers les œuvres. Répétitions et commentaires éditoriaux retirés.",
+  "illustration": {
+    "source": "https://www.otakia.com/wp-content/uploads/2012/04/Dofus_HS_La_Bilbible_page_042.jpg",
+    "credit": "Ankama — références de La Bilbible, Ancestral Z et Mojojojo. Illustration panoramique adaptée avec imagegen depuis les planches ; ce visuel adapté n’est pas une illustration officielle.",
+    "hero": "assets/personnages/li-crounch-del-toro-illustration.webp",
+    "card": "assets/personnages/cartes/li-crounch-del-toro-illustration.webp",
+    "prompt": "data/personnages/recherches/li-crounch-illustration-prompt.txt"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "character": "Roi Beldarion",
+  "date": "2026-11-28",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/une-derniere-volonte.html",
+    "https://www.dofuspourlesnoobs.com/les-sentiers-de-la-guerre.html",
+    "https://www.dofuspourlesnoobs.com/une-douloureuse-separation.html",
+    "https://www.dofuspourlesnoobs.com/ordre-du-jour.html",
+    "https://api.dofusdb.fr/npcs?name.fr=Roi%20Beldarion"
+  ],
+  "method": "La guerre de Cania est explicitement présentée comme un avenir à empêcher. Classe laissée inconnue : aucun culte déduit de l’apparence. Pas de généalogie ni de date de couronnement ajoutée.",
+  "illustration": {
+    "source": "https://renderer.dofusdb.fr/look/7b363537357d/full/1/1600_1600.png",
+    "credit": "Ankama — référence du PNJ DOFUS. Illustration adaptée avec imagegen depuis le rendu officiel et le décor de Bonta ; ce visuel adapté n’est pas une illustration officielle.",
+    "hero": "assets/personnages/roi-beldarion.webp",
+    "card": "assets/personnages/cartes/roi-beldarion.webp",
+    "method": "imagegen intégré, adaptation depuis les références puis conversion WebP et recadrage de la carte.",
+    "prompt": "data/personnages/recherches/roi-beldarion-illustration-prompt.txt"
+  }
+}

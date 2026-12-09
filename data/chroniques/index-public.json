@@ -1,0 +1,632 @@
+[
+  {
+    "title": "Kerubim",
+    "source": "Aux trésors de Kerubim, épisode 1",
+    "image": "/assets/personnages/chroniques/kerubim.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=kerubim"
+  },
+  {
+    "title": "Les gardiens du souvenir",
+    "source": "Wakfu, saison 2, épisode 1",
+    "image": "/assets/personnages/chroniques/les-gardiens-du-souvenir.webp",
+    "href": "/pages/personnages/adamai?bio=complete&chronique=les-gardiens-du-souvenir"
+  },
+  {
+    "title": "Le blues de Luis",
+    "source": "Aux trésors de Kerubim, épisode 2",
+    "image": "/assets/personnages/chroniques/le-blues-de-luis.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=le-blues-de-luis"
+  },
+  {
+    "title": "Le Sablier infernal",
+    "source": "Aux trésors de Kerubim, épisode 4",
+    "image": "/assets/personnages/chroniques/le-sablier-infernal.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=le-sablier-infernal"
+  },
+  {
+    "title": "Bienvenue chez l’Yech’ti",
+    "source": "Aux trésors de Kerubim, épisode 5",
+    "image": "/assets/personnages/chroniques/bienvenue-chez-l-yechti.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=bienvenue-chez-l-yechti"
+  },
+  {
+    "title": "Danse contre les Mulous",
+    "source": "Aux trésors de Kerubim, épisode 6",
+    "image": "/assets/personnages/chroniques/danse-contre-les-mulous.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=danse-contre-les-mulous"
+  },
+  {
+    "title": "Bash Squale",
+    "source": "Aux trésors de Kerubim, épisode 7",
+    "image": "/assets/personnages/chroniques/bash-squale.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=bash-squale"
+  },
+  {
+    "title": "La Chichala du Pandawa",
+    "source": "Aux trésors de Kerubim, épisode 8",
+    "image": "/assets/personnages/chroniques/la-chichala-du-pandawa.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=la-chichala-du-pandawa"
+  },
+  {
+    "title": "La légendaire Likrône",
+    "source": "Aux trésors de Kerubim, épisode 9",
+    "image": "/assets/personnages/chroniques/la-legendaire-likrone.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=la-legendaire-likrone"
+  },
+  {
+    "title": "L’Art vivant de Vax",
+    "source": "Aux trésors de Kerubim, épisode 10",
+    "image": "/assets/personnages/chroniques/l-art-vivant-de-vax.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=l-art-vivant-de-vax"
+  },
+  {
+    "title": "L’Araknacoiffe velue",
+    "source": "Aux trésors de Kerubim, épisode 11",
+    "image": "/assets/personnages/chroniques/l-araknacoiffe-velue.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=l-araknacoiffe-velue"
+  },
+  {
+    "title": "Le Grand Glucid",
+    "source": "Aux trésors de Kerubim, épisode 12",
+    "image": "/assets/personnages/chroniques/le-grand-glucid.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=le-grand-glucid"
+  },
+  {
+    "title": "Un diamant pour Ruby",
+    "source": "Aux trésors de Kerubim, épisode 13",
+    "image": "/assets/personnages/chroniques/un-diamant-pour-ruby.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=un-diamant-pour-ruby"
+  },
+  {
+    "title": "Koalak Couac",
+    "source": "Aux trésors de Kerubim, épisode 14",
+    "image": "/assets/personnages/chroniques/koalak-couac.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=koalak-couac"
+  },
+  {
+    "title": "Le voleur de voix",
+    "source": "Wakfu, saison 2, épisode 14",
+    "image": "/assets/personnages/chroniques/le-voleur-de-voix.webp",
+    "href": "/pages/personnages/ruel-stroud?bio=complete&chronique=le-voleur-de-voix"
+  },
+  {
+    "title": "Kéké Rikiki",
+    "source": "Aux trésors de Kerubim, épisode 15",
+    "image": "/assets/personnages/chroniques/keke-rikiki.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=keke-rikiki"
+  },
+  {
+    "title": "À l’ouest d’Astrub",
+    "source": "Aux trésors de Kerubim, épisode 16",
+    "image": "/assets/personnages/chroniques/a-l-ouest-d-astrub.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=a-l-ouest-d-astrub"
+  },
+  {
+    "title": "Rage de dent",
+    "source": "Aux trésors de Kerubim, épisode 17",
+    "image": "/assets/personnages/chroniques/rage-de-dent.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=rage-de-dent"
+  },
+  {
+    "title": "Le Pyrofuego",
+    "source": "Aux trésors de Kerubim, épisode 18",
+    "image": "/assets/personnages/chroniques/le-pyrofuego.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=le-pyrofuego"
+  },
+  {
+    "title": "Le Jugement des Douze",
+    "source": "Aux trésors de Kerubim, épisode 19",
+    "image": "/assets/personnages/chroniques/le-jugement-des-douze.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=le-jugement-des-douze"
+  },
+  {
+    "title": "Mon pote Bashi",
+    "source": "Aux trésors de Kerubim, épisode 20",
+    "image": "/assets/personnages/chroniques/mon-pote-bashi.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=mon-pote-bashi"
+  },
+  {
+    "title": "Le rêve de l’Arbre de Vie",
+    "source": "Wakfu, saison 1, épisode 20",
+    "image": "/assets/personnages/chroniques/le-reve-de-l-arbre-de-vie.webp",
+    "href": "/pages/personnages/evangelyne?bio=complete&chronique=le-reve-de-l-arbre-de-vie"
+  },
+  {
+    "title": "Une place pour Junior",
+    "source": "Wakfu, saison 1, épisode 20",
+    "image": "/assets/personnages/chroniques/une-place-pour-junior.webp",
+    "href": "/pages/personnages/ruel-stroud?bio=complete&chronique=une-place-pour-junior"
+  },
+  {
+    "title": "Un Chacha dans la lune",
+    "source": "Aux trésors de Kerubim, épisode 21",
+    "image": "/assets/personnages/chroniques/un-chacha-dans-la-lune.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=un-chacha-dans-la-lune"
+  },
+  {
+    "title": "La Pulotte géante",
+    "source": "Aux trésors de Kerubim, épisode 22",
+    "image": "/assets/personnages/chroniques/la-pulotte-geante.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=la-pulotte-geante"
+  },
+  {
+    "title": "Comme un Pichon dans l’eau",
+    "source": "Aux trésors de Kerubim, épisode 23",
+    "image": "/assets/personnages/chroniques/comme-un-pichon-dans-l-eau.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=comme-un-pichon-dans-l-eau"
+  },
+  {
+    "title": "Arnaques, crimes et tentacules",
+    "source": "Aux trésors de Kerubim, épisode 24",
+    "image": "/assets/personnages/chroniques/arnaques-crimes-et-tentacules.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=arnaques-crimes-et-tentacules"
+  },
+  {
+    "title": "S.O.S. Aventures",
+    "source": "Aux trésors de Kerubim, épisode 25",
+    "image": "/assets/personnages/chroniques/sos-aventures.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=sos-aventures"
+  },
+  {
+    "title": "Mystère et boule de poils",
+    "source": "Aux trésors de Kerubim, épisode 26",
+    "image": "/assets/personnages/chroniques/mystere-et-boule-de-poils.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=mystere-et-boule-de-poils"
+  },
+  {
+    "title": "La Pause",
+    "source": "Aux trésors de Kerubim, épisode 31",
+    "image": "/assets/personnages/chroniques/la-pause.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=la-pause"
+  },
+  {
+    "title": "La Fontaine de Noffoub",
+    "source": "Aux trésors de Kerubim, épisode 33",
+    "image": "/assets/personnages/chroniques/la-fontaine-de-noffoub.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=la-fontaine-de-noffoub"
+  },
+  {
+    "title": "Clics Claques",
+    "source": "Aux trésors de Kerubim, épisode 34",
+    "image": "/assets/personnages/chroniques/clics-claques.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=clics-claques"
+  },
+  {
+    "title": "La Panoplie Bouftou",
+    "source": "Aux trésors de Kerubim, épisode 35",
+    "image": "/assets/personnages/chroniques/la-panoplie-bouftou.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=la-panoplie-bouftou"
+  },
+  {
+    "title": "La ceinture Ding-Dong",
+    "source": "Aux trésors de Kerubim, épisode 36",
+    "image": "/assets/personnages/chroniques/la-ceinture-ding-dong.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=la-ceinture-ding-dong"
+  },
+  {
+    "title": "Les Justiciers de Chacharme",
+    "source": "Aux trésors de Kerubim, épisodes 37 et 45",
+    "image": "/assets/personnages/chroniques/les-justiciers-de-chacharme.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=les-justiciers-de-chacharme"
+  },
+  {
+    "title": "Dragodingues",
+    "source": "Aux trésors de Kerubim, épisode 38",
+    "image": "/assets/personnages/chroniques/dragodingues.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=dragodingues"
+  },
+  {
+    "title": "Le Tulamour",
+    "source": "Aux trésors de Kerubim, épisode 39",
+    "image": "/assets/personnages/chroniques/le-tulamour.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=le-tulamour"
+  },
+  {
+    "title": "L’Épée neuf queues",
+    "source": "Aux trésors de Kerubim, épisode 41",
+    "image": "/assets/personnages/chroniques/l-epee-neuf-queues.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=l-epee-neuf-queues"
+  },
+  {
+    "title": "Le Procès",
+    "source": "Aux trésors de Kerubim, épisode 42",
+    "image": "/assets/personnages/chroniques/le-proces.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=le-proces"
+  },
+  {
+    "title": "Le Mélangeur de rêves",
+    "source": "Aux trésors de Kerubim, épisode 43",
+    "image": "/assets/personnages/chroniques/le-melangeur-de-reves.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=le-melangeur-de-reves"
+  },
+  {
+    "title": "Mon papycha le brocanteur",
+    "source": "Aux trésors de Kerubim, épisode 44",
+    "image": "/assets/personnages/chroniques/mon-papycha-le-brocanteur.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=mon-papycha-le-brocanteur"
+  },
+  {
+    "title": "Jeu de rôle",
+    "source": "Aux trésors de Kerubim, épisode 48",
+    "image": "/assets/personnages/chroniques/jeu-de-role.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=jeu-de-role"
+  },
+  {
+    "title": "La Gelévision",
+    "source": "Aux trésors de Kerubim, épisode 49",
+    "image": "/assets/personnages/chroniques/la-gelevision.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=la-gelevision"
+  },
+  {
+    "title": "Charme fatal",
+    "source": "Aux trésors de Kerubim, épisode 50",
+    "image": "/assets/personnages/chroniques/charme-fatal.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=charme-fatal"
+  },
+  {
+    "title": "Piège à grande chaleur",
+    "source": "Aux trésors de Kerubim, épisode 51",
+    "image": "/assets/personnages/chroniques/piege-a-grande-chaleur.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=piege-a-grande-chaleur"
+  },
+  {
+    "title": "Au revoir",
+    "source": "Aux trésors de Kerubim, épisode 52",
+    "image": "/assets/personnages/chroniques/au-revoir.webp",
+    "href": "/pages/histoire/dofus-aux-tresors-kerubim?bio=complete&chronique=au-revoir"
+  },
+  {
+    "title": "Shushu et Lulu",
+    "source": "quête DOFUS",
+    "image": "/assets/personnages/chroniques/shushu-et-lulu-duo-rouge.webp",
+    "href": "/pages/personnages/kerubim-crepin?bio=complete&chronique=shushu-et-lulu"
+  },
+  {
+    "title": "Goultard Z",
+    "source": "Goultard Bazar, récit d’Ancestral Z",
+    "image": "/assets/personnages/chroniques/goultard-z-sans-texte.webp",
+    "href": "/pages/personnages/goultard?bio=complete&chronique=goultard-z"
+  },
+  {
+    "title": "Le cadeau du dieu Iop",
+    "source": "Goultard Bazar, récit de Jonat",
+    "image": "/assets/personnages/chroniques/le-cadeau-du-dieu-iop.webp",
+    "href": "/pages/personnages/goultard?bio=complete&chronique=le-cadeau-du-dieu-iop"
+  },
+  {
+    "title": "La dernière veillée",
+    "source": "Goultard Bazar, récit de Crounchann",
+    "image": "/assets/personnages/chroniques/la-derniere-veillee.webp",
+    "href": "/pages/personnages/goultard?bio=complete&chronique=la-derniere-veillee"
+  },
+  {
+    "title": "Une escale dans l’Hormonde",
+    "source": "Goultard Bazar, récit dessiné par oTTami",
+    "image": "/assets/regions/hormonde/hormonde.webp",
+    "href": "/pages/personnages/goultard?bio=complete&chronique=une-escale-dans-l-hormonde"
+  },
+  {
+    "title": "Prisonnier du labyrinthe",
+    "source": "Goultard Bazar, récit dessiné par Gilles Aris",
+    "image": "/assets/personnages/chroniques/prisonnier-du-labyrinthe-sans-texte.webp",
+    "href": "/pages/personnages/dark-vlad?bio=complete&chronique=prisonnier-du-labyrinthe"
+  },
+  {
+    "title": "Le collier de Cabotine",
+    "source": "quête DOFUS",
+    "image": "/assets/personnages/chroniques/le-collier-de-cabotine-original-v5.webp",
+    "href": "/pages/personnages/goultard?bio=complete&chronique=le-collier-de-cabotine"
+  },
+  {
+    "title": "Le marché des Ninchas",
+    "source": "quête DOFUS",
+    "image": "/assets/personnages/chroniques/le-marche-des-ninchas.webp",
+    "href": "/pages/personnages/ush-galesh?bio=complete&chronique=le-marche-des-ninchas"
+  },
+  {
+    "title": "Le secret de Domino",
+    "source": "quête DOFUS",
+    "image": "/assets/personnages/chroniques/le-secret-de-domino-hero.webp",
+    "href": "/pages/personnages/kerubim-crepin?bio=complete&chronique=le-secret-de-domino"
+  },
+  {
+    "title": "Un frère à défendre",
+    "source": "quête DOFUS",
+    "image": "/assets/personnages/chroniques/un-frere-a-defendre-v2.webp",
+    "href": "/pages/personnages/atcham-crepin?bio=complete&chronique=un-frere-a-defendre"
+  },
+  {
+    "title": "La fiole de Nileza",
+    "source": "quêtes DOFUS",
+    "image": "/assets/personnages/cartes/nileza.webp",
+    "href": "/pages/personnages/nileza?bio=complete&chronique=la-fiole-de-nileza"
+  },
+  {
+    "title": "Un coupable idéal",
+    "source": "quêtes DOFUS",
+    "image": "/assets/chroniques/un-coupable-ideal-amayiro-danathor.webp",
+    "href": "/pages/personnages/amayiro?bio=complete&chronique=un-coupable-ideal"
+  },
+  {
+    "title": "Le prix d’une trahison",
+    "source": "quêtes DOFUS",
+    "image": "/assets/personnages/cartes/oto-mustam.webp",
+    "href": "/pages/personnages/oto-mustam?bio=complete&chronique=le-prix-d-une-trahison"
+  },
+  {
+    "title": "La mémoire d’un cobaye",
+    "source": "quête DOFUS",
+    "image": "/assets/chroniques/la-memoire-d-un-cobaye-otomai.webp",
+    "href": "/pages/personnages/otomai?bio=complete&chronique=la-memoire-d-un-cobaye"
+  },
+  {
+    "title": "La maison qui s’enfuit",
+    "source": "quêtes DOFUS — Welsh et Shedar",
+    "image": "/assets/personnages/LUIS.webp",
+    "href": "/pages/personnages/kerubim-crepin?bio=complete&chronique=la-maison-qui-s-enfuit"
+  },
+  {
+    "title": "Les poisons de la discorde",
+    "source": "quêtes DOFUS",
+    "image": "/assets/chroniques/les-poisons-de-la-discorde.webp",
+    "href": "/pages/personnages/domen?bio=complete&chronique=les-poisons-de-la-discorde"
+  },
+  {
+    "title": "Le refus de la Mort",
+    "source": "quêtes DOFUS",
+    "image": "/assets/personnages/cartes/thanatena.webp",
+    "href": "/pages/personnages/dardondakal?bio=complete&chronique=le-refus-de-la-mort"
+  },
+  {
+    "title": "Munster lève le mystère",
+    "source": "quête DOFUS",
+    "image": "/assets/personnages/cartes/hel-munster.webp",
+    "href": "/pages/personnages/hel-munster?bio=complete&chronique=munster-leve-le-mystere"
+  },
+  {
+    "title": "Un contrat contre la couronne",
+    "source": "quêtes DOFUS",
+    "image": "/assets/personnages/cartes/vil-smisse.webp",
+    "href": "/pages/personnages/vil-smisse?bio=complete&chronique=un-contrat-contre-la-couronne"
+  },
+  {
+    "title": "Le silence est d’Aure",
+    "source": "quête DOFUS",
+    "image": "/assets/personnages/cartes/rathrosk.webp",
+    "href": "/pages/personnages/rathrosk?bio=complete&chronique=le-silence-est-d-aure"
+  },
+  {
+    "title": "La cour des miracles",
+    "source": "quêtes DOFUS",
+    "image": "/assets/personnages/cartes/reine-des-voleurs.webp",
+    "href": "/pages/personnages/reine-des-voleurs?bio=complete&chronique=la-cour-des-miracles"
+  },
+  {
+    "title": "L’ombre et la proie",
+    "source": "quête DOFUS",
+    "image": "/assets/personnages/chroniques/l-ombre-et-la-proie-large.webp",
+    "href": "/pages/personnages/ombre?bio=complete&chronique=l-ombre-et-la-proie"
+  },
+  {
+    "title": "Une ombre au tableau",
+    "source": "quête DOFUS",
+    "image": "/assets/personnages/cartes/meriana.webp",
+    "href": "/pages/personnages/ombre?bio=complete&chronique=une-ombre-au-tableau"
+  },
+  {
+    "title": "Le destin de Kalisthe",
+    "source": "quête DOFUS",
+    "image": "/assets/personnages/deesse-cra-banniere.webp",
+    "href": "/pages/personnages/deesse-cra?bio=complete&chronique=le-destin-de-kalisthe"
+  },
+  {
+    "title": "La vengeance du dernier empereur",
+    "source": "quêtes DOFUS",
+    "image": "/assets/personnages/GROUGALORASALAR.webp",
+    "href": "/pages/personnages/grougalorasalar?bio=complete&chronique=la-vengeance-du-dernier-empereur"
+  },
+  {
+    "title": "Un remède draconien",
+    "source": "quête DOFUS",
+    "image": "/assets/personnages/cartes/rosal.webp",
+    "href": "/pages/personnages/silouate?bio=complete&chronique=un-remede-draconien"
+  },
+  {
+    "title": "L’accusé de la réception",
+    "source": "quête DOFUS",
+    "image": "/assets/personnages/chroniques/l-accuse-de-la-reception-large.webp",
+    "href": "/pages/personnages/allister?bio=complete&chronique=l-accuse-de-la-reception"
+  },
+  {
+    "title": "Une voix de crystal",
+    "source": "quête DOFUS",
+    "image": "/assets/personnages/cartes/nileza.webp",
+    "href": "/pages/personnages/nileza?bio=complete&chronique=une-voix-de-crystal"
+  },
+  {
+    "title": "Le bonheur est dans le spray",
+    "source": "quête DOFUS",
+    "image": "/assets/regions/nimotopia/nimotopia.webp",
+    "href": "/pages/personnages/coqueline?bio=complete&chronique=le-bonheur-est-dans-le-spray"
+  },
+  {
+    "title": "Les fragments du sanctuaire",
+    "source": "DOFUS, L’Horloge du Chaos",
+    "image": "/assets/personnages/AGUABRIAL.webp",
+    "href": "/pages/personnages/aguabrial?bio=complete&chronique=les-fragments-du-sanctuaire"
+  },
+  {
+    "title": "Le passage vers la Source",
+    "source": "DOFUS, Retour aux Sources",
+    "image": "/assets/histoire/illustrations/la-source.webp",
+    "href": "/pages/personnages/joris-jurgen?bio=complete&chronique=le-passage-vers-la-source"
+  },
+  {
+    "title": "Les ruines de la Source",
+    "source": "DOFUS, Open Source",
+    "image": "/assets/histoire/illustrations/la-source.webp",
+    "href": "/pages/personnages/joris-jurgen?bio=complete&chronique=les-ruines-de-la-source"
+  },
+  {
+    "title": "Les souvenirs de Tiama",
+    "source": "DOFUS, La Bellaphone endormie",
+    "image": "/assets/personnages/chroniques/les-souvenirs-de-tiama.webp",
+    "href": "/pages/personnages/joris-jurgen?bio=complete&chronique=les-souvenirs-de-tiama"
+  },
+  {
+    "title": "Un refuge dans le rêve",
+    "source": "DOFUS, La bête au bois dormant",
+    "image": "/assets/personnages/TERRAKOURIAL.webp",
+    "href": "/pages/personnages/terrakourial?bio=complete&chronique=un-refuge-dans-le-reve"
+  },
+  {
+    "title": "Le faux Gein",
+    "source": "DOFUS, S’emparer des commandes",
+    "image": "/assets/personnages/cartes/gein.webp",
+    "href": "/pages/personnages/gein?bio=complete&chronique=le-faux-gein"
+  },
+  {
+    "title": "Le prix du silence",
+    "source": "DOFUS, Secret de fabrication",
+    "image": "/assets/personnages/cartes/roi-nidas.webp",
+    "href": "/pages/personnages/gein?bio=complete&chronique=le-prix-du-silence"
+  },
+  {
+    "title": "La prison de Méthée",
+    "source": "DOFUS, C’est dans la boîte",
+    "image": "/assets/personnages/cartes/gein.webp",
+    "href": "/pages/personnages/gein?bio=complete&chronique=la-prison-de-methee"
+  },
+  {
+    "title": "La vérité effacée",
+    "source": "DOFUS, Crise d’identité",
+    "image": "/assets/personnages/cartes/gein.webp",
+    "href": "/pages/personnages/gein?bio=complete&chronique=la-verite-effacee"
+  },
+  {
+    "title": "Le serment des Sept",
+    "source": "DOFUS, Une dernière volonté",
+    "image": "/assets/personnages/cartes/ilyzaelle.webp",
+    "href": "/pages/personnages/ilyzaelle?bio=complete&chronique=le-serment-des-sept"
+  },
+  {
+    "title": "L’Éclat de l’Aube",
+    "source": "DOFUS, Pense-bête et L’Éclat de l’Aube",
+    "image": "/assets/personnages/cartes/danathor.webp",
+    "href": "/pages/personnages/danathor?bio=complete&chronique=l-eclat-de-l-aube"
+  },
+  {
+    "title": "Sous prétexte de protéger",
+    "source": "DOFUS, Ingérence en Amakna et Petites faveurs entre amis",
+    "image": "/assets/chroniques/un-coupable-ideal-amayiro-danathor.webp",
+    "href": "/pages/personnages/amayiro?bio=complete&chronique=sous-pretexte-de-proteger"
+  },
+  {
+    "title": "La source des Fléaux",
+    "source": "DOFUS, La source de tous les maux",
+    "image": "/assets/groupes/cavaliers-eliocalypse.webp",
+    "href": "/pages/personnages/servitude?bio=complete&chronique=la-source-des-fleaux"
+  },
+  {
+    "title": "Le sommeil du Vénérable",
+    "source": "DOFUS, La proie des vérités et Devoir de réserve",
+    "image": "/assets/personnages/deesse-cra-banniere.webp",
+    "href": "/pages/personnages/deesse-cra?bio=complete&chronique=le-sommeil-du-venerable"
+  },
+  {
+    "title": "Le médaillon de l’entretemps",
+    "source": "DOFUS, Entretemps, une renaissance",
+    "image": "/assets/personnages/deesse-feca.webp",
+    "href": "/pages/personnages/fallanster?bio=complete&chronique=le-medaillon-de-l-entretemps"
+  },
+  {
+    "title": "L’empreinte de l’enfer",
+    "source": "DOFUS, Au détour d’un rêve perdu",
+    "image": "/assets/personnages/deesse-sacrieur.webp",
+    "href": "/pages/personnages/deesse-sacrieur?bio=complete&chronique=l-empreinte-de-l-enfer"
+  },
+  {
+    "title": "Un morceau de temps volé",
+    "source": "DOFUS, Vol du Temps",
+    "image": "/assets/personnages/cartes/vil-smisse.webp",
+    "href": "/pages/personnages/vil-smisse?bio=complete&chronique=un-morceau-de-temps-vole"
+  },
+  {
+    "title": "Le fragment qui rêvait",
+    "source": "DOFUS, Chaque chose en son temps et Cauchemars prémonitoires",
+    "image": "/assets/personnages/cartes/draconiros.webp",
+    "href": "/pages/personnages/draconiros?bio=complete&chronique=le-fragment-qui-revait"
+  },
+  {
+    "title": "Les pages qui s’effacent",
+    "source": "DOFUS, Rêves translucides",
+    "image": "/assets/personnages/cartes/draconiros.webp",
+    "href": "/pages/personnages/draconiros?bio=complete&chronique=les-pages-qui-s-effacent"
+  },
+  {
+    "title": "Ce qui repousse après la mort",
+    "source": "DOFUS, Mort et renouveau",
+    "image": "/assets/personnages/cartes/corruption.webp",
+    "href": "/pages/personnages/corruption?bio=complete&chronique=ce-qui-repousse-apres-la-mort"
+  },
+  {
+    "title": "Une adversaire pour Guerre",
+    "source": "DOFUS, Voyage au bout de l’Externam",
+    "image": "/assets/personnages/cartes/guerre.webp",
+    "href": "/pages/personnages/guerre?bio=complete&chronique=une-adversaire-pour-guerre"
+  },
+  {
+    "title": "Le prix de la Balance",
+    "source": "DOFUS, Avis de tempête",
+    "image": "/assets/personnages/cartes/misere.webp",
+    "href": "/pages/personnages/misere?bio=complete&chronique=le-prix-de-la-balance"
+  },
+  {
+    "title": "La mémoire des Douze",
+    "source": "DOFUS, Une boîte pour les asservir tous",
+    "image": "/assets/personnages/cartes/pandora.webp",
+    "href": "/pages/personnages/draconiros?bio=complete&chronique=la-memoire-des-douze"
+  },
+  {
+    "title": "La Mort ne chevauchera pas",
+    "source": "DOFUS, L’avis de la Mort et La guerre de Cania n’aura pas lieu",
+    "image": "/assets/personnages/cartes/thanatena.webp",
+    "href": "/pages/personnages/thanatena?bio=complete&chronique=la-mort-ne-chevauchera-pas"
+  },
+  {
+    "title": "Le pacte désuni",
+    "source": "DOFUS, Prise de conscience",
+    "image": "/assets/groupes/cavaliers-eliocalypse.webp",
+    "href": "/pages/personnages/dieu-xelor?bio=complete&chronique=le-pacte-desuni"
+  },
+  {
+    "title": "Le souffle et les serments",
+    "source": "DOFUS, En ce jardin qui nous unit et Par ce serment s’écrit le monde",
+    "image": "/assets/personnages/cartes/imagirorukam.webp",
+    "href": "/pages/personnages/imagirorukam?bio=complete&chronique=le-souffle-et-les-serments"
+  },
+  {
+    "title": "Le nom du cauchemar",
+    "source": "DOFUS, Le début de la fin et La danse de la dissonance",
+    "image": "/assets/personnages/cartes/draconiros.webp",
+    "href": "/pages/personnages/draconiros?bio=complete&chronique=le-nom-du-cauchemar"
+  },
+  {
+    "title": "Celle qui se souvenait",
+    "source": "DOFUS, Descendre aux cendres",
+    "image": "/assets/groupes/cavaliers-eliocalypse.webp",
+    "href": "/pages/personnages/draconiros?bio=complete&chronique=celle-qui-se-souvenait"
+  },
+  {
+    "title": "Le songe qu’il fallut garder",
+    "source": "DOFUS, Les totems de Maïmane et Un héritage tourmenté",
+    "image": "/assets/personnages/cartes/draconiros.webp",
+    "href": "/pages/personnages/maimane?bio=complete&chronique=le-songe-qu-il-fallut-garder"
+  },
+  {
+    "title": "L’héritage face au désastre",
+    "source": "DOFUS, La graine de la révolte et Par l’héritage qui vous lie",
+    "image": "/assets/groupes/forgelances.webp",
+    "href": "/pages/personnages/rathrosk?bio=complete&chronique=l-heritage-face-au-desastre"
+  }
+]

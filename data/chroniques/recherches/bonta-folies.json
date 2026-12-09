@@ -1,0 +1,22 @@
+{
+  "chronicle": "bonta-folies",
+  "episode": 30,
+  "consultation": "2026-11-25",
+  "references": [
+    "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2030%20-%20Subtitles.srt",
+    "https://caraibe.orange.fr/tv/programme/100061756168740/bonta-folies",
+    "https://tv.apple.com/fr/episode/bonta-folies/umc.cmc.ncktal28sqyag0qrcer95to2"
+  ],
+  "verification": "Sous-titres anglais complets consultés, ouverture et dénouement compris. Synopsis recoupé avec les fiches de diffusion. Aucun dialogue reproduit. Référence publique limitée à l’œuvre et à l’épisode, avec lien interne généré.",
+  "illustration": {
+    "page": "https://www.csfd.cz/film/592943-dofus-kerubovy-poklady/1005238-bonta-folies/galerie/",
+    "episode": 30,
+    "source": "https://image.pmgstatic.com/cache/resized/w936/files/images/film/photos/167/549/167549189_za9ar6.jpg",
+    "asset": "sources/bonta-folies-episode.jpg",
+    "palette": [
+      "#ce9944",
+      "#57391e"
+    ],
+    "description": "Image originale de l’épisode, avec un léger fondu coloré sur les bords. Dessins, poses et décor conservés. Exports agrandis, sans prétendre à une source HD native."
+  }
+}

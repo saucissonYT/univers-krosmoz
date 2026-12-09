@@ -1,0 +1,40 @@
+{
+  "chronicle": "prisonnier-du-labyrinthe",
+  "verifiedOn": "2026-11-26",
+  "source": {
+    "title": "Goultard Bazar — récit dessiné par Gilles Aris",
+    "publisher": "Ankama Éditions",
+    "year": 2010,
+    "consultedAt": "https://fr.scribd.com/document/747643908/Goultard-Bazaar-WT2S-1",
+    "readerPages": "41–49 ; contexte des incarnations pages 4–7",
+    "note": "Crédit Gilles Aris et titre espagnol Mal plan page 41 ; récit complet pages 42–46, signé Fako/Fullcanelli et Aris ; annexe sur la Karne page 47 ; illustration bonus pages 48–49. Traduction espagnole non officielle dans le lecteur public après publicité. Prisonnier du labyrinthe est un titre éditorial, sans prétention de restituer le titre français original. Aucun dialogue traduit littéralement."
+  },
+  "verifiedFacts": [
+    "Les aventuriers se réunissent près du Zaap après que l’un d’eux est allé chercher une carte du labyrinthe.",
+    "Le gardien les avertit avant leur entrée dans la forêt ; ils ont apporté les objets demandés.",
+    "Le groupe peine à suivre la carte. Dark Vlad l’observe et exige le parchemin.",
+    "Une poursuite dans le labyrinthe précède le combat ; le groupe tente de protéger ses Eniripsas.",
+    "Dark Vlad bat les aventuriers, récupère la carte et repart sur sa Karne.",
+    "Il se perd malgré le plan, reproche à sa monture une erreur de direction, menace de tout détruire puis lui demande de rentrer.",
+    "Son abri est couvert de cartes ; il promet de sortir un jour et de se venger."
+  ],
+  "editorialChoices": [
+    "Ne pas attribuer de noms propres aux aventuriers ou au gardien : ils ne sont pas identifiés dans les planches.",
+    "Ne pas affirmer que les aventuriers meurent : un blessé se plaint encore après le combat.",
+    "Ne pas ajouter de quête du Dofus Émeraude, de date, de cause magique de l’enfermement ou de fuite réussie, absentes de ce récit.",
+    "La Karne est désignée comme sa monture, pas comme un nouveau personnage doté d’un nom propre.",
+    "Le partage sur Goultard et Dark Vlad correspond à deux fiches d’un même personnage sous des incarnations différentes ; le récit l’explicite."
+  ],
+  "illustration": {
+    "source": "Goultard Bazar, planche de Gilles Aris page 44 du lecteur",
+    "asset": "sources/prisonnier-du-labyrinthe.jpg",
+    "description": "Recadrage des dessins originaux de Dark Vlad et de sa Karne pendant l’affrontement. Scan conservé en noir et blanc, agrandi pour les exports 960×540 et 1920×1080, sans génération ni prétention de HD native.",
+    "cleanup": {
+      "date": "2026-11-26",
+      "method": "Retouche locale avec image_gen intégré, puis réintégration par masque des seules zones de texte sur la bannière originale. Dessins des personnages conservés.",
+      "instruction": "Supprimer la bulle espagnole en bas à gauche et reconstituer le sol, conserver le reste du dessin.",
+      "master": "sources/prisonnier-du-labyrinthe-sans-texte.png"
+    }
+  },
+  "workLink": "Pas de page interne consacrée à Goultard Bazar ; ne pas substituer le film Goultard le Barbare."
+}

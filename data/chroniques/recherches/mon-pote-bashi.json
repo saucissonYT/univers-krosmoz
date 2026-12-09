@@ -1,0 +1,21 @@
+{
+  "chronicle": "mon-pote-bashi",
+  "episode": 20,
+  "consultation": "2026-11-25",
+  "references": [
+    "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2020%20-%20Subtitles.srt",
+    "https://watch.plex.tv/fr/show/dofus-the-treasures-of-kerubim/season/1"
+  ],
+  "verification": "Sous-titres complets consultés. Les deux enfants mentent sur leurs talents de magiciens, sont volés par trois apprenties Roublardes, se disputent puis reconnaissent leurs mensonges. Ils déjouent les vols grâce aux poissons maudits et établissent leur code d’amitié. L’épisode part du mensonge de Joris à Tatak ; aucune réconciliation entre les deux enfants n’est affirmée comme montrée. Aucun dialogue reproduit. Référence publique limitée à l’œuvre et à l’épisode, avec lien interne généré.",
+  "illustration": {
+    "page": "https://www.csfd.cz/film/592943-dofus-kerubovy-poklady/1005228-mon-pote-bashi/galerie/",
+    "episode": 20,
+    "source": "https://image.pmgstatic.com/cache/resized/w936/files/images/film/photos/167/549/167549144_6rrlsw.jpg",
+    "asset": "sources/mon-pote-bashi-episode.jpg",
+    "palette": [
+      "#8d9659",
+      "#373e21"
+    ],
+    "description": "Image originale de l’épisode, avec un léger fondu coloré sur les bords. Dessins, poses et décor conservés. Exports agrandis, sans prétendre à une source HD native."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Arc de la Source",
+  "checkedAt": "2026-11-29",
+  "reference": "https://www.dofuspourlesnoobs.com/quetes-du-dofus-de-la-source.html",
+  "prologue": "le-passage-vers-la-source",
+  "quests": [
+    {
+      "order": 1,
+      "title": "Open Source",
+      "status": "published",
+      "chronicle": "les-ruines-de-la-source",
+      "reference": "https://www.dofuspourlesnoobs.com/open-source.html"
+    },
+    {
+      "order": 2,
+      "title": "La Bellaphone endormie",
+      "status": "published",
+      "chronicle": "les-souvenirs-de-tiama",
+      "reference": "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html"
+    },
+    {
+      "order": 3,
+      "title": "La fureur de la protectrice",
+      "status": "awaiting-dialogues",
+      "reference": "https://www.dofuspourlesnoobs.com/la-fureur-de-la-protectrice.html",
+      "reason": "Guide explicitement WIP pour la mise à jour 3.8 ; objectifs présents, dialogues et déroulement narratif non documentés au 29 novembre 2026."
+    },
+    {
+      "order": 4,
+      "title": "Un vent de liberté",
+      "status": "awaiting-dialogues",
+      "reference": "https://www.dofuspourlesnoobs.com/un-vent-de-liberte.html",
+      "reason": "Guide explicitement WIP pour la mise à jour 3.8 ; objectifs présents, dialogues et déroulement narratif non documentés au 29 novembre 2026."
+    },
+    {
+      "order": 5,
+      "title": "En quête de ses racines",
+      "status": "awaiting-dialogues",
+      "reference": "https://www.dofuspourlesnoobs.com/en-quete-de-ses-racines.html",
+      "reason": "Guide explicitement WIP pour la mise à jour 3.8 ; objectifs présents, dialogues et déroulement narratif non documentés au 29 novembre 2026."
+    },
+    {
+      "order": 6,
+      "title": "Les fleurs du mal",
+      "status": "awaiting-dialogues",
+      "reference": "https://www.dofuspourlesnoobs.com/les-fleurs-du-mal.html",
+      "reason": "Guide explicitement WIP pour la mise à jour 3.8 ; objectifs présents, dialogues et déroulement narratif non documentés au 29 novembre 2026."
+    },
+    {
+      "order": 7,
+      "title": "La justice est aveugle",
+      "status": "awaiting-dialogues",
+      "reference": "https://www.dofuspourlesnoobs.com/la-justice-est-aveugle.html",
+      "reason": "Guide explicitement WIP pour la mise à jour 3.8 ; objectifs présents, dialogues et déroulement narratif non documentés au 29 novembre 2026."
+    },
+    {
+      "order": 8,
+      "title": "La mémoire de l’eau",
+      "status": "awaiting-dialogues",
+      "reference": "https://www.dofuspourlesnoobs.com/la-memoire-de-l-eau.html",
+      "reason": "Guide explicitement WIP pour la mise à jour 3.8 ; objectifs présents, dialogues et déroulement narratif non documentés au 29 novembre 2026."
+    },
+    {
+      "order": 9,
+      "title": "Le nouveau gardien",
+      "status": "awaiting-dialogues",
+      "reference": "https://www.dofuspourlesnoobs.com/le-nouveau-gardien.html",
+      "reason": "Guide explicitement WIP pour la mise à jour 3.8 ; objectifs présents, dialogues et déroulement narratif non documentés au 29 novembre 2026."
+    }
+  ],
+  "continuationRule": "Vérifier les dialogues du jeu à leur disponibilité avant de rédiger. Ne pas déduire une intrigue des seuls objectifs, ni présenter les accusations de Tiama comme des faits établis. Ce suivi interne ne crée pas de chronique publique vide."
+}

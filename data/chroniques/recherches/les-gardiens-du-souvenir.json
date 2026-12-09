@@ -1,0 +1,34 @@
+{
+  "slug": "les-gardiens-du-souvenir",
+  "source": "Wakfu, Ankama — saison 2, épisode 1 : Monstres et chimères",
+  "officialEpisode": "https://www.youtube.com/watch?v=mTUufmg64ao",
+  "transcript": "https://subdl.com/s/info/Kv9sTeGzvQ/wakfu",
+  "method": "Sous-titres français complets de l’épisode lus, complétés par des vérifications visuelles ciblées dans l’épisode officiel Ankama Animations. Aucun visionnage intégral prétendu.",
+  "duplicateReview": {
+    "scope": "Biographies d’Adamaï, Yugo, Ruel, Amalia, Tristepin et Evangelyne ; Royaume Sadida ; Confrérie du Tofu ; page Wakfu saison 2 ; récits des chroniques.",
+    "searches": ["gerbille", "chimères", "statue", "sous-sol"],
+    "finding": "L’enquête souterraine et la défense de la statue ne sont pas racontées. La page de la saison 2 décrit le deuil d’Evangelyne et son départ : cette intrigue est exclue du récit."
+  },
+  "verifiedFacts": [
+    "Yugo et Adamaï délogent des gerbilles à l’aide d’un Havre-Sac et de la forme de craqueleur du dragon.",
+    "Ruel enseigne à Junior l’examen des roches et exploite un filon d’or sous le royaume.",
+    "Une déjection calcifiée annonce la présence d’une gerbille géante ; Ruel et Junior fuient.",
+    "Adamaï refuse de laisser détruire la statue de Tristepin et demande des renforts.",
+    "Yugo défend à son tour le souvenir de son ami ; la gerbille résiste à ses propres sorts.",
+    "Junior ramène les petits dans une charrette de bois : intervention vérifiée à 18:41 dans la vidéo officielle.",
+    "Amalia confisque l’or de Ruel après son aveu sur les galeries creusées."
+  ],
+  "editorialNotes": [
+    "Récit continu, sans dialogues ni scènes ajoutés.",
+    "Tristepin est commémoré par sa statue et Nox seulement évoqué : ils ne sont pas ajoutés aux participants.",
+    "Junior réutilise son entrée du lexique ; les quatre autres participants disposent d’une page.",
+    "La source publique reste concise et renvoie à la page de l’œuvre."
+  ],
+  "illustration": {
+    "page": "https://www.youtube.com/watch?v=mTUufmg64ao",
+    "time": "17:42",
+    "width": 967,
+    "height": 544,
+    "note": "Capture de l’épisode officiel recadrée sur Yugo et Adamaï. Bandeau à la définition de la capture, miniature 960 × 540 ; aucun texte, logo ni dessin généré."
+  }
+}

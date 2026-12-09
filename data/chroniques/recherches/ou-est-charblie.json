@@ -1,0 +1,40 @@
+{
+  "slug": "ou-est-charblie",
+  "source": "DOFUS — Où est Charblie ?",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/ougrave-est-charblie.html",
+    "https://guidedofus.com/v2/ou-est-charblie"
+  ],
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6184552_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/5176314_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7304078_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3803776_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/5619707_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6693288_orig.jpg"
+  ],
+  "method": "Guides recoupés avec lecture visuelle de l’affiche et des dialogues finaux du jeu.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages",
+      "pages/histoire",
+      "pages/regions",
+      "data/chroniques/recits"
+    ],
+    "finding": "Aucun récit de Charblie. Les seules occurrences de caricature concernaient le sous-titre du prince de Brâkmar."
+  },
+  "editorialNotes": [
+    "La capture précise que les dessins visent les fils d’Ecaflip et que la prime exige Charblie vivant.",
+    "Le retour sous forme de Matougarou ne prouve pas une transformation survenue pendant cette quête.",
+    "Disparition expliquée par une chute après une glissade sur une peau de bananagrume ; secours par des chachas volants et remontée à pattes.",
+    "Les soupçons de meurtre restent des soupçons, aucun enlèvement attribué à Ush.",
+    "Chavanna défend la liberté de penser dans le dialogue final.",
+    "Ush intervient indirectement par l’affiche ; les dieux caricaturés sont liés à leur fiche sans publication sur celle-ci."
+  ],
+  "illustration": {
+    "file": "assets/personnages/chroniques/le-marche-des-ninchas-hero.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Décor existant d’Ecaflipus réutilisé sans retouche ni texte ajouté."
+  }
+}

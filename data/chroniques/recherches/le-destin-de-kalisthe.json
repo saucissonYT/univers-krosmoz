@@ -1,0 +1,35 @@
+{
+  "slug": "le-destin-de-kalisthe",
+  "source": "DOFUS — Le destin de Kalisthe",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/le-destin-de-kalisthe.html",
+    "https://dofus.jeuxonline.info/article/14236/quete-dofus-elementaires"
+  ],
+  "crossReferences": [
+    "https://guidedofus.com/v2/le-destin-de-kalisthe"
+  ],
+  "method": "Lecture croisée des guides ; aucun parcours en jeu revendiqué.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/deesse-cra.html",
+      "pages/personnages",
+      "pages/histoire",
+      "pages/regions",
+      "data/chroniques/recits"
+    ],
+    "finding": "La chronique précédente mentionne la malédiction, mais ni la filiation de Kalisthe, ni le défi à sa mère, ni sa délivrance ne sont racontés."
+  },
+  "editorialNotes": [
+    "Le remède reçu par l’aventurier entre les deux chroniques est évoqué au départ pour ne pas confondre sa guérison avec celle de Kalisthe.",
+    "La filiation et le duel sont révélés par Kokillette.",
+    "Le combat vise la malédiction, pas Crâ elle-même.",
+    "Aucun dialogue inventé ni réconciliation familiale ajoutée.",
+    "Mériana reçoit la nouvelle à la fin, elle ne participe pas à l’épreuve."
+  ],
+  "illustration": {
+    "file": "assets/personnages/cartes/deesse-cra.webp",
+    "width": 540,
+    "height": 760,
+    "note": "Illustration existante de Crâ réutilisée sans modification ; format vertical."
+  }
+}

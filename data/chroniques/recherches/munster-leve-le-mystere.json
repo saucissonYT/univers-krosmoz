@@ -1,0 +1,33 @@
+{
+  "slug": "munster-leve-le-mystere",
+  "source": "DOFUS — Munster lève le mystère",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/munster-legraveve-le-mystegravere.html",
+    "https://www.gamosaurus.com/guide/solution-de-la-quete-munster-leve-le-mystere-dofus"
+  ],
+  "crossReferences": [
+    "https://www.dofuserie.com/quetes/munster-leve-le-mystere/"
+  ],
+  "method": "Lecture croisée de trois guides de quête ; aucun visionnage en jeu revendiqué.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/hel-munster.html",
+      "pages/personnages/silvosse.html",
+      "pages/personnages/chene-mou.html",
+      "pages/bestiaire/bestiaire.html",
+      "data/chroniques/recits"
+    ],
+    "finding": "L’enquête du magicien est absente. L’origine de Nyée et l’accord de Silvosse existent déjà : ils sont condensés pour conclure l’enquête."
+  },
+  "editorialNotes": [
+    "Récit centré sur les expériences et découvertes d’Hel Munster, sans dialogue inventé.",
+    "Transformation accidentelle de Nyée : ne pas présenter un complot prémédité.",
+    "Les monstres renvoient aux entrées existantes du lexique. Le Chêne Mou est seulement mentionné, sans participation active."
+  ],
+  "illustration": {
+    "file": "assets/personnages/cartes/hel-munster.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Portrait existant réutilisé sans retouche ni texte incrusté ; illustration du chercheur, pas une reconstitution de la quête."
+  }
+}

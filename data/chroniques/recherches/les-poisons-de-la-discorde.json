@@ -1,0 +1,38 @@
+{
+  "slug": "les-poisons-de-la-discorde",
+  "source": "DOFUS, Ankama — Alignement brâkmarien 78 et 79",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/maicirctre-chanteur.html",
+    "https://www.dofuspourlesnoobs.com/comploteur-malgreacute-lui.html"
+  ],
+  "crossReferences": [
+    "https://www.dofuserie.com/quetes/maitre-chanteur/",
+    "https://www.dofuserie.com/quetes/comploteur-malgre-lui/"
+  ],
+  "method": "Lecture croisée des guides des deux quêtes ; aucun visionnage en jeu revendiqué.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/oto-mustam.html",
+      "pages/personnages/otomai.html",
+      "pages/personnages/hecate.html",
+      "pages",
+      "data/chroniques/recits"
+    ],
+    "finding": "La biographie d’Oto traite de sa prise de pouvoir ; Hécate mentionne Divad sans raconter ce complot. Aucun récit correspondant trouvé."
+  },
+  "editorialNotes": [
+    "Titre éditorial. Paragraphes continus, sans dialogue inventé ni détail de combat ajouté.",
+    "Les accusations de Domen sont présentées comme son jugement.",
+    "Le chantage porte sur des contrebandiers éliminés auparavant ; ils ne sont pas confondus avec les forgerons.",
+    "Kaffra boit la préparation. Pour Divad, seule la livraison piégée est attestée. Aucune guerre ouverte ni victoire finale inventée.",
+    "Oto est au centre du chantage et Otomaï intervient dans la recherche de l’ingrédient. Les six autres participants sont reliés au lexique."
+  ],
+  "illustration": {
+    "file": "assets/chroniques/les-poisons-de-la-discorde.webp",
+    "source": "assets/personnages/domen-decor-v2.png",
+    "width": 1672,
+    "height": 941,
+    "reference": "https://nokazu.fr/images/krosllection/images_objectifs/bonta__brakmar_domen.png",
+    "note": "Illustration de Domen seul, créée avec imagegen à partir de la carte Wakfu TCG de Jonoo Takeshi, avec un décor inspiré de Brâkmar. Adaptation non officielle, sans texte. Remplace le montage de trois personnages à la demande de l’utilisateur."
+  }
+}

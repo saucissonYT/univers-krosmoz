@@ -1,0 +1,20 @@
+{
+  "chronicle": "la-chichala-du-pandawa",
+  "episode": 8,
+  "consultation": "2026-11-25",
+  "references": [
+    "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%208%20-%20Subtitles.srt",
+    "https://watch.plex.tv/fr/show/dofus-the-treasures-of-kerubim/season/1/episode/8"
+  ],
+  "verification": "Sous-titres complets consultés. Récit original sans reprise des dialogues. Le récit conserve les contradictions apportées par Zado. Le prénom français de la jeune Pandawa n’est pas confirmé par la source consultée ; elle n’est pas renommée d’après une traduction.",
+  "illustration": {
+    "page": "https://www.csfd.cz/film/592943-dofus-kerubovy-poklady/1005216-la-chichala-du-pandawa/galerie/",
+    "description": "Composition à partir du dessin original, cadré et fondu sur un fond coloré aux bords. Visages et poses conservés, sans génération de personnages. Les exports agrandis ne sont pas des sources HD natives.",
+    "source": "https://image.pmgstatic.com/cache/resized/w936/files/images/film/photos/162/410/162410378_95293b.jpg",
+    "asset": "sources/la-chichala-du-pandawa.jpg",
+    "palette": [
+      "#7a995a",
+      "#253c2d"
+    ]
+  }
+}

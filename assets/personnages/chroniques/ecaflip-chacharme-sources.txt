@@ -1,0 +1,25 @@
+Montages pour les chroniques de Kerubim Crépin
+
+Ecaflip City — fond violet
+- Kerubim : ../KERUBIM.webp, portrait du site, détourage de la vignette Shushu et Lulu réutilisé.
+- Baron : capture de DOFUS : Aux trésors de Kerubim, épisode 27 (Ankama).
+  https://www.otakia.com/wp-content/uploads/2013/08/Kerubim_S1_ep_27_21_img_princ1.jpg
+  https://www.otakia.com/53783/produit/serie-tv/serie-tv-danimation/dofus-aux-tresors-de-kerubim-s1-episode-27-ecaflip-city-1/
+- Capture conservée dans ecaflip-city-baron-source.jpg.
+
+Les Justiciers de Chacharme — fond rose
+- Kerubim : ../KERUBIM.webp.
+- Lou : ../LOU.webp, portrait du site, détourage manuel.
+
+Ces compositions utilisent les dessins existants, sans génération de personnages.
+Le vieux Kerubim représente le narrateur de ses aventures passées.
+Générateur : node assets/personnages/chroniques/ecaflip-chacharme-montages.cjs
+Sorties : ecaflip-city-violet.webp et justiciers-de-chacharme-rose.webp (960 × 540).
+Les sources des récits figurent à la fin de chaque chronique dans la page HTML.
+
+Bannières : ajouter --hero aux deux générateurs de montage pour produire les
+fichiers -hero.webp en 1920 × 1080 directement à partir des sources détourées.
+Les vignettes 960 × 540 restent séparées. La capture du Baron (806 × 533)
+limite sa netteté native, même dans cette composition plus grande.
+Le Blues de Luis : export 1920 × 1080, qualité WebP 94, du PNG v3-source
+(1672 × 941), sans passage par la vignette compressée.

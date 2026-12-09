@@ -1,0 +1,33 @@
+{
+  "chronicle": "la-chute-de-goultard",
+  "verifiedOn": "2026-11-26",
+  "source": {
+    "title": "DOFUS [OAV] Goultard le Barbare",
+    "publisher": "Ankama Animations",
+    "consultedAt": "https://www.youtube.com/watch?v=UL4jUx3LLoo",
+    "publicationDate": "2025-05-02",
+    "note": "Mise en ligne officielle sur la chaîne Ankama Animations. Transcription française intégrale exportée depuis le lecteur YouTube ; contrôle visuel du duel et du dénouement. La date de mise en ligne n’est pas celle de création du court métrage. La chronique se concentre sur la séquence familiale et le piège de Katar, de 6:13 à 11:41. Texte original, sans reprise des dialogues."
+  },
+  "verifiedFacts": [
+    "5:55–6:13 : Goultard grandit en chasseur de monstres et protège les villageois.",
+    "6:13–6:37 : il rencontre une sorcière, se marie et trouve le bonheur familial.",
+    "6:46–7:03 : une lettre de Katar annonce l’enlèvement de sa famille, fournit une carte et lui demande de venir armé.",
+    "7:21–7:38 : Katar exige un combat pour lui permettre de revoir sa famille.",
+    "8:31–9:02 : Goultard découvre la mort des siens ; Katar raille leur sort et encourage sa colère.",
+    "9:56–9:59 : acculé, Katar explique que la créature se nourrit de colère.",
+    "10:50–11:06 : Goultard subit la possession ; Katar croit être libéré mais Goultard l’achève.",
+    "11:15–11:41 : le dénouement présente Goultard maudit au milieu des victimes de sa violence."
+  ],
+  "editorialChoices": [
+    "La chute de Goultard est un titre éditorial.",
+    "La version animée montre une seule épouse ; ne pas fusionner avec les trois épouses des récits du manga.",
+    "Le film ne nomme pas la créature dans les dialogues : pas d’ajout du nom Médoroziam ni d’un commanditaire extérieur à la séquence.",
+    "Pas de confusion avec la naissance de Dark Vlad, développée dans une autre histoire.",
+    "La chronique développe la tragédie familiale ; elle ne reprend pas intégralement le parcours de l’enfance déjà raconté sur la page de l’œuvre."
+  ],
+  "illustration": {
+    "source": "Image de Katar issue du court métrage, déjà présente dans les assets du projet : assets/personnages/KATAR.webp",
+    "description": "Image originale en couleurs du ravisseur pendant le combat. Recadrage 16:9 et exports 960×540 / 1920×1080, sans texte, bulle, génération ou réinterprétation des personnages."
+  },
+  "workLink": "goultard-le-barbare"
+}

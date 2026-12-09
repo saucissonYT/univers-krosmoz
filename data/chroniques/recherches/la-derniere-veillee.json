@@ -1,0 +1,32 @@
+{
+  "chronicle": "la-derniere-veillee",
+  "verifiedOn": "2026-11-26",
+  "source": {
+    "title": "Goultard Bazar — récit de Crounchann",
+    "publisher": "Ankama Éditions",
+    "year": 2010,
+    "consultedAt": "https://fr.scribd.com/document/747643908/Goultard-Bazaar-WT2S-1",
+    "readerPages": "21–28 ; contexte biographique page 4",
+    "note": "Crédit Crounchann page 21 ; récit complet pages 22–26 ; illustration finale des captifs page 28. Numérisation en traduction espagnole non officielle, consultée dans le lecteur public après sa publicité. La dernière veillée est un titre éditorial : aucune prétention de restituer le titre français original. Texte français original, sans traduction des dialogues."
+  },
+  "verifiedFacts": [
+    "Les enfants de Goultard racontent ses exploits autour d’un feu en mangeant des gelées, avec des camarades.",
+    "Un petit Sadida évoque un monstre qui entre dans les maisons et enchaîne les habitants ; les autres se moquent de sa peur puis l’alimentent.",
+    "Les détails sur les préférences culinaires et la destruction de la forêt sont présentés comme les propos des enfants, pas comme des faits établis.",
+    "Le Sadida part protéger son arbre ; un autre ami repart également avant que les enfants rentrent chez eux.",
+    "La porte de leur maison est ouverte. Le ravisseur tient déjà leurs mères enchaînées ; elles appellent les enfants à fuir.",
+    "L’illustration page 28 montre le ravisseur emportant la famille captive.",
+    "La présentation biographique page 4 identifie Katar comme responsable de la mort de la famille de Goultard. La chronique s’arrête à l’enlèvement montré dans ce récit et ne développe ni le meurtre ni l’affrontement ultérieur."
+  ],
+  "editorialChoices": [
+    "Goultard est central dans le récit familial mais absent de l’action de la veillée : le texte ne lui prête aucune intervention.",
+    "Les prénoms français des camarades n’ont pas été vérifiés : aucun nom n’est retraduit depuis la version espagnole, aucune identité supplémentaire n’est affirmée.",
+    "Les sites de lore apparus dans les résultats de recherche ne sont pas utilisés comme sources de la chronique."
+  ],
+  "illustration": {
+    "source": "Goultard Bazar, illustration de Crounchann page 28 du lecteur",
+    "asset": "sources/la-derniere-veillee.jpg",
+    "description": "Recadrage horizontal du dessin original, montrant Katar et ses captifs. Numérisation de 903 pixels de large, agrandie pour les exports 960×540 et 1920×1080 ; grain conservé, aucune revendication de HD native."
+  },
+  "workLink": "Aucune page interne consacrée à Goultard Bazar : ne pas utiliser celle de Goultard le Barbare."
+}

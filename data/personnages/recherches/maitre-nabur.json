@@ -1,0 +1,16 @@
+{
+  "character": "Maître Nabur",
+  "date": "2026-11-28",
+  "references": [
+    "https://www.otakia.com/55428/produit/serie-tv/serie-tv-danimation/dofus-aux-tresors-de-kerubim-episode-36-la-ceinture-ding-dong-critique-analyse-resume-anecdotes/",
+    "https://www.otakia.com/30313/produit/bd/dofus-tome-2-la-passion-du-crail-critique-resume/",
+    "https://www.dofuspourlesnoobs.com/lamour-perdu-de-nabur.html"
+  ],
+  "method": "Biographie rédigée à partir de la série, du manga et de la quête. Le manga attribue à Crail le vol du Dofus ; la quête parle du Dofus dérobé par Nabur. L’attribution à Crail est donc explicitement rattachée au manga. Classe non établie : aucune classe attribuée.",
+  "illustration": {
+    "source": "assets/personnages/chroniques/la-ceinture-ding-dong-hero.webp",
+    "credit": "Ankama — DOFUS : Aux trésors de Kerubim, épisode 36. Image de la série déjà présente dans le projet, conservée sans génération ni retouche.",
+    "hero": "assets/personnages/chroniques/la-ceinture-ding-dong-hero.webp",
+    "card": "assets/personnages/chroniques/la-ceinture-ding-dong-hero.webp"
+  }
+}

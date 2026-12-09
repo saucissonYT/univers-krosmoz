@@ -17,6 +17,9 @@ body.explorer-page::before {
     url('../assets/explorer/backgrounds/bg-explorer.webp') center / cover no-repeat;
   opacity: .42;
 }
+body.explorer-chroniques-active::before {
+  mask-image: linear-gradient(to bottom, black 50%, transparent 75%);
+}
 
 .explorer-main { width: 100%; padding: 1.6rem 0 3rem; }
 
@@ -192,8 +195,8 @@ body.explorer-page::before {
   transform: translate(-50%, -50%) rotate(135deg) scale(0.72);
 }
 
-.explorer-search { display: flex; align-items: center; gap: .75rem; color: var(--gold-light); font-family: 'Cinzel', serif; font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; }
-.explorer-search input { width: 210px; padding: .65rem .75rem; border: 1px solid rgba(232,201,122,.35); background: rgba(0,0,0,.3); color: #fff8e8; }
+.explorer-page.explorer-chroniques-active { display: flex; flex-direction: column; }
+.explorer-chroniques-active .explorer-main { flex: 1 0 auto; }
 
 .explorer-videos, .explorer-feed { width: min(980px, calc(100% - 2rem)); margin: 0 auto; padding-top: 1.8rem; }
 .explorer-feed { border-top: 1px solid rgba(201,168,76,.16); }
@@ -348,11 +351,13 @@ body.explorer-page::before {
 }
 .explorer-tile-featured { grid-column: span 2; grid-row: span 2; min-height: auto; }
 .explorer-tile-galerie { aspect-ratio: 4 / 3; }
+.explorer-tile-chronicle { aspect-ratio: 4 / 3; }
 .explorer-tile-galerie.explorer-tile-featured { aspect-ratio: 4 / 3; }
 .explorer-tile-image { position: absolute; inset: 0; }
 .explorer-tile-image::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,.28)); }
 .explorer-tile img { width: 100%; height: 100%; object-fit: cover; opacity: .85; transition: transform .45s ease, opacity .45s ease; }
 .explorer-tile:hover img, .explorer-tile:focus-visible img { opacity: 1; transform: scale(1.05); }
+.explorer-tile-chronicle:hover img, .explorer-tile-chronicle:focus-visible img { transform: none; }
 .explorer-tile-short:hover img,
 .explorer-tile-short:focus-visible img {
   opacity: 1;
@@ -361,6 +366,7 @@ body.explorer-page::before {
 .explorer-tile-channel .explorer-tile-image { background: radial-gradient(circle at 30% 30%, rgba(46,207,176,.16), rgba(8,10,20,.9) 55%), linear-gradient(180deg, #0d1220, #07090f); }.explorer-tile-content { position: absolute; right: 0; bottom: 0; left: 0; display: grid; gap: .18rem; padding: 0.95rem; }
 .explorer-tile-video .explorer-tile-content,
 .explorer-tile-galerie .explorer-tile-content { background: rgba(0,0,0,.55); padding: 0.81rem 0.95rem 0.95rem; }
+.explorer-tile-chronicle .explorer-tile-content { background: linear-gradient(transparent, rgba(5,5,9,.8) 32%, rgba(5,5,9,.96)); padding: 0.81rem 0.95rem 0.95rem; }
 .explorer-tile-video .explorer-tile-content {
   max-height: 62%;
   overflow: hidden;
@@ -604,6 +610,7 @@ body.explorer-page::before {
   body.explorer-page.explorer-videos-active .explorer-main,
   body.explorer-page.explorer-actualites-active .explorer-main,
   body.explorer-page.explorer-jeux-active .explorer-main,
+  body.explorer-page.explorer-chroniques-active .explorer-main,
   body.explorer-page.explorer-lexique-active .explorer-main,
   body.explorer-page.explorer-galerie-active .explorer-main {
     padding-top: 1rem;
@@ -613,6 +620,7 @@ body.explorer-page::before {
   body.explorer-page.explorer-videos-active .explorer-heading,
   body.explorer-page.explorer-actualites-active .explorer-heading,
   body.explorer-page.explorer-jeux-active .explorer-heading,
+  body.explorer-page.explorer-chroniques-active .explorer-heading,
   body.explorer-page.explorer-lexique-active .explorer-heading,
   body.explorer-page.explorer-galerie-active .explorer-heading {
     margin-bottom: .75rem;
@@ -621,6 +629,7 @@ body.explorer-page::before {
   body.explorer-page.explorer-videos-active .explorer-feed,
   body.explorer-page.explorer-actualites-active .explorer-feed,
   body.explorer-page.explorer-jeux-active .explorer-feed,
+  body.explorer-page.explorer-chroniques-active .explorer-feed,
   body.explorer-page.explorer-lexique-active .explorer-feed,
   body.explorer-page.explorer-galerie-active .explorer-feed {
     width: min(1120px, calc(100% - 2rem));
@@ -638,6 +647,7 @@ body.explorer-page::before {
   body.explorer-page.explorer-videos-active > .krosmoz-legal-notice,
   body.explorer-page.explorer-actualites-active > .krosmoz-legal-notice,
   body.explorer-page.explorer-jeux-active > .krosmoz-legal-notice,
+  body.explorer-page.explorer-chroniques-active > .krosmoz-legal-notice,
   body.explorer-page.explorer-lexique-active > .krosmoz-legal-notice,
   body.explorer-page.explorer-galerie-active > .krosmoz-legal-notice {
     position: fixed;
@@ -653,6 +663,16 @@ body.explorer-page::before {
     line-height: 1.2;
     opacity: .58;
     pointer-events: auto;
+  }
+
+  body.explorer-page.explorer-chroniques-active > .krosmoz-legal-notice {
+    position: static;
+    margin: 0 1rem .45rem;
+  }
+
+  .explorer-grid-chroniques .explorer-tile-chronicle {
+    min-height: 0;
+    aspect-ratio: auto;
   }
 
   body.explorer-page.explorer-videos-active .explorer-feed {
@@ -737,6 +757,7 @@ body.explorer-page::before {
     font-size: .94rem;
   }
 
+  .explorer-grid-chroniques,
   .explorer-grid-lexique {
     grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr));
     grid-template-rows: repeat(2, minmax(0, 1fr));
@@ -764,6 +785,7 @@ body.explorer-page::before {
     transform: none;
   }
 
+  .explorer-grid-chroniques .explorer-tile-content,
   .explorer-grid-lexique .explorer-tile-content {
     align-content: end;
     gap: .28rem;
@@ -777,6 +799,7 @@ body.explorer-page::before {
     font-size: .62rem;
   }
 
+  .explorer-grid-chroniques .explorer-tile-content strong,
   .explorer-grid-lexique .explorer-tile-content strong {
     font-size: clamp(.95rem, 1.2vw, 1.15rem);
     line-height: 1.12;
@@ -799,17 +822,20 @@ body.explorer-page::before {
     font-size: .68rem;
   }
 
+  .explorer-grid-chroniques > :first-child,
   .explorer-grid-lexique .explorer-lexique-featured {
     grid-column: 1;
     grid-row: 1 / span 2;
     border-color: rgba(232,201,122,.46);
   }
 
+  .explorer-grid-chroniques > :first-child .explorer-tile-content,
   .explorer-grid-lexique .explorer-lexique-featured .explorer-tile-content {
     padding: clamp(1.25rem, 2.5vw, 2rem);
     gap: .55rem;
   }
 
+  .explorer-grid-chroniques > :first-child .explorer-tile-content strong,
   .explorer-grid-lexique .explorer-lexique-featured .explorer-tile-content strong {
     font-size: clamp(1.6rem, 2.8vw, 2.5rem);
     line-height: 1.15;
@@ -914,6 +940,11 @@ body.explorer-modal-open { overflow: hidden; }
 }
 
 @media (max-width: 850px) {
+  .explorer-grid-chroniques > :first-child {
+    grid-column: 1 / -1;
+    aspect-ratio: 16 / 9;
+  }
+
   .explorer-grid-lexique .explorer-lexique-featured {
     grid-column: 1 / -1;
     min-height: 360px;
@@ -964,15 +995,16 @@ body.explorer-modal-open { overflow: hidden; }
   .explorer-heading { width: min(100% - 1.4rem, 560px); gap: 1.6rem; }
   .explorer-heading h1 { font-size: 1rem; letter-spacing: .28em; }
   .explorer-filter-band { align-items: stretch; flex-direction: column; }
-  .explorer-tabs { justify-content: center; overflow-x: auto; flex-wrap: nowrap; }
-  .explorer-search { padding: .7rem 0; }
-  .explorer-search input { width: 100%; }
+  .explorer-tabs { justify-content: center; }
+  .explorer-tab { padding-inline: .75rem; }
   .explorer-videos-hero, .explorer-feed-head { align-items: start; flex-direction: column; }
   .explorer-content-grid, .explorer-grid-galerie, .explorer-grid-news { grid-template-columns: 1fr; }
   .explorer-grid-videos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .explorer-tile, .explorer-tile-featured { grid-column: auto; grid-row: auto; min-height: 300px; }
   .explorer-tile-video:not(.explorer-tile-short), .explorer-tile-video.explorer-tile-featured { min-height: 0; grid-column: span 2; aspect-ratio: 16 / 9; }
   .explorer-tile-short { grid-row: auto; aspect-ratio: 9 / 16; min-height: 0; }
+  .explorer-tile-chronicle { min-height: 0; }
+  .explorer-grid-chroniques > :first-child { aspect-ratio: 4 / 3; }
   .explorer-jeux-line { min-height: 300px; }
   .explorer-jeux-line-content { width: 100%; min-height: 0; background: linear-gradient(180deg, rgba(4,5,10,.2), rgba(4,5,10,.66) 42%, rgba(4,5,10,.9)); }
   .explorer-jeux-line-text { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }

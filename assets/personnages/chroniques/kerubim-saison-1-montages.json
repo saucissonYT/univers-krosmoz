@@ -1,0 +1,688 @@
+[
+  {
+    "episode": 1,
+    "slug": "kerubim",
+    "file": "sources/kerubim.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 100,
+      "top": 0,
+      "width": 700,
+      "height": 420
+    },
+    "light": "#646cac",
+    "dark": "#171c3d"
+  },
+  {
+    "episode": 3,
+    "slug": "chasse-a-truche",
+    "file": "sources/chasse-a-truche.png",
+    "normalize": true,
+    "crop": {
+      "left": 80,
+      "top": 0,
+      "width": 720,
+      "height": 420
+    },
+    "light": "#bc8e25",
+    "dark": "#453519"
+  },
+  {
+    "episode": 4,
+    "slug": "le-sablier-infernal",
+    "file": "sources/le-sablier-infernal.png",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#504682",
+    "dark": "#19182e"
+  },
+  {
+    "episode": 5,
+    "slug": "bienvenue-chez-l-yechti",
+    "file": "sources/bienvenue-chez-l-yechti.png",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#6e9cae",
+    "dark": "#1c3345"
+  },
+  {
+    "episode": 6,
+    "slug": "danse-contre-les-mulous",
+    "file": "sources/danse-contre-les-mulous.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#685073",
+    "dark": "#241d39"
+  },
+  {
+    "episode": 8,
+    "slug": "la-chichala-du-pandawa",
+    "file": "sources/la-chichala-du-pandawa.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 80,
+      "top": 20,
+      "width": 700,
+      "height": 400
+    },
+    "light": "#7a995a",
+    "dark": "#253c2d"
+  },
+  {
+    "episode": 9,
+    "slug": "la-legendaire-likrone",
+    "file": "sources/la-legendaire-likrone.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 230,
+      "top": 30,
+      "width": 450,
+      "height": 330
+    },
+    "light": "#406477",
+    "dark": "#112f40"
+  },
+  {
+    "episode": 10,
+    "slug": "l-art-vivant-de-vax",
+    "file": "sources/l-art-vivant-de-vax.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 170,
+      "top": 70,
+      "width": 630,
+      "height": 354
+    },
+    "light": "#7f9d87",
+    "dark": "#293c39"
+  },
+  {
+    "episode": 11,
+    "slug": "l-araknacoiffe-velue",
+    "file": "sources/l-araknacoiffe-velue.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#aa684c",
+    "dark": "#3d261f"
+  },
+  {
+    "episode": 12,
+    "slug": "le-grand-glucid",
+    "file": "sources/le-grand-glucid.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 100,
+      "top": 0,
+      "width": 600,
+      "height": 450
+    },
+    "light": "#b55c7c",
+    "dark": "#491b38"
+  },
+  {
+    "episode": 13,
+    "slug": "un-diamant-pour-ruby",
+    "file": "sources/un-diamant-pour-ruby.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 130,
+      "top": 20,
+      "width": 600,
+      "height": 410
+    },
+    "light": "#668ca6",
+    "dark": "#223a54"
+  },
+  {
+    "episode": 14,
+    "slug": "koalak-couac",
+    "file": "sources/koalak-couac.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 130,
+      "top": 20,
+      "width": 570,
+      "height": 400
+    },
+    "light": "#cf853d",
+    "dark": "#50351c"
+  },
+  {
+    "episode": 15,
+    "slug": "keke-rikiki",
+    "file": "sources/keke-rikiki.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 180,
+      "top": 20,
+      "width": 600,
+      "height": 420
+    },
+    "light": "#8e81a8",
+    "dark": "#352d4b"
+  },
+  {
+    "episode": 16,
+    "slug": "a-l-ouest-d-astrub",
+    "file": "sources/a-l-ouest-d-astrub.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 80,
+      "top": 0,
+      "width": 670,
+      "height": 440
+    },
+    "light": "#a76a3c",
+    "dark": "#402923"
+  },
+  {
+    "episode": 17,
+    "slug": "rage-de-dent",
+    "file": "sources/rage-de-dent.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 60,
+      "top": 20,
+      "width": 740,
+      "height": 420
+    },
+    "light": "#8b9160",
+    "dark": "#323b2d"
+  },
+  {
+    "episode": 19,
+    "slug": "le-jugement-des-douze",
+    "file": "sources/le-jugement-des-douze.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#68a9ad",
+    "dark": "#24494d"
+  },
+  {
+    "episode": 21,
+    "slug": "un-chacha-dans-la-lune",
+    "file": "sources/un-chacha-dans-la-lune.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 70,
+      "top": 0,
+      "width": 660,
+      "height": 440
+    },
+    "light": "#7162b3",
+    "dark": "#252046"
+  },
+  {
+    "episode": 22,
+    "slug": "la-pulotte-geante",
+    "file": "sources/la-pulotte-geante.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 30,
+      "top": 40,
+      "width": 740,
+      "height": 410
+    },
+    "light": "#c48b88",
+    "dark": "#55383e"
+  },
+  {
+    "episode": 23,
+    "slug": "comme-un-pichon-dans-l-eau",
+    "file": "sources/comme-un-pichon-dans-l-eau.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 90,
+      "top": 0,
+      "width": 710,
+      "height": 425
+    },
+    "light": "#299daf",
+    "dark": "#123b51"
+  },
+  {
+    "episode": 24,
+    "slug": "arnaques-crimes-et-tentacules",
+    "file": "sources/arnaques-crimes-et-tentacules.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 70,
+      "top": 0,
+      "width": 700,
+      "height": 450
+    },
+    "light": "#615377",
+    "dark": "#241c36"
+  },
+  {
+    "episode": 25,
+    "slug": "sos-aventures",
+    "file": "sources/sos-aventures.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 70,
+      "top": 0,
+      "width": 700,
+      "height": 450
+    },
+    "light": "#ac78ad",
+    "dark": "#432f4c"
+  },
+  {
+    "episode": 32,
+    "slug": "une-vie-de-pupuce",
+    "file": "../KERUBIM.webp",
+    "normalize": false,
+    "crop": {
+      "left": 800,
+      "top": 0,
+      "width": 750,
+      "height": 422
+    },
+    "light": "#bf9aa5",
+    "dark": "#55404a"
+  },
+  {
+    "episode": 33,
+    "slug": "la-fontaine-de-noffoub",
+    "file": "sources/la-fontaine-de-noffoub.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#435b88",
+    "dark": "#121c38"
+  },
+  {
+    "episode": 34,
+    "slug": "clics-claques",
+    "file": "sources/clics-claques.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 50,
+      "top": 0,
+      "width": 700,
+      "height": 450
+    },
+    "light": "#b5a078",
+    "dark": "#4c402c"
+  },
+  {
+    "episode": 35,
+    "slug": "la-panoplie-bouftou",
+    "file": "sources/la-panoplie-bouftou.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 110,
+      "top": 25,
+      "width": 650,
+      "height": 366
+    },
+    "light": "#cfbd91",
+    "dark": "#6a5938"
+  },
+  {
+    "episode": 38,
+    "slug": "dragodingues",
+    "file": "sources/dragodingues.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 190,
+      "top": 25,
+      "width": 600,
+      "height": 400
+    },
+    "light": "#c9b54b",
+    "dark": "#564b1e"
+  },
+  {
+    "episode": 39,
+    "slug": "le-tulamour",
+    "file": "sources/le-tulamour.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 30,
+      "width": 800,
+      "height": 420
+    },
+    "light": "#c3693a",
+    "dark": "#522724"
+  },
+  {
+    "episode": 41,
+    "slug": "l-epee-neuf-queues",
+    "file": "sources/l-epee-neuf-queues.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 170,
+      "top": 50,
+      "width": 630,
+      "height": 354
+    },
+    "light": "#725165",
+    "dark": "#2b1e2b"
+  },
+  {
+    "episode": 43,
+    "slug": "le-melangeur-de-reves",
+    "file": "sources/le-melangeur-de-reves.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 90,
+      "top": 0,
+      "width": 650,
+      "height": 366
+    },
+    "light": "#9280a8",
+    "dark": "#372a4c"
+  },
+  {
+    "episode": 44,
+    "slug": "mon-papycha-le-brocanteur",
+    "file": "sources/mon-papycha-le-brocanteur.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 160,
+      "top": 70,
+      "width": 640,
+      "height": 360
+    },
+    "light": "#aa8c51",
+    "dark": "#433522"
+  },
+  {
+    "episode": 48,
+    "slug": "jeu-de-role",
+    "file": "sources/jeu-de-role.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 75,
+      "top": 25,
+      "width": 700,
+      "height": 394
+    },
+    "light": "#80a659",
+    "dark": "#2a4226"
+  },
+  {
+    "episode": 49,
+    "slug": "la-gelevision",
+    "file": "sources/la-gelevision.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 100,
+      "top": 10,
+      "width": 700,
+      "height": 394
+    },
+    "light": "#a3b844",
+    "dark": "#3d4822"
+  },
+  {
+    "episode": 50,
+    "slug": "charme-fatal",
+    "file": "sources/charme-fatal.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 60,
+      "top": 0,
+      "width": 740,
+      "height": 416
+    },
+    "light": "#527baa",
+    "dark": "#172c50"
+  },
+  {
+    "episode": 51,
+    "slug": "piege-a-grande-chaleur",
+    "file": "sources/piege-a-grande-chaleur.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 70,
+      "top": 0,
+      "width": 730,
+      "height": 410
+    },
+    "light": "#bf8c67",
+    "dark": "#5b392a"
+  },
+  {
+    "episode": 52,
+    "slug": "au-revoir",
+    "file": "sources/au-revoir.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 90,
+      "top": 20,
+      "width": 650,
+      "height": 390
+    },
+    "light": "#c49c9c",
+    "dark": "#5a3d50"
+  },
+  {
+    "episode": 2,
+    "slug": "le-blues-de-luis",
+    "file": "sources/le-blues-de-luis-episode.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#52799a",
+    "dark": "#172f48"
+  },
+  {
+    "episode": 27,
+    "slug": "ecaflip-city",
+    "file": "sources/ecaflip-city-episode.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#a968ba",
+    "dark": "#352043"
+  },
+  {
+    "episode": 45,
+    "slug": "les-justiciers-de-chacharme",
+    "file": "sources/les-justiciers-de-chacharme-episode.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#bd7694",
+    "dark": "#51283c"
+  },
+  {
+    "episode": 26,
+    "slug": "mystere-et-boule-de-poils",
+    "file": "sources/mystere-et-boule-de-poils-episode.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#96834e",
+    "dark": "#3d321e"
+  },
+  {
+    "episode": 30,
+    "slug": "bonta-folies",
+    "file": "sources/bonta-folies-episode.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#ce9944",
+    "dark": "#57391e"
+  },
+  {
+    "episode": 31,
+    "slug": "la-pause",
+    "file": "sources/la-pause-episode.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#618c95",
+    "dark": "#253e4e"
+  },
+  {
+    "episode": 47,
+    "slug": "indie",
+    "file": "sources/indie-episode.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#687ea1",
+    "dark": "#202d48"
+  },
+  {
+    "episode": 42,
+    "slug": "le-proces",
+    "file": "sources/le-proces-episode.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#b28262",
+    "dark": "#493323"
+  },
+  {
+    "episode": 7,
+    "slug": "bash-squale",
+    "file": "sources/bash-squale-episode.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#668e92",
+    "dark": "#203c40"
+  },
+  {
+    "episode": 20,
+    "slug": "mon-pote-bashi",
+    "file": "sources/mon-pote-bashi-episode.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#8d9659",
+    "dark": "#373e21"
+  },
+  {
+    "episode": 18,
+    "slug": "le-pyrofuego",
+    "file": "sources/le-pyrofuego-episode.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#ad5a68",
+    "dark": "#49212b"
+  },
+  {
+    "episode": 40,
+    "slug": "point-de-depart",
+    "file": "sources/point-de-depart-episode.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#be9a54",
+    "dark": "#524021"
+  },
+  {
+    "episode": 46,
+    "slug": "la-fievre-de-l-hacienda",
+    "file": "sources/la-fievre-de-l-hacienda-episode.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#aa799f",
+    "dark": "#452b4b"
+  },
+  {
+    "episode": 36,
+    "slug": "la-ceinture-ding-dong",
+    "file": "sources/la-ceinture-ding-dong-episode.jpg",
+    "normalize": true,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 450
+    },
+    "light": "#9395a8",
+    "dark": "#36394b"
+  }
+]

@@ -1,0 +1,10 @@
+Correct ONLY the body proportions of Kerubim and Gralahad in image 1, using images 2 and 3 as the authoritative DOFUS GAME morphology references.
+Image 1: EDIT TARGET, the current warm wooden-room group illustration.
+Image 2: Kerubim's original DOFUS NPC asset, exact body proportion reference.
+Image 3: Gralahad's original DOFUS NPC portrait, exact body proportion reference.
+
+Kerubim: Match image 2's SMALL, SHORT, ROUND, elderly cat silhouette. A very large fluffy head on a compact, gently pot-bellied body, with short slender arms, narrow sloping shoulders, a loose green tunic and tiny neck. NOT muscular, NOT skinny or emaciated, NOT tall, NOT a long narrow humanoid torso. The belly is softly rounded under the loose tunic. His compact torso should end near the bottom of the shot rather than continuing as a long thin body. Keep his current face, white fur, yellow eyes, expression, dice fasteners and far-left position.
+
+Gralahad: Match image 3's squat, stocky DOFUS guard silhouette. Compact barrel-shaped trunk, very broad rounded silver shoulder plates, short thick arms and a short neck, with the head sitting low between the shoulders. The torso is wide and short, NOT tall, elongated, athletic or realistic heroic human anatomy. Preserve his current stern facial expression, silver helmet and pale plume, but make the armor's bulk and proportions follow reference 3, including the broad rounded breastplate and blue undersleeves. He should read as the same compact DOFUS knight as reference 3 even in a chest-up crop.
+
+Keep the bear/Shushu Baka EXACTLY unchanged, with the same size, face, expression, tongue, fur, posture and position. Keep the original shot framing, character order, warm light, wooden background and drawing style of image 1. Preserve natural connected limbs. No new poses, objects, text or characters. The requested correction is faithful original game body morphology for BOTH the elderly cat and the stocky guard.

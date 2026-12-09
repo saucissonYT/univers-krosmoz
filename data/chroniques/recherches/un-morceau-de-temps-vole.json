@@ -1,0 +1,39 @@
+{
+  "slug": "un-morceau-de-temps-vole",
+  "checkedAt": "2026-11-29",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/vol-du-temps.html",
+    "https://www.tofus.fr/quete/quetes-alignement/alignement-bontarien/alignement-bonta-76-a-80"
+  ],
+  "primaryCaptures": [
+    "https://www.tofus.fr/media/quete/quetes-alignement/alignement-bontarien/71-80/116.webp",
+    "https://www.tofus.fr/media/quete/quetes-alignement/alignement-bontarien/71-80/119.webp",
+    "https://www.tofus.fr/media/quete/quetes-alignement/alignement-bontarien/71-80/125.webp",
+    "https://www.tofus.fr/media/quete/quetes-alignement/alignement-bontarien/71-80/135.webp"
+  ],
+  "method": "Lecture croisée des guides et inspection des captures du jeu : accueil de Danathor, atelier de Maha Shoja, repaire de Vil Smisse et remise du fragment. Les captures montrent les premiers écrans de dialogue ; les étapes et le dénouement sont documentés par les guides.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/vil-smisse.html",
+      "pages/personnages/danathor.html",
+      "pages/personnages/amayiro.html",
+      "data/chroniques/recits"
+    ],
+    "finding": "Le vol de la caisse, le marché avec Vil Smisse et la remise du fragment ne sont pas racontés dans les biographies examinées ni dans L’Éclat de l’Aube, consacré à la suite de la fabrication."
+  },
+  "editorialNotes": [
+    "Quête d’alignement bontarien 77, Vol du Temps.",
+    "La fabrication de l’arme reste à venir : ne pas confondre avec L’Éclat de l’Aube.",
+    "Le contenu de la caisse et l’identité des personnes accusées ne sont pas inventés.",
+    "Les courses d’accès au repaire sont condensées.",
+    "Jiva, Djaul et Rob Mirbelec sont seulement mentionnés, pas ajoutés aux participants.",
+    "Aucune réplique directe inventée.",
+    "Les descriptions des lieux proviennent des captures du jeu."
+  ],
+  "illustration": {
+    "file": "assets/personnages/cartes/vil-smisse.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Illustration existante de Vil Smisse, sans texte ajouté."
+  }
+}

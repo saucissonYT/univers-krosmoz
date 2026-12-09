@@ -2088,6 +2088,17 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     ]
   },
   {
+    "id": "mage-ax",
+    "title": "Mage Ax",
+    "letter": "M",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Mage d’Astrub consulté à propos des cauchemars des Douziens.",
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/cauchemars-premonitoires.html"
+    ]
+  },
+  {
     "id": "rodak-le-pagneul",
     "title": "Rodak",
     "letter": "R",

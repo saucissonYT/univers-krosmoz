@@ -120,14 +120,16 @@ const lexiconScript = read('scripts/lexique.js');
 const from = lexiconScript.indexOf('  const scrollToTargetEntry = () => {');
 const to = lexiconScript.indexOf('  if (backToTop)', from);
 let scrolled = false;
+let selectedCategory = 'personnages';
 const target = {hidden:true, dataset:{letter:'G'}, classList:{contains:name=>name==='lexicon-entry'}, scrollIntoView:options=>{scrolled=options.block==='center';}};
 const searchInput = {value:'autre mot'};
 vm.runInNewContext(lexiconScript.slice(from, to) + '\nscrollToTargetEntry();', {
   window:{location:{hash:'#gralahad'}}, document:{getElementById:id=>id==='gralahad'?target:null},
   resolveEntryId:id=>id==='gralahad'?'gralahad':'',
-  searchInput, filters:[], indexLetters:[], refreshLexicon:()=>{target.hidden=false;},
+  searchInput, selectCategory:value=>{selectedCategory=value;}, indexLetters:[], refreshLexicon:()=>{target.hidden=false;},
 });
 assert.equal(searchInput.value, '');
+assert.equal(selectedCategory, 'all');
 assert.equal(target.hidden, false);
 assert.equal(scrolled, true);
 // Le fichier complémentaire doit être public ; le catalogue d'édition reste privé.

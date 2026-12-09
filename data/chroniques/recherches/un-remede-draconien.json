@@ -1,0 +1,47 @@
+{
+  "slug": "un-remede-draconien",
+  "source": "DOFUS — Un remède draconien",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/un-remede-draconien.html",
+    "https://dofus.jeuxonline.info/article/14236/quete-dofus-elementaires"
+  ],
+  "crossCheck": "https://www.dofuserie.com/quetes/un-remede-draconien/",
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3_74_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/17_31_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/21_29_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/22_29_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/25_31_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/47_21_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/49_16_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/53_9_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/145_1_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/149_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/158_orig.jpg"
+  ],
+  "method": "Guides recoupés et lecture visuelle des dialogues du jeu concernant Taurgnol, Ruzo, Silouate, Otomaï et Rosal.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/silouate.html",
+      "pages/personnages/rosal.html",
+      "pages/personnages/otomai.html",
+      "pages/histoire",
+      "pages/regions",
+      "data/chroniques/recits"
+    ],
+    "finding": "Affaire de Taurgnol absente. Une ombre au tableau se termine chez Otomaï ; Le destin de Kalisthe commence après la guérison du porteur des Dofus. Ce récit couvre cette guérison et la rencontre avec Rosal."
+  },
+  "editorialNotes": [
+    "La bagarre de Taurgnol est provoquée par une ruse de l’aventurier, pas par une conversion morale spontanée.",
+    "Rosal prépare le remède chez Otomaï ; ne pas attribuer la guérison à Otomaï seul.",
+    "La collecte des ingrédients est condensée, les quêtes individuelles des dragons ne sont pas racontées.",
+    "Kalisthe et Mériana sont mentionnées pour le contexte et liées sans publication sur leurs fiches.",
+    "Aucun dialogue inventé ni réaction familiale ajoutée."
+  ],
+  "illustration": {
+    "file": "assets/personnages/cartes/rosal.webp",
+    "width": 1920,
+    "height": 1080,
+    "note": "Grande illustration existante de Rosal, réutilisée sans retouche ni texte ajouté."
+  }
+}

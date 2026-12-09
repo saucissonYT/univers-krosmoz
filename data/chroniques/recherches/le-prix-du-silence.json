@@ -1,0 +1,55 @@
+{
+  "slug": "le-prix-du-silence",
+  "checkedAt": "2026-11-29",
+  "source": "DOFUS — Secret de fabrication",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/secret-de-fabrication.html",
+    "https://www.dofuserie.com/quetes/secret-de-fabrication/"
+  ],
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3071901_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7023933_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9211599_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4859892_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/5789669_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6645592_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7631555_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9346327_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2948824_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6438026_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3958793_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/5930304_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8068645_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2730554_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2328831_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3054217_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6692312_orig.png"
+  ],
+  "method": "Lecture des guides et des dialogues du jeu. Les captures précisent la filature, l’arrivée de Nidas provoquée par Bloude, la sanction fiscale et les réserves de Bloude sur les origines de l’ordre.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/gein.html",
+      "pages/personnages/roi-nidas.html",
+      "pages/personnages/echo.html",
+      "data/chroniques/recits"
+    ],
+    "finding": "La biographie de Gein mentionne le détournement d’orichor et le projet de la Fratrie. Le récit de l’infiltration, le rôle de Bloude et la décision fiscale de Nidas ne sont pas racontés. La nouvelle chronique se concentre sur ces scènes et ne répète pas la révélation générale du projet."
+  },
+  "editorialNotes": [
+    "Gein communique par billets.",
+    "Belle Adrenne reprend l’orthographe des dialogues, différente de la variante Andrenne du guide.",
+    "Zap et Belle sont envoyés pour surveiller Bloude, pas initialement pour rejoindre son enquête.",
+    "C’est Bloude qui attire Nidas en évoquant les taxes impayées.",
+    "La sanction comporte 200 % d’intérêts et une majoration de 10 % sur les autres activités pendant un siècle ; le récit condense le second chiffre.",
+    "Nidas amnistie les intrus selon sa propre qualification des faits, malgré l’échantillon emporté ; ne pas affirmer objectivement qu’aucun prélèvement n’a eu lieu.",
+    "Le but initial de la fondation des Voyageurs reste présenté comme une hypothèse de Bloude, qui conserve foi en l’ordre.",
+    "La rune est laissée mystérieuse : ne pas anticiper les découvertes des quêtes suivantes.",
+    "Écho est liée à sa fiche mais n’apparaît pas dans l’action. Yvan Du est lié au lexique sans être ajouté aux participants."
+  ],
+  "illustration": {
+    "file": "assets/personnages/cartes/roi-nidas.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Grand visuel existant de Nidas, réutilisé sans retouche ni texte ajouté."
+  }
+}

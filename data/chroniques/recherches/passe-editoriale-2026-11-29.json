@@ -1,0 +1,970 @@
+{
+  "date": "2026-11-29",
+  "scope": "Relecture éditoriale des 95 chroniques du catalogue : structure, rythme, répétitions, dénouements, point de vue et chevauchements internes.",
+  "limits": [
+    "Ce travail ne constitue pas une nouvelle vérification factuelle exhaustive de chaque épisode, planche ou dialogue.",
+    "Les sources locales complètes des épisodes 7, 18 et 20 ont été relues pour les développements ; celles de l’épisode 32 restent insuffisantes pour raconter les scènes muettes.",
+    "Aucune chronique supprimée, fusionnée ou ajoutée. Aucune image changée."
+  ],
+  "sourceChecks": [
+    "tmp/bash-squale-episode7.srt",
+    "tmp/mon-pote-bashi-episode20.srt",
+    "tmp/le-pyrofuego-episode18.srt",
+    "tmp/kerubim-complet/episode-32.srt",
+    "https://www.dofuspourlesnoobs.com/deux-dofus-pour-trois-royaumes.html"
+  ],
+  "overlaps": [
+    {
+      "stories": [
+        "kerubim",
+        "le-blues-de-luis"
+      ],
+      "decision": "Conserver : arrivée de Simone puis résolution du refus de Luis ; le rappel sert la continuité."
+    },
+    {
+      "stories": [
+        "le-blues-de-luis",
+        "les-justiciers-de-chacharme"
+      ],
+      "decision": "Conserver : rappel bref de la rencontre avec Luis dans Le Blues, récit développé de son adoption dans Les Justiciers ; conclusion répétitive retirée de ce dernier."
+    },
+    {
+      "stories": [
+        "une-ombre-au-tableau",
+        "un-remede-draconien",
+        "le-destin-de-kalisthe"
+      ],
+      "decision": "Conserver : malédiction de l’aventurier, guérison, puis résolution du conflit entre Kalisthe et Crâ."
+    },
+    {
+      "stories": [
+        "le-passage-vers-la-source",
+        "les-ruines-de-la-source",
+        "les-souvenirs-de-tiama"
+      ],
+      "decision": "Conserver : trois étapes distinctes ; la subjectivité des souvenirs de Tiama reste explicite."
+    },
+    {
+      "stories": [
+        "le-faux-gein",
+        "le-prix-du-silence",
+        "la-prison-de-methee",
+        "la-verite-effacee"
+      ],
+      "decision": "Conserver : trois preuves différentes et dénouement commun ; les rappels du dernier épisode sont nécessaires."
+    },
+    {
+      "stories": [
+        "le-refus-de-la-mort",
+        "une-voix-de-crystal",
+        "le-bonheur-est-dans-le-spray"
+      ],
+      "decision": "Conserver : épisodes distincts dans la quête du retour de Dardondakal."
+    },
+    {
+      "stories": [
+        "un-morceau-de-temps-vole",
+        "l-eclat-de-l-aube"
+      ],
+      "decision": "Conserver : obtention du fragment puis fabrication de l’arme."
+    }
+  ],
+  "reviewed": [
+    {
+      "slug": "shushu-et-lulu",
+      "title": "Shushu et Lulu",
+      "status": "révisée",
+      "wordsBefore": 457,
+      "wordsAfter": 445,
+      "changes": [
+        "Suppression de la morale répétant les moyens de la supercherie.",
+        "Notice bibliographique raccourcie ; suppression des commentaires de méthode et, pour les épisodes, de la fiche de programme TV."
+      ]
+    },
+    {
+      "slug": "le-blues-de-luis",
+      "title": "Le blues de Luis",
+      "status": "révisée",
+      "wordsBefore": 452,
+      "wordsAfter": 432,
+      "changes": [
+        "Dénouement rendu concret, sans répéter l’analyse de l’attachement à Lou.",
+        "Notice bibliographique raccourcie ; suppression des commentaires de méthode et, pour les épisodes, de la fiche de programme TV."
+      ]
+    },
+    {
+      "slug": "les-justiciers-de-chacharme",
+      "title": "Les Justiciers de Chacharme",
+      "status": "révisée",
+      "wordsBefore": 616,
+      "wordsAfter": 562,
+      "changes": [
+        "Retrait d’une seconde conclusion après la scène de l’anniversaire de Luis.",
+        "Notice bibliographique raccourcie ; suppression des commentaires de méthode et, pour les épisodes, de la fiche de programme TV."
+      ]
+    },
+    {
+      "slug": "mystere-et-boule-de-poils",
+      "title": "Mystère et boule de poils",
+      "status": "relue, conservée",
+      "wordsBefore": 490,
+      "wordsAfter": 490,
+      "changes": []
+    },
+    {
+      "slug": "la-pause",
+      "title": "La Pause",
+      "status": "relue, conservée",
+      "wordsBefore": 449,
+      "wordsAfter": 449,
+      "changes": []
+    },
+    {
+      "slug": "le-proces",
+      "title": "Le Procès",
+      "status": "relue, conservée",
+      "wordsBefore": 434,
+      "wordsAfter": 434,
+      "changes": []
+    },
+    {
+      "slug": "bash-squale",
+      "title": "Bash Squale",
+      "status": "révisée",
+      "wordsBefore": 311,
+      "wordsAfter": 475,
+      "changes": [
+        "Scènes développées à partir des sous-titres locaux de l’épisode 7 ; conflit entre vérité et fidélité montré dans les actions, sans morale ajoutée."
+      ]
+    },
+    {
+      "slug": "mon-pote-bashi",
+      "title": "Mon pote Bashi",
+      "status": "révisée",
+      "wordsBefore": 321,
+      "wordsAfter": 451,
+      "changes": [
+        "Progression de la rencontre, des mensonges et de la réconciliation développée d’après les sous-titres locaux de l’épisode 20."
+      ]
+    },
+    {
+      "slug": "le-pyrofuego",
+      "title": "Le Pyrofuego",
+      "status": "révisée",
+      "wordsBefore": 326,
+      "wordsAfter": 431,
+      "changes": [
+        "Tension de l’opération et rôle de Joris rétablis à partir des sous-titres locaux de l’épisode 18 ; fin laissée au dialogue rapporté et au feu d’artifice."
+      ]
+    },
+    {
+      "slug": "la-ceinture-ding-dong",
+      "title": "La ceinture Ding-Dong",
+      "status": "relue, conservée",
+      "wordsBefore": 365,
+      "wordsAfter": 365,
+      "changes": []
+    },
+    {
+      "slug": "kerubim",
+      "title": "Kerubim",
+      "status": "relue, conservée",
+      "wordsBefore": 419,
+      "wordsAfter": 419,
+      "changes": []
+    },
+    {
+      "slug": "le-sablier-infernal",
+      "title": "Le Sablier infernal",
+      "status": "révisée",
+      "wordsBefore": 407,
+      "wordsAfter": 381,
+      "changes": [
+        "Retour au gag du présent plutôt qu’au jugement du narrateur sur Kerubim."
+      ]
+    },
+    {
+      "slug": "bienvenue-chez-l-yechti",
+      "title": "Bienvenue chez l’Yech’ti",
+      "status": "révisée",
+      "wordsBefore": 376,
+      "wordsAfter": 351,
+      "changes": [
+        "Chute resserrée sur la réplique de Simone."
+      ]
+    },
+    {
+      "slug": "danse-contre-les-mulous",
+      "title": "Danse contre les Mulous",
+      "status": "révisée",
+      "wordsBefore": 381,
+      "wordsAfter": 364,
+      "changes": [
+        "Retrait d’une leçon sur l’effort qui répétait la résolution du match."
+      ]
+    },
+    {
+      "slug": "la-chichala-du-pandawa",
+      "title": "La Chichala du Pandawa",
+      "status": "révisée",
+      "wordsBefore": 409,
+      "wordsAfter": 387,
+      "changes": [
+        "Fin rendue aux deux conteurs, suppression de la maxime sur les souvenirs partagés."
+      ]
+    },
+    {
+      "slug": "la-legendaire-likrone",
+      "title": "La légendaire Likrône",
+      "status": "relue, conservée",
+      "wordsBefore": 386,
+      "wordsAfter": 386,
+      "changes": []
+    },
+    {
+      "slug": "l-art-vivant-de-vax",
+      "title": "L’Art vivant de Vax",
+      "status": "révisée",
+      "wordsBefore": 379,
+      "wordsAfter": 357,
+      "changes": [
+        "Fin centrée sur le choix de Lou, suppression du conseil rétrospectif adressé à Kerubim."
+      ]
+    },
+    {
+      "slug": "l-araknacoiffe-velue",
+      "title": "L’Araknacoiffe velue",
+      "status": "révisée",
+      "wordsBefore": 368,
+      "wordsAfter": 358,
+      "changes": [
+        "Retour à la scène domestique, sans commentaire général sur l’écoute."
+      ]
+    },
+    {
+      "slug": "le-grand-glucid",
+      "title": "Le Grand Glucid",
+      "status": "relue, conservée",
+      "wordsBefore": 376,
+      "wordsAfter": 376,
+      "changes": []
+    },
+    {
+      "slug": "un-diamant-pour-ruby",
+      "title": "Un diamant pour Ruby",
+      "status": "relue, conservée",
+      "wordsBefore": 374,
+      "wordsAfter": 374,
+      "changes": []
+    },
+    {
+      "slug": "koalak-couac",
+      "title": "Koalak Couac",
+      "status": "révisée",
+      "wordsBefore": 367,
+      "wordsAfter": 347,
+      "changes": [
+        "Maintien du désaccord sur la superstition sans bilan moral."
+      ]
+    },
+    {
+      "slug": "keke-rikiki",
+      "title": "Kéké Rikiki",
+      "status": "révisée",
+      "wordsBefore": 383,
+      "wordsAfter": 368,
+      "changes": [
+        "Excuses et ménage remplacent une conclusion prescriptive."
+      ]
+    },
+    {
+      "slug": "a-l-ouest-d-astrub",
+      "title": "À l’ouest d’Astrub",
+      "status": "relue, conservée",
+      "wordsBefore": 377,
+      "wordsAfter": 377,
+      "changes": []
+    },
+    {
+      "slug": "rage-de-dent",
+      "title": "Rage de dent",
+      "status": "relue, conservée",
+      "wordsBefore": 370,
+      "wordsAfter": 370,
+      "changes": []
+    },
+    {
+      "slug": "le-jugement-des-douze",
+      "title": "Le Jugement des Douze",
+      "status": "relue, conservée",
+      "wordsBefore": 384,
+      "wordsAfter": 384,
+      "changes": []
+    },
+    {
+      "slug": "un-chacha-dans-la-lune",
+      "title": "Un Chacha dans la lune",
+      "status": "relue, conservée",
+      "wordsBefore": 368,
+      "wordsAfter": 368,
+      "changes": []
+    },
+    {
+      "slug": "la-pulotte-geante",
+      "title": "La Pulotte géante",
+      "status": "relue, conservée",
+      "wordsBefore": 365,
+      "wordsAfter": 365,
+      "changes": []
+    },
+    {
+      "slug": "comme-un-pichon-dans-l-eau",
+      "title": "Comme un Pichon dans l’eau",
+      "status": "relue, conservée",
+      "wordsBefore": 419,
+      "wordsAfter": 419,
+      "changes": []
+    },
+    {
+      "slug": "arnaques-crimes-et-tentacules",
+      "title": "Arnaques, crimes et tentacules",
+      "status": "révisée",
+      "wordsBefore": 385,
+      "wordsAfter": 375,
+      "changes": [
+        "Clarification du lien entre Silena et Nelissa, auparavant obscurci par le mot compagne."
+      ]
+    },
+    {
+      "slug": "sos-aventures",
+      "title": "S.O.S. Aventures",
+      "status": "relue, conservée",
+      "wordsBefore": 371,
+      "wordsAfter": 371,
+      "changes": []
+    },
+    {
+      "slug": "une-vie-de-pupuce",
+      "title": "Une vie de Pupuce",
+      "status": "révisée",
+      "wordsBefore": 358,
+      "wordsAfter": 263,
+      "changes": [
+        "Retrait des paragraphes qui reformulaient l’expulsion sans apporter d’événement. Les sous-titres de l’épisode 32 ne permettent pas de développer les péripéties muettes : cette limite est conservée."
+      ]
+    },
+    {
+      "slug": "la-fontaine-de-noffoub",
+      "title": "La Fontaine de Noffoub",
+      "status": "révisée",
+      "wordsBefore": 374,
+      "wordsAfter": 354,
+      "changes": [
+        "Chute recentrée sur l’énigme irrésolue de Kerubim."
+      ]
+    },
+    {
+      "slug": "clics-claques",
+      "title": "Clics Claques",
+      "status": "relue, conservée",
+      "wordsBefore": 376,
+      "wordsAfter": 376,
+      "changes": []
+    },
+    {
+      "slug": "la-panoplie-bouftou",
+      "title": "La Panoplie Bouftou",
+      "status": "révisée",
+      "wordsBefore": 384,
+      "wordsAfter": 371,
+      "changes": [
+        "Distinction entre fiction des personnages et faits conservée sans commentaire de méthode."
+      ]
+    },
+    {
+      "slug": "dragodingues",
+      "title": "Dragodingues",
+      "status": "relue, conservée",
+      "wordsBefore": 378,
+      "wordsAfter": 378,
+      "changes": []
+    },
+    {
+      "slug": "le-tulamour",
+      "title": "Le Tulamour",
+      "status": "relue, conservée",
+      "wordsBefore": 368,
+      "wordsAfter": 368,
+      "changes": []
+    },
+    {
+      "slug": "l-epee-neuf-queues",
+      "title": "L’Épée neuf queues",
+      "status": "révisée",
+      "wordsBefore": 373,
+      "wordsAfter": 349,
+      "changes": [
+        "Fin sur la découverte de l’objet authentique, retrait de la définition de l’expertise."
+      ]
+    },
+    {
+      "slug": "le-melangeur-de-reves",
+      "title": "Le Mélangeur de rêves",
+      "status": "révisée",
+      "wordsBefore": 372,
+      "wordsAfter": 310,
+      "changes": [
+        "Allègement d’une interprétation des sentiments plus détaillée que la scène.",
+        "Suppression des intentions prêtées aux rêveurs dans la conclusion."
+      ]
+    },
+    {
+      "slug": "mon-papycha-le-brocanteur",
+      "title": "Mon papycha le brocanteur",
+      "status": "révisée",
+      "wordsBefore": 414,
+      "wordsAfter": 388,
+      "changes": [
+        "Fin sur la contradiction comique, suppression du récapitulatif de l’épisode."
+      ]
+    },
+    {
+      "slug": "jeu-de-role",
+      "title": "Jeu de rôle",
+      "status": "révisée",
+      "wordsBefore": 395,
+      "wordsAfter": 365,
+      "changes": [
+        "Aveu rendu plus direct, sans commentaire moral intermédiaire.",
+        "Chute sur la réaction de Joris, retrait de la maxime sur les promesses."
+      ]
+    },
+    {
+      "slug": "la-gelevision",
+      "title": "La Gelévision",
+      "status": "révisée",
+      "wordsBefore": 376,
+      "wordsAfter": 347,
+      "changes": [
+        "Fin allégée, sans comparaison explicative entre écran et conversation."
+      ]
+    },
+    {
+      "slug": "charme-fatal",
+      "title": "Charme fatal",
+      "status": "relue, conservée",
+      "wordsBefore": 374,
+      "wordsAfter": 374,
+      "changes": []
+    },
+    {
+      "slug": "piege-a-grande-chaleur",
+      "title": "Piège à grande chaleur",
+      "status": "révisée",
+      "wordsBefore": 425,
+      "wordsAfter": 397,
+      "changes": [
+        "Contraste entre victoire et sauvetage exprimé une seule fois.",
+        "Leçon attribuée au personnage conservée ; suppression de sa répétition par le narrateur."
+      ]
+    },
+    {
+      "slug": "au-revoir",
+      "title": "Au revoir",
+      "status": "relue, conservée",
+      "wordsBefore": 452,
+      "wordsAfter": 452,
+      "changes": []
+    },
+    {
+      "slug": "goultard-z",
+      "title": "Goultard Z",
+      "status": "relue, conservée",
+      "wordsBefore": 678,
+      "wordsAfter": 678,
+      "changes": []
+    },
+    {
+      "slug": "le-cadeau-du-dieu-iop",
+      "title": "Le cadeau du dieu Iop",
+      "status": "révisée",
+      "wordsBefore": 583,
+      "wordsAfter": 520,
+      "changes": [
+        "Suppression d’un paragraphe de transition qui répétait la force du nourrisson.",
+        "Dénouement raccourci autour des éléments concrets de la scène."
+      ]
+    },
+    {
+      "slug": "la-derniere-veillee",
+      "title": "La dernière veillée",
+      "status": "relue, conservée",
+      "wordsBefore": 464,
+      "wordsAfter": 464,
+      "changes": []
+    },
+    {
+      "slug": "une-escale-dans-l-hormonde",
+      "title": "Une escale dans l’Hormonde",
+      "status": "révisée",
+      "wordsBefore": 498,
+      "wordsAfter": 477,
+      "changes": [
+        "Retrait d’une postérité imaginée pour les spectateurs."
+      ]
+    },
+    {
+      "slug": "prisonnier-du-labyrinthe",
+      "title": "Prisonnier du labyrinthe",
+      "status": "relue, conservée",
+      "wordsBefore": 490,
+      "wordsAfter": 490,
+      "changes": []
+    },
+    {
+      "slug": "le-reve-de-l-arbre-de-vie",
+      "title": "Le rêve de l’Arbre de Vie",
+      "status": "relue, conservée",
+      "wordsBefore": 738,
+      "wordsAfter": 738,
+      "changes": []
+    },
+    {
+      "slug": "une-place-pour-junior",
+      "title": "Une place pour Junior",
+      "status": "révisée",
+      "wordsBefore": 658,
+      "wordsAfter": 529,
+      "changes": [
+        "Transition vers Kamasu-Tar resserrée.",
+        "Retrait d’un paragraphe répétant le deuil déjà raconté par Ruel.",
+        "Geste d’adoption laissé visible sans analyse supplémentaire."
+      ]
+    },
+    {
+      "slug": "le-voleur-de-voix",
+      "title": "Le voleur de voix",
+      "status": "relue, conservée",
+      "wordsBefore": 836,
+      "wordsAfter": 836,
+      "changes": []
+    },
+    {
+      "slug": "le-collier-de-cabotine",
+      "title": "Le collier de Cabotine",
+      "status": "relue, conservée",
+      "wordsBefore": 493,
+      "wordsAfter": 493,
+      "changes": []
+    },
+    {
+      "slug": "le-marche-des-ninchas",
+      "title": "Le marché des Ninchas",
+      "status": "révisée",
+      "wordsBefore": 697,
+      "wordsAfter": 677,
+      "changes": [
+        "Fin sur les engagements encore à tenir, sans présenter l’accord comme déjà exécuté."
+      ]
+    },
+    {
+      "slug": "le-secret-de-domino",
+      "title": "Le secret de Domino",
+      "status": "relue, conservée",
+      "wordsBefore": 678,
+      "wordsAfter": 678,
+      "changes": []
+    },
+    {
+      "slug": "un-frere-a-defendre",
+      "title": "Un frère à défendre",
+      "status": "révisée",
+      "wordsBefore": 488,
+      "wordsAfter": 410,
+      "changes": [
+        "Distinction entre doute et innocence conservée, répétitions du verdict regroupées.",
+        "Fusion des deux paragraphes sur le verdict et la récompense.",
+        "Retrait de la formule « la quête ne livre » ; fin sur l’intervention fraternelle."
+      ]
+    },
+    {
+      "slug": "les-gardiens-du-souvenir",
+      "title": "Les gardiens du souvenir",
+      "status": "relue, conservée",
+      "wordsBefore": 726,
+      "wordsAfter": 726,
+      "changes": []
+    },
+    {
+      "slug": "la-fiole-de-nileza",
+      "title": "La fiole de Nileza",
+      "status": "révisée",
+      "wordsBefore": 426,
+      "wordsAfter": 352,
+      "changes": [
+        "Remise de la fiole et omission des risques réunies dans un même dénouement.",
+        "Retrait d’une seconde conclusion répétant la dissimulation des effets secondaires."
+      ]
+    },
+    {
+      "slug": "un-coupable-ideal",
+      "title": "Un coupable idéal",
+      "status": "révisée",
+      "wordsBefore": 634,
+      "wordsAfter": 636,
+      "changes": [
+        "Issues alternatives conservées au conditionnel narratif, sans passer aux instructions adressées au joueur."
+      ]
+    },
+    {
+      "slug": "le-prix-d-une-trahison",
+      "title": "Le prix d’une trahison",
+      "status": "révisée",
+      "wordsBefore": 604,
+      "wordsAfter": 598,
+      "changes": [
+        "Correction du contresens « faire chanter au sens propre » dans une scène de chantage."
+      ]
+    },
+    {
+      "slug": "la-memoire-d-un-cobaye",
+      "title": "La mémoire d’un cobaye",
+      "status": "relue, conservée",
+      "wordsBefore": 562,
+      "wordsAfter": 562,
+      "changes": []
+    },
+    {
+      "slug": "la-maison-qui-s-enfuit",
+      "title": "La maison qui s’enfuit",
+      "status": "révisée",
+      "wordsBefore": 329,
+      "wordsAfter": 408,
+      "changes": [
+        "Récit réorganisé autour du témoignage de Kerubim, de l’échec du sauvetage et du départ de Luis ; aucun détail de poursuite ni dialogue ajouté, conditionnel de Titevile conservé."
+      ]
+    },
+    {
+      "slug": "les-poisons-de-la-discorde",
+      "title": "Les poisons de la discorde",
+      "status": "relue, conservée",
+      "wordsBefore": 494,
+      "wordsAfter": 494,
+      "changes": []
+    },
+    {
+      "slug": "le-refus-de-la-mort",
+      "title": "Le refus de la Mort",
+      "status": "relue, conservée",
+      "wordsBefore": 494,
+      "wordsAfter": 494,
+      "changes": []
+    },
+    {
+      "slug": "munster-leve-le-mystere",
+      "title": "Munster lève le mystère",
+      "status": "révisée",
+      "wordsBefore": 503,
+      "wordsAfter": 485,
+      "changes": [
+        "Suppression du résumé final des découvertes, maintien des conditions de Silvosse."
+      ]
+    },
+    {
+      "slug": "un-contrat-contre-la-couronne",
+      "title": "Un contrat contre la couronne",
+      "status": "révisée",
+      "wordsBefore": 482,
+      "wordsAfter": 412,
+      "changes": [
+        "Deux paragraphes de conclusion réunis autour de la preuve et de la menace persistante.",
+        "Retrait du second bilan du complot."
+      ]
+    },
+    {
+      "slug": "le-silence-est-d-aure",
+      "title": "Le silence est d’Aure",
+      "status": "relue, conservée",
+      "wordsBefore": 544,
+      "wordsAfter": 544,
+      "changes": []
+    },
+    {
+      "slug": "la-cour-des-miracles",
+      "title": "La cour des miracles",
+      "status": "révisée",
+      "wordsBefore": 444,
+      "wordsAfter": 394,
+      "changes": [
+        "Guérison racontée sans répétition des étapes du sauvetage.",
+        "Fin sur la dénonciation, suppression de la morale sur la loyauté."
+      ]
+    },
+    {
+      "slug": "l-ombre-et-la-proie",
+      "title": "L’ombre et la proie",
+      "status": "relue, conservée",
+      "wordsBefore": 463,
+      "wordsAfter": 463,
+      "changes": []
+    },
+    {
+      "slug": "une-ombre-au-tableau",
+      "title": "Une ombre au tableau",
+      "status": "révisée",
+      "wordsBefore": 450,
+      "wordsAfter": 441,
+      "changes": [
+        "Mécanique de capture intégrée à l’action, sans vocabulaire de guide."
+      ]
+    },
+    {
+      "slug": "le-destin-de-kalisthe",
+      "title": "Le destin de Kalisthe",
+      "status": "révisée",
+      "wordsBefore": 450,
+      "wordsAfter": 428,
+      "changes": [
+        "Épreuve conservée, détails de placement et de récupération condensés."
+      ]
+    },
+    {
+      "slug": "la-vengeance-du-dernier-empereur",
+      "title": "La vengeance du dernier empereur",
+      "status": "relue, conservée",
+      "wordsBefore": 450,
+      "wordsAfter": 450,
+      "changes": []
+    },
+    {
+      "slug": "l-oeuf-de-crocabulia",
+      "title": "L’œuf de Crocabulia",
+      "status": "relue, conservée",
+      "wordsBefore": 430,
+      "wordsAfter": 430,
+      "changes": []
+    },
+    {
+      "slug": "ou-est-charblie",
+      "title": "Où est Charblie ?",
+      "status": "relue, conservée",
+      "wordsBefore": 456,
+      "wordsAfter": 456,
+      "changes": []
+    },
+    {
+      "slug": "un-remede-draconien",
+      "title": "Un remède draconien",
+      "status": "relue, conservée",
+      "wordsBefore": 536,
+      "wordsAfter": 536,
+      "changes": []
+    },
+    {
+      "slug": "l-accuse-de-la-reception",
+      "title": "L’accusé de la réception",
+      "status": "relue, conservée",
+      "wordsBefore": 593,
+      "wordsAfter": 593,
+      "changes": []
+    },
+    {
+      "slug": "une-voix-de-crystal",
+      "title": "Une voix de crystal",
+      "status": "révisée",
+      "wordsBefore": 519,
+      "wordsAfter": 500,
+      "changes": [
+        "Fin resserrée sur le chant et l’appui de Lachandi."
+      ]
+    },
+    {
+      "slug": "le-bonheur-est-dans-le-spray",
+      "title": "Le bonheur est dans le spray",
+      "status": "révisée",
+      "wordsBefore": 631,
+      "wordsAfter": 594,
+      "changes": [
+        "Fin sur la matérialisation inattendue du bonheur, suppression du récapitulatif de l’enquête."
+      ]
+    },
+    {
+      "slug": "les-fragments-du-sanctuaire",
+      "title": "Les fragments du sanctuaire",
+      "status": "relue, conservée",
+      "wordsBefore": 449,
+      "wordsAfter": 449,
+      "changes": []
+    },
+    {
+      "slug": "le-passage-vers-la-source",
+      "title": "Le passage vers la Source",
+      "status": "relue, conservée",
+      "wordsBefore": 636,
+      "wordsAfter": 636,
+      "changes": []
+    },
+    {
+      "slug": "les-ruines-de-la-source",
+      "title": "Les ruines de la Source",
+      "status": "relue, conservée",
+      "wordsBefore": 612,
+      "wordsAfter": 612,
+      "changes": []
+    },
+    {
+      "slug": "les-souvenirs-de-tiama",
+      "title": "Les souvenirs de Tiama",
+      "status": "relue, conservée",
+      "wordsBefore": 766,
+      "wordsAfter": 766,
+      "changes": []
+    },
+    {
+      "slug": "un-refuge-dans-le-reve",
+      "title": "Un refuge dans le rêve",
+      "status": "relue, conservée",
+      "wordsBefore": 651,
+      "wordsAfter": 651,
+      "changes": []
+    },
+    {
+      "slug": "le-faux-gein",
+      "title": "Le faux Gein",
+      "status": "relue, conservée",
+      "wordsBefore": 813,
+      "wordsAfter": 813,
+      "changes": []
+    },
+    {
+      "slug": "le-prix-du-silence",
+      "title": "Le prix du silence",
+      "status": "relue, conservée",
+      "wordsBefore": 736,
+      "wordsAfter": 736,
+      "changes": []
+    },
+    {
+      "slug": "la-prison-de-methee",
+      "title": "La prison de Méthée",
+      "status": "révisée",
+      "wordsBefore": 762,
+      "wordsAfter": 752,
+      "changes": [
+        "Retour concret au temple plutôt qu’un commentaire sur les destins."
+      ]
+    },
+    {
+      "slug": "la-verite-effacee",
+      "title": "La vérité effacée",
+      "status": "relue, conservée",
+      "wordsBefore": 820,
+      "wordsAfter": 820,
+      "changes": []
+    },
+    {
+      "slug": "le-serment-des-sept",
+      "title": "Le serment des Sept",
+      "status": "révisée",
+      "wordsBefore": 693,
+      "wordsAfter": 676,
+      "changes": [
+        "Retrait de la répétition du combat collectif déjà raconté."
+      ]
+    },
+    {
+      "slug": "l-eclat-de-l-aube",
+      "title": "L’Éclat de l’Aube",
+      "status": "relue, conservée",
+      "wordsBefore": 733,
+      "wordsAfter": 733,
+      "changes": []
+    },
+    {
+      "slug": "sous-pretexte-de-proteger",
+      "title": "Sous prétexte de protéger",
+      "status": "relue, conservée",
+      "wordsBefore": 712,
+      "wordsAfter": 712,
+      "changes": []
+    },
+    {
+      "slug": "la-source-des-fleaux",
+      "title": "La source des Fléaux",
+      "status": "révisée",
+      "wordsBefore": 813,
+      "wordsAfter": 801,
+      "changes": [
+        "Conclusion centrée sur l’acquis de l’expédition, sans exhortation générale du narrateur."
+      ]
+    },
+    {
+      "slug": "le-sommeil-du-venerable",
+      "title": "Le sommeil du Vénérable",
+      "status": "relue, conservée",
+      "wordsBefore": 803,
+      "wordsAfter": 803,
+      "changes": []
+    },
+    {
+      "slug": "le-medaillon-de-l-entretemps",
+      "title": "Le médaillon de l’entretemps",
+      "status": "relue, conservée",
+      "wordsBefore": 706,
+      "wordsAfter": 706,
+      "changes": []
+    },
+    {
+      "slug": "l-empreinte-de-l-enfer",
+      "title": "L’empreinte de l’enfer",
+      "status": "relue, conservée",
+      "wordsBefore": 693,
+      "wordsAfter": 693,
+      "changes": []
+    },
+    {
+      "slug": "un-morceau-de-temps-vole",
+      "title": "Un morceau de temps volé",
+      "status": "relue, conservée",
+      "wordsBefore": 599,
+      "wordsAfter": 599,
+      "changes": []
+    }
+  ],
+  "published": [
+    "pages/personnages/kerubim-crepin.html",
+    "pages/personnages/luis.html",
+    "pages/personnages/joris-jurgen.html",
+    "pages/personnages/atcham-crepin.html",
+    "pages/personnages/goultard.html",
+    "pages/personnages/dieu-iop.html",
+    "pages/personnages/minuit.html",
+    "pages/personnages/ruel-stroud.html",
+    "pages/personnages/ush-galesh.html",
+    "pages/personnages/nileza.html",
+    "pages/personnages/amayiro.html",
+    "pages/personnages/danathor.html",
+    "pages/personnages/oto-mustam.html",
+    "pages/personnages/otomai.html",
+    "pages/personnages/grougalorasalar.html",
+    "pages/personnages/ilyzaelle.html",
+    "pages/personnages/hel-munster.html",
+    "pages/personnages/silvosse.html",
+    "pages/personnages/vil-smisse.html",
+    "pages/personnages/allister.html",
+    "pages/personnages/meriana.html",
+    "pages/personnages/reine-des-voleurs.html",
+    "pages/personnages/ombre.html",
+    "pages/personnages/deesse-cra.html",
+    "pages/personnages/coqueline.html",
+    "pages/personnages/gein.html",
+    "pages/personnages/major-qiu.html",
+    "pages/personnages/roi-beldarion.html",
+    "pages/personnages/servitude.html",
+    "pages/personnages/guerre.html",
+    "pages/personnages/misere.html",
+    "pages/personnages/corruption.html",
+    "pages/histoire/dofus-aux-tresors-kerubim.html"
+  ],
+  "publicationMethod": "Mise à jour des seules sections générées de chroniques, sans changement du reste des pages, notamment de l’ordre des feuilles de style."
+}

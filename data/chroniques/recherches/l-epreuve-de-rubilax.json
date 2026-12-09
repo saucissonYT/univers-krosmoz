@@ -1,0 +1,36 @@
+{
+  "chronicle": "l-epreuve-de-rubilax",
+  "verifiedOn": "2026-11-26",
+  "source": {
+    "title": "Wakfu — saison 1, épisode 22, Rubilax",
+    "publisher": "Ankama",
+    "officialUrl": "https://www.youtube.com/watch?v=GBn8xHCXtqM",
+    "transcript": "https://subslikescript.com/series/Wakfu-1807824/season-1/episode-22-Rubilax",
+    "videoExcerpt": "https://www.youtube.com/watch?v=Lx6122ltcdE",
+    "distributor": "https://www.canalplus.com/jeunesse/wakfu/h/4443557_40099/saison-1/",
+    "note": "Vidéo officielle géobloquée en France lors de la consultation. Lecture des dialogues complets de l’épisode dans leur transcription anglaise et consultation de l’extrait du duel en VF. La fiche du diffuseur confirme l’épisode et son sujet. La citation publique désigne uniquement l’œuvre, sans détailler les supports de recherche. Aucun dialogue traduit n’est reproduit."
+  },
+  "verifiedFacts": [
+    "Tristepin reproche à Rubilax la destruction de l’arc d’Evangelyne ; Rubilax lui rappelle qu’il l’a lui-même libéré.",
+    "Le gardien enterre l’épée, erre dans le désert, puis retrouve la tombe de son maître et découvre Goultard vivant.",
+    "Goultard refuse son abandon, lui accorde une seconde chance et lui fait reprendre la piste de l’épée le lendemain.",
+    "Tristepin explique avoir appris à suivre des traces en regardant Evangelyne.",
+    "Goultard libère Rubilax pour un duel destiné à lui imposer le respect de son gardien. Tristepin refuse l’aide du maître.",
+    "Les coups font grandir et renforcent Rubilax ; le démon crée des doubles de pierre et menace Evangelyne.",
+    "Tristepin détruit les doubles, poursuit le combat puis contraint Rubilax enlisé dans le sable à regagner l’épée.",
+    "Le dénouement annonce le retour de Tristepin et Rubilax auprès de leurs amis."
+  ],
+  "editorialChoices": [
+    "L’épreuve de Rubilax est un titre éditorial ; le titre de l’épisode est Rubilax.",
+    "Récit centré sur le maître, le disciple et le Shushu. Evangelyne est liée dans le texte mais n’est pas ajoutée comme protagoniste de ce duel.",
+    "Pas de révélation divine provenant des saisons suivantes, ni d’explication inventée sur la survie de Goultard.",
+    "Ne pas transformer le duel en rédemption définitive de Rubilax ni inventer une réconciliation avec Evangelyne dans cet épisode."
+  ],
+  "illustration": {
+    "sourcePage": "https://www.canalplus.com/jeunesse/wakfu/h/4443557_40099/saison-1/",
+    "imageId": "114715795",
+    "sourceAsset": "assets/personnages/chroniques/sources/l-epreuve-de-rubilax.jpg",
+    "description": "Photogramme fourni par Canal+ pour l’épisode 22 : retrouvailles de Goultard et Tristepin. Fichier servi en 1920×1080, sans texte ni sous-titres ; la définition du fichier ne garantit pas une source native HD. Exports WebP sans génération ni retouche des personnages."
+  },
+  "workLink": "wakfu-saison-1"
+}

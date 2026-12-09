@@ -37,3 +37,17 @@ build/
 __pycache__/
 *.pyc
 *.pyo
+
+# Carte / atlas : travail local uniquement, jamais publié.
+/pages/cartes.html
+/pages/carte-interactive.html
+/cartes-html/
+/data/cartes-atlas.js
+/scripts/cartes*.js
+/styles/cartes.css
+/assets/cartes/
+/tools/test-cartes.mjs
+
+# Fichiers de travail et exports locaux.
+/tmp/
+/exports/

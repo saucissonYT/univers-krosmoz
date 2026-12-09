@@ -1,0 +1,22 @@
+{
+  "character": "Lupa",
+  "date": "2026-11-28",
+  "references": [
+    "https://www.ankama-shop.com/fr/dofus/604-ogrest-tome-2.html",
+    "https://www.ankama-shop.com/en/dofus/3329-ogrest-volume-4.html",
+    "https://gaak.fr/japan-touch-interview-de-mig-auteur-ogrest/",
+    "pages/histoire/ogrest-episodes-1-a-8.html",
+    "pages/histoire/ogrest-episodes-9-a-24.html",
+    "pages/histoire/ogrest-episodes-25-a-35.html",
+    "pages/histoire/ogrest-episodes-36-a-43.html",
+    "pages/personnages/kali.html"
+  ],
+  "method": "Synthèse biographique des récits déjà présents dans les pages de l’œuvre et de Kali, recoupée avec les présentations de l’éditeur. Pas de prétention à une nouvelle lecture intégrale des tomes. Respect du cadre du manga Ogrest ; aucune fin supplémentaire inventée.",
+  "illustration": {
+    "source": "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781962413435/ogrest-vol-4-9781962413435_hr.jpg",
+    "credit": "Mig / Ankama, couverture Ogrest tome 4, distribuée par Magnetic Press et Simon & Schuster. Adaptation panoramique avec imagegen depuis la couverture, décor ajouté ; ce visuel adapté n’est pas une illustration officielle.",
+    "hero": "assets/personnages/lupa-illustration.webp",
+    "card": "assets/personnages/cartes/lupa-illustration.webp",
+    "prompt": "data/personnages/recherches/lupa-illustration-prompt.txt"
+  }
+}

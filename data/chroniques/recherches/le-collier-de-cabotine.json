@@ -1,0 +1,39 @@
+{
+  "slug": "le-collier-de-cabotine",
+  "source": "DOFUS, Ankama : Laisse pas traîner tes fils, parcours de Bonta",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/laisse-pas-trainer-tes-fils.html",
+    "https://dofus.jeuxonline.info/article/8878/quetes-goultard"
+  ],
+  "primaryDialogues": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9i120_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9i130_orig.jpg"
+  ],
+  "method": "Guides consultés et dialogues du jeu lus directement sur les captures 120 et 130. Cabotine invoque les épouses et enfants, remercie pour leur libération, évoque la prochaine visite de Goultard et désigne le pendentif destiné au temple de Iop.",
+  "duplicateReview": {
+    "checked": [
+      "goultard",
+      "dark-vlad",
+      "lethaline-sigisbul",
+      "minuit"
+    ],
+    "finding": "Complot et délivrance de Cabotine absents des biographies lues ; recherche des noms Grace Malcean, Hata Marie, Esprit de Cabotine et collier maudit dans les récits, biographies, œuvres et lexique sans doublon identifié."
+  },
+  "editorialNotes": [
+    "Uniquement le parcours bontarien ; ne pas le fusionner avec les actions du joueur brâkmarien.",
+    "Aucune arrestation de Léthaline, apparition physique de Goultard ou réaction de sa part inventée.",
+    "Goultard et Dark Vlad crédités comme cibles centrales du complot, et non comme combattants présents.",
+    "Pas de dialogue ajouté."
+  ],
+  "illustration": {
+    "source": "assets/personnages/chroniques/le-collier-de-cabotine-original-v5.webp",
+    "sourceUrl": "https://gamewave.fr/static/images/medias/upload/Vanden/Ankama/Dofus/1626972.webp",
+    "originalCredit": "Ankama, 2022 — illustration de Goultard dans la Shukrute.",
+    "composition": "assets/personnages/chroniques/sources/le-collier-de-cabotine-original-v5.svg",
+    "references": [
+      "assets/personnages/chroniques/sources/goultard-shukrute-original.webp",
+      "assets/personnages/chroniques/sources/cabotine-detouree-v5.png"
+    ],
+    "note": "À la demande de l’utilisateur, véritable collage sans génération de Goultard : l’illustration originale de 2560 × 1440 sert de fond, recadrée en 2000 × 1125. Portrait de Cabotine détouré dans la première composition fournie et conservée par l’utilisateur, ajouté à gauche. Aucun redessin, changement de visage ou de pose de Goultard. Montage symbolique, pas une scène de la quête. Les versions précédentes restent conservées."
+  }
+}

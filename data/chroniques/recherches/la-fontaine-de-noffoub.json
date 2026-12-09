@@ -1,0 +1,20 @@
+{
+  "chronicle": "la-fontaine-de-noffoub",
+  "episode": 33,
+  "consultation": "2026-11-25",
+  "references": [
+    "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2033%20-%20Subtitles.srt",
+    "https://watch.plex.tv/fr/show/dofus-the-treasures-of-kerubim/season/1/episode/33"
+  ],
+  "verification": "Sous-titres complets consultés. Récit original sans reprise des dialogues. La réponse exacte de Simone n’est pas révélée par les dialogues de l’épisode et reste volontairement inconnue dans le récit.",
+  "illustration": {
+    "page": "https://www.csfd.cz/film/592943-dofus-kerubovy-poklady/1005241-la-fontaine-de-noffoub/galerie/",
+    "description": "Composition à partir du dessin original, cadré et fondu sur un fond coloré aux bords. Visages et poses conservés, sans génération de personnages. Les exports agrandis ne sont pas des sources HD natives.",
+    "source": "https://image.pmgstatic.com/cache/resized/w936/files/images/film/photos/167/549/167549203_yvgeua.jpg",
+    "asset": "sources/la-fontaine-de-noffoub.jpg",
+    "palette": [
+      "#435b88",
+      "#121c38"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "la-cour-des-miracles",
+  "source": "DOFUS — Bouchées à la reine et La cour des miracles",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/bouchees-a-la-reine.html",
+    "https://www.dofuspourlesnoobs.com/la-cour-des-miracles.html"
+  ],
+  "crossReferences": [
+    "https://www.dofuserie.com/quetes/bouchees-a-la-reine/",
+    "https://www.dofuserie.com/quetes/la-cour-des-miracles/"
+  ],
+  "method": "Lecture croisée des guides ; aucun visionnage en jeu revendiqué.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/reine-des-voleurs.html",
+      "pages/personnages",
+      "pages/regions",
+      "pages/histoire",
+      "data/chroniques/recits"
+    ],
+    "finding": "Recherche ciblée sur Flèche Mauve, Tourloupe et la Cour des Miracles : seul le lieu est mentionné dans la présentation de Srambad. Le sauvetage est absent."
+  },
+  "editorialNotes": [
+    "Aucun dialogue inventé ni motif ajouté à la décision de la reine.",
+    "Flèche Mauve survit à l’explosion. La guérison vient de la statue.",
+    "Ne pas inventer la méthode employée pour atténuer l’explosion ni une condamnation de Tourloupe."
+  ],
+  "illustration": {
+    "file": "assets/personnages/cartes/reine-des-voleurs.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Grand visuel existant réutilisé sans retouche ni texte incrusté."
+  }
+}

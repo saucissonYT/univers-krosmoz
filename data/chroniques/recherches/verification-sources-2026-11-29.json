@@ -1,0 +1,1736 @@
+{
+  "date": "2026-11-29",
+  "scope": "Contrôle factuel de chaque récit publié contre les sources effectivement accessibles. Les traductions non officielles, guides secondaires et scènes non visibles sont signalés séparément.",
+  "status": "terminé avec réserves explicites",
+  "entries": [
+    {
+      "slug": "shushu-et-lulu",
+      "title": "Shushu et Lulu",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/shushu-et-lulu.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/36_50_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/42_39_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/44_45_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/scegravene-de-meacutenage.html"
+      ],
+      "findings": [
+        "Guide relu ; captures du jeu confirment la pilosité, les coups brutaux, la fragilité de la marionnette et les propos de Gralahad sur son entraînement.",
+        "Contexte vérifié dans Scène de ménage : Luis est la boutique-Shushu et Kerubim emploie un plumeau spécial à remplumer."
+      ],
+      "limits": []
+    },
+    {
+      "slug": "le-blues-de-luis",
+      "title": "Le blues de Luis",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%202%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Corrigé : Joris répond à toutes les annonces ; il ne confond pas simplement un coupon avec un jeu."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo.",
+        "La course de la maison et ses pattes sont des actions visuelles, non décrites dans ces dialogues."
+      ]
+    },
+    {
+      "slug": "les-justiciers-de-chacharme",
+      "title": "Les Justiciers de Chacharme",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2037%20-%20Subtitles.srt",
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2045%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Corrigé : Kerubim connaît la date et le comportement de Luis le jour de son adoption.",
+        "Les dialogues confirment les masques, la possession de Lou, le sauvetage de Luis et la remise de sa garde."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo.",
+        "Grenier, tableaux, fenêtre, clé et détails du combat à confirmer visuellement."
+      ]
+    },
+    {
+      "slug": "mystere-et-boule-de-poils",
+      "title": "Mystère et boule de poils",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2026%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Les poils coupés, la fraude à l’assurance, le faux enlèvement et les reproches finaux de Lou concordent."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "la-pause",
+      "title": "La Pause",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2031%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Association, tentatives de séparation, querelle du nom et bâton brisé concordent."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "le-proces",
+      "title": "Le Procès",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2042%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Le récit distingue bien la plaidoirie embellie et la croisière offerte pour obtenir l’acquittement."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "bash-squale",
+      "title": "Bash Squale",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%207%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Collier Shushu, sentiments de Hélène après libération et destruction des deux flottes confirmés."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "mon-pote-bashi",
+      "title": "Mon pote Bashi",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2020%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Mensonges réciproques, poissons maudits et code d’amitié confirmés."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "le-pyrofuego",
+      "title": "Le Pyrofuego",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2018%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Deux interventions, rôle de Joris, désamorçage et méprise finale de Bash confirmés."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "la-ceinture-ding-dong",
+      "title": "La ceinture Ding-Dong",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2036%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Épreuve commune, gardes, victoire partagée et fonction de la ceinture confirmés."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "kerubim",
+      "title": "Kerubim",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%201%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Arrivée de Simone, coffre, objets de Bob, malentendu et expulsion confirmés."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "le-sablier-infernal",
+      "title": "Le Sablier infernal",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%204%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Mariage, boucle de cinq minutes, retrait du sablier, sauvetage et nouvelle rupture confirmés."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "bienvenue-chez-l-yechti",
+      "title": "Bienvenue chez l’Yech’ti",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%205%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Pari, patte engagée, chutes, rire contagieux et courses finales concordent."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "danse-contre-les-mulous",
+      "title": "Danse contre les Mulous",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%206%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Chaussures attachées quatre heures, rivalité et baiser final concordent."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "la-chichala-du-pandawa",
+      "title": "La Chichala du Pandawa",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%208%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Le récit conserve la distinction entre les prétentions de Kerubim et la version de Cancoon rapportée par Zado."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "la-legendaire-likrone",
+      "title": "La légendaire Likrône",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%209%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Promesse à Ecaflip, pirates, Makra, guérison et carie concordent."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "l-art-vivant-de-vax",
+      "title": "L’Art vivant de Vax",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2010%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Formation chez Vax, rivalité avec Indie et réception de l’œuvre par Lou concordent."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "l-araknacoiffe-velue",
+      "title": "L’Araknacoiffe velue",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2011%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Corrigé : le dénouement ne se réduit pas à une leçon de tolérance ; la petite Arakne insulte Kerubim et provoque sa colère."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "le-grand-glucid",
+      "title": "Le Grand Glucid",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2012%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Concours royal, monopole du roi, branche, maladie de Roudoudou et promesse concordent."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "un-diamant-pour-ruby",
+      "title": "Un diamant pour Ruby",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2013%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Vol du diamant par un tiers, vengeance de Ruby et formule de rappel concordent."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "koalak-couac",
+      "title": "Koalak Couac",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2014%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Précisé : la mère demande une garde momentanée, pas de recueillir plusieurs enfants. Le lien entre bébé et malchance reste une conviction de Kerubim."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "keke-rikiki",
+      "title": "Kéké Rikiki",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2015%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Piège des mercenaires, silence imposé à Luis, intervention de Simone et excuses concordent."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "a-l-ouest-d-astrub",
+      "title": "À l’ouest d’Astrub",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2016%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Vol préalable de Crocosec, sauvetage de la cargaison et vente du réseau à Astrub concordent."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "rage-de-dent",
+      "title": "Rage de dent",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2017%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Dent, Durden, expédition et emploi ménager concordent ; le sort de Durden reste volontairement non explicité."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "le-jugement-des-douze",
+      "title": "Le Jugement des Douze",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2019%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Les épreuves et le parti pris final de Joris concordent ; aucun vainqueur non confirmé n’est nommé."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "un-chacha-dans-la-lune",
+      "title": "Un Chacha dans la lune",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2021%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Règle des éclipses, plan de Glubozor et choix de Diane de poursuivre ses voyages concordent."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "la-pulotte-geante",
+      "title": "La Pulotte géante",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2022%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Captivité, jeux imposés, cache-cache et rivalité pour le vêtement concordent."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "comme-un-pichon-dans-l-eau",
+      "title": "Comme un Pichon dans l’eau",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2023%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Ondine menacée, perle, respiration sous-marine, retour au port et témoin Océane concordent."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "arnaques-crimes-et-tentacules",
+      "title": "Arnaques, crimes et tentacules",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2024%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Poulpard déguisé, vraie Nelissa captive, fuite et Compass endommagé concordent."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "sos-aventures",
+      "title": "S.O.S. Aventures",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2025%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Scénario payé, fuite de Ziza, trahison prévisible et choix du métier de chasseuse concordent."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "une-vie-de-pupuce",
+      "title": "Une vie de Pupuce",
+      "status": "vérification partielle — vidéo nécessaire",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2032%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Départ, expulsion, retour clandestin et dialogue final confirmés."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo.",
+        "Réserve majeure : épisode essentiellement muet. Les sous-titres ne permettent pas de contrôler l’aventure centrale ni la relation entre les désordres, le rêve de Luis et l’action de Pupuce. Le texte actuel se limite aux événements attestés par les paroles."
+      ]
+    },
+    {
+      "slug": "la-fontaine-de-noffoub",
+      "title": "La Fontaine de Noffoub",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2033%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Médaillon, énigme, sanctions, victoire de Simone et réponse tenue secrète concordent."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "clics-claques",
+      "title": "Clics Claques",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2034%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Kerubim n’a jamais entendu le mot ; Crocosec libère Joris par hasard. Le mot reste masqué dans les dialogues."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "la-panoplie-bouftou",
+      "title": "La Panoplie Bouftou",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2035%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "L’aventure centrale est bien explicitement une invention de Joris et Simone ; cadeau du berger confirmé."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "dragodingues",
+      "title": "Dragodingues",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2038%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Victoire de Jenny, égalité des rivaux et demi-coupe conservée concordent. Le baiser est un détail visuel."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "le-tulamour",
+      "title": "Le Tulamour",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2039%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Contrôle du Bouftou par la musique, Patafiks envahissant et rejet généralisé par le collier concordent."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "l-epee-neuf-queues",
+      "title": "L’Épée neuf queues",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2041%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Une seule copie, épreuve du feu et refus de vendre concordent ; origine mythique bien attribuée à une légende."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "le-melangeur-de-reves",
+      "title": "Le Mélangeur de rêves",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2043%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Les événements restent clairement oniriques ; retour de Julie, cadeau et oubli des rêves concordent."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "mon-papycha-le-brocanteur",
+      "title": "Mon papycha le brocanteur",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2044%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Valeur de la caisse, pot de chambre restauré et vraie nature de la pierre confirmées."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "jeu-de-role",
+      "title": "Jeu de rôle",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2048%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Substitution volontaire, refus de Crocosec de rendre son rôle, aveu et ballon signé confirmés."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "la-gelevision",
+      "title": "La Gelévision",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2049%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Cadeau commercial, feuilleton de Bob, gelées et interdiction du glucose confirmés. Intervention de Simone essentiellement visuelle."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "charme-fatal",
+      "title": "Charme fatal",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2050%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Corrigé : Indie est incapable de mentir et joue mal son rôle ; il ne possède pas un talent pour la dissimulation. Tétine et mission de Lou confirmées."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "piege-a-grande-chaleur",
+      "title": "Piège à grande chaleur",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2051%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Identité d’Atcham, piège reposant sur l’orgueil et renoncement volontaire d’Indie confirmés."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "au-revoir",
+      "title": "Au revoir",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2052%20-%20Subtitles.srt"
+      ],
+      "findings": [
+        "Agence avec Julie, fête, proposition de boutique ambulante et départ confirmés."
+      ],
+      "limits": [
+        "Contrôle sur une traduction anglaise non officielle des dialogues ; formulation française et actions muettes non certifiées par la vidéo."
+      ]
+    },
+    {
+      "slug": "goultard-z",
+      "title": "Goultard Z",
+      "status": "vérification partielle — planches manquantes",
+      "evidence": [
+        "https://ankamaeditions.wordpress.com/2010/04/15/ankama-editions-envahit-la-convention/",
+        "https://www.otakia.com/wp-content/uploads/2011/03/Dofus_HS_2_Goultard_Bazar_histoire_5_page_2.jpg"
+      ],
+      "findings": [
+        "Planche française d’aperçu : statue, fausse filiation de Koltard, temple et costume confirmés.",
+        "Existence du recueil collectif de cinq histoires confirmée par l’annonce de l’éditeur. Seules les planches originales d’aperçu sont utilisées, pas les interprétations des fiches de lore."
+      ],
+      "limits": [
+        "Le lecteur Scribd précédemment cité ne fournit ici que des éléments introductifs. Les planches absentes et le dénouement n’ont pas pu être revérifiés intégralement ; un exemplaire complet reste nécessaire."
+      ]
+    },
+    {
+      "slug": "le-cadeau-du-dieu-iop",
+      "title": "Le cadeau du dieu Iop",
+      "status": "vérification partielle — planches manquantes",
+      "evidence": [
+        "https://ankamaeditions.wordpress.com/2010/04/15/ankama-editions-envahit-la-convention/",
+        "https://www.otakia.com/wp-content/uploads/2011/03/Dofus_HS_2_Goultard_Bazar_page_01.jpg",
+        "https://www.otakia.com/wp-content/uploads/2011/03/Dofus_HS_2_Goultard_Bazar_page_02.jpg",
+        "https://www.otakia.com/wp-content/uploads/2011/03/Dofus_HS_2_Goultard_Bazar_page_03.jpg",
+        "https://www.otakia.com/wp-content/uploads/2011/03/Dofus_HS_2_Goultard_Bazar_page_04.jpg"
+      ],
+      "findings": [
+        "Quatre premières planches françaises relues : maire, doigt blessé, naissance, fleurs, épée, trois jours, mariage et expulsion du dieu confirmés.",
+        "Existence du recueil collectif de cinq histoires confirmée par l’annonce de l’éditeur. Seules les planches originales d’aperçu sont utilisées, pas les interprétations des fiches de lore."
+      ],
+      "limits": [
+        "Le lecteur Scribd précédemment cité ne fournit ici que des éléments introductifs. Les planches absentes et le dénouement n’ont pas pu être revérifiés intégralement ; un exemplaire complet reste nécessaire."
+      ]
+    },
+    {
+      "slug": "la-derniere-veillee",
+      "title": "La dernière veillée",
+      "status": "vérification partielle — planches manquantes",
+      "evidence": [
+        "https://ankamaeditions.wordpress.com/2010/04/15/ankama-editions-envahit-la-convention/",
+        "https://www.otakia.com/wp-content/uploads/2011/03/Dofus_HS_2_Goultard_Bazar_histoire_2_page_1.jpg"
+      ],
+      "findings": [
+        "Première planche française relue : veillée, gelées, récits des enfants sur leur père et prise de parole du jeune Sadida confirmés.",
+        "Existence du recueil collectif de cinq histoires confirmée par l’annonce de l’éditeur. Seules les planches originales d’aperçu sont utilisées, pas les interprétations des fiches de lore."
+      ],
+      "limits": [
+        "Le lecteur Scribd précédemment cité ne fournit ici que des éléments introductifs. Les planches absentes et le dénouement n’ont pas pu être revérifiés intégralement ; un exemplaire complet reste nécessaire."
+      ]
+    },
+    {
+      "slug": "une-escale-dans-l-hormonde",
+      "title": "Une escale dans l’Hormonde",
+      "status": "vérification partielle — planches manquantes",
+      "evidence": [
+        "https://ankamaeditions.wordpress.com/2010/04/15/ankama-editions-envahit-la-convention/",
+        "https://www.otakia.com/wp-content/uploads/2011/03/Dofus_HS_2_Goultard_Bazar_histoire_3_page_1.jpg"
+      ],
+      "findings": [
+        "Première planche française relue : réveil et apparition de Goultard devant les gladiateurs confirmés.",
+        "Existence du recueil collectif de cinq histoires confirmée par l’annonce de l’éditeur. Seules les planches originales d’aperçu sont utilisées, pas les interprétations des fiches de lore."
+      ],
+      "limits": [
+        "Le lecteur Scribd précédemment cité ne fournit ici que des éléments introductifs. Les planches absentes et le dénouement n’ont pas pu être revérifiés intégralement ; un exemplaire complet reste nécessaire."
+      ]
+    },
+    {
+      "slug": "prisonnier-du-labyrinthe",
+      "title": "Prisonnier du labyrinthe",
+      "status": "vérification partielle — planches manquantes",
+      "evidence": [
+        "https://ankamaeditions.wordpress.com/2010/04/15/ankama-editions-envahit-la-convention/",
+        "https://www.otakia.com/wp-content/uploads/2011/03/Dofus_HS_2_Goultard_Bazar_histoire_4_page_2.jpg"
+      ],
+      "findings": [
+        "Deuxième planche française relue : avertissement du gardien, erreurs de trajet et menace de Dark Vlad pour obtenir la carte confirmés.",
+        "Existence du recueil collectif de cinq histoires confirmée par l’annonce de l’éditeur. Seules les planches originales d’aperçu sont utilisées, pas les interprétations des fiches de lore."
+      ],
+      "limits": [
+        "Le lecteur Scribd précédemment cité ne fournit ici que des éléments introductifs. Les planches absentes et le dénouement n’ont pas pu être revérifiés intégralement ; un exemplaire complet reste nécessaire."
+      ]
+    },
+    {
+      "slug": "le-reve-de-l-arbre-de-vie",
+      "title": "Le rêve de l’Arbre de Vie",
+      "status": "contrôlé — dialogues français",
+      "evidence": [
+        "https://www.youtube.com/watch?v=1s5Wzc2J-u8",
+        "https://subdl.com/s/info/4AFf9BPTuA/wakfu"
+      ],
+      "findings": [
+        "Lumières sadidas, Tristepin et reine rêvés, arc réparé dans le rêve, deuil du Chêne Mou et réveil concordants."
+      ],
+      "limits": [
+        "Sous-titres français relus intégralement, avec quelques erreurs de transcription ; les actions sans dialogue ne sont pas toutes certifiées par un nouveau visionnage."
+      ]
+    },
+    {
+      "slug": "une-place-pour-junior",
+      "title": "Une place pour Junior",
+      "status": "contrôlé — dialogues français",
+      "evidence": [
+        "https://www.youtube.com/watch?v=1s5Wzc2J-u8",
+        "https://subdl.com/s/info/4AFf9BPTuA/wakfu"
+      ],
+      "findings": [
+        "Souvenir de Kamasu-Tar, refus d’un nouveau familier, clé, collier et adoption confirmés par les dialogues. Retrait de la perte des cheveux attribuée à ses paroles, absente des sous-titres."
+      ],
+      "limits": [
+        "Sous-titres français relus intégralement, avec quelques erreurs de transcription ; les actions sans dialogue ne sont pas toutes certifiées par un nouveau visionnage."
+      ]
+    },
+    {
+      "slug": "le-voleur-de-voix",
+      "title": "Le voleur de voix",
+      "status": "contrôlé — dialogues français",
+      "evidence": [
+        "https://www.youtube.com/watch?v=IzlVqXLfmJ0",
+        "https://subdl.com/s/info/Kv9sTeGzvQ/wakfu"
+      ],
+      "findings": [
+        "Dialogues français relus : passé musical, tarif, marché, Ardwin, attaque contre Amalia, cire et départ concordants."
+      ],
+      "limits": [
+        "Sous-titres français relus intégralement, avec quelques erreurs de transcription ; les actions sans dialogue ne sont pas toutes certifiées par un nouveau visionnage."
+      ]
+    },
+    {
+      "slug": "le-collier-de-cabotine",
+      "title": "Le collier de Cabotine",
+      "status": "contrôlé — guide et dialogue français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/laisse-pas-trainer-tes-fils.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9i130_orig.jpg",
+        "https://dofus.jeuxonline.info/article/8878/quetes-goultard"
+      ],
+      "findings": [
+        "Branche bontarienne contrôlée. Dialogue français de Cabotine relu : libération de la corruption, paix de la famille, recueillement de Goultard et collier à porter au temple Iop confirmés."
+      ],
+      "limits": [
+        "Le reste de la quête est contrôlé sur le guide secondaire."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "le-marche-des-ninchas",
+      "title": "Le marché des Ninchas",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/tu-peux-te-brosser.html",
+        "https://www.dofuspourlesnoobs.com/en-rouge-et-noir.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2196334_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1612069_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8133172_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4177908_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/462102_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3872108_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9795090_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3931754_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4787878_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1689791_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9092832_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3736317_orig.jpg"
+      ],
+      "findings": [
+        "Guide et douze captures françaises comparés. Conditions de l’accord et accusations d’Ush confirmées.",
+        "Corrigé : Ush dit avoir évité de nombreux morts ; le texte ne doit pas suggérer un bilan préalable établi."
+      ],
+      "limits": []
+    },
+    {
+      "slug": "le-secret-de-domino",
+      "title": "Le secret de Domino",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/sanctuaire-de-famille.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1258115_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1456965_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9921289_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4237800_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6671355_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2737007_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6090008_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9872659_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6884850_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8245427_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1963811_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8719866_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7111562_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1245699_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4933358_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4309927_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3766877_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8114208_orig.jpg"
+      ],
+      "findings": [
+        "Récit comparé au guide et aux captures françaises listées ; révélation et issue concordantes."
+      ],
+      "limits": []
+    },
+    {
+      "slug": "un-frere-a-defendre",
+      "title": "Un frère à défendre",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/on-recherche-atcham.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/wanted1-4_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/wanted1-201_orig.jpg",
+        "https://www.dofuserie.com/quetes/on-recherche-atcham/"
+      ],
+      "findings": [
+        "Récit comparé au guide et aux captures françaises listées ; révélation et issue concordantes."
+      ],
+      "limits": [],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "les-gardiens-du-souvenir",
+      "title": "Les gardiens du souvenir",
+      "status": "contrôlé — dialogues français",
+      "evidence": [
+        "https://www.youtube.com/watch?v=mTUufmg64ao",
+        "https://subdl.com/s/info/Kv9sTeGzvQ/wakfu"
+      ],
+      "findings": [
+        "Dialogues français relus : havre-sac, craqueleur, filon, protection de la statue, rôle de Junior et confiscation de l’or concordants."
+      ],
+      "limits": [
+        "Sous-titres français relus intégralement, avec quelques erreurs de transcription ; les actions sans dialogue ne sont pas toutes certifiées par un nouveau visionnage.",
+        "La charrette et les gestes de Junior sont des détails visuels non attestés par le seul fichier de sous-titres."
+      ]
+    },
+    {
+      "slug": "la-fiole-de-nileza",
+      "title": "La fiole de Nileza",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/chaud-et-froid.html",
+        "https://www.dofuspourlesnoobs.com/mille-et-un-jours-un-destin.html"
+      ],
+      "findings": [
+        "Secret, éphémère, ingrédients, consommation par Nileza, vol et dissimulation à Cantile concordent."
+      ],
+      "limits": [
+        "Guides secondaires ; effet précis de la potion non attesté et volontairement non inventé."
+      ]
+    },
+    {
+      "slug": "un-coupable-ideal",
+      "title": "Un coupable idéal",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/un-coupable-ideal.html",
+        "https://www.dofuspourlesnoobs.com/un-peu-de-juge-hot.html",
+        "https://www.dofuspourlesnoobs.com/de-droles-de-temoins.html",
+        "https://www.dofuspourlesnoobs.com/sram-d-egoutant.html"
+      ],
+      "findings": [
+        "Vérification des quatre étapes, des témoignages rétractés et des deux issues du procès.",
+        "Correction du camp des trois créatures, de l’ordre des interventions de Danathor et Ture Inge, et du pluriel des brioches."
+      ],
+      "limits": [
+        "Guides secondaires ; aucun jugement unique présenté comme canonique."
+      ]
+    },
+    {
+      "slug": "le-prix-d-une-trahison",
+      "title": "Le prix d’une trahison",
+      "status": "contrôlé avec réserves",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/rencontre-du-premier-type.html",
+        "https://www.dofuspourlesnoobs.com/joyau-ze-fecircte.html",
+        "https://www.dofuspourlesnoobs.com/le-cristal-de-kain-dharyn.html",
+        "https://www.dofuspourlesnoobs.com/cambriolage.html",
+        "https://www.dofuspourlesnoobs.com/livraison-rapide.html",
+        "https://www.dofuspourlesnoobs.com/le-moment-de-veacuteriteacute.html"
+      ],
+      "findings": [
+        "Six étapes contrôlées ; le meurtre de Xephirès et de Milone reste un projet annoncé par Oto.",
+        "Suppression de « comprenant le chantage » : cette interprétation ajoutée à la passe éditoriale contredisait le guide, qui décrit un quiproquo sur « faire chanter ». Le récit conserve la réaction attestée sans attribuer une compréhension non vérifiée."
+      ],
+      "limits": [
+        "La capture accessible de Pandalida montre le début du dialogue, pas la réplique du quiproquo."
+      ]
+    },
+    {
+      "slug": "la-memoire-d-un-cobaye",
+      "title": "La mémoire d’un cobaye",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/la-raison-du-plus-fort.html",
+        "https://www.dofuserie.com/quetes/la-raison-du-plus-fort/"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants."
+      ],
+      "limits": [
+        "Contrôle fondé sur des guides secondaires ; les captures de dialogue ne sont pas toutes retranscrites ni contrôlées."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "la-maison-qui-s-enfuit",
+      "title": "La maison qui s’enfuit",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/deux-dofus-pour-trois-royaumes.html",
+        "https://www.dofuspourlesnoobs.com/la-maison-qui-s-enfuit.html"
+      ],
+      "findings": [
+        "Chapitres 3 et 4 du guide vérifiés ; distinction conservée entre le récit de Titevile et la confirmation de Kerubim.",
+        "Les vestiges du Bois de Litneg sont désormais présentés comme des traces probables, conformément au guide."
+      ],
+      "limits": [
+        "Documents du jeu décrits par le guide, sans contrôle de toutes leurs captures."
+      ]
+    },
+    {
+      "slug": "les-poisons-de-la-discorde",
+      "title": "Les poisons de la discorde",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/maicirctre-chanteur.html",
+        "https://www.dofuspourlesnoobs.com/comploteur-malgreacute-lui.html"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants."
+      ],
+      "limits": [
+        "Contrôle fondé sur des guides secondaires ; les captures de dialogue ne sont pas toutes retranscrites ni contrôlées."
+      ]
+    },
+    {
+      "slug": "le-refus-de-la-mort",
+      "title": "Le refus de la Mort",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/le-pays-gris.html",
+        "https://www.dofuspourlesnoobs.com/casse-en-enutrosor.html",
+        "https://www.dofuspourlesnoobs.com/nordalie.html"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants."
+      ],
+      "limits": [
+        "Contrôle fondé sur des guides secondaires ; les captures de dialogue ne sont pas toutes retranscrites ni contrôlées."
+      ]
+    },
+    {
+      "slug": "munster-leve-le-mystere",
+      "title": "Munster lève le mystère",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/munster-legraveve-le-mystegravere.html",
+        "https://www.gamosaurus.com/guide/solution-de-la-quete-munster-leve-le-mystere-dofus"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants."
+      ],
+      "limits": [
+        "Contrôle fondé sur des guides secondaires ; les captures de dialogue ne sont pas toutes retranscrites ni contrôlées."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "un-contrat-contre-la-couronne",
+      "title": "Un contrat contre la couronne",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/crypte-honnie.html",
+        "https://www.dofuspourlesnoobs.com/traicirctre-ou-pas-traicirctre-telle-est-la-question.html"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants."
+      ],
+      "limits": [
+        "Contrôle fondé sur des guides secondaires ; les captures de dialogue ne sont pas toutes retranscrites ni contrôlées."
+      ]
+    },
+    {
+      "slug": "le-silence-est-d-aure",
+      "title": "Le silence est d’Aure",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/le-silence-est-d-aure.html",
+        "https://www.dofuserie.com/quetes/le-silence-est-d-aure/"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants."
+      ],
+      "limits": [
+        "Contrôle fondé sur des guides secondaires ; les captures de dialogue ne sont pas toutes retranscrites ni contrôlées."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "la-cour-des-miracles",
+      "title": "La cour des miracles",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/bouchees-a-la-reine.html",
+        "https://www.dofuspourlesnoobs.com/la-cour-des-miracles.html"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants."
+      ],
+      "limits": [
+        "Contrôle fondé sur des guides secondaires ; les captures de dialogue ne sont pas toutes retranscrites ni contrôlées."
+      ]
+    },
+    {
+      "slug": "l-ombre-et-la-proie",
+      "title": "L’ombre et la proie",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/lombre-et-la-proie.html",
+        "https://www.dofuserie.com/quetes/l-ombre-et-la-proie/"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants."
+      ],
+      "limits": [
+        "Contrôle fondé sur des guides secondaires ; les captures de dialogue ne sont pas toutes retranscrites ni contrôlées."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "une-ombre-au-tableau",
+      "title": "Une ombre au tableau",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/une-ombre-au-tableau.html",
+        "https://dofus.jeuxonline.info/article/14236/quete-dofus-elementaires"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants.",
+        "Section correspondante de JeuxOnLine relue pour les précisions absentes du premier guide."
+      ],
+      "limits": [
+        "Contrôle fondé sur des guides secondaires ; les captures de dialogue ne sont pas toutes retranscrites ni contrôlées."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "le-destin-de-kalisthe",
+      "title": "Le destin de Kalisthe",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/le-destin-de-kalisthe.html",
+        "https://dofus.jeuxonline.info/article/14236/quete-dofus-elementaires"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants.",
+        "Section correspondante de JeuxOnLine relue pour les précisions absentes du premier guide."
+      ],
+      "limits": [
+        "Contrôle fondé sur des guides secondaires ; les captures de dialogue ne sont pas toutes retranscrites ni contrôlées."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "la-vengeance-du-dernier-empereur",
+      "title": "La vengeance du dernier empereur",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/la-vengeance-du-dernier-empereur.html",
+        "https://www.dofuserie.com/quetes/la-vengeance-du-dernier-empereur/"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants."
+      ],
+      "limits": [
+        "Contrôle fondé sur des guides secondaires ; les captures de dialogue ne sont pas toutes retranscrites ni contrôlées."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "l-oeuf-de-crocabulia",
+      "title": "L’œuf de Crocabulia",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/l-oeuf-de-crocabulia.html",
+        "https://www.dofuserie.com/quetes/l-oeuf-de-crocabulia/"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants."
+      ],
+      "limits": [
+        "Contrôle fondé sur des guides secondaires ; les captures de dialogue ne sont pas toutes retranscrites ni contrôlées."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "ou-est-charblie",
+      "title": "Où est Charblie ?",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/ougrave-est-charblie.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6184552_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/5176314_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7304078_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3803776_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/5619707_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6693288_orig.jpg",
+        "https://guidedofus.com/v2/ou-est-charblie"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants.",
+        "Affiche et six captures finales relues : fils d’Ecaflip, retour vivant, chute, secours des chachas et liberté de penser confirmés."
+      ],
+      "limits": [
+        "Les étapes non montrées par ces captures sont contrôlées sur le texte du guide secondaire."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "un-remede-draconien",
+      "title": "Un remède draconien",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/un-remede-draconien.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/145_1_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/149_orig.jpg",
+        "https://dofus.jeuxonline.info/article/14236/quete-dofus-elementaires"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants.",
+        "Captures 145_1 et 149 relues : remarques de Rosal sur la taille du Conseil et le manque de fleurs confirmées. Le déroulement principal concorde avec le guide."
+      ],
+      "limits": [
+        "Les étapes non montrées par ces captures sont contrôlées sur le texte du guide secondaire."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "l-accuse-de-la-reception",
+      "title": "L’accusé de la réception",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/laccuseacute-de-la-reacuteception.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7304607_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/783071_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/5044142_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3405764_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6257244_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/288425_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2017449_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4779513_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8504189_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/419554_orig.png",
+        "https://guidedofus.com/v2/laccuse-de-la-reception"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants.",
+        "Dix captures relues : propos de Markofiel, tablette, récit du coussin attribué à Tibière et fuite confirmés."
+      ],
+      "limits": [
+        "Les étapes non montrées par ces captures sont contrôlées sur le texte du guide secondaire."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "une-voix-de-crystal",
+      "title": "Une voix de crystal",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/une-voix-de-crystal.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/19_73_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/25_16_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/34_11_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/39_52_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/63_1_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/66_16_orig.jpg",
+        "https://guidedofus.com/v2/une-voix-de-crystal"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants.",
+        "Six captures relues, dont souvenir du pianiste et liste des sept partitions. Les détails de la réparation et de la remise sont attestés par le guide."
+      ],
+      "limits": [
+        "Les étapes non montrées par ces captures sont contrôlées sur le texte du guide secondaire."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "le-bonheur-est-dans-le-spray",
+      "title": "Le bonheur est dans le spray",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/le-bonheur-est-dans-le-spray.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/17_37_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/18_36_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/20_36_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/27_36_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/33_27_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/34_29_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/35_29_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/52_12_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/53_16_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/54_13_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/62_12_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/74_6_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/97_3_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/106_2_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/110_2_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/112_4_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/113_1_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/114_orig.jpg",
+        "https://dofus.jeuxonline.info/article/14284/quetes-dofus-ivoire"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants.",
+        "Dix-huit captures relues : mobile des chasseurs, Razof, Compères, couleurs de Rainikrone et tarte finale confirmés."
+      ],
+      "limits": [
+        "Les étapes non montrées par ces captures sont contrôlées sur le texte du guide secondaire."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "les-fragments-du-sanctuaire",
+      "title": "Les fragments du sanctuaire",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/saison-turquoise-l-horloge-du-chaos.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l83_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l89_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l152_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l164_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l171_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l172_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l173_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l174_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l176_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l181_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3l186_orig.jpg"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants.",
+        "Onze captures relues : registre, « quarante-douze », invocation et menace de XXV confirmés. Complicité de Minuit laissée à l’état de soupçon."
+      ],
+      "limits": [
+        "Les étapes non montrées par ces captures sont contrôlées sur le texte du guide secondaire."
+      ]
+    },
+    {
+      "slug": "le-passage-vers-la-source",
+      "title": "Le passage vers la Source",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/saison-ivoire.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w20_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w21_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w22_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w23_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w24_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w25_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w26_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w27_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w28_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w29_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w30_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w31_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w32_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w33_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w39_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w40_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w41_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w45_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w180_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/tuto3w181_orig.jpg",
+        "https://www.dofuserie.com/saison-ivoire-lumieres-de-la-source/"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants.",
+        "Vingt captures relues : échanges des dragons, cinquième auspice, colonnes et derniers réglages du portail confirmés."
+      ],
+      "limits": [
+        "Les étapes non montrées par ces captures sont contrôlées sur le texte du guide secondaire."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "les-ruines-de-la-source",
+      "title": "Les ruines de la Source",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/open-source.html"
+      ],
+      "findings": [
+        "Récit comparé au texte intégral des guides de quête accessibles : déroulement et dénouement concordants."
+      ],
+      "limits": [
+        "Contrôle fondé sur des guides secondaires ; les captures de dialogue ne sont pas toutes retranscrites ni contrôlées."
+      ]
+    },
+    {
+      "slug": "les-souvenirs-de-tiama",
+      "title": "Les souvenirs de Tiama",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q2_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q4_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q8_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q12_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q16_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q19_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q25_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q26_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q29_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q32_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q37_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q53_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q90_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q92_orig.jpg"
+      ],
+      "findings": [
+        "Quatorze captures relues : souvenirs de Tiama, naissance des deux dragons, intervention de Ninma et présence de Joris concordants. Le récit maintient le statut de témoignage de Tiama."
+      ],
+      "limits": [
+        "Les étapes absentes des captures sont vérifiées sur le guide secondaire."
+      ]
+    },
+    {
+      "slug": "un-refuge-dans-le-reve",
+      "title": "Un refuge dans le rêve",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/la-bete-au-bois-dormant.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9b13_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9b43_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9b67_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9b70_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9b86_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9b87_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9b91_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9b500_orig.jpg",
+        "https://www.dofuserie.com/quetes/la-bete-au-bois-dormant/"
+      ],
+      "findings": [
+        "Huit captures relues : dette de Terrakourial, menaces de la Reine et cadre onirique confirmés ; le déroulement et le dénouement concordent avec le guide."
+      ],
+      "limits": [
+        "Les étapes absentes des captures sont vérifiées sur le guide secondaire."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "le-faux-gein",
+      "title": "Le faux Gein",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/semparer-des-commandes.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6677112_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7741467_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9127980_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1580291_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6777791_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6217967_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6340820_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/541568_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9174680_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3593376_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3109693_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8684573_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2696030_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9911931_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1373359_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7483895_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/113559_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6989351_orig.png",
+        "https://www.dofuserie.com/quetes/s-emparer-des-commandes/"
+      ],
+      "findings": [
+        "Dix-huit captures relues. Correction : l’agent chargé de Gaw le maintient occupé ; le rapport ne dit pas qu’il préserve sa tranquillité."
+      ],
+      "limits": [
+        "Les étapes absentes des captures sont vérifiées sur le guide secondaire."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "le-prix-du-silence",
+      "title": "Le prix du silence",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/secret-de-fabrication.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3071901_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7023933_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9211599_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4859892_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/5789669_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6645592_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7631555_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9346327_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2948824_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6438026_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3958793_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/5930304_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8068645_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2730554_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2328831_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3054217_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6692312_orig.png",
+        "https://www.dofuserie.com/quetes/secret-de-fabrication/"
+      ],
+      "findings": [
+        "Dix-sept captures relues : surveillance par Bloude, projet de boîte, négociation de Nidas, amnistie et demande de silence confirmés."
+      ],
+      "limits": [
+        "Les étapes absentes des captures sont vérifiées sur le guide secondaire."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "la-prison-de-methee",
+      "title": "La prison de Méthée",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/cest-dans-la-boicircte.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9946594_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3882915_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8878901_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/5804134_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/5490061_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1564789_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1039552_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6594558_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7988679_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4603374_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/9841657_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1759753_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/912249_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2276301_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1331678_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6261338_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4674653_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4321401_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8724020_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1014195_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6925491_orig.png",
+        "https://www.dofuserie.com/quetes/c-est-dans-la-boite/"
+      ],
+      "findings": [
+        "Vingt et une captures relues, dont le Compendium et les réponses d’Olivie : légende attribuée au livre, Dodécariam, supplice de Méthée et refus de rejoindre l’avant-poste confirmés."
+      ],
+      "limits": [
+        "Les étapes absentes des captures sont vérifiées sur le guide secondaire."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "la-verite-effacee",
+      "title": "La vérité effacée",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/crise-didentiteacute.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1557432_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1618938_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6996616_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/151265_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4602907_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8517468_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2786889_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3076967_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/380127_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7588887_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/5232273_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/799380_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4635551_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/505346_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1761443_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/6044553_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8442861_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/5586726_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8380684_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3835346_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/3810246_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1125544_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4321797_orig.png",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/1823803_orig.png"
+      ],
+      "findings": [
+        "Vingt-quatre captures relues : preuves, réactions des officiers, aveu d’Écho, identité de Septange et effacement des souvenirs concordants."
+      ],
+      "limits": [
+        "Les étapes absentes des captures sont vérifiées sur le guide secondaire."
+      ]
+    },
+    {
+      "slug": "le-serment-des-sept",
+      "title": "Le serment des Sept",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/une-derniere-volonte.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n2_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n16_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n45_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n55_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n60_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n95_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n105_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n112_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n130_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/10n133_orig.jpg",
+        "https://www.dofuserie.com/quetes/une-derniere-volonte/"
+      ],
+      "findings": [
+        "Dix captures relues : reconstitution de Jormun et secours des Sept confirmés. Effets de Ydra, Noa et Mani vérifiés dans le guide ; aucune victoire autonome inventée."
+      ],
+      "limits": [
+        "Les étapes absentes des captures sont vérifiées sur le guide secondaire."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    },
+    {
+      "slug": "l-eclat-de-l-aube",
+      "title": "L’Éclat de l’Aube",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/pense-bete.html",
+        "https://www.dofuspourlesnoobs.com/l-eclat-de-l-aube.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2_204_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/36_65_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/41_55_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/47_52_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2_205_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4_143_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/40_63_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/49_51_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/66_19_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/71_12_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/53_3_orig.png"
+      ],
+      "findings": [
+        "Onze captures relues. Correction selon le guide : c’est une larme de Sacrieur, et non un rouage de l’horloge, qui tombe au sud-ouest de Brâkmar."
+      ],
+      "limits": [
+        "Les étapes absentes des captures sont vérifiées sur le guide secondaire."
+      ]
+    },
+    {
+      "slug": "sous-pretexte-de-proteger",
+      "title": "Sous prétexte de protéger",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/ingerence-en-amakna.html",
+        "https://www.dofuspourlesnoobs.com/petites-faveurs-entre-amis.html"
+      ],
+      "findings": [
+        "Les deux guides confirment l’occupation des mines et les réactions d’Amakna. La branche de Danathor reste explicitement annoncée."
+      ],
+      "limits": [
+        "Contrôle sur le guide secondaire ; pas de relecture de l’ensemble des dialogues du jeu."
+      ]
+    },
+    {
+      "slug": "la-source-des-fleaux",
+      "title": "La source des Fléaux",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/la-source-de-tous-les-maux.html"
+      ],
+      "findings": [
+        "Guide complet relu : lien des Cavaliers aux Douziens, paradoxes de Joullier et échec de l’expédition concordants. La menace de destruction mutuelle reste attribuée à Servitude."
+      ],
+      "limits": [
+        "Contrôle sur le guide secondaire ; pas de relecture de l’ensemble des dialogues du jeu."
+      ]
+    },
+    {
+      "slug": "le-sommeil-du-venerable",
+      "title": "Le sommeil du Vénérable",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/la-proie-des-verites.html",
+        "https://www.dofuspourlesnoobs.com/devoir-de-reserve.html",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w61_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w62_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w65_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w66_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w68_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w70_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w72_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w74_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w75_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w80_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w81_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w82_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w88_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w89_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w90_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w96_orig.jpg",
+        "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/13w106_orig.jpg"
+      ],
+      "findings": [
+        "Dix-sept captures relues : ruse de Kroketh, ordalie, maintien de la sentence et possibilité de plaider auprès d’Osamodas confirmés. Aucun réveil d’Erenid inventé."
+      ],
+      "limits": [
+        "Les étapes absentes des captures sont vérifiées sur le guide secondaire."
+      ]
+    },
+    {
+      "slug": "le-medaillon-de-l-entretemps",
+      "title": "Le médaillon de l’entretemps",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/entretemps-une-renaissance.html"
+      ],
+      "findings": [
+        "Guide complet relu : médaillon familial, identité divine révélée au joueur et neutralisation des Cavaliers concordants. Ils ne sont pas présentés comme tués."
+      ],
+      "limits": [
+        "Contrôle sur le guide secondaire ; pas de relecture de l’ensemble des dialogues du jeu."
+      ]
+    },
+    {
+      "slug": "l-empreinte-de-l-enfer",
+      "title": "L’empreinte de l’enfer",
+      "status": "contrôlé — guides secondaires",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/au-detour-d-un-reve-perdu.html"
+      ],
+      "findings": [
+        "Guide complet relu : secours des Onigoris, soupçons de Sacrieur, rencontre de la Rage de Médoroziam et absence de révélation complète concordants."
+      ],
+      "limits": [
+        "Contrôle sur le guide secondaire ; pas de relecture de l’ensemble des dialogues du jeu."
+      ]
+    },
+    {
+      "slug": "un-morceau-de-temps-vole",
+      "title": "Un morceau de temps volé",
+      "status": "contrôlé — guide et dialogues français",
+      "evidence": [
+        "https://www.dofuspourlesnoobs.com/vol-du-temps.html",
+        "https://www.tofus.fr/media/quete/quetes-alignement/alignement-bontarien/71-80/116.webp",
+        "https://www.tofus.fr/media/quete/quetes-alignement/alignement-bontarien/71-80/119.webp",
+        "https://www.tofus.fr/media/quete/quetes-alignement/alignement-bontarien/71-80/125.webp",
+        "https://www.tofus.fr/media/quete/quetes-alignement/alignement-bontarien/71-80/135.webp",
+        "https://www.tofus.fr/quete/quetes-alignement/alignement-bontarien/alignement-bonta-76-a-80"
+      ],
+      "findings": [
+        "Guide et quatre captures relus : commandes rivales, vol de la caisse, âmes de Hordémons et dissimulation finale concordants. Les captures confirment aussi les décors et les propos d’accueil."
+      ],
+      "limits": [
+        "Les étapes absentes des captures sont vérifiées sur le guide secondaire."
+      ],
+      "secondaryReferenceCheck": "Référence publique accessible ; passages narratifs pertinents relus. Les guides peuvent reprendre une même source et ne constituent pas nécessairement des témoignages indépendants."
+    }
+  ],
+  "summary": {
+    "examinedChronicles": 95,
+    "correctedChronicles": [
+      "le-blues-de-luis",
+      "les-justiciers-de-chacharme",
+      "l-araknacoiffe-velue",
+      "koalak-couac",
+      "charme-fatal",
+      "une-place-pour-junior",
+      "le-marche-des-ninchas",
+      "un-coupable-ideal",
+      "le-prix-d-une-trahison",
+      "la-maison-qui-s-enfuit",
+      "le-faux-gein",
+      "l-eclat-de-l-aube"
+    ],
+    "updatedPages": [
+      "pages/personnages/kerubim-crepin.html",
+      "pages/personnages/luis.html",
+      "pages/personnages/joris-jurgen.html",
+      "pages/personnages/ruel-stroud.html",
+      "pages/personnages/ush-galesh.html",
+      "pages/personnages/amayiro.html",
+      "pages/personnages/danathor.html",
+      "pages/personnages/oto-mustam.html",
+      "pages/personnages/grougalorasalar.html",
+      "pages/personnages/reine-des-voleurs.html",
+      "pages/personnages/gein.html",
+      "pages/histoire/dofus-aux-tresors-kerubim.html"
+    ],
+    "statusCounts": {
+      "contrôlé — guide et dialogues français": 21,
+      "contrôlé avec réserves": 43,
+      "vérification partielle — vidéo nécessaire": 1,
+      "vérification partielle — planches manquantes": 5,
+      "contrôlé — dialogues français": 4,
+      "contrôlé — guide et dialogue français": 1,
+      "contrôlé — guides secondaires": 20
+    },
+    "limitations": [
+      "Les cinq récits de Goultard Bazar ne sont contrôlés que sur les planches accessibles ; leurs dénouements restent à confronter au volume intégral.",
+      "Une vie de Pupuce nécessite un visionnage : les sous-titres ne couvrent pas son récit essentiellement visuel.",
+      "Les autres contrôles sur sous-titres ne certifient pas toutes les actions muettes ; les traductions anglaises non officielles sont signalées dans chaque entrée concernée.",
+      "Les quêtes sont contrôlées sur les guides accessibles et, lorsque disponibles, leurs captures de dialogues ; ce contrôle ne remplace pas une relecture de chaque quête dans le client du jeu."
+    ]
+  },
+  "validation": {
+    "generatedChronicleBlocksSynchronized": true,
+    "contentOutsideChronicleBlocksUnchanged": true,
+    "publicSourcesMaximumTwoAndNoExcludedWiki": true,
+    "targetedChronicleTests": "réussis",
+    "targetedGitDiffCheck": "réussi"
+  }
+}

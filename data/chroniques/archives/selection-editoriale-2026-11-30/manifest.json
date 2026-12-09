@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-30",
+  "chronicles": [
+    {
+      "status": "en-attente",
+      "reason": "Aventure centrale à vérifier sur la vidéo avant une nouvelle publication.",
+      "chronicle": {
+        "slug": "une-vie-de-pupuce",
+        "title": "Une vie de Pupuce",
+        "source": "Aux trésors de Kerubim, épisode 32",
+        "participants": [
+          "pupuce",
+          "luis",
+          "joris-jurgen",
+          "simone",
+          "kerubim-crepin"
+        ],
+        "image": "/assets/personnages/chroniques/une-vie-de-pupuce.webp",
+        "hero": "/assets/personnages/chroniques/une-vie-de-pupuce-hero.webp",
+        "alt": "Pupuce perchée sur la tête de Kerubim.",
+        "story": "recits/une-vie-de-pupuce.html",
+        "work": {
+          "title": "Aux trésors de Kerubim",
+          "slug": "dofus-aux-tresors-kerubim"
+        }
+      },
+      "archivedStory": "une-vie-de-pupuce.html"
+    },
+    {
+      "status": "retire",
+      "reason": "Apport trop indirect à Ush Galesh pour une chronique rattachée à sa fiche.",
+      "chronicle": {
+        "slug": "ou-est-charblie",
+        "title": "Où est Charblie ?",
+        "source": "quête DOFUS",
+        "participants": [
+          "ush-galesh",
+          "charblie",
+          "chavanna",
+          "patapay"
+        ],
+        "image": "/assets/personnages/chroniques/le-marche-des-ninchas.webp",
+        "hero": "/assets/personnages/chroniques/le-marche-des-ninchas-hero.webp",
+        "alt": "Les îlots et monuments félins d’Ecaflipus au-dessus des nuages.",
+        "story": "recits/ou-est-charblie.html",
+        "work": {
+          "title": "DOFUS",
+          "slug": "dofus-mmo"
+        }
+      },
+      "archivedStory": "ou-est-charblie.html"
+    },
+    {
+      "status": "fusionne",
+      "reason": "Étapes essentielles intégrées à la-vengeance-du-dernier-empereur.",
+      "chronicle": {
+        "slug": "l-oeuf-de-crocabulia",
+        "title": "L’œuf de Crocabulia",
+        "source": "quête DOFUS",
+        "participants": [
+          "crocoburio",
+          "meriana",
+          "reine-des-voleurs",
+          "zeurg",
+          "hanniboul-smisse",
+          "franche-smisse",
+          "blak-smisse",
+          "sissipie-smisse"
+        ],
+        "image": "/assets/personnages/cartes/reine-des-voleurs.webp",
+        "hero": "/assets/personnages/cartes/reine-des-voleurs.webp",
+        "alt": "La Reine des Voleurs au-dessus de Srambad, sous des éclairs turquoise.",
+        "story": "recits/l-oeuf-de-crocabulia.html",
+        "work": {
+          "title": "DOFUS",
+          "slug": "dofus-mmo"
+        }
+      },
+      "archivedStory": "l-oeuf-de-crocabulia.html"
+    }
+  ]
+}

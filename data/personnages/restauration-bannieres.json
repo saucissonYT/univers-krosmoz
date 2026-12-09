@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-28",
+  "outil": "image_gen intégré",
+  "usage": "Bannières et métadonnées de partage des trois fiches",
+  "note": "Restaurations génératives, pas des captures HD officielles. Images des cartes conservées.",
+  "prompt": "Edit target: the supplied low-resolution animated-series screenshot. Restore this exact screenshot at high resolution, at least 2560 pixels wide if possible, maintaining its original aspect ratio and exact framing. Purpose: a sharp full-width website hero banner. Faithful restoration only: preserve all character identities, facial features, eye shapes, expressions, body proportions, poses, outfits, every object and all existing text/logos. Preserve the original flat 2D cel-animation style, line weight, palette, shading and composition. Remove compression artifacts and accidental raster blur; reconstruct clean sharply defined outlines and smooth flat-color areas without over-sharpening halos. Preserve any intentionally painted background texture. No redesign, no added detail, no photorealism, no new text, no removal of existing text/logos, no cropping, no new characters. Return the same image faithfully restored, not a reinterpretation.",
+  "images": [
+    {
+      "personnage": "crocosec",
+      "source": "assets/personnages/crocosec.webp",
+      "sortie": "assets/personnages/crocosec-hero-restaure.webp"
+    },
+    {
+      "personnage": "kanigroo",
+      "source": "assets/personnages/kanigroo.webp",
+      "sortie": "assets/personnages/kanigroo-hero-restaure.webp"
+    },
+    {
+      "personnage": "tortue-brutale",
+      "source": "assets/personnages/tortue-brutale-portrait.webp",
+      "sortie": "assets/personnages/tortue-brutale-hero-restaure.webp"
+    }
+  ]
+}

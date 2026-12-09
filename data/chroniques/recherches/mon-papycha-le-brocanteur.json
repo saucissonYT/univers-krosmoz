@@ -1,0 +1,20 @@
+{
+  "chronicle": "mon-papycha-le-brocanteur",
+  "episode": 44,
+  "consultation": "2026-11-25",
+  "references": [
+    "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2044%20-%20Subtitles.srt",
+    "https://watch.plex.tv/fr/show/dofus-the-treasures-of-kerubim/season/1/episode/44"
+  ],
+  "verification": "Sous-titres complets consultés. Récit original sans reprise des dialogues. Le récit conserve le regard admiratif de Joris et le démenti final de Simone : la prétendue météorite est sa pierre ponce, et l’origine éliatrope n’est pas validée.",
+  "illustration": {
+    "page": "https://www.csfd.cz/film/592943-dofus-kerubovy-poklady/1005252-mon-papycha-le-brocanteur/galerie/",
+    "description": "Composition à partir du dessin original, cadré et fondu sur un fond coloré aux bords. Visages et poses conservés, sans génération de personnages. Les exports agrandis ne sont pas des sources HD natives.",
+    "source": "https://image.pmgstatic.com/cache/resized/w936/files/images/film/photos/167/549/167549246_9sltrt.jpg",
+    "asset": "sources/mon-papycha-le-brocanteur.jpg",
+    "palette": [
+      "#aa8c51",
+      "#433522"
+    ]
+  }
+}

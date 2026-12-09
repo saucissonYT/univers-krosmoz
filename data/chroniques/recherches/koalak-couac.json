@@ -1,0 +1,20 @@
+{
+  "chronicle": "koalak-couac",
+  "episode": 14,
+  "consultation": "2026-11-25",
+  "references": [
+    "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2014%20-%20Subtitles.srt",
+    "https://watch.plex.tv/fr/show/dofus-the-treasures-of-kerubim/season/1/episode/14"
+  ],
+  "verification": "Sous-titres complets consultés. Récit original sans reprise des dialogues. La malchance associée au bébé Koalak reste la conviction de Kerubim ; le récit ne transforme pas sa superstition en propriété démontrée de toute l’espèce.",
+  "illustration": {
+    "page": "https://www.csfd.cz/film/592943-dofus-kerubovy-poklady/1005222-koalak-couac/galerie/",
+    "description": "Composition à partir du dessin original, cadré et fondu sur un fond coloré aux bords. Visages et poses conservés, sans génération de personnages. Les exports agrandis ne sont pas des sources HD natives.",
+    "source": "https://image.pmgstatic.com/cache/resized/w936/files/images/film/photos/167/549/167549113_qkfb7x.jpg",
+    "asset": "sources/koalak-couac.jpg",
+    "palette": [
+      "#cf853d",
+      "#50351c"
+    ]
+  }
+}

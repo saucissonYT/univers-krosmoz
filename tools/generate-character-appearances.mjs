@@ -11,6 +11,9 @@ const escape = value => String(value).replace(/&/g, '&amp;').replace(/"/g, '&quo
 const check = process.argv.includes('--check');
 const updates = [];
 const seen = new Set();
+const sexes = new Set(['Homme', 'Femme', 'Inconnu']);
+const sexBlock = /<div class="info-block">\s*<div class="info-label">Sexe<\/div>\s*<div class="info-value">[^<]*<\/div>\s*<\/div>/g;
+const classBlock = /(<div class="info-block">\s*<div class="info-label">Classe<\/div>\s*<div class="info-value">)[\s\S]*?(<\/div>\s*<\/div>)/;
 
 // Valider l'ensemble avant d'écrire : une fiche nouvelle doit être classée
 // explicitement, sans déduire une apparition de son nom ou de son époque.
@@ -29,12 +32,26 @@ for (const file of fs.readdirSync(directory).filter(file => file.endsWith('.html
     if (!category || used.has(category.id)) throw new Error(`Catégorie invalide ou dupliquée : ${slug}`);
     used.add(category.id);
     if (!appearance.evidence?.length) throw new Error(`Source manquante : ${slug}/${category.id}`);
-    if (!/^\.\.\/histoire\/[a-z0-9-]+$/.test(appearance.href)) throw new Error(`Lien invalide : ${appearance.href}`);
-    if (!fs.existsSync(path.resolve(directory, `${appearance.href}.html`))) throw new Error(`Œuvre manquante : ${appearance.href}`);
+    if (/^\.\.\/histoire\/[a-z0-9-]+$/.test(appearance.href)) {
+      if (!fs.existsSync(path.resolve(directory, `${appearance.href}.html`))) throw new Error(`Œuvre manquante : ${appearance.href}`);
+    } else if (!/^https:\/\//.test(appearance.href) || new URL(appearance.href).username || new URL(appearance.href).password) {
+      throw new Error(`Lien invalide : ${appearance.href}`);
+    }
     return `<a class="character-filter-link character-appearance-link" href="${escape(appearance.href)}">${escape(category.label)}</a>`;
   });
-  if (!links.length) throw new Error(`Aucune apparition documentée : ${slug}`);
-  const updated = html.replace(field, (_, start, middle, end) => `${start}Apparitions${middle}${links.join(', ')}${end}`);
+  if (!links.length && !character.reviewNote) throw new Error(`Absence d’apparition non expliquée : ${slug}`);
+  if (!sexes.has(character.sex) || !character.sexEvidence?.length) throw new Error(`Sexe absent ou non documenté : ${slug}`);
+  let updated = html.replace(field, (_, start, middle, end) => `${start}Apparitions${middle}${links.join(', ') || 'Non précisé'}${end}`);
+  const sex = `<div class="info-block"><div class="info-label">Sexe</div><div class="info-value">${escape(character.sex)}</div></div>`;
+  const count = [...updated.matchAll(sexBlock)].length;
+  if (count > 1) throw new Error(`Champ Sexe dupliqué : ${slug}`);
+  if (count) updated = updated.replace(sexBlock, sex);
+  else {
+    if (!classBlock.test(updated)) throw new Error(`Classe absente : ${slug}`);
+    updated = updated.replace(classBlock, match => `${match}\n${sex}`);
+  }
+  if (character.profileClass) updated = updated.replace(classBlock, (_, start, end) => `${start}${escape(character.profileClass)}${end}`);
+  if (character.profileRole) updated = updated.replace(/(<div class="info-label">Rôle<\/div>\s*<div class="info-value">)[\s\S]*?(<\/div>)/, (_, start, end) => `${start}${escape(character.profileRole)}${end}`);
   if (updated !== html) updates.push({ filename, updated });
 }
 for (const slug of Object.keys(data.characters)) {

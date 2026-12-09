@@ -1,0 +1,44 @@
+{
+  "slug": "la-fiole-de-nileza",
+  "source": "DOFUS, Ankama — Chaud et froid ; Mille et un jours, un destin",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/chaud-et-froid.html",
+    "https://www.dofuspourlesnoobs.com/mille-et-un-jours-un-destin.html"
+  ],
+  "crossReference": "https://www.dofuserie.com/quetes/mille-et-un-jours-un-destin/",
+  "primaryImages": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7835366_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/8452484_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2298589_orig.png",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7237938_orig.png"
+  ],
+  "method": "Guides lus et déroulement final recoupé. Captures du jeu vérifiées pour le journal de quête, le laboratoire et l’accueil par Cantile ; dialogues complets de la dégustation non disponibles dans ces captures.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/nileza.html",
+      "pages/personnages/comte-harebourg.html",
+      "pages/regions/frigost.html",
+      "pages/bestiaire/bestiaire.html",
+      "data/lexique/entries.js",
+      "data/chroniques/recits"
+    ],
+    "searches": [
+      "potion de longévité",
+      "Mille et un jours",
+      "Cantile",
+      "éphémère"
+    ],
+    "finding": "La biographie expose les recherches anciennes de Nileza et le bestiaire leur enjeu face au vieillissement. Ils ne racontent pas le test sur Nileza, le vol de la fiole ni sa remise à Cantile. Le contexte déjà présent reste bref."
+  },
+  "editorialNotes": [
+    "Le risque de vieillissement est attribué à Hazieff, sans le présenter comme une issue observée.",
+    "Ni jeunesse retrouvée, ni immortalité acquise, ni effet précis sur Nileza ne sont inventés.",
+    "Cantile reçoit la potion : le récit ne prétend pas qu’elle la boit, la distribue ou en éprouve les effets.",
+    "Pas de dialogue inventé ; la récolte répétitive et les titres de récompense sont omis.",
+    "Seuls Nileza et Cantile agissent dans les scènes développées. Hazieff, Harebourg et Ulgrude sont des mentions de contexte reliées à leur fiche."
+  ],
+  "illustration": {
+    "source": "assets/personnages/cartes/nileza.webp",
+    "note": "Grand visuel de Nileza déjà employé sur le site, réutilisé sans modification ni texte ajouté. Le petit portrait de Cantile n’est pas agrandi artificiellement."
+  }
+}

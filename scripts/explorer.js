@@ -2,7 +2,6 @@
   const grid = document.querySelector('[data-explorer-grid]');
   const empty = document.querySelector('[data-explorer-empty]');
   const count = document.querySelector('[data-explorer-count]');
-  const search = document.querySelector('[data-explorer-search]');
   const videoSection = document.querySelector('[data-explorer-video-section]');
   const kicker = document.querySelector('[data-explorer-kicker]');
   const feedTitle = document.querySelector('[data-explorer-title]');
@@ -25,6 +24,7 @@
     videos: { kicker: 'À découvrir', title: 'Dernières explorations', label: 'Vidéos' },
     actualites: { kicker: 'Actualités', title: 'Animation Ankama', label: 'Actualités' },
     jeux: { kicker: 'Jeux', title: 'Les jeux du Krosmoz', label: 'Jeux' },
+    chroniques: { kicker: 'Chroniques', title: 'Les chroniques du Krosmoz', label: 'Chroniques' },
     lexique: { kicker: 'Lexique', title: 'Les mots du Krosmoz', label: 'Lexique' },
     galerie: { kicker: 'Galerie', title: 'Images du Krosmoz', label: 'Galerie' }
   };
@@ -120,18 +120,106 @@
   };
   const galerieCard = (img, featured) => `<a class="explorer-tile explorer-tile-galerie${featured ? ' explorer-tile-featured' : ''}" href="/pages/media/galerie?image=${encodeURIComponent(img.path)}"><span class="explorer-tile-image"><img src="${escapeHtml('/' + img.path.replace(/^\/+/, ''))}" alt="${escapeHtml(img.name)}" loading="lazy" decoding="async"></span><span class="explorer-tile-content"><strong>${escapeHtml(img.name)}</strong><b>Voir l’image <i>→</i></b></span></a>`;
 
+  let chronicles = null;
+  let chronicleSelection = null;
+  const pickChronicles = (stories) => {
+    const selection = [];
+    let hasKerubimEpisode = false;
+    for (const story of shuffle(stories)) {
+      if (normalize(story.source).startsWith('aux tresors de kerubim')) {
+        if (hasKerubimEpisode) continue;
+        hasKerubimEpisode = true;
+      }
+      selection.push(story);
+      if (selection.length === 5) break;
+    }
+    return selection;
+  };
+  let chroniclesLoading = false;
+  const loadChronicles = async () => {
+    chroniclesLoading = true;
+    try {
+      const response = await fetch('/data/chroniques/index-public.json');
+      if (!response.ok) throw new Error('chronicles_unavailable');
+      chronicles = await response.json();
+    } catch {
+      chronicles = null;
+    } finally {
+      chroniclesLoading = false;
+      if (active === 'chroniques') render();
+    }
+  };
+  // Alignement horizontal des plans dont le sujet est excentré dans l'image source.
+  const chronicleCropX = {
+    'kerubim.webp': 32,
+    'les-gardiens-du-souvenir.webp': 85,
+    'le-blues-de-luis.webp': 65,
+    'danse-contre-les-mulous.webp': 100,
+    'la-chichala-du-pandawa.webp': 22,
+    'la-legendaire-likrone.webp': 8,
+    'le-grand-glucid.webp': 62,
+    'un-diamant-pour-ruby.webp': 38,
+    'le-voleur-de-voix.webp': 0,
+    'keke-rikiki.webp': 70,
+    'rage-de-dent.webp': 15,
+    'le-pyrofuego.webp': 28,
+    'une-place-pour-junior.webp': 28,
+    'mystere-et-boule-de-poils.webp': 80,
+    'dragodingues.webp': 28,
+    'le-tulamour.webp': 22,
+    'l-epee-neuf-queues.webp': 22,
+    'le-proces.webp': 95,
+    'le-melangeur-de-reves.webp': 62,
+    'mon-papycha-le-brocanteur.webp': 26,
+    'jeu-de-role.webp': 22,
+    'la-gelevision.webp': 95,
+    'charme-fatal.webp': 74,
+    'au-revoir.webp': 65,
+    'shushu-et-lulu-duo-rouge.webp': 95,
+    'la-derniere-veillee.webp': 64,
+    'le-collier-de-cabotine-original-v5.webp': 13,
+    'le-marche-des-ninchas.webp': 10,
+    'le-secret-de-domino-hero.webp': 10,
+    'un-frere-a-defendre-v2.webp': 88,
+    'nileza.webp': 78,
+    'la-memoire-d-un-cobaye-otomai.jpg': 76,
+    'hel-munster.webp': 83,
+    'reine-des-voleurs.webp': 91,
+    'deesse-cra-banniere.webp': 0,
+    'GROUGALORASALAR.webp': 76,
+    'l-accuse-de-la-reception-large.webp': 33,
+    'AGUABRIAL.webp': 8,
+    'TERRAKOURIAL.webp': 10,
+    'ilyzaelle.webp': 20,
+    'danathor.webp': 70,
+    'deesse-feca.webp': 91,
+    'draconiros.webp': 6,
+    'imagirorukam.webp': 9,
+  };
+
+  const chronicleCard = (story) => {
+    const cropX = chronicleCropX[story.image.split('/').pop()] ?? 50;
+    return `<a class="explorer-tile explorer-tile-chronicle" href="${escapeHtml(story.href)}">
+      <span class="explorer-tile-image">
+        <img src="${escapeHtml(story.image)}" style="object-position: ${cropX}% 26%" alt="" loading="lazy" decoding="async">
+      </span>
+      <span class="explorer-tile-content"><small>${escapeHtml(story.source)}</small><strong>${escapeHtml(story.title)}</strong><b>Lire la chronique <i aria-hidden="true">→</i></b></span>
+    </a>`;
+  };
+
   const render = () => {
-    const query = normalize(search?.value);
     syncCategoryControls();
     if (videoSection) videoSection.hidden = active !== 'videos';
     document.body.classList.toggle('explorer-videos-active', active === 'videos');
     document.body.classList.toggle('explorer-actualites-active', active === 'actualites');
     document.body.classList.toggle('explorer-jeux-active', active === 'jeux');
+    document.body.classList.toggle('explorer-chroniques-active', active === 'chroniques');
     document.body.classList.toggle('explorer-lexique-active', active === 'lexique');
     document.body.classList.toggle('explorer-galerie-active', active === 'galerie');
     grid.classList.toggle('explorer-grid-videos', active === 'videos');
     grid.classList.toggle('explorer-grid-news', active === 'actualites');
     grid.classList.toggle('explorer-grid-jeux', active === 'jeux');
+    grid.classList.toggle('explorer-grid-chroniques', active === 'chroniques');
     grid.classList.toggle('explorer-grid-lexique', active === 'lexique');
     grid.classList.toggle('explorer-grid-galerie', active === 'galerie');
     if (kicker) kicker.textContent = sections[active].kicker;
@@ -141,12 +229,11 @@
     let total = 0;
     if (active === 'videos') {
       if (!videosReady) { cards = [channelCard()]; total = 1;    } else {
-      const all = query ? videos.filter((v) => normalize(v.title).includes(query)) : videos;
       // Disposition prioritaire : 2 vidéos longues + 4 shorts, puis remplissage avec les vidéos restantes.
-      const longs = all.filter((v) => !v.isShort).slice(0, 2);
-      const shorts = all.filter((v) => v.isShort).slice(0, 4);
+      const longs = videos.filter((v) => !v.isShort).slice(0, 2);
+      const shorts = videos.filter((v) => v.isShort).slice(0, 4);
       const picked = new Set([...longs, ...shorts].map((v) => v.id));
-      const fillers = all.filter((v) => !picked.has(v.id)).slice(0, Math.max(0, 6 - picked.size));
+      const fillers = videos.filter((v) => !picked.has(v.id)).slice(0, Math.max(0, 6 - picked.size));
       total = longs.length + shorts.length + fillers.length;
       if (!total) {
         cards = [channelCard(videosUnavailable)];
@@ -163,23 +250,23 @@
       }
     }
     } else if (active === 'actualites') {
-      const list = query ? actualites.filter((news) => normalize(`${news.title} ${news.text} ${news.source}`).includes(query)) : actualites;
-      total = list.length;
-      cards = list.map((news, i) => actualiteCard(news, i === 0));
+      total = actualites.length;
+      cards = actualites.map((news, i) => actualiteCard(news, i === 0));
     } else if (active === 'jeux') {
-      const list = query ? jeux.filter((g) => normalize(`${g.title} ${g.text}`).includes(query)) : jeux;
+      total = jeux.length;
+      cards = jeux.map(jeuxLineCard);
+    } else if (active === 'chroniques') {
+      const list = chronicles ? (chronicleSelection ??= pickChronicles(chronicles)) : [];
       total = list.length;
-      cards = list.map(jeuxLineCard);
+      cards = list.map(chronicleCard);
     } else if (active === 'lexique') {
       const list = lexiqueEntries();
-      const filtered = query ? list.filter((e) => normalize(`${e.title} ${e.description}`).includes(query)) : list;
-      total = filtered.length;
-      cards = filtered.map((entry, index) => lexiqueCard(entry, index === 0));
+      total = list.length;
+      cards = list.map((entry, index) => lexiqueCard(entry, index === 0));
     } else if (active === 'galerie') {
       const list = galerieImages();
-      const filtered = query ? list.filter((img) => normalize(img.name).includes(query)) : list;
-      total = filtered.length;
-      cards = filtered.map((img, i) => galerieCard(img, i === 0));
+      total = list.length;
+      cards = list.map((img, i) => galerieCard(img, i === 0));
     }
 
     grid.innerHTML = cards.join('');
@@ -194,13 +281,17 @@
         ? (newsStale ? 'Dernières actualités récupérées : la source est temporairement indisponible.'
           : newsLoading ? 'Chargement des actualités…'
           : newsUnavailable ? 'Les actualités sont temporairement indisponibles. Réessayez dans quelques instants.' : 'Aucune actualité disponible.')
-        : 'Aucun contenu ne correspond à votre recherche.';
+        : active === 'chroniques' && !chronicles
+        ? (chroniclesLoading ? 'Chargement des chroniques…' : 'Les chroniques sont temporairement indisponibles.')
+        : 'Aucun contenu disponible.';
     }
   };
 
   const commitCategory = (category, pushState = true) => {
+    if (category !== active) chronicleSelection = null;
     active = category;
     if (active === 'actualites' && !newsLoading && Date.now() - newsLoadedAt >= 5 * 60 * 1000) loadNews();
+    if (active === 'chroniques' && !chronicles && !chroniclesLoading) loadChronicles();
     render();
     if (pushState && window.history?.pushState) {
       window.history.pushState({ explorerCategory: category }, '', categoryHref(category));
@@ -319,7 +410,6 @@
   modal?.addEventListener('click', (event) => { if (event.target.classList.contains('explorer-video-modal-backdrop')) closeModal(); });
   document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeModal(); });
 
-  search?.addEventListener('input', render);
   window.addEventListener('popstate', () => {
     const category = new URLSearchParams(window.location.search).get('category') || 'videos';
     commitCategory(sections[category] ? category : 'videos', false);

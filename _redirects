@@ -1042,8 +1042,6 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/regions/xelorium-biographie /pages/regions/xelorium-biographie.html 200
 /pages/regions/xelorium /pages/regions/xelorium.html 200
 # End pretty URLs
-/carte-interactive.html /cartes-html/carte-interactive 301
-/cartes.html /cartes-html/cartes 301
 /about-html/* /pages/about/:splat 301
 /chronologies-html/* /pages/chronologies/:splat 301
 /contact-html/* /pages/contact/:splat 301

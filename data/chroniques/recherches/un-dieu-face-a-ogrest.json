@@ -1,0 +1,39 @@
+{
+  "chronicle": "un-dieu-face-a-ogrest",
+  "verifiedOn": "2026-11-26",
+  "source": {
+    "title": "Wakfu : La Quête des six Dofus Éliatropes — livre III : Mont Dragons",
+    "publisher": "Ankama",
+    "officialEpisode": "https://www.youtube.com/watch?v=nJPVuNzIUjo",
+    "transcript": "https://www.subtitlecat.com/subs/1785/%5BBernd_Lauert%5D%20Wakfu%20-OVA-%20The%20Quest%20for%20the%20Six%20Dofus%20Eliatropes%20-%20Book%203%2C%20Dragon%20Mountain%20%5BBD%5D%5Bh.264%5D%5B1080p%5D%5BAC3%2BDTS%5D%20%5BD6D5B48B%5D.html",
+    "note": "Dialogues anglais du livre III lus intégralement ; titre et œuvre recoupés avec la mise en ligne officielle. Les photogrammes montrent le face-à-face et les six dragons. Aucun wiki ou site de lore utilisé comme source du récit. Les gestes muets non documentés (notamment l’auteur précis de la mutilation) ne sont pas détaillés."
+  },
+  "verifiedFacts": [
+    "Evangelyne et Yugo veulent secourir Tristepin ; Adamaï refuse de confronter les six Dofus Éliatropes aux six Dofus Primordiaux, danger confirmé par Otomaï.",
+    "Élely voit le combat et peut communiquer avec son père. Yugo affronte son frère et prend le Dofus malgré son ultimatum.",
+    "Otomaï accompagne Yugo pour sauver son fils ; Tristepin refuse de fuir tant que la menace demeure.",
+    "Otomaï entre dans Ogrest pour retirer les Dofus. Ogrest lui reproche son abandon.",
+    "Yugo constate que chaque coup affaiblit le monde. Il déplace le combat pour éviter sa destruction ; les Dragons Primordiaux combattent aux côtés d’Ogrest.",
+    "Tristepin perd son bras et ses pouvoirs ; Goultard le contacte. Tristepin tente de retenir Yugo, qui veut venger sa blessure.",
+    "Otomaï retire les Dofus, retrouve le petit Ogrest et reconnaît sa faute. Les dragons cessent la lutte.",
+    "La montagne retombe ; Goultard propose à Yugo un portail vers la Shukrute, puis ramène les survivants dans leur monde.",
+    "Ogrest rend les Dofus Primordiaux aux dragons. Yugo confie les Dofus Éliatropes à Goultard.",
+    "Tristepin refuse de reprendre les pouvoirs qui pourraient lui rendre son bras ; il préfère retrouver sa famille.",
+    "Élely accueille Ogrest. Tristepin et Evangelyne se marient, tandis qu’Adamaï reste séparé de Yugo."
+  ],
+  "editorialChoices": [
+    "Un dieu face à Ogrest est un titre éditorial. Récit continu centré sur le combat, les liens familiaux et le renoncement de Tristepin.",
+    "Ne pas attribuer la mutilation à un dragon nommé sans vérification visuelle de la scène.",
+    "Ne pas faire de la victoire une mise à mort d’Ogrest ni un succès de la seule force brute.",
+    "Neuf participants actifs dans le fil raconté, tous dotés d’une fiche existante ; aucune entrée de lexique créée.",
+    "Citation publique unique liée à la fiche du livre III."
+  ],
+  "illustration": {
+    "source": "https://www.imdb.com/title/tt4354244/",
+    "image": "https://m.media-amazon.com/images/M/MV5BNGM5YmM4YzctOWI4ZS00NzE0LTgxZmItMTlhYjliZWFmY2E4XkEyXkFqcGc%40._V1_.jpg",
+    "sourceAsset": "assets/personnages/chroniques/sources/un-dieu-face-a-ogrest.jpg",
+    "description": "Photogramme du livre III : Tristepin, Yugo et Ogrest. Fichier fourni en 4096×2304, exporté en 1920×1080 pour le bandeau et 960×540 pour la carte. Sans texte, sans sous-titres et sans modification des personnages ; la taille du fichier source ne garantit pas une production native en 4K.",
+    "additionalVisualReference": "https://images.steamusercontent.com/ugc/796489360407996252/2A31748DBF035FA67641C4A5F17233BC75C413CC/"
+  },
+  "workLink": "wakfu-oav-livre-3"
+}

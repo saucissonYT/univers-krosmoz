@@ -1,0 +1,21 @@
+{
+  "chronicle": "bash-squale",
+  "episode": 7,
+  "consultation": "2026-11-25",
+  "references": [
+    "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%207%20-%20Subtitles.srt",
+    "https://tv.apple.com/be/episode/bash-squale/umc.cmc.3ndm71e1k8hlqtdx2tgeejzoc?l=fr"
+  ],
+  "verification": "Sous-titres complets consultés. Hélène est possédée par le Shushu de son collier ; libérée, elle affirme aimer Cokuss. Bash détruit les deux flottes et reste brouillé avec Kerubim, bien qu’il ait refait sa vie. Aucune réconciliation inventée, aucun dialogue reproduit. Orthographe Cokuss issue du synopsis du diffuseur, Kokuss conservé comme alias. Source publique limitée à l’œuvre et à l’épisode, avec lien interne généré.",
+  "illustration": {
+    "page": "https://www.csfd.cz/film/592943-dofus-kerubovy-poklady/1005215-bash-squale/galerie/",
+    "episode": 7,
+    "source": "https://image.pmgstatic.com/cache/resized/w936/files/images/film/photos/162/410/162410372_fe722c.jpg",
+    "asset": "sources/bash-squale-episode.jpg",
+    "palette": [
+      "#668e92",
+      "#203c40"
+    ],
+    "description": "Image originale de l’épisode, avec un léger fondu coloré sur les bords. Dessins, poses et décor conservés. Exports agrandis, sans prétendre à une source HD native."
+  }
+}

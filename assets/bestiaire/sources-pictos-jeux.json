@@ -1,0 +1,17 @@
+{
+  "waven": {
+    "image": "era-waven.webp",
+    "origine": "../chronologie/logo-waven.webp",
+    "verificationPresence": "https://wavendb.com/donjons"
+  },
+  "dofus-touch": {
+    "image": "era-dofus-touch.webp",
+    "origine": "https://static.ankama.com/g/modules/ankama/logo/dofus-touch/egg.webp",
+    "verificationPresence": [
+      "https://papycha.fr/le-sanctuaire-mineroc/",
+      "https://papycha.fr/goulden-palace/",
+      "https://papycha.fr/donjons/",
+      "https://dofustouchatlas.com/monstruos/"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "character": "Domen",
+  "date": "2026-11-28",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/un-choix-difficile.html",
+    "https://dofus.jeuxonline.info/article/11005/bibliotheque-dofus",
+    "https://api.dofusdb.fr/i18n/912081",
+    "https://api.dofusdb.fr/i18n/912082",
+    "https://api.dofusdb.fr/i18n/912083",
+    "https://api.dofusdb.fr/i18n/912093"
+  ],
+  "notes": [
+    "Les propos politiques sont attribués à Domen.",
+    "Pas de récit détaillé du complot : la chronique partagée reste distincte.",
+    "Aucune date d’emprisonnement ou cause de sa forme spectrale déduite.",
+    "Le rôle d’auteur est attesté par le catalogue des livres du jeu."
+  ],
+  "illustration": {
+    "source": "assets/personnages/domen-decor-v2.png",
+    "note": "Bannière adaptée avec imagegen à partir de la carte Wakfu TCG Domen de Jonoo Takeshi, avec un décor inspiré de Brâkmar. Illustration non officielle.",
+    "card": {
+      "source": "assets/personnages/domen-decor-v2.png",
+      "output": "assets/personnages/cartes/domen.webp",
+      "note": "Recadrage portrait 720 × 960 de la version créée avec imagegen à partir de la carte Wakfu TCG Domen (Jonoo Takeshi), avec un décor inspiré de Brâkmar. Illustration adaptée, non officielle."
+    }
+  }
+}

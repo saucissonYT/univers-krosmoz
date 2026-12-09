@@ -1,0 +1,34 @@
+{
+  "slug": "un-contrat-contre-la-couronne",
+  "source": "DOFUS — Crypte Honnie et Traître ou pas traître, telle est la question…",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/crypte-honnie.html",
+    "https://www.dofuspourlesnoobs.com/traicirctre-ou-pas-traicirctre-telle-est-la-question.html"
+  ],
+  "crossReferences": [
+    "https://www.dofuserie.com/quetes/crypte-honnie/",
+    "https://www.dofuserie.com/quetes/traitre-ou-pas-traitre-telle-est-la-question/"
+  ],
+  "method": "Lecture croisée des guides de quête ; aucun visionnage en jeu revendiqué.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/allister.html",
+      "pages/personnages/vil-smisse.html",
+      "data/chroniques/recits",
+      "pages/histoire",
+      "pages/regions"
+    ],
+    "finding": "L’alliance contre le mariage est mentionnée chez Vil Smisse. La chronique se limite au recrutement, au choix de loyauté et à la remise du contrat, sans raconter le mariage."
+  },
+  "editorialNotes": [
+    "Branche fidèle à Allister, signalée dans les sources publiques. Ne pas la présenter comme la seule issue possible de la quête.",
+    "Allister est le souverain menacé, hors scène ; aucune audience avec lui n’est ajoutée.",
+    "Pas de dialogue inventé, de détail de combat ajouté ou d’arrestation des conspirateurs."
+  ],
+  "illustration": {
+    "file": "assets/personnages/cartes/vil-smisse.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Grand portrait existant de Vil Smisse, réutilisé sans retouche et sans texte incrusté."
+  }
+}

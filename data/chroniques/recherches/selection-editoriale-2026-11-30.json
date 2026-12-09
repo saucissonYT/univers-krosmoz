@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-30",
+  "scope": "Sélection éditoriale acceptée par l’utilisateur : huit chroniques, sans nouvelle révision globale.",
+  "publication": {
+    "before": 95,
+    "after": 92,
+    "pending": ["une-vie-de-pupuce"],
+    "removed": ["ou-est-charblie"],
+    "merged": {"from": "l-oeuf-de-crocabulia", "into": "la-vengeance-du-dernier-empereur"},
+    "archive": "../archives/selection-editoriale-2026-11-30/manifest.json"
+  },
+  "changes": [
+    {"slug": "le-melangeur-de-reves", "action": "Scènes du dîner, cadeau, urgences de Joris et regrets de Kerubim développées ; répétitions supprimées ; distinction rêve/réalité conservée.", "reference": "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2043%20-%20Subtitles.srt", "limit": "Traduction anglaise non officielle relue ; pas de visionnage complet. Aucun nouveau détail de mise en scène muette ajouté."},
+    {"slug": "dragodingues", "action": "Jenny et Jolicoeur deviennent le fil conducteur de la course ; rôle de la nourriture et remontée développés ; rivalité Kerubim/Indie resserrée.", "reference": "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2038%20-%20Subtitles.srt", "limit": "Traduction anglaise non officielle relue ; pas de visionnage complet."},
+    {"slug": "un-contrat-contre-la-couronne", "action": "Accès au repaire condensé ; négociation, découverte du complot, refus et preuve remise à San Lavalss mis au premier plan. Branche fidèle à Allister conservée.", "references": ["https://www.dofuspourlesnoobs.com/crypte-honnie.html", "https://www.dofuspourlesnoobs.com/traicirctre-ou-pas-traicirctre-telle-est-la-question.html"]},
+    {"slug": "une-voix-de-crystal", "action": "Récit ouvert sur Asselo ; souvenirs et enregistrement de Kallishindri au premier plan ; itinéraire des sept partitions condensé.", "reference": "https://www.dofuspourlesnoobs.com/une-voix-de-crystal.html"},
+    {"slug": "le-bonheur-est-dans-le-spray", "action": "Ouverture sur Rainikrone ; enquête, tentative de capture et empoisonnement conservés ; recette et déplacements condensés. Conservée chez Coqueline pour son lien avec la protection des animaux de Nimotopia, sans lui attribuer les actes de l’aventurier.", "reference": "https://www.dofuspourlesnoobs.com/le-bonheur-est-dans-le-spray.html"},
+    {"slug": "la-vengeance-du-dernier-empereur", "action": "Recherche de l’œuf intégrée après le secret de Crocahualpa ; participants des deux récits réunis ; deux sources Dofus pour les Noobs ; renaissance explicitement encore à accomplir.", "references": ["https://www.dofuspourlesnoobs.com/la-vengeance-du-dernier-empereur.html", "https://www.dofuspourlesnoobs.com/l-oeuf-de-crocabulia.html"]}
+  ],
+  "limits": [
+    "Les guides de quête ont été consultés pour contrôler la continuité des faits déjà présents ; les récits sont des réécritures des textes du projet.",
+    "Pupuce reste en attente de contrôle vidéo de l’aventure centrale.",
+    "Les réserves du contrôle précédent sur Goultard Bazar restent inchangées ; le recueil complet n’a pas été vérifié durant cette passe."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "l-ombre-et-la-proie",
+  "source": "DOFUS — L’ombre et la proie",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/lombre-et-la-proie.html",
+    "https://www.dofuserie.com/quetes/l-ombre-et-la-proie/"
+  ],
+  "crossReferences": [
+    "https://guidedofus.com/v2/lombre-et-la-proie"
+  ],
+  "method": "Lecture croisée des guides et consultation d’une capture du retour auprès de Jed ; aucun parcours en jeu revendiqué.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/ombre.html",
+      "pages/personnages/joris-jurgen.html",
+      "pages/personnages",
+      "pages/histoire",
+      "pages/regions",
+      "data/chroniques/recits"
+    ],
+    "finding": "Le vol de l’Œil est mentionné dans la biographie d’Ombre. La recherche de Nabrisa et le rituel ne sont pas racontés ; le vol reste une simple amorce."
+  },
+  "editorialNotes": [
+    "Joris confie la recherche de Nabrisa mais ne participe ni au sauvetage ni au rituel.",
+    "Aucune récupération de l’Œil ni défaite définitive d’Ombre revendiquée.",
+    "Nabrisa combat auprès de l’aventurier pendant le rituel.",
+    "Aucun dialogue ou motif inventé."
+  ],
+  "illustration": {
+    "file": "assets/personnages/cartes/ombre.webp",
+    "note": "Illustration existante d’Ombre réutilisée sans texte ajouté ; source verticale de 540 × 760 pixels."
+  }
+}

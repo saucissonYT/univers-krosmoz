@@ -1,0 +1,21 @@
+Le blues de Luis — vignette Kerubim et Simone sur fond bleu.
+
+Montage demandé par l'utilisateur à partir des images du site :
+assets/personnages/KERUBIM.webp
+assets/personnages/SIMONE.webp
+
+Visuels de la série animée DOFUS : Aux trésors de Kerubim, Ankama.
+Recadrages et masques manuels ; aucun redessin génératif.
+Script : le-blues-de-luis-kerubim-simone.cjs
+Montage initial : le-blues-de-luis-kerubim-simone.webp
+
+Image affichée : le-blues-de-luis-kerubim-simone-v3.webp
+La v3 agrandit et rapproche les deux personnages pour un cadrage sur les visages,
+avec ImageGen. Original : le-blues-de-luis-kerubim-simone-v3-source.png.
+Prompt : le-blues-de-luis-kerubim-simone-v3.prompt.txt.
+
+Historique de la v2 :
+À la demande de l'utilisateur, pose du bras de Simone modifiée avec ImageGen :
+bras baissé le long du corps au lieu du bras tendu derrière Kerubim.
+Original généré : le-blues-de-luis-kerubim-simone-v2-source.png
+Prompt : le-blues-de-luis-kerubim-simone-v2.prompt.txt

@@ -1,0 +1,48 @@
+{
+  "slug": "les-souvenirs-de-tiama",
+  "checkedAt": "2026-11-29",
+  "source": "DOFUS, La Bellaphone endormie",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html"
+  ],
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q2_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q4_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q8_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q12_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q16_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q19_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q25_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q26_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q29_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q32_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q37_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q53_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q90_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q92_orig.jpg"
+  ],
+  "method": "Lecture du guide et des captures des dialogues du jeu. Récit original condensant les déplacements et privilégiant les découvertes, avec les incertitudes conservées.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/joris-jurgen.html",
+      "pages/histoire/histoire-la-source.html",
+      "data/chroniques/recits"
+    ],
+    "finding": "Le prologue publié se termine avant la traversée. L’exploration avec Joris, la rencontre de Tiama et ses visions ne sont pas encore racontées."
+  },
+  "editorialNotes": [
+    "Le récit reste explicitement une traversée des visions de Tiama, pas une validation de ses accusations.",
+    "Elil reprend l’orthographe du dialogue de Tiama, plutôt que la variante Ellil d’un passage du guide.",
+    "Le contenu du berceau et les relations suggérées par les objets d’Utu ne sont pas inventés.",
+    "Les adversaires tombent dans une illusion ; le récit n’affirme pas leur mort réelle.",
+    "Joris voit les mêmes visions selon son dialogue et met en doute une corruption spontanée des cinq sœurs.",
+    "La conclusion s’arrête au repos de Tiama, avant les sept quêtes encore WIP."
+  ],
+  "illustration": {
+    "file": "assets/personnages/chroniques/les-souvenirs-de-tiama.jpg",
+    "width": 800,
+    "height": 556,
+    "source": "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/16q26_orig.jpg",
+    "note": "Capture du jeu sans texte ni annotation, copiée sans retouche ni agrandissement artificiel. Résolution source limitée à 800 × 556."
+  }
+}

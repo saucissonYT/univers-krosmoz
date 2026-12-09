@@ -1,0 +1,47 @@
+{
+  "slug": "l-eclat-de-l-aube",
+  "checkedAt": "2026-11-29",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/pense-bete.html",
+    "https://www.dofuspourlesnoobs.com/l-eclat-de-l-aube.html"
+  ],
+  "crossChecks": [
+    "https://www.dofuserie.com/quetes/pense-bete/",
+    "https://www.dofuserie.com/quetes/l-eclat-de-l-aube/"
+  ],
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2_204_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/36_65_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/41_55_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/47_52_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2_205_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/4_143_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/40_63_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/49_51_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/66_19_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/71_12_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/53_3_orig.png"
+  ],
+  "method": "Lecture des deux guides et des captures des personnages, avec vérification croisée des étapes. Les éléments de transmutation sont condensés sans inventer de déroulement détaillé du combat.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/danathor.html",
+      "pages/personnages/solar.html",
+      "data/chroniques/recits"
+    ],
+    "finding": "Aucune chronique ni biographie ne raconte la récupération de la pensée de Solar et la forge de l’Éclat de l’Aube. Un coupable idéal traite d’une autre affaire de Danathor."
+  },
+  "editorialNotes": [
+    "Solar est mort dans le cadre de cette recherche ; aucune résurrection ni apparition n’est racontée.",
+    "Jiva est la destinataire prévue, mais la quête se termine par la remise de l’arme à Danathor, sans montrer Jiva la recevoir ni l’utiliser.",
+    "La légende des larmes est attribuée à Chaki Triss et résumée pour ne pas reproduire la biographie de Sacrieur.",
+    "Le Dofus primordial est une affirmation de Rob, sans inventer sa couleur ou son origine.",
+    "Jiva, Solar, Djaul, Sacrieur, Xélor et Nileza sont liés à leurs fiches dans le texte mais ne participent pas aux scènes de cette chronique."
+  ],
+  "illustration": {
+    "file": "assets/personnages/cartes/danathor.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Grand visuel de Danathor déjà présent sur sa fiche, réutilisé sans retouche."
+  }
+}

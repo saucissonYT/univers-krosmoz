@@ -15,6 +15,9 @@
       "La Fratrie des Oubliés"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -34,7 +37,8 @@
       "Dragon primordial"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -72,7 +76,10 @@
       "Dragon primordial"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -92,6 +99,9 @@
       "Héros"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -113,7 +123,7 @@
       "La Guilde d’Allister"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Amakna"
@@ -132,6 +142,9 @@
       "Famille Sheran Sharm"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -150,7 +163,7 @@
       "Bontarien"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Bonta"
@@ -169,6 +182,7 @@
       "Shushu"
     ],
     "univers": [
+      "Wakfu (Jeux)",
       "Wakfu la série"
     ],
     "region": [
@@ -206,6 +220,8 @@
       "Fratrie"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -226,7 +242,8 @@
       "Les Gardiens"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)"
     ],
     "region": [
       "Amakna"
@@ -244,9 +261,13 @@
       "Crépin"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série",
-      "Dofus le film"
+      "Dofus le film",
+      "Dofus aux trésors de Kerubim"
     ],
     "region": [
       "Astrub",
@@ -258,7 +279,7 @@
     "nom": "Atone",
     "image": "/assets/personnages/cartes/atone.webp",
     "lien": "/pages/personnages/atone",
-    "sexe": "Asexué",
+    "sexe": "Inconnu",
     "classe": "ÉLIOTROPE",
     "role": "À la recherche d'émotions",
     "groupe": [
@@ -267,6 +288,7 @@
       "Éliotropes"
     ],
     "univers": [
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -285,6 +307,7 @@
       "Ennemis"
     ],
     "univers": [
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -304,6 +327,8 @@
       "Confrérie du Tofu"
     ],
     "univers": [
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -322,8 +347,12 @@
       "Héros"
     ],
     "univers": [
-      "Dofus",
-      "Dofus le film"
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Livres)",
+      "Waven",
+      "Dofus le film",
+      "Welsh & Shedar"
     ],
     "region": [
       "Bonta"
@@ -334,14 +363,14 @@
     "nom": "Balance Krosmique",
     "image": "/assets/personnages/cartes/balance-krosmique.webp",
     "lien": "/pages/personnages/balance-krosmique",
-    "sexe": "Autre",
+    "sexe": "Inconnu",
     "classe": "HUPPERMAGE",
     "role": "Gardienne de l'équilibre",
     "groupe": [
       "Dieu"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Éther"
@@ -361,6 +390,8 @@
       "Le Conseil des Six"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -380,6 +411,9 @@
       "Ennemis"
     ],
     "univers": [
+      "Dofus (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Lance Dur"
     ],
     "region": [
@@ -398,7 +432,8 @@
       "Poupée de Sadida"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Livres)"
     ],
     "region": [
       "Dimension Sadida"
@@ -417,7 +452,8 @@
       "Les Trépamorts"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Livres)"
     ],
     "region": [
       "Frigost"
@@ -454,7 +490,7 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Amakna"
@@ -472,6 +508,9 @@
       "Héros"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -492,6 +531,7 @@
       "Éliotropes"
     ],
     "univers": [
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -510,7 +550,7 @@
       "Figurants"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Amakna"
@@ -548,7 +588,8 @@
       "L’Armée des Morts-Croisés"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)"
     ],
     "region": [
       "Brâkmar"
@@ -566,7 +607,8 @@
       "Ennemis"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)"
     ],
     "region": [
       "Landes de Sidimote"
@@ -585,7 +627,9 @@
       "Demi-dieu"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -622,7 +666,7 @@
       "Héros"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Amakna"
@@ -658,8 +702,10 @@
       "Ennemis"
     ],
     "univers": [
-      "Wakfu la série",
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Jeux)",
+      "Wakfu la série"
     ],
     "region": [
       "Forêt des Abraknydes"
@@ -677,6 +723,9 @@
       "Héros"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -696,6 +745,8 @@
       "Le Conseil des Six"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -717,6 +768,9 @@
       "Ennemis"
     ],
     "univers": [
+      "Dofus (Jeux)",
+      "Wakfu (Jeux)",
+      "Waven",
       "Lance Dur"
     ],
     "region": [
@@ -735,6 +789,8 @@
       "Famille d'Evangelyne"
     ],
     "univers": [
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -754,8 +810,12 @@
       "Fratrie"
     ],
     "univers": [
-      "Wakfu la série",
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
+      "Wakfu la série"
     ],
     "region": [
       "Frigost"
@@ -774,8 +834,13 @@
       "Fratrie"
     ],
     "univers": [
-      "Dofus",
-      "Wakfu la série"
+      "Dofus (Jeux)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
+      "Wakfu la série",
+      "Lance Dur",
+      "Bestiale"
     ],
     "region": [
       "Nimotopia"
@@ -793,6 +858,10 @@
       "Ennemis"
     ],
     "univers": [
+      "Dofus (Jeux)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -813,7 +882,9 @@
       "L’Armée des Morts-Croisés"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Livres)"
     ],
     "region": [
       "Inconnu"
@@ -831,7 +902,8 @@
       "Ennemis"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Livres)"
     ],
     "region": [
       "Amakna"
@@ -849,7 +921,8 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Livres)"
     ],
     "region": [
       "Monde des Douze"
@@ -869,7 +942,11 @@
       "Les Voyageurs Dimensionnels"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -889,7 +966,7 @@
       "Bontarien"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Bonta"
@@ -907,9 +984,12 @@
       "Dragon primordial"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Livres)",
       "Wakfu la série",
-      "Dofus le film"
+      "Dofus le film",
+      "Welsh & Shedar"
     ],
     "region": [
       "Bonta"
@@ -928,7 +1008,10 @@
       "Demi-dieu"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -949,7 +1032,9 @@
       "La Fratrie des Oubliés"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -969,8 +1054,10 @@
       "Les Dieux"
     ],
     "univers": [
-      "Wakfu la série",
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
+      "Wakfu la série"
     ],
     "region": [
       "Inglorium"
@@ -989,8 +1076,8 @@
       "Les Dieux"
     ],
     "univers": [
-      "Wakfu la série",
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu la série"
     ],
     "region": [
       "Inglorium"
@@ -1009,8 +1096,8 @@
       "Les Dieux"
     ],
     "univers": [
-      "Wakfu la série",
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu la série"
     ],
     "region": [
       "Inglorium"
@@ -1029,8 +1116,8 @@
       "Les Dieux"
     ],
     "univers": [
-      "Wakfu la série",
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu la série"
     ],
     "region": [
       "Inglorium"
@@ -1049,8 +1136,9 @@
       "Les Dieux"
     ],
     "univers": [
-      "Wakfu la série",
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Livres)",
+      "Wakfu la série"
     ],
     "region": [
       "Inglorium"
@@ -1070,6 +1158,7 @@
       "Éliotropes"
     ],
     "univers": [
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -1089,8 +1178,9 @@
       "Les Dieux"
     ],
     "univers": [
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
       "Wakfu la série",
-      "Dofus",
       "Dofus aux trésors de Kerubim"
     ],
     "region": [
@@ -1111,8 +1201,10 @@
       "Les Dieux"
     ],
     "univers": [
-      "Wakfu la série",
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
+      "Wakfu la série"
     ],
     "region": [
       "Inglorium"
@@ -1131,8 +1223,9 @@
       "Les Dieux"
     ],
     "univers": [
-      "Wakfu la série",
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu la série"
     ],
     "region": [
       "Inglorium"
@@ -1151,8 +1244,8 @@
       "Les Dieux"
     ],
     "univers": [
-      "Wakfu la série",
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu la série"
     ],
     "region": [
       "Inglorium"
@@ -1170,7 +1263,7 @@
       "Dieu"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
       "Wakfu la série"
     ],
     "region": [
@@ -1190,8 +1283,10 @@
       "Les Dieux"
     ],
     "univers": [
-      "Wakfu la série",
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Livres)",
+      "Wakfu la série"
     ],
     "region": [
       "Inglorium"
@@ -1210,8 +1305,10 @@
       "Les Dieux"
     ],
     "univers": [
-      "Wakfu la série",
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Wakfu la série"
     ],
     "region": [
       "Inglorium"
@@ -1230,8 +1327,9 @@
       "Les Dieux"
     ],
     "univers": [
-      "Wakfu la série",
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Livres)",
+      "Wakfu la série"
     ],
     "region": [
       "Inglorium"
@@ -1252,7 +1350,10 @@
       "L’Armée des Morts-Croisés"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Livres)",
+      "Wakfu la série"
     ],
     "region": [
       "Shukrute"
@@ -1271,7 +1372,8 @@
       "Les Gardiens"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)"
     ],
     "region": [
       "Bonta"
@@ -1289,7 +1391,8 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)"
     ],
     "region": [
       "Plan Astral"
@@ -1307,7 +1410,7 @@
       "Figurants"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Presqu'île des Dragoeufs"
@@ -1326,8 +1429,10 @@
       "Figurants"
     ],
     "univers": [
-      "Wakfu la série",
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Jeux)",
+      "Wakfu la série"
     ],
     "region": [
       "Amakna"
@@ -1345,7 +1450,7 @@
       "Ennemis"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Île de Kartonpath"
@@ -1363,6 +1468,7 @@
       "Protecteur"
     ],
     "univers": [
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -1383,7 +1489,8 @@
       "La Guilde d’Allister"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)"
     ],
     "region": [
       "Ecaflipus"
@@ -1404,6 +1511,8 @@
       "Le Conseil des Six"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -1415,13 +1524,14 @@
     "nom": "Elaine & Encre Noire",
     "image": "/assets/personnages/cartes/elaine-encre-noir.webp",
     "lien": "/pages/personnages/elaine-encre-noir",
-    "sexe": "Femme",
+    "sexe": "Inconnu",
     "classe": "ROUBLARD",
     "role": "Le rêve de pirate",
     "groupe": [
       "Figurants"
     ],
     "univers": [
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -1440,7 +1550,6 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Waven",
       "Bestiale"
     ],
     "region": [
@@ -1459,6 +1568,8 @@
       "Famille Percedal"
     ],
     "univers": [
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -1477,7 +1588,8 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Livres)"
     ],
     "region": [
       "Cania"
@@ -1497,6 +1609,9 @@
       "Famille d'Evangelyne"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -1516,7 +1631,7 @@
       "Héros"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Astrub"
@@ -1534,6 +1649,8 @@
       "Famille Percedal"
     ],
     "univers": [
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -1552,6 +1669,7 @@
       "Figurants"
     ],
     "univers": [
+      "Wakfu (Jeux)",
       "Wakfu la série"
     ],
     "region": [
@@ -1564,13 +1682,14 @@
     "image": "/assets/personnages/cartes/galanthe.webp",
     "lien": "/pages/personnages/galanthe",
     "sexe": "Femme",
-    "classe": "Inconnu",
+    "classe": "IOP",
     "role": "Épouse de Noximilien Colxen",
     "groupe": [
       "Figurants"
     ],
     "univers": [
-      "Dofus"
+      "Wakfu (Livres)",
+      "Wakfu la série"
     ],
     "region": [
       "Île de Mayara"
@@ -1588,7 +1707,7 @@
       "Mythe & Légende"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Incarnam"
@@ -1606,7 +1725,7 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Osavora"
@@ -1624,7 +1743,8 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Livres)"
     ],
     "region": [
       "Krosmoz"
@@ -1642,7 +1762,8 @@
       "Demi-dieu"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Livres)"
     ],
     "region": [
       "Srambad"
@@ -1661,6 +1782,8 @@
       "Le Conseil des Six"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -1681,8 +1804,12 @@
       "Les Gardiens"
     ],
     "univers": [
-      "Wakfu la série",
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
+      "Wakfu la série"
     ],
     "region": [
       "Amakna"
@@ -1700,7 +1827,9 @@
       "Dieu"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -1719,6 +1848,8 @@
       "Ennemis"
     ],
     "univers": [
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -1737,7 +1868,9 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Livres)"
     ],
     "region": [
       "Monde des Douze"
@@ -1757,6 +1890,9 @@
       "Le Conseil des Six"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -1776,9 +1912,12 @@
       "Dragon primordial"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Livres)",
       "Wakfu la série",
-      "Dofus le film"
+      "Dofus le film",
+      "Welsh & Shedar"
     ],
     "region": [
       "La Source"
@@ -1796,6 +1935,7 @@
       "Shushu"
     ],
     "univers": [
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -1815,7 +1955,7 @@
       "Frigost"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Frigost"
@@ -1833,7 +1973,7 @@
       "Protecteur"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Monde des Douze"
@@ -1851,7 +1991,7 @@
       "Figurants"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Forêt des Abraknydes"
@@ -1869,7 +2009,7 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Monde des Douze"
@@ -1887,7 +2027,7 @@
       "Ennemis"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Amakna"
@@ -1905,7 +2045,7 @@
       "Protecteur"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Amakna"
@@ -1923,7 +2063,7 @@
       "Figurants"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Amakna"
@@ -1943,7 +2083,8 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)"
     ],
     "region": [
       "Brâkmar"
@@ -1961,7 +2102,7 @@
       "Poupée de Sadida"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Dimension Sadida"
@@ -1979,7 +2120,10 @@
       "Dragon primordial"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -1998,6 +2142,8 @@
       "Ennemis"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -2016,7 +2162,7 @@
       "Bontarien"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Frigost"
@@ -2034,7 +2180,7 @@
       "Dragon"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Pandala"
@@ -2052,7 +2198,8 @@
       "Héros"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
       "Dofus aux trésors de Kerubim"
     ],
     "region": [
@@ -2072,7 +2219,10 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Livres)",
+      "Waven",
       "Dofus le film"
     ],
     "region": [
@@ -2092,8 +2242,9 @@
       "Protecteur"
     ],
     "univers": [
-      "Wakfu la série",
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Livres)"
     ],
     "region": [
       "Bonta"
@@ -2112,10 +2263,14 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série",
       "Dofus le film",
-      "Dofus aux trésors de Kerubim"
+      "Dofus aux trésors de Kerubim",
+      "Welsh & Shedar"
     ],
     "region": [
       "Astrub",
@@ -2134,6 +2289,10 @@
       "Ennemis"
     ],
     "univers": [
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Livres)",
+      "Waven",
       "Dofus le film"
     ],
     "region": [
@@ -2152,6 +2311,9 @@
       "Figurants"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -2171,7 +2333,10 @@
       "Demi-dieu"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -2190,7 +2355,7 @@
       "Figurants"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Cania"
@@ -2209,7 +2374,8 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Waven",
+      "Dofus (Jeux)",
+      "Wakfu (Jeux)",
       "Bestiale"
     ],
     "region": [
@@ -2229,7 +2395,10 @@
       "L’Armée des Morts-Croisés"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Waven",
+      "Wakfu la série"
     ],
     "region": [
       "Brâkmar"
@@ -2249,10 +2418,14 @@
       "Crépin"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série",
       "Dofus le film",
-      "Dofus aux trésors de Kerubim"
+      "Dofus aux trésors de Kerubim",
+      "Welsh & Shedar"
     ],
     "region": [
       "Astrub",
@@ -2272,8 +2445,12 @@
       "Héros"
     ],
     "univers": [
-      "Dofus",
-      "Dofus le film"
+      "Dofus (Jeux)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
+      "Dofus le film",
+      "Welsh & Shedar"
     ],
     "region": [
       "Bonta"
@@ -2291,7 +2468,7 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Amakna",
@@ -2311,7 +2488,7 @@
       "Ennemis"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Frigost"
@@ -2329,7 +2506,8 @@
       "Ennemis"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Livres)"
     ],
     "region": [
       "Roublaland"
@@ -2347,6 +2525,8 @@
       "Héros"
     ],
     "univers": [
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -2365,7 +2545,10 @@
       "Dieu"
     ],
     "univers": [
-      "Wakfu - Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Wakfu la série"
     ],
     "region": [
       "Krosmoz"
@@ -2385,7 +2568,10 @@
       "La Fratrie des Oubliés"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Livres)",
+      "Wakfu la série"
     ],
     "region": [
       "Dimension Sadida"
@@ -2403,7 +2589,7 @@
       "Poupée de Sadida"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Dimension Sadida"
@@ -2421,8 +2607,9 @@
       "Héros"
     ],
     "univers": [
-      "Lance Dur",
-      "Wakfu la série"
+      "Waven",
+      "Wakfu la série",
+      "Lance Dur"
     ],
     "region": [
       "Albuera"
@@ -2440,6 +2627,8 @@
       "Ennemis"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -2460,7 +2649,8 @@
       "L’Armée des Morts-Croisés"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)"
     ],
     "region": [
       "Brâkmar",
@@ -2479,8 +2669,10 @@
       "Héros"
     ],
     "univers": [
+      "Waven",
       "Dofus le film",
-      "Dofus aux trésors de Kerubim"
+      "Dofus aux trésors de Kerubim",
+      "Welsh & Shedar"
     ],
     "region": [
       "Astrub"
@@ -2491,13 +2683,15 @@
     "nom": "Lokus",
     "image": "/assets/personnages/cartes/lokus.webp",
     "lien": "/pages/personnages/lokus",
-    "sexe": "Autre",
+    "sexe": "Inconnu",
     "classe": "MÉCHASME",
     "role": "Méchasme puissant",
     "groupe": [
       "Méchasmes"
     ],
     "univers": [
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -2516,7 +2710,7 @@
       "Poupée de Sadida"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Dimension Sadida"
@@ -2534,6 +2728,7 @@
       "Figurants"
     ],
     "univers": [
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -2552,6 +2747,9 @@
       "Héros"
     ],
     "univers": [
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Waven",
       "Dofus aux trésors de Kerubim"
     ],
     "region": [
@@ -2571,10 +2769,12 @@
       "Shushu"
     ],
     "univers": [
-      "Dofus aux trésors de Kerubim",
-      "Dofus le film",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
       "Wakfu la série",
-      "Dofus"
+      "Dofus le film",
+      "Dofus aux trésors de Kerubim",
+      "Welsh & Shedar"
     ],
     "region": [
       "Shukrute",
@@ -2613,7 +2813,7 @@
       "Protecteur"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Monde des Douze"
@@ -2632,7 +2832,7 @@
       "Les Voyageurs Dimensionnels"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Cania"
@@ -2650,7 +2850,7 @@
       "Poupée de Sadida"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Dimension Sadida"
@@ -2669,7 +2869,8 @@
       "Héros"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -2688,6 +2889,8 @@
       "Figurants"
     ],
     "univers": [
+      "Dofus (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -2706,7 +2909,9 @@
       "Démon"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu la série"
     ],
     "region": [
       "Shukrute"
@@ -2726,7 +2931,7 @@
       "L’Ordre du Cœur Vaillant"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Bonta"
@@ -2744,7 +2949,7 @@
       "Demi-dieu"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Amakna"
@@ -2781,6 +2986,7 @@
       "Le Conseil des Six"
     ],
     "univers": [
+      "Wakfu (Jeux)",
       "Wakfu la série"
     ],
     "region": [
@@ -2799,7 +3005,8 @@
       "Ennemis"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)"
     ],
     "region": [
       "Hormonde"
@@ -2817,6 +3024,8 @@
       "Figurants"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -2836,7 +3045,8 @@
       "Ennemis"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Jeux)"
     ],
     "region": [
       "Frigost"
@@ -2873,8 +3083,11 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Wakfu la série",
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Wakfu la série"
     ],
     "region": [
       "Île de Moon"
@@ -2910,6 +3123,7 @@
       "Figurants"
     ],
     "univers": [
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -2929,7 +3143,7 @@
       "Ennemis"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Frigost"
@@ -2947,7 +3161,6 @@
       "Héros"
     ],
     "univers": [
-      "Waven",
       "Bestiale"
     ],
     "region": [
@@ -2966,7 +3179,7 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus"
+      "Wakfu (Jeux)"
     ],
     "region": [
       "Inglorium"
@@ -2984,7 +3197,8 @@
       "Ennemis"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)"
     ],
     "region": [
       "Cania"
@@ -3003,6 +3217,8 @@
       "Le Conseil des Six"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -3021,6 +3237,10 @@
       "Ennemis"
     ],
     "univers": [
+      "Dofus (Jeux)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -3039,7 +3259,11 @@
       "Ennemis"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -3059,7 +3283,9 @@
       "Ennemis"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Jeux)",
       "Wakfu la série"
     ],
     "region": [
@@ -3079,8 +3305,11 @@
       "Ennemis"
     ],
     "univers": [
-      "Dofus",
-      "Wakfu"
+      "Dofus (Jeux)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Wakfu la série",
+      "Lance Dur"
     ],
     "region": [
       "Dimension Obscure"
@@ -3091,13 +3320,16 @@
     "nom": "Orgonax",
     "image": "/assets/personnages/cartes/orgonax.webp",
     "lien": "/pages/personnages/orgonax",
-    "sexe": "Autre",
+    "sexe": "Inconnu",
     "classe": "MÉCHASME",
     "role": "Le plus jeune des Méchasmes",
     "groupe": [
       "Méchasmes"
     ],
     "univers": [
+      "Dofus (Jeux)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -3118,6 +3350,10 @@
       "Éliotropes"
     ],
     "univers": [
+      "Dofus (Jeux)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -3136,7 +3372,7 @@
       "Brâkmarien"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Brâkmar"
@@ -3155,7 +3391,10 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -3174,7 +3413,8 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Livres)"
     ],
     "region": [
       "Monde des Douze"
@@ -3192,7 +3432,7 @@
       "Ennemis"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Cania"
@@ -3210,6 +3450,10 @@
       "Figurants"
     ],
     "univers": [
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -3228,7 +3472,8 @@
       "Héros"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Jeux)"
     ],
     "region": [
       "Astrub"
@@ -3246,7 +3491,7 @@
       "Poupée de Sadida"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Dimension Sadida"
@@ -3265,8 +3510,10 @@
       "Héros"
     ],
     "univers": [
-      "Wakfu la série",
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
+      "Wakfu la série"
     ],
     "region": [
       "Village des Flaqueux"
@@ -3286,6 +3533,9 @@
       "Le Conseil des Six"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -3305,6 +3555,7 @@
       "Famille Percedal"
     ],
     "univers": [
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -3324,7 +3575,9 @@
       "Fratrie"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -3345,7 +3598,8 @@
       "Protecteur"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)"
     ],
     "region": [
       "Monde des Douze"
@@ -3363,6 +3617,8 @@
       "Figurants"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -3400,7 +3656,7 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Éther"
@@ -3418,8 +3674,7 @@
       "Dragon"
     ],
     "univers": [
-      "Dofus",
-      "Wakfu"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Incarnam"
@@ -3438,6 +3693,10 @@
       "Le Conseil des Six"
     ],
     "univers": [
+      "Dofus (Jeux)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -3457,7 +3716,7 @@
       "Démon"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
       "Wakfu la série"
     ],
     "region": [
@@ -3476,8 +3735,7 @@
       "Dragon"
     ],
     "univers": [
-      "Dofus",
-      "Wakfu"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Astrub"
@@ -3496,7 +3754,8 @@
       "La Fratrie des Oubliés"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Livres)"
     ],
     "region": [
       "Brâkmar"
@@ -3514,7 +3773,7 @@
       "Poupée de Sadida"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Dimension Sadida"
@@ -3525,13 +3784,14 @@
     "nom": "Razortemps",
     "image": "/assets/personnages/cartes/razortemps.webp",
     "lien": "/pages/personnages/razortemps",
-    "sexe": "Autre",
+    "sexe": "Inconnu",
     "classe": "Inconnu",
     "role": "Machine de Nox",
     "groupe": [
       "Ennemis"
     ],
     "univers": [
+      "Wakfu (Jeux)",
       "Wakfu la série"
     ],
     "region": [
@@ -3550,7 +3810,7 @@
       "Ennemis"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Srambad"
@@ -3568,7 +3828,9 @@
       "Figurants"
     ],
     "univers": [
-      "Wakfu la série"
+      "Wakfu (Livres)",
+      "Wakfu la série",
+      "Dofus le film"
     ],
     "region": [
       "Bonta"
@@ -3586,6 +3848,9 @@
       "Ennemis"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -3606,6 +3871,7 @@
       "Éliotropes"
     ],
     "univers": [
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -3624,7 +3890,7 @@
       "Ennemis"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Enutrosor"
@@ -3642,6 +3908,7 @@
       "Ennemis"
     ],
     "univers": [
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -3660,6 +3927,7 @@
       "Famille Sheran Sharm"
     ],
     "univers": [
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -3678,7 +3946,7 @@
       "Protecteur"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Monde des Douze"
@@ -3697,6 +3965,7 @@
       "Dragon primordial"
     ],
     "univers": [
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -3715,6 +3984,9 @@
       "Shushu"
     ],
     "univers": [
+      "Dofus (Livres)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -3734,6 +4006,9 @@
       "Confrérie du Tofu"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -3753,8 +4028,10 @@
       "Ennemis"
     ],
     "univers": [
-      "Wakfu la série",
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Jeux)",
+      "Wakfu la série"
     ],
     "region": [
       "Shukrute"
@@ -3774,7 +4051,8 @@
       "Le Conseil des Six"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Wakfu (Jeux)",
       "Wakfu la série"
     ],
     "region": [
@@ -3795,6 +4073,7 @@
       "Éliotropes"
     ],
     "univers": [
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -3813,7 +4092,7 @@
       "Protecteur"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Cania"
@@ -3831,7 +4110,8 @@
       "Protecteur"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)"
     ],
     "region": [
       "Forêt des Abraknydes"
@@ -3849,6 +4129,8 @@
       "Figurants"
     ],
     "univers": [
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
       "Dofus aux trésors de Kerubim"
     ],
     "region": [
@@ -3868,8 +4150,10 @@
       "Demi-dieu"
     ],
     "univers": [
-      "Dofus",
-      "Wakfu la série"
+      "Dofus (Livres)",
+      "Wakfu (Livres)",
+      "Wakfu la série",
+      "Welsh & Shedar"
     ],
     "region": [
       "Dimension d'Oropo"
@@ -3889,7 +4173,8 @@
       "Les Trépamorts"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Livres)"
     ],
     "region": [
       "Landes de Sidimote"
@@ -3907,7 +4192,7 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Monde des Douze"
@@ -3926,7 +4211,7 @@
       "Les Gardiens des Mois"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Inconnu"
@@ -3945,7 +4230,7 @@
       "Ennemis"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Frigost"
@@ -3963,7 +4248,7 @@
       "Ennemis"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Saharach"
@@ -3981,7 +4266,10 @@
       "Dragon primordial"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -4000,8 +4288,7 @@
       "Dieu"
     ],
     "univers": [
-      "Dofus",
-      "Wakfu"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Externam"
@@ -4019,7 +4306,7 @@
       "Figurants"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Cania"
@@ -4037,6 +4324,8 @@
       "Nécromes"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -4056,7 +4345,10 @@
       "Demi-dieu"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -4077,6 +4369,10 @@
       "Famille Percedal"
     ],
     "univers": [
+      "Dofus (Livres)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -4095,7 +4391,7 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Crocuzko",
@@ -4114,7 +4410,7 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Presqu'île des Dragoeufs"
@@ -4133,7 +4429,7 @@
       "Ennemis"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Shukrute"
@@ -4151,7 +4447,8 @@
       "Protecteur"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Livres)"
     ],
     "region": [
       "Inconnu"
@@ -4170,7 +4467,11 @@
       "Demi-dieu"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -4190,6 +4491,8 @@
       "Ennemis"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -4208,7 +4511,9 @@
       "Figurants"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Livres)",
+      "Wakfu la série"
     ],
     "region": [
       "Île de Mayara"
@@ -4227,7 +4532,8 @@
       "Les Gardiens"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Dofus (Livres)"
     ],
     "region": [
       "Brâkmar",
@@ -4246,7 +4552,8 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)",
+      "Wakfu (Livres)"
     ],
     "region": [
       "Landes de Sidimote"
@@ -4265,7 +4572,9 @@
       "Mythe & légende"
     ],
     "univers": [
-      "Dofus",
+      "Dofus (Jeux)",
+      "Dofus (Livres)",
+      "Wakfu (Jeux)",
       "Wakfu la série"
     ],
     "region": [
@@ -4284,6 +4593,7 @@
       "Figurants"
     ],
     "univers": [
+      "Wakfu (Livres)",
       "Wakfu la série"
     ],
     "region": [
@@ -4302,7 +4612,7 @@
       "Poupée de Sadida"
     ],
     "univers": [
-      "Dofus"
+      "Dofus (Jeux)"
     ],
     "region": [
       "Dimension Sadida"
@@ -4320,7 +4630,6 @@
       "Héros"
     ],
     "univers": [
-      "Waven",
       "Bestiale"
     ],
     "region": [
@@ -4341,6 +4650,9 @@
       "Le Conseil des Six"
     ],
     "univers": [
+      "Wakfu (Jeux)",
+      "Wakfu (Livres)",
+      "Waven",
       "Wakfu la série"
     ],
     "region": [
@@ -4362,8 +4674,7 @@
       "Héros"
     ],
     "univers": [
-      "Waven",
-      "Bestiale"
+      "Savara"
     ],
     "region": [
       "Dimension Iop"

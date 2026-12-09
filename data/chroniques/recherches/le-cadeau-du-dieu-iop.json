@@ -1,0 +1,25 @@
+{
+  "chronicle": "le-cadeau-du-dieu-iop",
+  "verifiedOn": "2026-11-26",
+  "source": {
+    "title": "Goultard Bazar — récit de Jonat",
+    "publisher": "Ankama Éditions",
+    "year": 2010,
+    "consultedAt": "https://fr.scribd.com/document/747643908/Goultard-Bazaar-WT2S-1",
+    "readerPages": "11–17",
+    "note": "Titre et crédit Jonat visibles page 11 ; récit complet consulté sur les planches 12–16 ; certificat de naissance en page 17. Traduction espagnole non officielle et page annexe anglaise mises en ligne par un utilisateur. Le titre de la chronique est éditorial, pas une traduction revendiquée du titre français original. Texte français original sans reprise des dialogues."
+  },
+  "verifiedFacts": [
+    "Goultard a trois jours ; le maire constate sa force en approchant son doigt.",
+    "Le dieu Iop vient voir Cabotine et leur enfant, apportant des fleurs et une épée.",
+    "Cabotine lui reproche son absence et sa promesse de mariage, puis le chasse.",
+    "Le maire accepte de garder secrète l’identité du père.",
+    "Le dieu observe la maison depuis l’extérieur et promet un grand destin à son fils."
+  ],
+  "illustration": {
+    "source": "Goultard Bazar, planche 13 du lecteur",
+    "asset": "sources/le-cadeau-du-dieu-iop.jpg",
+    "description": "Cadrage du dessin original de Cabotine accueillant le dieu Iop. Source numérisée en noir et blanc ; exports agrandis 960×540 et 1920×1080, sans prétention de HD native."
+  },
+  "workLink": "Pas de page interne consacrée à Goultard Bazar ; ne pas utiliser celle du film Goultard le Barbare."
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "le-reve-de-l-arbre-de-vie",
+  "source": "Wakfu, Ankama, saison 1, épisode 20 : L’Arbre de Vie",
+  "officialEpisode": "https://www.youtube.com/watch?v=1s5Wzc2J-u8",
+  "transcript": "https://subslikescript.com/series/Wakfu-1807824/season-1/episode-20-LArbre_de_vie",
+  "method": "Transcription intégrale consultée dans le navigateur ; dialogues anglais utilisés pour vérifier le déroulement. Pas de prétention à un visionnage intégral de la vidéo.",
+  "duplicateReview": {
+    "biographies": [
+      "evangelyne",
+      "amalia-sheran-sharm",
+      "tristepin",
+      "joris-jurgen",
+      "roi-sheran-sharm",
+      "armant-sheran-sharm"
+    ],
+    "additionalCheck": "Recherche ciblée des rêves, illusions et deuil de l’Arbre dans les pages personnages, histoire, régions et le lexique ; aucun récit de cette aventure trouvé.",
+    "contribution": "L’épreuve intime d’Evangelyne dans le rêve, le retour illusoire de la mère d’Amalia et le chagrin de l’Arbre après la mort du Chêne Mou. La bataille contre Nox est laissée hors récit.",
+    "rejectedCandidate": "Le sac de Ruel : aventure déjà racontée dans la biographie de Gonard."
+  },
+  "editorialNotes": [
+    "Le pardon du roi, la reine revenue et l’arc réparé appartiennent au rêve, pas à la réalité.",
+    "Tristepin apparaît sous forme onirique : lien vers sa fiche, mais pas attribution comme acteur réel de cette aventure.",
+    "La séquence parallèle de Ruel et du phorreur est omise afin de conserver un récit autonome.",
+    "Pas de dialogue inventé ni de déclaration amoureuse présentée comme un échange réel."
+  ],
+  "illustration": {
+    "page": "https://www.imdb.com/title/tt2148769/",
+    "url": "https://m.media-amazon.com/images/M/MV5BZmM1NDIwNTEtN2Q4NC00NmVhLWIwNzctYzFhMzMwMzA2YjM3XkEyXkFqcGc%40._V1_.jpg",
+    "source": "assets/personnages/chroniques/sources/le-reve-de-l-arbre-de-vie.jpg",
+    "width": 1920,
+    "height": 1080,
+    "treatment": "Image de l’épisode inspectée : Evangelyne dans une bulle, sans écriture. Export WebP, aucune régénération ni agrandissement du bandeau."
+  }
+}

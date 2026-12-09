@@ -1,0 +1,35 @@
+{
+  "slug": "le-silence-est-d-aure",
+  "source": "DOFUS — Le silence est d’Aure",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/le-silence-est-d-aure.html",
+    "https://www.dofuserie.com/quetes/le-silence-est-d-aure/"
+  ],
+  "crossReferences": [
+    "https://openddb.dev/quests/2051-le-silence-est-d-aure"
+  ],
+  "method": "Lecture de deux guides et des objectifs de quête extraits des données du jeu. Aucun visionnage en jeu revendiqué.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/rathrosk.html",
+      "pages/personnages/thanatena.html",
+      "pages/personnages/dieu-enutrof.html",
+      "pages/personnages/meriana.html",
+      "data/chroniques/recits",
+      "pages/histoire",
+      "pages/regions"
+    ],
+    "finding": "Le passé commun est déjà évoqué chez Rathrosk. Le récit développe la recherche et les retrouvailles, absentes des contenus vérifiés."
+  },
+  "editorialNotes": [
+    "Pas de dialogue inventé ni de réconciliation définitive affirmée.",
+    "Les déplacements sont condensés pour privilégier la relation entre les personnages.",
+    "Fin sur le choix d’épargner, sans faire de l’obtention du Dofus une scène supplémentaire."
+  ],
+  "illustration": {
+    "file": "assets/personnages/cartes/rathrosk.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Visuel existant du dragon, sans retouche ni texte ajouté ; pas une reconstitution des retrouvailles."
+  }
+}

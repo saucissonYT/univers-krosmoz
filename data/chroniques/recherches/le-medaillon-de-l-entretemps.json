@@ -1,0 +1,45 @@
+{
+  "slug": "le-medaillon-de-l-entretemps",
+  "checkedAt": "2026-11-29",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/entretemps-une-renaissance.html"
+  ],
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7g2_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7g8_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7g19_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7g21_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7g28_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7g44_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7g68_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7g82_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7g83_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7g110_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7g116_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/7g49_orig.png"
+  ],
+  "method": "Lecture du guide complet et des captures des dialogues, des notes de Pandora et de la transformation. Récit centré sur la transmission du médaillon.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/fallanster.html",
+      "pages/personnages/deesse-feca.html",
+      "pages/personnages/draconiros.html",
+      "data/chroniques/recits"
+    ],
+    "finding": "Le sauvetage d’Allisterine et le parcours du médaillon ne sont racontés dans aucun de ces récits."
+  },
+  "editorialNotes": [
+    "Allisteria est la fille de Fallanster ; Allisterine est sa petite-fille, issue du futur.",
+    "La relique maintient Allisterine à la surface de l’entretemps ; le médaillon sert à la guider.",
+    "La révélation de l’identité divine est rapportée dans son contexte de quête, sans extrapoler les événements ultérieurs.",
+    "Les Cavaliers sont neutralisés dans le cauchemar, jamais présentés comme détruits.",
+    "Pandora apparaît par ses notes : lien vers sa fiche, sans publication chez elle.",
+    "Aucune réplique inventée."
+  ],
+  "illustration": {
+    "file": "assets/personnages/deesse-feca.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Grande illustration existante de Féca, sans texte ajouté."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "chronicle": "les-iops-se-cachent-pour-pleurer",
+  "verifiedOn": "2026-11-26",
+  "source": {
+    "title": "Wakfu — saison 3, épisode 5 : Les Iops se cachent pour pleurer",
+    "publisher": "Ankama",
+    "officialEpisode": "https://www.youtube.com/watch?v=FCKwovPRfDk",
+    "transcript": "https://subslikescript.com/series/Wakfu-1807824/season-3/episode-5-Les_Iops_se_cachent_pour_pleurer",
+    "note": "Lecture intégrale des dialogues de l’épisode dans le navigateur, depuis la liste des épisodes de Subs like Script. La mise en ligne officielle confirme le titre et la situation initiale, mais la lecture vidéo est bloquée géographiquement en France. Aucun wiki ou site de lore utilisé comme source du récit."
+  },
+  "verifiedFacts": [
+    "À l’étage Iop, Tristepin reconnaît Goultard sous la forme de Dark Vlad. Il explique que son maître a régressé vers un avatar.",
+    "Un souvenir montre le jeune disciple avec Goultard dans le désert. Goultard lui révèle avoir détruit la cité qui s’y trouvait et revenir pour se souvenir.",
+    "Goultard parle d’une malédiction héritée de son père et refuse alors de considérer leur relation comme une famille.",
+    "Tristepin choisit de rester seul. Élely refuse d’abord, résiste à sa tentative de l’assommer, puis accepte de lui faire confiance.",
+    "Yugo et le groupe peuvent poursuivre leur ascension pendant que Tristepin occupe Dark Vlad.",
+    "Tristepin se présente comme le premier dieu Iop. Dark Vlad décrit les sentiments de Goultard envers lui comme un mélange d’admiration, de rancœur et de haine liée au père absent.",
+    "Rubilax reproche à Tristepin de craindre les coups depuis qu’il a une famille. Tristepin répond que ses proches sont au contraire sa raison de se relever.",
+    "Élely s’inquiète à l’étage supérieur ; Yugo lui rappelle la confiance demandée par son père.",
+    "Goultard retrouve son apparence ; la dernière colonne a été brisée. Il se réjouit de la présence de Tristepin, qui l’appelle son fils.",
+    "L’étage s’effondre. Oropo affirme ensuite que sa volonté soutient le reste de la tour."
+  ],
+  "editorialChoices": [
+    "Titre officiel de l’épisode conservé ; récit continu centré sur le lien familial et les retrouvailles.",
+    "Le souvenir est explicitement distingué de la scène dans la tour.",
+    "La malédiction héritée du père est rapportée comme une déclaration de Goultard, sans ajouter de mécanisme extérieur à l’épisode.",
+    "Dark Vlad est présenté comme un avatar de Goultard, pas comme un personnage indépendant qui le posséderait.",
+    "Ne pas attribuer à un geste précis la fin de la transformation : les dialogues établissent le retour de Goultard, pas son mécanisme visuel exact.",
+    "Six participants dans le fil raconté ; Evangelyne, Flopin, Adamaï et Oropo seulement cités sont liés à leurs fiches.",
+    "Citation publique unique et sobre, liée à Wakfu saison 3."
+  ],
+  "illustration": {
+    "source": "https://www.zerochan.net/2763157",
+    "image": "https://static.zerochan.net/Wakfu.full.2763157.jpg",
+    "sourceAsset": "assets/personnages/chroniques/sources/les-iops-se-cachent-pour-pleurer.jpg",
+    "description": "Photogramme du duel entre Dark Vlad et Tristepin, 1920×1080. Sans texte ni sous-titres, sans génération ni modification des personnages. Bandeau conservé à la taille source et miniature réduite en 960×540."
+  },
+  "workLink": "wakfu-saison-3"
+}

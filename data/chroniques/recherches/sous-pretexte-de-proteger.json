@@ -1,0 +1,54 @@
+{
+  "slug": "sous-pretexte-de-proteger",
+  "checkedAt": "2026-11-29",
+  "references": [
+    "https://www.dofuspourlesnoobs.com/ingerence-en-amakna.html",
+    "https://www.dofuspourlesnoobs.com/petites-faveurs-entre-amis.html"
+  ],
+  "primaryCaptures": [
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2_210_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/25_88_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/29_70_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/36_66_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/38_61_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/45_51_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/50_38_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/53_35_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/56_19_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/59_28_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/67_22_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/69_18_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/2_211_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/24_96_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/55_26_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/60_26_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/63_16_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/67_23_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/70_14_orig.jpg",
+    "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/77_11_orig.jpg"
+  ],
+  "method": "Lecture des deux guides et des captures de dialogue, notamment la lettre destinée à Amayiro et la réponse de Danathor.",
+  "duplicateReview": {
+    "checked": [
+      "pages/personnages/amayiro.html",
+      "pages/personnages/danathor.html",
+      "data/chroniques/recits"
+    ],
+    "finding": "L’occupation des mines, champs et forêt d’Amakna et le détournement de la lettre de San Lavalss ne sont pas racontés dans les biographies ou chroniques existantes."
+  },
+  "editorialNotes": [
+    "Branche choisie : service de Danathor après l’empoisonnement de Rimaraf. Le choix est signalé dans les sources ; l’autre branche transmet lettre et rapports à Amayiro.",
+    "Amayiro ordonne l’intervention militaire initiale ; les ordres d’occupation viennent de Danathor par Claudia.",
+    "L’épée magique d’Oto est une affirmation de la prisonnière, non une observation directe.",
+    "Les cadeaux sont condensés sans leur attribuer un effet politique ou une contrepartie non établis.",
+    "Aucun retrait des troupes, accord de paix ou combat contre Oto Mustam n’est inventé.",
+    "Oto Mustam et Allister sont seulement mentionnés : liens vers leurs pages sans publication de cette chronique sur leurs fiches.",
+    "Le commandant Imagiro est enregistré distinctement du dragon Imagiro."
+  ],
+  "illustration": {
+    "file": "assets/chroniques/un-coupable-ideal-amayiro-danathor.webp",
+    "width": 1672,
+    "height": 941,
+    "note": "Réutilisation du montage existant d’Amayiro et Danathor, sans retouche ni texte ajouté."
+  }
+}
