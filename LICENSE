@@ -1,40 +1,59 @@
 UNIVERS KROSMOZ — CONDITIONS DE RÉUTILISATION
 
-© 2026 Les auteurs et autrices d’Univers Krosmoz. Tous droits réservés
-sur leurs contributions originales respectives.
+© 2026 Les auteurs et autrices d’Univers Krosmoz, chacun pour ses contributions.
 
-1. Créations originales du projet
+1. Code technique sous licence MIT
 
-Le code, les textes, la mise en page et les autres créations originales
-du projet restent la propriété de leurs titulaires respectifs.
+La licence MIT fournie dans le fichier LICENSE-MIT à la racine du dépôt
+s’applique au code source original du projet dans les emplacements suivants.
 
-Sous réserve des exceptions prévues par la loi, des droits accordés par les
-conditions d’utilisation de GitHub et de toute licence distincte applicable,
-leur reproduction, modification, redistribution ou exploitation nécessite
-l’autorisation écrite préalable des titulaires des droits concernés.
-Cette règle vaut aussi pour les usages non commerciaux.
+  - server.js
+  - les fichiers .mjs de lib/
+  - les fichiers .js de scripts/
+  - les fichiers .mjs, .cjs, .js et .py de tools/, tests compris
 
-La mise à disposition publique du dépôt ne confère aucune licence générale
-de réutilisation. Elle laisse notamment intacts les droits de consultation
-et de création de forks prévus par les conditions d’utilisation de GitHub.
+Ces indications couvrent aussi les sous-dossiers. Les commentaires techniques
+qui accompagnent ce code sont inclus. La licence autorise notamment la
+réutilisation, la modification et la redistribution du code, y compris à des
+fins commerciales. Les copies ou parties substantielles doivent conserver
+la mention de droit d’auteur et la notice d’autorisation de LICENSE-MIT.
 
-2. Ankama et autres titulaires de droits
+Un même fichier peut contenir du code et des contenus distincts. La licence
+MIT couvre par exemple la logique d’affichage de scripts/chronologie-oeuvres.js.
+Elle ne couvre ni les notices du catalogue intégrées à ce script, ni les
+tracés d’illustrations intégrés aux outils de traitement d’images.
+
+2. Contenus éditoriaux, données et identité visuelle
+
+Les auteurs et autrices réservent leurs droits sur les créations originales
+qui ne relèvent pas de la section 1. Sont notamment concernés les articles,
+fiches, recherches, chronologies, sélections et agencements de données,
+illustrations, logos, compositions graphiques et éléments de mise en page.
+
+Les pages HTML, les feuilles de style CSS, les dossiers assets/ et data/,
+les fichiers JSON et les contenus éditoriaux ou graphiques intégrés à des
+programmes sont exclus de la licence MIT.
+
+Pour ces créations protégées, toute réutilisation nécessitant une autorisation
+doit faire l’objet d’un accord écrit préalable des titulaires concernés.
+Les exceptions prévues par la loi, les droits accordés par les conditions
+d’utilisation de GitHub et les licences distinctes applicables sont préservés.
+
+3. Ankama et autres titulaires de droits
 
 Univers Krosmoz est un site de fans non officiel et indépendant d’Ankama.
+Les marques, personnages, illustrations, extraits et sons liés au Krosmoz,
+notamment à DOFUS, WAKFU et WAVEN, appartiennent à Ankama ou à leurs
+titulaires respectifs. L’équipe ne peut pas autoriser leur réutilisation
+au nom de ces titulaires.
 
-Les marques et les éléments de l’univers du Krosmoz, notamment ceux de
-DOFUS, WAKFU et WAVEN, ainsi que les personnages, illustrations, extraits
-et sons associés appartiennent à Ankama ou à leurs titulaires respectifs.
-L’équipe d’Univers Krosmoz n’accorde aucun droit sur ces éléments et ne
-peut pas autoriser leur réutilisation au nom de leurs titulaires.
+Les bibliothèques, polices, médias et autres éléments de tiers conservent
+leurs propres licences et conditions d’utilisation.
 
-Les bibliothèques, polices, médias et autres contributions de tiers
-restent soumis à leurs propres licences et conditions d’utilisation.
+4. Autorisations et signalements
 
-3. Autorisations et signalements
-
-Pour demander une autorisation portant sur une création originale du projet,
-signaler un problème de droits ou demander un retrait, contactez l’équipe
-en précisant le fichier ou la page concernée et l’objet de votre demande.
+Pour demander une autorisation, signaler un problème de droits ou demander
+un retrait, indiquez le fichier ou la page concernée et l’objet de votre
+demande dans le formulaire de contact.
 
 https://univers-krosmoz.fr/contact

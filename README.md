@@ -16,7 +16,11 @@ Dans quel ordre découvrir les œuvres du Krosmoz ? À quelle époque se déroul
 | [Almanax](https://univers-krosmoz.fr/almanax) | Les Mérydes et les gardiens des mois. |
 | [Krosmozdle](https://univers-krosmoz.fr/classique-dle) | Un personnage à deviner chaque jour, avec des variantes autour des citations et des illustrations. |
 
-Une erreur dans une fiche ou une source à proposer ? [Écris à l’équipe](https://univers-krosmoz.fr/contact) en indiquant la page concernée et, si possible, la référence de l’œuvre.
+## Équipe et contributions
+
+Une équipe indépendante et restreinte assure le développement technique, la recherche documentaire et la rédaction des contenus. Chacun peut adapter le code sous [licence MIT](LICENSE-MIT). Seule l’équipe du site intègre des modifications au dépôt principal.
+
+Une suggestion, un bug ou une erreur dans une fiche ? [Écris à l’équipe](https://univers-krosmoz.fr/contact) en indiquant la page concernée et, si possible, la référence de l’œuvre.
 
 ## Démarrer en local
 
@@ -47,4 +51,10 @@ Sur Railway, conserve la commande de démarrage de [`railway.toml`](railway.toml
 
 Univers Krosmoz est un **site de fans non officiel**, indépendant d’[Ankama](https://www.ankama.com/). Les marques, personnages, illustrations et autres éléments du Krosmoz appartiennent à Ankama ou à leurs titulaires respectifs.
 
-Tous droits réservés sur les créations originales du projet. Pour les conditions de réutilisation et les demandes d’autorisation, consulte le fichier [LICENSE](LICENSE).
+| Éléments du dépôt | Conditions de réutilisation |
+| --- | --- |
+| Code original du serveur, scripts du navigateur, outils et tests | [Licence MIT](LICENSE-MIT). Tu peux réutiliser, modifier et distribuer ce code, y compris à des fins commerciales, en conservant les mentions requises. |
+| Articles, fiches, recherches, chronologies, catalogues, pages HTML, styles CSS et créations graphiques du projet | Tous droits réservés sur les créations originales. [Contacte l’équipe](https://univers-krosmoz.fr/contact) pour demander une autorisation. |
+| Œuvres d’Ankama, médias, bibliothèques et autres éléments de tiers | Les droits et les licences de leurs titulaires respectifs s’appliquent. |
+
+Par exemple, tu peux adapter le moteur de chronologie à un autre univers. Les textes et les illustrations de la chronologie restent en dehors de la licence MIT, même s’ils figurent dans un fichier JavaScript. Consulte [LICENSE](LICENSE) pour savoir quels fichiers et contenus sont couverts.
