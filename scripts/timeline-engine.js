@@ -40,10 +40,10 @@
       cascadeBg: "",
       // Logos affichés au début de chaque segment d'ère sur la barre de scroll.
       eraLogos: {
-        primitif: "../../assets/chronologie/logo-primitif.webp",
+        primitif: "../../assets/ui/logo-primitif.webp",
         dofus: "../../assets/chronologie/logo-dofus.webp",
-        wakfu: "../../assets/chronologie/logo-wakfu.webp",
-        waven: "../../assets/chronologie/logo-waven.webp"
+        wakfu: "../../assets/ui/logo-wakfu.webp",
+        waven: "../../assets/ui/logo-waven.webp"
       },
       animationDelayMs: 40,
       readUrlParam: false,
@@ -61,12 +61,15 @@
     let currentSearch = "";
     let allEraTitleAnchors = [];
     let scrollFramePending = false;
+    let cursorEvents;
 
     // Un événement correspond à la recherche si son nom, son aperçu ou sa
     // date contient le terme saisi.
+    const normalizeQuery = (text) => text.normalize("NFD").replace(/\p{M}/gu, "")
+      .toLowerCase().replace(/œ/g, "oe").replace(/[^a-z0-9]+/g, " ").trim();
     function itemMatchesSearch(item, term) {
-      const haystack = `${item.title || ""} ${item.preview || ""} ${item.date || ""}`.toLowerCase();
-      return haystack.includes(term);
+      const haystack = [item.title, item.preview, item.date, item.keywords].join(" ");
+      return normalizeQuery(haystack).includes(normalizeQuery(term));
     }
 
     // Active le bon fond visuel selon l'ère sélectionnée.
@@ -78,16 +81,11 @@
         waven: root.querySelector(".bg-waven")
       };
 
-      Object.values(bgMap).forEach((bg) => { if (bg) bg.classList.remove("active"); });
-
-      if (filter === "all") {
-        if (bgMap.primitif) bgMap.primitif.classList.add("active");
-        return;
-      }
-
-      if (bgMap[filter]) {
-        bgMap[filter].classList.add("active");
-      }
+      const active = bgMap[filter === "all" ? "primitif" : filter];
+      if (active?.classList.contains("active")) return;
+      Object.values(bgMap).forEach(bg => bg?.classList.toggle("active", bg === active));
+      // Garder les fonds déjà affichés pour le fondu entre deux ères.
+      active?.classList.add("loaded");
     }
 
     // En vue "Toutes les ères", le fond change en fonction de la position réelle dans la page.
@@ -133,6 +131,8 @@
     function buildHorizontalTimeline(filter) {
       const tl = document.getElementById(cfg.containerId);
       if (!tl) return;
+      cursorEvents?.abort();
+      cursorEvents = new AbortController();
       tl.innerHTML = "";
 
       // Wrapper .krosmoz-timeline
@@ -196,7 +196,7 @@
         visibleEras.push(item.era);
 
         const eraLabel = cfg.eraLabels[item.era]?.label || item.era;
-        const imageUrl = item.image || "";
+        const imageUrl = (item.image || "").replace("assets/oeuvres/bestiale.webp", "assets/ui/bestiale.webp");
 
         // Contenu par défaut (timeline-era + titre + aperçu) compatible avec le CSS .krosmoz-timeline.
         let contentHtml =
@@ -260,6 +260,7 @@
 
       scroll.appendChild(track);
       wrapper.appendChild(scroll);
+      setActiveBackground(visibleEras[0] || filter, eraBg);
       tl.appendChild(wrapper);
 
       allEraTitleAnchors = [];
@@ -305,7 +306,7 @@
         bar.className = "timeline-scrollbar";
         bar.innerHTML =
           `<div class="timeline-scrollbar-line"></div>` +
-          `<div class="timeline-cursor"><img src="../../assets/chronologie/curseur.webp" alt="" draggable="false"></div>`;
+          `<div class="timeline-cursor"><img src="../../assets/ui/curseur.webp" alt="" draggable="false"></div>`;
         scroll.parentElement.appendChild(bar);
       }
 
@@ -359,7 +360,7 @@
       };
 
       scroll.addEventListener("scroll", update, { passive: true });
-      window.addEventListener("resize", update);
+      window.addEventListener("resize", update, { signal: cursorEvents.signal });
 
       // Le fond de la frise suit l'ère de la position courante : au fil du
       // scroll horizontal, on active le fond de l'ère dont le segment
@@ -414,7 +415,7 @@
       window.__krosmozUpdateVisibleTimelineEraBg = updateVisibleTimelineEraBg;
 
       scroll.addEventListener("scroll", updateEraBg, { passive: true });
-      window.addEventListener("resize", updateEraBg);
+      window.addEventListener("resize", updateEraBg, { signal: cursorEvents.signal });
       updateEraBg();
       scroll._krosmozTimelineUpdate = () => {
         update();
@@ -579,7 +580,6 @@
       currentFilter = filter;
       const tl = document.getElementById(cfg.containerId);
       if (!tl) return;
-      setActiveBackground(filter);
 
       if (cfg.layout === "horizontal-scroll") {
         buildHorizontalTimeline(filter);

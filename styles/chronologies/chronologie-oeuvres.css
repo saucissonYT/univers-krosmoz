@@ -1547,6 +1547,7 @@ main {
 }
 
 /* Remplir les cartes en gardant le haut des couvertures visible. */
+.krosmoz-timeline .timeline-card img[src*="/oeuvres/livres/"],
 .krosmoz-timeline .timeline-card img[src$="goultard-bazar-couverture.jpg"],
 .krosmoz-timeline .timeline-card img[src$="dofus-arena-manga-couverture.jpg"],
 .krosmoz-timeline .timeline-card img[src$="les-shushus-de-rushu-couverture.jpg"],

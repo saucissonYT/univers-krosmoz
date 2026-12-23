@@ -43,6 +43,7 @@ const downloadShareCardButton = document.querySelector("#dle-download-share-card
 const shareModalStatus = document.querySelector("#dle-share-modal-status");
 
 let questions = [];
+let allQuestions = [];
 let characters = [];
 let target = null;
 let selectedSlug = "";
@@ -51,6 +52,7 @@ let hintUsed = false;
 let audioUsed = false;
 let finished = false;
 let latestWinStats = null;
+let unreadableSavedState = false;
 
 const engine = window.KROSMOZ.dleEngine;
 const sessionDay = window.KROSMOZ.helpers.dayKey();
@@ -68,11 +70,6 @@ const stats = engine.createStats({
   getDayExtra: () => ({ targetId: target?.id || "" })
 });
 const { storageKey } = stats;
-
-const slugFromHref = (href = "") => {
-  const clean = href.split("?")[0].split("#")[0];
-  return clean.split("/").filter(Boolean).pop() || "";
-};
 
 // Certains portraits ne suivent pas le chemin historique cartes/<slug>.webp.
 const PORTRAIT_FILES = {
@@ -110,37 +107,69 @@ const PORTRAIT_FILES = {
 };
 const portraitForSlug = (slug) => `/assets/personnages/${PORTRAIT_FILES[slug] || `cartes/${slug}.webp`}`;
 
-const questionForDay = (key) => engine.selectDailyItem(questions, key, {
-  namespace: DLE_GAME_KEY,
-  minGapDays: 10,
-  getId: (question) => question.id || `${question.slug}:${question.quote}`
-});
+const questionForDay = key => window.KROSMOZ.repliqueRules.selectDailyQuote(questions, key, engine.selectDailyItem);
 
 const questionByStoredTarget = (dayStats) => {
   if (!dayStats || typeof dayStats !== "object") return null;
   if (dayStats.targetId) {
-    const byId = questions.find((question) => question.id === dayStats.targetId);
+    const byId = allQuestions.find((question) => question.id === dayStats.targetId);
     if (byId) return byId;
   }
   if (dayStats.target) {
-    const bySlug = questions.find((question) => question.slug === dayStats.target);
+    const bySlug = allQuestions.find((question) => question.slug === dayStats.target);
     if (bySlug) return bySlug;
   }
   return null;
 };
 
-const targetForToday = () => {
+const readSavedState = () => {
+  try {
+    const saved = JSON.parse(globalThis.KROSMOZ.safeStorage.getItem(storageKey()) || "null");
+    return saved && typeof saved === "object" ? saved : null;
+  } catch { unreadableSavedState = true; return null; }
+};
+
+const snapshotTarget = (snapshot) => snapshot && typeof snapshot === "object"
+  && String(snapshot.id || "").trim() && /^[a-z0-9-]+$/.test(snapshot.slug || "")
+  && String(snapshot.quote || "").trim() && /^\/assets\/audio\//.test(snapshot.audio || "")
+  ? snapshot : null;
+
+const targetForToday = async () => {
+  const saved = readSavedState();
+  if (unreadableSavedState) throw new Error("La sauvegarde précédente est illisible et a été conservée.");
+  const snapshot = snapshotTarget(saved?.targetSnapshot);
+  if (snapshot) return snapshot;
+  const stateTarget = questionByStoredTarget({ targetId: saved?.targetId, target: saved?.targetSlug });
+  if (stateTarget) return stateTarget;
+  if (saved?.targetId) throw new Error("La citation de la partie commencée est absente du catalogue. La sauvegarde est conservée.");
   const statsData = stats.loadStats();
   const stored = questionByStoredTarget(statsData.days?.[dayKey()]);
-  return stored || questionForDay(dayKey());
+  if (stored) return stored;
+
+  let response;
+  try {
+    response = await fetch(`/api/content-dle-target?game=citation&day=${encodeURIComponent(sessionDay)}`, { cache: "no-store" });
+  } catch {
+    messageEl.textContent = "Serveur indisponible : défi calculé localement, susceptible de différer d’un catalogue ancien.";
+    return questionForDay(dayKey());
+  }
+  if (response.status === 404 || response.status === 503) {
+    messageEl.textContent = "Mode local : le défi suit le catalogue disponible dans ce navigateur.";
+    return questionForDay(dayKey());
+  }
+  if (!response.ok) throw new Error(`Fournisseur quotidien indisponible (HTTP ${response.status}).`);
+  const data = await response.json();
+  const dailyTarget = snapshotTarget(data.target);
+  if (!data.ok || data.day !== sessionDay || !dailyTarget) throw new Error("Réponse du défi quotidien invalide.");
+  return dailyTarget;
 };
 
 const sourceText = (question) => {
-  const parts = [question.series].filter(Boolean);
+  const parts = [question.workLabel || question.series].filter(Boolean);
 
-  if (question.media === "OAV") {
+  if (!question.workLabel && question.media === "OAV") {
     parts.push("OAV");
-  } else if (question.season !== null && question.season !== undefined) {
+  } else if (!question.workLabel && question.season !== null && question.season !== undefined) {
     parts.push(`Saison ${question.season}`);
   }
 
@@ -205,20 +234,28 @@ function updateClueAvailability() {
   }
 }
 
-function loadCharacters() {
-  const raw = Array.isArray(window.KROSMOZ_SEARCH_DATA)
-    ? window.KROSMOZ_SEARCH_DATA
-    : [];
-
-  characters = raw
-    .filter((entry) => entry && entry.type === "Personnage")
-    .map((entry) => ({
-      name: entry.title,
-      href: `/${String(entry.href || "").replace(/^\/+/, "")}`,
-      slug: slugFromHref(entry.href)
-    }))
-    .filter((entry) => entry.name && entry.slug && entry.slug !== "personnages")
-    .sort((a, b) => a.name.localeCompare(b.name, "fr"));
+async function loadCharacters() {
+  let choices;
+  try {
+    const response = await fetch('/api/dle-characters', { cache: 'no-store' });
+    if (response.ok) {
+      const catalogue = await response.json();
+      if (Array.isArray(catalogue.characters)) choices = catalogue.characters;
+    }
+  } catch { /* L’index Personnages reste utilisable avec un hébergement statique. */ }
+  if (!choices) {
+    const response = await fetch('/pages/personnages/personnages.html', { cache: 'no-store' });
+    if (!response.ok) throw new Error('Index Personnages inaccessible.');
+    const index = new DOMParser().parseFromString(await response.text(), 'text/html');
+    choices = Array.from(index.querySelectorAll('[data-p2-grid="personnages"] a.character-card')).flatMap(card => {
+      const href = card.getAttribute('href') || '';
+      const match = href.match(/^\/pages\/personnages\/([a-z0-9-]+)(?:\.html)?\/?(?:[?#].*)?$/);
+      const nom = card.querySelector('strong')?.textContent?.trim();
+      return match && nom ? [{ slug: match[1], nom, lien: `/pages/personnages/${match[1]}` }] : [];
+    });
+  }
+  const entries = choices.map(({ slug, nom, lien }) => [slug, { slug, name: nom, href: lien }]);
+  characters = [...new Map(entries).values()].sort((a, b) => a.name.localeCompare(b.name, 'fr'));
 }
 
 function renderSuggestions(query) {
@@ -324,10 +361,8 @@ async function revealAudioHint() {
     saveState();
   }
 
-  questionAudio.src = target.audio;
-
   try {
-    await questionAudio.play();
+    await window.KROSMOZ.repliquePlayer.play(questionAudio);
   } catch {
     // Le lecteur reste visible si la lecture automatique est bloquée.
   }
@@ -336,7 +371,7 @@ async function revealAudioHint() {
 function renderQuestion() {
   quoteText.textContent = target.quote;
   hintText.textContent = target.hint;
-  questionAudio.src = target.audio;
+  window.KROSMOZ.repliquePlayer.configure(questionAudio, target);
   updateClueAvailability();
 }
 
@@ -365,21 +400,28 @@ function saveState() {
     guessedSlugs: [...guessedSlugs],
     finished,
     targetId: target?.id || "",
-    targetSlug: target?.slug || ""
+    targetSlug: target?.slug || "",
+    targetSnapshot: target,
+    hintUsed,
+    audioUsed
   }));
 }
 
 function loadState() {
   try {
-    const saved = JSON.parse(globalThis.KROSMOZ.safeStorage.getItem(storageKey()) || "null");
+    const saved = readSavedState();
     if (!saved || typeof saved !== "object") return;
 
     if (saved.targetId && saved.targetId !== target?.id) {
-      globalThis.KROSMOZ.safeStorage.removeItem(storageKey());
+      messageEl.textContent = "La sauvegarde précédente est conservée, mais sa citation doit être vérifiée.";
       return;
     }
 
     finished = Boolean(saved.finished);
+    hintUsed = Boolean(saved.hintUsed);
+    audioUsed = Boolean(saved.audioUsed);
+    hintBox.hidden = !hintUsed;
+    audioBox.hidden = !audioUsed;
 
     for (const slug of Array.isArray(saved.guessedSlugs) ? saved.guessedSlugs : []) {
       const character = characters.find((item) => item.slug === slug);
@@ -387,6 +429,8 @@ function loadState() {
         guessedSlugs.add(slug);
       } else if (character) {
         addWrongGuess(character, false);
+      } else {
+        addWrongGuess({ slug, name: slug }, false);
       }
     }
 
@@ -401,7 +445,7 @@ function loadState() {
       showWin(targetCharacter(), statsData);
     }
   } catch {
-    globalThis.KROSMOZ.safeStorage.removeItem(storageKey());
+    messageEl.textContent = "La sauvegarde n’a pas pu être relue. Elle a été conservée dans ce navigateur.";
   }
 }
 
@@ -478,7 +522,7 @@ function showWin(character = targetCharacter(), statsData = stats.computedStats(
     stats.renderStatsList(winStats, statsData);
     winQuote.textContent = target.quote;
     winSource.textContent = sourceText(target);
-    winAudio.src = target.audio;
+    window.KROSMOZ.repliquePlayer.configure(winAudio, target);
     winLink.href = character.href;
     if (shareStatus) shareStatus.textContent = "";
     countdown.start();
@@ -621,16 +665,19 @@ share.bind();
 
 async function init() {
   try {
-    const response = await fetch(QUESTIONS_URL, { cache: "no-store" });
+    const [response] = await Promise.all([
+      fetch(QUESTIONS_URL, { cache: "no-store" }),
+      loadCharacters()
+    ]);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    questions = await response.json();
+    allQuestions = await response.json();
 
-    if (!Array.isArray(questions) || questions.length === 0) {
+    if (!Array.isArray(allQuestions) || allQuestions.length === 0) {
       throw new Error("Aucune citation disponible");
     }
-
-    loadCharacters();
-    target = targetForToday();
+    questions = allQuestions.filter(window.KROSMOZ.repliqueRules.isPlayable);
+    target = await targetForToday();
+    if (!target) throw new Error("Aucune citation active pour cette date.");
     renderQuestion();
     renderYesterdayCharacter();
     wins.refreshFoundCount();
@@ -656,9 +703,10 @@ async function init() {
     });
 
     loadState();
+    saveState();
   } catch (error) {
     console.error(error);
-    messageEl.textContent = "Impossible de charger Citation DLE.";
+    messageEl.textContent = `Impossible de charger Citation DLE. ${error.message}`;
   }
 }
 

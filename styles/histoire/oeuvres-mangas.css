@@ -1,15 +1,4 @@
 /* Présentation des quatre fiches manga ajoutées au catalogue. */
-body.manga-work-page .history-detail-panel > h2,
-body.manga-work-page .manga-story > h2 {
-  margin: 3.5rem 0 1rem;
-  color: var(--gold-light, #f5e9bd);
-  font-family: 'Cinzel', Georgia, serif;
-  font-size: clamp(1.4rem, 3vw, 2rem);
-  line-height: 1.4;
-  text-align: center;
-  scroll-margin-top: 6rem;
-}
-
 body.manga-work-page .history-detail-panel a:not(.history-back-link) {
   color: #ded2bf;
   text-decoration: underline;

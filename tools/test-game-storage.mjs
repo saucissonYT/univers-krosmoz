@@ -4,6 +4,11 @@ import vm from "node:vm";
 
 const safeSource = await readFile(new URL("../scripts/safe-storage.js", import.meta.url), "utf8");
 const engineSource = await readFile(new URL("../scripts/dle-engine.js", import.meta.url), "utf8");
+const classicSource = await readFile(new URL("../scripts/krosmoz-dle.js", import.meta.url), "utf8");
+// Conserver les fonctions de sauvegarde et leurs dépendances, sans lancer les requêtes du jeu.
+const classic = classicSource.replace(/^init\(\);\s*$/m, "");
+assert.notEqual(classic, classicSource, "Le démarrage du Classique DLE doit être isolé");
+
 for (const mode of ["quota", "blocked", "healthy"]) {
   const disk = new Map();
   const notices = [];
@@ -17,7 +22,9 @@ for (const mode of ["quota", "blocked", "healthy"]) {
     structuredClone, URLSearchParams,
     document: {
       getElementById: () => notices[0],
-      querySelector: () => ({ prepend: (node) => notices.push(node) }),
+      querySelector: selector => selector === "main" ? { prepend: (node) => notices.push(node) } : null,
+      querySelectorAll: () => [],
+      addEventListener() {},
       createElement: () => ({ setAttribute() {} })
     },
     window: { KROSMOZ: { helpers: { dayKey: () => "2026-09-05" } } }
@@ -39,12 +46,16 @@ for (const mode of ["quota", "blocked", "healthy"]) {
   stats.recordPlayed();
   stats.recordWin(2);
   assert.equal(stats.loadStats().days["2026-09-05"].attempts, 2);
-  const classic = await readFile(new URL("../scripts/krosmoz-dle.js", import.meta.url), "utf8");
-  const savedTargetCode = classic.slice(classic.indexOf("function getSavedTarget("), classic.indexOf("async function resolveDailyTarget("));
-  vm.runInContext('var characters = [{ slug: "yugo" }]; var targetStorageKey = () => "target"; var storageKey = () => "game"; var stats = { loadStats: () => ({}) }; var dayKey = () => "2026-09-05";', context);
-  vm.runInContext(savedTargetCode, context);
-  safe.setItem("target", "yugo");
+  vm.runInContext(classic, context, { filename: "scripts/krosmoz-dle.js" });
+  const [gameKey, targetKey] = vm.runInContext('characters.push({ slug: "yugo" }); [storageKey(), targetStorageKey()]', context);
+  safe.setItem(targetKey, "yugo");
   assert.equal(context.getSavedTarget().slug, "yugo");
+  vm.runInContext('target = { slug: "amalia", nom: "Amalia" }; saveState();', context);
+  safe.removeItem(targetKey);
+  assert.equal(context.getSavedTarget().slug, "amalia", "La sauvegarde restaure une cible absente du catalogue");
+  safe.setItem(gameKey, "{");
+  assert.throws(() => context.getSavedTarget(), /illisible/);
+  assert.equal(safe.getItem(gameKey), "{", "Une sauvegarde illisible est conservée");
   assert.equal(notices.length, mode === "healthy" ? 0 : 1, "Un seul avertissement en cas de panne");
 }
 console.log("Stockage vérifié : quota, accès bloqué, mémoire, suppression, statistiques et cible DLE.");

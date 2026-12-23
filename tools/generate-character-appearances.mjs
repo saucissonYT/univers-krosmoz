@@ -37,7 +37,20 @@ for (const file of fs.readdirSync(directory).filter(file => file.endsWith('.html
     } else if (!/^https:\/\//.test(appearance.href) || new URL(appearance.href).username || new URL(appearance.href).password) {
       throw new Error(`Lien invalide : ${appearance.href}`);
     }
-    return `<a class="character-filter-link character-appearance-link" href="${escape(appearance.href)}">${escape(category.label)}</a>`;
+    const main = `<a class="character-filter-link character-appearance-link" href="${escape(appearance.href)}">${escape(category.label)}</a>`;
+    // Garder le lien historique et le filtre unique, même si plusieurs livres
+    // de cette catégorie font intervenir le personnage.
+    const destinations = new Set([appearance.href]);
+    const works = (appearance.works ?? []).map(work => {
+      if (!/^\.\.\/histoire\/[a-z0-9-]+$/.test(work.href) || destinations.has(work.href)
+          || !fs.existsSync(path.resolve(directory, `${work.href}.html`))) {
+        throw new Error(`Œuvre invalide ou dupliquée : ${slug}/${work.href}`);
+      }
+      if (!work.title?.trim() || !work.evidence?.length) throw new Error(`Œuvre non documentée : ${slug}/${work.href}`);
+      destinations.add(work.href);
+      return `<a class="character-filter-link" href="${escape(work.href)}">${escape(work.title)}</a>`;
+    });
+    return works.length ? `${main}<span class="character-appearance-works"> (${works.join(', ')})</span>` : main;
   });
   if (!links.length && !character.reviewNote) throw new Error(`Absence d’apparition non expliquée : ${slug}`);
   if (!sexes.has(character.sex) || !character.sexEvidence?.length) throw new Error(`Sexe absent ou non documenté : ${slug}`);
@@ -57,6 +70,25 @@ for (const file of fs.readdirSync(directory).filter(file => file.endsWith('.html
 for (const slug of Object.keys(data.characters)) {
   if (!seen.has(slug)) throw new Error(`Fiche manquante pour les apparitions : ${slug}`);
 }
-if (check && updates.length) throw new Error(`${updates.length} fiches à synchroniser avec les apparitions.`);
+// La recherche et la galerie utilisent aussi les attributs historiques data-universe.
+const indexFile = path.join(directory, 'personnages.html');
+const index = fs.readFileSync(indexFile, 'utf8');
+const indexed = new Set();
+const cards = /<a class="character-card"[^>]*href="\/pages\/personnages\/([a-z0-9-]+)"[^>]*>/g;
+const updatedIndex = index.replace(cards, (card, slug) => {
+  if (!seen.has(slug) || indexed.has(slug)) throw new Error(`Carte inconnue ou dupliquée : ${slug}`);
+  indexed.add(slug);
+  const labels = data.characters[slug].appearances.map(a => categories.get(a.category).label);
+  const keys = labels.map(label => label.normalize('NFD').replace(/\p{M}/gu, '')
+    .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, ''));
+  if (!card.includes('data-universe="') || !card.includes('data-universe-label="')) {
+    throw new Error(`Attributs du filtre absents : ${slug}`);
+  }
+  return card.replace(/data-universe="[^"]*"/, `data-universe="${keys.join(' ')}"`)
+    .replace(/data-universe-label="[^"]*"/, `data-universe-label="${escape(labels.join('||'))}"`);
+});
+if (indexed.size !== seen.size) throw new Error('Des fiches manquent dans le filtre Apparitions.');
+if (updatedIndex !== index) updates.push({ filename: indexFile, updated: updatedIndex });
+if (check && updates.length) throw new Error(`${updates.length} fichiers à synchroniser avec les apparitions.`);
 if (!check) for (const { filename, updated } of updates) fs.writeFileSync(filename, updated, 'utf8');
 console.log(`${seen.size} fiches contrôlées ; ${updates.length} ${check ? 'écart' : 'mise à jour'}(s). Liens et sources valides.`);

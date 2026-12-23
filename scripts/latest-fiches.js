@@ -50,6 +50,7 @@
   };
 
   const mountLatestFiches = (root, fiches) => {
+    root.removeAttribute("aria-busy");
     const section = root.closest(".uk-new");
     const items = fiches
       .slice()
@@ -80,7 +81,7 @@
   const init = async () => {
     const roots = [...document.querySelectorAll("[data-latest-fiches]")];
     if (!roots.length) return;
-    roots.forEach((root) => mountLatestFiches(root, []));
+    roots.forEach((root) => root.setAttribute("aria-busy", "true"));
     try {
       const response = await fetch("/api/latest-fiches", { signal: AbortSignal.timeout(8000) });
       if (!response.ok) throw new Error("Nouveautés indisponibles");

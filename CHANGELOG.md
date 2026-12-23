@@ -1,4 +1,100 @@
-petit changelog pour expliquer les modifications du site et les corrections :
+# Changelog
+
+## 23/12/2026 — Accueil, encyclopédie, œuvres et jeux
+
+Depuis le dernier push Git du 13 décembre 2026 (`2f1f7ddd`), hors modifications de la carte.
+
+### :compass: Navigation
+
+- Suppression de la rubrique « Explorer ». Les anciennes adresses redirigent vers les rubriques correspondantes.
+- Le menu « Encyclopédie » regroupe les personnages, les groupes, les monstres, les boss, les créatures, les reliques et les objets.
+- Le menu « Autres » donne accès au lexique, à la galerie, aux jeux et à l’arbre des affinités.
+- La recherche et le contact disposent chacun d’une icône avec infobulle. Le menu mobile et les intitulés « Plans », « Dimensions » et « Mondes » ont été harmonisés.
+
+### :house: Accueil et vidéos
+
+- Les « Nouveautés » gardent à l’affiche les cinq personnages de *Welsh & Shedar* — Welsh, Shedar, Annette, Canelle et Zabel.
+- La rubrique « Vidéos » prend place entre « Nouveautés » et « Tendances ». Elle récupère séparément les **2 dernières vidéos longues et les 4 derniers Shorts** de Zaki Wakfu.
+- Les vidéos se lisent directement sur l’accueil. Chaque rangée associe une vidéo longue à deux Shorts lorsque les deux formats sont disponibles.
+
+### :newspaper: Actualités
+
+- Les actualités s’affichent sur l’accueil, entre « Tendances » et « Krosmozdle ». L’ancienne adresse `/actualites` mène directement à cette rubrique.
+- Jusqu’à cinq articles s’affichent, un par source, du plus récent au plus ancien et sans doublons. Les sources sont DOFUS, DOFUS Touch, WAKFU, WAVEN et JeuxOnLine pour l’animation et les adaptations.
+- Au chargement de la page, le serveur actualise les flux si les données ont plus de cinq minutes. En cas de panne, il conserve les dernières annonces jusqu’à 24 heures.
+- Amélioration du traitement des accents et des illustrations, avec conversion des images en WebP.
+
+### :books: Œuvres et chronologie
+
+- Deux nouveaux onglets, « BD & comics » et « Romans & livres-jeux », regroupent **10 nouvelles fiches couvrant 35 volumes et numéros**.
+- « BD & comics » accueille *Les Mains d’Eniripsa*, *Percimol*, *Les Larmes de sang*, *L’Île de Lorose*, *Boufbowl*, *Maille à partir* et *WAKFU – La série BD*.
+- « Romans & livres-jeux » rassemble les 5 romans *DOFUS – Aux trésors de Kerubim*, les 9 romans *WAKFU* et les 6 livres-jeux *DOFUS – Vous êtes maître du récit*.
+- Les nouvelles fiches proposent des couvertures, des bannières et des liens entre adaptations. La chronologie situe *Shak Shaka*, *Les Kamas de la soif* et *Le Théâtre maudit* dans les saisons 1 et 2 de WAKFU.
+- La recherche accepte les titres de tomes et les noms d’auteurs, même sans accents. Si l’onglet ouvert ne contient aucun résultat, elle propose les autres onglets pertinents.
+
+### :busts_in_silhouette: Personnages et groupes
+
+- L’encyclopédie passe de 323 à **341 fiches personnages**. Les 18 nouveaux venus se répartissent entre DOFUS et six œuvres imprimées.
+  - *DOFUS* — Manitou Zoth.
+  - *Les Larmes de sang* — Silas, Naïma et Infectious.
+  - *L’Île de Lorose* — Jeanjean et Pedili.
+  - *Les Mains d’Eniripsa* — Bruménie, Elexter et Swen Flowa.
+  - *Boufbowl* — Atilah Stroud, Ekmo et Shura.
+  - *Percimol* — Auréal, Chinopet et Jackapal.
+  - *WAKFU – La série BD* — Shak Shaka, Pashups et Robber Smisse.
+- **Les Flaqueux** rejoignent l’onglet « Groupes » avec Percimol, Auréal, Chinopet et Jackapal. L’encyclopédie compte désormais 59 groupes.
+- Les fiches de Bakara Jurgen, Khan Karkass et Kérubim Crépin retracent leur parcours dans *Welsh & Shedar*. Celle de Bakara précise son rôle de gardienne du Dofus Ivoire.
+- Correction des vignettes de Many, Bellodana, Démon XIV, Démon XV, Groukakoss et Pym Eoliath dans la liste des personnages.
+- Les affiliations ont été revues. Les groupes sans fiche dédiée renvoient à la liste filtrée de leurs membres.
+
+### :clapper: Médias des personnages
+
+- La nouvelle rubrique « Médias » apparaît sur **43 fiches**. Elle regroupe **73 publications distinctes** de Zaki Wakfu, dont 44 vidéos longues et 29 Shorts.
+- Certaines vidéos concernent plusieurs personnages, pour un total de 78 liens vers YouTube. Chaque miniature s’accompagne du titre et de la date de publication.
+- La mise en page s’adapte au nombre et au format des vidéos. Les miniatures reprennent les contours dorés des portraits et deux Éliacubes encadrent le titre « Explorer d’autres héros ».
+
+### :mag_right: Filtres et apparitions
+
+- Le filtre « Univers » devient « Apparitions ». Les 341 fiches, le filtre et le catalogue de Krosmozdle partagent désormais **769 apparitions dans 12 catégories**.
+- Le filtre distingue les jeux des livres pour DOFUS (207 personnages dans les jeux, 119 dans les livres) et WAKFU (87 dans les jeux, 131 dans les livres).
+- Ajout de 32 liens vers des œuvres imprimées sur 24 fiches et correction de 16 liens vers les saisons et épisodes spéciaux de WAKFU.
+- Les apparitions de Chibi, Zabel, Canelle et Annette dans DOFUS tiennent compte des récits accessibles en jeu. La fiche du dieu Écaflip renvoie à la BD de Kerubim et celle de Qilby précise la source de son anomalie temporelle.
+
+### :ocean: Apparitions dans WAVEN
+
+- Le nombre de personnages référencés dans WAVEN passe de **53 à 21**. Les personnages dont la seule présence documentée est celle de compagnon ne figurent plus dans cette catégorie.
+- Les rôles dans le récit, les combats saisonniers et les boutiques restent pris en compte. Toross Mordal intervient en combat, tandis que Kabrok et Miranda tiennent boutique.
+
+### :book: Lexique et recherche
+
+- Le lexique passe de **562 à 1 108 notices**, dont 787 consacrées aux personnages. Ajout de 554 notices et retrait de 8 doublons avec des fiches existantes.
+- Sur 249 fiches de personnages, groupes, régions et œuvres, un raccourci indique le nombre de notices liées et ouvre directement le lexique filtré.
+- Les notices proposent des renvois entre elles et vers les fiches du site. La recherche tient compte des alias et des titres liés. Les anciennes adresses mènent aux nouvelles fiches correspondantes.
+
+### :video_game: Jeux et Ban’Kama
+
+- La page `/jeux` réunit le jeu de personnalité, les quatre défis quotidiens de Krosmozdle et **Ban’Kama**, accessible en bêta sur `/bankama`. Les boutons de retour des deux premiers jeux ramènent à cette page.
+- Dans Ban’Kama, bannissez les bots du Zaap d’Astrub aux Songes infinis à travers 20 territoires. Le jeu propose 24 améliorations, 190 succès et 10 fusions de serveurs.
+- Gérez les tickets du support, acceptez ou refusez les pots-de-vin et débloquez le marché noir en fonction de votre corruption.
+- La progression est sauvegardée dans le navigateur. Le serveur vérifie les actions dès la première partie, même en invité.
+- Lorsque la connexion Discord est configurée, les joueurs peuvent rejoindre le classement et consulter leur rang ainsi que le top 50 par points de succès, bannissements, fusions ou étages des Songes.
+
+### :game_die: Krosmozdle
+
+- **Classique** propose 284 personnages jouables. Un indice se débloque après cinq erreurs distinctes. Les comparaisons tiennent mieux compte des classes multiples et des affiliations.
+- **Citation** passe de 71 à 240 répliques audio pour 110 personnages issus de WAKFU, DOFUS, Lance Dur, Bestiale et Welsh & Shedar. Le tirage alterne les personnages et les extraits.
+- **Splash** propose 268 illustrations jouables avec un cadrage progressif en dix étapes.
+- **Quiz** passe de 192 à 288 questions, soit 96 ajouts répartis sur les trois niveaux de difficulté.
+- Le serveur conserve les défis du jour pour éviter qu’une mise à jour des catalogues ne change la réponse en cours de partie.
+
+### :gear: Améliorations techniques
+
+- Chargement progressif des portraits et des miniatures dans la galerie, le bestiaire et l’arbre des affinités. L’accueil charge uniquement le Méryde du jour quand le service est disponible.
+- Amélioration du cache, de la compression des pages et de la lecture partielle des fichiers audio et vidéo.
+- Mise à jour des redirections, du sitemap et des métadonnées des œuvres. Synchronisation automatisée des apparitions et des renvois du lexique.
+- Ajout de tests pour la navigation, les actualités, les vidéos, les fiches, la recherche, Krosmozdle et Ban’Kama.
+
+---
 
 09/12/2026 — Recherche, personnages, lexique et optimisation des images
 

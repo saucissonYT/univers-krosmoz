@@ -7,7 +7,11 @@
 
 
 
-(function () {
+(function initGallery() {
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initGallery, { once: true });
+    return;
+  }
   const grid = document.querySelector("[data-gallery-grid]");
   const count = document.querySelector("[data-gallery-count]");
   const empty = document.querySelector("[data-gallery-empty]");
@@ -24,9 +28,7 @@
     return;
   }
 
-  const sourceUrl = "../../scripts/character-page-links.js";
-  const charactersIndexUrl = "../personnages/personnages";
-  const affinitySourceUrl = "arbre-affinites";
+  const previews = window.KROSMOZ.helpers.createImageLoader();
   const characterBase = "../personnages/";
   const categoryBase = {
     personnages: "../personnages/",
@@ -69,7 +71,6 @@
     mica: "lotie",
     razeriane: "bellodana"
   };
-  const unique = new Map();
   const cardsByIdentity = new Map();
   let requestedImage = new URLSearchParams(location.search).get("image");
 
@@ -132,34 +133,6 @@
     }
   };
 
-  const parseCharacters = (source) => {
-    const pattern = /\{\s*"name":\s*"([^"]+)",\s*"href":\s*"([^"]+)",\s*"image":\s*"\.\.\/assets\/personnages\/cartes\/([^"]+)"/g;
-    const items = [];
-    let match;
-
-    while ((match = pattern.exec(source)) !== null) {
-      const [, name, href, image] = match;
-      const slug = image.replace(/\.(webp|png|jpe?g)$/i, "");
-
-      if (unique.has(slug)) {
-        continue;
-      }
-
-      const item = {
-        name,
-        href: characterBase + href,
-        image: "../../assets/personnages/" + image,
-        download: image,
-        search: normalize(name + " " + slug)
-      };
-
-      unique.set(slug, item);
-      items.push(item);
-    }
-
-    return items.sort((a, b) => a.name.localeCompare(b.name, "fr", { sensitivity: "base" }));
-  };
-
   const mapManifest = (items) => items
     .filter((item) => item && item.name && item.href && (item.path || item.image))
     .map((item) => {
@@ -178,17 +151,6 @@
         search: normalize(item.name + " " + slug + " " + (categoryLabels[category] || category))
       };
     });
-
-  const getAffinityImageSource = (image) => {
-    if (!image) {
-      return "";
-    }
-
-    return image.getAttribute("href")
-      || image.getAttribute("xlink:href")
-      || image.getAttributeNS("http://www.w3.org/1999/xlink", "href")
-      || "";
-  };
 
   const normalizeGalleryPath = (value) => {
     if (!value) {
@@ -211,122 +173,38 @@
     return duplicateImageAliases[slug] || slug || normalize(item.name);
   };
 
-  const loadAffinityImages = async () => {
-    try {
-      const response = await fetch(affinitySourceUrl, { cache: "no-store" });
-      if (!response.ok) {
-        return [];
-      }
+  const sortByName = (a, b) => a.name.localeCompare(b.name, "fr", { sensitivity: "base" });
 
-      const html = await response.text();
-      const doc = new DOMParser().parseFromString(html, "text/html");
-      const svg = doc.querySelector(".affinities-svg-host svg");
-      if (!svg) {
-        return [];
-      }
+  const affinityImages = portraits => portraits.map((portrait) => {
+    const fileName = portrait.image.split("/").pop();
+    const slug = fileName.replace(/\.(webp|png|jpe?g|svg)$/i, "");
+    const name = fileNameToTitle(portrait.name);
+    return {
+      name,
+      category: "affinites",
+      href: `arbre-affinites?personnage=${encodeURIComponent(name)}`,
+      image: portrait.image,
+      download: fileName,
+      search: normalize(`${name} ${slug} ${categoryLabels.affinites} arbre affinites`)
+    };
+  }).sort(sortByName);
 
-      const items = [];
-      svg.querySelectorAll("g").forEach((group) => {
-        const image = group.querySelector("image");
-        if (!image) {
-          return;
-        }
-
-        const source = normalizeGalleryPath(getAffinityImageSource(image));
-        if (!source.startsWith("assets/affinites/portraits/")) {
-          return;
-        }
-
-        const texts = Array.from(group.querySelectorAll("text"))
-          .map((text) => String(text.textContent || "").trim())
-          .filter(Boolean);
-        const name = fileNameToTitle(texts[0] || source.split("/").pop());
-        const fileName = source.split("/").pop();
-        const slug = fileName.replace(/\.(webp|png|jpe?g|svg)$/i, "");
-
-        items.push({
-          name,
-          category: "affinites",
-          href: `arbre-affinites?personnage=${encodeURIComponent(name)}`,
-          image: `../../${source}`,
-          download: fileName,
-          search: normalize(`${name} ${slug} ${categoryLabels.affinites} arbre affinites`)
-        });
-      });
-
-      return items.sort((a, b) => a.name.localeCompare(b.name, "fr", { sensitivity: "base" }));
-    } catch {
-      return [];
-    }
-  };
-
-  const normalizeCharacterHref = (href) => {
-    if (!href) {
-      return characterBase;
-    }
-
-    if (href.startsWith("/pages/personnages/")) {
-      return characterBase + href.split("/").filter(Boolean).pop();
-    }
-
-    if (href.startsWith("../personnages/")) {
-      return href;
-    }
-
-    if (href.startsWith("pages/personnages/")) {
-      return "../" + href.replace(/^pages\//, "");
-    }
-
-    return href.includes("/") ? href : characterBase + href;
-  };
-
-  const loadCharacterIndexImages = async () => {
-    try {
-      const response = await fetch(charactersIndexUrl, { cache: "no-store" });
-      if (!response.ok) {
-        return [];
-      }
-
-      const html = await response.text();
-      const doc = new DOMParser().parseFromString(html, "text/html");
-      const cards = Array.from(doc.querySelectorAll('[data-p2-grid="personnages"] .character-card'));
-
-      return cards.map((card) => {
-        const image = card.querySelector("img");
-        // data-src = image originale conservée (le src peut pointer vers les crops générés)
-        const source = normalizeGalleryPath(image?.getAttribute("data-src") || image?.getAttribute("src") || "");
-
-        if (!source.startsWith("assets/personnages/cartes/")) {
-          return null;
-        }
-
-        const fileName = source.split("/").pop();
-        const slug = fileName.replace(/\.(webp|png|jpe?g)$/i, "");
-        const name = card.querySelector("strong")?.textContent?.trim()
-          || image.getAttribute("alt")?.trim()
-          || fileNameToTitle(fileName);
-        const meta = [
-          card.getAttribute("data-character"),
-          card.getAttribute("data-class-label"),
-          card.getAttribute("data-group-label"),
-          card.getAttribute("data-universe-label")
-        ].filter(Boolean).join(" ");
-
-        return {
-          name,
-          category: "personnages",
-          href: normalizeCharacterHref(card.getAttribute("href") || slug),
-          image: `../../${source}`,
-          download: fileName,
-          search: normalize(`${name} ${slug} ${categoryLabels.personnages} ${meta}`)
-        };
-      })
-        .filter(Boolean)
-        .sort((a, b) => a.name.localeCompare(b.name, "fr", { sensitivity: "base" }));
-    } catch {
-      return [];
-    }
-  };
+  const characterImages = cards => cards
+    .filter(card => normalizeGalleryPath(card.image).startsWith("assets/personnages/cartes/"))
+    .map((card) => {
+      const fileName = card.image.split("/").pop();
+      const slug = fileName.replace(/\.(webp|png|jpe?g)$/i, "");
+      const meta = [card.keywords, card.classLabel, card.groups.join("||"), card.universeLabel]
+        .filter(Boolean).join(" ");
+      return {
+        name: card.name,
+        category: "personnages",
+        href: characterBase + card.href,
+        image: card.image,
+        download: fileName,
+        search: normalize(`${card.name} ${slug} ${categoryLabels.personnages} ${meta}`)
+      };
+    }).sort(sortByName);
 
   const downloadImage = (item) => {
     fetch(item.image)
@@ -364,15 +242,14 @@
     media.addEventListener("click", () => openModal(item));
 
     const image = document.createElement("img");
-    image.src = item.image;
     image.alt = "Image de " + item.name;
-    image.loading = "lazy";
     image.decoding = "async";
     image.addEventListener("error", () => {
       card.remove();
       syncVisibility();
     }, { once: true });
 
+    previews.load(image, item.image, cardsByIdentity.size < 5);
     media.append(image);
 
     const download = document.createElement("a");
@@ -424,6 +301,7 @@
 
   const render = (items, replace = true) => {
     if (replace) {
+      previews.clear();
       cardsByIdentity.clear();
     }
 
@@ -456,46 +334,21 @@
     }
   };
 
-  let baseGalleryReady;
+  const manifest = window.KROSMOZ_GALLERY_IMAGES;
+  const initial = Array.isArray(manifest) ? mapManifest(manifest) : [];
+  render([...initial, ...extraCharacterImages.map(item => ({ ...item, search: normalize(item.search) }))]);
 
-  if (Array.isArray(window.KROSMOZ_GALLERY_IMAGES)) {
-    render(mapManifest(window.KROSMOZ_GALLERY_IMAGES));
-    baseGalleryReady = Promise.resolve();
-  } else {
-    baseGalleryReady = fetch(sourceUrl)
-      .then((response) => {
-      if (!response.ok) {
-        throw new Error("Liste introuvable");
-      }
-      return response.text();
-      })
-      .then((source) => render(parseCharacters(source)))
-      .catch(() => {
-        if (empty) {
-          empty.hidden = false;
-          empty.textContent = "La galerie n'a pas pu être chargée.";
-        }
-      });
-  }
-
-  baseGalleryReady.then(() => {
-    render(extraCharacterImages.map((item) => ({
-      ...item,
-      search: normalize(item.search)
-    })), false);
-
-    loadCharacterIndexImages().then((items) => {
-      if (items.length) {
-        render(items, false);
+  window.KROSMOZ.helpers.loadCharacterIndex()
+    .then(({ relatedCharacters, affinityPortraits }) => {
+      render([...characterImages(relatedCharacters), ...affinityImages(affinityPortraits)], false);
+    })
+    .catch(() => {
+      // Si l'index est indisponible, les images du manifeste restent accessibles.
+      if (!grid.children.length && empty) {
+        empty.hidden = false;
+        empty.textContent = "La galerie n'a pas pu être chargée.";
       }
     });
-
-    loadAffinityImages().then((items) => {
-      if (items.length) {
-        render(items, false);
-      }
-    });
-  });
 
   if (search) {
     search.addEventListener("input", syncVisibility);

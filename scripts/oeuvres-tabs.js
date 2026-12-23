@@ -1,5 +1,5 @@
 /*
-  Oeuvres — onglets Animation / Jeux / Webtoon avec fiches style personnages.
+  Œuvres — onglets du catalogue avec fiches style personnages.
   Site développé par phomsay pour zaki. Contact Discord : @phomsay671.
 */
 
@@ -10,11 +10,13 @@
   const CATEGORY_MAP = {
     animation: (w) => w.type === 'Série / film',
     jeux:      (w) => w.type === 'Game' || w.type === 'MMO',
-    webtoon:   (w) => w.type === 'Webtoon' || w.type === 'Manga'
+    webtoon:   (w) => w.type === 'Webtoon' || w.type === 'Manga',
+    bd:        (w) => w.type === 'BD' || w.type === 'Comics',
+    romans:    (w) => w.type === 'Roman' || w.type === 'Livre-jeu'
   };
 
   // Fond utilisé par la transition : le background de la page (banner).
-  const PAGE_BG = '../../assets/oeuvres/oeuvres-bg.jpg';
+  const PAGE_BG = '../../assets/ui/bg-oeuvres.webp';
   let sortMode = 'initial';
 
   /* ─── Cadrage responsive des visuels ─── */
@@ -45,13 +47,17 @@
     setCrop('wide', entry.wide);
   };
 
+  const normalizeSearch = (text) => text.normalize('NFD').replace(/\p{M}/gu, '')
+    .toLowerCase().replace(/œ/g, 'oe').replace(/[^a-z0-9]+/g, ' ').trim();
+
   /* ─── Génération des cartes ─── */
+  const covers = window.KROSMOZ.helpers.createImageLoader();
   const buildCard = (work) => {
     const a = document.createElement('a');
     a.className = 'work-card';
-    // Chaque fiche ouvre son hub (comme les fiches des pages Régions/Personnages).
-    a.href = 'oeuvre-detail.html?work=' + encodeURIComponent(work.slug || '');
+    a.href = work.catalogueHref;
     a.dataset.workTitle = (work.title || '').toLowerCase();
+    a.dataset.search = normalizeSearch([work.title, work.type, work.keywords].join(' '));
     a.dataset.workType = work.type || '';
     a.dataset.workSlug = work.slug || '';
     a.dataset.originalOrder = String(work.__originalOrder || 0);
@@ -62,9 +68,12 @@
     media.setAttribute('aria-hidden', 'true');
 
     const img = document.createElement('img');
-    img.src = work.image || '';
+    const url = work.image?.replace('assets/oeuvres/bestiale.webp', 'assets/ui/bestiale.webp');
+    if (url) {
+      img.dataset.cover = url;
+      covers.load(img, url);
+    }
     img.alt = work.title || '';
-    img.loading = 'lazy';
     img.decoding = 'async';
     media.append(img);
     a.append(media);
@@ -84,7 +93,6 @@
     const typeSpan = document.createElement('span');
     typeSpan.textContent = work.type || '';
     copy.append(typeSpan);
-
     a.append(copy);
 
     const badge = document.createElement('span');
@@ -152,18 +160,31 @@
     const input = document.getElementById('works-search');
     const empty = document.querySelector('[data-works-empty]');
     if (!input || !empty) return;
-    const q = input.value.trim().toLowerCase();
+    const terms = normalizeSearch(input.value).split(' ');
+    const matches = (card) => terms.every((term) => card.dataset.search.includes(term));
     const visibleGrid = document.querySelector('[data-works-grid]:not([hidden])');
     let shown = 0;
     sortVisibleGrid();
     if (visibleGrid) {
       visibleGrid.querySelectorAll('.work-card').forEach((card) => {
-        const match = !q || (card.dataset.workTitle || '').includes(q);
+        const match = matches(card);
         card.hidden = !match;
         if (match) shown++;
       });
     }
     empty.hidden = shown !== 0;
+    if (!shown) {
+      const alternatives = Array.from(document.querySelectorAll('[data-works-grid][hidden]'))
+        .filter((grid) => Array.from(grid.children).some(matches));
+      empty.textContent = alternatives.length ? 'Résultats dans ' : 'Aucun résultat ne correspond à votre recherche.';
+      alternatives.forEach((grid, index) => {
+        const link = document.createElement('a');
+        link.href = '#' + grid.dataset.worksGrid;
+        link.textContent = grid.getAttribute('aria-label');
+        if (index) empty.append(' · ');
+        empty.append(link);
+      });
+    }
   };
 
   /* ─── Illustration aléatoire par tuile (même fonctionnement que Personnages / Bestiaire) ─── */
@@ -171,17 +192,17 @@
     const grid = document.querySelector('[data-works-grid="' + mode + '"]');
     const tab = document.querySelector('[data-works-mode="' + mode + '"] .p2-tab-image');
     if (!grid || !tab) return;
-    const images = Array.from(grid.querySelectorAll('img[src]')).filter((img) => (img.getAttribute('src') || '').trim());
+    const images = grid.querySelectorAll('img[data-cover]');
     if (!images.length) return;
     const random = images[Math.floor(Math.random() * images.length)];
-    tab.style.setProperty('--p2-tab-image', 'url("' + random.getAttribute('src') + '")');
+    tab.style.setProperty('--p2-tab-image', 'url("' + random.dataset.cover + '")');
   };
 
   /* ─── Switch d'onglet ─── */
   let currentMode = 'animation';
   const modeFromHash = () => {
     const hash = String(window.location.hash || '').replace(/^#/, '');
-    return CATEGORY_MAP[hash] ? hash : 'animation';
+    return Object.hasOwn(CATEGORY_MAP, hash) ? hash : 'animation';
   };
 
   const switchTab = (mode, options = {}) => {
@@ -214,6 +235,7 @@
     // Mettre à jour les onglets actifs
     document.querySelectorAll('[data-works-mode]').forEach((t) => {
       t.classList.toggle('is-active', t.dataset.worksMode === mode);
+      t.setAttribute('aria-current', t.dataset.worksMode === mode ? 'true' : 'false');
     });
     currentMode = mode;
     if (options.updateHash) window.history.replaceState(null, '', '#' + mode);
@@ -247,12 +269,14 @@
     });
     document.querySelectorAll('[data-works-mode]').forEach((tab) => {
       tab.classList.toggle('is-active', tab.dataset.worksMode === initialMode);
+      tab.setAttribute('aria-current', tab.dataset.worksMode === initialMode ? 'true' : 'false');
     });
     currentMode = initialMode;
 
     // Recherche par nom d'œuvre
     const searchInput = document.getElementById('works-search');
     if (searchInput) searchInput.addEventListener('input', applySearch);
+    if (searchInput?.value) applySearch();
     document.querySelectorAll('[data-works-sort]').forEach((button) => {
       button.addEventListener('click', () => {
         const nextSortMode = button.dataset.worksSort || 'initial';
@@ -271,8 +295,8 @@
 
   // Lancer l'init
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', () => setTimeout(init, 150));
+    document.addEventListener('DOMContentLoaded', init);
   } else {
-    setTimeout(init, 150);
+    init();
   }
 })();

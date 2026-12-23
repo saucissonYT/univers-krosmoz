@@ -26,6 +26,7 @@
   const backToTop = document.querySelector(".back-to-top");
   const baseEntries = Array.isArray(window.KROSMOZ_LEXICON_ENTRIES) ? window.KROSMOZ_LEXICON_ENTRIES : [];
   const chronicleEntries = Array.isArray(window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES) ? window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES : [];
+  const pages = new URL("../pages/", document.currentScript.src);
 
   const normalizeSearch = (value) => window.KROSMOZ?.helpers?.normalizeSearch?.(value) ?? String(value || "");
 
@@ -49,17 +50,40 @@
     [id, entry.title, ...(entry.aliases || [])].forEach(name => entryTargets.set(targetKey(name), id));
   });
 
+  const decodeFragment = fragment => {
+    try { return decodeURIComponent(fragment); } catch { return ""; }
+  };
   const resolveEntryId = fragment => {
-    let decoded;
-    try { decoded = decodeURIComponent(fragment); } catch { return null; }
+    const decoded = decodeFragment(fragment);
     return entriesById.has(decoded) ? decoded : entryTargets.get(targetKey(decoded)) || null;
+  };
+
+  // Le serveur ne reçoit pas les ancres des anciens liens vers le lexique.
+  const formerCharacters = new Map([
+    "atilah-stroud", "brumenie", "chinopet", "ekmo", "elexter", "infectious",
+    "jackapal", "jeanjean", "naima", "pashups", "pedili", "robber-smisse",
+    "shak-shaka", "shura", "silas", "swen-flowa", "major-qiu", "chene-mou",
+    "corbeau-noir", "dragon-cochon", "moon", "nogord-l-ezarale", "roi-nidas", "wa-wabbit"
+  ].map(slug => [targetKey(slug), slug]));
+  formerCharacters.set(targetKey("Nogord l'Ézarélé"), "nogord-l-ezarale");
+  formerCharacters.set(targetKey("Atilah"), "atilah-stroud");
+  formerCharacters.set(targetKey("Ekmo le Boucher"), "ekmo");
+
+  const redirectFormerCharacter = () => {
+    const fragment = window.location.hash.slice(1);
+    if (!fragment || resolveEntryId(fragment)) return false;
+    const slug = formerCharacters.get(targetKey(decodeFragment(fragment)));
+    if (!slug) return false;
+    window.location.replace(new URL("personnages/" + slug, pages).href);
+    return true;
   };
 
   const buildSearchText = (entry) => normalizeSearch([
     entry.title,
     ...(entry.aliases || []),
     entry.type,
-    entry.description
+    entry.description,
+    ...Object.values(entry.links || {})
   ].join(" "));
 
   const renderEntries = () => {
@@ -107,29 +131,86 @@
 
       head.append(type, title);
       article.append(head, description);
+      appendLinks(article, entry);
       fragment.append(article);
     });
 
     list.replaceChildren(fragment);
   };
 
+  // Une relation entre deux notices se déclare une seule fois.
+  const neighbours = new Map();
+  const connect = (from, to) => {
+    if (!neighbours.has(from)) neighbours.set(from, new Set());
+    neighbours.get(from).add(to);
+  };
+  for (const [id, entry] of entriesById) {
+    for (const other of entry.related || []) {
+      if (other === id || !entriesById.has(other)) continue;
+      connect(id, other);
+      connect(other, id);
+    }
+  }
+
+  const linkedPage = new URLSearchParams(location.search).get("lie");
+  const linkedEntries = linkedPage ? entriesData.filter(entry => Object.hasOwn(entry.links || {}, linkedPage)) : [];
+  let selectedLabel = linkedEntries[0]?.links[linkedPage];
+  if (selectedLabel) {
+    const categories = new Set(linkedEntries.map(entry => entry.category));
+    selectCategory(categories.size === 1 ? linkedEntries[0].category : "all");
+    const scope = document.querySelector(".lexicon-scope");
+    scope.querySelector("strong").textContent = selectedLabel;
+    scope.hidden = false;
+  }
+
+  const clearScope = () => {
+    if (!selectedLabel) return;
+    selectedLabel = null;
+    document.querySelector(".lexicon-scope").hidden = true;
+    const url = new URL(location.href);
+    url.searchParams.delete("lie");
+    history.replaceState(null, "", url);
+  };
+
+  const appendLinks = (article, entry) => {
+    const links = document.createElement("div");
+    links.className = "lexicon-links";
+    const add = (href, text, title) => {
+      const link = document.createElement("a");
+      link.href = href;
+      link.textContent = text;
+      link.title = title + text;
+      links.append(link);
+    };
+    for (const [path, label] of Object.entries(entry.links || {})) {
+      if (!/^(histoire|regions|personnages|groupes)\/[a-z0-9-]+$/.test(path)) continue;
+      const url = new URL(path, pages);
+      if (path.startsWith("histoire/")) url.searchParams.set("lecture", "1");
+      add(url.href, label, "Lire la fiche de ");
+    }
+    for (const neighbour of neighbours.get(article.id) || []) {
+      // Un renvoi hors de la sélection doit permettre de revenir au filtre précédent.
+      const prefix = selectedLabel || location.search ? new URL("lexique", pages).href : "";
+      add(prefix + "#" + neighbour, entriesById.get(neighbour).title, "Dans le lexique · ");
+    }
+    if (links.childElementCount) article.append(links);
+  };
+
+  if (redirectFormerCharacter()) return;
   renderEntries();
 
   const entries = Array.from(document.querySelectorAll(".lexicon-entry"));
   const letters = Array.from(document.querySelectorAll(".lexicon-letter"));
 
-  indexLetters.forEach((button) => {
-    const hasSection = Boolean(document.querySelector(`.lexicon-letter[data-letter="${button.dataset.letterTarget}"]`));
-    button.disabled = !hasSection;
-  });
-
-  const refreshLexicon = () => {
+  const refreshLexicon = (revealTarget = false) => {
+    if (revealTarget === true) clearScope();
     const query = normalizeSearch((searchInput?.value || "").trim());
 
     entries.forEach((entry) => {
       const matchesFilter = activeCategory === "all" || entry.dataset.category === activeCategory;
-      const matchesSearch = !query || normalizeSearch(entry.dataset.search).includes(query);
-      entry.hidden = !(matchesFilter && matchesSearch);
+      const matchesSearch = !query || entry.dataset.search.includes(query);
+      const matchesPage = !selectedLabel || Object.hasOwn(entriesById.get(entry.id).links || {}, linkedPage);
+      entry.hidden = !(matchesPage && matchesFilter && matchesSearch);
     });
 
     letters.forEach((letter) => {
@@ -147,10 +228,15 @@
 
       letter.hidden = !hasVisibleEntry;
     });
+    indexLetters.forEach(button => {
+      button.disabled = !letters.some(letter => !letter.hidden && letter.dataset.letter === button.dataset.letterTarget);
+    });
+    document.querySelector(".lexicon-empty").hidden = entries.some(entry => !entry.hidden);
   };
 
   for (const option of options) {
     option.addEventListener("click", () => {
+      clearScope();
       selectCategory(option.dataset.value);
       category.open = false;
       category.querySelector("summary").focus({ preventScroll: true });
@@ -160,13 +246,6 @@
 
   indexLetters.forEach((button) => {
     button.addEventListener("click", () => {
-      if (searchInput) {
-        searchInput.value = "";
-      }
-
-      selectCategory("all");
-      refreshLexicon();
-
       const target = document.querySelector(`.lexicon-letter[data-letter="${button.dataset.letterTarget}"]`);
       if (!target) {
         return;
@@ -201,10 +280,10 @@
     if (target.hidden) {
       if (searchInput) searchInput.value = "";
       selectCategory("all");
-      refreshLexicon();
+      refreshLexicon(true);
     }
     indexLetters.forEach((item) => item.classList.toggle("active", item.dataset.letterTarget === target.dataset.letter));
-    target.scrollIntoView({ behavior: "smooth", block: "center" });
+    target.scrollIntoView({ behavior: "instant", block: "center" });
   };
 
   if (backToTop) {
@@ -218,6 +297,11 @@
   }
 
   refreshLexicon();
-  window.addEventListener("hashchange", scrollToTargetEntry);
-  window.setTimeout(scrollToTargetEntry, 80);
+  window.addEventListener("hashchange", () => {
+    if (!redirectFormerCharacter()) scrollToTargetEntry();
+  });
+  if (window.location.hash) {
+    // Les polices modifient la hauteur des rangées qui précèdent l’ancre.
+    window.addEventListener("load", () => document.fonts.ready.then(scrollToTargetEntry), { once: true });
+  }
 }());

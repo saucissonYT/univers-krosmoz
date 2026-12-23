@@ -1,0 +1,74 @@
+[
+  {
+    "from": "2026-12-12",
+    "question": {
+      "id": "q012",
+      "category": "Personnages",
+      "difficulty": "moyen",
+      "question": "Quel personnage ne porte pas le même nom de famille que Joris Jurgen ?",
+      "answers": [
+        "Lou",
+        "Julith",
+        "Bakara",
+        "Jahash"
+      ],
+      "correct": 0,
+      "explanation": "Mis à part Lou, les trois autres personnages portent le même nom de famille que Joris.",
+      "source": "/pages/personnages/lou"
+    }
+  },
+  {
+    "from": "2026-12-12",
+    "question": {
+      "id": "q013",
+      "category": "Personnages",
+      "difficulty": "moyen",
+      "question": "Quel personnage porte en lui le dragon Grougalorasalar ?",
+      "answers": [
+        "Khan Karkass",
+        "Joris Jurgen",
+        "Tristepin",
+        "Kérubim Crépin"
+      ],
+      "correct": 1,
+      "explanation": "Joris Jurgen abrite Grougalorasalar, dont le Dofus a joué un rôle déterminant dans son histoire.",
+      "source": "/pages/personnages/joris-jurgen"
+    }
+  },
+  {
+    "from": "2026-12-12",
+    "question": {
+      "id": "q195",
+      "category": "Personnages",
+      "difficulty": "difficile",
+      "question": "Quelle Poupée Divine est associée à la naissance du Dofus Ocre ?",
+      "answers": [
+        "Ladysally",
+        "Maminala",
+        "Bellodana",
+        "Razériane"
+      ],
+      "correct": 1,
+      "explanation": "Maminala est la Poupée Divine associée à Terrakourial et à la naissance du Dofus Ocre.",
+      "source": "/pages/personnages/maminala"
+    }
+  },
+  {
+    "from": "2026-12-12",
+    "question": {
+      "id": "q217",
+      "category": "Histoire",
+      "difficulty": "difficile",
+      "question": "Quel dragon naît de l'union d'Aguabrial et de la Shuccube en l'An 10 ?",
+      "answers": [
+        "Crocoburio",
+        "Bolgrot",
+        "Crocabulia",
+        "Dardondakal"
+      ],
+      "correct": 1,
+      "explanation": "En l'An 10, Djaul manipule Aguabrial à l'aide de la Shuccube, provoquant la naissance d'un second Dofus Turquoise dont naît le dragon Bolgrot.",
+      "source": "/pages/personnages/bolgrot"
+    }
+  }
+]

@@ -112,16 +112,21 @@
 
   const initFilters = () => {
     const cards = Array.from(gridForMode("personnages")?.querySelectorAll(".character-card") || []);
+    // Les groupes sans page dédiée renvoient à leur filtre par identifiant.
+    const groupId = new URLSearchParams(window.location.search).get("group");
+    const source = groupId && cards.find(card => card.dataset.group?.split(" ").includes(groupId));
+    const groupLabel = source && filterLabels(source, "group")[source.dataset.group.split(" ").indexOf(groupId)];
     filterControls.forEach((control) => {
       const key = control.dataset.p2Filter;
       const toggle = control.querySelector(".character-filter-toggle");
       const menu = control.querySelector(".character-filter-menu");
+      if (key === "group" && groupLabel) control.dataset.value = normalize(groupLabel);
       const values = new Map();
       cards.forEach((card) => filterLabels(card, key).forEach((label) => {
         const value = normalize(label);
         if (value) values.set(value, label);
       }));
-      const entries = [["", key === "class" ? "Toutes" : "Tous"], ...Array.from(values)
+      const entries = [["", toggle.querySelector("strong").textContent], ...Array.from(values)
         .sort((a, b) => a[1].localeCompare(b[1], "fr", { sensitivity: "base" }))];
       entries.forEach(([value, label]) => {
         const item = document.createElement("button");
@@ -129,8 +134,10 @@
         item.className = "character-filter-item nav-menu-item";
         item.dataset.value = value;
         item.textContent = label;
-        item.classList.toggle("active", !value);
-        item.setAttribute("aria-pressed", String(!value));
+        const active = value === control.dataset.value;
+        if (active) toggle.querySelector("strong").textContent = label;
+        item.classList.toggle("active", active);
+        item.setAttribute("aria-pressed", String(active));
         item.addEventListener("click", () => {
           control.dataset.value = value;
           toggle.querySelector("strong").textContent = label;

@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { movedRepliqueFile } from "../lib/server/replique-aliases.mjs";
 
 const ROOT = process.cwd();
 const VERBOSE = process.argv.includes("--verbose");
@@ -88,7 +89,9 @@ function candidatePaths(ref, fromFile) {
 }
 
 function exists(ref, fromFile) {
-  return candidatePaths(ref, fromFile).some((p) => fs.existsSync(p));
+  if (candidatePaths(ref, fromFile).some((p) => fs.existsSync(p))) return true;
+  const target = movedRepliqueFile(ROOT, cleanRef(ref));
+  return target && fs.existsSync(target);
 }
 
 // Les scripts detailOverviewEngine déclarent directorySegment ("groupes", "regions", …) :

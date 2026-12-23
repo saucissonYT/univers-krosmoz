@@ -1,3 +1,5 @@
+import { applySplashFrame, splashImageSource, validSplashLevels } from "./splash-framing.js?v=c15f613191";
+
 const CATALOG_URL = "/api/splash-dle-catalog";
 const STORAGE_PREFIX = "krosmoz-dle:splash:fr";
 const DLE_GAME_KEY = "splash";
@@ -34,6 +36,7 @@ const nativeShareButton = $("#dle-native-share");
 const closeShareButtons = document.querySelectorAll("[data-close-dle-share]");
 
 let characters = [];
+let guessableCharacters = [];
 let splashes = [];
 let target = null;
 let targetCharacter = null;
@@ -58,7 +61,7 @@ const stats = engine.createStats({
 });
 const storageKey = () => `${STORAGE_PREFIX}:${dayKey()}`;
 const getCharacter = slug => characters.find(character => character.slug === slug) || null;
-const hasTenSplashLevels = splash => Array.isArray(splash?.levelImages) && splash.levelImages.length === SPLASH_LEVEL_COUNT;
+const hasTenSplashLevels = splash => validSplashLevels(splash?.levels) || (Array.isArray(splash?.levelImages) && splash.levelImages.length === SPLASH_LEVEL_COUNT);
 
 const shareText = () => {
   const attempts = guessedSlugs.length;
@@ -77,7 +80,7 @@ async function createShareCard() {
   const context = canvas.getContext("2d");
   const number = engine.challengeNumber(dayKey());
   const attempts = guessedSlugs.length;
-  const revealedImage = target?.levelImages?.[SPLASH_LEVEL_COUNT - 1] || imageEl?.src || "";
+  const revealedImage = splashImageSource(target, SPLASH_LEVEL_COUNT - 1) || imageEl?.src || "";
   const splash = revealedImage ? await engine.canvas.loadShareImage(revealedImage).catch(() => null) : null;
   const background = await engine.canvas.loadShareImage("/assets/jeux/assets-dle/splash-chronologies.webp").catch(() => null);
   const logo = await engine.canvas.loadShareImage("/assets/logo-krosmoz.webp").catch(() => null);
@@ -188,11 +191,11 @@ function sendWin() {
   return wins.sendWin(targetCharacter.slug, guessedSlugs.length);
 }
 
-function setSplashImage(src) {
+function setSplashImage(step) {
   imageEl.classList.remove("is-loaded");
   const reveal = () => imageEl.classList.add("is-loaded");
   imageEl.addEventListener("load", reveal, { once: true });
-  imageEl.src = src;
+  applySplashFrame(imageEl, target, step);
   if (imageEl.complete && imageEl.naturalWidth > 0) reveal();
 }
 
@@ -200,7 +203,7 @@ function updateZoom(forcedStep = null) {
   const step = forcedStep === null
     ? Math.min(guessedSlugs.length, SPLASH_LEVEL_COUNT - 1)
     : Math.max(0, Math.min(SPLASH_LEVEL_COUNT - 1, forcedStep));
-  setSplashImage(target.levelImages[step]);
+  setSplashImage(step);
   levelEl.textContent = `Zoom ${step + 1} / ${SPLASH_LEVEL_COUNT}`;
 }
 
@@ -209,7 +212,8 @@ function saveState(won = false) {
     guesses: guessedSlugs,
     won,
     targetSlug: targetCharacter?.slug || null,
-    splashId: target?.id || null
+    splashId: target?.id || null,
+    targetSnapshot: target
   }));
 }
 
@@ -239,7 +243,7 @@ function renderSuggestions(query) {
   }
 
   const used = new Set(guessedSlugs);
-  const matches = characters.filter(character => !used.has(character.slug) && normalize(character.nom).includes(q)).slice(0, 8);
+  const matches = guessableCharacters.filter(character => !used.has(character.slug) && normalize(character.nom).includes(q)).slice(0, 8);
   for (const character of matches) {
     const button = document.createElement("button");
     button.type = "button";
@@ -272,9 +276,9 @@ function enableResultButton(statsData = stats.computedStats()) {
 function showWin(statsData = latestWinStats || stats.computedStats()) {
   if (!targetCharacter) return;
   win.show(() => {
-    setSplashImage(target.levelImages[SPLASH_LEVEL_COUNT - 1]);
+    setSplashImage(SPLASH_LEVEL_COUNT - 1);
     levelEl.textContent = "Image révélée";
-    winImage.src = target.levelImages[SPLASH_LEVEL_COUNT - 1];
+    winImage.src = splashImageSource(target, SPLASH_LEVEL_COUNT - 1);
     winImage.alt = targetCharacter.nom;
     winName.textContent = targetCharacter.nom;
     winAttempts.textContent = `${guessedSlugs.length} tentative${guessedSlugs.length > 1 ? "s" : ""}`;
@@ -291,8 +295,8 @@ function submitGuess() {
   }
 
   const typed = normalize(searchInput.value);
-  let character = selectedSlug ? characters.find(candidate => candidate.slug === selectedSlug) : null;
-  if (!character || normalize(character.nom) !== typed) character = characters.find(candidate => normalize(candidate.nom) === typed);
+  let character = selectedSlug ? guessableCharacters.find(candidate => candidate.slug === selectedSlug) : null;
+  if (!character || normalize(character.nom) !== typed) character = guessableCharacters.find(candidate => normalize(candidate.nom) === typed);
   if (!character) {
     messageEl.textContent = "Choisis un personnage dans la liste.";
     return;
@@ -341,7 +345,7 @@ function loadState() {
       searchInput.disabled = true;
       guessButton.disabled = true;
       messageEl.textContent = `Déjà trouvé aujourd'hui : ${targetCharacter.nom}.`;
-      setSplashImage(target.levelImages[SPLASH_LEVEL_COUNT - 1]);
+      setSplashImage(SPLASH_LEVEL_COUNT - 1);
       levelEl.textContent = "Image révélée";
 
       // Compatibilité avec les victoires enregistrées avant l'ajout des stats Splash.
@@ -355,7 +359,7 @@ function loadState() {
       showWin(statsData);
     }
   } catch {
-    globalThis.KROSMOZ.safeStorage.removeItem(storageKey());
+    messageEl.textContent = "La sauvegarde précédente a été conservée ; sa lecture a échoué.";
   }
 }
 
@@ -367,24 +371,43 @@ async function init() {
     characters = Array.isArray(catalog.characters) ? catalog.characters : [];
     splashes = Array.isArray(catalog.splashes) ? catalog.splashes : [];
     characters.sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
+    guessableCharacters = characters.filter(({ slug, lien, missingFiche }) => !missingFiche && lien === `/pages/personnages/${slug}`);
 
-    const playable = splashes.filter(splash => splash.characterSlug && splash.status !== "inactif" && hasTenSplashLevels(splash));
-    if (!playable.length) throw new Error("Aucun Splash jouable");
-    target = engine.selectDailyItem(playable, dayKey(), {
+    const playable = splashes.filter(splash => splash.playable ?? (splash.characterSlug && splash.status === "actif" && hasTenSplashLevels(splash)));
+    let savedState = null;
+    try { savedState = JSON.parse(globalThis.KROSMOZ.safeStorage.getItem(storageKey()) || "null"); } catch { throw new Error("La sauvegarde précédente est illisible et a été conservée."); }
+    const savedTarget = savedState?.targetSnapshot?.id && getCharacter(savedState.targetSnapshot.characterSlug)
+      ? savedState.targetSnapshot
+      : splashes.find(splash => splash.id === savedState?.splashId && getCharacter(splash.characterSlug));
+    if (savedState?.splashId && !savedTarget) throw new Error("L’illustration de la partie commencée est absente. La sauvegarde est conservée.");
+    let serverTarget = null;
+    let serverYesterday = null;
+    try {
+      const fetchTarget = async day => {
+        const response = await fetch(`/api/content-dle-target?game=splash&day=${encodeURIComponent(day)}`, { cache: "no-store" });
+        if (!response.ok) return null;
+        const data = await response.json();
+        return data.ok ? data.target : null;
+      };
+      [serverTarget, serverYesterday] = await Promise.all([fetchTarget(dayKey()), fetchTarget(previousDayKey(dayKey()))]);
+    } catch { /* Hébergement statique : calendrier déterministe existant. */ }
+    const preservedTarget = !savedState?.targetSnapshot && savedTarget?.id === serverTarget?.id ? serverTarget : savedTarget;
+    target = preservedTarget || serverTarget || engine.selectDailyItem(playable, dayKey(), {
       namespace: DLE_GAME_KEY,
       minGapDays: 10,
       getId: (splash) => splash.id || splash.characterSlug
     });
+    if (!target) throw new Error("Aucun Splash jouable");
     targetCharacter = getCharacter(target.characterSlug);
 
-    setSplashImage(target.levelImages[0]);
+    setSplashImage(0);
 
-    const yesterday = engine.selectDailyItem(playable, previousDayKey(dayKey()), {
+    const yesterday = serverYesterday || engine.selectDailyItem(playable, previousDayKey(dayKey()), {
       namespace: DLE_GAME_KEY,
       minGapDays: 10,
       getId: (splash) => splash.id || splash.characterSlug
     });
-    const yesterdayCharacter = getCharacter(yesterday.characterSlug);
+    const yesterdayCharacter = getCharacter(yesterday?.characterSlug);
     yesterdayLink.textContent = yesterdayCharacter?.nom || "--";
     yesterdayLink.href = yesterdayCharacter?.lien || "#";
 
@@ -405,9 +428,11 @@ async function init() {
       if (!event.target.closest(".dle-search-input")) suggestionsEl.classList.remove("open");
     });
     loadState();
+    // Épingler l'image dès l'ouverture sans compter une partie avant le premier essai.
+    if (!savedState?.targetSnapshot) saveState(Boolean(savedState?.won));
   } catch (error) {
     console.error(error);
-    messageEl.textContent = "Impossible de charger le Splash DLE.";
+    messageEl.textContent = `Impossible de charger le Splash DLE. ${error.message}`;
   }
 }
 

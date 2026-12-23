@@ -116,19 +116,19 @@ body {
   opacity: 0.14;
 }
 
-.timeline-era-bg .bg-primitif {
+.timeline-era-bg .bg-primitif.loaded {
   background-image: url('../../assets/chronologie/bg-primitive.webp');
 }
 
-.timeline-era-bg .bg-dofus {
+.timeline-era-bg .bg-dofus.loaded {
   background-image: url('../../assets/chronologie/bg-dofus.webp');
 }
 
-.timeline-era-bg .bg-wakfu {
+.timeline-era-bg .bg-wakfu.loaded {
   background-image: url('../../assets/chronologie/bg-wakfu.webp');
 }
 
-.timeline-era-bg .bg-waven {
+.timeline-era-bg .bg-waven.loaded {
   background-image: url('../../assets/chronologie/bg-waven.webp');
 }
 

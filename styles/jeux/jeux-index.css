@@ -1,0 +1,240 @@
+.jeux-document {
+  min-height: 100%;
+}
+
+body.jeux-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  overflow-x: clip;
+}
+
+.jeux-page > header {
+  flex: 0 0 auto;
+}
+
+.jeux-main {
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 auto;
+  padding: clamp(2.6rem, 5vw, 4.6rem) 0 1rem;
+}
+
+.jeux-heading {
+  width: min(92%, 980px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(2.5rem, 5vw, 4.35rem);
+  flex: 0 0 auto;
+  margin: clamp(0.8rem, 2vh, 1.5rem) auto clamp(1.8rem, 3.8vh, 2.8rem);
+  text-align: center;
+}
+
+.jeux-heading::before,
+.jeux-heading::after {
+  content: "";
+  flex: 1 1 0;
+  max-width: 360px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(201, 168, 76, 0.48));
+}
+
+.jeux-heading::after {
+  transform: rotate(180deg);
+}
+
+.jeux-heading h1 {
+  position: relative;
+  flex: 0 0 auto;
+  margin: 0;
+  color: #d8b16a;
+  font-family: "Cinzel Decorative", "Cinzel", Georgia, serif;
+  font-size: clamp(1.18rem, 2vw, 1.92rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.46em;
+  text-transform: uppercase;
+  text-shadow: 0 0 16px rgba(216, 177, 106, 0.2), 0 10px 28px rgba(0, 0, 0, 0.9);
+}
+
+.jeux-heading h1::before,
+.jeux-heading h1::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: clamp(15px, 1.4vw, 22px);
+  height: clamp(15px, 1.4vw, 22px);
+  background: url("../../assets/ui/eliacube.webp") center / contain no-repeat;
+  filter: drop-shadow(0 0 7px rgba(46, 207, 176, 0.58)) drop-shadow(0 0 14px rgba(46, 207, 176, 0.2));
+  transform: translateY(-50%);
+}
+
+.jeux-heading h1::before {
+  left: calc(-1 * clamp(2.05rem, 3.8vw, 3.35rem));
+}
+
+.jeux-heading h1::after {
+  right: calc(-1 * clamp(2.05rem, 3.8vw, 3.35rem));
+}
+
+.jeux-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(var(--game-rows, 1), minmax(var(--card-height, 320px), 1fr)) auto;
+  gap: .6rem 14px;
+  flex: 1 0 auto;
+  width: min(1116px, calc(100% - 2rem));
+  max-height: calc(600px + 1.5rem);
+  margin: 0 auto auto;
+}
+
+.jeux-grid .explorer-jeux-line {
+  grid-column: auto;
+  min-height: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.jeux-grid .explorer-jeux-line-media img,
+.jeux-grid .explorer-jeux-line:hover .explorer-jeux-line-media img,
+.jeux-grid .explorer-jeux-line:focus-visible .explorer-jeux-line-media img {
+  filter: none;
+}
+
+.jeux-grid .explorer-jeux-line-media::after {
+  background:
+    linear-gradient(180deg, transparent 42%, rgba(4,5,10,.42) 78%, rgba(4,5,10,.62)),
+    linear-gradient(90deg, rgba(4,5,10,.06), transparent 50%, rgba(4,5,10,.06));
+}
+
+.jeux-grid .bankama-media img {
+  object-position: 77% 34%;
+}
+
+.jeux-grid .bankama-media::after {
+  --bankama-shade: linear-gradient(180deg, transparent 42%, rgba(5, 6, 12, .2) 53%, rgba(5, 6, 12, .8) 74%, #05060ce6);
+  background:
+    var(--bankama-shade),
+    url("../../assets/jeux/bankama-filigrane.webp") 67% center / cover no-repeat;
+}
+
+.jeux-grid .bankama-media + .explorer-jeux-line-content {
+  background: linear-gradient(0deg, #04050a80, transparent 60%);
+  text-shadow: 0 1px 4px #04050a, 0 0 10px #04050a;
+}
+
+.bankama-beta {
+  grid-column: -2 / -1;
+  justify-self: center;
+  color: #81f1e8;
+  font: 700 .74rem/1.2 "Cinzel", Georgia, serif;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.jeux-grid .explorer-jeux-line-content {
+  align-content: end;
+  width: 100%;
+  min-height: 0;
+  padding: clamp(1rem, 2vw, 1.35rem);
+  background: linear-gradient(180deg, transparent, rgba(4,5,10,.36) 48%, rgba(4,5,10,.58));
+}
+
+.jeux-grid .explorer-jeux-line-content strong {
+  font-size: clamp(1.15rem, 2vw, 1.65rem);
+}
+
+.jeux-grid .explorer-jeux-line-text {
+  font-size: .94rem;
+  min-height: 2.84em;
+}
+
+.jeux-page > .krosmoz-legal-notice {
+  flex: 0 0 auto;
+  width: calc(100% - 2rem);
+  margin: 0 1rem .45rem;
+  padding-top: .35rem;
+  border-top-color: rgba(201,168,76,.1);
+  font-size: .58rem;
+  line-height: 1.2;
+  opacity: .58;
+}
+
+@media (max-height: 780px) {
+  .jeux-grid .bankama-media::after {
+    --bankama-shade: linear-gradient(25deg, #04050af5, #04050aa8 40%, transparent 68%);
+  }
+}
+
+@media (max-width: 780px) {
+  .jeux-main {
+    padding-top: 1.25rem;
+  }
+
+  .jeux-heading {
+    width: calc(100% - 24px);
+    gap: clamp(1.7rem, 7vw, 2.6rem);
+  }
+
+  .jeux-heading h1 {
+    font-size: clamp(1.02rem, 5vw, 1.34rem);
+    letter-spacing: 0.28em;
+  }
+}
+
+@media (max-width: 780px) and (min-height: 521px), (max-width: 580px) {
+  .jeux-grid {
+    --game-rows: 3;
+    --card-height: 190px;
+    grid-template-columns: minmax(0, 1fr);
+    max-height: none;
+  }
+
+  .jeux-grid .bankama-media::after {
+    --bankama-shade: linear-gradient(90deg, #04050aca, #04050aab 43%, transparent 71%);
+  }
+
+  .jeux-grid .explorer-jeux-line-content {
+    gap: .3rem;
+    padding: .8rem 1rem;
+  }
+
+  .jeux-grid .explorer-jeux-line-text {
+    min-height: 0;
+  }
+
+  .bankama-media + .explorer-jeux-line-content .explorer-jeux-line-text {
+    max-width: 55%;
+    display: block;
+  }
+}
+
+@media (max-height: 520px) {
+  .jeux-main {
+    padding: .85rem 0 .5rem;
+  }
+
+  .jeux-heading {
+    margin-top: 0;
+    margin-bottom: .6rem;
+  }
+
+  .jeux-heading h1 {
+    font-size: 1.1rem;
+  }
+
+  .jeux-grid {
+    --card-height: 158px;
+  }
+
+  .jeux-grid .explorer-jeux-line-content {
+    gap: .25rem;
+    padding: .6rem;
+  }
+
+  .jeux-grid .explorer-jeux-line-kicker,
+  .jeux-grid .explorer-jeux-line-text {
+    display: none;
+  }
+}

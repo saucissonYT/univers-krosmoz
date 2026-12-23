@@ -1,4 +1,5 @@
 import { readFile, writeFile } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
 import vm from "node:vm";
 
 const source = await readFile(new URL("../scripts/chronologie-oeuvres.js", import.meta.url), "utf8");
@@ -16,6 +17,27 @@ const works = context.window.KROSMOZ_WORKS.map((work) => ({
 const output = new URL("../lib/server/works-seo.json", import.meta.url);
 const content = JSON.stringify(works, null, 2) + "\n";
 if (process.argv.includes("--check")) {
+  const { default: sharp } = await import("sharp");
+  // Les cartes et les suggestions ouvrent la présentation, la chronologie peut cibler un passage du récit.
+  for (const work of context.window.KROSMOZ_WORKS) {
+    if (work.catalogueHref !== "oeuvre-detail?work=" + encodeURIComponent(work.slug)) {
+      throw new Error("Présentation d’œuvre contournée pour " + work.slug);
+    }
+    if (!work.href) continue;
+    const story = await readFile(new URL("../pages/chronologies/" + work.href + ".html", import.meta.url), "utf8");
+    if (!story.includes("history-illustrations.js")) throw new Error("Modèle de lecture absent pour " + work.slug);
+    if (work.category) {
+      if (!work.heroImage || work.heroImage === work.image || !story.includes(`--hero-image: url('${work.heroImage}')`)) {
+        throw new Error("Bannière manquante ou différente du récit pour " + work.slug);
+      }
+      const path = new URL("../pages/chronologies/" + work.heroImage, import.meta.url);
+      const { width, height } = await sharp(fileURLToPath(path)).metadata();
+      if (width < 1600 || width <= height) throw new Error("Bannière trop petite ou verticale pour " + work.slug);
+    }
+    for (const { fragment } of work.timelinePlacements || []) {
+      if (!story.includes('id="' + fragment + '"')) throw new Error("Passage absent pour " + work.slug + "#" + fragment);
+    }
+  }
   if (await readFile(output, "utf8") !== content) throw new Error("Métadonnées périmées : relancer node tools/generate-work-seo.mjs");
 } else {
   await writeFile(output, content, "utf8");

@@ -841,13 +841,17 @@ window.KROSMOZ.timelineEngine({
       {
         href: '/pages/chronologies/chronologie-oeuvres',
         aria: 'Ouvrir la chronologie des œuvres',
-        label: 'Animation · Jeux · Webtoon',
+        label: 'Animation · Jeux · Livres',
         title: 'Œuvres',
         image: '../../assets/oeuvres/oeuvres-hero-banner.webp'
       }
     ]
   },
-  data: events,
+  // Utiliser les dérivés de la frise sans modifier les liens vers les fiches HD.
+  data: events.map(event => ({
+    ...event,
+    image: event.image?.replace('/histoire/illustrations/', '/ui/frise/').replace('assets/oeuvres/bestiale.webp', 'assets/ui/bestiale.webp')
+  })),
   animationDelayMs: 60,
   readUrlParam: true,
   renderCard: (ev, eventIndex, { shouldAutoExpand, escapeHtml, layout }) => {

@@ -7,6 +7,16 @@ const sourceDir = path.join(root, 'assets', 'personnages', 'cartes');
 const desktopDir = path.join(sourceDir, 'crops', 'd');
 const mobileDir = path.join(sourceDir, 'crops', 'm');
 
+// Sur ces illustrations, le recadrage automatique coupe le visage ou le place sous le nom.
+// Coordonnées dans l'illustration d'origine, avant réduction pour la carte ordinateur.
+const desktopFrames = {
+  'demon-xiv': { left: 1060, top: 560, width: 301, height: 520 },
+  'demon-xv': { left: 714, top: 0, width: 626, height: 1080 },
+  groukakoss: { left: 665, top: 238, width: 488, height: 842 },
+  many: { left: 654, top: 0, width: 626, height: 1080 },
+  'pym-eoliath': { left: 752, top: 0, width: 626, height: 1080 }
+};
+
 const slugs = [
   'ala-babi', 'baraka', 'bilby', 'calypso-di-mettronome',
   'corruption', 'crail', 'demon-i', 'demon-ii', 'demon-iii', 'demon-ix',
@@ -22,7 +32,9 @@ await fs.mkdir(mobileDir, { recursive: true });
 
 for (const slug of slugs) {
   const source = path.join(sourceDir, `${slug}.webp`);
-  await sharp(source)
+  const desktop = sharp(source);
+  if (desktopFrames[slug]) desktop.extract(desktopFrames[slug]);
+  await desktop
     .resize(512, 884, { fit: 'cover', position: 'attention' })
     .webp({ quality: 82 })
     .toFile(path.join(desktopDir, `${slug}.webp`));

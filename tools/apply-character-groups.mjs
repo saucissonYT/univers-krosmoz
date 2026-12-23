@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { applyConfirmedGroups, confirmedGroupsFor, characterClassMatches, groupLink } from "./confirmed-character-groups.mjs";
+import { applyConfirmedGroups, confirmedGroupsFor, confirmedGroupLabels, excludedGroupMembers, characterClassMatches, groupLink } from "./confirmed-character-groups.mjs";
 
 const root = process.cwd();
 // Par défaut, ne traiter que les appartenances validées. L'ancienne migration
@@ -21,6 +21,8 @@ const indexPath = path.join(charactersDir, "personnages.html");
 let index = fs.readFileSync(indexPath, "utf8");
 
 const labels = {
+  ...confirmedGroupLabels,
+  "bande-de-taures": "Bande de Taures",
   "armee-morts-croises": "L’Armée des Morts-Croisés",
   "chevaliers-tourmenteurs": "Chevaliers tourmenteurs",
   "confrerie-du-tofu": "La Confrérie du Tofu",
@@ -73,6 +75,8 @@ const labels = {
   xelors: "Les Xélors",
   zobals: "Les Zobals",
   "famille-sheran-sharm": "Famille Sheran Sharm",
+  "famille-percedal": "Famille Percedal",
+  "armee-de-nox": "Armée de Nox",
   lancedur: "Lancedur",
   bestiale: "Bestiale",
   frigostiens: "Les Frigostiens",
@@ -88,7 +92,7 @@ const groupCardDefinitions = {
   monstres: { asset: "../../assets/groupes/monstres.webp", subtitle: "Faune du Krosmoz", name: "Les Monstres" },
   "famille-percedal": { asset: "../../assets/personnages/tristepin.webp", subtitle: "Famille de l'Ère du Wakfu", name: "Famille Percedal" },
   lancedur: { asset: "../../assets/personnages/lancedur.webp", subtitle: "Compagnie d'aventuriers", name: "Lancedur" },
-  bestiale: { image: "bestiale", asset: "../../assets/oeuvres/bestiale.webp", subtitle: "Groupe du Krosmoz", name: "Bestiale" },
+  bestiale: { image: "bestiale", asset: "../../assets/oeuvres/bestiale.webp", subtitle: "Série animée", name: "Bestiale" },
   frigostiens: { asset: "../../assets/regions/frigost/frigost.webp", subtitle: "Habitants de l’île glacée", name: "Les Frigostiens" },
   amakneens: { asset: "../../assets/groupes/amakneens.webp", subtitle: "Habitants des terres fertiles", name: "Les Amaknéens" },
   sufokiens: { asset: "../../assets/groupes/sufokiens.webp", subtitle: "Peuple de l’océan", name: "Les Sufokiens" },
@@ -135,13 +139,13 @@ const explicitAmakneens = new Set([
 const explicitSufokiens = new Set([
   "frida-mofette", "prince-adale",
 ]);
-const removeFratrie = new Set(["atone", "bouillon"]);
 const removeEliotropes = new Set(["echo"]);
 const removeDemons = new Set(["djaul", "uk-not-allag"]);
 const removeNecromes = new Set(["tal-kasha", "ogrest"]);
 const removeGuildeMurmures = new Set(["kouto-smisse", "remington-smisse"]);
 const removeSoeursDathura = new Set(["ogrest", "dathura"]);
 const explicit = new Map([
+  ["razortemps", ["armee-de-nox"]],
   ["djaul", ["shushus"]],
   ["clustus-sheran-sharm", ["famille-sheran-sharm"]],
   ["aurora", ["famille-sheran-sharm"]],
@@ -153,10 +157,9 @@ const explicit = new Map([
   ["prosperus-elementor", ["huppermages"]],
   ["biste", ["lancedur"]], ["cadence", ["lancedur"]], ["chaille", ["lancedur"]],
   ["mouche", ["lancedur"]], ["lancedur", ["lancedur"]], ["agard", ["lancedur"]],
-  ["cire-momore", ["lancedur"]],
   ["dathura", ["poupees-de-sadida"]],
   ["grany-smisse", ["roublards"]],
-  ["yrehn", ["osamodas"]], ["elante", ["osamodas"]], ["nimoda", ["osamodas"]],
+  ["yrehn", ["osamodas"]], ["nimoda", ["osamodas"]],
   ["karn", ["iops"]], ["coqueline", ["osamodas"]],
   ["maimane", ["gardiens-des-mois"]], ["maskemane", ["zobals"]],
   ["qilby", ["eliatropes"]],
@@ -184,7 +187,6 @@ const explicit = new Map([
   ["korbax", ["multiman"]],
   ["lumino", ["multiman"]],
   ["masse", ["multiman"]],
-  ["yrehn", ["bestiale"]], ["elante", ["bestiale"]], ["nimoda", ["bestiale"]], ["coqueline", ["bestiale"]],
 ]);
 for (const slug of explicitDragon) explicit.set(slug, [...(explicit.get(slug) || []), "dragons"]);
 for (const slug of explicitFratrie) explicit.set(slug, [...(explicit.get(slug) || []), "fratrie-des-oublies"]);
@@ -219,9 +221,6 @@ const groupFor = (card) => {
   if (explicitSufokiens.has(card.slug)) add("sufokiens");
   for (const id of explicit.get(card.slug) || []) add(id);
   for (const id of confirmedGroupsFor(card.slug)) add(id);
-  if (removeFratrie.has(card.slug)) {
-    const i = result.indexOf("fratrie-des-oublies"); if (i >= 0) result.splice(i, 1);
-  }
   if (removeEliotropes.has(card.slug)) {
     const i = result.indexOf("eliotropes"); if (i >= 0) result.splice(i, 1);
   }
@@ -236,12 +235,11 @@ const groupFor = (card) => {
       const i = result.indexOf(groupId); if (i >= 0) result.splice(i, 1);
     }
   }
-  if (card.slug === "ogrest") add("culte-ogrest");
   if (card.slug === "dathura") add("poupees-de-sadida");
   if (card.slug === "thanatena" || card.slug === "balance-krosmique") {
     const i = result.indexOf("dieux"); if (i >= 0) result.splice(i, 1);
   }
-  return result;
+  return result.filter(id => !excludedGroupMembers[id]?.includes(card.slug));
 };
 
 for (const card of cards) {
@@ -308,6 +306,7 @@ for (const [id, label] of Object.entries(labels)) {
   const overviewPath = path.join(groupsDir, `${id}.html`);
   if (!fs.existsSync(overviewPath)) continue;
   let groupPage = fs.readFileSync(overviewPath, "utf8");
+  if (groupPage.includes('data-related-character')) continue;
   const members = finalCharacterCards.filter((card) => card.groups.includes(id));
   const memberCards = members.map((card) => `<a class="character-card region-character-card" href="../personnages/${card.slug}" data-character="${esc(card.name)}" data-class="${esc(card.className)}" data-group="${id}" data-group-label="${esc(label)}" data-universe="dofus wakfu"><img src="../../assets/personnages/cartes/${card.slug}.webp" alt="${esc(card.name)}" decoding="async" loading="lazy"><span class="character-card-shade"></span><span class="character-card-copy"><strong>${esc(card.name)}</strong><span>${esc(card.className)}</span></span></a>`).join("\n        ");
   const memberRe = /(<div class="region-characters-grid"[^>]*>)[\s\S]*?(<\/div>\s*<\/section>)/;

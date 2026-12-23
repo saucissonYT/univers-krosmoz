@@ -127,17 +127,24 @@
   /*  Variante accueil (.uk-*) — bloc "TENDANCES".                 */
   /* ------------------------------------------------------------ */
 
+  const visuals = window.KROSMOZ?.helpers?.createImageLoader?.();
   const createUkCard = (item, options = {}) => {
     const { featured = false } = options;
     const link = document.createElement("a");
     link.className = `uk-card${featured ? " uk-card--featured" : ""}`;
     link.href = item.url || "#";
     link.setAttribute("aria-label", `${item.title} — ${item.categoryLabel || ""}`);
-    link.style.setProperty("--card-image", `url("${item.image || FALLBACK_IMAGE}")`);
     link.style.setProperty("--focus-y", LANDSCAPE_CATEGORIES.has(item.category) ? "50%" : "15%");
 
     const visual = document.createElement("span");
     visual.className = "uk-card__visual";
+    const image = document.createElement("img");
+    image.alt = "";
+    image.decoding = "async";
+    image.addEventListener("error", () => { image.src = FALLBACK_IMAGE; }, { once: true });
+    if (visuals) visuals.load(image, item.image || FALLBACK_IMAGE);
+    else image.src = item.image || FALLBACK_IMAGE;
+    visual.append(image);
 
     const body = document.createElement("span");
     body.className = "uk-card__body";

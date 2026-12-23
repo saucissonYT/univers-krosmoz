@@ -152,7 +152,7 @@
   const dailyEpoch = Date.UTC(1970, 0, 1);
   const dailyMilliseconds = 86400000;
   const selectDailyItem = (pool, key, options = {}) => {
-    const { namespace = "dle", minGapDays = 10, previousTargets = [],
+    const { namespace = "dle", minGapDays = 10, previousTargets = [], onPreviousOccurrences,
       getId = (item) => item?.id || item?.slug || item?.characterSlug || "" } = options;
     const byId = new Map();
     for (const item of Array.isArray(pool) ? pool : []) {
@@ -197,7 +197,17 @@
       calendar.selected.push(chosen);
       calendar.lastSeen.set(chosen, day);
     }
-    return byId.get(calendar.selected[dayIndex]) || null;
+    const selectedId = calendar.selected[dayIndex];
+    if (selectedId && typeof onPreviousOccurrences === "function") {
+      const occurrences = [];
+      for (let day = 0; day < dayIndex; day++) {
+        if (calendar.selected[day] === selectedId) {
+          occurrences.push(new Date(dailyEpoch + day * dailyMilliseconds).toISOString().slice(0, 10));
+        }
+      }
+      onPreviousOccurrences(occurrences);
+    }
+    return byId.get(selectedId) || null;
   };
 
   const createWins = ({ gameKey, foundCountEl, voterKey, sessionDay = dayKey() }) => {

@@ -14,6 +14,16 @@
 
   // Visuels horizontaux réservés aux suggestions ; les couvertures des fiches restent intactes.
   const SUGGESTION_IMAGES = {
+    'dofus-livres-jeux': '../../assets/oeuvres/bannieres/dofus-livres-jeux-680w.webp',
+    'wakfu-romans': '../../assets/oeuvres/bannieres/wakfu-romans-680w.webp',
+    'wakfu-heroes-percimol': '../../assets/oeuvres/bannieres/wakfu-heroes-percimol-680w.webp',
+    'dofus-aux-tresors-kerubim-romans': '../../assets/oeuvres/bannieres/dofus-aux-tresors-kerubim-romans-680w.webp',
+    'wakfu-les-larmes-de-sang': '../../assets/oeuvres/bannieres/wakfu-les-larmes-de-sang-680w.webp',
+    'wakfu-ile-de-lorose': '../../assets/oeuvres/bannieres/wakfu-ile-de-lorose-680w.webp',
+    'boufbowl': '../../assets/oeuvres/bannieres/boufbowl-680w.webp',
+    'dofus-les-mains-eniripsa': '../../assets/oeuvres/bannieres/dofus-les-mains-eniripsa-680w.webp',
+    'les-chroniques-de-wakfu': '../../assets/oeuvres/bannieres/les-chroniques-de-wakfu-680w.webp',
+    'wakfu-la-serie-bd': '../../assets/oeuvres/bannieres/wakfu-la-serie-bd-680w.webp',
     // France Télévisions : https://www.francetvpro.fr/contenu-de-presse/65762658
     'wakfu-saison-4': '../../assets/oeuvres/suggestions/wakfu-saison-4.webp',
     // Bande-annonce Ankama : https://www.youtube.com/watch?v=lAZ830YHeMs
@@ -22,9 +32,27 @@
     'dofus-arena-manga': '../../assets/oeuvres/suggestions/dofus-arena-manga-illustration-v2.png'
   };
 
+  // Un nom de famille, une classe ou un article (« des ») ne suffisent pas
+  // à identifier un personnage. Chaque forme courte est validée dans le catalogue.
+  const selectCharacters = (work, characters) => {
+    if (Array.isArray(work.characters)) {
+      const bySlug = new Map(characters.map(ch => [ch.href, ch]));
+      return work.characters.map(slug => bySlug.get(slug)).filter(Boolean).slice(0, 2);
+    }
+    const normalize = value => String(value || "").normalize("NFD").replace(/\p{M}/gu, "")
+      .toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    const text = " " + normalize([work.title, work.preview, ...(work.details || [])].join(" ")) + " ";
+    const mentioned = value => {
+      const name = normalize(value);
+      return name.length >= 3 && text.includes(" " + name + " ");
+    };
+    return characters.filter(ch => mentioned(ch.name) || mentioned(ch.workAlias))
+      .sort(() => Math.random() - 0.5).slice(0, 2);
+  };
+
   const getWorkSlug = () => {
     const params = new URLSearchParams(window.location.search);
-    const slug = (params.get('work') || '').trim().toLowerCase();
+    const slug = (params.get('work') || window.KROSMOZ?.previewWork || '').trim().toLowerCase();
     return /^[a-z0-9-]{1,80}$/.test(slug) ? slug : '';
   };
 
@@ -60,14 +88,14 @@
 
       const prevLink = document.createElement('a');
       prevLink.className = 'region-hero-nav region-hero-nav-prev';
-      prevLink.href = `oeuvre-detail?work=${encodeURIComponent(prev.slug)}`;
+      prevLink.href = prev.catalogueHref;
       prevLink.setAttribute('aria-label', `Œuvre précédente : ${prev.title}`);
       prevLink.title = prev.title;
       prevLink.innerHTML = '<span aria-hidden="true">&laquo;</span>';
 
       const nextLink = document.createElement('a');
       nextLink.className = 'region-hero-nav region-hero-nav-next';
-      nextLink.href = `oeuvre-detail?work=${encodeURIComponent(next.slug)}`;
+      nextLink.href = next.catalogueHref;
       nextLink.setAttribute('aria-label', `Œuvre suivante : ${next.title}`);
       nextLink.title = next.title;
       nextLink.innerHTML = '<span aria-hidden="true">&raquo;</span>';
@@ -78,12 +106,23 @@
     }
 
     // Hero
-    const heroImage = work.image || '../../assets/oeuvres/oeuvres-bg.jpg';
+    const heroImage = work.heroImage || work.image || '../../assets/oeuvres/oeuvres-bg.jpg';
     hero.style.setProperty('--region-hero-image', `url('${heroImage}')`);
+    hero.dataset.work = slug;
     // Cadrage personnalisé par œuvre
     const heroPositions = {
       'wakfu-noximilien-l-horloger': 'center 38%',
-      'lancedur': 'center 38%'
+      'lancedur': 'center 38%',
+      'dofus-livres-jeux': 'center top',
+      'wakfu-romans': '35% 40%',
+      'wakfu-heroes-percimol': '28% 59%',
+      'dofus-aux-tresors-kerubim-romans': '47% 10%',
+      'wakfu-les-larmes-de-sang': '26% 12%',
+      'wakfu-ile-de-lorose': '41% 32%',
+      'boufbowl': 'center top',
+      'dofus-les-mains-eniripsa': '54% 29%',
+      'les-chroniques-de-wakfu': 'center top',
+      'wakfu-la-serie-bd': '26% 45%'
     };
     if (heroPositions[slug]) {
       hero.style.setProperty('--region-hero-position', heroPositions[slug]);
@@ -132,7 +171,7 @@
     summary.appendChild(copy);
 
     // Lien vers la fiche complète ou la source externe
-    const sourceUrl = work.href || LINK_TARGETS[work.linkType] || '';
+    const sourceUrl = work.readingHref || work.href || LINK_TARGETS[work.linkType] || '';
     if (sourceUrl) {
       const biographyLink = document.createElement('a');
       biographyLink.className = 'character-biography-link region-biography-link';
@@ -146,6 +185,7 @@
     }
 
     panel.prepend(summary);
+    window.KROSMOZ?.mountLexiconShortcut?.(summary, 'histoire/' + slug);
     // Le résumé interactif remplace l’aperçu fourni par le serveur.
     panel.querySelector('#oeuvre-preview')?.remove();
 
@@ -158,8 +198,16 @@
     // Suggestions : Explorer d'autres œuvres (2 autres, aléatoires, avec image si possible)
     const others = works.filter((item) => item.slug !== slug && item.image);
     const suggestionsPool = others.length >= 2 ? others : works.filter((item) => item.slug !== slug);
+    const relatedWorks = {
+      'dofus-aux-tresors-kerubim': ['dofus-aux-tresors-kerubim-romans', 'kerubim'],
+      'dofus-aux-tresors-kerubim-romans': ['dofus-aux-tresors-kerubim', 'kerubim'],
+      'wakfu-saison-1': ['wakfu-romans', 'wakfu-la-serie-bd'],
+      'wakfu-saison-2': ['wakfu-la-serie-bd'],
+      'wakfu-romans': ['wakfu-saison-1', 'wakfu-la-serie-bd'],
+      'wakfu-la-serie-bd': ['wakfu-saison-1', 'wakfu-saison-2']
+    };
     const shuffled = suggestionsPool
-      .map((item) => ({ item, seed: Math.random() }))
+      .map((item) => ({ item, seed: Math.random() - (relatedWorks[slug]?.includes(item.slug) ? 1 : 0) }))
       .sort((a, b) => a.seed - b.seed)
       .map(({ item }) => item)
       .slice(0, 2);
@@ -177,9 +225,9 @@
       shuffled.forEach((item) => {
         const link = document.createElement('a');
         link.className = 'character-cross-group-card region-suggestion-card';
-        link.href = `oeuvre-detail.html?work=${encodeURIComponent(item.slug)}`;
+        link.href = item.catalogueHref;
         link.innerHTML = `
-          <img src="${escapeHtml(SUGGESTION_IMAGES[item.slug] || item.image || '../../assets/oeuvres/oeuvres-bg.jpg')}" alt="">
+          <img src="${escapeHtml(SUGGESTION_IMAGES[item.slug] || item.heroImage || item.image || '../../assets/oeuvres/oeuvres-bg.jpg')}" alt="" loading="lazy" decoding="async">
           <span class="character-cross-group-copy">
             <strong>${escapeHtml(item.title || '')}</strong>
           </span>
@@ -190,45 +238,20 @@
       panel.appendChild(suggestions);
     }
 
-    // Suggestions : PERSONNAGES DE L'OEUVRE (3 personnages trouvés dans la biographie)
+    // Pour les distributions éditoriales, respecter la priorité des protagonistes.
     var charDataUrl = document.currentScript && document.currentScript.src
       ? new URL('../data/personnages/character-links.json', document.currentScript.src).href
       : '../../data/personnages/character-links.json';
 
-    fetch(charDataUrl)
-      .then(function (r) { return r.json(); })
+    const characters = work.characters && window.KROSMOZ?.helpers?.loadCharacterIndex
+      ? window.KROSMOZ.helpers.loadCharacterIndex()
+      : fetch(charDataUrl).then(r => r.json());
+    characters
       .then(function (data) {
         if (!data || !data.relatedCharacters || !data.relatedCharacters.length) return;
 
-        // Collecter tout le texte de l'œuvre
-        var bioText = [work.title, work.preview].concat(work.details || []).filter(Boolean).join(' ');
-
-        // Normaliser pour la recherche (minuscule, sans accents)
-        var normalize = function (s) {
-          return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-        };
-        var bioNorm = normalize(bioText);
-
-        // Chercher les personnages mentionnés
-        var matched = data.relatedCharacters.filter(function (ch) {
-          var nameNorm = normalize(ch.name);
-          if (!nameNorm || nameNorm.length < 3) return false;
-
-          // 1. Le nom complet apparaît comme phrase
-          if (bioNorm.indexOf(nameNorm) !== -1) return true;
-
-          // 2. Un mot significatif (≥3 lettres) du nom apparaît avec frontière de mot
-          var words = nameNorm.split(/[\s-]+/).filter(function (w) { return w.length >= 3; });
-          return words.some(function (word) {
-            var escaped = word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-            return new RegExp('\\b' + escaped + '\\b').test(bioNorm);
-          });
-        });
-
-        if (!matched.length) return;
-
-        // 2 aléatoires (limités à 2 sur mobile comme sur desktop)
-        var picks = matched.slice().sort(function () { return Math.random() - 0.5; }).slice(0, 2);
+        const picks = selectCharacters(work, data.relatedCharacters);
+        if (!picks.length) return;
 
         var charSection = document.createElement('section');
         charSection.className = 'oeuvre-characters-section';
@@ -269,7 +292,7 @@
     if (!panel.querySelector('.region-index-back-link')) {
       const indexLink = document.createElement('a');
       indexLink.className = 'region-back-link region-index-back-link';
-      indexLink.href = 'oeuvres';
+      indexLink.href = work.category ? 'oeuvres#' + work.category : 'oeuvres';
       indexLink.textContent = "Retour à l'index des œuvres";
       panel.appendChild(indexLink);
     }

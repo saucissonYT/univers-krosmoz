@@ -24,8 +24,7 @@
     return assetPath.replace(/^(\.\.\/)+assets\//, 'assets/');
   };
 
-  const findTodayMeryde = (records) => {
-    const { exact, monthDay } = getTodayKeys();
+  const findTodayMeryde = (records, { exact, monthDay }) => {
     return records.find((record) => record.date === exact)
       || records.find((record) => record.date && record.date.slice(5) === monthDay)
       || records.find((record) => record.date === monthDay);
@@ -154,14 +153,30 @@
     applyMode();
   };
 
+  const loadMeryde = async (keys) => {
+    // La date de l'accueil est celle du visiteur, même autour de minuit.
+    try {
+      const response = await fetch(`api/meryde?date=${keys.exact}`, {
+        signal: window.AbortSignal?.timeout?.(4000)
+      });
+      if (response.ok) {
+        const { ok, date, record } = await response.json();
+        if (ok && date === keys.exact && (record === null || (record?.meryde && record?.description))) {
+          return record;
+        }
+      }
+    } catch {
+      // Une copie statique ou un serveur plus ancien peut ne pas avoir l'API.
+    }
+    const response = await fetch('data/almanax/merydes.json', { cache: 'no-store' });
+    if (response.ok) return findTodayMeryde(await response.json(), keys);
+  };
+
   const init = async () => {
     try {
-      const response = await fetch('data/almanax/merydes.json', { cache: 'no-store' });
-      if (!response.ok) return;
-      const records = await response.json();
-      renderMeryde(findTodayMeryde(records));
+      renderMeryde(await loadMeryde(getTodayKeys()));
     } catch {
-      // The homepage stays silent if the Almanax data is unavailable.
+      // L'accueil reste consultable lorsque les deux sources sont indisponibles.
     }
   };
 

@@ -10,8 +10,7 @@
 (function () {
   const sharedScript = document.currentScript;
   const rootUrl = sharedScript ? new URL("../", sharedScript.src) : new URL("./", window.location.href);
-  const globalSearchUrl = sharedScript ? new URL("global-search.js?v=c628f91895", sharedScript.src).href : "";
-  const searchDataUrl = sharedScript ? new URL("../data/search/search-data.js?v=cc1b5b9de1", sharedScript.src).href : "";
+  const globalSearchUrl = sharedScript ? new URL("global-search.js?v=5c61fd5753", sharedScript.src).href : "";
   const mobileMapLockQuery = "(max-width: 1024px), (pointer: coarse) and (max-width: 1180px)";
 
   const isMobileMapLocked = () => window.matchMedia(mobileMapLockQuery).matches;
@@ -61,30 +60,11 @@
       return;
     }
 
-    const loadSearchScript = () => {
-      if (document.querySelector('script[data-krosmoz-global-search]')) {
-        return;
-      }
-
-      const script = document.createElement("script");
-      script.src = globalSearchUrl;
-      script.defer = true;
-      script.dataset.krosmozGlobalSearch = "true";
-      document.body.append(script);
-    };
-
-    if (searchDataUrl && !document.querySelector('script[data-krosmoz-search-data]')) {
-      const dataScript = document.createElement("script");
-      dataScript.src = searchDataUrl;
-      dataScript.defer = true;
-      dataScript.dataset.krosmozSearchData = "true";
-      dataScript.addEventListener("load", loadSearchScript, { once: true });
-      dataScript.addEventListener("error", loadSearchScript, { once: true });
-      document.body.append(dataScript);
-      return;
-    }
-
-    loadSearchScript();
+    // Le bouton est monté tout de suite. Le moteur charge ses données à l’ouverture.
+    const script = document.createElement("script");
+    script.src = globalSearchUrl;
+    script.dataset.krosmozGlobalSearch = "true";
+    document.body.append(script);
   };
 
   const shouldMountShareButton = () => {

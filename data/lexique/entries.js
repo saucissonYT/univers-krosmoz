@@ -34,15 +34,6 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "sources": ["https://wakfu.jeuxonline.info/article/4886/cinq-factions", "https://wakfu-rp.fandom.com/wiki/Soeurs_de_Dathura_%28faction%29", "https://krosmoz.fandom.com/fr/wiki/Malec"]
   },
   {
-    "id": "major-qiu",
-    "letter": "M",
-    "title": "Major Qiu",
-    "category": "personnages",
-    "type": "Personnage",
-    "description": "Chercheur et officier des Voyageurs Dimensionnels, le Major Qiu conçoit des appareils technomagiques destinés à l’exploration des dimensions divines. Ses travaux portent notamment sur les portails et les équipements utilisés par les explorateurs de l’Ordre.",
-    "sources": ["https://rpdofus.wordpress.com/livres-douziens/rapports-despionnage-de-teddy-smisse/"]
-  },
-  {
     "id": "klobar",
     "letter": "K",
     "title": "Klobar",
@@ -435,6 +426,11 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "aliases": [
       "Boufbawl"
     ],
+    "links": {
+      "personnages/atilah-stroud": "Atilah Stroud",
+      "personnages/ekmo": "Ekmo",
+      "personnages/shura": "Shura"
+    },
     "sources": [
       "WAKFU, série animée — Ankama, saisons 1 et 2, épisodes consacrés au Boufbowl."
     ]
@@ -587,14 +583,6 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "C",
-    "title": "Chêne Mou",
-    "image": "/assets/bestiaire/boss/chene-mou.webp",
-    "category": "monstres",
-    "type": "Monstres",
-    "description": "Le Chêne Mou est le gardien de la clairière qui porte son nom au cœur de la forêt des Abraknydes. Autrefois simple arbre magique, son destin bascula lorsqu'il choisit de se déraciner pour sauver une jeune disciple Sadida nommée Feuille de la noyade."
-  },
-  {
-    "letter": "C",
     "title": "Chouque",
     "image": "/assets/bestiaire/boss/le-chouque.webp",
     "category": "monstres",
@@ -647,14 +635,6 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "Oiseaux de mauvais augure présents dans de nombreuses régions du Monde des Douze, des plaines de Cania aux landes de Sidimote en passant par Kelba. Charognards et opportunistes, ils nichent parfois jusque dans les branches de l’Abraknyde Ancestral. Les plus évolués d’entre eux vivent aux côtés du Maître Corbac, au cœur de son immense bibliothèque ou au sommet de Kelba avec le Corbeau noir."
-  },
-  {
-    "letter": "C",
-    "title": "Corbeau Noir",
-    "image": "/assets/bestiaire/boss/corbeau-noir.webp",
-    "category": "monstres",
-    "type": "Monstres",
-    "description": "Le Corbeau Noir est l'identité adoptée par au moins deux célèbres bandits de l'ère du Wakfu."
   },
   {
     "letter": "C",
@@ -965,14 +945,6 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "Créature draconique mystérieuse vivant principalement sur la Presqu’île des Dragœufs. Liés aux Dofus et aux anciens pouvoirs d’Osamodas, les dragœufs sont réputés pour leur agressivité, leur puissance élémentaire et les légendes entourant la naissance du Dofus Vulbis."
-  },
-  {
-    "letter": "D",
-    "title": "Dragon Cochon",
-    "image": "/assets/bestiaire/boss/dragon-cochon.webp",
-    "category": "monstres",
-    "type": "Monstres",
-    "description": "Massif, fantasque et totalement imprévisible, le Dragon Cochon est une créature légendaire à l'apparence singulière, mi-dragon, mi-porcos."
   },
   {
     "letter": "D",
@@ -1783,14 +1755,6 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "M",
-    "title": "Moon",
-    "image": "/assets/bestiaire/boss/moon.webp",
-    "category": "monstres",
-    "type": "Monstres",
-    "description": "Moon est un petit singe vénéré comme une divinité par les Kannibouls de l'île qui porte aujourd'hui son nom. Échoué sur les rivages de l'ancienne île d'Oom après un naufrage, il s'installa au sommet du plus grand arbre de l'île."
-  },
-  {
-    "letter": "M",
     "title": "Moskito",
     "image": "/assets/bestiaire/monstres/moskito.webp",
     "category": "monstres",
@@ -1902,14 +1866,6 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "lieux",
     "type": "Lieux",
     "description": "Île sanctuaire créée par Coqueline, fille d’Osamodas, afin de protéger les espèces menacées du Monde des Douze. Véritable paradis naturel où prédateurs et proies coexistent en harmonie, l’île est cependant menacée par les Chassouilleurs venus traquer ses créatures rares."
-  },
-  {
-    "letter": "N",
-    "title": "Nogord l'Ézarélé",
-    "image": "/assets/bestiaire/boss/nogord-lezarele.webp",
-    "category": "monstres",
-    "type": "Monstres",
-    "description": "Nogord l'Ézarélé est un puissant dragon prismatique installé dans l'Inglorium. Boss Ultime de WAKFU, il maîtrise parfaitement les quatre éléments, une particularité qui constitue le cœur même de sa puissance et de son style de combat."
   },
   {
     "letter": "R",
@@ -2275,14 +2231,6 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "Le roi Dazak est le gardien de la Brasserie de Dazak et l'un des plus eminents représentants du clan Martegel, l'un des clans les plus prestigieux parmi les Nimbos."
-  },
-  {
-    "letter": "R",
-    "title": "Roi Nidas",
-    "image": "/assets/bestiaire/boss/roi-nidas.webp",
-    "category": "monstres",
-    "type": "Monstres",
-    "description": "Le Roi Nidas est le souverain d'Enutrosor, la dimension placée sous la protection du dieu Enutrof. Choisi par ce dernier pour veiller sur le royaume et ses richesses, il règne depuis la Retraite des Éternels, où il gouverne les enutrofors."
   },
   {
     "letter": "R",
@@ -2675,14 +2623,6 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "W",
-    "title": "Wa Wabbit",
-    "image": "/assets/bestiaire/boss/wa-wabbit.webp",
-    "category": "monstres",
-    "type": "Monstres",
-    "description": "Le Wa Wabbit est le souverain des Wabbits et l'un des dirigeants les plus tyranniques du Monde des Douze. Derrière son apparence ridicule se cache un personnage perfide, manipulateur et particulièrement opportuniste."
-  },
-  {
-    "letter": "W",
     "title": "Wabbit",
     "image": "/assets/bestiaire/monstres/wabbit.webp",
     "category": "monstres",
@@ -2742,7 +2682,11 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/bestiaire/varietes/dofus-1055.webp",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Anciens habitants de l’île d’Otomaï ayant sombré dans la folie après avoir consommé l’eau contaminée de la tourbière nauséabonde. Installés dans le Village de la Canopée, ces guerriers hostiles consacrent désormais leur existence à protéger l’île et repousser les étrangers par tous les moyens. Leur territoire est placé sous la protection de Darma, une mystérieuse entité semi-divine vénérée par le peuple zoth."
+    "description": "Anciens habitants de l’île d’Otomaï ayant sombré dans la folie après avoir consommé l’eau contaminée de la tourbière nauséabonde. Installés dans le Village de la Canopée, ces guerriers hostiles consacrent désormais leur existence à protéger l’île et repousser les étrangers par tous les moyens. Leur territoire est placé sous la protection de Darma, une mystérieuse entité semi-divine vénérée par le peuple zoth.",
+    "links": {
+      "personnages/manitou-zoth": "Manitou Zoth",
+      "regions/ile-otomai": "Île d’Otomaï"
+    }
   },
   {
     "letter": "D",
@@ -2944,6 +2888,11603 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Guerrier du temple Iop, Rish Claymore accueille les aventuriers avec une grande confiance dans sa propre force. Il peut les renseigner sur les combattants légendaires, mais exige qu’ils fassent leurs preuves. Une visite à son temple peut ainsi se transformer en duel.",
     "sources": [
       "https://www.dofuspourlesnoobs.com/au-dela-de-la-gloire.html"
+    ]
+  },
+  {
+    "id": "abel-sinck",
+    "letter": "A",
+    "title": "Abel Sinck",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Abel Sinck garde le cimetière de Pandalousie. La colère d’un fantôme y emprisonne les autres âmes, et le gardien ne peut plus contenir seul la menace. Il connaît un rituel qui permet aux vivants de se défendre contre les spectres.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/pandalousie": "Pandalousie"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/Abel_Sinck"
+    ],
+    "references": [
+      "WAKFU · content.75.4648, content.75.4678, content.75.4680, content.7.5082, content.48.375"
+    ]
+  },
+  {
+    "id": "achille-vasse",
+    "letter": "A",
+    "title": "Achille Vasse",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Achille Vasse dirige les Pandissidans de Pandalousie. Son prédécesseur, Pandore, voulait lever une armée de Soiffards pour conquérir le monde. Moins radical, Achille doit à son tour faire face à un complot.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/pandalousie": "Pandalousie"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/Achille_Vasse"
+    ],
+    "references": [
+      "WAKFU · content.75.4662, content.64.9636, content.48.372, content.7.5081"
+    ]
+  },
+  {
+    "id": "aconit",
+    "letter": "A",
+    "title": "Aconit",
+    "aliases": [
+      "Esprit d’Aconit"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Aconit appartient à la lignée Émeraude des Bellaphones. Dans la nécropole de la Source, son esprit répond à l’offrande d’un chrysanthème immaculé, puis disparaît dans un rire espiègle quand on lui demande de l’aide pour atteindre le puits des âmes.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "groupes/bellaphones": "Les Bellaphones"
+    },
+    "sources": [
+      "https://lemondedesdouze.fr/quetes/guide.php?slug=les-fleurs-du-mal"
+    ],
+    "references": [
+      "DOFUS · PNJ 8126",
+      "Texte FR 1234401, 1234402, 1234403…"
+    ],
+    "related": [
+      "bedicee",
+      "rinabu"
+    ]
+  },
+  {
+    "id": "aiguille",
+    "letter": "A",
+    "title": "Aiguille",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Aiguille est la fille de Galanthe et de l’horloger Noximilien Colxen. Elle part avec sa mère et ses frères Quartz et Pulsar pour l’île de Mayara tandis que son père s’enferme dans ses recherches sur l’Éliacube.",
+    "links": {
+      "histoire/noximilien-horloger": "OAV Noximilien l'horloger",
+      "personnages/galanthe": "Galanthe",
+      "personnages/nox": "Nox",
+      "personnages/igole": "Igole",
+      "personnages/lotie": "Lotie"
+    },
+    "sources": [
+      "https://www.otakia.com/21027/dicotakia/personnage/nox-noximilien-wakfu/",
+      "https://krosmoz.fandom.com/fr/wiki/Aiguille"
+    ],
+    "related": [
+      "pulsar",
+      "quartz",
+      "eliacube"
+    ]
+  },
+  {
+    "id": "airyna",
+    "letter": "A",
+    "title": "Airyna",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Airyna dirige le dojo céleste de Rii. Les nouveaux incarnés y apprennent les rudiments du combat et reçoivent un diplôme lorsqu’ils réussissent toutes les épreuves d’initiation.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.63.5143, content.75.5783, content.7.5460"
+    ],
+    "related": [
+      "huly"
+    ]
+  },
+  {
+    "id": "aisling",
+    "letter": "A",
+    "title": "Aisling",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À la bibliothèque d’Astrub, Aisling recherche les traces du dragon Rathrosk dans les ouvrages anciens. Elle fait examiner un livre calciné par le mage Ax et traduit un parchemin qui éclaire le lien entre le dragon et le Chevalier de l’Automne.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub",
+      "personnages/rathrosk": "Rathrosk"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/legende-d-automne.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Aisling",
+      "https://krosmoz.fandom.com/fr/wiki/Aisling"
+    ],
+    "references": [
+      "DOFUS · PNJ 4310, 4710",
+      "Texte FR 751411, 756717, 757276…"
+    ],
+    "related": [
+      "nistracolamus",
+      "prim",
+      "chevalier-de-l-automne"
+    ]
+  },
+  {
+    "id": "akaitei",
+    "letter": "A",
+    "title": "Akaitei",
+    "aliases": [
+      "Esprit du Feu"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Akaitei est l’esprit du Feu de Pandala. À Feudala, les festivités de la lanterne lui rendent hommage. Quand les cinq grands esprits se réunissent pour décider du sort de l’île, Akaitei accorde un sursis aux Pandaliens.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/deux-souffles-une-inspiration.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6010, 6011, 6012",
+      "Texte FR 877334, 877335, 877338…"
+    ],
+    "related": [
+      "akwanokima",
+      "tanu",
+      "tensojobo",
+      "wapishikami"
+    ]
+  },
+  {
+    "id": "akwanokima",
+    "letter": "A",
+    "title": "Akwanokima",
+    "aliases": [
+      "Esprit de l’Eau"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Esprit de l’Eau d’Akwadala, Akwanokima entrevoit le sort tragique qui attend les mortels. Au sommet des cinq grands esprits de Pandala, elle se prononce pourtant en faveur des habitants de l’île.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/deux-souffles-une-inspiration.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 5623, 6005",
+      "Texte FR 879079, 842826, 900071…"
+    ],
+    "related": [
+      "tanu",
+      "tensojobo",
+      "wapishikami"
+    ]
+  },
+  {
+    "id": "albert-paisse",
+    "letter": "A",
+    "title": "Albert Paisse",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Médecin de Frigost, Albert Paisse cherche à combattre le rube qui sévit sur l’île. Pour mettre au point son vaccin, il fait prélever des échantillons de sang sur les Boufmouths malades.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/les-monologues-du-vaccin.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Albert_Paisse"
+    ],
+    "references": [
+      "DOFUS · PNJ 1251",
+      "Texte FR 422666, 1006290, 699431…",
+      "WAKFU · content.63.1062"
+    ],
+    "related": [
+      "eric-azaraille"
+    ]
+  },
+  {
+    "id": "aleb-real-boitar",
+    "letter": "A",
+    "title": "Aleb (Real Boitar)",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Aleb était le meilleur joueur du Real Boitar. Sa mort à la suite d’un mauvais coup reçu en plein match décourage ses coéquipiers. Ruel Stroud apprend la nouvelle en retrouvant Tolot et ses anciens partenaires à l’Académie du Boufbowl.",
+    "links": {
+      "histoire/wakfu-saison-1": "Wakfu — Saison 1",
+      "personnages/ruel-stroud": "Ruel Stroud"
+    },
+    "sources": [
+      "https://www.otakia.com/8739/produit/serie-tv/serie-tv-danimation/wakfu-episode-10-lenfer-du-boufbowl-partie-1-resume/"
+    ],
+    "related": [
+      "boufbowl",
+      "calben",
+      "posho",
+      "tolot"
+    ]
+  },
+  {
+    "id": "alf-raide",
+    "letter": "A",
+    "title": "Alf Raide",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Alf Raide est l’oncle de Justice Junior et le majordome de la famille. Lorsque les missions du Chevalier Justice l’éloignent de son fils, Alf veille sur le garçon. Il comprend que Junior étudie les exploits des chevaliers dans l’espoir de gagner l’attention de son père.",
+    "links": {
+      "histoire/justice": "Justice",
+      "personnages/chevalier-justice": "Chevalier Justice"
+    },
+    "sources": [
+      "https://www.otakia.com/57540/produit/bd/justice-wakfu-heroes-critique-analyse-test-resume/"
+    ],
+    "related": [
+      "justice-senior",
+      "nicien"
+    ]
+  },
+  {
+    "id": "algathe",
+    "letter": "A",
+    "title": "Algathe",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "La sorcière Algathe propose de libérer Goultard s’il accepte de combattre les Shushus de Rushu. Capturée à son tour, elle devient l’enjeu d’un marché entre les démons et le guerrier. Ses ravisseurs exigent un Dofus en échange de sa vie.",
+    "links": {
+      "histoire/les-shushus-de-rushu": "Les Shushus de Rushu",
+      "personnages/goultard": "Goultard",
+      "personnages/rushu": "Rushu",
+      "personnages/dark-vlad": "Dark Vlad"
+    },
+    "sources": [
+      "https://www.planetebd.com/manga/ankama/dofus/dofus/5658.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Algathe"
+    ],
+    "related": [
+      "bilouf",
+      "djidjie"
+    ]
+  },
+  {
+    "id": "ali-grothor",
+    "letter": "A",
+    "title": "Ali Grothor",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Dans les égouts de Bonta, Ali Grothor impose sa loi aux rats grâce à son armée de Morteloques. Sphincter Cell se dresse contre lui et profite de la perte de ses Lunettes Trois Dés pour retourner la situation en faveur des captifs.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "histoire/dofus-monster-sphincter-cell": "Dofus Monster — Sphincter Cell",
+      "personnages/padgref-demoel": "Padgref Demoël"
+    },
+    "sources": [
+      "https://www.otakia.com/56305/produit/bd/dofus-monster-tome-10-sphincter-cell-critique-analyse-test-resume/",
+      "https://dofus-rp.fandom.com/fr/wiki/Ali_Grothor"
+    ],
+    "references": [
+      "DOFUS · PNJ 2181"
+    ],
+    "related": [
+      "rat-noir"
+    ]
+  },
+  {
+    "id": "alia",
+    "letter": "A",
+    "title": "Alia",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Fiancée de Bordegann, Alia lui apporte chaque jour à manger à la source dont il est le gardien. La malédiction qui le frappe lui fait oublier la jeune femme dès qu’elle s’éloigne. Sur l’île des Wabbits, Alia raconte comment un raz-de-marée a détruit leur village et les a jetés sur les rivages de la Cawotte Ensablée.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "histoire/wakfu-saison-2": "Wakfu — Saison 2",
+      "histoire/wakfu-oav-livre-1": "Wakfu OAV — Livre 1",
+      "histoire/wakfu-oav-livre-3": "Wakfu OAV — Livre 3",
+      "personnages/bordegann": "Bordegann",
+      "regions/ile-wabbits": "Île des Wabbits",
+      "personnages/wa-wabbit": "Wa Wabbit"
+    },
+    "sources": [
+      "https://www.otakia.com/37149/produit/serie-tv/serie-tv-danimation/wakfu-saison-2-episode-16-ep-43-la-fontaine-maudite-resume-anecdotes/",
+      "https://methodwakfu.com/quetes/principales/ile-des-wabbits/"
+    ],
+    "references": [
+      "WAKFU · content.7.5540, content.48.435, content.75.5894, content.75.5895"
+    ]
+  },
+  {
+    "id": "aligias",
+    "letter": "A",
+    "title": "Aligias",
+    "aliases": [
+      "Vieil Amnésique"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Un pêcheur recueille au large d’Ereboria un vieil Énutrof qui a perdu la mémoire. L’enquête sur son passé révèle qu’il s’agit d’Aligias, le criminel responsable des séquestrations dans la grotte où tout a commencé. C’est en attirant l’attention du dragon Ignemikhal qu’il a provoqué sa propre chute.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ereboria": "Ereboria",
+      "personnages/ignemikhal": "Ignemikhal",
+      "groupes/enutrofs": "Les Enutrofs"
+    },
+    "references": [
+      "WAKFU · content.63.5718, content.63.5712, content.63.5716, content.63.5717, content.7.5904, content.159.7249"
+    ],
+    "related": [
+      "javeho",
+      "le-riktus-masque",
+      "xitebaflardro"
+    ]
+  },
+  {
+    "id": "alize",
+    "letter": "A",
+    "title": "Alizé",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Alizé, l’épouse de Vicks Vapoloume, doit se cacher du soleil depuis sa transformation en vampire. La nuit, elle peut disperser son corps en une nuée de chauves-souris carnivores. Pour obtenir de Kouto Smisse un élixir capable de la guérir, Vicks accepte de capturer Maskemane.",
+    "links": {
+      "histoire/maskemane": "Maskemane",
+      "personnages/kouto-smisse": "Kouto Smisse"
+    },
+    "sources": [
+      "https://www.otakia.com/46804/produit/bd/maskemane-arc-1-wakfu-zobal-test-critique-analyse-ankama/"
+    ],
+    "related": [
+      "vicks-vapoloume"
+    ]
+  },
+  {
+    "id": "almangro-wildor",
+    "letter": "A",
+    "title": "Almangro Wildor",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Almangro Wildor fait partie des témoins interrogés pendant le concours agricole d’Amakna. Sa déposition complète celles de Joune Cwarter et de Pector Jounson dans l’enquête sur l’enclos du Vieux Joe.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/amakna": "Amakna"
+    },
+    "references": [
+      "WAKFU · content.64.8778, content.7.4775, content.64.8780"
+    ],
+    "related": [
+      "joune-cwarter",
+      "pector-jounson",
+      "vieux-joe"
+    ]
+  },
+  {
+    "id": "alraune",
+    "letter": "A",
+    "title": "Alraune",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Alraune est une Shushu autrefois scellée dans une chambre secrète de la tour de Gisgoul. Une bataille entre chefs bworks ouvre sa prison. Elle lie alors son sort à celui du clan de Bworkana, dont elle décuple la force. Des années plus tard, la guerrière Zulnara doit encore composer avec le caractère de la Shushu qui habite son arme.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-des-brumes": "Île des Brumes"
+    },
+    "references": [
+      "WAKFU · content.67.1246, content.75.6361, content.75.6362, content.159.6357"
+    ],
+    "related": [
+      "bworkana"
+    ]
+  },
+  {
+    "id": "ambroise-defouraille",
+    "letter": "A",
+    "title": "Ambroise Défouraille",
+    "aliases": [
+      "Capitaine Défouraille"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Capitaine de la garde royale de Lombrocorp, Ambroise Défouraille fait arrêter Kerubim et ses compagnons, qu’il soupçonne de travailler pour Sphincter Cell. Il découvre ensuite le rôle du conseiller dans l’empoisonnement du roi. Monté sur le trône, Ambroise nomme les aventuriers Grands Chevaliers de la Couronne.",
+    "links": {
+      "histoire/kerubim": "DOFUS Heroes — Kerubim",
+      "personnages/kerubim-crepin": "Kerubim Crépin"
+    },
+    "sources": [
+      "https://www.otakia.com/57494/produit/bd/kerubim-tome-2-dofus-heroes/"
+    ]
+  },
+  {
+    "id": "amede-chargeur",
+    "letter": "A",
+    "title": "Amédé Chargeur",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au port de Brâkmar, Amédé Chargeur confirme que des membres de plusieurs ordres de la cité sont venus chercher la cargaison signalée à Bonta par l’espion Bishom Pot.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/brakmar": "Brâkmar"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/pot-lagent-double.html",
+      "https://krosmoz.fandom.com/fr/wiki/Am%C3%A9d%C3%A9_Chargeur"
+    ],
+    "references": [
+      "DOFUS · PNJ 2924",
+      "Texte FR 1130226, 588738, 1130227…"
+    ],
+    "related": [
+      "guerrier-bishom-pot",
+      "seci-ves"
+    ]
+  },
+  {
+    "id": "amelia-sancoeur",
+    "letter": "A",
+    "title": "Amélia Sancœur",
+    "aliases": [
+      "Amélia Sancoeur"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Amélia Sancœur prête main-forte à l’expédition de Sufokia lorsque des Riktus attaquent le bateau. Plus tard, elle et Mimi la Merveilleuse protègent Milo Tchatch pendant qu’il déverrouille une écoutille sous l’eau.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/sufokia": "Sufokia"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/sufokia/"
+    ],
+    "references": [
+      "WAKFU · content.7.3830, content.159.6535"
+    ],
+    "related": [
+      "milo-tchatch",
+      "mimi-la-merveilleuse"
+    ]
+  },
+  {
+    "id": "ammar-shall",
+    "letter": "A",
+    "title": "Ammar Shall",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À la Pikantina, Ammar Shall cherche avec sa sœur Dagmar la piste des Quikis qui s’en prennent aux chercheurs d’Épice. Ses premières investigations ne donnent rien jusqu’au témoignage de Pikmama.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-quiki-de-tous-les-quikis.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 3579",
+      "Texte FR 697542, 697486, 697479…"
+    ],
+    "related": [
+      "dagmar-shall",
+      "meteur"
+    ]
+  },
+  {
+    "id": "andre-galaad",
+    "letter": "A",
+    "title": "André Galaad",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "André Galaad accompagne une recrue forgelance des Chevaliers d’Astrub sur la piste de contrebandiers srams. Après le combat, il reste garder la cargaison d’hydromel et charge la recrue de faire son rapport à Yvain Dykt.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-routine-anodine-du-chevalier-citadin.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6840",
+      "Texte FR 982781, 978614, 978607…"
+    ],
+    "related": [
+      "jim-fleps",
+      "yvain-dykt"
+    ]
+  },
+  {
+    "id": "andre-pechec",
+    "letter": "A",
+    "title": "André Péchec",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "André Péchec est un pêcheur installé sur la banquise des Mansots, aux confins du royaume Chuchoku. Il cherche à comprendre pourquoi les Mansots ont soudain massacré les autres espèces qui vivaient à leurs côtés.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/quetes-royaume-chuchoku-mdc/",
+      "https://krosmoz.fandom.com/fr/wiki/Andr%C3%A9_P%C3%A9chec"
+    ],
+    "references": [
+      "WAKFU · content.7.5255, content.48.403"
+    ],
+    "related": [
+      "juspark"
+    ]
+  },
+  {
+    "id": "andree-inkarnay",
+    "letter": "A",
+    "title": "Andrée Inkarnay",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au Temple Céleste d’Incarnam, Andrée Inkarnay propose une potion aux âmes qui souhaitent changer de classe avant de poursuivre leur apprentissage.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/incarnam": "Incarnam"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/reacuteponses-agrave-tout.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 7102",
+      "Texte FR 1190863, 1190864, 1188654…"
+    ]
+  },
+  {
+    "id": "andy-ago",
+    "letter": "A",
+    "title": "Andy Ago",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Andy Ago est un Matouleau du hameau des pêcheurs d’Astrub. Une admiratrice qui n’ose pas lui déclarer ses sentiments charge un intermédiaire de découvrir ce qui ferait chavirer son cœur.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub"
+    },
+    "references": [
+      "WAKFU · content.75.4065, content.64.8257, content.7.4068, content.48.302"
+    ]
+  },
+  {
+    "id": "anemia",
+    "letter": "A",
+    "title": "Anemia",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Anemia est la sœur de Rokko et la bien-aimée de Nomekop. Elle assiste à la chute de son frère pendant la dernière épreuve de l’Écathlon et accuse Nomekop et ses amis de l’avoir assassiné.",
+    "links": {
+      "histoire/dofus-monster-nomekop": "Dofus Monster — Nomekop",
+      "personnages/nomekop": "Nomekop"
+    },
+    "sources": [
+      "https://www.ankama-shop.com/fr/dofus/115-dofus-monster-nomekop-le-crapoteur.html"
+    ],
+    "related": [
+      "rokko"
+    ]
+  },
+  {
+    "id": "annette-daimpeau",
+    "letter": "A",
+    "title": "Annette Daimpeau",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Annette Daimpeau confie une lettre à qui retrouvera son fiancé Dan Lavy, disparu dans l’Hypogée de l’Obsidiantre. Persuadée que Gros Med l’a tué, elle réclame vengeance sans savoir que Dan lui-même a fait annoncer sa mort.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-la-recherche-de-dan-lavy.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1255",
+      "Texte FR 422762, 9077, 595718…"
+    ],
+    "related": [
+      "dan-lavy",
+      "gros-med"
+    ]
+  },
+  {
+    "id": "apifaice",
+    "letter": "A",
+    "title": "Apifaice",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Apifaice est un Iop qui veille sur son jeune frère Mufasa. Il a repris la garde de l’épée de leur père pour épargner cette charge à son cadet. Quand il fusionne avec le Shushu de la lame pour abattre un Craqueleur, il perd le contrôle de ses gestes et attaque ceux qu’il voulait défendre.",
+    "links": {
+      "histoire/wakfu-les-larmes-de-sang": "Wakfu — Les Larmes de sang",
+      "groupes/iops": "Les Iops",
+      "personnages/silas": "Silas"
+    },
+    "sources": [
+      "https://www.otakia.com/26446/produit/bd/les-larmes-de-sang-tome-2-naima-wakfu/",
+      "https://www.otakia.com/20348/produit/bd/wakfu-les-larmes-de-sang-tome-1-silas/"
+    ],
+    "related": [
+      "mufasa"
+    ]
+  },
+  {
+    "id": "apisaphe",
+    "letter": "A",
+    "title": "Apisaphé",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Apisaphé protège les voyageurs qui s’aventurent dans le labyrinthe du Minotoror. Après la trahison du Minotot, elle remet la clef du trône au chercheur du Dofus Pourpre et lui révèle que seul un Taure peut en faire usage.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/ile-minotoror": "Île du Minotoror"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/une-acircme-en-peine.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 2464",
+      "Texte FR 451964, 454844, 451965…"
+    ],
+    "related": [
+      "dofus-pourpre",
+      "gavroch",
+      "lorkos",
+      "minotot",
+      "minotoror"
+    ]
+  },
+  {
+    "id": "archeveque-erazal",
+    "letter": "A",
+    "title": "Archevêque Erazal",
+    "aliases": [
+      "Erazal"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Erazal est un archevêque installé à Srambad, dans le quartier des Maux-Osselets. Il étudie les puits de pouvoir et prépare un sortilège capable de frapper à distance les dirigeants de Bonta et de Brâkmar.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/srambad": "Srambad",
+      "regions/bonta": "Bonta",
+      "personnages/amayiro": "Amayiro",
+      "personnages/ilyzaelle": "Ilyzaelle",
+      "personnages/missiz-frizz": "Missiz Frizz"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-l-ombre-des-murs.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Erazal"
+    ],
+    "references": [
+      "DOFUS · PNJ 4123",
+      "Texte FR 734011, 734012, 746976…"
+    ],
+    "related": [
+      "euph-le-necromant",
+      "vilppu-rhin",
+      "leorictus-sheran-sharm"
+    ]
+  },
+  {
+    "id": "arh-kayuh",
+    "letter": "A",
+    "title": "Arh Kayuh",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Sur le récif des Shushardes, Arh Kayuh a ouvert un portail vers la Shukrute. Elle s’est entendue avec Sthulhu pour en garder l’existence secrète. En échange de sa discrétion, elle doit lui envoyer des aventuriers pour divertir les démons.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/shukrute": "Shukrute"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-5/",
+      "https://krosmoz.fandom.com/fr/wiki/Arh_Kayuh"
+    ],
+    "references": [
+      "WAKFU · content.7.2986, content.159.6274"
+    ],
+    "related": [
+      "sthulhu"
+    ]
+  },
+  {
+    "id": "arlemia-tchatch",
+    "letter": "A",
+    "title": "Arlémia Tchatch",
+    "aliases": [
+      "Arlémia"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Fille de l’archaologue Milo Tchatch, Arlémia garde de son enfance le souvenir de longues journées passées seule parmi les livres. Des souvenirs d’une autre vie auprès des Shushus l’attirent dans la Spirale du vide, où elle devient cheffe de clan. Sur l’île des Brumes, elle met au point un dispositif capable de tromper les machines de Nox.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "personnages/nox": "Nox"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-5/"
+    ],
+    "references": [
+      "WAKFU · content.75.5213, content.75.5215, content.75.6295, content.75.6479, content.75.7029, content.75.7031, content.48.414"
+    ],
+    "related": [
+      "milo-tchatch"
+    ]
+  },
+  {
+    "id": "aros",
+    "letter": "A",
+    "title": "Aros",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Aros est le grand aigle qui veille avec Ganos sur le sanctuaire où vivent Yrehn et l’Élante. Les deux protecteurs de l’île se dressent contre Karn lorsqu’il s’en prend à la créature légendaire.",
+    "links": {
+      "histoire/bestiale": "Bestiale",
+      "groupes/bestiale": "Bestiale (groupe)",
+      "personnages/yrehn": "Yrehn",
+      "personnages/elante": "Élante",
+      "personnages/karn": "Karn"
+    },
+    "sources": [
+      "https://seriesmania.com/festival/fiche/bestiale/",
+      "https://www.toonboom.com/studio-unagi-on-blending-traditional-and-rigged-animation-in-bestiale"
+    ],
+    "related": [
+      "ganos"
+    ]
+  },
+  {
+    "id": "arte-smisse",
+    "letter": "A",
+    "title": "Arte Smisse",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Arte Smisse a dérobé l’arc d’Évangelyne, mais elle ne parvient pas à le faire fonctionner. Quand elle reconnaît la Crâ à bord d’un dirigeable, elle lance son boomerang contre les cordages de la nacelle. Les voyageurs s’écrasent dans la jungle, où Arte compte bien capturer l’archère.",
+    "links": {
+      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "personnages/evangelyne": "Evangelyne"
+    },
+    "sources": [
+      "https://www.otakia.com/57745/produit/les-livres/livres/roman-wakfu-tome-5-danger-dans-la-jungle/"
+    ],
+    "related": [
+      "messer-smisse",
+      "shwarz-smisse"
+    ]
+  },
+  {
+    "id": "arthodan",
+    "letter": "A",
+    "title": "Arthodan",
+    "aliases": [
+      "Roi Arthodan"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Roi de Valonia et maître de la lance Heimër, Arthodan voulait affranchir son peuple de la tutelle des dieux. Après la disparition du roi, le souvenir que les survivants gardent de sa révolte donne son pouvoir à la Lance Originelle des Forgelances.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/archipel-valonia": "Archipel de Valonia",
+      "groupes/forgelances": "Les Forgelances",
+      "personnages/rathrosk": "Rathrosk",
+      "personnages/fallanster": "Fallanster",
+      "personnages/ilyzaelle": "Ilyzaelle",
+      "personnages/roi-beldarion": "Roi Beldarion"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-graine-de-la-revolte.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6939",
+      "Texte FR 981583, 981584, 981587…"
+    ],
+    "related": [
+      "hyurianger"
+    ]
+  },
+  {
+    "id": "ashdur",
+    "letter": "A",
+    "title": "Ashdur",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Cousin d’Aurora, Ashdur se présente à la cour du royaume Sadida comme prétendant à la main d’Amalia Sheran Sharm. Cette perspective de mariage ne séduit guère la princesse.",
+    "links": {
+      "histoire/wakfu-saison-3": "Wakfu — Saison 3",
+      "personnages/aurora": "Aurora",
+      "personnages/amalia-sheran-sharm": "Amalia Sheran Sharm",
+      "regions/royaume-sadida": "Royaume Sadida"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/Ashdur"
+    ]
+  },
+  {
+    "id": "ashoura",
+    "letter": "A",
+    "title": "Ashoura",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ashoura détient Ydra, l’une des sept Lances du Serment. Lorsque les gardiens de ces armes doivent se rassembler au temple des Forgelances, Nascherite se charge en personne de le convaincre de venir.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/archipel-valonia": "Archipel de Valonia",
+      "groupes/forgelances": "Les Forgelances"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/par-l-heritage-qui-vous-lie.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6925",
+      "Texte FR 984810, 985355"
+    ],
+    "related": [
+      "nascherite"
+    ]
+  },
+  {
+    "id": "auguste-lafayette",
+    "letter": "A",
+    "title": "Auguste Lafayette",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Auguste Lafayette voyage aux côtés de Drake Bellamy. Il est avec lui lorsque Drake retrouve Élaine et Encre Noire et leur propose de faire cause commune à l’approche du tournoi de pirates.",
+    "links": {
+      "histoire/tangomango": "Tangomango"
+    },
+    "sources": [
+      "https://www.otakia.com/63974/produit/bd/tangomango-tome-3-le-hurlement-du-singe-wakfu-critique-analyse-resume-test-anecdotes/"
+    ],
+    "related": [
+      "drake-bellamy"
+    ]
+  },
+  {
+    "id": "aurore-boreale",
+    "letter": "A",
+    "title": "Aurore Boréale",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Frigost, Aurore Boréale participe au chantier de l’hôtel de glace. Interrogée sur la disparition de Gérard, elle conseille de chercher du côté de Mel, à l’entrée de la caverne des Mansots.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/les-chasseurs.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1276",
+      "Texte FR 422762, 10242, 10018…"
+    ],
+    "related": [
+      "clyde-parker"
+    ]
+  },
+  {
+    "id": "avotte-boncoeur",
+    "letter": "A",
+    "title": "Avotte Boncœur",
+    "aliases": [
+      "Avotte Boncoeur"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Vulkania, Avotte Boncœur invite les visiteurs à déposer une offrande pour apaiser le Dompteur Céleste, nom donné au dieu Osamodas.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/vulkania": "Archipel de Vulkania",
+      "personnages/dieu-osamodas": "Dieu Osamodas"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/divine-diviniteacute.html",
+      "https://krosmoz.fandom.com/fr/wiki/Avotte_Bonc%C5%93ur"
+    ],
+    "references": [
+      "DOFUS · PNJ 1462",
+      "Texte FR 1081748, 1081750, 1081749…"
+    ],
+    "related": [
+      "otto-brikenbrok"
+    ]
+  },
+  {
+    "id": "azozu",
+    "letter": "A",
+    "title": "Azozu",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Azozu jouait sur la plage avec son ami Nao lorsque des pirates l’ont enlevé. Pour le retrouver, Nao s’est glissé parmi les membres de l’équipage du Poulpe jusqu’à Ereboria.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ereboria": "Ereboria"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ereboria/"
+    ],
+    "references": [
+      "WAKFU · content.75.5550, content.75.5552"
+    ],
+    "related": [
+      "nao",
+      "pohl-le-poulpe"
+    ]
+  },
+  {
+    "id": "azra-soeur-sombre",
+    "letter": "A",
+    "title": "Azra (Sœur Sombre)",
+    "aliases": [
+      "Azra (Soeur Sombre)"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Azra est l’une des trois sorcières connues sous le nom de Sœurs Sombres. Avec Kiki et Elvie, elle épouse Goultard. Les trois sœurs trouvent la mort au cours des aventures d’Arty et de ses compagnons.",
+    "links": {
+      "histoire/dofus-manga": "Dofus — Manga",
+      "personnages/goultard": "Goultard",
+      "personnages/arty": "Arty"
+    },
+    "sources": [
+      "https://www.otakia.com/16067/dicotakia/personnage/goultard-le-barbare-personnage/"
+    ],
+    "related": [
+      "elvie",
+      "kiki-soeur-sombre"
+    ]
+  },
+  {
+    "id": "baajah",
+    "letter": "B",
+    "title": "Baajah",
+    "aliases": [
+      "Baajah le Chasseur"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Baajah le Chasseur se charge lui-même de l’entraînement de son fils Silas. Le Sacrieur lui porte des coups de plus en plus rudes sans parvenir à éveiller ses pouvoirs. Lorsqu’un loup-garou attaque la famille, Baajah fait rempart de son corps pour protéger Silas.",
+    "links": {
+      "histoire/wakfu-les-larmes-de-sang": "Wakfu — Les Larmes de sang",
+      "groupes/sacrieurs": "Les Sacrieurs",
+      "personnages/silas": "Silas"
+    },
+    "sources": [
+      "https://www.otakia.com/20348/produit/bd/wakfu-les-larmes-de-sang-tome-1-silas/",
+      "https://www.otakia.com/26446/produit/bd/les-larmes-de-sang-tome-2-naima-wakfu/"
+    ],
+    "related": [
+      "elina"
+    ]
+  },
+  {
+    "id": "baal-stroud",
+    "letter": "B",
+    "title": "Baal Stroud",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Baal Stroud veille sur le territoire de Kara, à Bonta. Ce membre de clan a pour voisines les Truches qui peuplent les environs de la Truchière Abandonnée.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/bonta": "Bonta"
+    },
+    "sources": [
+      "https://methodwakfu.com/bien-debuter/les-nations/",
+      "https://krosmoz.fandom.com/fr/wiki/Baal_Stroud"
+    ],
+    "references": [
+      "WAKFU · content.7.4813, content.48.362, content.64.470"
+    ]
+  },
+  {
+    "id": "babalu",
+    "letter": "B",
+    "title": "Babalu",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Fils d’Issering le Bricoleur et de Lysse, Babalu grandit auprès des cinq enfants que son père a recueillis après la mort du comte Savergne. Il rentre des champs au moment où ses frères adoptifs viennent de tuer Issering. Devenu guerrier, il se lance à leur poursuite avec son propre fils.",
+    "links": {
+      "histoire/dofus-monster-chevalier-noir": "Dofus Monster — Le Chevalier Noir",
+      "groupes/chevaliers-tourmenteurs": "Chevaliers tourmenteurs",
+      "personnages/chevalier-tenebres": "Chevalier Ténèbres"
+    },
+    "sources": [
+      "https://www.otakia.com/27326/produit/bd/dofus-monster-tome-3-le-chevalier-noir/"
+    ],
+    "related": [
+      "comte-savergne",
+      "lysse",
+      "issering-le-bricoleur"
+    ]
+  },
+  {
+    "id": "badufron",
+    "letter": "B",
+    "title": "Badufron",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À la milice d’Astrub, Badufron confie aux mercenaires des missions dans toute la cité. Il reçoit notamment l’escroc Hippolyte Hique après son arrestation et identifie les Pandikazes derrière une embuscade en forêt.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/combat-de-rue.html",
+      "https://krosmoz.fandom.com/fr/wiki/Badufron"
+    ],
+    "references": [
+      "DOFUS · PNJ 4323",
+      "Texte FR 750336, 748508, 748523…"
+    ],
+    "related": [
+      "cindy-cah",
+      "hippolyte-hique",
+      "nowa"
+    ]
+  },
+  {
+    "id": "bakstab",
+    "letter": "B",
+    "title": "Bakstab",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bakstab apprend l’existence du Décapiteur de Soiffard dans la boutique de Kerubim. Avec son complice Bowiknif, il projette de revendre l’arme. Son Korback se charge d’arracher le coffret des mains de Joris.",
+    "links": {
+      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus — Aux trésors de Kerubim (romans)",
+      "personnages/kerubim-crepin": "Kerubim Crépin",
+      "personnages/joris-jurgen": "Joris Jurgen"
+    },
+    "sources": [
+      "https://www.otakia.com/68745/produit/les-livres/livres/roman-kerubim-dofus-tome-4-le-decapiteur-de-soiffard-critique-test-analyse-resume/",
+      "https://www.mollat.com/livres/1021494/christophe-lambert-dofus-aux-tresors-de-kerubim-vol-4-le-decapiteur-de-soiffard"
+    ],
+    "related": [
+      "bowiknif",
+      "fedora-stetson"
+    ]
+  },
+  {
+    "id": "balbosus-sheran-sharm",
+    "letter": "B",
+    "title": "Balbosus Sheran Sharm",
+    "aliases": [
+      "Balbosus"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Balbosus Sheran Sharm règne sur Bonta après Mothus. Son fils Clustus épouse la dragonne Groukakoss. De cette union descend notamment Léorictus, qui occupe à son tour le trône de Bonta.",
+    "links": {
+      "regions/bonta": "Bonta",
+      "groupes/famille-sheran-sharm": "Famille Sheran Sharm",
+      "personnages/groukakoss": "Groukakoss",
+      "personnages/clustus-sheran-sharm": "Clustus Sheran Sharm",
+      "personnages/dark-vlad": "Dark Vlad"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/Balbosus_Sheran_Sharm"
+    ],
+    "related": [
+      "leorictus-sheran-sharm",
+      "mothus"
+    ]
+  },
+  {
+    "id": "balthus",
+    "letter": "B",
+    "title": "Balthus",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Balthus est le chef des Firefoux de Feudala. Alors que sa santé décline, il attise la méfiance de son fils aîné Boris en lui faisant remarquer que les villageois pourraient préférer Bob pour lui succéder.",
+    "links": {
+      "histoire/dofus-monster-firefoux": "Dofus Monster — Firefoux"
+    },
+    "sources": [
+      "https://www.actusf.com/detail-d-un-article/firefoux"
+    ],
+    "related": [
+      "bob",
+      "boris-firefoux"
+    ]
+  },
+  {
+    "id": "bashar-daukar",
+    "letter": "B",
+    "title": "Bashar Daukar",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bashar Daukar veille à la sécurité des convois de Saharach face aux Léolhyènes. Au port de Sarakech, on vient aussi lui signaler des disparitions de familiers et les cris inquiétants qui s’élèvent du Phare Ouest.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/l-epice-rit.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 3557",
+      "Texte FR 697040, 695502, 697283…"
+    ],
+    "related": [
+      "guillaume-oisson",
+      "ray-deter",
+      "tokie-walker"
+    ]
+  },
+  {
+    "id": "bay-toven",
+    "letter": "B",
+    "title": "Bay Toven",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Tainéla, Bay Toven met les Ouginaks à la recherche d’une clochette volée sur la piste d’une Écaflip du quartier des tailleurs d’Astrub.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/tainela": "Tainéla"
+    },
+    "references": [
+      "WAKFU · content.64.420, content.63.3885, content.7.4069, content.48.303"
+    ],
+    "related": [
+      "tovak",
+      "verna"
+    ]
+  },
+  {
+    "id": "bazalt",
+    "letter": "B",
+    "title": "Bazalt",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bazalt est l’un des champions de Sukko, le chef des Roublards du Sud. Il entre dans l’arène avec Kaniff pour disputer à Kouto Smisse son titre de roi des Roublards.",
+    "links": {
+      "histoire/remington": "Remington",
+      "personnages/kouto-smisse": "Kouto Smisse"
+    },
+    "sources": [
+      "https://www.otakia.com/44182/produit/comics/remington-numero-9-wakfu-critique-analyse-resume-anecdotes/"
+    ],
+    "related": [
+      "kaniff",
+      "sukko"
+    ]
+  },
+  {
+    "id": "bedicee",
+    "letter": "B",
+    "title": "Bédicée",
+    "aliases": [
+      "Esprit de Bédicée"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Une offrande de coquelicot immaculé fait apparaître l’esprit de Bédicée, Bellaphone de la lignée Pourpre. Au puits des âmes, son poing enveloppé de flammes porte le coup qui brise la barrière.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "groupes/bellaphones": "Les Bellaphones"
+    },
+    "sources": [
+      "https://lemondedesdouze.fr/quetes/guide.php?slug=les-fleurs-du-mal"
+    ],
+    "references": [
+      "DOFUS · PNJ 8121",
+      "Texte FR 1233857, 1233858, 1234911…"
+    ],
+    "related": [
+      "lallaru",
+      "nadehuena"
+    ]
+  },
+  {
+    "id": "bengr",
+    "letter": "B",
+    "title": "Bengr",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bengr accueille Pym Éoliath dans son équipe de gladiateurs à son arrivée dans l’Hormonde. Il lui apprend que, pour espérer quitter ce monde, son équipe doit se hisser au premier rang du Totem Arena.",
+    "links": {
+      "histoire/dofus-arena-manga": "DOFUS Arena — Manga",
+      "personnages/pym-eoliath": "Pym Eoliath",
+      "personnages/demon-vi": "Démon VI"
+    },
+    "sources": [
+      "https://www.climaginaire.com/chro/c31/31462.html"
+    ],
+    "related": [
+      "wendy"
+    ]
+  },
+  {
+    "id": "bento-mology",
+    "letter": "B",
+    "title": "Bento Mology",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Blessé dans le désert de Saharach, Bento Mology a besoin d’eau potable et d’une potion pour reprendre des forces. Ses sauveteurs le ramènent ensuite auprès d’Idarfen Madjika, à l’étage du Sabloon.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/l-epice-rit.html",
+      "https://krosmoz.fandom.com/fr/wiki/Bento_Mology"
+    ],
+    "references": [
+      "DOFUS · PNJ 3559",
+      "Texte FR 697188, 697065, 696898…"
+    ],
+    "related": [
+      "idarfen-madjika"
+    ]
+  },
+  {
+    "id": "bettie-phenix",
+    "letter": "B",
+    "title": "Bettie Phénix",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bettie Phénix veille sur les champs d’Astrub. Elle se tient près de Melmac et du campement de la Guilde des Chasseurs, sur les terres où s’ébattent les Tofus.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://wakfu.wiki.gg/wiki/Astrub_Fields"
+    ],
+    "references": [
+      "WAKFU · content.75.3643, content.48.292, content.7.4056"
+    ],
+    "related": [
+      "melmac"
+    ]
+  },
+  {
+    "id": "betty-boob",
+    "letter": "B",
+    "title": "Betty Boob",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au port de Glaswyndah, Betty Boob accueille les vacanciers qui débarquent à Vulkania. Elle leur remet un passeport et y valide leur circuit de découverte de l’archipel, première étape vers la Médaille du Parfait Vacancier.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/vulkania": "Archipel de Vulkania"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/premier-contact.html",
+      "https://krosmoz.fandom.com/fr/wiki/Betty_Boob"
+    ],
+    "references": [
+      "DOFUS · PNJ 1455",
+      "Texte FR 976780, 976777, 12539…"
+    ],
+    "related": [
+      "capitaine-jeanne-heuway",
+      "regisse-kardestin"
+    ]
+  },
+  {
+    "id": "bilby-king",
+    "letter": "B",
+    "title": "Bilby King",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bilby King choisit les concurrents du Gelax Show de Bilbyza. Pour décrocher une invitation, les candidats doivent d’abord faire leurs preuves sur le Radeau de la Musique, puis sortir victorieux d’une épreuve dans la dimension Citron ou Menthe.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/bilbyza": "Bilbyza",
+      "regions/gelaxieme-dimension": "La Gelaxième Dimension"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/bilbyza/",
+      "https://krosmoz.fandom.com/fr/wiki/Bilby_King"
+    ],
+    "references": [
+      "WAKFU · content.7.2470, content.48.204"
+    ],
+    "related": [
+      "bring-comedead",
+      "dj-bilbyboy"
+    ]
+  },
+  {
+    "id": "billon-stroud",
+    "letter": "B",
+    "title": "Billon Stroud",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Billon Stroud est le chef de clan des mines de Sufokia. Il renseigne les mercenaires qui suivent la piste des pirates et des trésors volés jusqu’au Roub’Bar.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/sufokia": "Sufokia"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/"
+    ],
+    "references": [
+      "WAKFU · content.7.4831, content.48.363"
+    ],
+    "related": [
+      "brise-tibias",
+      "malosinus"
+    ]
+  },
+  {
+    "id": "bilouf",
+    "letter": "B",
+    "title": "Bilouf",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bilouf est un guerrier qui prête main-forte à Goultard contre les Shushus de Rushu. Sa fille Djidjie l’accompagne dans la bataille. Tous deux échappent à la fureur de Goultard lorsque celui-ci se retourne contre les habitants du village.",
+    "links": {
+      "histoire/les-shushus-de-rushu": "Les Shushus de Rushu",
+      "personnages/goultard": "Goultard",
+      "personnages/rushu": "Rushu"
+    },
+    "sources": [
+      "https://www.otakia.com/25638/produit/bd/dofus-hs-1-les-shushus-de-rushu/",
+      "https://dofus-rp.fandom.com/fr/wiki/Bilouf"
+    ],
+    "related": [
+      "djidjie"
+    ]
+  },
+  {
+    "id": "bivoak",
+    "letter": "B",
+    "title": "Bivoak",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bivoak est le Koalak qui veille sur le sanctuaire de l’Arbre des Vagabonds. Il protège aussi ceux qui viennent y chercher refuge.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/arbre-vagabonds": "Arbre des Vagabonds",
+      "regions/ether": "Ether"
+    },
+    "references": [
+      "DOFUS · PNJ 3436",
+      "Texte FR 696944, 696904, 697428…"
+    ]
+  },
+  {
+    "id": "bizu",
+    "letter": "B",
+    "title": "Bizu",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bizu est le familier de Tristepin. Les Bworks de l’île où la Confrérie échoue voient en lui un être divin annoncé par une prophétie. Quand Bizu s’interpose pour protéger son maître face à un Trool, les Bworks reconnaissent le signe qu’ils attendaient et interrompent le combat.",
+    "links": {
+      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "personnages/tristepin": "Tristepin de Percedal"
+    },
+    "sources": [
+      "https://www.otakia.com/59937/produit/les-livres/livres/roman-wakfu-tome-6-reunion-de-famille-critique-analyse-test-resume/",
+      "https://www.otakia.com/57745/produit/les-livres/livres/roman-wakfu-tome-5-danger-dans-la-jungle/"
+    ]
+  },
+  {
+    "id": "bo-peye",
+    "letter": "B",
+    "title": "Bo Peye",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Chaque semaine à Vulkania, Bo Peye parie avec un ami qu’il réunira un groupe de camarades dont le poids total atteindra exactement 3 827 kilopotes.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/vulkania": "Archipel de Vulkania"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/les-bons-comptes-font-les-bons-amis.html",
+      "https://krosmoz.fandom.com/fr/wiki/Bo_Peye"
+    ],
+    "references": [
+      "DOFUS · PNJ 1459",
+      "Texte FR 422581, 352885, 352884…"
+    ]
+  },
+  {
+    "id": "boa",
+    "letter": "B",
+    "title": "Boa",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Boa enseigne le Wakfung aux jeunes Éliatropes d’Emrub. Parmi ses élèves figure Naïl, aussi appelé N. Lorsque son disciple menace le refuge de Baltazar, Boa se joint à Lock et à Kouett pour tenter de l’arrêter.",
+    "links": {
+      "histoire/wakfu-gardiens-1": "Wakfu les Gardiens",
+      "personnages/balthazar": "Baltazar",
+      "groupes/eliatropes": "Les Eliatropes"
+    },
+    "sources": [
+      "https://ashes.wakfulesgardiens.com/wiki/index.php/Boa"
+    ],
+    "related": [
+      "kouett",
+      "lock",
+      "n-eliatrope"
+    ]
+  },
+  {
+    "id": "bob",
+    "letter": "B",
+    "title": "Bob",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bob est un jeune Firefoux laissé pour mort par son frère Boris, qui voit en lui un rival pour la succession de leur père. Le fantôme de Bobby lui enseigne le combat. De retour à Feudala, Bob découvre le prix de ces leçons lorsque son maître exige qu’il mène son peuple à la guerre contre les Wabbits.",
+    "links": {
+      "histoire/dofus-monster-firefoux": "Dofus Monster — Firefoux"
+    },
+    "sources": [
+      "https://www.otakia.com/28360/produit/bd/dofus-monster-tome-4-firefoux-critiqu/"
+    ],
+    "related": [
+      "bobby-firefoux",
+      "boris-firefoux"
+    ]
+  },
+  {
+    "id": "bobby-bricoleur",
+    "letter": "B",
+    "title": "Bobby (bricoleur)",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bobby est un bricoleur de la montagne des Koalaks qui s’intéresse à l’élevage.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/montagnes-koalaks": "Montagnes des Koalaks"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/Bobby"
+    ],
+    "references": [
+      "DOFUS · PNJ 2183",
+      "Texte FR 1175522, 546465"
+    ]
+  },
+  {
+    "id": "bobby-firefoux",
+    "letter": "B",
+    "title": "Bobby (Firefoux)",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bobby est le fantôme qui recueille Bob et l’entraîne à combattre son frère Boris. Il intervient en secret dans leur duel pour assurer la victoire de son élève. Il espère ainsi placer à la tête des Firefoux un chef qui acceptera de le venger des Wabbits.",
+    "links": {
+      "histoire/dofus-monster-firefoux": "Dofus Monster — Firefoux"
+    },
+    "sources": [
+      "https://www.otakia.com/28360/produit/bd/dofus-monster-tome-4-firefoux-critiqu/"
+    ],
+    "related": [
+      "boris-firefoux"
+    ]
+  },
+  {
+    "id": "bohowt",
+    "letter": "B",
+    "title": "Bohowt",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bohowt s’est réfugié dans un entrepôt du château du Wa Wabbit. Pour lui venir en aide, il faut d’abord retrouver sa cachette dans les réserves du château, puis le rassurer.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-wabbits": "Île des Wabbits",
+      "personnages/wa-wabbit": "Wa Wabbit"
+    },
+    "references": [
+      "WAKFU · content.63.1482, content.7.2584"
+    ]
+  },
+  {
+    "id": "boris-brakmar",
+    "letter": "B",
+    "title": "Boris (Brâkmar)",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Brâkmar, Boris conteste le pouvoir d’Oto Mustam et la manière dont il dirige la milice de la cité.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/brakmar": "Brâkmar",
+      "personnages/oto-mustam": "Oto Mustam"
+    },
+    "references": [
+      "DOFUS · PNJ 2962",
+      "Texte FR 552072"
+    ]
+  },
+  {
+    "id": "boris-firefoux",
+    "letter": "B",
+    "title": "Boris (Firefoux)",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Boris, fils aîné de Balthus, veut succéder à son père à la tête des Firefoux de Feudala. Il tente d’écarter son frère Bob, très apprécié des villageois. Les deux frères finissent par s’unir lorsqu’ils découvrent les projets de Bobby.",
+    "links": {
+      "histoire/dofus-monster-firefoux": "Dofus Monster — Firefoux"
+    },
+    "sources": [
+      "https://www.actusf.com/detail-d-un-article/firefoux"
+    ]
+  },
+  {
+    "id": "botan-ficus",
+    "letter": "B",
+    "title": "Botan Ficus",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Botan Ficus se souvient du naufrage de l’Arène Dunîl sur l’île de Moon, à l’époque où son père était le chef spirituel des Kannibouls. Son témoignage permet de retrouver Jacky Péti Mécousto, l’ermite qui vit parmi les Kannivores.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-moon": "Île de Moon"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/annexes/quete-moon-lhistoire-dunil/",
+      "https://krosmoz.fandom.com/fr/wiki/Botan_Ficus"
+    ],
+    "references": [
+      "WAKFU · content.7.3873, content.48.283"
+    ],
+    "related": [
+      "jacky-peti-mecousto"
+    ]
+  },
+  {
+    "id": "bouffon-rieur",
+    "letter": "B",
+    "title": "Bouffon Rieur",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le Bouffon Rieur fait partie de la bande de criminels qui s’en prend à la famille Justice. Aux côtés du Docteur Kralamour, ses complices cherchent à atteindre le Chevalier Justice en enlevant Junior.",
+    "links": {
+      "histoire/justice": "Justice",
+      "histoire/wakfu-saison-2": "Wakfu — Saison 2",
+      "personnages/chevalier-justice": "Chevalier Justice"
+    },
+    "sources": [
+      "https://www.otakia.com/57540/produit/bd/justice-wakfu-heroes-critique-analyse-test-resume/"
+    ],
+    "related": [
+      "docteur-kralamour",
+      "justice-senior"
+    ]
+  },
+  {
+    "id": "bovis",
+    "letter": "B",
+    "title": "Bovis",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bovis est un Bouftou redevenu sauvage dont la toison a la consistance de la roche. Dans son antre, Mimi la Merveilleuse tente de le capturer tandis que les envoyés de Magnum Bairefute cherchent à lui prélever une touffe de laine.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/amakna": "Amakna"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/amakna/"
+    ],
+    "references": [
+      "WAKFU · content.63.2720, content.7.3845"
+    ],
+    "related": [
+      "magnum-bairefute",
+      "mimi-la-merveilleuse",
+      "miouze"
+    ]
+  },
+  {
+    "id": "bowiknif",
+    "letter": "B",
+    "title": "Bowiknif",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bowiknif se trouve dans la boutique de Kerubim lorsque Simone reçoit un télégramme réclamant le Décapiteur de Soiffard. Il s’associe à Bakstab pour voler le coffret et le revendre aux receleurs d’Astrub.",
+    "links": {
+      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus — Aux trésors de Kerubim (romans)",
+      "personnages/kerubim-crepin": "Kerubim Crépin",
+      "personnages/simone": "Simone"
+    },
+    "sources": [
+      "https://www.otakia.com/68745/produit/les-livres/livres/roman-kerubim-dofus-tome-4-le-decapiteur-de-soiffard-critique-test-analyse-resume/",
+      "https://www.mollat.com/livres/1021494/christophe-lambert-dofus-aux-tresors-de-kerubim-vol-4-le-decapiteur-de-soiffard"
+    ],
+    "related": [
+      "fedora-stetson"
+    ]
+  },
+  {
+    "id": "bring-comedead",
+    "letter": "B",
+    "title": "Bring Comedead",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bring Comedead attend les candidats du Gelax Show près du totem de Bilbyza. C’est là qu’ils se rendent après l’épreuve de danse, avant de s’aventurer dans la dimension Citron ou Menthe.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/bilbyza": "Bilbyza"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/Bring_Comedead"
+    ],
+    "references": [
+      "WAKFU · content.64.2397, content.64.2398, content.64.2399, content.7.2472"
+    ],
+    "related": [
+      "dj-bilbyboy"
+    ]
+  },
+  {
+    "id": "brique-tusse",
+    "letter": "B",
+    "title": "Brique Tusse",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Brique Tusse croise dans les mines d’Amakna les mercenaires qui enquêtent sur les agissements des Riktus Élites. Des bruits venus des profondeurs les conduisent jusqu’au repaire de la bande.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/amakna": "Amakna"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-amakna/"
+    ],
+    "references": [
+      "WAKFU · content.7.4842"
+    ],
+    "related": [
+      "persee-phore"
+    ]
+  },
+  {
+    "id": "brise-tibias",
+    "letter": "B",
+    "title": "Brise-Tibias",
+    "aliases": [
+      "Brise-Tibia"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Brise-Tibias et ses hommes se retranchent au Roub’Bar, à Sufokia. Après leur défaite, le sort des Roublards et celui des trésors dérobés dépendent du choix de leur vainqueur.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/"
+    ],
+    "references": [
+      "WAKFU · content.7.2016"
+    ],
+    "related": [
+      "smisse-monde"
+    ]
+  },
+  {
+    "id": "brossar",
+    "letter": "B",
+    "title": "Brössar",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Brössar est un Zurikat de la savane astrale. Il aide à retrouver Jenry Hones Jr. sur l’île des Brumes et communique avec lui à l’aide de dessins et de gestes. L’un de ses dessins met l’archaologue sur la piste de Timö, un autre Zurikat de sa famille.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.63.5342, content.75.6571, content.75.6572, content.7.5621, content.48.442, content.159.6654"
+    ],
+    "related": [
+      "jenry-hones-jr"
+    ]
+  },
+  {
+    "id": "bruno",
+    "letter": "B",
+    "title": "Bruno",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bruno est un Firefoux et un ami de Bob. Après avoir surpris les projets de vengeance de Bobby, il libère Boris et rassemble les villageois pour démasquer le fantôme. Réconciliés, les deux frères confient à Bruno la direction de leur peuple.",
+    "links": {
+      "histoire/dofus-monster-firefoux": "Dofus Monster — Firefoux"
+    },
+    "sources": [
+      "https://www.otakia.com/28360/produit/bd/dofus-monster-tome-4-firefoux-critiqu/"
+    ],
+    "related": [
+      "bob",
+      "bobby-firefoux",
+      "boris-firefoux"
+    ]
+  },
+  {
+    "id": "brutas",
+    "letter": "B",
+    "title": "Brutas",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Brutas, ancien chef de la Guilde des Mercenaires, a fondé Astrub. Le campement de fortune des premiers mercenaires est devenu sous sa direction une cité capable de rivaliser avec ses voisines. Sa statue domine encore la fontaine du centre-ville.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-astrub/"
+    ],
+    "references": [
+      "WAKFU · content.63.2137, content.75.2440, content.75.6237"
+    ],
+    "related": [
+      "morfor"
+    ]
+  },
+  {
+    "id": "bworkana",
+    "letter": "B",
+    "title": "Bworkana",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Gisgoul, Bworkana, cheffe d’un clan de Bworks, conclut un pacte avec la Shushu Alraune. Les guerrières de son clan y gagnent une force prodigieuse au prix de leur fertilité. Après leur installation sur l’île des Brumes, Bworkana donne pourtant naissance à Zulnara en 935. Cette naissance restera la seule exception à la malédiction.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-des-brumes": "Île des Brumes"
+    },
+    "references": [
+      "WAKFU · content.67.1246, content.67.1245, content.67.1248, content.7.5622, content.48.441"
+    ],
+    "related": [
+      "crocatzin"
+    ]
+  },
+  {
+    "id": "calben",
+    "letter": "C",
+    "title": "Calben",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Calben est un joueur du Real Boitar et un ancien coéquipier de Ruel Stroud. Avec Posho, il accueille chaleureusement l’Enutrof à l’Académie du Boufbowl, dix ans après son départ de l’équipe.",
+    "links": {
+      "histoire/wakfu-saison-1": "Wakfu — Saison 1",
+      "personnages/ruel-stroud": "Ruel Stroud"
+    },
+    "sources": [
+      "https://www.otakia.com/8739/produit/serie-tv/serie-tv-danimation/wakfu-episode-10-lenfer-du-boufbowl-partie-1-resume/"
+    ],
+    "related": [
+      "boufbowl",
+      "posho",
+      "tolot"
+    ]
+  },
+  {
+    "id": "canar",
+    "letter": "C",
+    "title": "Canar",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Canar est un sujet du roi Sadida. Tandis que le souverain prend connaissance de la missive d’Otomaï, Canar demande de la laine de Bouftou rose à son messager. Il faudra aller la chercher dans la Dimension oubliée.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/royaume-sadida": "Royaume Sadida",
+      "personnages/otomai": "Otomaï"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/zinit-troisieme-partie/",
+      "https://krosmoz.fandom.com/fr/wiki/Canar"
+    ],
+    "references": [
+      "WAKFU · content.7.1388"
+    ],
+    "related": [
+      "gargalou",
+      "renate"
+    ]
+  },
+  {
+    "id": "capitaine-gneux",
+    "letter": "C",
+    "title": "Capitaine Gneux",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le capitaine Gneux vit dans un phare de Frigost. Il ne livre les renseignements qu’il détient sur la disparition de Judas Sticau qu’en échange d’une boisson rapportée du continent.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/chauffage-agrave-moindre-frais.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1243",
+      "Texte FR 422762, 285305, 285311…"
+    ],
+    "related": [
+      "judas-sticau"
+    ]
+  },
+  {
+    "id": "capitaine-hebreuze",
+    "letter": "C",
+    "title": "Capitaine Hébreuze",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Dans la baie Tarad, la capitaine Hébreuze attend pour le compte des contrebandiers une livraison de Kœurs explosifs de Krokilles. Un intrus prétendant venir de la part de Régisse Kardestin découvre ainsi le trafic.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/vulkania": "Archipel de Vulkania"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-secret-de-la-baie-tarad.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1470",
+      "Texte FR 12901, 12308, 77623…"
+    ],
+    "related": [
+      "dina-tapio",
+      "regisse-kardestin"
+    ]
+  },
+  {
+    "id": "capitaine-jeanne-heuway",
+    "letter": "C",
+    "title": "Capitaine Jeanne Heuway",
+    "aliases": [
+      "Jeanne Heuway"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au service de l’Agence Touriste, la capitaine Jeanne Heuway conduit les vacanciers du port de Madrestam jusqu’à Vulkania à bord du Voyageur. Betty Boob les accueille à leur arrivée au port de Glaswyndah.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/amakna": "Amakna"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/premier-contact.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1452",
+      "Texte FR 1080430, 976906, 18571…"
+    ]
+  },
+  {
+    "id": "capitaine-lily",
+    "letter": "C",
+    "title": "Capitaine Lily",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "La capitaine Lily assure la traversée entre le port de Madrestam et l’île des Wabbits. Son bateau transporte notamment les voyageurs qui cherchent à rencontrer Wanald le Sage Lenald.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/amakna": "Amakna",
+      "regions/ile-wabbits": "Île des Wabbits"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/un-sage-parmi-les-sages.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 134, 136",
+      "Texte FR 838882, 13471, 353640…"
+    ],
+    "related": [
+      "wanald-le-sage-lenald"
+    ]
+  },
+  {
+    "id": "capitaine-poup",
+    "letter": "C",
+    "title": "Capitaine Poup",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le capitaine Poup possède une carte que convoitent les chasseurs de trésors. Après en avoir fait une copie et s’être emparés de la Cage en Or, les chercheurs reviennent lui annoncer leur victoire.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/Capitaine_Poup"
+    ],
+    "references": [
+      "WAKFU · content.64.1633, content.64.1643, content.47.2725, content.7.787, content.48.192"
+    ]
+  },
+  {
+    "id": "cassis",
+    "letter": "C",
+    "title": "Cassis",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Cassis devait être le témoin du mariage de son meilleur ami Sho Bubu avec Mélo, gouverneure de l’île de Breta. Par jalousie, il enferme les deux fiancés dans des anneaux et prend la place de Mélo. La Confrérie du Tofu doit lui arracher son sceptre pour délivrer les prisonniers.",
+    "links": {
+      "histoire/wakfu-saison-2": "Wakfu — Saison 2",
+      "personnages/sho-bubu": "Sho Bubu",
+      "personnages/melo": "Mélo"
+    },
+    "sources": [
+      "https://www.otakia.com/39520/produit/serie-tv/serie-tv-danimation/wakfu-s2-episode-22-ep-49-le-silence-des-anneaux-resume/"
+    ]
+  },
+  {
+    "id": "cerpolet",
+    "letter": "C",
+    "title": "Cerpolet",
+    "aliases": [
+      "Premier Épouvantail"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Cerpolet est le grand-père de Percimol. Sous le masque de l’Épouvantail, il tenait autrefois tête aux brigands qui menaçaient les Flaqueux. Il raconte ses exploits à son petit-fils sans lui avouer qu’il en est le héros. Percimol finit par retrouver son masque et son marteau dans une grotte.",
+    "links": {
+      "histoire/wakfu-heroes-percimol": "Wakfu Heroes — Percimol",
+      "personnages/percimol": "Percimol"
+    },
+    "sources": [
+      "https://www.otakia.com/22146/produit/bd/wakfu-heroes-tome-2-percimol/"
+    ]
+  },
+  {
+    "id": "chad-omarsy",
+    "letter": "C",
+    "title": "Chad O’Marsy",
+    "aliases": [
+      "Chad"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Chad O’Marsy rejoint Pandora dans son exploration des dimensions divines. Son allégeance à Sram éclate au grand jour au Xélorium. Dans cette dimension, le voyageur qui les accompagne doit choisir lequel des deux sauver. S’il survit, Chad peut poursuivre l’aventure à ses côtés.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "personnages/pandora": "Pandora",
+      "regions/xelorium": "Xélorium",
+      "personnages/dieu-sram": "Dieu Sram"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/xelorium-present/",
+      "https://methodwakfu.com/quetes/principales/xelorium-passe/",
+      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-2/"
+    ],
+    "references": [
+      "WAKFU · content.7.3084, content.75.2666"
+    ]
+  },
+  {
+    "id": "chaibon",
+    "letter": "C",
+    "title": "Chaibon",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Incarnam, Chaibon se tenait à la Croisée des âmes. Les nouveaux incarnés s’adressaient à lui au moment de quitter les hauteurs célestes pour descendre à Astrub.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/incarnam": "Incarnam"
+    },
+    "references": [
+      "WAKFU · content.67.424, content.64.1090, content.64.1223"
+    ],
+    "related": [
+      "grand-maitre-kano"
+    ]
+  },
+  {
+    "id": "chalcas",
+    "letter": "C",
+    "title": "Chalcas",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Depuis le temple Ouginak, Chalcas mène la lutte contre Toxine. Il fait enquêter sur son gang à Srambad, puis réunit des armes en Nécronyx pour pétrifier les Trépamorts qu’il soupçonne de servir l’assassine.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "groupes/ouginaks": "Les Ouginaks",
+      "personnages/toxine": "Toxine"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-jour-des-assassins.html",
+      "https://krosmoz.fandom.com/fr/wiki/Chalcas"
+    ],
+    "references": [
+      "DOFUS · PNJ 3712",
+      "Texte FR 718557, 742631, 718561…"
+    ]
+  },
+  {
+    "id": "chamane-sekismeth",
+    "letter": "C",
+    "title": "Chamane Sekismeth",
+    "aliases": [
+      "Sekismeth"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Épouse du roi Lhéoden, Sekismeth est la chamane des Rhoarims. Elle consulte les esprits égarés d’Osavora et comprend que la clef du dérèglement des saisons est à chercher du côté du Titan Gargandyas.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/osavora": "Osavora",
+      "personnages/gargandyas": "Gargandyas"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/trois-coeurs-un-roi.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 7762",
+      "Texte FR 1140855, 1140841, 1140886…"
+    ],
+    "related": [
+      "grimaslan",
+      "roi-lheoden"
+    ]
+  },
+  {
+    "id": "charles-aigri-de-la-vileardente",
+    "letter": "C",
+    "title": "Charles-Aigri de La Vileardente",
+    "aliases": [
+      "Charles-Aigri"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Brâkmar, l’Ouginak Charles-Aigri de La Vileardente mène ses expériences dans l’usine de Sidimote. En échange d’un orichalque, il obtient de l’aide pour achever une Mékamomie. L’expérience tourne mal et il faut vaincre Kroutânkharton pour récupérer l’orichalque qui lui sert de cœur.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/brakmar": "Brâkmar",
+      "groupes/ouginaks": "Les Ouginaks"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/brakmar/",
+      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-2/",
+      "https://krosmoz.fandom.com/fr/wiki/Charles-Aigri_de_La_Vileardente"
+    ],
+    "references": [
+      "WAKFU · content.7.4039"
+    ],
+    "related": [
+      "renemille-lebbocq"
+    ]
+  },
+  {
+    "id": "charlize-furi",
+    "letter": "C",
+    "title": "Charlize Furi",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Charlize Furi cherche un pilote pour ses chars à voile de Saharach. Après le refus de Mariol Kratth, son seul espoir repose sur Max le Fou, alors prisonnier des Cacterres.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-fou-rit-et-rode.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 3522",
+      "Texte FR 697427, 697001, 696869…"
+    ],
+    "related": [
+      "mariol-kratth",
+      "max-le-fou"
+    ]
+  },
+  {
+    "id": "charlot-darvin",
+    "letter": "C",
+    "title": "Charlot Darvin",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Membre de la Corporation Parafiole à Saharach, Charlot Darvin renseigne les visiteurs sur les expériences en cours. Il confie les clefs de son laboratoire à Henriette, qui y prépare une nouvelle variété d’Épice.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/l-epice-rit.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Charlot_Darvin"
+    ],
+    "references": [
+      "DOFUS · PNJ 3538",
+      "Texte FR 701286, 697344, 697186…"
+    ],
+    "related": [
+      "henriette",
+      "idarfen-madjika"
+    ]
+  },
+  {
+    "id": "charongnard",
+    "letter": "C",
+    "title": "Charon’Gnard",
+    "aliases": [
+      "Charon Gnard"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Charon’Gnard a péri dans le naufrage de sa chaloupe. À Externam, il échappe au jugement et suit les Ravageurs, qui le conduisent auprès d’Helzbeth. Devenu chef de clan de la Route des morts, il connaît les légendes du Ch’Tyx, le fleuve qui traverse la Shukrute avant de rejoindre Akeranzu.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/externam": "Externam",
+      "regions/shukrute": "Shukrute"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-5/"
+    ],
+    "references": [
+      "WAKFU · content.7.5320, content.48.417"
+    ],
+    "related": [
+      "helzbeth"
+    ]
+  },
+  {
+    "id": "chasa",
+    "letter": "C",
+    "title": "Chasa",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Chasa est une démone passionnée de figurines Krosmaster. Parmi les pièces qu’elle demande aux collectionneurs de lui rapporter se trouvent celles d’Anna Tommy, de Liane Zolie et de Srammy.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "groupes/demons": "Les Démons"
+    },
+    "references": [
+      "WAKFU · content.67.390, content.64.1412, content.64.1425"
+    ]
+  },
+  {
+    "id": "chato-smisse-o-laffit",
+    "letter": "C",
+    "title": "Chato Smisse O. Laffit",
+    "aliases": [
+      "Chato Smisse",
+      "Chato"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Chato Smisse O. Laffit est le patriarche de la famille de Roublards qui détient les affaires volées à la Confrérie du Tofu. Après l’intrusion de Yugo et de ses amis à l’anniversaire de sa petite-fille Peti, il comprend qu’ils reviendront chercher le reste de leur équipement.",
+    "links": {
+      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "personnages/yugo": "Yugo",
+      "groupes/roublards": "Les Roublards"
+    },
+    "sources": [
+      "https://www.otakia.com/50691/produit/les-livres/livres/bayard-roman-wakfu-tome-2-le-repere-des-roublards-critique-test-analyse-resume/",
+      "https://www.otakia.com/57745/produit/les-livres/livres/roman-wakfu-tome-5-danger-dans-la-jungle/",
+      "https://www.otakia.com/59937/produit/les-livres/livres/roman-wakfu-tome-6-reunion-de-famille-critique-analyse-test-resume/"
+    ],
+    "related": [
+      "peti",
+      "shwarz-smisse"
+    ]
+  },
+  {
+    "id": "chauchane",
+    "letter": "C",
+    "title": "Chauchane",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Chauchane est une cheffe cuisinière d’Amakna. Elle accueille les apprentis au parfum de ses fournées de pain, dont la mie est réputée pour son moelleux.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/amakna": "Amakna"
+    },
+    "references": [
+      "WAKFU · content.75.4513, content.7.4801"
+    ]
+  },
+  {
+    "id": "chef-bologno",
+    "letter": "C",
+    "title": "Chef Bologno",
+    "aliases": [
+      "Bologno"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le chef Bologno enseigne la cuisine et la boulangerie à Astrub. Les mercenaires le connaissent aussi comme l’un des artisans auprès desquels ils perçoivent la taxe de participation pour le compte de Pépé Pâle.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://methodwakfu.com/artisanat/les-metiers/",
+      "https://methodwakfu.com/quetes/quetes-royaume-chuchoku-mdc/"
+    ],
+    "references": [
+      "WAKFU · content.7.2775"
+    ],
+    "related": [
+      "pepe-pale"
+    ]
+  },
+  {
+    "id": "chef-cacterre",
+    "letter": "C",
+    "title": "Chef Cacterre",
+    "aliases": [
+      "Chef des Cacterres"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le chef des Cacterres de Saharach sait communiquer avec les esprits de ses ancêtres. Il se recueille dans leur cimetière pour découvrir comment rouvrir le passage que les anciens ont scellé avec leur mycélium.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/saharach/"
+    ],
+    "references": [
+      "WAKFU · content.7.2997"
+    ],
+    "related": [
+      "habar-barhabi",
+      "maitre-bolet"
+    ]
+  },
+  {
+    "id": "chef-meccanox",
+    "letter": "C",
+    "title": "Chef Meccanox",
+    "aliases": [
+      "Meccanox"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Meccanox dirige les Grouilleux de l’île des Brumes au service de Nox. Les conditions de travail qu’il leur impose poussent Julpi à organiser une révolte. Quand Meccanox comprend que le nouvel auxiliaire qu’il a recruté en a après son maître, il tente de l’éliminer.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-des-brumes": "Île des Brumes",
+      "personnages/nox": "Nox"
+    },
+    "references": [
+      "WAKFU · content.63.5348, content.75.6520, content.75.6685, content.7.5618, content.48.445"
+    ],
+    "related": [
+      "julpi",
+      "petokask"
+    ]
+  },
+  {
+    "id": "chef-rhonte",
+    "letter": "C",
+    "title": "Chef Rhonté",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Frigost, le chef Rhonté organise les recherches lorsque ses employés disparaissent près d’une réserve de bois. Les rescapés doivent être raccompagnés un à un jusqu’à lui pour retrouver le chemin de la Bourgade.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/promenons-nous-dans-les-bois.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1242",
+      "Texte FR 422762, 465148, 196744…"
+    ],
+    "related": [
+      "grimebene",
+      "richard-rouge"
+    ]
+  },
+  {
+    "id": "cher-flesh",
+    "letter": "C",
+    "title": "Cher Flesh",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Cher Flesh est cuisinière à Brâkmar. Fidèle aux leçons de son formateur, elle ne se sépare guère de son hachoir et propose aux visiteurs des pièces de viande fraîchement découpées.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/brakmar": "Brâkmar"
+    },
+    "sources": [
+      "https://methodwakfu.com/bien-debuter/les-nations/",
+      "https://krosmoz.fandom.com/fr/wiki/Cher_Flesh"
+    ],
+    "references": [
+      "WAKFU · content.75.4492, content.7.4818"
+    ]
+  },
+  {
+    "id": "chevalier-dastrub",
+    "letter": "C",
+    "title": "Chevalier d’Astrub",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Captif du culte d’Ogrest à Astrub, ce chevalier rejoint les rangs de ceux qui le délivrent. Il combat dès lors aux côtés de ses libérateurs au cours de leurs voyages dans le Monde des Douze.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub",
+      "groupes/culte-ogrest": "Le Culte d’Ogrest",
+      "personnages/ogrest": "Ogrest"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/astrub/",
+      "https://methodwakfu.com/bien-debuter/compagnie-et-heros/"
+    ],
+    "references": [
+      "DOFUS · PNJ 2274",
+      "Texte FR 997055, 376267, 997954…",
+      "WAKFU · content.7.2867"
+    ],
+    "related": [
+      "schredderche"
+    ]
+  },
+  {
+    "id": "chochi",
+    "letter": "C",
+    "title": "Chochi",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Chochi est le scribe qui remarque qu’une copie a pris la place du registre original des récoltes de bambou à la bibliothèque de Pandala. L’absence du sceau réglementaire éveille ses soupçons.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/sous-le-bois-de-sa-colere.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 5603",
+      "Texte FR 841849, 841850, 841857…"
+    ],
+    "related": [
+      "kykori"
+    ]
+  },
+  {
+    "id": "chouquette",
+    "letter": "C",
+    "title": "Chouquette",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Chouquette est l’assistante du boulanger Ratafouine. Par amour pour son maître, elle sabote le travail de Xav afin de l’empêcher de remporter le concours de Chtibou. Ratafouine découvre la supercherie et lui ordonne de laisser son fils en paix.",
+    "links": {
+      "histoire/wakfu-saison-1": "Wakfu — Saison 1",
+      "personnages/xav-le-boulanger": "Xav le Boulanger"
+    },
+    "sources": [
+      "https://www.otakia.com/8737/produit/serie-tv/serie-tv-danimation/wakfu-episode-08-xav-le-boulanger-resume/",
+      "https://krosmoz.fandom.com/fr/wiki/Chouquette"
+    ],
+    "related": [
+      "ratafouine"
+    ]
+  },
+  {
+    "id": "chuchoconsul",
+    "letter": "C",
+    "title": "Chuchoconsul",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le Chuchoconsul est un chef de clan du royaume Chuchoku. Il renseigne les visiteurs de l’île des Chuchoteurs et reçoit de nouveau les enquêteurs lancés sur la piste d’une étrange mélodie pendant l’Éliocalypse.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/royaume-chuchoku": "Royaume Chuchoku"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/royaume-chuchoku/",
+      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-4/"
+    ],
+    "references": [
+      "WAKFU · content.7.2077, content.48.183"
+    ]
+  },
+  {
+    "id": "cindy-cah",
+    "letter": "C",
+    "title": "Cindy Cah",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Astrub, Cindy Cah organise la récupération des biens dérobés par de minuscules voleurs. Pour se glisser dans les repaires des Vilinsekts, les volontaires doivent se faire tout petits à l’aide d’une baguette magique.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/les-as-de-la-cambriole.html",
+      "https://krosmoz.fandom.com/fr/wiki/Cindy_Cah"
+    ],
+    "references": [
+      "DOFUS · PNJ 4366",
+      "Texte FR 748636, 748647, 748637…"
+    ]
+  },
+  {
+    "id": "cirle-drawde",
+    "letter": "C",
+    "title": "Cirle Drawde",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À l’atelier des alchimistes d’Astrub, Cirle Drawde veut impressionner Nibé Lulle avec une potion de sa fabrication. Il lui manque cinq fleurs violettes qu’il faut cueillir et rapporter avant qu’elles ne se fanent.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/patt-patrouille.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 599",
+      "Texte FR 751872, 108904, 108907…"
+    ],
+    "related": [
+      "nibe-lulle"
+    ]
+  },
+  {
+    "id": "ciross",
+    "letter": "C",
+    "title": "Ciross",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ciross a quitté Albuera à la recherche du prince Lance Dur, aperçu dans l’archipel d’Ereboria. Depuis le port, il cherche aussi à savoir ce que font les Steamers dans les mines néo-sufokiennes.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ereboria": "Ereboria",
+      "personnages/lancedur": "Lance Dur"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ereboria/",
+      "https://methodwakfu.com/quetes/annexes/quetes-ereboria-mdc/"
+    ],
+    "references": [
+      "WAKFU · content.7.5406, content.159.7447, content.75.5599"
+    ]
+  },
+  {
+    "id": "clarisse-tosha",
+    "letter": "C",
+    "title": "Clarisse Tosha",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À la Bourgade, Clarisse Tosha connaît les secrets de ses voisins. Elle révèle que Quentin Flush a offert son anneau à Agnès Péha, un indice dans l’enquête sur l’enlèvement de Richard Cutier.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-qui-profite-le-boufmouth.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1245",
+      "Texte FR 422762, 765134, 310082…"
+    ],
+    "related": [
+      "quentin-flush",
+      "richard-cutier"
+    ]
+  },
+  {
+    "id": "clyde-parker",
+    "letter": "C",
+    "title": "Clyde Parker",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À la milice de la Bourgade, Clyde Parker organise les recherches après la disparition de Gérard. Les indices découverts dans la caverne des Mansots lui apprennent la mort du chasseur.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/les-chasseurs.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1253",
+      "Texte FR 1160737, 271399, 756967…"
+    ]
+  },
+  {
+    "id": "comte-savergne",
+    "letter": "C",
+    "title": "Comte Savergne",
+    "aliases": [
+      "Comte Saverne",
+      "Savergne"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le comte Savergne enlève des villageois pour les soumettre à ses expériences. Le roi Clustus envoie Issering le Bricoleur mettre fin à ces atrocités. Après avoir tué le comte, Issering découvre ses cinq enfants, Nuage, Feuille, Goutte, Flamme et Ténèbre, et décide de les élever avec son fils Babalu.",
+    "links": {
+      "histoire/dofus-monster-chevalier-noir": "Dofus Monster — Le Chevalier Noir",
+      "personnages/chevalier-nuage": "Chevalier Nuage",
+      "groupes/chevaliers-tourmenteurs": "Chevaliers tourmenteurs",
+      "personnages/chevalier-feuille": "Chevalier Feuille",
+      "personnages/chevalier-flamme": "Chevalier Flamme",
+      "personnages/chevalier-goutte": "Chevalier Goutte",
+      "personnages/chevalier-tenebres": "Chevalier Ténèbres",
+      "personnages/clustus-sheran-sharm": "Clustus Sheran Sharm"
+    },
+    "sources": [
+      "https://www.otakia.com/27326/produit/bd/dofus-monster-tome-3-le-chevalier-noir/"
+    ],
+    "related": [
+      "issering-le-bricoleur",
+      "lysse"
+    ]
+  },
+  {
+    "id": "conseillere-archie",
+    "letter": "C",
+    "title": "Conseillère Archie",
+    "aliases": [
+      "Archie"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À la Tour du Conseil d’Astrub, la conseillère Archie reçoit les nouvelles âmes venues d’Incarnam. Elle leur confie une première enquête sur les Dofus, puis fait connaître leurs exploits aux représentants de leur classe.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/les-principes-d-archie-m-aident.html",
+      "https://krosmoz.fandom.com/fr/wiki/Conseill%C3%A8re_Archie"
+    ],
+    "references": [
+      "DOFUS · PNJ 1502",
+      "Texte FR 749110, 595771, 579850…"
+    ],
+    "related": [
+      "envoyee-des-douze"
+    ]
+  },
+  {
+    "id": "contremaitre-piokito",
+    "letter": "C",
+    "title": "Contremaître Piokito",
+    "aliases": [
+      "Piokito"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Piokito est le maître des forges d’Astrub. Il forme les armuriers et les maîtres d’armes. Ses connaissances s’étendent au harnachement des montures, sujet sur lequel il peut fournir un ouvrage aux cavaliers.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://methodwakfu.com/artisanat/les-metiers/",
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-astrub/"
+    ],
+    "references": [
+      "WAKFU · content.7.2776"
+    ]
+  },
+  {
+    "id": "courte-queue",
+    "letter": "C",
+    "title": "Courte Queue",
+    "aliases": [
+      "Kiki des frères Flush"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Courte Queue, surnommé Kiki, est le benjamin des frères Flush. Ce pirate Écaflip n’a pas prononcé un mot depuis onze mois lorsqu’Otomaï parie avec ses frères qu’il parviendra à le faire parler.",
+    "links": {
+      "histoire/ogrest-la-legende": "Ogrest la Légende",
+      "personnages/otomai": "Otomaï",
+      "groupes/ecaflips": "Les Ecaflips"
+    },
+    "sources": [
+      "https://www.otakia.com/28853/produit/serie-tv/serie-tv-danimation/ogrest-la-legende-episode-hs-resume/"
+    ],
+    "related": [
+      "longue-queue",
+      "moyenne-queue"
+    ]
+  },
+  {
+    "id": "cresus-piquesous",
+    "letter": "C",
+    "title": "Crésus Piquesous",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Crésus Piquesous est un membre de clan d’Astrub qui promet de belles aventures aux visiteurs. Avant de leur en dire davantage, il veut surtout savoir combien de kamas ils sont prêts à investir.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub"
+    },
+    "references": [
+      "WAKFU · content.75.3634, content.48.299, content.7.4058"
+    ]
+  },
+  {
+    "id": "crocatzin",
+    "letter": "C",
+    "title": "Crocatzin",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Fils de Crocoburio, Crocatzin a consigné les derniers jours de son peuple sur l’île des Brumes. Après sa mort, son esprit confie aux aventuriers une dernière tâche. Ils doivent affronter les créatures les plus puissantes de l’île pour stabiliser l’énergie négative du Dofus Ébène.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-des-brumes": "Île des Brumes",
+      "personnages/crocoburio": "Crocoburio"
+    },
+    "references": [
+      "WAKFU · content.67.1237, content.63.5554, content.75.6540, content.7.5759"
+    ],
+    "related": [
+      "dofus-ebene"
+    ]
+  },
+  {
+    "id": "dagmar-shall",
+    "letter": "D",
+    "title": "Dagmar Shall",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au Sabloon, Dagmar Shall recrute de l’aide pour identifier les bandits qui attaquent les chercheurs d’Épice. Quand elle découvre le mobile des Quikis, elle consent à les laisser libres dans l’espoir qu’ils demanderont pardon.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-quiki-de-tous-les-quikis.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 3578",
+      "Texte FR 697516, 697556, 697534…"
+    ],
+    "related": [
+      "meteur"
+    ]
+  },
+  {
+    "id": "daigoro",
+    "letter": "D",
+    "title": "Daïgoro",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Daïgoro apprend le Pandawushu auprès de Zatoïshwan, légendaire maître pandawa. Les combattants qui souhaitent se mesurer au disciple le retrouvent sur une petite île au large de Pandala.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "histoire/dofus-monster-zatoishwan": "Dofus Monster — Zatoïshwan",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://dofus.jeuxonline.info/actualite/32543/daigoro-disciple-pandawushu-zatoishwan",
+      "https://dofus-rp.fandom.com/fr/wiki/Da%C3%AFgoro"
+    ],
+    "references": [
+      "DOFUS · PNJ 5769",
+      "Texte FR 846909, 849500, 849501…"
+    ],
+    "related": [
+      "zatoishwan"
+    ]
+  },
+  {
+    "id": "daimya-hikomi",
+    "letter": "D",
+    "title": "Daimya Hikomi",
+    "aliases": [
+      "Hikomi"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Hikomi gouverne Pandala depuis le palais de bambou. Elle réunit les dignitaires de l’île à la Pandassemblée et décide qui peut rencontrer le Grandapan. Lorsque les esprits s’en prennent aux villages, elle cherche à apaiser leur colère.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala",
+      "regions/pandalousie": "Pandalousie"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-la-croisee-des-mondes.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Daimya_Hikomi",
+      "https://krosmoz.fandom.com/fr/wiki/Daimya_Hikomi"
+    ],
+    "references": [
+      "DOFUS · PNJ 5560",
+      "Texte FR 839690, 876545, 877725…"
+    ],
+    "related": [
+      "le-grandapan",
+      "pandarin-sudopong",
+      "wulan"
+    ]
+  },
+  {
+    "id": "dame-du-lac",
+    "letter": "D",
+    "title": "Dame du Lac",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À la Source, la Dame du Lac annonce que les Bellaphones sont de nouveau nombreux à voir le jour. Elle invite les nouveaux venus à découvrir les Dragons Primordiaux dans le livre que le temple leur consacre.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "groupes/bellaphones": "Les Bellaphones",
+      "groupes/dragons-primordiaux": "Dragons Primordiaux"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/devotion-aux-dragons-primordiaux.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 8043",
+      "Texte FR 1231218, 1231282, 1231286…"
+    ]
+  },
+  {
+    "id": "dan-lavy",
+    "letter": "D",
+    "title": "Dan Lavy",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Porté disparu à Frigost, Dan Lavy se cache dans l’Hypogée de l’Obsidiantre. Épris de Gros Med, il fait annoncer sa mort à sa fiancée Annette pour lui épargner la vérité. Elle accuse alors Gros Med de l’avoir tué et réclame vengeance.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-la-recherche-de-dan-lavy.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1361",
+      "Texte FR 311362, 311364, 11370…"
+    ],
+    "related": [
+      "gros-med"
+    ]
+  },
+  {
+    "id": "danaba-retzu",
+    "letter": "D",
+    "title": "Danaba Retzu",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Grobe, Danaba Retzu combat les spectres au sein de l’ordre des Spiritueurs. Elle connaît l’emplacement de la tombe du samouraï Minamoto Tsuneyoshi et indique comment entreprendre sa délivrance.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/ou-est-mon-samourai.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Danaba_Retzu",
+      "https://krosmoz.fandom.com/fr/wiki/Danaba_Retzu"
+    ],
+    "references": [
+      "DOFUS · PNJ 5837",
+      "Texte FR 854056, 888436, 854634…"
+    ],
+    "related": [
+      "minamoto-tsuneyoshi",
+      "zhoutan"
+    ]
+  },
+  {
+    "id": "david-croquette",
+    "letter": "D",
+    "title": "David Croquette",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "David Croquette appartient à la Guilde des Chasseurs de l’île Sberg. Les nouveaux arrivants s’adressent à lui pour s’équiper contre le froid et se procurer des fourrures de Glagla.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ile-sberg/",
+      "https://krosmoz.fandom.com/fr/wiki/David_Croquette"
+    ],
+    "references": [
+      "WAKFU · content.7.2394"
+    ]
+  },
+  {
+    "id": "dede-papipay",
+    "letter": "D",
+    "title": "Dédé Papipay",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Dédé Papipay anime un jeu de dés à la Foire du Trool. Il en expose les règles aux visiteurs et annonce les combinaisons obtenues à chaque lancer.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/foire-du-trool": "Foire du Trool"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/D%C3%A9d%C3%A9_Pipay"
+    ],
+    "references": [
+      "DOFUS · PNJ 7577",
+      "Texte FR 1106312, 1107214, 1106425…"
+    ]
+  },
+  {
+    "id": "dede-structeur",
+    "letter": "D",
+    "title": "Dédé Structeur",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Dédé Structeur est le chef de clan de la plaine des Riktus, en Amakna. Avant d’accepter une recrue, il exige qu’elle prouve sa valeur en participant aux affrontements de la plaine.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-amakna/"
+    ],
+    "references": [
+      "WAKFU · content.7.4792, content.48.342"
+    ],
+    "related": [
+      "rick-tuche"
+    ]
+  },
+  {
+    "id": "dekster",
+    "letter": "D",
+    "title": "Dekster",
+    "aliases": [
+      "Dekster le Chacha"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Dekster est le Chacha de Liselle de Richeterre. Enlevé à Vulkania, il est retrouvé sur l’îlot Zamodasse, caché derrière un panier de poires. Une Sousouris suffit à le convaincre de rentrer.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/vulkania": "Archipel de Vulkania"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/lamegravere-liselle-a-perdu-son-chacha.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1469",
+      "Texte FR 9512, 10800"
+    ],
+    "related": [
+      "liselle-de-richeterre"
+    ]
+  },
+  {
+    "id": "dhain",
+    "letter": "D",
+    "title": "Dhain",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Dhain accueille les chasseurs de trésors en Cania. À la Malle aux Trésors, il leur propose de tenter leur chance avec le coffre d’Enutrof et les renseigne sur les chasses archéologiques.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/cania": "Plaines de Cania"
+    },
+    "references": [
+      "DOFUS · PNJ 2345",
+      "Texte FR 418794, 418694, 418767…"
+    ]
+  },
+  {
+    "id": "dhan-sominik-kraust",
+    "letter": "D",
+    "title": "Dhan Sominik Kraust",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Dhan Sominik Kraust est un membre de clan de l’île aux Moines. Les chasseurs de trésors se repèrent à sa position pour retrouver plusieurs caches dispersées sur l’île.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-aux-moines": "Île aux Moines"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/Dhan_Sominik_Kraust"
+    ],
+    "references": [
+      "WAKFU · content.63.1897, content.48.177, content.7.1785"
+    ],
+    "related": [
+      "nonne"
+    ]
+  },
+  {
+    "id": "dida",
+    "letter": "D",
+    "title": "Dida",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Dida commande la septième compagnie envoyée à la recherche de Brumen Tinctorias. Avec Flake et Luke, elle interroge les clients de l’auberge d’Ombris Urticante. Elle comprend que Tassa Ivy protège le fugitif, mais découvre trop tard que Brumen a empoisonné ses hommes.",
+    "links": {
+      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster — Brumen Tinctorias",
+      "personnages/brumen-tinctorias": "Brumen Tinctorias"
+    },
+    "sources": [
+      "https://www.otakia.com/29334/produit/bd/dofus-monster-tome-6-brumen-tinctorias/"
+    ],
+    "related": [
+      "flake",
+      "luke",
+      "tassa-ivy",
+      "feruor-mithridate",
+      "yzua-le-suspect"
+    ]
+  },
+  {
+    "id": "didier-grognard",
+    "letter": "D",
+    "title": "Didier Grognard",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Didier Grognard décide qui peut participer à Kokokolantha, le jeu de survie de la dune Kane. La perspective de faire remonter les audiences le convainc d’accepter un candidat surprise.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/"
+    ],
+    "references": [
+      "WAKFU · content.7.4861"
+    ],
+    "related": [
+      "hugo-surlo",
+      "kokoumba",
+      "woundir"
+    ]
+  },
+  {
+    "id": "dina-tapio",
+    "letter": "D",
+    "title": "Dina Tapio",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Dina Tapio connaît les Krokilles de Vulkania. Elle explique à ceux qui enquêtent sur la baie Tarad que leur Kœur, d’abord explosif, se stabilise lorsqu’elles deviennent des Dragœufs.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/vulkania": "Archipel de Vulkania"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-secret-de-la-baie-tarad.html",
+      "https://krosmoz.fandom.com/fr/wiki/Dina_Tapio"
+    ],
+    "references": [
+      "DOFUS · PNJ 1454",
+      "Texte FR 422608, 10773, 9619…"
+    ],
+    "related": [
+      "matt-hematik"
+    ]
+  },
+  {
+    "id": "dj-bilbyboy",
+    "letter": "D",
+    "title": "DJ Bilbyboy",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "DJ Bilbyboy anime le Radeau de la Musique à Bilbyza. Les candidats que lui envoie Bilby King doivent relever son défi de danse pour poursuivre les sélections du Gelax Show.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/bilbyza": "Bilbyza"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/bilbyza/"
+    ],
+    "references": [
+      "WAKFU · content.7.2502"
+    ]
+  },
+  {
+    "id": "django",
+    "letter": "D",
+    "title": "Django",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Django révèle qu’un attentat se prépare contre le Wa Wabbit. Il invite ses alliés à gagner le quartier général des Black Wabbits pour déjouer le complot.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-wabbits": "Île des Wabbits",
+      "personnages/wa-wabbit": "Wa Wabbit"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ile-des-wabbits/"
+    ],
+    "references": [
+      "WAKFU · content.7.2637"
+    ],
+    "related": [
+      "weine-wabbit"
+    ]
+  },
+  {
+    "id": "djidjie",
+    "letter": "D",
+    "title": "Djidjie",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Fille du guerrier Bilouf, Djidjie combat les Shushus aux côtés de Goultard. Lorsque l’affrontement tourne au massacre, son père et elle figurent parmi les rares survivants. Bien plus tard, la famille Justice conserve le souvenir de cette spécialiste de la lutte contre les Shushus.",
+    "links": {
+      "histoire/les-shushus-de-rushu": "Les Shushus de Rushu",
+      "histoire/justice": "Justice",
+      "personnages/goultard": "Goultard"
+    },
+    "sources": [
+      "https://www.otakia.com/57540/produit/bd/justice-wakfu-heroes-critique-analyse-test-resume/",
+      "https://dofus-rp.fandom.com/fr/wiki/Djidjie"
+    ]
+  },
+  {
+    "id": "docteur-hou",
+    "letter": "D",
+    "title": "Docteur Hou",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Spécialiste des voyages dans le temps, le Docteur Hou travaille à la bibliothèque de Sufokia. Avec le bricoleur Roukerol de Nerouz, il conçoit un scaphandre chronomantique destiné à protéger les voyageurs des effets du temps.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/sufokia": "Sufokia",
+      "personnages/henual": "Henual"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/ce-sera-mieux-avant.html",
+      "https://krosmoz.fandom.com/fr/wiki/Docteur_Hou"
+    ],
+    "references": [
+      "DOFUS · PNJ 1590",
+      "Texte FR 790128, 655612, 355079…"
+    ],
+    "related": [
+      "roukerol-de-nerouz"
+    ]
+  },
+  {
+    "id": "docteur-kralamour",
+    "letter": "D",
+    "title": "Docteur Kralamour",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le Docteur Kralamour est un Shushu enfermé dans une ceinture. En prenant possession de Nicien, il acquiert la force nécessaire pour affronter le Chevalier Justice et dirige la bande qui enlève son fils. Junior met fin à leur fusion en tranchant la ceinture.",
+    "links": {
+      "histoire/justice": "Justice",
+      "personnages/chevalier-justice": "Chevalier Justice"
+    },
+    "sources": [
+      "https://www.otakia.com/57540/produit/bd/justice-wakfu-heroes-critique-analyse-test-resume/"
+    ],
+    "related": [
+      "justice-senior",
+      "nicien"
+    ]
+  },
+  {
+    "id": "donallangelo",
+    "letter": "D",
+    "title": "Donallangelo",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Donallangelo, chef de clan des égouts d’Astrub, est aussi à l’aise avec les Pizz’Larves qu’avec les explosifs. Lors de la Fête du Printemps, il confectionne le Pétard Éternel qui dissipe la brume protégeant l’Abomination Incarnée.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/evenementielles/fete-du-printemps/",
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-astrub/"
+    ],
+    "references": [
+      "WAKFU · content.7.2542, content.48.211"
+    ],
+    "related": [
+      "grand-maitre-du-culte-occulte"
+    ]
+  },
+  {
+    "id": "dondine",
+    "letter": "D",
+    "title": "Dondine",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Dondine est la nièce du Maître Gobé’Mob. Deux élèves, Jemmy et Janes, détournent les techniques de leur maître pour l’humilier. L’incident pousse son oncle à fermer l’école.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.75.3440"
+    ],
+    "related": [
+      "janes",
+      "jemmy",
+      "maitre-gobemob"
+    ]
+  },
+  {
+    "id": "dragon-mineur",
+    "letter": "D",
+    "title": "Dragon Mineur",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Créé par Osamodas, le Dragon Mineur préfère sa pioche et son casque aux affaires des dieux. À Osamosa, il dégage un passage pour remercier les aventuriers qui l’ont débarrassé des poupées de son créateur.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/osamosa": "Osamosa",
+      "personnages/dieu-osamodas": "Dieu Osamodas"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-3/"
+    ],
+    "references": [
+      "WAKFU · content.7.5212"
+    ]
+  },
+  {
+    "id": "drake-bellamy",
+    "letter": "D",
+    "title": "Drake Bellamy",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Drake Bellamy croise à plusieurs reprises la route d’Élaine et d’Encre Noire. D’abord leur adversaire, il les retrouve en compagnie d’Auguste Lafayette alors que le tournoi approche. Il propose cette fois à Élaine de s’allier à lui.",
+    "links": {
+      "histoire/tangomango": "Tangomango",
+      "personnages/elaine-encre-noir": "Elaine & Encre Noire"
+    },
+    "sources": [
+      "https://www.otakia.com/63974/produit/bd/tangomango-tome-3-le-hurlement-du-singe-wakfu-critique-analyse-resume-test-anecdotes/",
+      "https://dofus-rp.fandom.com/fr/wiki/Drake_Bellamy"
+    ]
+  },
+  {
+    "id": "duim",
+    "letter": "D",
+    "title": "Duim",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Duim est un enfant de Bonta retenu dans un livre de Belladone. Le souvenir de son père le décide à quitter l’Imaginarium pour partir à la recherche de sa famille.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/archipel-valonia": "Archipel de Valonia",
+      "personnages/belladone": "Belladone"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-sorciere-exilee.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6991, 7001",
+      "Texte FR 985659, 986731, 986732…"
+    ],
+    "related": [
+      "grenn",
+      "kristoff",
+      "lizbeth"
+    ]
+  },
+  {
+    "id": "edasse-le-trouble-fete",
+    "letter": "E",
+    "title": "Edasse le Trouble-Fête",
+    "aliases": [
+      "Edasse"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le Sacrieur Edasse se lie à Nomekop et à Eratz pendant leur captivité. C’est lui qui découvre la tricherie lors du duel entre Nomekop et Rokko. Devenu l’un des Bandits de Cania, il détient l’Écaille d’Endurance.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/cania": "Plaines de Cania",
+      "personnages/nomekop": "Nomekop",
+      "histoire/dofus-monster-nomekop": "Dofus Monster — Nomekop",
+      "groupes/sacrieurs": "Les Sacrieurs",
+      "personnages/lethaline-sigisbul": "Léthaline Sigisbul",
+      "personnages/minuit": "Minuit"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/les-bandits-de-cania.html",
+      "https://dofus.jeuxonline.info/article/7930/nomekop-crapoteur",
+      "https://dofus-rp.fandom.com/fr/wiki/Edasse"
+    ],
+    "related": [
+      "dofus-emeraude",
+      "eratz-le-revendicateur",
+      "rokko",
+      "ghimgan"
+    ]
+  },
+  {
+    "id": "eddie-sale-haleine",
+    "letter": "E",
+    "title": "Eddie Sale Haleine",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Eddie Sale Haleine veille sur Macheville, à Brâkmar. Son territoire abrite le Blopéra et les Blops musicaux qui s’y produisent.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/brakmar": "Brâkmar"
+    },
+    "sources": [
+      "https://methodwakfu.com/bien-debuter/les-nations/"
+    ],
+    "references": [
+      "WAKFU · content.7.4822, content.48.358"
+    ]
+  },
+  {
+    "id": "edith-piouf",
+    "letter": "E",
+    "title": "Edith Piouf",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Vaincue par Grand Korbalad et son épouse, Edith Piouf se fait passer pour morte pendant des années. Elle reparaît dans les pics de Kelba à la tête d’une bande de Pioufs sauvages, prête à s’en prendre à tous les Kroapules pour assouvir sa vengeance.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/kelba": "Kelba"
+    },
+    "references": [
+      "WAKFU · content.63.2567, content.7.3720"
+    ],
+    "related": [
+      "grand-korbalad"
+    ]
+  },
+  {
+    "id": "edmon-taagnard",
+    "letter": "E",
+    "title": "Edmön Taägnard",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Sur l’île d’Albuera, Edmön Taägnard transporte les voyageurs entre les environs du temple des Forgelances et les abords de la colonie en échange de quelques kamas.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/archipel-valonia": "Archipel de Valonia",
+      "groupes/forgelances": "Les Forgelances"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/un-evenement-inattendu.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6829",
+      "Texte FR 975737, 975745, 975746…"
+    ]
+  },
+  {
+    "id": "eglantine",
+    "letter": "E",
+    "title": "Églantine",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Églantine est la musicienne des trois sœurs Bellaphones. Elle accompagne son chant à la harpe pour envoûter leurs visiteurs. Retenue sur l’île, elle rêve de rencontrer d’autres musiciens.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "groupes/bellaphones": "Les Bellaphones"
+    },
+    "references": [
+      "WAKFU · content.75.7515, content.75.7471, content.75.7481, content.7.5937, content.159.7466"
+    ],
+    "related": [
+      "hellebore",
+      "ipomee",
+      "volubilis"
+    ]
+  },
+  {
+    "id": "eladed",
+    "letter": "E",
+    "title": "Eladed",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Eladed est l’architecte du labyrinthe que traverse l’aventurier dans Le Fil pourpre, au cours de sa recherche du Dofus Pourpre. Son nom se lit à l’envers comme celui de Dédale.",
+    "links": {
+      "histoire/dofus-livres-jeux": "Dofus — Vous êtes maître du récit"
+    },
+    "sources": [
+      "https://www.otakia.com/61516/produit/les-livres/livres/dofus-tome-2-le-fil-pourpre-critique-test-analyse-anecdotes/"
+    ],
+    "related": [
+      "dofus-pourpre"
+    ]
+  },
+  {
+    "id": "elina",
+    "letter": "E",
+    "title": "Elina",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Elina est la mère de Silas. Elle s’interpose lorsque Baajah pousse trop loin l’entraînement de leur fils. Surpris en pleine dispute par un loup-garou, les deux parents perdent la vie en protégeant le jeune Sacrieur.",
+    "links": {
+      "histoire/wakfu-les-larmes-de-sang": "Wakfu — Les Larmes de sang",
+      "personnages/silas": "Silas"
+    },
+    "sources": [
+      "https://www.otakia.com/20348/produit/bd/wakfu-les-larmes-de-sang-tome-1-silas/",
+      "https://www.otakia.com/26446/produit/bd/les-larmes-de-sang-tome-2-naima-wakfu/"
+    ]
+  },
+  {
+    "id": "elmouth-arde",
+    "letter": "E",
+    "title": "Elmouth Arde",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Elmouth Arde recrute les vacanciers de Vulkania pour le camp de Lantamaï. Il demande aux nouvelles recrues de souiller le drapeau de Kohrog, l’îlot rival.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/vulkania": "Archipel de Vulkania"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/survivant.html",
+      "https://krosmoz.fandom.com/fr/wiki/Elmouth_Arde"
+    ],
+    "references": [
+      "DOFUS · PNJ 1606",
+      "Texte FR 353572, 507240, 355212…"
+    ],
+    "related": [
+      "franklin-gon"
+    ]
+  },
+  {
+    "id": "elvie",
+    "letter": "E",
+    "title": "Elvie",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Elvie est l’une des épouses de Goultard. Avec Azra et Kiki, elle forme le trio de sorcières que l’on appelle les Sœurs Sombres. Les trois sœurs partagent le même sort et périssent ensemble.",
+    "links": {
+      "histoire/dofus-manga": "Dofus — Manga",
+      "personnages/goultard": "Goultard"
+    },
+    "sources": [
+      "https://www.otakia.com/16067/dicotakia/personnage/goultard-le-barbare-personnage/"
+    ],
+    "related": [
+      "kiki-soeur-sombre"
+    ]
+  },
+  {
+    "id": "elya-wood",
+    "letter": "E",
+    "title": "Elya Wood",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au temple d’Eniripsa, Elya Wood cherche comment soigner Silvosse, le protecteur de Flovor. Pour recueillir une part du pouvoir de guérison de la déesse, il faut restaurer un objet lié à Silvosse, le Dofus Dom de Pin.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "groupes/sadidas": "Les Sadidas",
+      "personnages/silvosse": "Silvosse",
+      "groupes/eniripsas": "Les Eniripsas"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/flovoraison.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Elya_Wood",
+      "https://krosmoz.fandom.com/fr/wiki/Elya_Wood"
+    ],
+    "references": [
+      "DOFUS · PNJ 46",
+      "Texte FR 950298, 593336, 597185…"
+    ]
+  },
+  {
+    "id": "emia-elliesol",
+    "letter": "E",
+    "title": "Emia Elliesol",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Dans les champs d’Astrub, Emia Elliesol cherche à débarrasser ses réserves de leurs parasites. Elle fait essayer un vermifuge dans deux de ses greniers infestés.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/qui-seme-le-vent-recolte-l-artempeth.html",
+      "https://krosmoz.fandom.com/fr/wiki/Emia_Elliesol"
+    ],
+    "references": [
+      "DOFUS · PNJ 4343",
+      "Texte FR 752573, 749044, 749486…"
+    ],
+    "related": [
+      "erty-trapchet"
+    ]
+  },
+  {
+    "id": "enias",
+    "letter": "E",
+    "title": "Enias",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Enias est le jeune homme dont la Sadida Feuille est amoureuse. Lorsqu’il frappe le Chêne Mou de son épée, la colère de l’arbre se retourne contre les villageois. Feuille retrouve Enias parmi les victimes changées en Abraknydes et devient sa gardienne.",
+    "links": {
+      "histoire/dofus-monster-chene-mou": "Dofus Monster — Le Chêne Mou",
+      "personnages/chene-mou": "Chêne Mou"
+    },
+    "sources": [
+      "https://www.otakia.com/26902/produit/bd/dofus-monster-tome-1-le-chene-mou-wakfu/"
+    ],
+    "related": [
+      "feuille-sadida"
+    ]
+  },
+  {
+    "id": "enola",
+    "letter": "E",
+    "title": "Enola",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Enola confie la quête des Orbes de Wakfu aux Éliatropes qui viennent la trouver au village de Vièle. Cette mission les conduit à affronter le Veilleur de Vièle.",
+    "links": {
+      "histoire/wakfu-gardiens-2": "Wakfu les Gardiens 2",
+      "groupes/eliatropes": "Les Eliatropes"
+    },
+    "sources": [
+      "https://www.youtube.com/watch?v=vLAssnjwfMQ"
+    ]
+  },
+  {
+    "id": "envoyee-des-douze",
+    "letter": "E",
+    "title": "Envoyée des Douze",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au sanctuaire d’Astrub, l’Envoyée des Douze accueille les âmes descendues d’Incarnam. Elle leur indique la Tour du Conseil, où les attend la conseillère Archie, et leur ouvre le chemin du temple de leur divinité.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://lemondedesdouze.fr/encyclopedie/fiche.php?id=4355&type=pnj",
+      "https://krosmoz.fandom.com/fr/wiki/Envoy%C3%A9e_des_Douze"
+    ],
+    "references": [
+      "DOFUS · PNJ 4355",
+      "Texte FR 748876, 753082, 1203715…"
+    ]
+  },
+  {
+    "id": "eole-suk",
+    "letter": "E",
+    "title": "Eole Suk",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au port de Sarakech, Eole Suk recueille des informations sur le commerce de l’Épice. Il connaît aussi la recette de l’onguent d’aigreur douce dont Max le Fou a besoin après sa captivité chez les Cacterres.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-fou-rit-et-rode.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 3511",
+      "Texte FR 696965, 696807, 694881…"
+    ],
+    "related": [
+      "max-le-fou"
+    ]
+  },
+  {
+    "id": "ephedre",
+    "letter": "E",
+    "title": "Éphèdre",
+    "aliases": [
+      "Reine Éphèdre"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "La reine Éphèdre amasse un immense trésor durant la Campagne Écarlate. Pour le protéger, elle conclut un pacte avec Itspi et le signe avec le sang de sa fille Lysmée. Lorsque la princesse se retourne contre elle, Éphèdre la condamne à garder le butin sous l’armure de Cire Momore.",
+    "links": {
+      "histoire/cire-momore": "Cire Momore",
+      "regions/ereboria": "Ereboria",
+      "personnages/belladone": "Belladone",
+      "personnages/cire-momore": "Cire Momore (personnage)"
+    },
+    "sources": [
+      "https://dofuspourlespros.com/sanctuaire-des-jardins-eternels.html"
+    ],
+    "related": [
+      "gustav-bauer",
+      "itspi"
+    ]
+  },
+  {
+    "id": "eratz-le-revendicateur",
+    "letter": "E",
+    "title": "Eratz le Revendicateur",
+    "aliases": [
+      "Eratz"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Gladiateur iop, Eratz s’évade avec Nomekop, Edasse et Ghimgan. Lorsque Rokko affronte Nomekop dans un duel truqué, Eratz tue le rival de son ami pour le sauver. Les trois survivants de l’évasion deviennent les Bandits de Cania.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/cania": "Plaines de Cania",
+      "personnages/nomekop": "Nomekop",
+      "histoire/dofus-monster-nomekop": "Dofus Monster — Nomekop",
+      "groupes/iops": "Les Iops",
+      "personnages/lethaline-sigisbul": "Léthaline Sigisbul",
+      "personnages/minuit": "Minuit"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/les-bandits-de-cania.html",
+      "https://dofus.jeuxonline.info/article/7930/nomekop-crapoteur",
+      "https://dofus-rp.fandom.com/fr/wiki/Eratz"
+    ],
+    "related": [
+      "dofus-emeraude",
+      "ghimgan",
+      "rokko",
+      "anemia"
+    ]
+  },
+  {
+    "id": "eric-azaraille",
+    "letter": "E",
+    "title": "Éric Azaraille",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Alchimiste de la Bourgade, Éric Azaraille étudie la flore de Frigost, de la forêt pétrifiée au mont Torrideau. Une potion préparée avec deux variétés de roses permet à Judas Sticau de retrouver son apparence.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/heureux-qui-comme-les-lys.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1260",
+      "Texte FR 422762, 379757, 381553…"
+    ],
+    "related": [
+      "judas-sticau",
+      "pleni-lancien"
+    ]
+  },
+  {
+    "id": "ernest-laye",
+    "letter": "E",
+    "title": "Ernest Laye",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ernest Laye tient une épicerie à la Bourgade. Interrogé sur le jour où Mamie Rexpress l’a remplacé, il finit par livrer les noms des personnes qui ont participé à l’enlèvement de Richard Cutier.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-qui-profite-le-boufmouth.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1272",
+      "Texte FR 422762, 11402, 76582…"
+    ],
+    "related": [
+      "mamie-rexpress",
+      "richard-cutier"
+    ]
+  },
+  {
+    "id": "erty-trapchet",
+    "letter": "E",
+    "title": "Erty Trapchet",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Passionné de fleurs, Erty Trapchet confie sa plante Audrey aux bons soins d’un visiteur. Lorsque les cultures d’Astrub sont touchées par une contamination, il soupçonne les produits livrés aux paysans par Raymond Santho.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/qui-seme-le-vent-recolte-l-artempeth.html",
+      "https://krosmoz.fandom.com/fr/wiki/Erty_Trapchet"
+    ],
+    "references": [
+      "DOFUS · PNJ 4342",
+      "Texte FR 749454, 749471, 749478…"
+    ]
+  },
+  {
+    "id": "etsicroxe",
+    "letter": "E",
+    "title": "Etsicroxe",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Consulté à la caverne Énigmatique de Pandala, Etsicroxe fournit à Kamiki les instructions nécessaires pour tenter de chasser la Rokubi du corps de son hôte.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/sombre-mystere.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 5662",
+      "Texte FR 841586, 843277, 843279…"
+    ],
+    "related": [
+      "kamiki"
+    ]
+  },
+  {
+    "id": "euph-le-necromant",
+    "letter": "E",
+    "title": "Euph le Nécromant",
+    "aliases": [
+      "Euph"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Euph exerce la nécromancie dans les catacombes de Srambad. Il sait que le quartier des Maux-Osselets s’élève sur un puits de pouvoir et révèle comment s’introduire dans le repaire de l’archevêque Erazal.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/srambad": "Srambad",
+      "personnages/raval": "Raval"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/l-exorciste.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 2489",
+      "Texte FR 508023, 508516, 508484…"
+    ],
+    "related": [
+      "vilppu-rhin"
+    ]
+  },
+  {
+    "id": "ewesson-smisse",
+    "letter": "E",
+    "title": "Ewesson Smisse",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ewesson Smisse est le père de Vil Smisse. D’abord boulanger à Bonta, il rejoint les Roublards sous l’influence de son fils. Sa bande tente de dérober à Ulette Tayme l’argent qu’elle vient de gagner au poker, mais Dodge intervient pour la défendre.",
+    "links": {
+      "histoire/dofus-manga": "Dofus — Manga",
+      "personnages/vil-smisse": "Vil Smisse",
+      "personnages/dodge": "Dodge",
+      "groupes/roublards": "Les Roublards"
+    },
+    "sources": [
+      "https://www.otakia.com/t/ulette/",
+      "https://krosmoz.fandom.com/fr/wiki/Ewesson_Smisse"
+    ],
+    "related": [
+      "ulette-tayme"
+    ]
+  },
+  {
+    "id": "ezam",
+    "letter": "E",
+    "title": "Ezam",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ezam reçoit au campement de la Guilde des Chasseurs les aventuriers qui enquêtent sur la disparition de la clochette de Verna. Avant de poursuivre, ils doivent lui prouver qu’ils ont aidé la guilde.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/arc-narratif-ouginak/",
+      "https://krosmoz.fandom.com/fr/wiki/Ezam"
+    ],
+    "references": [
+      "WAKFU · content.7.2999"
+    ],
+    "related": [
+      "tovak",
+      "verna"
+    ]
+  },
+  {
+    "id": "fafah-lange-le-protracteur",
+    "letter": "F",
+    "title": "Fafah Lange le Protracteur",
+    "aliases": [
+      "Fafah Lange"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Fafah Lange le Protracteur est le maître de la Guilde des Vides-poches de Srambad. C’est lui qui signe les contrats autorisant leurs porteurs à prélever de l’argent au nom de la guilde.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/srambad": "Srambad"
+    },
+    "references": [
+      "WAKFU · content.67.775, content.7.3110"
+    ],
+    "related": [
+      "vincenza-perrugio"
+    ]
+  },
+  {
+    "id": "fafayou",
+    "letter": "F",
+    "title": "Fafayou",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Fafayou est le chef cuisinier de Sufokia. Aux produits de la mer, il aime mêler de la viande importée de Brâkmar. Il regrette d’avoir loué les services des pirates lorsque Smisse Monde envoie quelqu’un recouvrer sa dette.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/sufokia": "Sufokia"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/",
+      "https://krosmoz.fandom.com/fr/wiki/Fafayou"
+    ],
+    "references": [
+      "WAKFU · content.7.4827"
+    ],
+    "related": [
+      "fertilizator",
+      "smisse-monde"
+    ]
+  },
+  {
+    "id": "farow",
+    "letter": "F",
+    "title": "Farow",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Farow fait partie des mercenaires chargés par Kouto Smisse de lui ramener Maskemane vivant. Avec Lercha, elle parvient à l’empoisonner et à le capturer. Les souffrances du Zobal la font hésiter au moment même où Kouto envoie Vicks leur reprendre le prisonnier.",
+    "links": {
+      "histoire/maskemane": "Maskemane",
+      "personnages/kouto-smisse": "Kouto Smisse",
+      "personnages/maskemane": "Maskemane (personnage)"
+    },
+    "sources": [
+      "https://www.otakia.com/46804/produit/bd/maskemane-arc-1-wakfu-zobal-test-critique-analyse-ankama/"
+    ],
+    "related": [
+      "lercha",
+      "vicks-vapoloume"
+    ]
+  },
+  {
+    "id": "fecaline-la-sage",
+    "letter": "F",
+    "title": "Fécaline la Sage",
+    "aliases": [
+      "Fécaline"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Incarnam, Fécaline la Sage enseigne aux nouvelles âmes le rôle des Dofus dans l’équilibre du Monde des Douze. Elle les met sur la piste des œufs d’Hargnok, que l’on dit cachés dans la tanière du Milimilou.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/incarnam": "Incarnam"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/dans-la-gueule-du-milimilou.html",
+      "https://krosmoz.fandom.com/fr/wiki/F%C3%A9caline_la_Sage"
+    ],
+    "references": [
+      "DOFUS · PNJ 1515",
+      "Texte FR 546567, 556327, 546579…"
+    ],
+    "related": [
+      "hargnok",
+      "klasmor-le-fossoyeur",
+      "ternette-nhin"
+    ]
+  },
+  {
+    "id": "fedora-stetson",
+    "letter": "F",
+    "title": "Fedora Stetson",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Fedora Stetson achète le coffret du Décapiteur de Soiffard aux enchères des receleurs d’Astrub. Le Roublard surprend Joris en train de le lui reprendre. Apprenant que Kerubim, le sauveur de ses deux tantes, est en danger, il cède le coffret au garçon.",
+    "links": {
+      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus — Aux trésors de Kerubim (romans)",
+      "personnages/joris-jurgen": "Joris Jurgen",
+      "personnages/kerubim-crepin": "Kerubim Crépin",
+      "groupes/roublards": "Les Roublards"
+    },
+    "sources": [
+      "https://www.otakia.com/68745/produit/les-livres/livres/roman-kerubim-dofus-tome-4-le-decapiteur-de-soiffard-critique-test-analyse-resume/"
+    ]
+  },
+  {
+    "id": "felix",
+    "letter": "F",
+    "title": "Félix",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Félix était un marin et un conteur dont les compagnons attendaient avec impatience le récit de chaque nouvelle expédition. Il a fondé une guilde avec Sylvenor avant de se lancer à la découverte de l’île des Brumes. Le journal qu’il y a laissé permet de retracer son dernier voyage.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-des-brumes": "Île des Brumes"
+    },
+    "references": [
+      "WAKFU · content.75.6962, content.75.6964, content.75.6197, content.75.6762"
+    ],
+    "related": [
+      "khida",
+      "sylvenor"
+    ]
+  },
+  {
+    "id": "felix-nowel",
+    "letter": "F",
+    "title": "Félix Nowel",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au village d’Amakna, Félix Nowel organise la récupération des caisses de cadeaux dérobées par des gardiens de donjon dans l’entrepôt du Papa Nowel. Il remet l’Étoile des Donjons à ceux qui lui en rapportent trois.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/amakna": "Amakna",
+      "regions/ile-nowel": "Île de Nowel"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/lrsquoeacutetoile-des-donjons.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1232, 4761",
+      "Texte FR 10547, 420656, 781676…"
+    ]
+  },
+  {
+    "id": "fertilizator",
+    "letter": "F",
+    "title": "Fertilizator",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Fertilizator est un bûcheron de Sufokia habitué à traiter avec la bande de Smisse Monde. L’argent que Fafayou doit aux pirates sert à acheter sa complicité.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/sufokia": "Sufokia"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/"
+    ],
+    "references": [
+      "WAKFU · content.7.4828"
+    ],
+    "related": [
+      "smisse-monde"
+    ]
+  },
+  {
+    "id": "feruor-mithridate",
+    "letter": "F",
+    "title": "Féruor Mithridate",
+    "aliases": [
+      "Feruor Mithridate"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ami d’enfance de Brumen Tinctorias, Féruor Mithridate raconte à Dida comment le jeune alchimiste soignait déjà de nombreuses maladies. Il se souvient du départ de Brumen pour les Landes de Sidimote après la mort de sa bien-aimée Sacha.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster — Brumen Tinctorias",
+      "personnages/brumen-tinctorias": "Brumen Tinctorias",
+      "regions/landes-sidimote": "Landes de Sidimote"
+    },
+    "sources": [
+      "https://www.otakia.com/29334/produit/bd/dofus-monster-tome-6-brumen-tinctorias/",
+      "https://krosmoz.fandom.com/fr/wiki/F%C3%A9ruor_Mithridate"
+    ],
+    "references": [
+      "DOFUS · PNJ 1408",
+      "Texte FR 987821, 286055, 727829…"
+    ],
+    "related": [
+      "tassa-ivy",
+      "yzua-le-suspect",
+      "sacha"
+    ]
+  },
+  {
+    "id": "feuille-sadida",
+    "letter": "F",
+    "title": "Feuille (Sadida)",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Feuille est une jeune Sadida que le Chêne Mou sauve de la noyade en s’arrachant au sol. Ignorant ce qu’il a fait pour elle, elle le choisit comme arbre à protéger et lui confectionne une poupée ornée du Rubis Fertile. Leur amitié se brise lorsque l’arbre découvre ses sentiments pour Enias.",
+    "links": {
+      "histoire/dofus-monster-chene-mou": "Dofus Monster — Le Chêne Mou",
+      "personnages/chene-mou": "Chêne Mou",
+      "groupes/sadidas": "Les Sadidas"
+    },
+    "sources": [
+      "https://www.otakia.com/26902/produit/bd/dofus-monster-tome-1-le-chene-mou-wakfu/"
+    ]
+  },
+  {
+    "id": "flake",
+    "letter": "F",
+    "title": "Flake",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Flake accompagne Dida et Luke dans la septième compagnie envoyée à la recherche de Brumen Tinctorias. À l’auberge d’Ombris Urticante, les trois soldats interrogent les témoins qui ont croisé la route de l’alchimiste.",
+    "links": {
+      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster — Brumen Tinctorias",
+      "personnages/brumen-tinctorias": "Brumen Tinctorias"
+    },
+    "sources": [
+      "https://www.otakia.com/29334/produit/bd/dofus-monster-tome-6-brumen-tinctorias/"
+    ],
+    "related": [
+      "luke"
+    ]
+  },
+  {
+    "id": "flaqueux-blanc",
+    "letter": "F",
+    "title": "Flaqueux Blanc",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le Flaqueux Blanc est un habitant de la montagne des Flaqueux, à Sufokia. Après l’avoir défendu contre un Taure, ses protecteurs le retrouvent de nuit au village, où certains Flaqueux souhaitent regagner la terre de leurs ancêtres en Amakna.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/sufokia": "Sufokia"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/"
+    ],
+    "references": [
+      "WAKFU · content.64.8743"
+    ]
+  },
+  {
+    "id": "forestre",
+    "letter": "F",
+    "title": "Forestre",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Forestre veille sur le fourré de Tonkult, à Bonta. Ce territoire est le domaine des Abraknydes Sombres, chez qui le Chêne Mou est retenu prisonnier.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "personnages/chene-mou": "Chêne Mou"
+    },
+    "sources": [
+      "https://methodwakfu.com/bien-debuter/les-nations/"
+    ],
+    "references": [
+      "WAKFU · content.7.4811, content.48.360"
+    ],
+    "related": [
+      "nina-richa",
+      "racine"
+    ]
+  },
+  {
+    "id": "franklin-gon",
+    "letter": "F",
+    "title": "Franklin Gon",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Vulkania, Franklin Gon rassemble les touristes de Kohrog pour affronter le camp de Lantamaï. Les candidats doivent faire leurs preuves en s’en prenant au drapeau adverse.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/vulkania": "Archipel de Vulkania"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/kapla.html",
+      "https://krosmoz.fandom.com/fr/wiki/Franklin_Gon"
+    ],
+    "references": [
+      "DOFUS · PNJ 1607",
+      "Texte FR 353552, 507243, 423282…"
+    ]
+  },
+  {
+    "id": "freudy",
+    "letter": "F",
+    "title": "Freudy",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Freudy est le bricoleur de l’équipe de survie de Kokokolantha. Il propose de fabriquer des armes, des cannes à pêche et même une tente. Il se vante d’avoir réparé un Zaap dès l’âge de neuf ans avec un couteau et un cure-dent.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.75.4457, content.75.4458, content.7.4855"
+    ],
+    "related": [
+      "didier-grognard"
+    ]
+  },
+  {
+    "id": "fuli",
+    "letter": "F",
+    "title": "Fuli",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Fuli est un camarade de Pym Eoliath et de Wendy à l’école de Grilembore. Lorsque Pym revient de l’Hormonde et tente de raconter ses aventures à ses amis, Fuli et Wendy ont bien du mal à le croire.",
+    "links": {
+      "histoire/dofus-arena-manga": "DOFUS Arena — Manga",
+      "personnages/pym-eoliath": "Pym Eoliath"
+    },
+    "sources": [
+      "https://www.otakia.com/33072/dicotakia/personnage/pym-eoliath-dofus/"
+    ],
+    "related": [
+      "wendy"
+    ]
+  },
+  {
+    "id": "furye",
+    "letter": "F",
+    "title": "Furye",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Furye, la sorcière des mers, est la fille de Mériana et de Bethel Akarna. Dans le livre-jeu Les Larmes turquoise, elle enlève sa mère pour la sacrifier et rendre un corps au dragon Bolgrot. Dans DOFUS, Mériana fait réunir les quatre totems des Gardiennes d’Amakna pour délivrer l’âme de sa fille de l’emprise du dragon.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "histoire/dofus-livres-jeux": "Dofus — Vous êtes maître du récit",
+      "personnages/meriana": "Mériana",
+      "personnages/bolgrot": "Bolgrot",
+      "personnages/bethel-akarna": "Bethel Akarna",
+      "regions/amakna": "Amakna"
+    },
+    "sources": [
+      "https://www.otakia.com/66016/produit/les-livres/livres/dofus-tome-3-les-larmes-turquoise-critique-test-analyse-anecdotes/",
+      "https://dofus-rp.fandom.com/fr/wiki/Furye",
+      "https://www.mollat.com/livres/1050507/halden-dofus-vol-3-les-larmes-turquoise",
+      "https://dofus.jeuxonline.info/article/14620/quetes-dofus-turquoise",
+      "https://www.dofuspourlesnoobs.com/une-acircme-en-colegravere.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 2952",
+      "Texte FR 580228, 580244"
+    ],
+    "related": [
+      "dofus-turquoise"
+    ]
+  },
+  {
+    "id": "galilea",
+    "letter": "G",
+    "title": "Galilea",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au sud d’Incarnam, Galilea laisse les voyageurs observer les contrées du Monde des Douze à travers sa lunette. Au nord de l’île, Matu Vuh leur offre un autre point de vue.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/incarnam": "Incarnam"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/vu-du-ciel.html",
+      "https://krosmoz.fandom.com/fr/wiki/Galilea"
+    ],
+    "references": [
+      "DOFUS · PNJ 2906",
+      "Texte FR 541946, 541951, 541846…"
+    ],
+    "related": [
+      "matu-vuh",
+      "ternette-nhin"
+    ]
+  },
+  {
+    "id": "ganos",
+    "letter": "G",
+    "title": "Ganos",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ganos est le sangliotaure qui vit sur l’île refuge d’Yrehn, aux côtés de l’Élante et du grand aigle Aros. Leur quiétude prend fin à l’arrivée du chasseur Karn. Dans DOFUS, un avis de recherche au nom de Ganos mène les chasseurs jusqu’à l’Osavane.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/osavora": "Osavora",
+      "histoire/bestiale": "Bestiale",
+      "groupes/bestiale": "Bestiale (groupe)",
+      "personnages/yrehn": "Yrehn",
+      "personnages/elante": "Élante",
+      "personnages/karn": "Karn"
+    },
+    "sources": [
+      "https://seriesmania.com/festival/fiche/bestiale/",
+      "https://www.dofuspourlesnoobs.com/quetes-d-osavora.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 7684"
+    ]
+  },
+  {
+    "id": "gargalou",
+    "letter": "G",
+    "title": "Gargalou",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Gargalou se présente comme le plus sage des Mulous de la Dimension oubliée. Il indique à l’émissaire du roi Sadida où trouver le Bouftou recherché et le prévient qu’à trop s’en approcher, il risque de s’endormir.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/zinit-troisieme-partie/",
+      "https://krosmoz.fandom.com/fr/wiki/Gargalou"
+    ],
+    "references": [
+      "WAKFU · content.7.4418"
+    ],
+    "related": [
+      "gromulet"
+    ]
+  },
+  {
+    "id": "gasdaure",
+    "letter": "G",
+    "title": "Gasdaure",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Gasdaure est responsable des disciples d’Enutrof à Astrub. Quand un groupe de touristes disparaît avec sa guide, elle indique aux personnes parties à leur recherche que le groupe a gagné les souterrains de la cité.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/six-pieds-sous-terre.html",
+      "https://krosmoz.fandom.com/fr/wiki/Gasdaure"
+    ],
+    "references": [
+      "DOFUS · PNJ 4324",
+      "Texte FR 750764, 755059, 750769…"
+    ]
+  },
+  {
+    "id": "gavroch",
+    "letter": "G",
+    "title": "Gavroch",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Gavroch est un Gamino qui parcourt le continent. Retrouvé à Frigost dans la Serre du Royalmouth, il accepte d’aider à ouvrir la salle du trône sur l’île du Minotoror. Seul un Taure peut utiliser la clef remise par Apisaphé. Dans Le Fil pourpre, le jeune Gamino accompagne également le lecteur à bord du bateau qui fait route vers le labyrinthe.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost",
+      "regions/ile-minotoror": "Île du Minotoror",
+      "histoire/dofus-livres-jeux": "Dofus — Vous êtes maître du récit"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-pouvoir-derriegravere-le-trocircne.html",
+      "https://www.otakia.com/61516/produit/les-livres/livres/dofus-tome-2-le-fil-pourpre-critique-test-analyse-anecdotes/"
+    ],
+    "references": [
+      "DOFUS · PNJ 2466",
+      "Texte FR 451901, 451899, 452081…"
+    ],
+    "related": [
+      "lorkos",
+      "royalmouth"
+    ]
+  },
+  {
+    "id": "germain-danlsak",
+    "letter": "G",
+    "title": "Germain Danlsak",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Depuis la cave d’une taverne de Frigost, Germain Danlsak envoie un aventurier à la recherche du butin de son père défunt. Au terme de la chasse au trésor, c’est une lettre de Lafairé qu’on lui rapporte.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/il-preacutefegravere-la-mort-en-mer.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1257",
+      "Texte FR 422762, 633121, 312749…"
+    ],
+    "related": [
+      "lafaire-danlsak"
+    ]
+  },
+  {
+    "id": "geror-jugnol",
+    "letter": "G",
+    "title": "Géror Jugnol",
+    "aliases": [
+      "Géror"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Géror Jugnol commande les armées de Bonta et veille sur la capitale. Pendant l’Éliocalypse, il organise une rencontre nocturne avec le ministre Ynaklab, qu’on a aperçu en compagnie d’un mystérieux Xélor.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/bonta": "Bonta"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-2/",
+      "https://methodwakfu.com/bien-debuter/les-nations/",
+      "https://krosmoz.fandom.com/fr/wiki/G%C3%A9ror_Jugnol"
+    ],
+    "references": [
+      "WAKFU · content.7.4806, content.48.359"
+    ],
+    "related": [
+      "ynaklab"
+    ]
+  },
+  {
+    "id": "ghimgan",
+    "letter": "G",
+    "title": "Ghimgan",
+    "aliases": [
+      "Ghimgam",
+      "Ghingam"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ghimgan partage la captivité de Nomekop, d’Eratz et d’Edasse chez les Chafers. Mortellement blessé pendant leur évasion, il est porté sur une civière par ses trois amis. Sur sa tombe, ils se jurent de toujours se protéger les uns les autres.",
+    "links": {
+      "histoire/dofus-monster-nomekop": "Dofus Monster — Nomekop",
+      "personnages/nomekop": "Nomekop",
+      "personnages/lethaline-sigisbul": "Léthaline Sigisbul",
+      "personnages/minuit": "Minuit"
+    },
+    "sources": [
+      "https://dofus.jeuxonline.info/article/7930/nomekop-crapoteur"
+    ]
+  },
+  {
+    "id": "giorgia-harmonie",
+    "letter": "G",
+    "title": "Giorgia Harmonie",
+    "aliases": [
+      "Giorgia"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Giorgia Harmonie habille les visiteurs d’Amakna et les conseille dans le choix de leurs accessoires.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/amakna": "Amakna"
+    },
+    "references": [
+      "WAKFU · content.64.1280, content.75.4507, content.7.4799"
+    ]
+  },
+  {
+    "id": "glovis",
+    "letter": "G",
+    "title": "Glovis",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Glovis a livré plusieurs lots de blé contaminé avant de disparaître. Craignant que les habitants d’Amakna en aient déjà consommé, Shika Ingalsse demande de retrouver toutes les livraisons.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/amakna": "Amakna"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-amakna/"
+    ],
+    "references": [
+      "WAKFU · content.7.4848"
+    ],
+    "related": [
+      "shika-ingalsse"
+    ]
+  },
+  {
+    "id": "goldum",
+    "letter": "G",
+    "title": "Goldum",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Goldum possède un anneau qui transforme en or tout ce qu’il touche. Après le naufrage de son navire sous le poids du métal, cet Enutrof vit seul sur une île peuplée de statues. Il épargne Ruel pour avoir enfin quelqu’un à qui raconter ce qui est arrivé à son équipage.",
+    "links": {
+      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "personnages/ruel-stroud": "Ruel Stroud"
+    },
+    "sources": [
+      "https://www.otakia.com/66775/produit/les-livres/livres/roman-wakfu-tome-9-le-spectre-aux-doigts-d-or-critique-analyse-test-resume/",
+      "https://www.mollat.com/livres/1021327/christophe-lambert-wakfu-vol-9-le-spectre-aux-doigts-d-or"
+    ]
+  },
+  {
+    "id": "grand-corps-petit",
+    "letter": "G",
+    "title": "Grand Corps Petit",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Grand Corps Petit est un chanteur qui participe à la Barde Academy, le concours organisé par Phil Harmonic à l’Auberge du Chaos. Ruel Stroud y enquête sur une série de vols de voix parmi les artistes.",
+    "links": {
+      "histoire/wakfu-saison-2": "Wakfu — Saison 2",
+      "personnages/ruel-stroud": "Ruel Stroud"
+    },
+    "sources": [
+      "https://www.otakia.com/36505/produit/serie-tv/serie-tv-danimation/wakfu-s2-episode-14-ep-41-le-voleur-de-voix-resume-anecdotes/"
+    ],
+    "related": [
+      "kamaroti",
+      "shanon-stone"
+    ]
+  },
+  {
+    "id": "grand-korbalad",
+    "letter": "G",
+    "title": "Grand Korbalad",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Grand Korbalad est un chef de clan des pics de Kelba. En échange de trois caisses à récupérer, il révèle que les voleurs recherchés se dirigent vers Rakkao, le village des Kroapules. Avec son épouse, il avait autrefois vaincu Edith Piouf.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/kelba": "Kelba"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/kelba/",
+      "https://krosmoz.fandom.com/fr/wiki/Grand_Korbalad"
+    ],
+    "references": [
+      "WAKFU · content.7.3592, content.48.282"
+    ],
+    "related": [
+      "hadibal-toot"
+    ]
+  },
+  {
+    "id": "grand-maitre-du-culte-occulte",
+    "letter": "G",
+    "title": "Grand Maître du Culte Occulte",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le Grand Maître du Culte Occulte dirige une branche dissidente du culte d’Ogrest dans les égouts d’Astrub. Quand son rituel d’incarnation devient impossible à arrêter, il indique que Donallangelo connaît un moyen de vaincre la créature qui va surgir.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub",
+      "personnages/ogrest": "Ogrest",
+      "groupes/culte-ogrest": "Le Culte d’Ogrest"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/evenementielles/fete-du-printemps/"
+    ],
+    "references": [
+      "WAKFU · content.7.2881"
+    ]
+  },
+  {
+    "id": "grand-maitre-kano",
+    "letter": "G",
+    "title": "Grand Maître Kano",
+    "aliases": [
+      "Maître Kano"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le Grand Maître Kano dirige le Kanojedo d’Incarnam. Lors de la réorganisation de l’accueil des âmes, il s’est aussi vu confier les nouveaux incarnés pour les guider dès leur arrivée.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/incarnam": "Incarnam"
+    },
+    "references": [
+      "WAKFU · content.67.391, content.7.966, content.64.1414"
+    ]
+  },
+  {
+    "id": "grande-pretresse-sydonia",
+    "letter": "G",
+    "title": "Grande Prêtresse Sydonia",
+    "aliases": [
+      "Sydonia"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "La grande prêtresse Sydonia est l’adversaire qui attend les visiteurs au terme de leur traversée du Vignoble Ignoble.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.64.8692, content.7.4060"
+    ]
+  },
+  {
+    "id": "gregretine",
+    "letter": "G",
+    "title": "Gregretine",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Gregretine est la poupée préférée du Sadida Swen Flowa. Égarée après un combat contre les soldats de Brâkmar, elle est recueillie par Bruménie. En la rapportant à son maître, les deux Eniripsas rencontrent le gardien des fleurs qu’ils recherchent.",
+    "links": {
+      "histoire/dofus-les-mains-eniripsa": "Dofus Quest — Les Mains d’Eniripsa",
+      "personnages/brumenie": "Bruménie",
+      "personnages/elexter": "Elexter",
+      "personnages/swen-flowa": "Swen Flowa"
+    },
+    "sources": [
+      "https://www.otakia.com/27033/produit/bd/dofus-les-mains-eniripsa-wakfu/",
+      "https://www.planetebd.com/bd/ankama/dofus-bd/dofus-bd-t1/5657.html"
+    ]
+  },
+  {
+    "id": "grenn",
+    "letter": "G",
+    "title": "Grenn",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Envoyé par Gidrud sur Ephedrya à la recherche de Frida, le Forgelance Grenn est changé en granouille par Belladone. Il renonce à retrouver aussitôt sa forme d’origine pour sauver les enfants enfermés dans les livres de la sorcière.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/archipel-valonia": "Archipel de Valonia",
+      "groupes/forgelances": "Les Forgelances",
+      "personnages/belladone": "Belladone"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-sorciere-exilee.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6932, 6933",
+      "Texte FR 985825, 985826, 985429…"
+    ],
+    "related": [
+      "kristoff",
+      "lizbeth",
+      "gidrud"
+    ]
+  },
+  {
+    "id": "grimaslan",
+    "letter": "G",
+    "title": "Grimaslan",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Conseiller de Lhéoden, Grimaslan se méfie des voyageurs accueillis par le roi. Libéré de l’emprise du Feu Noir après un duel, il se rappelle avoir encouragé les ambitions de Ménalion et cherche à réparer sa faute.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/osavora": "Osavora"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/trois-coeurs-un-roi.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 7761, 7771",
+      "Texte FR 1140594, 1140596, 1140598…"
+    ],
+    "related": [
+      "menalion",
+      "roi-lheoden"
+    ]
+  },
+  {
+    "id": "grimebene",
+    "letter": "G",
+    "title": "Grimebène",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Grimebène est le dernier des employés du chef Rhonté à quitter la réserve de bois où le groupe s’est égaré. Sur le chemin du retour, il tient tête à une meute de Smilomouths.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/promenons-nous-dans-les-bois.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1296",
+      "Texte FR 313208, 16151, 313210…"
+    ],
+    "related": [
+      "richard-rouge"
+    ]
+  },
+  {
+    "id": "gring",
+    "letter": "G",
+    "title": "Gring",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Gring est un Écaflip qui affronte Grany Smisse aux côtés d’Opus et de Nipul. Capturé à son tour par les deux frères, il reçoit de Remington une proposition inattendue. En échange de son aide pour dévaliser la tour d’Ush, il aura droit à une part du butin.",
+    "links": {
+      "histoire/remington": "Remington",
+      "personnages/grany-smisse": "Grany Smisse",
+      "personnages/remington-smisse": "Remington Smisse",
+      "groupes/ecaflips": "Les Ecaflips"
+    },
+    "sources": [
+      "https://www.otakia.com/30968/produit/comics/remington-tome-2-critique-resume-wakfu/"
+    ],
+    "related": [
+      "nipul",
+      "opus"
+    ]
+  },
+  {
+    "id": "gromulet",
+    "letter": "G",
+    "title": "Gromulet",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Gromulet est un Mulou de la Dimension oubliée. C’est à lui que s’adresse le messager du roi Sadida après avoir rapporté à Mimi les fleurs de Crozoli qu’elle lui réclamait.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/zinit-troisieme-partie/",
+      "https://krosmoz.fandom.com/fr/wiki/Gromulet"
+    ],
+    "references": [
+      "WAKFU · content.7.4417"
+    ],
+    "related": [
+      "canar"
+    ]
+  },
+  {
+    "id": "gros-med",
+    "letter": "G",
+    "title": "Gros Med",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Gros Med est la créature dont Dan Lavy est tombé amoureux dans l’Hypogée de l’Obsidiantre. Quand Dan se fait passer pour mort, sa fiancée Annette accuse à tort Gros Med de l’avoir tué.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-la-recherche-de-dan-lavy.html"
+    ]
+  },
+  {
+    "id": "guerrier-bishom-pot",
+    "letter": "G",
+    "title": "Guerrier Bishom Pot",
+    "aliases": [
+      "Bishom Pot"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Agent double d’Amayiro à Brâkmar, Bishom Pot transmet ses rapports à la milice de Bonta. Quand une cargaison destinée à la cité arrive au port, il charge un émissaire d’Amayiro d’en suivre la trace jusqu’à la tour des Ordres.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/brakmar": "Brâkmar",
+      "regions/bonta": "Bonta",
+      "personnages/amayiro": "Amayiro"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/pot-lagent-double.html",
+      "https://krosmoz.fandom.com/fr/wiki/Guerrier_Bishom_Pot"
+    ],
+    "references": [
+      "DOFUS · PNJ 255",
+      "Texte FR 386736, 632767, 386738…"
+    ],
+    "related": [
+      "seci-ves"
+    ]
+  },
+  {
+    "id": "guide-errant",
+    "letter": "G",
+    "title": "Guide errant",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ancien serviteur du shogun Tofugawa, le Guide errant tombe amoureux de la Kitsoune Koumiho et la libère avec l’aide d’un Bakénéko. Devenu gardien de la grande traversée après sa mort, il retrouve Koumiho, qui ne se souvient plus de lui.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/jusqu-a-leur-dernier-soupir.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 5825",
+      "Texte FR 854800, 854816, 879828…"
+    ]
+  },
+  {
+    "id": "guillaume-oisson",
+    "letter": "G",
+    "title": "Guillaume Oisson",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Saharach, Guillaume Oisson accompagne un convoi menacé par les Léolhyènes. Bashar Daukar lui envoie des renforts pour repousser la meute.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/l-epice-rit.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 3558",
+      "Texte FR 697246, 696767, 696981"
+    ]
+  },
+  {
+    "id": "gumi",
+    "letter": "G",
+    "title": "Gumi",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Gumi attend sur la Plage Maudite d’Ereboria le retour de ses parents. Son père était parti en exploration et sa mère s’est lancée à sa recherche. Le Collier des Âmes Brûlées permet de suivre leur trace jusque chez les Morts-Brûlés, où un carnet apporte un nouvel indice.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ereboria": "Ereboria"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ereboria/"
+    ],
+    "references": [
+      "WAKFU · content.7.5408, content.48.419"
+    ],
+    "related": [
+      "hark-saniss"
+    ]
+  },
+  {
+    "id": "gustav-bauer",
+    "letter": "G",
+    "title": "Gustav Bauer",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Gustav Bauer est le peintre choisi par Éphèdre pour réaliser son portrait royal. Chargé d’immortaliser les victoires de la souveraine, il assiste aux pillages de la Campagne Écarlate. Il tombe amoureux de la princesse Lysmée, que la reine destine à un riche Astrubien.",
+    "links": {
+      "histoire/cire-momore": "Cire Momore"
+    },
+    "sources": [
+      "https://www.nautiljon.com/mangas/cire%2Bmomore.html"
+    ]
+  },
+  {
+    "id": "habar-barhabi",
+    "letter": "H",
+    "title": "Habar Bar’Habi",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Habar Bar’Habi dirige une expédition à Saharach. À court d’eau, ses compagnons soupçonnent les Cacterres de garder une source pour eux. Habar aide alors à confectionner un déguisement de Cacterre pour approcher leur chef et découvrir ce qui les rend si hostiles.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/saharach/",
+      "https://krosmoz.fandom.com/fr/wiki/Habar_Bar%27Habi"
+    ],
+    "references": [
+      "WAKFU · content.7.2978, content.48.231"
+    ],
+    "related": [
+      "petits-pieds-le-raccourci"
+    ]
+  },
+  {
+    "id": "hadibal-toot",
+    "letter": "H",
+    "title": "Hadibal Toot",
+    "aliases": [
+      "Hadibal"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Hadibal Toot est un Énutrof du marché de Kelba à qui Miranda confie l’organisation d’un convoi. Lorsque Kabrok fait examiner les lieux de plusieurs attaques, un indice incrimine Hadibal. Confronté dans sa cachette, il révèle comment retrouver le repaire du Corbeau Noir.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/kelba": "Kelba",
+      "personnages/miranda": "Miranda",
+      "personnages/kabrok": "Kabrok",
+      "personnages/corbeau-noir": "Corbeau Noir",
+      "groupes/enutrofs": "Les Enutrofs"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/kelba/",
+      "https://krosmoz.fandom.com/fr/wiki/Hadibal_Toot"
+    ],
+    "references": [
+      "WAKFU · content.7.1147, content.48.281"
+    ]
+  },
+  {
+    "id": "hans",
+    "letter": "H",
+    "title": "Hans",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Hans dirige une troupe de théâtre itinérante dont un membre disparaît à chaque étape. Sa femme Perrotine est la première à manquer à l’appel. Resté seul avec son fils Hansen, Hans confie ses inquiétudes à Yugo puis participe au sauvetage d’Amalia.",
+    "links": {
+      "histoire/wakfu-la-serie-bd": "Wakfu — La série BD",
+      "personnages/yugo": "Yugo",
+      "personnages/amalia-sheran-sharm": "Amalia Sheran Sharm"
+    },
+    "sources": [
+      "https://www.otakia.com/56366/produit/bd/wakfu-tome-5-le-theatre-maudit-critique-analyse-resume-anecdotes/",
+      "https://planetebd.com/bd/ankama/wakfu/wakfu/22046.html"
+    ],
+    "related": [
+      "hansen",
+      "perrotine"
+    ]
+  },
+  {
+    "id": "hansen",
+    "letter": "H",
+    "title": "Hansen",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Hansen est le fils de Hans et de Perrotine. Il reste avec son père au sein de la troupe itinérante lorsque sa mère disparaît, peu avant que d’autres artistes ne connaissent le même sort.",
+    "links": {
+      "histoire/wakfu-la-serie-bd": "Wakfu — La série BD"
+    },
+    "sources": [
+      "https://www.otakia.com/56366/produit/bd/wakfu-tome-5-le-theatre-maudit-critique-analyse-resume-anecdotes/"
+    ],
+    "related": [
+      "perrotine"
+    ]
+  },
+  {
+    "id": "hargnok",
+    "letter": "H",
+    "title": "Hargnok",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Incarnam, la rumeur veut que le Milimilou ait dévoré Hargnok et que ses Dofus se trouvent encore dans sa tanière. Hargnok a en réalité vaincu le monstre, mais une dernière morsure l’a changé à son tour en bête sauvage.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/incarnam": "Incarnam"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/dans-la-gueule-du-milimilou.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Hargnok",
+      "https://krosmoz.fandom.com/fr/wiki/Hargnok"
+    ],
+    "references": [
+      "DOFUS · PNJ 2898",
+      "Texte FR 544395, 1187282, 551954"
+    ],
+    "related": [
+      "klasmor-le-fossoyeur"
+    ]
+  },
+  {
+    "id": "hark-saniss",
+    "letter": "H",
+    "title": "Hark Saniss",
+    "aliases": [
+      "Le Dernier Géant"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Hark Saniss, surnommé le Dernier Géant, règne sur le donjon des Morts-Brûlés d’Ereboria. Le carnet qu’il laisse tomber après sa défaite livre un indice sur la disparition des parents de Gumi.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ereboria": "Ereboria"
+    },
+    "references": [
+      "WAKFU · content.64.10501, content.7.5382"
+    ]
+  },
+  {
+    "id": "hector",
+    "letter": "H",
+    "title": "Hector",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Hector est le Craqueleur qui garde la maison de Don Groléone. Ali Grothor réussit à le vaincre en prenant la demeure d’assaut, mais perd ses précieuses Lunettes Trois Dés au cours de l’affrontement.",
+    "links": {
+      "histoire/dofus-monster-sphincter-cell": "Dofus Monster — Sphincter Cell"
+    },
+    "sources": [
+      "https://www.otakia.com/56305/produit/bd/dofus-monster-tome-10-sphincter-cell-critique-analyse-test-resume/"
+    ],
+    "related": [
+      "ali-grothor"
+    ]
+  },
+  {
+    "id": "hellebore",
+    "letter": "H",
+    "title": "Hellébore",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Hellébore est l’une des trois sœurs Bellaphones. Pendant qu’Églantine joue de la harpe et qu’Ipomée captive leur visiteur du regard, Hellébore l’attire doucement à elle jusqu’à ce qu’il perde connaissance.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "groupes/bellaphones": "Les Bellaphones"
+    },
+    "references": [
+      "WAKFU · content.75.7482, content.75.7470, content.75.7504, content.7.5938, content.159.7468"
+    ],
+    "related": [
+      "ipomee",
+      "volubilis"
+    ]
+  },
+  {
+    "id": "hemyt-lermite",
+    "letter": "H",
+    "title": "Hemyt l’ermite",
+    "aliases": [
+      "Hemyt"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Hemyt conserve la mémoire des Rhoarims d’Osavora. Fidèle aux traditions de la horde, l’ermite attend l’accord de ses dirigeants avant de raconter l’ascension et la chute d’Osamandyas, le premier roi.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/osavora": "Osavora"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-roi-balafre.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 7799",
+      "Texte FR 1141576, 1141577, 1141580…"
+    ],
+    "related": [
+      "chamane-sekismeth",
+      "osamandyas",
+      "roi-lheoden"
+    ]
+  },
+  {
+    "id": "henriette",
+    "letter": "H",
+    "title": "Henriette",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Henriette a accès au laboratoire de Charlot Darvin, à Saharach. Au moins une fois par mois, elle livre le fruit de ses expériences à un trafiquant d’Épice installé dans une épave.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/terres-mortes.html",
+      "https://krosmoz.fandom.com/fr/wiki/Henriette"
+    ],
+    "references": [
+      "DOFUS · PNJ 3661",
+      "Texte FR 701376, 701432, 700107…"
+    ]
+  },
+  {
+    "id": "hermie-hondanger",
+    "letter": "H",
+    "title": "Hermie Hondanger",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Hermie Hondanger veille sur les plaines d’Astrub, où paissent les troupeaux de Bouftous. On y trouve aussi les vestiges d’une ancienne bibliothèque.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://wakfu.wiki.gg/wiki/Astrub_Plains"
+    ],
+    "references": [
+      "WAKFU · content.48.300, content.7.4059"
+    ]
+  },
+  {
+    "id": "hintikou",
+    "letter": "H",
+    "title": "Hintikou",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Hintikou tient une taverne à Pandala. C’est à lui qu’un voyageur raconte avoir aperçu le Grandapan entre deux flammes, dans l’Éther. Le tavernier reconnaît dans ce récit une vision.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-la-croisee-des-mondes.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 5595",
+      "Texte FR 850440, 840625, 840644…"
+    ],
+    "related": [
+      "le-grandapan"
+    ]
+  },
+  {
+    "id": "hippolyte-hique",
+    "letter": "H",
+    "title": "Hippolyte Hique",
+    "aliases": [
+      "Victor, comte de Lustig",
+      "Comte de Lustig"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Hippolyte Hique est le nom d’emprunt de Victor, ancien comte de Lustig déchu pour avoir fabriqué de la fausse monnaie. Après avoir réussi à vendre le château d’Allister à la Corporation Parafiole, il se fait passer pour le responsable du patrimoine religieux d’Astrub.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub",
+      "personnages/allister": "Allister"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/tel-est-pris-qui-croyait-prendre.html",
+      "https://krosmoz.fandom.com/fr/wiki/Hippolyte_Hique"
+    ],
+    "references": [
+      "DOFUS · PNJ 4413",
+      "Texte FR 753426, 753427, 753444…"
+    ]
+  },
+  {
+    "id": "homar-cherif",
+    "letter": "H",
+    "title": "Homar Chérif",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Homar Chérif réduit Ulette Tayme en esclavage après l’avoir gagnée au jeu face à Dodge. Il organise une course de Dragokart à laquelle l’Écaflip participe avec Vald pour tenter de la libérer. Lors de la réception qui suit, Homar empoisonne ses invités et accuse Dodge du meurtre d’Ulette et de Vald.",
+    "links": {
+      "histoire/dofus-manga": "Dofus — Manga",
+      "personnages/dodge": "Dodge",
+      "personnages/ignemikhal": "Ignemikhal"
+    },
+    "sources": [
+      "https://www.otakia.com/34879/produit/bd/dofus-tome-04-chetif-fais-moi-peur-critique-resume-anecdote/",
+      "https://dofus-rp.fandom.com/fr/wiki/Homar_Ch%C3%A9rif"
+    ],
+    "related": [
+      "ulette-tayme"
+    ]
+  },
+  {
+    "id": "honger-lebai",
+    "letter": "H",
+    "title": "Hönger Lébaï",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Intendant de la colonie d’Albuera, Hönger Lébaï réceptionne les vingt caisses de marchandises récupérées à la suite du sabotage des échanges avec les Nimbos d’Ereboria.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/archipel-valonia": "Archipel de Valonia"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-fin-des-maningances.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6803",
+      "Texte FR 977874, 1004179, 977877…"
+    ],
+    "related": [
+      "viggo",
+      "vitkour-pied-vif"
+    ]
+  },
+  {
+    "id": "hugo-surlo",
+    "letter": "H",
+    "title": "Hugo Surlo",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Hugo Surlo est le chef de clan de la dune Kane, à Sufokia. En suivant la piste de la Divine Koko, ses visiteurs découvrent que leur seule chance de se la procurer est de participer à Kokokolantha.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/"
+    ],
+    "references": [
+      "WAKFU · content.7.4829, content.48.349"
+    ]
+  },
+  {
+    "id": "huly",
+    "letter": "H",
+    "title": "Huly",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Sur l’île céleste de Rii, Huly accueille les âmes fraîchement incarnées. Elle leur indique le dojo d’Airyna, à l’est de l’île, où elles peuvent s’initier au combat.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.75.5783, content.75.5765, content.7.5461"
+    ],
+    "related": [
+      "kheperalia"
+    ]
+  },
+  {
+    "id": "hyppolite-tairmy",
+    "letter": "H",
+    "title": "Hyppolite Tairmy",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Depuis la bibliothèque de la Bourgade, Hyppolite Tairmy fait rechercher Pleni l’Ancien dans les Larmes d’Ouronigride. Il attend des nouvelles de deux scientifiques, Pleni et Judas Sticau.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/chauffage-agrave-moindre-frais.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1247",
+      "Texte FR 422762, 620516, 658194…"
+    ],
+    "related": [
+      "judas-sticau",
+      "pleni-lancien"
+    ]
+  },
+  {
+    "id": "hyurianger",
+    "letter": "H",
+    "title": "Hyurianger",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bibliothécaire d’Albuera, Hyurianger ouvre les archives à la demande de Nascherite. Il y examine la marque mystérieuse qui clôt le récit de la vie du roi Arthodan.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/archipel-valonia": "Archipel de Valonia"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-graine-de-la-revolte.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6909",
+      "Texte FR 981639, 981640, 981653…"
+    ],
+    "related": [
+      "nascherite"
+    ]
+  },
+  {
+    "id": "idarfen-madjika",
+    "letter": "I",
+    "title": "Idarfen Madjika",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au Sabloon de Saharach, Idarfen Madjika renseigne les visiteurs sur l’Épice et les activités de la Corporation Parafiole. C’est sur son ordre que le directeur des recherches a dû interrompre ses travaux sur la roche spectrale.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/terres-mortes.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 3555",
+      "Texte FR 697171, 695427, 701293…"
+    ],
+    "related": [
+      "bashar-daukar",
+      "ray-deter",
+      "spice-dikoune"
+    ]
+  },
+  {
+    "id": "ikali",
+    "letter": "I",
+    "title": "Ikali",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ikali est un Yokaï, un esprit lenald. Il a suivi jusqu’à Astrub ses amis disparus lors d’Halouine. Il les y retrouve sous l’emprise de la sorcière et supplie les Douziens de les libérer.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub"
+    },
+    "references": [
+      "WAKFU · content.75.4408, content.75.4409"
+    ],
+    "related": [
+      "katrina-faim"
+    ]
+  },
+  {
+    "id": "ipomee",
+    "letter": "I",
+    "title": "Ipomée",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ipomée est l’une des trois sœurs Bellaphones. Lorsqu’un visiteur tente de se relever, elle le retient et plonge son regard dans le sien tandis qu’Églantine joue de la harpe.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "groupes/bellaphones": "Les Bellaphones"
+    },
+    "references": [
+      "WAKFU · content.75.7472, content.75.7469, content.75.7481, content.7.5939, content.159.7467"
+    ],
+    "related": [
+      "volubilis"
+    ]
+  },
+  {
+    "id": "jacky-peti-mecousto",
+    "letter": "J",
+    "title": "Jacky Péti Mécousto",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Rescapé du naufrage de l’Arène Dunîl, Jacky Péti Mécousto vit en ermite sur l’île de Moon. Il aide les Kannibouls à entretenir les Kannivores. Lorsqu’une page du journal de bord réapparaît dans l’estomac d’un Crocodaille, Jacky entreprend de reconstituer le manuscrit pour raviver ses souvenirs.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-moon": "Île de Moon"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/annexes/quete-moon-lhistoire-dunil/"
+    ],
+    "references": [
+      "WAKFU · content.7.4017"
+    ]
+  },
+  {
+    "id": "jacqueline",
+    "letter": "J",
+    "title": "Jacqueline",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Jacqueline veille sur la toundra du royaume Chuchoku. Elle demande de l’aide contre les Plantigardes. Son enquête conduit jusqu’à Juspark sur la banquise des Mansots, puis à Farle Ingalsse en Amakna.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/royaume-chuchoku": "Royaume Chuchoku"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/quetes-royaume-chuchoku-mdc/",
+      "https://krosmoz.fandom.com/fr/wiki/Jacqueline"
+    ],
+    "references": [
+      "WAKFU · content.7.5254, content.48.402"
+    ],
+    "related": [
+      "juspark",
+      "farle-ingalsse"
+    ]
+  },
+  {
+    "id": "janes",
+    "letter": "J",
+    "title": "Janes",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Janes est une Iop de la Team Croquette. Avec Jemmy et Miouze, elle traque Mimi la Merveilleuse. Elle a appris les techniques de dressage Gobé’Mob dans l’école que son maître a fermée après l’humiliation de Dondine.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "groupes/iops": "Les Iops"
+    },
+    "references": [
+      "WAKFU · content.75.3443, content.75.3440, content.7.3841"
+    ],
+    "related": [
+      "jemmy",
+      "mimi-la-merveilleuse",
+      "miouze"
+    ]
+  },
+  {
+    "id": "jang-haufait",
+    "letter": "J",
+    "title": "Jang Haufait",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Jang Haufait accueille à Astrub les aspirants huppermages. Après des décennies d’oubli, l’École d’Huppermagie rouvre ses portes et cherche de nouveaux élèves pour reconstituer ses rangs.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/Jang_Haufait"
+    ],
+    "references": [
+      "WAKFU · content.63.2773, content.63.2774, content.7.3934"
+    ],
+    "related": [
+      "laetitia-jocasta-nuk"
+    ]
+  },
+  {
+    "id": "janine-saule-haut",
+    "letter": "J",
+    "title": "Janine Saule-Haut",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Janine Saule-Haut enseigne la botanique dans la serre de l’École d’Huppermagie. Elle apprend aux élèves à reconnaître la bonne graine et confectionne avec des fleurs de lin une potion pour apaiser les nuits agitées au dortoir.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "groupes/huppermages": "Les Huppermages"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ecole-dhuppermagie/",
+      "https://krosmoz.fandom.com/fr/wiki/Janine_Saule-Haut"
+    ],
+    "references": [
+      "WAKFU · content.7.3916"
+    ],
+    "related": [
+      "laetitia-jocasta-nuk"
+    ]
+  },
+  {
+    "id": "javeho",
+    "letter": "J",
+    "title": "Javého",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Javého est un Encapuchonné que les enquêteurs de l’École d’Huppermagie retrouvent au Lampionaute. Les indices recueillis sur place laissent soupçonner qu’il obéit à quelqu’un de bien plus haut placé.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.64.11693, content.75.3369, content.75.3370, content.7.4924"
+    ],
+    "related": [
+      "ki-adi-dedir-ardi"
+    ]
+  },
+  {
+    "id": "jekide",
+    "letter": "J",
+    "title": "Jekïde",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Jekïde fait partie des quatre mercenaires que Kouto Smisse envoie à la poursuite de Maskemane pour récupérer ses masques. Le Zobal le tue avec Oliphan lors du premier affrontement.",
+    "links": {
+      "histoire/maskemane": "Maskemane",
+      "personnages/kouto-smisse": "Kouto Smisse"
+    },
+    "sources": [
+      "https://www.otakia.com/46804/produit/bd/maskemane-arc-1-wakfu-zobal-test-critique-analyse-ankama/"
+    ],
+    "related": [
+      "farow",
+      "lercha",
+      "oliphan"
+    ]
+  },
+  {
+    "id": "jelus-vern",
+    "letter": "J",
+    "title": "Jelus Vern",
+    "aliases": [
+      "Jelus Verne"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Jelus Vern reçoit au temple Steamer de Sufokia les émissaires du roi Talas. Il intervient aussi dans l’affaire Pollie Perkine et les recherches sur le passé de la cité.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/sufokia": "Sufokia"
+    },
+    "sources": [
+      "https://teckium.fr/quetes-dofus/quete/1760-le-heros-de-sufokia/",
+      "https://krosmoz.fandom.com/fr/wiki/Jelus_Vern"
+    ],
+    "references": [
+      "DOFUS · PNJ 1593",
+      "Texte FR 353205, 502280, 504451…"
+    ],
+    "related": [
+      "roi-talas"
+    ]
+  },
+  {
+    "id": "jemmy",
+    "letter": "J",
+    "title": "Jemmy",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Jemmy a appris le dressage auprès du Maître Gobé’Mob. Avec Janes, il a retourné les techniques de leur maître contre Dondine, la nièce de ce dernier. Les deux élèves et leur complice Miouze forment la Team Croquette.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.75.3440, content.75.3443, content.7.3840"
+    ],
+    "related": [
+      "maitre-gobemob",
+      "miouze"
+    ]
+  },
+  {
+    "id": "jenry-hones-jr",
+    "letter": "J",
+    "title": "Jenry Hones Jr.",
+    "aliases": [
+      "Jenry Hones Junior"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Archéologue bontarien, Jenry Hones Jr. cherche dans les ruines de l’Ancienne Bonta un exemplaire du Codex Boufbowlium. Sa lecture le met sur la piste de la coupe de Khan Karkass, qui renferme l’un des trois orichalques du temple d’Oktapodas. Il reprend ses fouilles dans la savane astrale de l’île des Brumes.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/bonta": "Bonta",
+      "regions/ile-des-brumes": "Île des Brumes",
+      "personnages/khan-karkass": "Khan Karkass"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/bonta/",
+      "https://methodwakfu.com/quetes/principales/amakna/",
+      "https://krosmoz.fandom.com/fr/wiki/Jenry_Hones,_Jr."
+    ],
+    "references": [
+      "WAKFU · content.7.3828, content.159.6538"
+    ],
+    "related": [
+      "jenry-hones-sr",
+      "laura-craft",
+      "renemille-lebbocq"
+    ]
+  },
+  {
+    "id": "jim-fleps",
+    "letter": "J",
+    "title": "Jim Fleps",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Sram impliqué dans une affaire de contrebande d’hydromel à Astrub, Jim Fleps est surpris près des tonneaux par André Galaad et une recrue. Vaincu, il disparaît au moment de son arrestation.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub",
+      "groupes/srams": "Les Srams"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-routine-anodine-du-chevalier-citadin.html",
+      "https://krosmoz.fandom.com/fr/wiki/Jim_Fleps"
+    ],
+    "references": [
+      "DOFUS · PNJ 4335",
+      "Texte FR 750761, 753496, 750762…"
+    ],
+    "related": [
+      "yvain-dykt"
+    ]
+  },
+  {
+    "id": "jonus",
+    "letter": "J",
+    "title": "Jonus",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Jonus est l’un des plus anciens ancêtres connus de la branche bontarienne des Sheran Sharm. Sa descendance compte plusieurs souverains de Bonta, dont Mothus, Balbosus et Clustus.",
+    "links": {
+      "regions/bonta": "Bonta",
+      "groupes/famille-sheran-sharm": "Famille Sheran Sharm"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/Jonus"
+    ],
+    "related": [
+      "balbosus-sheran-sharm",
+      "mothus"
+    ]
+  },
+  {
+    "id": "joune-cwarter",
+    "letter": "J",
+    "title": "Joune Cwarter",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Joune Cwarter est l’un des trois témoins interrogés après la disparition de la Moogrr du Vieux Joe. Les mercenaires recueillent son témoignage après avoir inspecté les traces laissées autour de l’enclos.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/amakna": "Amakna"
+    },
+    "references": [
+      "WAKFU · content.64.8776, content.7.4773, content.64.8780"
+    ],
+    "related": [
+      "pector-jounson",
+      "vieux-joe"
+    ]
+  },
+  {
+    "id": "jozebo-vez",
+    "letter": "J",
+    "title": "Jozébo Vez",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Jozébo Vez signale la disparition de Richard Cutier, son éleveur de Boufmouths. Les premières recherches conduisent dans la Crevasse Perge, au cœur de Frigost.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-qui-profite-le-boufmouth.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1270",
+      "Texte FR 422762, 915593, 313367…"
+    ],
+    "related": [
+      "richard-cutier"
+    ]
+  },
+  {
+    "id": "judas-sticau",
+    "letter": "J",
+    "title": "Judas Sticau",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Judas Sticau est l’un des scientifiques recherchés dans les Larmes d’Ouronigride. Changé en Atomystique par un maléfice, il retrouve son apparence grâce à une potion préparée à partir de roses de Frigost.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/chauffage-agrave-moindre-frais.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1355",
+      "Texte FR 209209, 633712, 633715…"
+    ],
+    "related": [
+      "pleni-lancien"
+    ]
+  },
+  {
+    "id": "juge-rouflaquette",
+    "letter": "J",
+    "title": "Juge Rouflaquette",
+    "aliases": [
+      "Rouflaquette"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le juge Rouflaquette siège au tribunal de Brâkmar lors du procès de Kriss la Krass. Pour sauver le Boufbowleur, Yugo propose de régler l’affaire sur le terrain, face à la meilleure équipe de la cité.",
+    "links": {
+      "histoire/wakfu-saison-2": "Wakfu — Saison 2",
+      "personnages/kriss-la-krass": "Kriss la Krass",
+      "personnages/yugo": "Yugo"
+    },
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Wakfu_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d%27animation%29"
+    ]
+  },
+  {
+    "id": "julpi",
+    "letter": "J",
+    "title": "Julpi",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Sur l’île des Brumes, Julpi fonde la C.G.T., un mouvement de résistance contre les mauvais traitements que Meccanox inflige aux Grouilleux. Les revendications de ses camarades donnent la mesure de leur quotidien. Ils réclament un jour de repos par an.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-des-brumes": "Île des Brumes"
+    },
+    "references": [
+      "WAKFU · content.75.6487, content.75.6492, content.64.11245, content.64.11249, content.7.5617"
+    ]
+  },
+  {
+    "id": "juspark",
+    "letter": "J",
+    "title": "Juspark",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Juspark connaît bien la banquise des Mansots et les cavernes du royaume Chuchoku. Pendant l’Éliocalypse, la découverte de mystérieux journaux l’amène à soupçonner que quelqu’un manipule les souvenirs des Douziens. Elle craint qu’une nouvelle intervention de Pandora ne compromette leurs efforts.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/frigost": "Frigost",
+      "personnages/pandora": "Pandora"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-5/",
+      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-4/",
+      "https://methodwakfu.com/quetes/quetes-royaume-chuchoku-mdc/"
+    ],
+    "references": [
+      "WAKFU · content.7.5256, content.159.7439"
+    ]
+  },
+  {
+    "id": "justice-senior",
+    "letter": "J",
+    "title": "Justice Senior",
+    "aliases": [
+      "Chevalier Justice Senior",
+      "Justice père"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Justice Senior porte le titre de Chevalier Justice avant de le transmettre à son fils. Longtemps accaparé par ses missions, il entreprend de former Junior après que celui-ci l’a sauvé du Docteur Kralamour. Il est aussi le gardien d’Anathar, le Shushu emprisonné dans sa cape.",
+    "links": {
+      "histoire/justice": "Justice",
+      "histoire/wakfu-saison-2": "Wakfu — Saison 2",
+      "histoire/wakfu-manga": "Wakfu — Manga",
+      "personnages/chevalier-justice": "Chevalier Justice",
+      "personnages/anathar": "Anathar"
+    },
+    "sources": [
+      "https://www.otakia.com/44523/produit/manga/wakfu-tome-1-critique-analyse-resume-test-ankama/",
+      "https://dofus-rp.fandom.com/fr/wiki/Justice_Senior"
+    ]
+  },
+  {
+    "id": "juvence-jurgen",
+    "letter": "J",
+    "title": "Juvence Jurgen",
+    "aliases": [
+      "Juvence"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Juvence Jurgen est un Huppermage et le père de Jahash et de Bakara. Le messager Oger lui apporte l’ordre d’envoyer son fils aîné au Grand Kramdam. Juvence craint que Jahash ne survive pas aux épreuves, mais un refus condamnerait toute la famille.",
+    "links": {
+      "histoire/julith-jahash-bd": "Julith & Jahash",
+      "personnages/jahash-jurgen": "Jahash Jurgen",
+      "personnages/bakara-jurgen": "Bakara Jurgen",
+      "groupes/huppermages": "Les Huppermages"
+    },
+    "sources": [
+      "https://www.otakia.com/71841/produit/bd/dofus-julith-jahash-tome-1-critique-analyse-test-resume/"
+    ],
+    "related": [
+      "oger"
+    ]
+  },
+  {
+    "id": "kamaroti",
+    "letter": "K",
+    "title": "Kamaroti",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Kamaroti est un ténor qui participe à la Barde Academy, le concours de chant organisé par Phil Harmonic. Victime du Voleur de Voix, il se retrouve affublé d’une voix enfantine qui n’a plus rien de celle que connaît son public.",
+    "links": {
+      "histoire/wakfu-saison-2": "Wakfu — Saison 2"
+    },
+    "sources": [
+      "https://www.otakia.com/36505/produit/serie-tv/serie-tv-danimation/wakfu-s2-episode-14-ep-41-le-voleur-de-voix-resume-anecdotes/"
+    ],
+    "related": [
+      "shanon-stone"
+    ]
+  },
+  {
+    "id": "kamiki",
+    "letter": "K",
+    "title": "Kamiki",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Grobe, Kamiki refuse d’exécuter la Rokubi, car elle tuerait aussi la Douzienne que le spectre possède. Elle entreprend un rituel d’exorcisme en suivant les instructions d’Etsicroxe.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/sombre-mystere.html",
+      "https://krosmoz.fandom.com/fr/wiki/Kamiki"
+    ],
+    "references": [
+      "DOFUS · PNJ 5902",
+      "Texte FR 859847, 859850, 855227…"
+    ]
+  },
+  {
+    "id": "kaniff",
+    "letter": "K",
+    "title": "Kaniff",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Kaniff est un guerrier du clan de Sukko. Avec Bazalt, il représente les Roublards du Sud dans le défi que leur chef lance à Kouto Smisse pour s’emparer du titre de roi des Roublards.",
+    "links": {
+      "histoire/remington": "Remington",
+      "personnages/kouto-smisse": "Kouto Smisse",
+      "groupes/roublards": "Les Roublards"
+    },
+    "sources": [
+      "https://www.otakia.com/44182/produit/comics/remington-numero-9-wakfu-critique-analyse-resume-anecdotes/"
+    ],
+    "related": [
+      "sukko"
+    ]
+  },
+  {
+    "id": "kaponor",
+    "letter": "K",
+    "title": "Kaponor",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Kaponor est un marin de Tenoklok. Moon lui dérobe les clefs de sa cage et profite de l’occasion pour s’évader.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "histoire/dofus-monster-moon": "Dofus Monster — Moon",
+      "regions/ile-moon": "Île de Moon",
+      "personnages/moon": "Moon"
+    },
+    "sources": [
+      "https://www.planetebd.com/manga/ankama/dofus-monster/dofus-monster-t12/28459.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 3028",
+      "Texte FR 580157, 580159, 580057…"
+    ],
+    "related": [
+      "tenoklok"
+    ]
+  },
+  {
+    "id": "karail",
+    "letter": "K",
+    "title": "Karail",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Humilié à chaque concours d’armes de Krapahupat, Karail tente de reproduire les masques magiques qu’il a découverts dans la montagne. Il meurt sans avoir réussi à en fabriquer un seul. Ses trois fils reprennent ses recherches, et le plus jeune, Razad, parvient à créer les masques que portent les Zobals.",
+    "links": {
+      "histoire/dofus-manga": "Dofus — Manga",
+      "groupes/zobals": "Les Zobals"
+    },
+    "sources": [
+      "https://www.otakia.com/39332/dicotakia/personnage/karail-dofus-wakfu-zobal-masque/",
+      "https://krosmoz.fandom.com/fr/wiki/Karail"
+    ],
+    "related": [
+      "razad"
+    ]
+  },
+  {
+    "id": "karlin",
+    "letter": "K",
+    "title": "Karlin",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Karlin est un garde ouginak du campement de Saharach. Il se tient aux côtés de Verna lorsque des combattants se rassemblent à l’extérieur du camp.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "groupes/ouginaks": "Les Ouginaks"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/Karlin"
+    ],
+    "references": [
+      "WAKFU · content.7.4551, content.76.15733, content.7.5954, content.159.7454"
+    ],
+    "related": [
+      "verna"
+    ]
+  },
+  {
+    "id": "katrina-faim",
+    "letter": "K",
+    "title": "Katrina Faim",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Katrina Faim est une chasseresse d’Astrub qui s’intéresse de près aux esprits lenalds apparus à Halouine. Elle se fait rapporter des âmes de Yokaïs et collectionne les crânes des Chafers et des Bouftous d’Halouine.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/evenementielles/halouine/",
+      "https://methodwakfu.com/quetes/evenementielles/fete-du-printemps/"
+    ],
+    "references": [
+      "WAKFU · content.7.2756"
+    ]
+  },
+  {
+    "id": "keltra-ekazumi",
+    "letter": "K",
+    "title": "Keltra Ekazumi",
+    "aliases": [
+      "Keltra"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Accompagnée de son Chtigre Torakhan, Keltra Ekazumi tente d’empêcher le porteur des deux Dofus de Pandala d’acquérir la Main de Pandawa. Elle intervient encore dans le jardin secret, au moment où Imagiro et Orukam se réunissent.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/en-ce-jardin-qui-nous-unit.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 5961",
+      "Texte FR 878093, 878086, 879151…"
+    ],
+    "related": [
+      "le-grandapan"
+    ]
+  },
+  {
+    "id": "kerosho",
+    "letter": "K",
+    "title": "Kerosho",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Kerosho est un Shushu dont le souffle de feu pourrait alimenter la locomotive des Chevaliers Justice. Pour obtenir son aide, il faut d’abord le vaincre dans l’arène. Tristepin cède sa place à Adamaï, et le Shushu se réjouit de pouvoir enfin se mesurer à un dragon.",
+    "links": {
+      "histoire/wakfu-manga": "Wakfu — Manga",
+      "personnages/tristepin": "Tristepin de Percedal",
+      "personnages/adamai": "Adamaï",
+      "personnages/jiva": "Jiva"
+    },
+    "sources": [
+      "https://www.otakia.com/21526/dicotakia/personnage/adamai-wakfu/",
+      "https://dofus-rp.fandom.com/fr/wiki/Kerosho"
+    ]
+  },
+  {
+    "id": "kheperalia",
+    "letter": "K",
+    "title": "Khéperalia",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Khéperalia apprend aux nouveaux incarnés à préserver l’écosystème de Rii, l’île céleste. Elle les charge de repeupler les lieux pour compenser les prélèvements liés à la chasse et à la coupe des arbres.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.63.5145, content.63.5155, content.7.5467"
+    ],
+    "related": [
+      "airyna"
+    ]
+  },
+  {
+    "id": "khida",
+    "letter": "K",
+    "title": "Khida",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Khida a survécu au naufrage de son navire sur les récifs de l’île des Brumes. L’île n’est apparue à l’équipage qu’au dernier moment. À la lecture d’un journal retrouvé sur place, Khida reconnaît la plume de Félix, un aventurier qu’elle avait connu avant le naufrage.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-des-brumes": "Île des Brumes"
+    },
+    "references": [
+      "WAKFU · content.75.6960, content.75.6961, content.75.6962, content.75.6964, content.7.5734, content.159.7460"
+    ],
+    "related": [
+      "sylvenor"
+    ]
+  },
+  {
+    "id": "ki-adi-dedir-ardi",
+    "letter": "K",
+    "title": "Ki-Adi-Dedir-Ardi",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À la bibliothèque de l’École d’Huppermagie, Ki-Adi-Dedir-Ardi met les élèves à l’épreuve. Intrigué de retrouver ses affaires en désordre après chacun de ses passages dans la remise, il y dépose un livre pour prendre les intrus sur le fait. L’enquête mène aux Encapuchonnés du Lampionaute.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "groupes/huppermages": "Les Huppermages"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ecole-dhuppermagie/"
+    ],
+    "references": [
+      "WAKFU · content.7.3890"
+    ],
+    "related": [
+      "thomass-edwindu"
+    ]
+  },
+  {
+    "id": "kiki-soeur-sombre",
+    "letter": "K",
+    "title": "Kiki (Sœur Sombre)",
+    "aliases": [
+      "Kiki (Soeur Sombre)"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Kiki est une sorcière et l’une des trois Sœurs Sombres. Elle partage avec ses sœurs Azra et Elvie la vie de Goultard. Toutes trois sont tuées au cours des aventures du guerrier et de ses compagnons.",
+    "links": {
+      "histoire/dofus-manga": "Dofus — Manga",
+      "personnages/goultard": "Goultard"
+    },
+    "sources": [
+      "https://www.otakia.com/16067/dicotakia/personnage/goultard-le-barbare-personnage/"
+    ]
+  },
+  {
+    "id": "king-mallory",
+    "letter": "K",
+    "title": "King Mallory",
+    "aliases": [
+      "Mallory"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "King Mallory compte parmi les Voyageurs Dimensionnels réfugiés à Srambad. Il prépare le passage vers Énutrosor par la banque des Énutrofs. Après la disparition de nombreux membres de son ordre, il repart avec Max Arturo à la recherche des survivants. Leur exploration les mène jusqu’à Osamosa.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-3/",
+      "https://methodwakfu.com/quetes/principales/srambad/",
+      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-4/"
+    ],
+    "references": [
+      "WAKFU · content.7.3105"
+    ],
+    "related": [
+      "max-arturo"
+    ]
+  },
+  {
+    "id": "kira",
+    "letter": "K",
+    "title": "Kira",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Fille de Riga, le chef de Quézaquo, Kira se méfie du marchand qui vend de l’eau au village depuis la disparition des Gélutins. Avec l’aide de Yugo, elle remonte la piste de Robber Smisse. Capturée avec Amalia, elle découvre comment le Roublard exploite les créatures disparues.",
+    "links": {
+      "histoire/wakfu-la-serie-bd": "Wakfu — La série BD",
+      "personnages/yugo": "Yugo",
+      "personnages/amalia-sheran-sharm": "Amalia Sheran Sharm",
+      "personnages/robber-smisse": "Robber Smisse"
+    },
+    "sources": [
+      "https://www.otakia.com/37791/produit/bd/wakfu-tome-1-les-kamas-de-la-soif-critique-analyse-resume-anecdotes/",
+      "https://www.otakia.com/42506/produit/bd/wakfu-tome-2-les-kamas-de-la-soif-critique-analyse-resume-anecdotes/"
+    ],
+    "related": [
+      "riga"
+    ]
+  },
+  {
+    "id": "kirke-pintenler",
+    "letter": "K",
+    "title": "Kirke Pintenlèr",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À la taverne Aigrisante d’Ereboria, Kirke Pintenlèr sert de la bière aux Nimbos. Il finit par reconnaître que Vitkour Pied-Vif y a bu en compagnie de plusieurs des siens avant de disparaître.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/ereboria": "Ereboria"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/chercher-un-marteau-aigri-dans-une-galerie-d-ereboria.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6851",
+      "Texte FR 977027, 976140, 976189…"
+    ],
+    "related": [
+      "vitkour-pied-vif"
+    ]
+  },
+  {
+    "id": "klap-klap",
+    "letter": "K",
+    "title": "Klap-Klap",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Klap-Klap accueille les visiteurs du château de Harebourg sur l’île Sberg. L’accès au sommet de la tour étant condamné, il les envoie dans l’atelier de Sylargh, où son maître avait commencé à construire une machine volante.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/frigost": "Frigost",
+      "personnages/comte-harebourg": "Comte Harebourg",
+      "personnages/sylargh": "Sylargh"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ile-sberg/"
+    ],
+    "references": [
+      "WAKFU · content.7.2371, content.48.202"
+    ]
+  },
+  {
+    "id": "klasmor-le-fossoyeur",
+    "letter": "K",
+    "title": "Klasmor le fossoyeur",
+    "aliases": [
+      "Klasmor"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Klasmor veille sur le cimetière d’Incarnam. Il a apprivoisé les Chafers, mais se garde d’approcher le Milimilou qu’il voit ronger des os. Il connaît une vieille grille par laquelle on peut atteindre sa tanière.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/incarnam": "Incarnam"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/dans-la-gueule-du-milimilou.html",
+      "https://krosmoz.fandom.com/fr/wiki/Klasmor"
+    ],
+    "references": [
+      "DOFUS · PNJ 2907",
+      "Texte FR 551893, 551872, 551890…"
+    ]
+  },
+  {
+    "id": "kokoumba",
+    "letter": "K",
+    "title": "Kokoumba",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Kokoumba est la capitaine de l’équipe jaune de Kokokolantha, le jeu de survie de la dune Kane. Ses candidats affrontent les rouges de Woundir lors des épreuves d’immunité.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/"
+    ],
+    "references": [
+      "WAKFU · content.7.4857"
+    ],
+    "related": [
+      "woundir"
+    ]
+  },
+  {
+    "id": "kouett",
+    "letter": "K",
+    "title": "Kouett",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Kouett est une Éliatrope formée au Wakfung aux côtés de Lock. Quand la colère de N menace Emrub, elle prend part avec Lock et Boa à la défense du refuge de Baltazar.",
+    "links": {
+      "histoire/wakfu-gardiens-1": "Wakfu les Gardiens",
+      "personnages/balthazar": "Baltazar",
+      "groupes/eliatropes": "Les Eliatropes"
+    },
+    "sources": [
+      "https://ashes.wakfulesgardiens.com/wiki/index.php/Kouett"
+    ],
+    "related": [
+      "lock",
+      "n-eliatrope"
+    ]
+  },
+  {
+    "id": "koutoulou",
+    "letter": "K",
+    "title": "Koutoulou",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Koutoulou est une puissance que les fidèles du Prêtre en Jaune vénèrent dans les profondeurs de Sufokia. Leurs activités inquiètent la cour de la reine Viktorie, qui suit l’enquête sur ce culte des abysses.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/abysses-sufokia": "Abysses de Sufokia",
+      "personnages/bethel-akarna": "Bethel Akarna"
+    },
+    "sources": [
+      "https://dofus-rp.fandom.com/fr/wiki/Koutoulou",
+      "https://www.dofuspourlesnoobs.com/temple-de-koutoulou.html"
+    ],
+    "related": [
+      "reine-viktorie"
+    ]
+  },
+  {
+    "id": "kralaman",
+    "letter": "K",
+    "title": "Kralaman",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Kralaman était un chef de guerre brâkmarien avant de fusionner avec un symbiote Kralamour. Un Marcheur a découvert le point faible de ses redoutables ventouses et l’a arrêté à l’aide de savon liquide. Le super-vilain a rejoint les prisonniers d’Alkatrool.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.75.5533, content.75.5528, content.75.2290, content.7.2709"
+    ],
+    "related": [
+      "lardevil",
+      "megathon"
+    ]
+  },
+  {
+    "id": "kristoff",
+    "letter": "K",
+    "title": "Kristoff",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Kristoff a passé la majeure partie de sa vie dans un livre de Belladone. Lorsqu’il retrouve le monde réel, il craint que personne ne l’y attende plus et choisit de retourner auprès de ses amis imaginaires.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/archipel-valonia": "Archipel de Valonia",
+      "personnages/belladone": "Belladone"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-sorciere-exilee.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6988, 6989",
+      "Texte FR 985619, 985620, 985618…"
+    ],
+    "related": [
+      "lizbeth"
+    ]
+  },
+  {
+    "id": "kroustiblak",
+    "letter": "K",
+    "title": "Kroustiblak",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Kroustiblak veille sur les champs Pabong, à Brâkmar. Ce territoire peuplé de Scaras abrite l’entrée de la Scarrière Abandonnée.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/brakmar": "Brâkmar"
+    },
+    "sources": [
+      "https://methodwakfu.com/bien-debuter/les-nations/"
+    ],
+    "references": [
+      "WAKFU · content.7.4821, content.48.357"
+    ]
+  },
+  {
+    "id": "kykori",
+    "letter": "K",
+    "title": "Kykori",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Contremaîtresse de la bambusaie de Plantala, Kykori affirme que les bûcherons respectent la forêt. Le véritable registre des récoltes révèle pourtant une surexploitation à l’origine de la colère de l’esprit du Bois.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/sous-le-bois-de-sa-colere.html",
+      "https://krosmoz.fandom.com/fr/wiki/Kykori"
+    ],
+    "references": [
+      "DOFUS · PNJ 5602",
+      "Texte FR 841815, 841817, 841818…"
+    ],
+    "related": [
+      "takeono",
+      "wapishikami"
+    ]
+  },
+  {
+    "id": "lexplorancienne",
+    "letter": "L",
+    "title": "L’Explorancienne",
+    "aliases": [
+      "Explorancienne"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "L’Explorancienne est l’identité sous laquelle Dame Écho dirige les Voyageurs Dimensionnels. Derrière les expéditions dans les domaines des dieux, elle poursuit les desseins de la Fratrie des Oubliés. C’est Gein qui la démasque devant les officiers de l’ordre.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/xelorium": "Xélorium",
+      "personnages/echo": "Dame Écho",
+      "groupes/voyageurs-dimensionnels": "Les Voyageurs Dimensionnels",
+      "groupes/fratrie-des-oublies": "La Fratrie des Oubliés",
+      "personnages/gein": "Gein",
+      "personnages/major-qiu": "Major Qiu",
+      "personnages/roi-nidas": "Roi Nidas",
+      "personnages/reine-des-voleurs": "Reine des Voleurs",
+      "personnages/ush-galesh": "Ush Galesh",
+      "regions/srambad": "Srambad"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/xelorium-passe/"
+    ],
+    "references": [
+      "DOFUS · PNJ 2335",
+      "Texte FR 423943, 508483, 508461…",
+      "WAKFU · content.7.3405"
+    ],
+    "related": [
+      "agent-bloude",
+      "docteur-gaw",
+      "gladis",
+      "voyageurs-dimensionnels"
+    ]
+  },
+  {
+    "id": "lady-glagla",
+    "letter": "L",
+    "title": "Lady Glagla",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Lady Glagla est une chanteuse blonde qui se produit à la Barde Academy. Comme ses concurrents, elle doit affronter la menace du Voleur de Voix, décidé à saboter le concours de Phil Harmonic.",
+    "links": {
+      "histoire/wakfu-saison-2": "Wakfu — Saison 2"
+    },
+    "sources": [
+      "https://www.otakia.com/36505/produit/serie-tv/serie-tv-danimation/wakfu-s2-episode-14-ep-41-le-voleur-de-voix-resume-anecdotes/"
+    ],
+    "related": [
+      "kamaroti",
+      "shanon-stone"
+    ]
+  },
+  {
+    "id": "laetitia-jocasta-nuk",
+    "letter": "L",
+    "title": "Laëtitia Jocasta Nuk",
+    "aliases": [
+      "Lætitia Jocasta Nuk"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Laëtitia Jocasta Nuk est l’intendante de l’École d’Huppermagie. Elle renseigne les élèves après l’attaque nocturne des dortoirs et les oriente vers la professeure de botanique Janine Saule-Haut. C’est aussi elle qui valide chacun des trois cycles de formation.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "groupes/huppermages": "Les Huppermages"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ecole-dhuppermagie/",
+      "https://krosmoz.fandom.com/fr/wiki/L%C3%A6titia_Jocasta_Nuk"
+    ],
+    "references": [
+      "WAKFU · content.7.3913"
+    ],
+    "related": [
+      "ki-adi-dedir-ardi"
+    ]
+  },
+  {
+    "id": "lafaire-danlsak",
+    "letter": "L",
+    "title": "Lafairé Danlsak",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "L’âme de Lafairé Danlsak erre à Frigost. Avant de révéler la cachette de son butin, le défunt impose plusieurs épreuves à la personne envoyée par son fils Germain.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/il-preacutefegravere-la-mort-en-mer.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1308",
+      "Texte FR 13233, 18434, 319413…"
+    ]
+  },
+  {
+    "id": "lallaru",
+    "letter": "L",
+    "title": "Lallaru",
+    "aliases": [
+      "Esprit de Lallaru"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Une tulipe immaculée attire l’esprit de Lallaru, Bellaphone de la lignée Ébène. Alertée par la multiplication des Ombrâmes dans la nécropole de la Source, elle rejoint le puits des âmes pour aider à en forcer l’accès.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "groupes/bellaphones": "Les Bellaphones"
+    },
+    "sources": [
+      "https://lemondedesdouze.fr/quetes/guide.php?slug=les-fleurs-du-mal"
+    ],
+    "references": [
+      "DOFUS · PNJ 8122",
+      "Texte FR 1234409, 1234410, 1234910…"
+    ],
+    "related": [
+      "nadehuena"
+    ]
+  },
+  {
+    "id": "lamitijaine",
+    "letter": "L",
+    "title": "Lamitijaine",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Lamitijaine est une Crâ que Kerubim arrête alors qu’il assure la garde de Port Alamouche. Son compagnon, le pirate Bash Squale, exige sa libération. Tous deux profitent de la confusion du combat pour s’enfuir.",
+    "links": {
+      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus — Aux trésors de Kerubim (romans)",
+      "personnages/kerubim-crepin": "Kerubim Crépin",
+      "groupes/cras": "Les Crâs"
+    },
+    "sources": [
+      "https://www.otakia.com/61022/produit/les-livres/livres/roman-kerubim-dofus-tome-2-une-etoile-pour-le-sherif-critique-test-analyse-resume/"
+    ],
+    "related": [
+      "bash-squale"
+    ],
+    "aliases": [
+      "Crâ Lamitijaine"
+    ]
+  },
+  {
+    "id": "lardevil",
+    "letter": "L",
+    "title": "Lardevil",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Lardevil est un lointain cousin du Dragon Cochon. Aveugle et doué d’une force exceptionnelle, il compte parmi les super-vilains emprisonnés à Alkatrool avec Kralaman, Mégathon et Merkator.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "personnages/dragon-cochon": "Dragon Cochon",
+      "personnages/merkator": "Merkator"
+    },
+    "references": [
+      "WAKFU · content.75.5532, content.75.5528, content.75.2291, content.7.2714"
+    ],
+    "related": [
+      "megathon"
+    ]
+  },
+  {
+    "id": "larry-poller",
+    "letter": "L",
+    "title": "Larry Poller",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Bonta, Larry Poller est le contact des miliciens qui ont refusé de participer au complot de Danathor contre Rimaraf. C’est auprès de lui qu’ils poursuivent l’enquête sur la lettre anonyme.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/bonta": "Bonta",
+      "personnages/danathor": "Danathor"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-lettre-anonyme.html",
+      "https://krosmoz.fandom.com/fr/wiki/Larry_Poller"
+    ],
+    "references": [
+      "DOFUS · PNJ 201",
+      "Texte FR 917242, 12231, 14358…"
+    ],
+    "related": [
+      "rimaraf"
+    ]
+  },
+  {
+    "id": "larsenus-wallace",
+    "letter": "L",
+    "title": "Larsenus Wallace",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Larsenus Wallace est un musicien dont le chanteur Bonn Scrott aimait reprendre les airs. Le souvenir de ces chansons reste attaché à une cape qui appartenait au chanteur.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.16.15125, content.64.821"
+    ]
+  },
+  {
+    "id": "laura-craft",
+    "letter": "L",
+    "title": "Laura Craft",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Laura Craft dirige des fouilles en Amakna. Avant d’emmener une recrue sur le site du temple englouti à Sufokia, l’archaologue vérifie qu’elle sait manipuler une relique sans la briser. C’est Laura qui retrouve la piste du premier orichalque auprès du chasseur Magnum Bairefute.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/amakna": "Amakna"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/amakna/",
+      "https://methodwakfu.com/quetes/annexes/quete-tour-minerale/"
+    ],
+    "references": [
+      "WAKFU · content.7.3814, content.48.443, content.159.6554"
+    ],
+    "related": [
+      "magnum-bairefute",
+      "renemille-lebbocq"
+    ]
+  },
+  {
+    "id": "lave-azza",
+    "letter": "L",
+    "title": "Lave Azza",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Lave Azza surveille l’entrée de l’Hypogée de l’Obsidiantre. À ceux qui recherchent Dan Lavy, elle explique que le disparu n’est jamais ressorti du donjon et qu’elle le croit mort.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-la-recherche-de-dan-lavy.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1358",
+      "Texte FR 380738, 90297, 380740…"
+    ],
+    "related": [
+      "dan-lavy",
+      "ogivol-victor"
+    ]
+  },
+  {
+    "id": "le-grandapan",
+    "letter": "L",
+    "title": "Le Grandapan",
+    "aliases": [
+      "Grandapan"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Guide spirituel des Pandawas, le Grandapan prête sa voix à la déesse Pandawa. Il conduit les visiteurs qu’il reçoit dans l’Éther, à la croisée des mondes, où se rencontrent les deux dragons de Pandala, Imagiro et Orukam.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala",
+      "groupes/pandawas": "Les Pandawas"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-la-croisee-des-mondes.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Grandapan",
+      "https://krosmoz.fandom.com/fr/wiki/Le_Grandapan"
+    ],
+    "references": [
+      "DOFUS · PNJ 5570, 5796",
+      "Texte FR 840654, 840655, 840662…"
+    ],
+    "related": [
+      "maitre-pandore"
+    ]
+  },
+  {
+    "id": "le-riktus-masque",
+    "letter": "L",
+    "title": "Le Riktus Masqué",
+    "aliases": [
+      "Riktus Masqué"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le Riktus Masqué est l’adversaire qui attend les intrus dans le repaire des Riktus Élites. Les enquêteurs partis sur les traces du vieil Énutrof amnésique doivent le vaincre avant de pouvoir l’interroger.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.64.11704, content.7.4538"
+    ]
+  },
+  {
+    "id": "lefwick-cechick",
+    "letter": "L",
+    "title": "Lefwick Cechick",
+    "aliases": [
+      "Lefwik Cechik"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Lefwick Cechick est le chef de clan des mines de Brâkmar. Ses réticences à parler du passé de la mine intriguent les mercenaires qui cherchent à savoir si les Chafers des landes sont d’anciens Brâkmariens tombés au combat.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/brakmar": "Brâkmar"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-brakmar/",
+      "https://methodwakfu.com/bien-debuter/les-nations/"
+    ],
+    "references": [
+      "WAKFU · content.7.4823, content.48.365"
+    ],
+    "related": [
+      "sarko-phage"
+    ]
+  },
+  {
+    "id": "leonard-da-vinchti",
+    "letter": "L",
+    "title": "Léonard Da Vinch’ti",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Léonard Da Vinch’ti est l’ancien architecte de la tour d’Ush. Pour préparer son cambriolage avec Grany, Gring et Opus, Remington Smisse lui demande de redessiner les plans de la forteresse.",
+    "links": {
+      "histoire/remington": "Remington",
+      "personnages/grany-smisse": "Grany Smisse",
+      "personnages/remington-smisse": "Remington Smisse"
+    },
+    "sources": [
+      "https://www.otakia.com/30990/produit/comics/remington-tome-3-critique-resume-wakfu/"
+    ],
+    "related": [
+      "gring",
+      "opus"
+    ]
+  },
+  {
+    "id": "leopardo-pandala",
+    "letter": "L",
+    "title": "Léopardo (Pandala)",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Léopardo est un guerrier Firefoux et l’ami d’enfance de Pandawasta. Persuadé qu’il est responsable de la mort de son maître, Pandhravan le poursuit avant de découvrir les liens qui unissaient les deux hommes. Il accepte alors d’accompagner Léopardo jusqu’à l’île de Moon.",
+    "links": {
+      "histoire/pandala": "Pandala",
+      "regions/pandala": "Pandala",
+      "personnages/pandawasta": "Pandawasta",
+      "personnages/pandhravan": "Pandhravan"
+    },
+    "sources": [
+      "https://www.otakia.com/30767/produit/bd/pandala-tome-2-dofus-critique-bd-pandhravan-resume/"
+    ]
+  },
+  {
+    "id": "leorictus-sheran-sharm",
+    "letter": "L",
+    "title": "Léorictus Sheran Sharm",
+    "aliases": [
+      "Léorictus"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Descendant de Clustus Sheran Sharm et de Groukakoss, Léorictus règne sur Bonta à une époque où Djaul et Domen marchent sur la cité. Il affronte le prince de Brâkmar, victime des manœuvres de l’archevêque Erazal, et le tue sous les yeux du jeune Amayiro.",
+    "links": {
+      "regions/bonta": "Bonta",
+      "groupes/famille-sheran-sharm": "Famille Sheran Sharm",
+      "personnages/clustus-sheran-sharm": "Clustus Sheran Sharm",
+      "personnages/groukakoss": "Groukakoss",
+      "personnages/djaul": "Djaul",
+      "personnages/domen": "Domen",
+      "personnages/amayiro": "Amayiro",
+      "groupes/huppermages": "Les Huppermages",
+      "personnages/ilyzaelle": "Ilyzaelle"
+    },
+    "sources": [
+      "https://dofus-rp.fandom.com/fr/wiki/L%C3%A9orictus",
+      "https://krosmoz.fandom.com/fr/wiki/L%C3%A9orictus"
+    ]
+  },
+  {
+    "id": "lercha",
+    "letter": "L",
+    "title": "Lercha",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Lercha aide Farow à capturer Maskemane en l’empoisonnant. Alors que sa complice commence à s’émouvoir des souffrances du prisonnier, Lercha s’en amuse. Il périt dans l’attaque des chauves-souris d’Alizé.",
+    "links": {
+      "histoire/maskemane": "Maskemane"
+    },
+    "sources": [
+      "https://www.otakia.com/46804/produit/bd/maskemane-arc-1-wakfu-zobal-test-critique-analyse-ankama/"
+    ],
+    "related": [
+      "alize"
+    ]
+  },
+  {
+    "id": "lisa-midas",
+    "letter": "L",
+    "title": "Lisa Midas",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Près d’Astrub, le Tofu de Lisa Midas s’est réfugié dans un grenier malgré son vertige. Lisa appelle à l’aide quand des Bêbêtes incendiaires lui barrent le passage et menacent de mettre le feu à la grange.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/patt-patrouille.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 8081",
+      "Texte FR 1204913"
+    ],
+    "related": [
+      "patt"
+    ]
+  },
+  {
+    "id": "liselle-de-richeterre",
+    "letter": "L",
+    "title": "Liselle de Richeterre",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Vulkania, les Sousouris envahissent la demeure de Liselle de Richeterre depuis l’enlèvement de son Chacha Dekster. Elle connaît pourtant un moyen de l’amadouer une fois retrouvé, en lui offrant justement une Sousouris.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/vulkania": "Archipel de Vulkania"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/lamegravere-liselle-a-perdu-son-chacha.html",
+      "https://krosmoz.fandom.com/fr/wiki/Liselle_de_Richeterre"
+    ],
+    "references": [
+      "DOFUS · PNJ 1446",
+      "Texte FR 12248, 17281, 11237…"
+    ],
+    "related": [
+      "nevark-le-chasseur"
+    ]
+  },
+  {
+    "id": "liz",
+    "letter": "L",
+    "title": "Liz",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Liz cherche auprès de ses ancêtres une réponse à la crise qui divise les habitants de l’île des Wabbits. Son intervention amène le Loi Lenald à accepter l’invitation au conseil diplomatique du Wa. C’est aussi chez elle que débute la recherche du Dofus Ivoire.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-wabbits": "Île des Wabbits"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ile-des-wabbits/",
+      "https://methodwakfu.com/quetes/annexes/quetes-dofus-primordiaux/"
+    ],
+    "references": [
+      "WAKFU · content.7.5547"
+    ],
+    "related": [
+      "dofus-ivoire",
+      "loi-lenald",
+      "sindrya"
+    ]
+  },
+  {
+    "id": "lizbeth",
+    "letter": "L",
+    "title": "Lizbeth",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Lizbeth fait partie des enfants retenus dans les livres de Belladone. À sa sortie de l’Imaginarium, elle découvre avec stupeur qu’elle est devenue adulte tandis que Frida est restée une enfant.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/archipel-valonia": "Archipel de Valonia",
+      "personnages/belladone": "Belladone"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-sorciere-exilee.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6992, 7002",
+      "Texte FR 985890, 985697, 985703…"
+    ]
+  },
+  {
+    "id": "lock",
+    "letter": "L",
+    "title": "Lock",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Lock est un combattant éliatrope qui pratique le Wakfung avec Kouett. Il rejoint les défenseurs de Baltazar lorsque N se retourne contre le dragon et menace la sécurité des enfants d’Emrub.",
+    "links": {
+      "histoire/wakfu-gardiens-1": "Wakfu les Gardiens",
+      "personnages/balthazar": "Baltazar",
+      "groupes/eliatropes": "Les Eliatropes"
+    },
+    "sources": [
+      "https://ashes.wakfulesgardiens.com/wiki/index.php/Lock"
+    ],
+    "related": [
+      "n-eliatrope"
+    ]
+  },
+  {
+    "id": "loi-lenald",
+    "letter": "L",
+    "title": "Loi Lenald",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le Loi Lenald gouverne le territoire des Lenalds sur l’île des Wabbits. Attaché aux coutumes de son peuple, il refuse d’abord de siéger au conseil diplomatique organisé par le Wa Wabbit. Liz parvient à le faire changer d’avis.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-wabbits": "Île des Wabbits",
+      "personnages/wa-wabbit": "Wa Wabbit"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ile-des-wabbits/",
+      "https://methodwakfu.com/quetes/principales/retour-comte-harebourg/",
+      "https://krosmoz.fandom.com/fr/wiki/Loi_Lenald"
+    ],
+    "references": [
+      "WAKFU · content.7.2613, content.48.216"
+    ],
+    "related": [
+      "weine-wabbit"
+    ]
+  },
+  {
+    "id": "longue-queue",
+    "letter": "L",
+    "title": "Longue Queue",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Longue Queue est l’aîné des frères Flush, trois pirates Écaflips rencontrés par Ogrest sur l’île de Moon. Il persuade l’ogre de les accompagner en lui laissant espérer des ogrines pour sauver Dathura. Quand ils découvrent le trésor d’Otomaï, Longue Queue convainc Ogrest de lui céder le Dofus trouvé sur place en échange d’un bijou en forme de cœur.",
+    "links": {
+      "histoire/ogrest-la-legende": "Ogrest la Légende",
+      "personnages/ogrest": "Ogrest",
+      "personnages/dathura": "Dathura",
+      "personnages/otomai": "Otomaï",
+      "groupes/ecaflips": "Les Ecaflips"
+    },
+    "sources": [
+      "https://www.otakia.com/28853/produit/serie-tv/serie-tv-danimation/ogrest-la-legende-episode-hs-resume/"
+    ],
+    "related": [
+      "moyenne-queue"
+    ]
+  },
+  {
+    "id": "lorkos",
+    "letter": "L",
+    "title": "Lorkos",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À l’entrée du labyrinthe du Minotoror, Lorkos oriente les voyageurs à la recherche du Dofus Pourpre vers le Refuge des Cent Détours. Il reconnaît la clef du trône confiée par Apisaphé.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/ile-minotoror": "Île du Minotoror"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/taures-et-deacutetours.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 783",
+      "Texte FR 446217, 438279, 438282…"
+    ],
+    "related": [
+      "dofus-pourpre"
+    ]
+  },
+  {
+    "id": "loutonis",
+    "letter": "L",
+    "title": "Loutonis",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Loutonis est une soigneuse capable de ramener les morts à la vie. Elle rejoint Jeanjean, Pedili et le chien fantôme à la recherche de l’île de Lorose. Parmi ses compagnons de route figurent aussi un Sacrieur qui a peur du sang et un Enutrof qui prône le partage des richesses.",
+    "links": {
+      "histoire/wakfu-ile-de-lorose": "Wakfu Nébuleuse — L’Île de Lorose",
+      "personnages/jeanjean": "Jeanjean",
+      "personnages/pedili": "Pedili"
+    },
+    "sources": [
+      "https://www.paperblog.fr/3970337/l-ile-douloureuse-soyons-wak-fous/amp",
+      "https://www.bdtheque.com/series/10536/l-ile-de-lorose",
+      "https://www.otakia.com/25243/produit/bd/wakfu-nebuleuse-lile-de-lorose/"
+    ]
+  },
+  {
+    "id": "lucette-brifian",
+    "letter": "L",
+    "title": "Lucette Brifian",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Lucette Brifian accueille à l’hôtel de ville de la Bourgade ceux qui cherchent à comprendre l’isolement de Frigost. Elle s’inquiète aussi des activités des gobelins du comte Harebourg dans la mine de Sakaï, où elle envoie enquêter des aventuriers.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost",
+      "regions/ile-sakai": "L’Île de Sakaï",
+      "personnages/comte-harebourg": "Comte Harebourg"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/au-fion-du-trou.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1246",
+      "Texte FR 422762, 319645, 357285…",
+      "WAKFU · content.63.1062"
+    ]
+  },
+  {
+    "id": "luke",
+    "letter": "L",
+    "title": "Luke",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Luke est l’un des soldats de la septième compagnie envoyée sur les traces de Brumen Tinctorias. Il accompagne Dida et Flake à l’auberge d’Ombris Urticante, où les témoignages des clients leur révèlent le passé du fugitif.",
+    "links": {
+      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster — Brumen Tinctorias",
+      "personnages/brumen-tinctorias": "Brumen Tinctorias"
+    },
+    "sources": [
+      "https://www.otakia.com/29334/produit/bd/dofus-monster-tome-6-brumen-tinctorias/"
+    ]
+  },
+  {
+    "id": "lule",
+    "letter": "L",
+    "title": "Lulé",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Après l’inondation du terrier des Wabbits, Lulé est choisi pour guider les survivants vers de nouvelles terres. La prophétie lui promet le titre de Wa Wabbit. Un rival qui en connaît les étapes l’assassine avant son couronnement et s’empare de la panoplie royale.",
+    "links": {
+      "histoire/dofus-monster-wa-wabbit": "Dofus Monster — Wa Wabbit",
+      "personnages/wa-wabbit": "Wa Wabbit"
+    },
+    "sources": [
+      "https://www.otakia.com/46659/produit/bd/dofus-monster-tome-8-wa-wabbit-critique-analyse-test-resume/"
+    ]
+  },
+  {
+    "id": "lykhen-lesurviven",
+    "letter": "L",
+    "title": "Lykhen Lesurviven",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Lykhen Lesurviven annonce aux nouvelles âmes d’Incarnam une terrible apocalypse, puis avoue qu’il a inventé cette histoire pour leur faire peur.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/incarnam": "Incarnam"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/espoirs-et-trageacutedies.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Lykhen_Lesurviven",
+      "https://krosmoz.fandom.com/fr/wiki/Lykhen_Lesurviven"
+    ],
+    "references": [
+      "DOFUS · PNJ 2892",
+      "Texte FR 756734, 541227, 756735…"
+    ]
+  },
+  {
+    "id": "lysse",
+    "letter": "L",
+    "title": "Lysse",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Lysse est l’épouse d’Issering le Bricoleur et la mère de Babalu. Elle accueille sous son toit les cinq enfants du comte Savergne. Avant de mourir, elle adresse ses derniers mots à son mari et à Babalu, laissant ses fils adoptifs se croire rejetés.",
+    "links": {
+      "histoire/dofus-monster-chevalier-noir": "Dofus Monster — Le Chevalier Noir",
+      "groupes/chevaliers-tourmenteurs": "Chevaliers tourmenteurs",
+      "personnages/chevalier-tenebres": "Chevalier Ténèbres"
+    },
+    "sources": [
+      "https://www.otakia.com/27326/produit/bd/dofus-monster-tome-3-le-chevalier-noir/"
+    ],
+    "related": [
+      "issering-le-bricoleur"
+    ]
+  },
+  {
+    "id": "macrobio",
+    "letter": "M",
+    "title": "Macrobio",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Macrobio est un cuisinier d’Amakna qui expérimente de nouvelles façons de préparer ses plats. Dans la capitale, il transmet aussi son savoir aux apprentis boulangers.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/amakna": "Amakna"
+    },
+    "sources": [
+      "https://wakfu.wiki.gg/wiki/Baker"
+    ],
+    "references": [
+      "WAKFU · content.75.4535, content.7.4809"
+    ]
+  },
+  {
+    "id": "magnum-bairefute",
+    "letter": "M",
+    "title": "Magnum Bairefute",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Magnum Bairefute est un disciple d’Otomaï en poste à la Guilde des Chasseurs d’Amakna. Il possède l’un des trois orichalques nécessaires pour ouvrir le temple d’Oktapodas. Avant de le céder, il multiplie les exigences, jusqu’à réclamer une touffe de laine rocheuse de Bovis.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/amakna": "Amakna",
+      "personnages/otomai": "Otomaï"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/amakna/"
+    ],
+    "references": [
+      "WAKFU · content.7.3819"
+    ]
+  },
+  {
+    "id": "maire-de-katrepat",
+    "letter": "M",
+    "title": "Maire de Katrepat",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le maire de Katrepat reconnaît la menace qui pèse sur les victimes d’Ombrage. À ceux qui risquent de perdre leur ombre, il conseille de consulter Jenry Hones Sr. au Bibliotemple.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/katrepat": "Katrepat"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/Maire_de_Katrepat"
+    ],
+    "references": [
+      "WAKFU · content.63.4271, content.64.8843, content.7.1818"
+    ],
+    "related": [
+      "jenry-hones-sr"
+    ]
+  },
+  {
+    "id": "maitle-clocs-flamboyants",
+    "letter": "M",
+    "title": "Maîtle Clocs-Flamboyants",
+    "aliases": [
+      "Clocs-Flamboyants"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Maîtle Clocs-Flamboyants enseigne au dojo des Glands Clans de l’île des Wabbits. Il suit les progrès des élèves depuis les premiers coups portés aux mannequins jusqu’aux exercices de parade face aux novices.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-wabbits": "Île des Wabbits"
+    },
+    "references": [
+      "WAKFU · content.64.2774, content.64.2780, content.64.2785, content.7.2652"
+    ],
+    "related": [
+      "maitle-givle-patte"
+    ]
+  },
+  {
+    "id": "maitle-givle-patte",
+    "letter": "M",
+    "title": "Maîtle Givle-Patte",
+    "aliases": [
+      "Givle-Patte"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Maîtle Givle-Patte est l’un des instructeurs du dojo des Glands Clans de l’île des Wabbits. Les élèves le consultent notamment lorsqu’ils s’exercent à immobiliser un adversaire dans un bloc de glace.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-wabbits": "Île des Wabbits"
+    },
+    "references": [
+      "WAKFU · content.64.2769, content.64.2783, content.64.2786, content.7.2653"
+    ]
+  },
+  {
+    "id": "maitre-bolet",
+    "letter": "M",
+    "title": "Maître Bolet",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Maître Bolet protège la partie encore saine de la Fungopée, sous le désert de Saharach. Il utilise un remède appelé l’Inhibiteur pour mettre fin aux hallucinations d’un voyageur. Les deux alliés emploient ensuite cette substance pour repousser les Noirespores.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/saharach": "Saharach"
+    },
+    "references": [
+      "WAKFU · content.63.1762, content.63.1763, content.64.3830, content.7.2979, content.48.232"
+    ]
+  },
+  {
+    "id": "maitre-du-pandawushu",
+    "letter": "M",
+    "title": "Maître du Pandawushu",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au dojo de Pandala, le Maître du Pandawushu enseigne les différentes voies de son art. Pour obtenir le grade Sankwa, consacré au bouclier, ses élèves doivent notamment se mesurer à Maître Kwatimbe.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala",
+      "personnages/pandawasta": "Pandawasta"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/sankwa-voie-du-bouclier.html",
+      "https://www.dofuspourlesnoobs.com/yonkwa-voie-du-sabre.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1445, 5583",
+      "Texte FR 11485, 16977, 16819…"
+    ],
+    "related": [
+      "maitre-kwatimbe"
+    ]
+  },
+  {
+    "id": "maitre-gobemob",
+    "letter": "M",
+    "title": "Maître Gobé’Mob",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le Maître Gobé’Mob tenait une école de dressage. Il l’a fermée lorsque Jemmy et Janes ont utilisé ses leçons pour humilier sa nièce Dondine. Mimi la Merveilleuse a toutefois réussi à le convaincre de lui enseigner ses techniques.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.75.3440, content.75.3441"
+    ],
+    "related": [
+      "janes",
+      "mimi-la-merveilleuse"
+    ]
+  },
+  {
+    "id": "maitre-hiboss",
+    "letter": "M",
+    "title": "Maître Hiboss",
+    "aliases": [
+      "Hiboss"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Maître Hiboss veille sur le centre d’Astrub. C’est auprès de lui que les Douziens qui ont choisi une allégeance au tableau des Nations peuvent renoncer à leur citoyenneté et redevenir neutres.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://methodwakfu.com/bien-debuter/les-nations/",
+      "https://methodwakfu.com/quetes/principales/plage-zinit/",
+      "https://krosmoz.fandom.com/fr/wiki/Ma%C3%AEtre_Hiboss"
+    ],
+    "references": [
+      "WAKFU · content.7.1709, content.48.203"
+    ]
+  },
+  {
+    "id": "maitre-hibouf",
+    "letter": "M",
+    "title": "Maître Hibouf",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Maître Hibouf validait les passeports des citoyens d’Amakna. Les gardes chargés de contrôler le passage vers le continent lui adressaient les voyageurs dont les papiers n’étaient pas en règle.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/amakna": "Amakna"
+    },
+    "references": [
+      "WAKFU · content.75.864, content.7.1111"
+    ],
+    "related": [
+      "maitre-hibour",
+      "maitre-hibourge",
+      "maitre-higlou"
+    ]
+  },
+  {
+    "id": "maitre-hibour",
+    "letter": "M",
+    "title": "Maître Hibour",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Maître Hibour renseignait les voyageurs sur les conditions d’entrée à Brâkmar. Quand un passeport ne permettait pas de franchir la grille de la ville, les gardes renvoyaient son porteur vers lui, au nord.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/brakmar": "Brâkmar"
+    },
+    "sources": [
+      "https://methodwakfu.com/bien-debuter/les-nations/",
+      "https://krosmoz.fandom.com/fr/wiki/Ma%C3%AEtre_Hibour"
+    ],
+    "references": [
+      "WAKFU · content.75.1142, content.7.1405"
+    ],
+    "related": [
+      "maitre-hibourge",
+      "maitre-higlou"
+    ]
+  },
+  {
+    "id": "maitre-hibourge",
+    "letter": "M",
+    "title": "Maître Hibourge",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Maître Hibourge s’occupait des questions de citoyenneté à Bonta. Les gardes de la cité blanche envoyaient les voyageurs aux papiers irréguliers le consulter au sud de la grille.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/bonta": "Bonta"
+    },
+    "references": [
+      "WAKFU · content.75.862, content.7.1245"
+    ],
+    "related": [
+      "maitre-higlou"
+    ]
+  },
+  {
+    "id": "maitre-higlou",
+    "letter": "M",
+    "title": "Maître Higlou",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Maître Higlou renseignait les voyageurs qui souhaitaient accéder à Sufokia. Il se tenait au nord de la grille où les gardes vérifiaient les passeports des citoyens.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/sufokia": "Sufokia"
+    },
+    "references": [
+      "WAKFU · content.75.1315, content.7.1548"
+    ]
+  },
+  {
+    "id": "maitre-kwatimbe",
+    "letter": "M",
+    "title": "Maître Kwatimbe",
+    "aliases": [
+      "Kwatimbe"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au dojo de Pandala, Maître Kwatimbe fait passer l’épreuve du Pandasiman à ceux que lui adresse la Daimya Hikomi. Les élèves du Pandawushu doivent aussi l’affronter pour obtenir le grade Sankwa.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-la-croisee-des-mondes.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 5600",
+      "Texte FR 840939, 840952, 840940…"
+    ],
+    "related": [
+      "daimya-hikomi"
+    ]
+  },
+  {
+    "id": "makia-vhel",
+    "letter": "M",
+    "title": "Makia Vhel",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au château du roi Allister, Makia Vhel reçoit l’enquêteur envoyé par Captain Amakna sur les traces du traité des Six. L’affaire conduit jusqu’au théâtre de Dramak, où le marionnettiste est à son tour interrogé sur Makia.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/amakna": "Amakna",
+      "personnages/allister": "Allister",
+      "personnages/captain-amakna": "Captain Amakna",
+      "personnages/dramak": "Dramak",
+      "personnages/fallanster": "Fallanster"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/quelque-chose-de-pourri-au-royaume-damakna.html",
+      "https://www.dofuspourlesnoobs.com/ainsi-font-les-petites-marionnettes.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Makia_Vhel"
+    ],
+    "references": [
+      "DOFUS · PNJ 2172",
+      "Texte FR 359715, 359714, 974429…"
+    ]
+  },
+  {
+    "id": "malec",
+    "letter": "M",
+    "title": "Malec",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Écho confie au fantôme de Malec la tâche de guider Ogrest vers les six Dofus Primordiaux. Muni d’un carnet pour orienter leurs recherches, Malec voyage aux côtés de celui qu’il croit responsable de sa mort. Les souvenirs de l’ogre s’accordent mal avec les récits des massacres qu’on lui attribue.",
+    "links": {
+      "histoire/ogrest-episodes-36-a-43": "Ogrest — Épisodes 36 à 43",
+      "personnages/ogrest": "Ogrest"
+    },
+    "sources": [
+      "https://medialudo.blagnac.fr/node/4381548",
+      "https://krosmoz.fandom.com/fr/wiki/Malec"
+    ],
+    "related": [
+      "ramona"
+    ]
+  },
+  {
+    "id": "maloboss",
+    "letter": "M",
+    "title": "Maloboss",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Maloboss dirige les Riktus. Il convoque en secret une assemblée pour envisager le déménagement du quartier général de l’élite riktus. Installés au sixième niveau des mines Toudipes, ses occupants aimeraient se rapprocher de la surface.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.67.666, content.48.275, content.7.3292"
+    ],
+    "related": [
+      "riktus"
+    ]
+  },
+  {
+    "id": "malosinus",
+    "letter": "M",
+    "title": "Malosinus",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Malosinus est un forgeron de Sufokia dont le passé de pirate intrigue les mercenaires chargés de retrouver des trésors volés. On fait aussi appel à son savoir-faire lors de la quête du bambou sacré de Pandalousie.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/sufokia": "Sufokia"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/",
+      "https://methodwakfu.com/quetes/annexes/quetes-pandalousie-par-le-bambou-sacre/"
+    ],
+    "references": [
+      "WAKFU · content.7.4826"
+    ],
+    "related": [
+      "scott-chhh"
+    ]
+  },
+  {
+    "id": "malva-bonnepanse",
+    "letter": "M",
+    "title": "Malva Bonnepanse",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Malva Bonnepanse veut prendre la place de Barbéryl Clochecuivre à la tête des Marteaux-Aigris. Elle exploite le mal du pays de son ami Vitkour pour l’inciter à saboter les relations entre Ereboria et Albuera, puis tente de lui faire porter toute la faute.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/ereboria": "Ereboria"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-fin-des-maningances.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6850",
+      "Texte FR 977045, 977046, 976131…"
+    ],
+    "related": [
+      "viggo",
+      "vitkour-pied-vif",
+      "barberyl-clochecuivre"
+    ]
+  },
+  {
+    "id": "mamie-rexpress",
+    "letter": "M",
+    "title": "Mamie Rexpress",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Lors de l’enquête sur l’enlèvement de Richard Cutier, Mamie Rexpress reconnaît un anneau qu’elle a vendu à Quentin Flush. Son témoignage oriente les recherches vers la milice de la Bourgade.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-qui-profite-le-boufmouth.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1381",
+      "Texte FR 217634, 390683, 13878…"
+    ],
+    "related": [
+      "quentin-flush",
+      "richard-cutier"
+    ]
+  },
+  {
+    "id": "marie-jean",
+    "letter": "M",
+    "title": "Marie Jean",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Marie Jean est un chanteur sadida qui interprète du reggae. À la Barde Academy, il partage l’affiche avec des artistes aussi différents que le ténor Kamaroti et le chanteur de metal Pandallica.",
+    "links": {
+      "histoire/wakfu-saison-2": "Wakfu — Saison 2"
+    },
+    "sources": [
+      "https://www.otakia.com/36505/produit/serie-tv/serie-tv-danimation/wakfu-s2-episode-14-ep-41-le-voleur-de-voix-resume-anecdotes/"
+    ],
+    "related": [
+      "kamaroti",
+      "pandallica"
+    ]
+  },
+  {
+    "id": "mariol-kratth",
+    "letter": "M",
+    "title": "Mariol Kratth",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ancien pilote de chars à voile de Saharach, Mariol Kratth refuse de reprendre du service après un accident. Au Sabloon, il recommande Max le Fou pour le remplacer, mais celui-ci est aux mains des Cacterres.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-fou-rit-et-rode.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 3598",
+      "Texte FR 697546, 697493, 700191…"
+    ],
+    "related": [
+      "max-le-fou"
+    ]
+  },
+  {
+    "id": "matou-meuplet",
+    "letter": "M",
+    "title": "Matou Meuplet",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Matou Meuplet est le marin que les passagers des Matouleaux retrouvent à leur arrivée sur le rivage du Zinit. Au-delà du débarcadère, les récifs les séparent encore de la plage où les attend Ullu.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/mont-zinit": "Mont Zinit"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/plage-zinit/"
+    ],
+    "references": [
+      "WAKFU · content.7.1745"
+    ],
+    "related": [
+      "ullu"
+    ]
+  },
+  {
+    "id": "matt-hematik",
+    "letter": "M",
+    "title": "Matt Hematik",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Vulkania, Matt Hematik assemble les six fragments du totem Eh-Rehr qui donne accès au cratère Minus. Intrigué par l’interdiction de se rendre dans la baie Tarad, il lance aussi une enquête sur le trafic de Kœurs explosifs.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/vulkania": "Archipel de Vulkania"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/crategravere-dadmission.html",
+      "https://krosmoz.fandom.com/fr/wiki/Matt_Hematik"
+    ],
+    "references": [
+      "DOFUS · PNJ 1453",
+      "Texte FR 15158, 15188, 18760…"
+    ],
+    "related": [
+      "capitaine-hebreuze",
+      "regisse-kardestin"
+    ]
+  },
+  {
+    "id": "matu-vuh",
+    "letter": "M",
+    "title": "Matu Vuh",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au nord d’Incarnam, Matu Vuh possède une lunette astromagique. Les nouvelles âmes peuvent y contempler les paysages du Monde des Douze avant de quitter l’île céleste.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/incarnam": "Incarnam"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/vu-du-ciel.html",
+      "https://krosmoz.fandom.com/fr/wiki/Matu_Vuh"
+    ],
+    "references": [
+      "DOFUS · PNJ 2887",
+      "Texte FR 541344, 544402, 541348…"
+    ],
+    "related": [
+      "ternette-nhin"
+    ]
+  },
+  {
+    "id": "maui-laieul",
+    "letter": "M",
+    "title": "Maui l’Aïeul",
+    "aliases": [
+      "Maui"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Maui l’Aïeul est un membre de clan des environs d’Astrub. Il attend des aventuriers chargés de débarrasser une cave de ses rats qu’ils viennent lui annoncer la fin de l’infestation.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub"
+    },
+    "references": [
+      "WAKFU · content.63.2191, content.64.4282, content.48.293, content.7.4057"
+    ]
+  },
+  {
+    "id": "max-arturo",
+    "letter": "M",
+    "title": "Max Arturo",
+    "aliases": [
+      "Arturo"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Max Arturo est un Voyageur Dimensionnel amateur d’énigmes. Après la disparition de nombreux membres de son ordre, il explore les dimensions avec King Mallory pour retrouver leurs compagnons. Tous deux participent aux recherches menées à Osamosa pendant l’Éliocalypse.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/osamosa": "Osamosa"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-3/",
+      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-4/"
+    ],
+    "references": [
+      "WAKFU · content.7.3106"
+    ]
+  },
+  {
+    "id": "max-le-fou",
+    "letter": "M",
+    "title": "Max le Fou",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Les Cacterres retiennent Max le Fou prisonnier lorsque Charlize Furi cherche un pilote pour ses chars à voile. Une fois libéré et soigné par Eole Suk, Max accepte de reprendre les commandes à condition qu’on l’aide d’abord à se venger.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-fou-rit-et-rode.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 3520",
+      "Texte FR 699213, 696846, 697182…"
+    ]
+  },
+  {
+    "id": "megathon",
+    "letter": "M",
+    "title": "Mégathon",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "La haine que Mégathon voue aux Multiman l’a poussé à s’entraîner pendant des années. Ce colosse, responsable du cambriolage de la banque d’Astrub, fait partie des super-vilains enfermés dans la prison secrète d’Alkatrool.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.75.5530, content.75.5528, content.75.2292, content.7.2710"
+    ]
+  },
+  {
+    "id": "melazutam",
+    "letter": "M",
+    "title": "Melazutam",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Melazutam entend les esprits qui errent sur Grobe. Il indique les tombes anonymes où pourrait se cacher le fantôme du chaman Tonam Etamwa, seul à connaître la cachette de son grimoire.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/requiem-pour-un-yokai.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 5839",
+      "Texte FR 855451, 855452, 855497…"
+    ],
+    "related": [
+      "tonam-etamwa"
+    ]
+  },
+  {
+    "id": "melmac",
+    "letter": "M",
+    "title": "Melmac",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Melmac s’occupe des montures dans les champs d’Astrub. Goultard s’arrange avec lui pour procurer une dragodinde au jeune aventurier qui vient d’aider la cité contre le culte d’Ogrest.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub",
+      "personnages/goultard": "Goultard",
+      "personnages/ogrest": "Ogrest"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/astrub/"
+    ],
+    "references": [
+      "WAKFU · content.7.2622, content.48.273"
+    ]
+  },
+  {
+    "id": "meme-pale",
+    "letter": "M",
+    "title": "Mémé Pâle",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Mémé Pâle accueille chez elle les nouveaux venus à Astrub et leur indique le chemin du hameau des pêcheurs, où les attend Goultard.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub",
+      "personnages/goultard": "Goultard"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/astrub/"
+    ],
+    "references": [
+      "WAKFU · content.7.3257"
+    ],
+    "related": [
+      "pepe-pale"
+    ]
+  },
+  {
+    "id": "menalion",
+    "letter": "M",
+    "title": "Ménalion",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ménalion, l’époux d’Arctalante, rêve de conduire les Rhoarims vers de nouveaux territoires de chasse. Le Réprouvé profite de cette ambition pour prendre possession de son corps. Une flèche purificatrice décochée par Arctalante le libère.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/osavora": "Osavora"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-roi-balafre.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 7798, 7804",
+      "Texte FR 1145799, 1146848, 1145880…"
+    ],
+    "related": [
+      "osamandyas",
+      "arctalante"
+    ]
+  },
+  {
+    "id": "mercedes-perrado",
+    "letter": "M",
+    "title": "Mercédès Perrado",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Derrière un éboulement dans une mine de Saharach, Mercédès Perrado avoue avoir attaqué les mineurs. Elle révèle que leurs recherches portaient sur un combustible appelé roche spectrale.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/terres-mortes.html",
+      "https://krosmoz.fandom.com/fr/wiki/Merc%C3%A9d%C3%A8s_Perrado"
+    ],
+    "references": [
+      "DOFUS · PNJ 3653",
+      "Texte FR 695014, 694904, 694789…"
+    ],
+    "related": [
+      "ray-deter",
+      "romain-salor"
+    ]
+  },
+  {
+    "id": "mere-michou",
+    "letter": "M",
+    "title": "Mère Michou",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Astrub, une bande de Chachas a pris possession de la maison de la Mère Michou. Cela fait des jours que la pauvre femme ne peut plus rentrer chez elle lorsque Goultard envoie son jeune disciple Tristepin et un compagnon déloger les intrus.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub",
+      "personnages/goultard": "Goultard",
+      "personnages/tristepin": "Tristepin de Percedal"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/astrub/"
+    ],
+    "references": [
+      "WAKFU · content.64.11511"
+    ]
+  },
+  {
+    "id": "messer-smisse",
+    "letter": "M",
+    "title": "Messer Smisse",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Messer Smisse organise la vente aux enchères du Havre-Sac volé à Ruel pour attirer la Confrérie du Tofu dans un piège. Il reconnaît les aventuriers sous leurs déguisements et neutralise les pouvoirs de Yugo à l’aide d’une bague, privant le groupe de son moyen de fuite habituel.",
+    "links": {
+      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "personnages/ruel-stroud": "Ruel Stroud",
+      "groupes/roublards": "Les Roublards",
+      "personnages/yugo": "Yugo"
+    },
+    "sources": [
+      "https://www.otakia.com/55352/produit/les-livres/livres/roman-wakfu-tome-3-l-affaire-est-dans-le-sac-critique-test-analyse-resume/",
+      "https://krosmoz.fandom.com/fr/wiki/Messer",
+      "https://www.mollat.com/livres/1021822/christophe-lambert-wakfu-vol-3-l-affaire-est-dans-le-sac",
+      "https://www.otakia.com/55777/produit/les-livres/livres/roman-wakfu-tome-4-l-eau-et-la-glace-critique-test-analyse-resume/"
+    ],
+    "related": [
+      "shwarz-smisse"
+    ],
+    "aliases": [
+      "Messer"
+    ]
+  },
+  {
+    "id": "meteur",
+    "letter": "M",
+    "title": "Méteur",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Saharach, Méteur révèle pourquoi les Quikis ont pris pour cibles les chercheurs d’Épice. Ils voulaient réunir assez de kamas pour jouer à une machine à sous qui, entre-temps, a été détruite.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-quiki-de-tous-les-quikis.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 3584",
+      "Texte FR 697463, 697470, 697541…"
+    ]
+  },
+  {
+    "id": "milo-tchatch",
+    "letter": "M",
+    "title": "Milo Tchatch",
+    "aliases": [
+      "Milo"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Milo Tchatch est un archaologue sufokien qui explore le temple englouti d’Oktapodas. Pendant l’expédition sous-marine, ses compagnons le protègent tandis qu’il déverrouille l’écoutille. Des années de silence le séparent de sa fille Arlémia lorsque leurs recherches les conduisent à la Spirale du vide.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/sufokia": "Sufokia"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/sufokia/",
+      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-5/"
+    ],
+    "references": [
+      "WAKFU · content.7.3831, content.159.6466"
+    ],
+    "related": [
+      "mimi-la-merveilleuse"
+    ]
+  },
+  {
+    "id": "mimi",
+    "letter": "M",
+    "title": "Mimi",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Mimi est l’assistante d’Atilah Stroud, l’entraîneuse des Siamwa Lékama. À la mi-temps de la finale de Sidimote, Atilah lui ordonne de miser sur les Scorbutes, qui mènent cinq à zéro. Mimi désobéit et parie sur les Siamwa, sauvant la fortune de son entraîneuse.",
+    "links": {
+      "histoire/boufbowl": "Boufbowl",
+      "personnages/atilah-stroud": "Atilah Stroud",
+      "personnages/shura": "Shura"
+    },
+    "sources": [
+      "https://www.otakia.com/42057/produit/comics/boufbowl-comics-tome-4-wakfu-ankama-critique-resume-analyse/",
+      "https://krosmoz.fandom.com/fr/wiki/Mimi",
+      "https://www.otakia.com/34002/produit/comics/boufbowl-numero-1-critique-anecdote-resume/"
+    ],
+    "related": [
+      "boufbowl"
+    ],
+    "aliases": [
+      "Mimi la Crâ"
+    ]
+  },
+  {
+    "id": "mimi-la-merveilleuse",
+    "letter": "M",
+    "title": "Mimi la Merveilleuse",
+    "aliases": [
+      "Michelène Tordsabots"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Michelène Tordsabots, dite Mimi la Merveilleuse, est une Osamodas qui se présente comme une déesse. D’abord lancée à la poursuite de Bovis, elle retrouve les chercheurs d’orichalques à Bonta, puis à Sufokia. Gankr lui dérobe son ocarina, indispensable pour franchir la crevasse du Zinit à dos de dragonnet.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/mont-zinit": "Mont Zinit",
+      "groupes/osamodas": "Les Osamodas"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/amakna/",
+      "https://methodwakfu.com/quetes/principales/bonta/",
+      "https://methodwakfu.com/quetes/principales/sufokia/"
+    ],
+    "references": [
+      "WAKFU · content.7.3854, content.75.3437"
+    ],
+    "related": [
+      "gankr",
+      "jemmy",
+      "jenry-hones-jr"
+    ]
+  },
+  {
+    "id": "minamoto-tsuneyoshi",
+    "letter": "M",
+    "title": "Minamoto Tsuneyoshi",
+    "aliases": [
+      "Tsuneyoshi"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le samouraï Minamoto Tsuneyoshi prend la défense du forgeron Nasumara contre le shogun Tofugawa. Le shogun lui confisque son katana Harusame et le fait exécuter. Délivré de sa malédiction, son spectre demande que la lame soit rendue à son créateur.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/ou-est-mon-samourai.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 5929",
+      "Texte FR 856541, 856542, 856546…"
+    ],
+    "related": [
+      "nasumara",
+      "zhoutan"
+    ]
+  },
+  {
+    "id": "miouze",
+    "letter": "M",
+    "title": "Miouze",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Miouze forme avec Jemmy et Janes la Team Croquette. Le trio poursuit Mimi la Merveilleuse de l’antre de Bovis jusqu’aux ruines de l’Ancienne Bonta, puis intervient au temple englouti d’Oktapodas.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.75.3440, content.7.3842"
+    ],
+    "related": [
+      "mimi-la-merveilleuse"
+    ]
+  },
+  {
+    "id": "module",
+    "letter": "M",
+    "title": "Mod’Ule",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Mod’Ule est un Sidoa installé dans le Havre-Sac des aventuriers. Il leur propose chaque jour des missions Modulox, qui consistent à terminer des donjons en adaptant leur niveau à celui de l’épreuve.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/repetables/quete-modulox/"
+    ],
+    "references": [
+      "WAKFU · content.7.4399"
+    ],
+    "related": [
+      "sidoas"
+    ]
+  },
+  {
+    "id": "moktwa",
+    "letter": "M",
+    "title": "Moktwa",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Posté devant le pont de Pandala, Moktwa interdit aux voyageurs de s’engager sur le passage endommagé. Il sollicite leur aide pour que les ouvriers puissent achever les réparations en sécurité.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-reveil-de-pandala.html",
+      "https://krosmoz.fandom.com/fr/wiki/Moktwa"
+    ],
+    "references": [
+      "DOFUS · PNJ 1407, 5604",
+      "Texte FR 375983, 752222, 752227…"
+    ]
+  },
+  {
+    "id": "mooze",
+    "letter": "M",
+    "title": "Mooze",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Mooze est un prophète qui s’est retiré dans un coin tranquille du royaume Sadida. Il se dit en vacances et aimerait que les visiteurs cessent de le déranger pour lui demander quel temps il fera le lendemain.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/royaume-sadida": "Royaume Sadida"
+    },
+    "references": [
+      "WAKFU · content.75.3981, content.75.4024, content.64.888, content.7.1706"
+    ]
+  },
+  {
+    "id": "morfor",
+    "letter": "M",
+    "title": "Morfor",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Morfor était le compagnon de Brutas, fondateur d’Astrub. Des nécromanciens ont profané sa tombe et animé sa dépouille. Les mercenaires de la cité cherchent à lui rendre le repos dans le Caveau Relevé.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-astrub/"
+    ],
+    "references": [
+      "WAKFU · content.7.3216"
+    ]
+  },
+  {
+    "id": "mori-arty",
+    "letter": "M",
+    "title": "Mori Arty",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Mori Arty s’empare de deux Magypus et tente d’en faire accuser Nevark le Chasseur. Confronté au registre qui met ce dernier en cause, il avoue avoir voulu régler un ancien différend.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/amakna": "Amakna"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-la-rescousse-des-magypus.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Mori_Arty",
+      "https://krosmoz.fandom.com/fr/wiki/Mori_Arty"
+    ],
+    "references": [
+      "DOFUS · PNJ 90",
+      "Texte FR 720890, 13754, 722657…"
+    ],
+    "related": [
+      "nevark-le-chasseur"
+    ]
+  },
+  {
+    "id": "mothus",
+    "letter": "M",
+    "title": "Mothus",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Mothus est un roi de Bonta de la lignée des Sheran Sharm. Il appartient à la génération qui précède Balbosus, le père de Clustus, dans cette branche de la famille royale.",
+    "links": {
+      "regions/bonta": "Bonta",
+      "groupes/famille-sheran-sharm": "Famille Sheran Sharm"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/Mothus"
+    ]
+  },
+  {
+    "id": "moyenne-queue",
+    "letter": "M",
+    "title": "Moyenne Queue",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Moyenne Queue est le cadet des frères Flush, trois pirates Écaflips qui font la connaissance d’Ogrest sur l’île de Moon. Avec Longue Queue et Courte Queue, il a pour habitude de jouer le commandement de leur équipage au gré des paris.",
+    "links": {
+      "histoire/ogrest-la-legende": "Ogrest la Légende",
+      "personnages/ogrest": "Ogrest",
+      "groupes/ecaflips": "Les Ecaflips"
+    },
+    "sources": [
+      "https://www.otakia.com/28853/produit/serie-tv/serie-tv-danimation/ogrest-la-legende-episode-hs-resume/"
+    ]
+  },
+  {
+    "id": "mufasa",
+    "letter": "M",
+    "title": "Mufasa",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Mufasa est un jeune Iop qui se lie d’amitié avec Silas en défendant Naïma. Il veut venger ses parents, tués par un monstre. Lorsque le Shushu de l’épée familiale prend possession de son frère Apifaice, Mufasa croit reconnaître la créature qu’il traque et se jette sur elle.",
+    "links": {
+      "histoire/wakfu-les-larmes-de-sang": "Wakfu — Les Larmes de sang",
+      "groupes/iops": "Les Iops",
+      "personnages/naima": "Naïma",
+      "personnages/silas": "Silas"
+    },
+    "sources": [
+      "https://www.otakia.com/20348/produit/bd/wakfu-les-larmes-de-sang-tome-1-silas/",
+      "https://www.otakia.com/26446/produit/bd/les-larmes-de-sang-tome-2-naima-wakfu/",
+      "https://www.planetebd.com/bd/ankama/wakfu/wakfu-les-larmes-de-sang-t2/12864.html"
+    ]
+  },
+  {
+    "id": "n-eliatrope",
+    "letter": "N",
+    "title": "N (Éliatrope)",
+    "aliases": [
+      "Naïl"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "N est un jeune Éliatrope qui refuse de croire que le monde se limite à Emrub. Déterminé à découvrir ce que le dragon Baltazar cache aux enfants, il cherche un moyen de quitter leur refuge. Son opposition au dragon finit par diviser les Éliatropes d’Emrub.",
+    "links": {
+      "histoire/wakfu-gardiens-1": "Wakfu les Gardiens",
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/emrub": "Emrub",
+      "groupes/eliatropes": "Les Eliatropes",
+      "personnages/balthazar": "Baltazar"
+    },
+    "sources": [
+      "https://dofus.jeuxonline.info/actualite/27151/inside-ankama-15-projet"
+    ]
+  },
+  {
+    "id": "nadehuena",
+    "letter": "N",
+    "title": "Nadehuena",
+    "aliases": [
+      "Esprit de Nadehuena"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Nadehuena est une Bellaphone de la lignée Ivoire. Une offrande d’asphodèle immaculé fait apparaître son esprit dans la nécropole de la Source. Elle explique alors comment unir plusieurs feux pour ouvrir le puits des âmes.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "groupes/bellaphones": "Les Bellaphones"
+    },
+    "sources": [
+      "https://lemondedesdouze.fr/quetes/guide.php?slug=les-fleurs-du-mal"
+    ],
+    "references": [
+      "DOFUS · PNJ 8123",
+      "Texte FR 1234377, 1234378, 1234919…"
+    ]
+  },
+  {
+    "id": "nao",
+    "letter": "N",
+    "title": "Nao",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Nao s’est infiltré dans l’équipage du Poulpe après l’enlèvement de son ami Azozu. Sur la plage des Pirates d’Ereboria, l’enfant propose un marché à ceux qui cherchent le trésor de Cire Momore. En échange de la libération de son ami, il leur révélera ce qu’il a appris au camp des pirates.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ereboria": "Ereboria"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ereboria/"
+    ],
+    "references": [
+      "WAKFU · content.7.5407, content.48.418"
+    ],
+    "related": [
+      "pohl-le-poulpe"
+    ]
+  },
+  {
+    "id": "narber-rihen-levihawa",
+    "letter": "N",
+    "title": "Narber Rihen Levihawa",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Bibliothécaire de Pandala, Narber Rihen Levihawa cherche à faire taire les Yokais qui troublent le silence des lieux. Il accorde à qui l’en débarrasse une recommandation pour obtenir audience auprès de la Daimya.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-la-croisee-des-mondes.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 704",
+      "Texte FR 839894, 850076, 451669…"
+    ],
+    "related": [
+      "daimya-hikomi",
+      "pandarin-sudopong"
+    ]
+  },
+  {
+    "id": "nasumara",
+    "letter": "N",
+    "title": "Nasumara",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Forgeron du shogun Tofugawa, Nasumara forge Harusame pour le samouraï Minamoto Tsuneyoshi. Accusé de fabriquer des armes maudites, il trouve en son ami son seul défenseur. Sur Grobe, il arme désormais les Spiritueurs contre les spectres.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/ou-est-mon-samourai.html",
+      "https://krosmoz.fandom.com/fr/wiki/Nasumara"
+    ],
+    "references": [
+      "DOFUS · PNJ 5624, 5870, 5871",
+      "Texte FR 841290, 841291, 841294…"
+    ],
+    "related": [
+      "danaba-retzu"
+    ]
+  },
+  {
+    "id": "nepra-lido",
+    "letter": "N",
+    "title": "Nepra Lido",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au dispensaire d’Astrub, Nepra Lido administre le vaccin contre la Pandrista aux voyageurs qui s’apprêtent à franchir le pont de Pandala.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-reveil-de-pandala.html",
+      "https://krosmoz.fandom.com/fr/wiki/Nepra_Lido"
+    ],
+    "references": [
+      "DOFUS · PNJ 4334",
+      "Texte FR 750709, 750718, 750712…"
+    ],
+    "related": [
+      "moktwa",
+      "nibe-lulle"
+    ]
+  },
+  {
+    "id": "nevark-le-chasseur",
+    "letter": "N",
+    "title": "Nevark le Chasseur",
+    "aliases": [
+      "Nevark"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Vulkania, Nevark invite les chasseurs à capturer les archimonstres des Krokilles pour son Safari des âmes. En Amakna, une vieille querelle avec Mori Arty lui vaut d’être accusé à tort d’avoir acheté des Magypus.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/vulkania": "Archipel de Vulkania",
+      "regions/amakna": "Amakna"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-la-rescousse-des-magypus.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1458",
+      "Texte FR 15041, 13512, 99005…"
+    ]
+  },
+  {
+    "id": "nibe-lulle",
+    "letter": "N",
+    "title": "Nibé Lulle",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À l’atelier des alchimistes d’Astrub, Nibé Lulle renseigne les voyageurs sur le sérum contre la Pandrista. C’est aussi à lui que Cirle Drawde espère faire la démonstration de ses talents d’alchimiste.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-reveil-de-pandala.html",
+      "https://krosmoz.fandom.com/fr/wiki/Nib%C3%A9_Lulle"
+    ],
+    "references": [
+      "DOFUS · PNJ 4344",
+      "Texte FR 753491, 752950, 752277…"
+    ]
+  },
+  {
+    "id": "nicien",
+    "letter": "N",
+    "title": "Nicien",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Nicien est le neveu d’Alf Raide. Une ceinture habitée par le Shushu surnommé Docteur Kralamour le prive du contrôle de son corps. Junior lui rend sa liberté en coupant la ceinture pendant le combat contre son père.",
+    "links": {
+      "histoire/justice": "Justice",
+      "personnages/chevalier-justice": "Chevalier Justice"
+    },
+    "sources": [
+      "https://www.otakia.com/57540/produit/bd/justice-wakfu-heroes-critique-analyse-test-resume/"
+    ]
+  },
+  {
+    "id": "nick-e-larsen",
+    "letter": "N",
+    "title": "Nick E. Larsen",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Nick E. Larsen était responsable des défis des Prairies Fertiles d’Amakna. Maître Hibouf recommandait aux nouveaux venus de s’adresser à lui pour découvrir les épreuves de la région.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.67.85, content.64.358"
+    ],
+    "related": [
+      "maitre-hibouf"
+    ]
+  },
+  {
+    "id": "nina-richa",
+    "letter": "N",
+    "title": "Nina Richa",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Nina Richa renseigne les mercenaires de Bonta partis à la recherche de trois bûcherons dans le fourré de Tonkult. À l’issue de leur enquête, ils doivent encore lui livrer du bois sylvestre.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/bonta": "Bonta"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-bonta/"
+    ],
+    "references": [
+      "WAKFU · content.7.4807"
+    ],
+    "related": [
+      "racine"
+    ]
+  },
+  {
+    "id": "ninartu",
+    "letter": "N",
+    "title": "Ninartu",
+    "aliases": [
+      "Champion nostalgique",
+      "Champion des dragons"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ancien Champion des dragons, Ninartu étudie les inscriptions des Bellaphones à la Source. Au contact d’une pierre noire des Archives d’Écorce, il retrouve son nom et découvre qu’il descend de Ninma.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "groupes/dragons-primordiaux": "Dragons Primordiaux"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/en-quete-de-ses-racines.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 8100, 8120",
+      "Texte FR 1232932, 1232876, 1232901…"
+    ],
+    "related": [
+      "zuhul-le-gardien",
+      "ninma"
+    ]
+  },
+  {
+    "id": "nipul",
+    "letter": "N",
+    "title": "Nipul",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Nipul est un Sram qui fait équipe avec Gring et Opus. Lorsque Remington prend l’Eniripsa en otage, Nipul hésite à intervenir de peur de la blesser. Le Roublard profite de cet avantage pour l’abattre.",
+    "links": {
+      "histoire/remington": "Remington",
+      "personnages/remington-smisse": "Remington Smisse",
+      "groupes/srams": "Les Srams"
+    },
+    "sources": [
+      "https://www.otakia.com/30968/produit/comics/remington-tome-2-critique-resume-wakfu/"
+    ],
+    "related": [
+      "opus"
+    ]
+  },
+  {
+    "id": "nistracolamus",
+    "letter": "N",
+    "title": "Nistracolamus",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au cimetière d’Astrub, Nistracolamus révèle le rituel qui permettra à Rathrosk de communiquer avec son ancien ami, le Chevalier de l’Automne. Une urne contenant les ingrédients du rituel doit être enterrée au pied de la tombe.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub",
+      "personnages/rathrosk": "Rathrosk"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/legende-d-automne.html",
+      "https://krosmoz.fandom.com/fr/wiki/Nistracolamus"
+    ],
+    "references": [
+      "DOFUS · PNJ 4321",
+      "Texte FR 754223, 752319, 752326…"
+    ],
+    "related": [
+      "chevalier-de-l-automne"
+    ]
+  },
+  {
+    "id": "noemie-neuraie",
+    "letter": "N",
+    "title": "Noémie Neuraie",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Noémie Neuraie renseigne les enquêteurs lancés sur la piste des Mulous évadés des prisons du royaume Sadida. Leur recherche les conduit sur un site d’extraction de minerai, puis jusqu’à Milkar le Meulou.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/royaume-sadida": "Royaume Sadida"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/annexes/quetes-boss-ultime/",
+      "https://krosmoz.fandom.com/fr/wiki/No%C3%A9mie_Neuraie"
+    ],
+    "references": [
+      "WAKFU · content.7.5142, content.48.385"
+    ],
+    "related": [
+      "milkar",
+      "meulou"
+    ]
+  },
+  {
+    "id": "nowa",
+    "letter": "N",
+    "title": "Nowa",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Nowa est un Pandikaze arrêté à Astrub pour trafic de faux Dofus. Des membres de sa faction tendent une embuscade en forêt pour venger sa capture, au risque de provoquer un incident diplomatique avec Pandala.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/balade-en-foret.html",
+      "https://krosmoz.fandom.com/fr/wiki/Nowa"
+    ],
+    "references": [
+      "DOFUS · PNJ 4379",
+      "Texte FR 750313, 750314, 750319…"
+    ],
+    "related": [
+      "le-grandapan"
+    ]
+  },
+  {
+    "id": "nubila",
+    "letter": "N",
+    "title": "Nubila",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Nubila est une métamorphe qui se fait passer pour une naufragée afin de monter à bord du navire de Yugo. Elle prend les traits de Ruel pour détourner le bateau. Le pirate Skwal Bator retient son frère Pleydo en otage et l’oblige à lui livrer des équipages entiers.",
+    "links": {
+      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "personnages/yugo": "Yugo",
+      "personnages/ruel-stroud": "Ruel Stroud"
+    },
+    "sources": [
+      "https://www.otakia.com/62805/produit/les-livres/livres/roman-wakfu-tome-7-les-naufrageurs-critique-analyse-test-resume/",
+      "https://www.mollat.com/livres/1021416/christophe-lambert-wakfu-vol-7-les-naufrageurs"
+    ],
+    "related": [
+      "pleydo",
+      "skwal-bator"
+    ]
+  },
+  {
+    "id": "odo",
+    "letter": "O",
+    "title": "Odo",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Odo dirige les Lu-Fu lors de l’attaque de la colonie éliatrope de Vili. Bien plus imposant que ses congénères, il se distingue aussi par sa fourrure, que les autres membres de la troupe ont perdue.",
+    "links": {
+      "histoire/island-of-wakfu": "Islands of Wakfu",
+      "groupes/eliatropes": "Les Eliatropes"
+    },
+    "sources": [
+      "https://wakfu.wiki.gg/wiki/Lu-Fu"
+    ]
+  },
+  {
+    "id": "ofsi",
+    "letter": "O",
+    "title": "Ofsi",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ofsi est la Trankilouve que Gidrud confie à l’aventurier chargé de retrouver son bras droit, Thorbjarn. Elle suit sa piste à travers la forêt d’Albuera.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/archipel-valonia": "Archipel de Valonia"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/par-l-heritage-qui-vous-lie.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6901",
+      "Texte FR 983351"
+    ],
+    "related": [
+      "gidrud",
+      "thorbjarn"
+    ]
+  },
+  {
+    "id": "oger",
+    "letter": "O",
+    "title": "Oger",
+    "aliases": [
+      "Oger le Chuchoteur"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Oger est le Chuchoteur chargé de transmettre à Juvence Jurgen l’ordre de présenter son fils Jahash au Grand Kramdam. Sa visite oblige le jeune garçon à quitter son père et sa sœur Bakara pour se rendre à Bonta.",
+    "links": {
+      "histoire/julith-jahash-bd": "Julith & Jahash",
+      "personnages/jahash-jurgen": "Jahash Jurgen",
+      "personnages/bakara-jurgen": "Bakara Jurgen"
+    },
+    "sources": [
+      "https://www.otakia.com/71841/produit/bd/dofus-julith-jahash-tome-1-critique-analyse-test-resume/",
+      "https://krosmoz.fandom.com/fr/wiki/Oger"
+    ]
+  },
+  {
+    "id": "ogivol-victor",
+    "letter": "O",
+    "title": "Ogivol Victor",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Frigost, Ogivol Victor se souvient avoir vu Dan Lavy prendre la direction de l’Hypogée de l’Obsidiantre. Ce témoignage oriente les recherches du fiancé d’Annette Daimpeau.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-la-recherche-de-dan-lavy.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1327",
+      "Texte FR 422762, 13494, 201815…"
+    ],
+    "related": [
+      "annette-daimpeau",
+      "dan-lavy"
+    ]
+  },
+  {
+    "id": "olavrann-lexternel",
+    "letter": "O",
+    "title": "Olavrann l’Externel",
+    "aliases": [
+      "Olavrann"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Olavrann l’Externel est une âme singulière d’Incarnam. Il aurait conservé à Externam les souvenirs de sa vie passée, puis se serait réincarné sans traverser le grand flux de Wakfu. Son parcours échappe ainsi au cycle habituel des âmes.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/incarnam": "Incarnam"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/Olavrann_l%27Externel"
+    ],
+    "references": [
+      "WAKFU · content.75.3490, content.64.5983, content.64.5996, content.7.4012"
+    ]
+  },
+  {
+    "id": "oliphan",
+    "letter": "O",
+    "title": "Oliphan",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Oliphan fait partie de la troupe engagée par Kouto Smisse pour s’emparer des masques de Maskemane. Il tombe aux côtés de Jekïde, laissant à Farow et à Lercha le soin de poursuivre la chasse au Zobal.",
+    "links": {
+      "histoire/maskemane": "Maskemane",
+      "personnages/kouto-smisse": "Kouto Smisse"
+    },
+    "sources": [
+      "https://www.otakia.com/46804/produit/bd/maskemane-arc-1-wakfu-zobal-test-critique-analyse-ankama/"
+    ],
+    "related": [
+      "farow",
+      "lercha"
+    ]
+  },
+  {
+    "id": "opus",
+    "letter": "O",
+    "title": "Opus",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Opus est une Eniripsa qui tente de faire parler Grany en appuyant sur les blessures de Remington. Le Roublard parvient à la maîtriser et son frère la contraint à le soigner. Les Smisse lui proposent ensuite de participer avec Gring au cambriolage de la tour d’Ush.",
+    "links": {
+      "histoire/remington": "Remington",
+      "personnages/grany-smisse": "Grany Smisse",
+      "personnages/remington-smisse": "Remington Smisse",
+      "groupes/eniripsas": "Les Eniripsas"
+    },
+    "sources": [
+      "https://www.otakia.com/30968/produit/comics/remington-tome-2-critique-resume-wakfu/"
+    ]
+  },
+  {
+    "id": "orbin",
+    "letter": "O",
+    "title": "Orbin",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Orbin est le fils de la baronne Nimoda et le neveu d’Yrehn. Sa maladie pousse sa mère à rechercher l’Élante dans l’espoir de le sauver. À la naissance du petit de l’animal légendaire, Orbin est à son tour choisi pour devenir gardien.",
+    "links": {
+      "histoire/bestiale": "Bestiale",
+      "personnages/nimoda": "Nimoda",
+      "personnages/yrehn": "Yrehn",
+      "personnages/elante": "Élante",
+      "groupes/bestiale": "Bestiale (groupe)"
+    },
+    "sources": [
+      "https://www.dexerto.fr/anime/bestiale-explication-fin-1603884/"
+    ]
+  },
+  {
+    "id": "osamandyas",
+    "letter": "O",
+    "title": "Osamandyas",
+    "aliases": [
+      "Le Réprouvé",
+      "Roi des Rois"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Premier roi des Rhoarims, Osamandyas réunit son peuple en une seule horde, puis tente de s’emparer du pouvoir de Gargandyas. Déchu par Osamodas, il devient le Réprouvé. Son esprit finit par prendre possession de Ménalion.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/osavora": "Osavora",
+      "personnages/gargandyas": "Gargandyas",
+      "personnages/dieu-osamodas": "Dieu Osamodas"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-roi-balafre.html"
+    ],
+    "related": [
+      "roi-lheoden"
+    ]
+  },
+  {
+    "id": "oshimo",
+    "letter": "O",
+    "title": "Oshimo",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Oshimo s’occupe des familiers au Chanil d’Amakna. Il sait comment attirer un Chacha avec une balle à grelots et adresse les cas de tiques qui dépassent ses compétences à Wogew l’Hewmite.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/amakna": "Amakna"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/gegravene-et-tique.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Oshimo"
+    ],
+    "references": [
+      "DOFUS · PNJ 297, 3975",
+      "Texte FR 767055, 767065, 223764…"
+    ]
+  },
+  {
+    "id": "oskar-khas",
+    "letter": "O",
+    "title": "Oskar Khas",
+    "aliases": [
+      "Oscar Khas"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Oskar Khas est le fantôme d’un voleur mort dans un piège. Il erre près du rocher du Phénix, à Incarnam, sans parvenir à se réincarner. Dans Les Vents d’émeraude, il aide une recrue de la milice des Kerubims à tenir tête au Dark Vlad pendant que Mériana prépare son invocation. Dans Le Fil pourpre, il peut même combattre aux côtés de son compagnon.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "histoire/dofus-livres-jeux": "Dofus — Vous êtes maître du récit",
+      "regions/incarnam": "Incarnam",
+      "personnages/dark-vlad": "Dark Vlad",
+      "personnages/meriana": "Mériana",
+      "personnages/goultard": "Goultard"
+    },
+    "sources": [
+      "https://www.otakia.com/55114/produit/les-livres/livres/dofus-tome-1-les-vents-d-emeraudes-critique-test-analyse-anecdotes/",
+      "https://www.otakia.com/61516/produit/les-livres/livres/dofus-tome-2-le-fil-pourpre-critique-test-analyse-anecdotes/",
+      "https://dofus.jeuxonline.info/article/13961/quetes-incarnam",
+      "https://www.otakia.com/16067/dicotakia/personnage/goultard-le-barbare-personnage/",
+      "https://krosmoz.fandom.com/fr/wiki/Oskar_Khas"
+    ],
+    "references": [
+      "DOFUS · PNJ 2904"
+    ],
+    "related": [
+      "strig",
+      "dofus-emeraude",
+      "dofus-pourpre"
+    ]
+  },
+  {
+    "id": "osmane-ittou",
+    "letter": "O",
+    "title": "Osmane Ittou",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Osmane Ittou est retrouvé avec le Tatouf de Tristane Bathé pendant l’enquête sur les disparitions de familiers à Saharach. Après sa capture, il est remis à Tokie Walker.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/desert-de-revanche.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 3577",
+      "Texte FR 697518, 697544, 697484…"
+    ],
+    "related": [
+      "bashar-daukar",
+      "tokie-walker"
+    ]
+  },
+  {
+    "id": "ossa-tur",
+    "letter": "O",
+    "title": "Ossa Tur",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ossa Tur est un dresseur Osamodas qui sait hypnotiser les animaux. Kerubim découvre que son fouet agit aussi sur les humains lorsque le dompteur force le guichetier d’une banque à lui remettre l’argent de la caisse. Ossa Tur cache ensuite le butin dans la roulotte de Lou pour la faire accuser.",
+    "links": {
+      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus — Aux trésors de Kerubim (romans)",
+      "personnages/kerubim-crepin": "Kerubim Crépin",
+      "groupes/osamodas": "Les Osamodas"
+    },
+    "sources": [
+      "https://www.otakia.com/70969/produit/les-livres/livres/roman-kerubim-dofus-tome-5-tous-en-piste/",
+      "https://www.otakia.com/68251/produit/les-livres/livres/roman-kerubim-dofus-tome-3-panique-a-astrub-critique-test-analyse-resume/"
+    ],
+    "related": [
+      "pandele-hoecour"
+    ]
+  },
+  {
+    "id": "otcho",
+    "letter": "O",
+    "title": "Otcho",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ancien rival d’Ekmo, Otcho entraîne l’équipe des Scorbutes, dont son fils Shura est capitaine. La finale de la coupe de Sidimote oppose leurs deux fils sur le terrain et donne aux anciens adversaires l’occasion de se réconcilier.",
+    "links": {
+      "histoire/boufbowl": "Boufbowl",
+      "personnages/ekmo": "Ekmo",
+      "personnages/shura": "Shura"
+    },
+    "sources": [
+      "https://www.otakia.com/42057/produit/comics/boufbowl-comics-tome-4-wakfu-ankama-critique-resume-analyse/",
+      "https://www.fnac.com/livre-numerique/a19009839/Wakfu-Heroes-Boufbowl-Tome-4"
+    ],
+    "related": [
+      "boufbowl"
+    ]
+  },
+  {
+    "id": "otto-brikenbrok",
+    "letter": "O",
+    "title": "Otto Brikenbrok",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Vulkania, Otto Brikenbrok tient une boutique de souvenirs. Après un cambriolage, il découvre que les voleurs ont emporté jusqu’à la combinaison de son coffre, qu’il est bien incapable de retrouver de mémoire.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/vulkania": "Archipel de Vulkania"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/souvenirs-perdus.html",
+      "https://krosmoz.fandom.com/fr/wiki/Otto_Brikenbrok"
+    ],
+    "references": [
+      "DOFUS · PNJ 1447",
+      "Texte FR 15036, 11231, 392283…"
+    ],
+    "related": [
+      "regisse-kardestin"
+    ]
+  },
+  {
+    "id": "ozie",
+    "letter": "O",
+    "title": "Ozie",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Petite-fille de Lance Dur, Ozie disparaît avec les autres enfants le jour des soixante-dix ans du chevalier. Persuadé que la sorcière Belladone la retient prisonnière, son grand-père reprend les armes avec Agard, Chaille, Biste et Mouche pour partir à son secours.",
+    "links": {
+      "histoire/lancedur": "Lance Dur (série)",
+      "personnages/lancedur": "Lance Dur",
+      "personnages/belladone": "Belladone",
+      "personnages/agard": "Agard",
+      "personnages/chaille": "Chaille",
+      "personnages/biste": "Biste",
+      "groupes/lancedur": "Lance Dur (groupe)",
+      "personnages/mouche": "Mouche"
+    },
+    "sources": [
+      "https://andarta-pictures.com/en/prestations/lancedur/",
+      "https://dofus-rp.fandom.com/fr/wiki/Ozie"
+    ]
+  },
+  {
+    "id": "pahdbool",
+    "letter": "P",
+    "title": "Pahd’Bool",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Rushu a chargé Pahd’Bool de surveiller le Royaume du désespoir et de signaler la moindre anomalie à l’administration de la Shukrute. La recherche d’un fragment de la clé de Rushu le mêle à une enquête sur les Phytomorphes.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "personnages/rushu": "Rushu"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-5/"
+    ],
+    "references": [
+      "WAKFU · content.7.5316, content.48.413, content.75.5384"
+    ]
+  },
+  {
+    "id": "pandallica",
+    "letter": "P",
+    "title": "Pandallica",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Pandallica est un chanteur de heavy metal reconnaissable au maquillage qui couvre son visage. Il monte sur scène à la Barde Academy, le concours de chant où Ruel enquête sur de mystérieux vols de voix.",
+    "links": {
+      "histoire/wakfu-saison-2": "Wakfu — Saison 2",
+      "personnages/ruel-stroud": "Ruel Stroud"
+    },
+    "sources": [
+      "https://www.otakia.com/36505/produit/serie-tv/serie-tv-danimation/wakfu-s2-episode-14-ep-41-le-voleur-de-voix-resume-anecdotes/"
+    ],
+    "related": [
+      "kamaroti"
+    ]
+  },
+  {
+    "id": "pandarin-sudopong",
+    "letter": "P",
+    "title": "Pandarin Sudopong",
+    "aliases": [
+      "Sudopong"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au palais de bambou de Pandala, le pandarin Sudopong exige trois lettres de recommandation avant d’accorder à un visiteur une audience auprès de la Daimya Hikomi.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-la-croisee-des-mondes.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 5596",
+      "Texte FR 838655, 838656, 840574…"
+    ]
+  },
+  {
+    "id": "pandele-hoecour",
+    "letter": "P",
+    "title": "Pandélé Hoécour",
+    "aliases": [
+      "Pandélé"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Pandélé Hoécour indique à Kerubim et à Indie comment maîtriser les Kanaïs qui envahissent Astrub. Il les envoie chercher au musée l’Appeau Long, une flûte magique dont Ossa Tur s’est autrefois servi pour envoûter des rats.",
+    "links": {
+      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus — Aux trésors de Kerubim (romans)",
+      "personnages/kerubim-crepin": "Kerubim Crépin"
+    },
+    "sources": [
+      "https://www.otakia.com/68251/produit/les-livres/livres/roman-kerubim-dofus-tome-3-panique-a-astrub-critique-test-analyse-resume/"
+    ]
+  },
+  {
+    "id": "paro-cabanne",
+    "letter": "P",
+    "title": "Paro Cabanne",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À l’approche des élections de Bonta, Danathor fait consulter Paro Cabanne pour savoir si les urnes lui seront favorables.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/bonta": "Bonta",
+      "personnages/danathor": "Danathor"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-lettre-anonyme.html",
+      "https://krosmoz.fandom.com/fr/wiki/Paro_Cabanne"
+    ],
+    "references": [
+      "DOFUS · PNJ 315",
+      "Texte FR 77223, 939016, 939017…"
+    ]
+  },
+  {
+    "id": "pascal-liko",
+    "letter": "P",
+    "title": "Pascal Liko",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Pascal Liko est un vieux matoulot dont la cuisine a conquis Karn. À Astrub, il aide les aventuriers désireux de satisfaire le palais exigeant du Iop à lui préparer un repas.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub",
+      "personnages/karn": "Karn"
+    },
+    "references": [
+      "WAKFU · content.63.5512, content.75.6893, content.64.11403, content.7.5773"
+    ]
+  },
+  {
+    "id": "pasmuhr-aye",
+    "letter": "P",
+    "title": "Pasmühr Aye",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Pasmühr Aye garde le bastion des Marteaux-Aigris à Ereboria. Lorsque Vitkour Pied-Vif reparaît après sa disparition, le garde le conduit avec son escorte devant Barbéryl Clochecuivre.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/ereboria": "Ereboria"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-fin-des-maningances.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6848",
+      "Texte FR 980675, 974317, 974320…"
+    ],
+    "related": [
+      "vitkour-pied-vif",
+      "barberyl-clochecuivre"
+    ]
+  },
+  {
+    "id": "patt",
+    "letter": "P",
+    "title": "Patt",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Patt sert à la milice d’Astrub. Alors qu’une patrouille l’attend dans les Calanques, il confie quatre autres missions à une recrue bellaphone, dont le sauvetage d’un Tofu et la recherche de Philippe Hette, égaré dans les égouts.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/patt-patrouille.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 8080",
+      "Texte FR 1204906, 1227800, 1205911…"
+    ],
+    "related": [
+      "cirle-drawde",
+      "philippe-hette",
+      "stella"
+    ]
+  },
+  {
+    "id": "patwiche",
+    "letter": "P",
+    "title": "Patwiche",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Patwiche est un scientifique wabbit installé dans les Souterrains morbides. Il étudie les restes de Sabléoptères collectés par Bordegann et les effets possibles de l’Épice sur la conscience des Légumutants. Faute de disposer de la magie du Wa, il propose de fabriquer un faux Dofus Cawotte pour tromper le souverain.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "personnages/bordegann": "Bordegann"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ile-des-wabbits/"
+    ],
+    "references": [
+      "WAKFU · content.7.5541, content.48.438, content.159.7433"
+    ],
+    "related": [
+      "dofus-cawotte",
+      "sindrya",
+      "tom-hate"
+    ]
+  },
+  {
+    "id": "paul-iglotte",
+    "letter": "P",
+    "title": "Paul Iglotte",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Saharach, Paul Iglotte enseigne aux visiteurs la langue des Cacterres afin qu’ils puissent communiquer avec les habitants de la Pikantina.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-barriere-des-langues.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 3543",
+      "Texte FR 701383, 696769, 701384…"
+    ]
+  },
+  {
+    "id": "paule-amploa",
+    "letter": "P",
+    "title": "Paule Amploa",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Astrub, Paule Amploa propose du travail aux artisans. Pour l’entraînement des mercenaires, il faut notamment fabriquer et livrer à Badufron une quintaine animée, un mannequin capable de réagir aux coups.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/golemancien.html",
+      "https://krosmoz.fandom.com/fr/wiki/Paule_Amploa"
+    ],
+    "references": [
+      "DOFUS · PNJ 4356",
+      "Texte FR 755464, 756280, 749098…"
+    ],
+    "related": [
+      "badufron"
+    ]
+  },
+  {
+    "id": "pector-jounson",
+    "letter": "P",
+    "title": "Pector Jounson",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Pector Jounson est l’un des témoins interrogés dans les Champs qui chantent d’Amakna. Les mercenaires cherchent à reconstituer les circonstances de la disparition de la Moogrr du Vieux Joe à l’approche du concours agricole.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/amakna": "Amakna"
+    },
+    "references": [
+      "WAKFU · content.64.8777, content.7.4774, content.64.8780"
+    ],
+    "related": [
+      "vieux-joe"
+    ]
+  },
+  {
+    "id": "pepe-pale",
+    "letter": "P",
+    "title": "Pépé Pâle",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Astrub, Pépé Pâle confie aux mercenaires la collecte des taxes de la cité. Il connaît les Matouleaux qui assurent la traversée jusqu’au Zinit. Lorsqu’un obstacle interrompt l’ascension, il recommande de consulter son vieil ami Jenry Hones Sr. au Bibliotemple.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/plage-zinit/",
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-astrub/"
+    ],
+    "references": [
+      "WAKFU · content.7.1134"
+    ],
+    "related": [
+      "maitre-hiboss",
+      "matou-meuplet",
+      "jenry-hones-sr"
+    ]
+  },
+  {
+    "id": "percy-klop",
+    "letter": "P",
+    "title": "Percy Klop",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Percy Klop a dérobé un sac de bijoux à Incarnam. L’enquête sur le vol conduit jusqu’à son tombeau, dans la partie du cimetière où rôdent les Chafers.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/incarnam": "Incarnam"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/des-chafers-qui-marchent.html",
+      "https://krosmoz.fandom.com/fr/wiki/Percy_Klop"
+    ],
+    "references": [
+      "DOFUS · PNJ 2938",
+      "Texte FR 552181"
+    ],
+    "related": [
+      "klasmor-le-fossoyeur"
+    ]
+  },
+  {
+    "id": "pere-doby",
+    "letter": "P",
+    "title": "Père Doby",
+    "aliases": [
+      "Doby"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le père Doby s’oppose à Missiz Frizz à Frigost. Après sa mort, ses écrits permettent de reconstituer le sort du village enseveli et de retrouver la piste de la clef du passage vers le château.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/frigost": "Frigost",
+      "personnages/missiz-frizz": "Missiz Frizz"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ile-sberg/",
+      "https://methodwakfu.com/quetes/annexes/quetes-sberg/"
+    ],
+    "references": [
+      "DOFUS · PNJ 1370",
+      "Texte FR 422718, 392497, 17428…",
+      "WAKFU · content.7.2370, content.48.200"
+    ],
+    "related": [
+      "s-bill-sberg"
+    ]
+  },
+  {
+    "id": "pere-lachaise",
+    "letter": "P",
+    "title": "Père Lachaise",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le Père Lachaise garde le cimetière d’Astrub. Inquiet des troubles que provoquent les fidèles d’Ogrest en ville, il soupçonne les cultistes d’avoir installé un repaire parmi les tombes dont il a la charge.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub",
+      "personnages/ogrest": "Ogrest"
+    },
+    "references": [
+      "WAKFU · content.75.3618, content.63.2160, content.7.4067, content.48.301"
+    ]
+  },
+  {
+    "id": "pere-nowel",
+    "letter": "P",
+    "title": "Père Nowel",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À l’approche de la distribution des cadeaux, le Père Nowel se retrouve sans vêtements dans un tonneau à la Foire du Trool. Une fois sa tenue récupérée, il envoie ses sauveteurs vérifier que rien d’autre n’a disparu de son atelier.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/foire-du-trool": "Foire du Trool"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/evenementielles/nowel/"
+    ],
+    "references": [
+      "WAKFU · content.7.2202, content.48.195"
+    ]
+  },
+  {
+    "id": "perrotine",
+    "letter": "P",
+    "title": "Perrotine",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Perrotine est la première artiste à disparaître de la troupe de théâtre dirigée par son mari Hans. À Bonta, elle a acheté un masque de Zobal censé stimuler son imagination. Sous son emprise, elle perd sa personnalité et enlève à son tour ses compagnons de scène.",
+    "links": {
+      "histoire/wakfu-la-serie-bd": "Wakfu — La série BD"
+    },
+    "sources": [
+      "https://www.otakia.com/56366/produit/bd/wakfu-tome-5-le-theatre-maudit-critique-analyse-resume-anecdotes/"
+    ]
+  },
+  {
+    "id": "persee-phore",
+    "letter": "P",
+    "title": "Persée Phore",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Persée Phore est le chef de clan des mines d’Amakna. Les mercenaires viennent le consulter lorsque les Craqueleurs se déchaînent sous la région d’Emelka, puis à nouveau lors de leur enquête sur les Riktus Élites.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/amakna": "Amakna"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-amakna/"
+    ],
+    "references": [
+      "WAKFU · content.7.4805, content.48.346"
+    ]
+  },
+  {
+    "id": "peti",
+    "letter": "P",
+    "title": "Peti",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Peti est la petite-fille de Chato Smisse O. Laffit. Pour entrer au château des Roublards, Yugo et ses compagnons se font engager comme artistes à sa fête d’anniversaire. Amalia profite du spectacle pour retrouver sa poupée.",
+    "links": {
+      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "personnages/yugo": "Yugo",
+      "personnages/amalia-sheran-sharm": "Amalia Sheran Sharm"
+    },
+    "sources": [
+      "https://www.otakia.com/50691/produit/les-livres/livres/bayard-roman-wakfu-tome-2-le-repere-des-roublards-critique-test-analyse-resume/",
+      "https://www.otakia.com/57745/produit/les-livres/livres/roman-wakfu-tome-5-danger-dans-la-jungle/"
+    ],
+    "related": [
+      "shwarz-smisse"
+    ],
+    "aliases": [
+      "Peti Smisse"
+    ]
+  },
+  {
+    "id": "petits-pieds-le-raccourci",
+    "letter": "P",
+    "title": "Petits-Pieds le Raccourci",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Petits-Pieds le Raccourci est un rescapé de l’expédition d’Habar Bar’Habi à Saharach. Une fois les Cacterres repoussés, il indique à ses sauveteurs que le reste du groupe s’est réfugié à l’ouest, près des montagnes.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/saharach/"
+    ],
+    "references": [
+      "WAKFU · content.7.2993"
+    ]
+  },
+  {
+    "id": "petokask",
+    "letter": "P",
+    "title": "Pêtokask",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Pêtokask est une Grouilleuse qui surveille les travaux dans la forêt primaire de l’île des Brumes. Elle connaît les habitudes de Meccanox et redoute qu’il ne retourne contre les Grouilleux les créatures encore dans leurs œufs.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.75.6703, content.48.440, content.7.5619"
+    ]
+  },
+  {
+    "id": "philippe-hette",
+    "letter": "P",
+    "title": "Philippe Hette",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Pour prouver son courage, Philippe Hette suit ses amis les yeux bandés dans les égouts d’Astrub. Abandonné dans l’obscurité, il doit son retour à la lumière d’un Bellaphone de la lignée de Dardondakal.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub",
+      "personnages/dardondakal": "Dardondakal"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/patt-patrouille.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 8082",
+      "Texte FR 1204942, 1227834, 1204964…"
+    ]
+  },
+  {
+    "id": "pili",
+    "letter": "P",
+    "title": "Pili",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Pili est un Sacrieur et le frère de Lupa. Lorsque leur famille tente de quitter le château du comte Harebourg à Frigost, il s’interpose entre le Xélor et sa sœur. Il meurt en la protégeant. Lupa crève un œil au comte avant de fuir avec les survivants.",
+    "links": {
+      "histoire/ogrest-episodes-25-a-35": "Ogrest — Épisodes 25 à 35",
+      "histoire/ogrest-episodes-36-a-43": "Ogrest — Épisodes 36 à 43",
+      "personnages/lupa": "Lupa",
+      "regions/frigost": "Frigost",
+      "personnages/comte-harebourg": "Comte Harebourg",
+      "groupes/sacrieurs": "Les Sacrieurs"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/Pili"
+    ]
+  },
+  {
+    "id": "pitaya",
+    "letter": "P",
+    "title": "Pitaya",
+    "aliases": [
+      "Esprit de Pitaya"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Pitaya appartenait à la lignée Turquoise des Bellaphones. Son esprit se manifeste à la faveur d’une offrande de myosotis immaculé et conseille d’associer les feux Ébène et Ivoire pour accéder au puits des âmes.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "groupes/bellaphones": "Les Bellaphones"
+    },
+    "sources": [
+      "https://lemondedesdouze.fr/quetes/guide.php?slug=les-fleurs-du-mal"
+    ],
+    "references": [
+      "DOFUS · PNJ 8125",
+      "Texte FR 1234391, 1234400, 1234393…"
+    ],
+    "related": [
+      "lallaru",
+      "nadehuena"
+    ]
+  },
+  {
+    "id": "pleni-lancien",
+    "letter": "P",
+    "title": "Pleni l’Ancien",
+    "aliases": [
+      "Pleni"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Dans les Larmes d’Ouronigride, Pleni l’Ancien découvre qu’un étrange Atomystique est sous l’effet d’un maléfice. La potion d’Éric Azaraille révèle que la créature est en réalité le scientifique Judas Sticau.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/chauffage-agrave-moindre-frais.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Pleni_l%27Ancien"
+    ],
+    "references": [
+      "DOFUS · PNJ 1319",
+      "Texte FR 422762, 915504, 201814…"
+    ]
+  },
+  {
+    "id": "pleydo",
+    "letter": "P",
+    "title": "Pleydo",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Pleydo partage avec sa sœur Nubila le pouvoir de changer d’apparence. Le pirate Skwal Bator le garde en otage pour contraindre la jeune femme à lui livrer des navires. Libéré par Yugo, Pleydo prend la forme d’un Trool et sème la panique parmi les pirates.",
+    "links": {
+      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "personnages/yugo": "Yugo"
+    },
+    "sources": [
+      "https://www.otakia.com/62805/produit/les-livres/livres/roman-wakfu-tome-7-les-naufrageurs-critique-analyse-test-resume/"
+    ],
+    "related": [
+      "skwal-bator"
+    ]
+  },
+  {
+    "id": "pohl-le-poulpe",
+    "letter": "P",
+    "title": "Pohl le Poulpe",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Pohl le Poulpe est le pirate qu’affrontent les alliés de Nao dans le repaire de l’équipage du Poulpe, à Ereboria. Sa défaite leur permet de poursuivre les recherches sur le sort du jeune Azozu.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ereboria": "Ereboria"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ereboria/"
+    ],
+    "references": [
+      "WAKFU · content.62.5093, content.7.5376"
+    ]
+  },
+  {
+    "id": "porkassa",
+    "letter": "P",
+    "title": "Porkassa",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Porkassa accueille Kerubim dans sa famille, puis l’aide à échapper aux Porkass en lui procurant une Dragodinde. Lorsque l’Écaflip réclame sa récompense, elle lui apprend qu’au village la bouse de Bouftou séchée tient lieu de monnaie.",
+    "links": {
+      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus — Aux trésors de Kerubim (romans)",
+      "personnages/kerubim-crepin": "Kerubim Crépin"
+    },
+    "sources": [
+      "https://www.otakia.com/61001/produit/les-livres/livres/roman-kerubim-dofus-tome-1-le-ciel-sur-la-tete-critique-test-analyse-resume/"
+    ],
+    "related": [
+      "porkepic"
+    ]
+  },
+  {
+    "id": "porkepic",
+    "letter": "P",
+    "title": "Porképic",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Porképic est le petit frère de Porkassa. Il a laissé tomber son canard en jouet dans le puits sacré du village. Personne n’a le droit d’y descendre, et ses larmes poussent Kerubim à chercher un moyen de récupérer le jouet.",
+    "links": {
+      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus — Aux trésors de Kerubim (romans)",
+      "personnages/kerubim-crepin": "Kerubim Crépin"
+    },
+    "sources": [
+      "https://www.otakia.com/61001/produit/les-livres/livres/roman-kerubim-dofus-tome-1-le-ciel-sur-la-tete-critique-test-analyse-resume/"
+    ]
+  },
+  {
+    "id": "posho",
+    "letter": "P",
+    "title": "Posho",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Posho faisait partie du Real Boitar à l’époque où Ruel Stroud jouait encore au Boufbowl. À l’inverse de leur capitaine Tolot, Posho et Calben se réjouissent de retrouver leur ancien coéquipier à l’Académie.",
+    "links": {
+      "histoire/wakfu-saison-1": "Wakfu — Saison 1",
+      "personnages/ruel-stroud": "Ruel Stroud"
+    },
+    "sources": [
+      "https://www.otakia.com/8739/produit/serie-tv/serie-tv-danimation/wakfu-episode-10-lenfer-du-boufbowl-partie-1-resume/"
+    ],
+    "related": [
+      "boufbowl",
+      "tolot"
+    ]
+  },
+  {
+    "id": "pouddah",
+    "letter": "P",
+    "title": "Pouddah",
+    "aliases": [
+      "Le Grand Pouddah",
+      "Grand Pouddah"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le Grand Pouddah a laissé des indices pour guider les pèlerins jusqu’au rêve de la Pandalousie. Lorsque Zangzang et ses compagnons le rejoignent, il leur apprend que leur voyage a brisé le sceau qui condamnait Padambhalla à l’oubli.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandalousie": "Pandalousie"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/l-epopee-du-moine-pelerin.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 5953",
+      "Texte FR 874481, 881372, 875268…"
+    ],
+    "related": [
+      "pandalousie",
+      "shun-gokong",
+      "zangzang",
+      "zhuba-jin"
+    ]
+  },
+  {
+    "id": "poupo-mogrovejo",
+    "letter": "P",
+    "title": "Poupo Mogrovejo",
+    "aliases": [
+      "Poupo Mongrovejo"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Poupo Mogrovejo est le gouverneur qui a presque fait disparaître la piraterie des Eaux Tièdes en dix ans. Élaine et Encre Noire choisissent justement l’un de ses navires pour tenter leur chance comme pirates. Ils se retrouvent bientôt aux prises avec les Vovodouns du gouverneur.",
+    "links": {
+      "histoire/tangomango": "Tangomango",
+      "personnages/elaine-encre-noir": "Elaine & Encre Noire"
+    },
+    "sources": [
+      "https://www.otakia.com/50973/produit/bd/tangomango-tome-1-les-premiers-pirates-wakfu-test-crtitique-analyse-resume/",
+      "https://dofus-rp.fandom.com/fr/wiki/Poupo_Mogrovejo"
+    ],
+    "related": [
+      "drake-bellamy"
+    ]
+  },
+  {
+    "id": "prim",
+    "letter": "P",
+    "title": "Prim",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Gobelin féru de lecture, Prim tient l’imprimerie de la bibliothèque d’Astrub. Il retranscrit sur papier un texte gravé dans une écorce avant que la magie ne se dissipe. Son travail avec Aisling fait ressurgir le passé du dragon Rathrosk.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub",
+      "personnages/rathrosk": "Rathrosk"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/legende-d-automne.html",
+      "https://krosmoz.fandom.com/fr/wiki/Prim"
+    ],
+    "references": [
+      "DOFUS · PNJ 1574",
+      "Texte FR 108947, 263063, 263065…"
+    ],
+    "related": [
+      "hippolyte-hique"
+    ]
+  },
+  {
+    "id": "professeur-groschinder",
+    "letter": "P",
+    "title": "Professeur Groschinder",
+    "aliases": [
+      "Groschinder"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Écaflipus, le professeur Groschinder étudie les phénomènes qui échappent à l’œil nu grâce à sa loupe monoculaire d’improbabilité. Ses inventions lui réservent parfois des surprises, comme ce robot de combat dont l’instinct de survie le pousse à fuir.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/ecaflipus": "Ecaflipus"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/matou-vu.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 3109, 3176",
+      "Texte FR 616892, 618418, 616804…"
+    ]
+  },
+  {
+    "id": "pulsar",
+    "letter": "P",
+    "title": "Pulsar",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Pulsar est le plus jeune des enfants de Galanthe et de Noximilien Colxen. Il accompagne sa mère sur l’île de Mayara avec Quartz et Aiguille. Leur disparition pousse Noximilien à chercher un moyen de remonter le temps.",
+    "links": {
+      "histoire/noximilien-horloger": "OAV Noximilien l'horloger",
+      "personnages/galanthe": "Galanthe",
+      "personnages/nox": "Nox"
+    },
+    "sources": [
+      "https://www.otakia.com/21027/dicotakia/personnage/nox-noximilien-wakfu/",
+      "https://krosmoz.fandom.com/fr/wiki/Pulsar"
+    ],
+    "related": [
+      "quartz"
+    ]
+  },
+  {
+    "id": "pwofesseuw-womewo",
+    "letter": "P",
+    "title": "Pwofesseuw Womewo",
+    "aliases": [
+      "Womewo"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le Pwofesseuw Womewo mène des expériences sur les Zwombbits dans son laboratoire de l’île des Wabbits. Ses notes, parfois difficiles à déchiffrer, décrivent les ingrédients nécessaires pour créer un spécimen d’une puissance exceptionnelle.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-wabbits": "Île des Wabbits"
+    },
+    "references": [
+      "WAKFU · content.63.1569, content.63.1568, content.7.2625"
+    ]
+  },
+  {
+    "id": "quartz",
+    "letter": "Q",
+    "title": "Quartz",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Quartz est l’aîné des trois enfants de Galanthe et de Noximilien Colxen. Il quitte le foyer familial avec sa mère, sa sœur Aiguille et son frère Pulsar pour rejoindre sa tante sur l’île de Mayara.",
+    "links": {
+      "histoire/noximilien-horloger": "OAV Noximilien l'horloger",
+      "personnages/galanthe": "Galanthe",
+      "personnages/nox": "Nox"
+    },
+    "sources": [
+      "https://www.otakia.com/21027/dicotakia/personnage/nox-noximilien-wakfu/",
+      "https://krosmoz.fandom.com/fr/wiki/Quartz"
+    ]
+  },
+  {
+    "id": "quentin-flush",
+    "letter": "Q",
+    "title": "Quentin Flush",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Interrogé à la milice de la Bourgade sur une bague liée à l’enlèvement de Richard Cutier, Quentin Flush hésite à parler de sa vie privée. Il reconnaît finalement avoir offert l’anneau à Agnès Péha.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-qui-profite-le-boufmouth.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1263",
+      "Texte FR 422762, 9116, 392511…"
+    ],
+    "related": [
+      "richard-cutier"
+    ]
+  },
+  {
+    "id": "rabet",
+    "letter": "R",
+    "title": "Rabet",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Rabet veille sur les mines de Bonta, où les Booskitos côtoient les Encapuchonnés. Le palais du Tsu et le Lampionaute se trouvent sur son territoire.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/bonta": "Bonta"
+    },
+    "sources": [
+      "https://methodwakfu.com/bien-debuter/les-nations/"
+    ],
+    "references": [
+      "WAKFU · content.7.4814, content.48.367"
+    ],
+    "related": [
+      "javeho"
+    ]
+  },
+  {
+    "id": "racine",
+    "letter": "R",
+    "title": "Racine",
+    "aliases": [
+      "Racine (Bonta)"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Un appel mystérieux conduit jusqu’à Racine les enquêteurs partis à la recherche de trois bûcherons dans le fourré de Tonkult. Leur route les mène ensuite auprès du Chêne Mou, prisonnier des Abraknydes Sombres.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "personnages/chene-mou": "Chêne Mou"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-bonta/"
+    ],
+    "references": [
+      "WAKFU · content.7.1273"
+    ]
+  },
+  {
+    "id": "raklur-tranchemoelle",
+    "letter": "R",
+    "title": "Raklur Tranchemoëlle",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Raklur Tranchemoëlle monnaye ses services dans les bas-fonds de Sidimote. Moyennant quelques kamas, il accepte d’éliminer un garde de l’usine dont la disparition pourrait passer inaperçue.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/landes-sidimote": "Landes de Sidimote"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/brakmar/",
+      "https://krosmoz.fandom.com/fr/wiki/Raklur_Tranchemo%C3%ABlle"
+    ],
+    "references": [
+      "WAKFU · content.7.4042"
+    ],
+    "related": [
+      "savhanna-la-soyeuse",
+      "vilelangue-labouche"
+    ]
+  },
+  {
+    "id": "ramona",
+    "letter": "R",
+    "title": "Ramona",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Bonta, Ramona propose à Ogrest de le conduire à Frigost s’il accepte de s’entraîner sous sa direction. Elle y présente son champion à la Fratrie des Oubliés. Le casque qu’elle lui prépare plus tard altère sa perception des combats au point qu’il ignore les ravages qu’il cause.",
+    "links": {
+      "histoire/ogrest-episodes-9-a-24": "Ogrest — Épisodes 9 à 24",
+      "histoire/ogrest-episodes-25-a-35": "Ogrest — Épisodes 25 à 35",
+      "histoire/ogrest-episodes-36-a-43": "Ogrest — Épisodes 36 à 43",
+      "personnages/ogrest": "Ogrest",
+      "groupes/fratrie-des-oublies": "La Fratrie des Oubliés"
+    },
+    "sources": [
+      "https://www.otakia.com/69021/produit/manga/ogrest-tome-2-dofus-critique-analyse-anecdote-resume/",
+      "https://krosmoz.fandom.com/fr/wiki/Ramona"
+    ]
+  },
+  {
+    "id": "raphito",
+    "letter": "R",
+    "title": "Raphito",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Raphito participe au jeu de survie Kokokolantha. Passionné de pêche au Requinou, il promet à ceux qui rejoindront son équipe qu’ils ne manqueront jamais de quoi manger.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.75.4418, content.7.4859"
+    ],
+    "related": [
+      "didier-grognard",
+      "teihourra"
+    ]
+  },
+  {
+    "id": "ratafouine",
+    "letter": "R",
+    "title": "Ratafouine",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ratafouine, père de Xav, remporte depuis des années le concours de pain de Chtibou. Lorsque le travail de son fils est saboté, Xav le soupçonne de vouloir écarter un rival. Ratafouine découvre que son assistante Chouquette a agi par amour pour lui et lui ordonne de cesser ses attaques.",
+    "links": {
+      "histoire/wakfu-saison-1": "Wakfu — Saison 1",
+      "personnages/xav-le-boulanger": "Xav le Boulanger"
+    },
+    "sources": [
+      "https://www.otakia.com/8737/produit/serie-tv/serie-tv-danimation/wakfu-episode-08-xav-le-boulanger-resume/"
+    ]
+  },
+  {
+    "id": "ray-deter",
+    "letter": "R",
+    "title": "Ray Deter",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ray Deter cherche à mettre fin à l’exploitation de la roche spectrale de Saharach. Son enquête le mène de la mine aux abords du Phare Ouest, où les âmes libérées par la roche expliquent les cris qui inquiètent les habitants.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/terres-mortes.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 3596",
+      "Texte FR 697578, 697675, 697638…"
+    ],
+    "related": [
+      "robard-smisse"
+    ]
+  },
+  {
+    "id": "ray-dlabel",
+    "letter": "R",
+    "title": "Ray Dlabel",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ray Dlabel est un habile bricoleur de Pandalousie. Avec du fil, des planches et de l’acier, il fabrique des pièges que les voyageurs installent aux abords des routes pour en écarter les créatures indésirables.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/pandalousie": "Pandalousie"
+    },
+    "references": [
+      "WAKFU · content.75.4653, content.64.9600, content.75.4652, content.7.5080, content.48.371"
+    ]
+  },
+  {
+    "id": "regisse-kardestin",
+    "letter": "R",
+    "title": "Régisse Kardestin",
+    "aliases": [
+      "Régisse"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Vulkania, Régisse Kardestin dirige l’enquête sur les sabotages qui troublent les vacances des touristes. Il a lui-même un secret. Des contrebandiers attendent de sa part une livraison de Kœurs explosifs dans la baie Tarad.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/vulkania": "Archipel de Vulkania"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-secret-de-la-baie-tarad.html",
+      "https://krosmoz.fandom.com/fr/wiki/R%C3%A9gisse_Kardestin"
+    ],
+    "references": [
+      "DOFUS · PNJ 1451",
+      "Texte FR 18720, 15073, 114429…"
+    ]
+  },
+  {
+    "id": "reine-viktorie",
+    "letter": "R",
+    "title": "Reine Viktorie",
+    "aliases": [
+      "Viktorie"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Viktorie règne sur Sufokia aux côtés de Talas. Elle suit l’enquête sur les adeptes de Koutoulou dans les profondeurs de la cité et reçoit la nouvelle de la défaite du Prêtre en Jaune.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/sufokia": "Sufokia"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/lappel-de-koutoulou.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Viktorie_Penk",
+      "https://krosmoz.fandom.com/fr/wiki/Reine_Viktorie"
+    ],
+    "references": [
+      "DOFUS · PNJ 3246",
+      "Texte FR 655681, 655706, 658009…"
+    ],
+    "related": [
+      "roi-talas"
+    ]
+  },
+  {
+    "id": "renate",
+    "letter": "R",
+    "title": "Renate",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Renate est un sujet du roi Sadida. Pendant que le roi étudie la missive d’Otomaï, son messager part dans la Dimension oubliée et en rapporte à Renate un bouquet de Crozoli.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/royaume-sadida": "Royaume Sadida",
+      "personnages/otomai": "Otomaï"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/zinit-troisieme-partie/",
+      "https://krosmoz.fandom.com/fr/wiki/Renate"
+    ],
+    "references": [
+      "WAKFU · content.7.1389"
+    ],
+    "related": [
+      "gromulet"
+    ]
+  },
+  {
+    "id": "renemille-lebbocq",
+    "letter": "R",
+    "title": "Renémille Lebbocq",
+    "aliases": [
+      "Lebbocq"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Renémille Lebbocq est un archaologue brâkmarien et le rival de Jenry Hones Jr. À la recherche du troisième orichalque du temple d’Oktapodas, il aide à infiltrer l’usine de Sidimote. Il va jusqu’à distraire lui-même l’un des gardes pour dégager le passage.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/brakmar": "Brâkmar"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/brakmar/",
+      "https://methodwakfu.com/quetes/principales/amakna/",
+      "https://krosmoz.fandom.com/fr/wiki/Ren%C3%A9mille_Lebbocq"
+    ],
+    "references": [
+      "WAKFU · content.7.3829, content.159.6542"
+    ],
+    "related": [
+      "vilelangue-labouche"
+    ]
+  },
+  {
+    "id": "richard-cutier",
+    "letter": "R",
+    "title": "Richard Cutier",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Richard Cutier élève des Boufmouths pour Jozébo Vez à Frigost. Après son enlèvement, une enquête menée de la Crevasse Perge à la Bourgade lui permet de connaître l’identité de ses agresseurs.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/a-qui-profite-le-boufmouth.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1398",
+      "Texte FR 1148426, 17650, 224467…"
+    ]
+  },
+  {
+    "id": "richard-rouge",
+    "letter": "R",
+    "title": "Richard Rouge",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Richard Rouge est un Xélor employé par le chef Rhonté. Égaré avec ses compagnons près d’une réserve de bois de Frigost, il constate que toutes leurs tentatives pour regagner la Bourgade les ramènent à leur point de départ.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/frigost": "Frigost",
+      "groupes/xelors": "Les Xélors"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/promenons-nous-dans-les-bois.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 1293, 2214",
+      "Texte FR 16164, 239080, 995582…"
+    ]
+  },
+  {
+    "id": "rick-tuche",
+    "letter": "R",
+    "title": "Rick Tuche",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Les mercenaires à la recherche des origines des Riktus rencontrent Rick Tuche dans la prison d’Amakna. Leur enquête les conduit ensuite au repaire des Magik Riktus.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/amakna": "Amakna"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-amakna/"
+    ],
+    "references": [
+      "WAKFU · content.7.4794"
+    ]
+  },
+  {
+    "id": "riga",
+    "letter": "R",
+    "title": "Riga",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Riga est le chef du village de Quézaquo et le père de Kira. Malgré la pénurie qui sévit depuis la disparition des Gélutins, il offre à boire à la Confrérie du Tofu. Les habitants dépendent désormais de l’eau vendue par les Roublards de Robber Smisse.",
+    "links": {
+      "histoire/wakfu-la-serie-bd": "Wakfu — La série BD",
+      "personnages/robber-smisse": "Robber Smisse"
+    },
+    "sources": [
+      "https://www.otakia.com/37791/produit/bd/wakfu-tome-1-les-kamas-de-la-soif-critique-analyse-resume-anecdotes/"
+    ]
+  },
+  {
+    "id": "rimaraf",
+    "letter": "R",
+    "title": "Rimaraf",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Milicien de Bonta et ami d’Amayiro, Rimaraf fait de l’ombre à Danathor. L’intendant propose à une recrue de lui livrer un blopisier empoisonné. Si elle accepte, Amayiro la charge ensuite d’enquêter sur le meurtre qu’elle vient de commettre.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/bonta": "Bonta",
+      "personnages/amayiro": "Amayiro",
+      "personnages/danathor": "Danathor"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-deacutecegraves-de-rimaraf.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 355",
+      "Texte FR 924177"
+    ]
+  },
+  {
+    "id": "rinabu",
+    "letter": "R",
+    "title": "Rinabu",
+    "aliases": [
+      "Esprit de Rinabu"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "L’esprit de Rinabu, Bellaphone de la lignée Ocre, apparaît dans la nécropole de la Source lorsqu’on lui offre un cempasúchil immaculé. Elle suggère de faire appel à la lignée Pourpre pour briser la barrière du puits des âmes.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "groupes/bellaphones": "Les Bellaphones"
+    },
+    "sources": [
+      "https://lemondedesdouze.fr/quetes/guide.php?slug=les-fleurs-du-mal"
+    ],
+    "references": [
+      "DOFUS · PNJ 8124",
+      "Texte FR 1234441, 1234442, 1234443…"
+    ],
+    "related": [
+      "bedicee"
+    ]
+  },
+  {
+    "id": "robard-smisse",
+    "letter": "R",
+    "title": "Robard Smisse",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Saharach, Robard Smisse poursuit ses expériences sur la roche spectrale à l’abri des regards. Après l’affrontement avec Gobon, il avertit les intrus que la roche enfermée dans le Wobot est sur le point d’exploser.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/terres-mortes.html",
+      "https://krosmoz.fandom.com/fr/wiki/Robard_Smisse"
+    ],
+    "references": [
+      "DOFUS · PNJ 3654",
+      "Texte FR 700074, 700220, 700181…"
+    ],
+    "related": [
+      "idarfen-madjika"
+    ]
+  },
+  {
+    "id": "rocky",
+    "letter": "R",
+    "title": "Rocky",
+    "aliases": [
+      "Fantôme de Rocky"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Rocky est le Chienchien de Stella. Son fantôme reparaît au cimetière d’Astrub et réclame un morceau de viande caramélisée. Il le destine à sa maîtresse pour la remercier de tout ce qu’elle a fait pour lui.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/patt-patrouille.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 8085",
+      "Texte FR 1205988, 1205992, 1233928…"
+    ],
+    "related": [
+      "stella"
+    ]
+  },
+  {
+    "id": "roi-lheoden",
+    "letter": "R",
+    "title": "Roi Lhéoden",
+    "aliases": [
+      "Lhéoden"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Lhéoden porte à l’œil la cicatrice du duel qui lui a valu le trône des Rhoarims. Pour rompre avec le règne de son prédécesseur, il interdit l’accès au promontoire du Réprouvé et tente d’effacer le souvenir d’Osamandyas.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/osavora": "Osavora"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-roi-balafre.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 7760",
+      "Texte FR 1140577, 1140578, 1140581…"
+    ]
+  },
+  {
+    "id": "roi-talas",
+    "letter": "R",
+    "title": "Roi Talas",
+    "aliases": [
+      "Talas"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Talas règne sur Sufokia aux côtés de la reine Viktorie. Dans la salle du trône, il reçoit le héros de la cité avant de l’envoyer en son nom auprès de Jelus Vern, au temple Steamer.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/sufokia": "Sufokia"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-heros-de-sufokia.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Roi_Talas",
+      "https://krosmoz.fandom.com/fr/wiki/Roi_Talas"
+    ],
+    "references": [
+      "DOFUS · PNJ 3245",
+      "Texte FR 657197, 657186, 657202…"
+    ]
+  },
+  {
+    "id": "rokko",
+    "letter": "R",
+    "title": "Rokko",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Rokko est le frère d’Anemia et le rival de Nomekop à l’Écathlon. Alors que les deux Écaflips s’affrontent sur une passerelle, le poison versé dans la boisson de Nomekop fait effet. Eratz intervient pour empêcher Rokko d’achever son adversaire et le précipite dans le vide.",
+    "links": {
+      "histoire/dofus-monster-nomekop": "Dofus Monster — Nomekop",
+      "personnages/nomekop": "Nomekop",
+      "groupes/ecaflips": "Les Ecaflips"
+    },
+    "sources": [
+      "https://www.ankama-shop.com/fr/dofus/115-dofus-monster-nomekop-le-crapoteur.html"
+    ]
+  },
+  {
+    "id": "romain-salor",
+    "letter": "R",
+    "title": "Romain Salor",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au port de Sarakech, Romain Salor conserve du matériel de secours pour les urgences. Il accepte de le prêter à l’équipe qui tente de dégager l’accès à une mine après un éboulement.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/terres-mortes.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 3635",
+      "Texte FR 694976, 768528, 694899…"
+    ],
+    "related": [
+      "ray-deter"
+    ]
+  },
+  {
+    "id": "ronald-le-sage-lenald",
+    "letter": "R",
+    "title": "Ronald le sage lenald",
+    "aliases": [
+      "Ronald"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ronald est le sage lenald chargé de veiller sur le Dorigami, le Dofus de papier d’Imagiro. Enlevé par les Pandissidans et conduit sur Grobe, il renonce à cette responsabilité après la disparition de l’œuf. Imagiro et lui en désignent alors le nouveau gardien.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/requiem-pour-un-yokai.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Ronald",
+      "https://krosmoz.fandom.com/fr/wiki/Ronald_le_sage_lenald"
+    ],
+    "references": [
+      "DOFUS · PNJ 5569",
+      "Texte FR 838926, 838927, 838937…"
+    ],
+    "related": [
+      "wanald-le-sage-lenald",
+      "dorigami"
+    ]
+  },
+  {
+    "id": "roukerol-de-nerouz",
+    "letter": "R",
+    "title": "Roukerol de Nerouz",
+    "aliases": [
+      "Roukerol"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Roukerol de Nerouz est le bricoleur qui collabore avec le Docteur Hou à la mise au point d’un scaphandre chronomantique. Leur prototype doit protéger son porteur des effets du voyage dans le temps.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/sufokia": "Sufokia"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/ce-sera-mieux-avant.html",
+      "https://krosmoz.fandom.com/fr/wiki/Roukerol_de_Nerouz"
+    ],
+    "references": [
+      "DOFUS · PNJ 1599",
+      "Texte FR 360154, 631121, 631134…"
+    ]
+  },
+  {
+    "id": "rykke-ykky",
+    "letter": "R",
+    "title": "Rykke Ykky",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Rykke Ykky veille sur l’intérieur de Grampar, au royaume Chuchoku. Menacé d’être ébouillanté, il demande de l’aide. La recherche de tissus adaptés conduit ses alliés jusqu’à Sufokia.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/royaume-chuchoku": "Royaume Chuchoku"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/quetes-royaume-chuchoku-mdc/",
+      "https://krosmoz.fandom.com/fr/wiki/Rykke_Ykky"
+    ],
+    "references": [
+      "WAKFU · content.7.5253, content.48.404"
+    ]
+  },
+  {
+    "id": "s-bill-sberg",
+    "letter": "S",
+    "title": "S. Bill Sberg",
+    "aliases": [
+      "Bill Sberg"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "L’Énutrof S. Bill Sberg a donné son nom à l’île Sberg, vestige de Frigost à l’ère du Wakfu. Lorsque le Taroudium de l’expédition est dérobé, il organise sa récupération.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/frigost": "Frigost",
+      "groupes/enutrofs": "Les Enutrofs"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ile-sberg/",
+      "https://krosmoz.fandom.com/fr/wiki/S._Bill_Sberg"
+    ],
+    "references": [
+      "DOFUS · PNJ 2061",
+      "Texte FR 640680, 640632",
+      "WAKFU · content.7.2358, content.48.198"
+    ]
+  },
+  {
+    "id": "sacha",
+    "letter": "S",
+    "title": "Sacha",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Sacha est une jeune Iop dont Brumen Tinctorias est amoureux. Envoyée en première ligne avec d’autres recrues par le général Rish Claymore, elle meurt au combat. Brumen quitte alors les siens pour chercher dans les landes de Sidimote la Manolia, une fleur qui rendrait la vie aux morts.",
+    "links": {
+      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster — Brumen Tinctorias",
+      "personnages/brumen-tinctorias": "Brumen Tinctorias",
+      "groupes/iops": "Les Iops",
+      "regions/landes-sidimote": "Landes de Sidimote"
+    },
+    "sources": [
+      "https://www.planetebd.com/manga/ankama/dofus-monster/dofus-monster-t6/11766.html"
+    ],
+    "related": [
+      "tassa-ivy",
+      "rish-claymore"
+    ]
+  },
+  {
+    "id": "sarko-phage",
+    "letter": "S",
+    "title": "Sarko-Phage",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Sarko-Phage est le chef de clan des landes de Sidimote. Convaincu que les Chafers sont la principale menace pour la région, il envoie les mercenaires enquêter sur les ruines des anciennes maisons brâkmariennes.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-brakmar/"
+    ],
+    "references": [
+      "WAKFU · content.7.4820, content.48.356"
+    ]
+  },
+  {
+    "id": "savhanna-la-soyeuse",
+    "letter": "S",
+    "title": "Savhanna la Soyeuse",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Savhanna la Soyeuse vit dans les bas-fonds de Sidimote. Contre quelques kamas, elle use de ses charmes pour détourner l’attention d’un garde de l’usine et laisser le champ libre aux intrus.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/landes-sidimote": "Landes de Sidimote"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/brakmar/",
+      "https://krosmoz.fandom.com/fr/wiki/Savhanna_la_Soyeuse"
+    ],
+    "references": [
+      "WAKFU · content.7.4043"
+    ],
+    "related": [
+      "vilelangue-labouche"
+    ]
+  },
+  {
+    "id": "scott-chhh",
+    "letter": "S",
+    "title": "Scott Chhh",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Scott Chhh accueille dans la Forêt de feu de Pandalousie ceux qui cherchent le bambou sacré. Il les charge de découvrir pourquoi la terre paraît maudite à plusieurs endroits de la forêt.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/pandalousie": "Pandalousie"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/annexes/quetes-pandalousie-par-le-bambou-sacre/",
+      "https://krosmoz.fandom.com/fr/wiki/Scott_Chhh"
+    ],
+    "references": [
+      "WAKFU · content.7.5083, content.48.373"
+    ]
+  },
+  {
+    "id": "seb-hultur",
+    "letter": "S",
+    "title": "Seb Hultur",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Fossoyeur de Vulkania, Seb Hultur découvre que les plaques des tombes ont été descellées. Il lui faut retrouver la place de chacune avant de pouvoir aider Régisse Kardestin à enquêter sur les sabotages.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/vulkania": "Archipel de Vulkania"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-technique-des-plaques.html",
+      "https://krosmoz.fandom.com/fr/wiki/Seb_Hultur"
+    ],
+    "references": [
+      "DOFUS · PNJ 1450",
+      "Texte FR 9097, 18494, 15207…"
+    ],
+    "related": [
+      "regisse-kardestin"
+    ]
+  },
+  {
+    "id": "seci-ves",
+    "letter": "S",
+    "title": "Seci Ves",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Aux abords de la tour des Ordres de Brâkmar, Seci Ves confirme le passage de la cargaison dont l’agent double Bishom Pot avait signalé l’arrivée au port.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/brakmar": "Brâkmar"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/pot-lagent-double.html",
+      "https://krosmoz.fandom.com/fr/wiki/Seci_Ves"
+    ],
+    "references": [
+      "DOFUS · PNJ 245",
+      "Texte FR 930316, 930317, 544407…"
+    ]
+  },
+  {
+    "id": "seigneur-marabouf",
+    "letter": "S",
+    "title": "Seigneur Marabouf",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le seigneur Marabouf conduit une horde dans le Domaine Sauvage. Son passage dévaste un camp de fouilles à l’heure du souper, alors que des travailleurs se trouvent encore dans les galeries. Les survivants les croient ensevelis.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/domaine-sauvage": "Domaine Sauvage"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/Seigneur_Marabouf"
+    ],
+    "references": [
+      "WAKFU · content.75.2356, content.48.226, content.7.1557"
+    ]
+  },
+  {
+    "id": "selma-reen",
+    "letter": "S",
+    "title": "Selma Reen",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Selma Reen transporte les voyageurs d’Albuera à Ereboria. Les abords de l’île sont si dangereux que son équipage garde ses distances et laisse les passagers achever la traversée en barque.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/archipel-valonia": "Archipel de Valonia",
+      "regions/ereboria": "Ereboria"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/un-evenement-inattendu.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6883",
+      "Texte FR 980194"
+    ],
+    "related": [
+      "viggo"
+    ]
+  },
+  {
+    "id": "serah",
+    "letter": "S",
+    "title": "Serah",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Serah est une concurrente de Kokokolantha qui s’impose vingt pompes à chaque erreur. Elle propose à ses coéquipiers de leur apprendre à se battre pour survivre aux épreuves.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.75.4459, content.75.4460, content.7.4858"
+    ],
+    "related": [
+      "didier-grognard",
+      "freudy"
+    ]
+  },
+  {
+    "id": "shanon-stone",
+    "letter": "S",
+    "title": "Shanon Stone",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Shanon Stone est une diva que Ruel Stroud interroge pendant son enquête sur les vols de voix. Elle fait partie des artistes réunis à Macheville pour la Barde Academy, aux côtés de Kamaroti et de Lady Glagla.",
+    "links": {
+      "histoire/wakfu-saison-2": "Wakfu — Saison 2",
+      "personnages/ruel-stroud": "Ruel Stroud"
+    },
+    "sources": [
+      "https://www.otakia.com/36505/produit/serie-tv/serie-tv-danimation/wakfu-s2-episode-14-ep-41-le-voleur-de-voix-resume-anecdotes/"
+    ]
+  },
+  {
+    "id": "shika-ingalsse",
+    "letter": "S",
+    "title": "Shika Ingalsse",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Amakna, Shika Ingalsse cherche à retrouver les lots de blé contaminé livrés par Glovis. Elle sollicite l’aide des mercenaires pour remonter la piste des céréales.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/amakna": "Amakna"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-amakna/",
+      "https://dofus-rp.fandom.com/fr/wiki/Shika_Ingalsse"
+    ],
+    "references": [
+      "DOFUS · PNJ 54",
+      "Texte FR 17369, 541229, 541258…",
+      "WAKFU · content.7.4786"
+    ]
+  },
+  {
+    "id": "shilactived",
+    "letter": "S",
+    "title": "Shilactived",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Banni par les Fécas de son village, Shilactived devient le chef des Dredloks. Pour se venger, il invente le culte de Gingerbrède. Ses pâtisseries engraissent les villageois que les Dredloks attirent ensuite dans leurs galeries pour les dévorer.",
+    "links": {
+      "histoire/wakfu-romans": "Wakfu — Les romans"
+    },
+    "sources": [
+      "https://www.otakia.com/66741/produit/les-livres/livres/roman-wakfu-tome-8-ile-de-gingerbrede-critique-analyse-test-resume/",
+      "https://www.mollat.com/livres/1021564/christophe-lambert-wakfu-vol-8-l-ile-de-gingerbrede"
+    ],
+    "related": [
+      "shildofdrime"
+    ]
+  },
+  {
+    "id": "shildofdrime",
+    "letter": "S",
+    "title": "Shildofdrime",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Shildofdrime est le seul villageois assez lourd pour faire basculer la balance lors de la pesée rituelle de Gingerbrède. Persuadé d’avoir gagné le privilège de servir son dieu, il descend sous terre, où Yugo le sauve de la marmite des Dredloks.",
+    "links": {
+      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "personnages/yugo": "Yugo"
+    },
+    "sources": [
+      "https://www.otakia.com/66741/produit/les-livres/livres/roman-wakfu-tome-8-ile-de-gingerbrede-critique-analyse-test-resume/",
+      "https://www.mollat.com/livres/1021564/christophe-lambert-wakfu-vol-8-l-ile-de-gingerbrede"
+    ]
+  },
+  {
+    "id": "shun-gokong",
+    "letter": "S",
+    "title": "Shun Gokong",
+    "aliases": [
+      "L’Immortel"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Surnommé l’Immortel, ce Kozaru a maîtrisé les enseignements du Wukin et du Wukang avant de défier les esprits de Pandala. Emprisonné après sa défaite, il obtient de la déesse Pandawa une chance de retrouver sa liberté en protégeant Zangzang.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala",
+      "regions/pandalousie": "Pandalousie",
+      "personnages/deesse-panda": "Déesse Pandawa"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/l-epopee-du-moine-pelerin.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Shun_Gokong"
+    ],
+    "references": [
+      "DOFUS · PNJ 5724",
+      "Texte FR 872762, 872782, 872783…"
+    ],
+    "related": [
+      "wujinsha",
+      "zangzang"
+    ]
+  },
+  {
+    "id": "shwarz-smisse",
+    "letter": "S",
+    "title": "Shwarz Smisse",
+    "aliases": [
+      "Shwarz"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Shwarz Smisse s’empare de Rubilax lorsque sa famille dérobe les affaires de la Confrérie du Tofu. Tristepin tente de lui reprendre son arme à la fête de Peti. Lors d’un autre affrontement, Rubilax retient lui-même le bras du Roublard au moment où il s’apprête à frapper Tristepin.",
+    "links": {
+      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "personnages/rubilax": "Rubilax",
+      "personnages/tristepin": "Tristepin de Percedal",
+      "groupes/roublards": "Les Roublards"
+    },
+    "sources": [
+      "https://www.otakia.com/50691/produit/les-livres/livres/bayard-roman-wakfu-tome-2-le-repere-des-roublards-critique-test-analyse-resume/",
+      "https://www.otakia.com/55777/produit/les-livres/livres/roman-wakfu-tome-4-l-eau-et-la-glace-critique-test-analyse-resume/"
+    ]
+  },
+  {
+    "id": "siamwa-mekama",
+    "letter": "S",
+    "title": "Siamwa Mékama",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Siamwa Mékama veille sur la capitale de Sufokia. C’est dans la cité même que ce membre de clan accueille les visiteurs de la nation maritime.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/sufokia": "Sufokia"
+    },
+    "sources": [
+      "https://methodwakfu.com/bien-debuter/les-nations/",
+      "https://krosmoz.fandom.com/fr/wiki/Siamwa_M%C3%A9kama"
+    ],
+    "references": [
+      "WAKFU · content.7.4824, content.48.354"
+    ],
+    "related": [
+      "hugo-surlo"
+    ]
+  },
+  {
+    "id": "sindrya",
+    "letter": "S",
+    "title": "Sindrya",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Sindrya a perdu ses compagnons dans la pyramide de Tal Kasha. Réfugiée à la Cawotte ensablée, elle prépare avec l’aide de Bordegann un bateau pour rejoindre Saharach. Elle compte revenir avec des renforts et reprendre d’assaut la pyramide. Son aide s’avère aussi précieuse pour rendre son pouvoir au Dofus Ivoire.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-wabbits": "Île des Wabbits",
+      "personnages/tal-kasha": "Tal Kasha",
+      "personnages/bordegann": "Bordegann",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ile-des-wabbits/",
+      "https://methodwakfu.com/quetes/annexes/quetes-dofus-primordiaux/"
+    ],
+    "references": [
+      "WAKFU · content.7.5546"
+    ],
+    "related": [
+      "dofus-ivoire"
+    ]
+  },
+  {
+    "id": "skar",
+    "letter": "S",
+    "title": "Skar",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Skar est le demi-frère de Kalinka, surnommée Kali. Ils grandissent ensemble à l’orphelinat des Sacrieurs, où les autres pensionnaires rejettent la jeune fille. Skar est l’une des rares personnes à qui elle accepte de parler.",
+    "links": {
+      "personnages/kali": "Kali",
+      "groupes/sacrieurs": "Les Sacrieurs"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/Skar"
+    ]
+  },
+  {
+    "id": "skwal-bator",
+    "letter": "S",
+    "title": "Skwal Bator",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Skwal Bator est un chef pirate qui retient Pleydo en otage. Sous la menace, Nubila, la sœur du prisonnier, utilise ses dons de métamorphe pour détourner les navires. Les compagnons de Yugo retournent le piège contre le pirate en soulevant les captifs de son bateau-prison.",
+    "links": {
+      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "personnages/yugo": "Yugo"
+    },
+    "sources": [
+      "https://www.otakia.com/62805/produit/les-livres/livres/roman-wakfu-tome-7-les-naufrageurs-critique-analyse-test-resume/",
+      "https://www.mollat.com/livres/1021416/christophe-lambert-wakfu-vol-7-les-naufrageurs"
+    ]
+  },
+  {
+    "id": "smisse-monde",
+    "letter": "S",
+    "title": "Smisse Monde",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Smisse Monde met à l’épreuve ceux qui veulent gagner la confiance des pirates de Sufokia. Après un duel d’insultes, les nouvelles recrues doivent récupérer auprès de Fafayou l’argent nécessaire pour soudoyer le bûcheron Fertilizator.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/sufokia": "Sufokia"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/"
+    ],
+    "references": [
+      "WAKFU · content.7.4877"
+    ]
+  },
+  {
+    "id": "soki",
+    "letter": "S",
+    "title": "Soki",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Soki est un Chacha d’Astrub épris d’une Chachatte rose. Pour l’impressionner, il lui fait croire qu’il a attrapé tout seul la Sousouris qu’un passant lui a rapportée.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/chacha-blues.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 4467",
+      "Texte FR 754782, 755294, 755288…"
+    ]
+  },
+  {
+    "id": "sonian",
+    "letter": "S",
+    "title": "Sonian",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Sonian a fondé une école de Roublards, le Sonian Smisse Institut. Appelé à la rescousse par les Smisse, il leur apporte une potion d’invisibilité. La famille peut ainsi tendre une embuscade aux compagnons de Tristepin venus reprendre Rubilax à Shwarz.",
+    "links": {
+      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "personnages/tristepin": "Tristepin de Percedal",
+      "personnages/rubilax": "Rubilax",
+      "groupes/roublards": "Les Roublards"
+    },
+    "sources": [
+      "https://www.otakia.com/55777/produit/les-livres/livres/roman-wakfu-tome-4-l-eau-et-la-glace-critique-test-analyse-resume/"
+    ],
+    "related": [
+      "messer-smisse",
+      "shwarz-smisse"
+    ],
+    "aliases": [
+      "Sonian Smisse"
+    ]
+  },
+  {
+    "id": "spice-dikoune",
+    "letter": "S",
+    "title": "Spice Dikoune",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Après l’arrêt des recherches sur la roche spectrale, Spice Dikoune est la dernière membre de l’équipe encore présente à Saharach. On peut la rencontrer à la banque du port de Sarakech.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/terres-mortes.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 3658",
+      "Texte FR 699158, 700128, 700137…"
+    ],
+    "related": [
+      "ray-deter"
+    ]
+  },
+  {
+    "id": "spriggiss",
+    "letter": "S",
+    "title": "Spriggiss",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Spriggiss est un vieil Homme-poisson de la Prison Maritime d’Ereboria. Après l’attaque d’un navire, il étudie les indices recueillis dans l’épave. Il soupçonne les assaillants de vouloir se venger des Douziens plutôt que de défendre leur territoire.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ereboria": "Ereboria"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/annexes/quetes-ereboria-mdc/"
+    ],
+    "references": [
+      "WAKFU · content.7.5410, content.48.421"
+    ]
+  },
+  {
+    "id": "stak",
+    "letter": "S",
+    "title": "Stak",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Vulkania, Stak doit interrompre son activité de surf lorsque toutes ses planches sont retrouvées trouées. Il cherche de la gomme Rabalam et une pierre ponce pour les remettre en état.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/vulkania": "Archipel de Vulkania"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/savez-vous-boucher-les-trous.html",
+      "https://krosmoz.fandom.com/fr/wiki/Stak"
+    ],
+    "references": [
+      "DOFUS · PNJ 1449",
+      "Texte FR 18912, 15083, 11543…"
+    ],
+    "related": [
+      "regisse-kardestin"
+    ]
+  },
+  {
+    "id": "stella",
+    "letter": "S",
+    "title": "Stella",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au cimetière d’Astrub, Stella demande à un Bellaphone de la lignée de Grougalorasalar de l’aider à retrouver le fantôme de Rocky, son Chienchien disparu depuis plusieurs mois.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub",
+      "personnages/grougalorasalar": "Grougalorasalar"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/patt-patrouille.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 8083",
+      "Texte FR 1227829, 1233930, 1205986…"
+    ]
+  },
+  {
+    "id": "sthulhu",
+    "letter": "S",
+    "title": "Sthulhu",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Sthulhu supervise une partie reculée de la Shukrute où débouche le portail ouvert par Arh Kayuh. Il en dissimule l’existence à Rushu en échange d’un divertissement pour les démons. Arh Kayuh leur envoie des aventuriers par ce même passage.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/shukrute": "Shukrute",
+      "personnages/rushu": "Rushu"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-5/",
+      "https://krosmoz.fandom.com/fr/wiki/Sthulhu"
+    ],
+    "references": [
+      "WAKFU · content.7.2987, content.48.233"
+    ]
+  },
+  {
+    "id": "stok",
+    "letter": "S",
+    "title": "Stok",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Vulkania, Stok se méfie des analyses de Régisse Kardestin. Il ne consent à fournir un échantillon qu’après avoir obtenu du sel concassé pour préparer le Plimok.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/vulkania": "Archipel de Vulkania"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/ccedila-manque-de-sel.html",
+      "https://krosmoz.fandom.com/fr/wiki/Stok"
+    ],
+    "references": [
+      "DOFUS · PNJ 1448",
+      "Texte FR 15085, 15104, 12194…"
+    ],
+    "related": [
+      "regisse-kardestin"
+    ]
+  },
+  {
+    "id": "sukko",
+    "letter": "S",
+    "title": "Sukko",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Chef des Roublards du Sud, Sukko défie Kouto Smisse pour lui ravir le titre de roi des Roublards. Il choisit deux des meilleurs guerriers de son clan, Kaniff et Bazalt, pour défendre ses couleurs dans l’arène de Bonta.",
+    "links": {
+      "histoire/remington": "Remington",
+      "personnages/kouto-smisse": "Kouto Smisse",
+      "groupes/roublards": "Les Roublards"
+    },
+    "sources": [
+      "https://www.otakia.com/44182/produit/comics/remington-numero-9-wakfu-critique-analyse-resume-anecdotes/"
+    ]
+  },
+  {
+    "id": "sylvenor",
+    "letter": "S",
+    "title": "Sylvenor",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Sylvenor a fondé une petite guilde avec Félix. C’est Khida qui révèle leur association lorsqu’elle reconnaît le journal de Félix parmi les vestiges retrouvés sur l’île des Brumes.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-des-brumes": "Île des Brumes"
+    },
+    "references": [
+      "WAKFU · content.75.6964"
+    ]
+  },
+  {
+    "id": "takeono",
+    "letter": "T",
+    "title": "Takeono",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À l’atelier des bûcherons de Pandala, Takeono explique que la contremaîtresse Kykori s’est absentée pour chercher une solution aux attaques des créatures et des esprits de la forêt.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/sous-le-bois-de-sa-colere.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 5671",
+      "Texte FR 841185, 841860, 841184…"
+    ],
+    "related": [
+      "vusi"
+    ]
+  },
+  {
+    "id": "tanu",
+    "letter": "T",
+    "title": "Tanu",
+    "aliases": [
+      "Esprit du Roc"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Tanu est l’esprit du Roc de Terrdala. Quand les cinq grands esprits débattent du sort des Pandaliens, l’idée qu’une œuvre puisse survivre à l’artiste qui l’a créée le persuade de leur laisser une chance.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/deux-souffles-une-inspiration.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6007",
+      "Texte FR 877304, 877305, 877319…"
+    ],
+    "related": [
+      "tensojobo",
+      "wapishikami"
+    ]
+  },
+  {
+    "id": "tarak-nofobe",
+    "letter": "T",
+    "title": "Tarak Nofobe",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Tarak Nofobe est un membre de clan du royaume Sadida qui a une peur panique des Araknes. La seule pensée de les croiser lui interdit de traverser les collines dont elles ont pris possession.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/royaume-sadida": "Royaume Sadida"
+    },
+    "sources": [
+      "https://wakfu.wiki.gg/wiki/Web-Entangled_Hill",
+      "https://krosmoz.fandom.com/fr/wiki/Tarak_Nofobe"
+    ],
+    "references": [
+      "WAKFU · content.75.4774, content.48.382, content.7.5141"
+    ]
+  },
+  {
+    "id": "tassa-ivy",
+    "letter": "T",
+    "title": "Tassa Ivy",
+    "aliases": [
+      "Tassa"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Tassa Ivy se lie d’amitié avec Brumen Tinctorias après que l’alchimiste a rendu la vie à son Chacha. À l’auberge, elle prend sa défense devant Dida et lui raconte combien Brumen reste marqué par la mort de Sacha.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster — Brumen Tinctorias",
+      "personnages/brumen-tinctorias": "Brumen Tinctorias"
+    },
+    "sources": [
+      "https://www.otakia.com/29334/produit/bd/dofus-monster-tome-6-brumen-tinctorias/",
+      "https://krosmoz.fandom.com/fr/wiki/Tassa"
+    ],
+    "references": [
+      "DOFUS · PNJ 1410",
+      "Texte FR 12378, 483519, 1063964…"
+    ],
+    "related": [
+      "yzua-le-suspect"
+    ]
+  },
+  {
+    "id": "tati-hacheum",
+    "letter": "T",
+    "title": "Tati Hacheum",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Tati Hacheum forme les bijoutiers, les maroquiniers et les tailleurs d’Astrub. Elle compte parmi les artisans auxquels les mercenaires rendent visite pour percevoir la taxe de participation demandée par Pépé Pâle.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://methodwakfu.com/artisanat/les-metiers/",
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-astrub/"
+    ],
+    "references": [
+      "WAKFU · content.7.2777"
+    ],
+    "related": [
+      "contremaitre-piokito",
+      "pepe-pale",
+      "ziva-lefere"
+    ]
+  },
+  {
+    "id": "teihourra",
+    "letter": "T",
+    "title": "Teihourra",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Teihourra a survécu plusieurs mois dans la jungle alors qu’il n’avait que six ans. Devenu candidat à Kokokolantha, il espère remporter le jeu pour ouvrir une Miam-Charrette et parcourir le Monde des Douze en cuisinant pour les aventuriers.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "references": [
+      "WAKFU · content.75.4461, content.75.4462, content.7.4856"
+    ],
+    "related": [
+      "didier-grognard"
+    ]
+  },
+  {
+    "id": "tenoklok",
+    "letter": "T",
+    "title": "Tenoklok",
+    "aliases": [
+      "Capitaine Tenoklok"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Tenoklok est un capitaine pirate qui impose sa volonté à ses marins à grands coups de marteau. À bord de son navire, Moon et les autres singes de sa tribu sont enfermés dans une cage. Moon dérobe les clés au marin Kaponor, s’évade et s’empare du marteau magique du capitaine.",
+    "links": {
+      "histoire/dofus-monster-moon": "Dofus Monster — Moon",
+      "personnages/moon": "Moon",
+      "regions/ile-moon": "Île de Moon"
+    },
+    "sources": [
+      "https://www.planetebd.com/manga/ankama/dofus-monster/dofus-monster-t12/28459.html"
+    ]
+  },
+  {
+    "id": "tensojobo",
+    "letter": "T",
+    "title": "Tensojobo",
+    "aliases": [
+      "Esprit du Vent"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Tensojobo, l’esprit du Vent d’Aerdala, expose aux mortels la question qui divise les grands esprits de Pandala. Alors que certains envisagent de soustraire l’île à l’influence de ses habitants, il est le premier à se prononcer en faveur d’un sursis.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/deux-souffles-une-inspiration.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6006",
+      "Texte FR 877188, 877216, 877231…"
+    ],
+    "related": [
+      "wapishikami"
+    ]
+  },
+  {
+    "id": "ternette-nhin",
+    "letter": "T",
+    "title": "Ternette Nhin",
+    "aliases": [
+      "Ternette"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Maire du village d’Incarnam, Ternette appartient à la famille Nhin. Elle accueille les âmes nouvellement incarnées, leur fait découvrir l’île céleste et les adresse à Fécaline la Sage pour entendre l’histoire des Dofus.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/incarnam": "Incarnam"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/le-village-dans-les-nuages.html",
+      "https://krosmoz.fandom.com/fr/wiki/Ternette_Nhin"
+    ],
+    "references": [
+      "DOFUS · PNJ 2905",
+      "Texte FR 588746, 838498, 541755…"
+    ],
+    "related": [
+      "xelora-fistol"
+    ]
+  },
+  {
+    "id": "thalos-kyarrelmne",
+    "letter": "T",
+    "title": "Thalos-Kyarrelmne",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Thalos-Kyarrelmne a déjà mis en déroute Karn, le chasseur qui convoite les dragons protégés par Coqueline. Lorsque Karn revient à la charge, les alliés de Coqueline doivent à leur tour survivre aux assauts de Thalos-Kyarrelmne.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "personnages/karn": "Karn",
+      "personnages/coqueline": "Coqueline"
+    },
+    "references": [
+      "WAKFU · content.75.6952, content.64.11461, content.7.5770"
+    ]
+  },
+  {
+    "id": "thomas-coque",
+    "letter": "T",
+    "title": "Thomas Coque",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Vulkania, Thomas Coque organise une collecte estivale de coquillages pour les vacanciers qui parcourent les plages de l’archipel.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/vulkania": "Archipel de Vulkania"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/cueillette-estivale.html",
+      "https://krosmoz.fandom.com/fr/wiki/Thomas_Coque"
+    ],
+    "references": [
+      "DOFUS · PNJ 1460",
+      "Texte FR 10875, 116313, 354462…"
+    ]
+  },
+  {
+    "id": "thomass-edwindu",
+    "letter": "T",
+    "title": "Thomass Edwindu",
+    "aliases": [
+      "Thomas Edwindu"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Thomass Edwindu est le maître des équipements de l’École d’Huppermagie. Ki-Adi-Dedir-Ardi lui envoie les élèves qui doivent s’armer pour la suite de leur enquête. Il leur fait notamment résoudre un taquin en forme d’épée.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "groupes/huppermages": "Les Huppermages"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ecole-dhuppermagie/"
+    ],
+    "references": [
+      "WAKFU · content.7.3917"
+    ]
+  },
+  {
+    "id": "tokie-walker",
+    "letter": "T",
+    "title": "Tokie Walker",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À Saharach, Tokie Walker se voit confier la garde d’Osmane Ittou à l’issue de l’enquête sur les vols de familiers. Il explique à ceux qui l’ont capturé ce que risque le voleur.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/desert-de-revanche.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 3605",
+      "Texte FR 697482, 714550, 695468…"
+    ]
+  },
+  {
+    "id": "tolot",
+    "letter": "T",
+    "title": "Tolot",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Tolot est le capitaine du Real Boitar. Il reproche à Ruel Stroud d’avoir abandonné son équipe dix ans plus tôt pour devenir chasseur de primes. Depuis la mort d’Aleb, il a perdu tout espoir de victoire. Ruel lui propose de revenir sur le terrain avec Yugo et Tristepin.",
+    "links": {
+      "histoire/wakfu-saison-1": "Wakfu — Saison 1",
+      "personnages/ruel-stroud": "Ruel Stroud",
+      "personnages/yugo": "Yugo",
+      "personnages/tristepin": "Tristepin de Percedal"
+    },
+    "sources": [
+      "https://www.otakia.com/8739/produit/serie-tv/serie-tv-danimation/wakfu-episode-10-lenfer-du-boufbowl-partie-1-resume/"
+    ],
+    "related": [
+      "boufbowl"
+    ]
+  },
+  {
+    "id": "tom-hate",
+    "letter": "T",
+    "title": "Tom Hâte",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Tom Hâte est le chef de clan des Champs Dévastés de l’île des Wabbits. Informé de la défaite du maître cuisinier Potofeu, il figure ensuite parmi les invités au conseil diplomatique du Wa Wabbit.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "personnages/wa-wabbit": "Wa Wabbit"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ile-des-wabbits/"
+    ],
+    "references": [
+      "WAKFU · content.7.5538, content.48.431, content.159.7434"
+    ],
+    "related": [
+      "loi-lenald"
+    ]
+  },
+  {
+    "id": "tonam-etamwa",
+    "letter": "T",
+    "title": "Tonam Etamwa",
+    "aliases": [
+      "Esprit de Tonam Etamwa",
+      "Esprit torturé de Tonam Etamwa",
+      "Esprit apaisé de Tonam Etamwa"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le chaman Tonam Etamwa a révélé au shogun Tofugawa une vision de son avenir. Après sa mort, son esprit erre sur Grobe jusqu’à ce que son nom soit gravé sur une tombe. Apaisé, il dévoile la cachette de son grimoire dans la bibliothèque de Pandala.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala",
+      "personnages/dark-vlad": "Dark Vlad"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/requiem-pour-un-yokai.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 2219, 5840, 5927",
+      "Texte FR 376356, 376357, 376359…"
+    ],
+    "related": [
+      "nasumara"
+    ]
+  },
+  {
+    "id": "tovak",
+    "letter": "T",
+    "title": "Tovak",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Tovak est le meilleur pisteur de Verna. Lorsque sa clochette est dérobée, Verna oriente les volontaires vers lui pour retrouver la trace du voleur.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "groupes/ouginaks": "Les Ouginaks"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/Tovak"
+    ],
+    "references": [
+      "WAKFU · content.63.3881, content.7.4550"
+    ],
+    "related": [
+      "verna"
+    ]
+  },
+  {
+    "id": "ulette-tayme",
+    "letter": "U",
+    "title": "Ulette Tayme",
+    "aliases": [
+      "Ulette"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ulette Tayme rencontre Dodge autour d’une partie de poker dont elle remporte la mise. L’Écaflip la défend contre les Roublards d’Ewesson Smisse et devient son compagnon. Son goût du jeu finit pourtant par les séparer lorsque, au terme d’une partie perdue par Dodge, Homar Chérif réduit Ulette en esclavage.",
+    "links": {
+      "histoire/dofus-manga": "Dofus — Manga",
+      "personnages/dodge": "Dodge"
+    },
+    "sources": [
+      "https://www.otakia.com/t/ulette/",
+      "https://krosmoz.fandom.com/fr/wiki/Ulette"
+    ]
+  },
+  {
+    "id": "ullu",
+    "letter": "U",
+    "title": "Ullu",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Les appels d’Ullu lancent l’expédition vers le mont Zinit. Ce guide qui apparaît sur un écran ailé connaît les coursives du vaisseau enfoui dans la montagne. Lorsque le passage est condamné, c’est encore lui qui oriente les explorateurs vers les archives du vaisseau, dans le passé.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/mont-zinit": "Mont Zinit",
+      "personnages/ogrest": "Ogrest"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/zinit-deuxieme-partie/",
+      "https://methodwakfu.com/quetes/principales/plage-zinit/",
+      "https://wakfu.jeuxonline.info/actualite/35378/mont-zinit-chapitre-2-bientot-disponible"
+    ],
+    "references": [
+      "WAKFU · content.7.4274"
+    ]
+  },
+  {
+    "id": "van-der-lonrifle",
+    "letter": "V",
+    "title": "Van der Lonrifle",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Van der Lonrifle délivre des certificats aux aventuriers qui ont mené à bien un contrat de la Guilde des Chasseurs. Encre Noire peut également leur remettre le même justificatif.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "sources": [
+      "https://krosmoz.fandom.com/fr/wiki/Van_der_Lonrifle"
+    ],
+    "references": [
+      "WAKFU · content.64.8268, content.7.2786"
+    ]
+  },
+  {
+    "id": "verna",
+    "letter": "V",
+    "title": "Verna",
+    "aliases": [
+      "Verna l’Imperturbable"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Verna l’Imperturbable accueille les visiteurs au campement ouginak de Saharach. Lorsqu’on lui dérobe une clochette à laquelle elle tient beaucoup, elle confie les recherches à son meilleur pisteur, Tovak.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/saharach": "Saharach"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/arc-narratif-ouginak/"
+    ],
+    "references": [
+      "WAKFU · content.159.7455"
+    ]
+  },
+  {
+    "id": "vicks-vapoloume",
+    "letter": "V",
+    "title": "Vicks Vapoloume",
+    "aliases": [
+      "Vicks"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Vicks Vapoloume est un vampire qui cherche à guérir son épouse Alizé. Kouto Smisse lui promet un élixir en échange de Maskemane, dont il a déjà confié la capture à Farow et à ses complices. Vicks se lance à la poursuite des mercenaires pour leur enlever le Zobal.",
+    "links": {
+      "histoire/maskemane": "Maskemane",
+      "personnages/kouto-smisse": "Kouto Smisse"
+    },
+    "sources": [
+      "https://www.otakia.com/46804/produit/bd/maskemane-arc-1-wakfu-zobal-test-critique-analyse-ankama/"
+    ]
+  },
+  {
+    "id": "vieux-joe",
+    "letter": "V",
+    "title": "Vieux Joe",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Le Vieux Joe est un fermier des Champs qui chantent, en Amakna. À l’approche du concours agricole, sa Moogrr disparaît. Les mercenaires examinent la clôture brisée, le fourrage et les empreintes avant d’interroger les autres participants.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/amakna": "Amakna"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-amakna/"
+    ],
+    "references": [
+      "WAKFU · content.7.4771"
+    ]
+  },
+  {
+    "id": "viggo",
+    "letter": "V",
+    "title": "Viggö",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Viggö assure les livraisons de vivres d’Albuera aux Nimbos d’Ereboria. Un jour, il revient les mains vides, poursuivi par des visions de Morts-Brûlés. Les Marteaux-Aigris affirment n’avoir rien reçu.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/archipel-valonia": "Archipel de Valonia"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/un-evenement-inattendu.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6845",
+      "Texte FR 978493, 978494, 973591…"
+    ],
+    "related": [
+      "vitkour-pied-vif"
+    ]
+  },
+  {
+    "id": "vilelangue-labouche",
+    "letter": "V",
+    "title": "Vilelangue Labouche",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Vilelangue Labouche connaît les petites habitudes des gardes de l’usine de Sidimote. Pour quelques kamas, il livre aux intrus des commérages qui leur permettent de choisir entre la ruse, la séduction et la corruption.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/landes-sidimote": "Landes de Sidimote"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/brakmar/",
+      "https://krosmoz.fandom.com/fr/wiki/Vilelangue_Labouche"
+    ],
+    "references": [
+      "WAKFU · content.7.4044"
+    ]
+  },
+  {
+    "id": "vilenya",
+    "letter": "V",
+    "title": "Vilenya",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Vilenya est une adversaire des apprentis de l’École d’Huppermagie. Un emblème récompense ceux qui l’ont affrontée et une peluche à son effigie perpétue son souvenir.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "groupes/huppermages": "Les Huppermages"
+    },
+    "references": [
+      "WAKFU · content.16.20051, content.7.3926, content.16.22115"
+    ]
+  },
+  {
+    "id": "vilppu-rhin",
+    "letter": "V",
+    "title": "Vilppu Rhin",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À l’entrée de Srambad, Vilppu Rhin avertit l’émissaire d’Amayiro que l’archevêque Erazal a renforcé les défenses de son repaire. Il lui recommande de consulter Euph le Nécromant avant de tenter de s’y introduire.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/srambad": "Srambad",
+      "personnages/amayiro": "Amayiro"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/l-exorciste.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 4118",
+      "Texte FR 733891, 733892"
+    ]
+  },
+  {
+    "id": "vincenza-perrugio",
+    "letter": "V",
+    "title": "Vincenza Perrugio",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Vincenza Perrugio dirige la Guilde des Vides-greniers de Srambad. Elle signe les contrats d’extraction mobilière qui autorisent ses agents à s’emparer des biens d’autrui.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/srambad": "Srambad"
+    },
+    "references": [
+      "WAKFU · content.67.776, content.7.3111"
+    ]
+  },
+  {
+    "id": "viscere",
+    "letter": "V",
+    "title": "Viscère",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Viscère est le membre de clan de la capitale de Brâkmar. Pendant l’Éliocalypse, les enquêteurs à la recherche du comte Harebourg le consultent avant de se rendre dans le bureau de Charles-Aigri à Sidimote.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/brakmar": "Brâkmar",
+      "personnages/comte-harebourg": "Comte Harebourg"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-2/",
+      "https://methodwakfu.com/bien-debuter/les-nations/",
+      "https://krosmoz.fandom.com/fr/wiki/Visc%C3%A8re"
+    ],
+    "references": [
+      "WAKFU · content.7.4815, content.48.355"
+    ],
+    "related": [
+      "charles-aigri-de-la-vileardente"
+    ]
+  },
+  {
+    "id": "vitkour-pied-vif",
+    "letter": "V",
+    "title": "Vitkour Pied-Vif",
+    "aliases": [
+      "Vitkour"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Vitkour Pied-Vif est un Nimbos du clan Barbe-Monde engagé dans l’expédition de Barbéryl Clochecuivre. Désireux de rentrer chez lui, il croit Malva lorsqu’elle lui assure qu’un conflit avec Albuera obligera leur cheffe à renoncer à son trésor.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/ereboria": "Ereboria"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-fin-des-maningances.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6849",
+      "Texte FR 974333, 977075, 977278…"
+    ],
+    "related": [
+      "barberyl-clochecuivre"
+    ]
+  },
+  {
+    "id": "volubilis",
+    "letter": "V",
+    "title": "Volubilis",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Un mystérieux pouvoir retient Volubilis sur l’île des Bellaphones. Bien qu’elle soit elle-même une Bellaphone, elle s’oppose aux trois sœurs qui ensorcellent les visiteurs. Elle offre à son allié un nénufar protecteur et lui demande de retrouver l’accès à un temple caché.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "groupes/bellaphones": "Les Bellaphones"
+    },
+    "references": [
+      "WAKFU · content.75.7488, content.75.7492, content.75.7493, content.64.11789, content.7.5928, content.48.446"
+    ]
+  },
+  {
+    "id": "vusi",
+    "letter": "V",
+    "title": "Vusi",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À l’entrée de la bambusaie de Damadrya, Vusi explique pourquoi les bûcherons se tiennent à l’écart depuis la colère de l’esprit du Bois. Il facilite la rencontre avec la gardienne des lieux.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/sous-le-bois-de-sa-colere.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 5601",
+      "Texte FR 841883, 841908, 841902…"
+    ],
+    "related": [
+      "wapishikami"
+    ]
+  },
+  {
+    "id": "wally-elconom",
+    "letter": "W",
+    "title": "Wally Elconom",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Auteur de récits de voyage sur les contrées du Monde des Douze, Wally Elconom fait connaître ses travaux en Amakna, où il confie une mission autour du manuscrit de Terra Cogita.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/amakna": "Amakna"
+    },
+    "sources": [
+      "https://dofus-rp.fandom.com/fr/wiki/Wally_Elconom",
+      "https://krosmoz.fandom.com/fr/wiki/Wally_Elconom"
+    ],
+    "references": [
+      "DOFUS · PNJ 447",
+      "Texte FR 420785, 394785, 18405…"
+    ]
+  },
+  {
+    "id": "wanald-le-sage-lenald",
+    "letter": "W",
+    "title": "Wanald le Sage Lenald",
+    "aliases": [
+      "Wanald"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Wanald vit sur l’île des Wabbits. Il apprend aux visiteurs venus chercher Ronald, le sage de Pandala, que celui-ci s’est aventuré dans les souterrains de l’île à la recherche d’informations sur le Dofus Cawotte.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/ile-wabbits": "Île des Wabbits"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/un-sage-parmi-les-sages.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 640",
+      "Texte FR 838884, 393733, 296494…"
+    ],
+    "related": [
+      "dofus-cawotte"
+    ]
+  },
+  {
+    "id": "wapishikami",
+    "letter": "W",
+    "title": "Wapishikami",
+    "aliases": [
+      "Esprit du Bois"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Wapishikami est l’esprit du Bois de Plantala. La surexploitation de la bambusaie de Damadrya a nourri sa colère. Des cinq grands esprits de Pandala, il est le seul à refuser d’accorder un sursis aux habitants de l’île.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/deux-souffles-une-inspiration.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6008, 6009",
+      "Texte FR 877245, 877246, 877250…"
+    ]
+  },
+  {
+    "id": "weine-wabbit",
+    "letter": "W",
+    "title": "Weine Wabbit",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "La Weine Wabbit règne sur le territoire wabbit depuis la Fowtewesse Woyale. Sa garde protège le palais et nul ne peut approcher le Wa sans lui prouver sa loyauté. L’une de ses exigences conduit à solliciter le Loi Lenald pour presser une Cawotte pwemium.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-wabbits": "Île des Wabbits"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/principales/ile-des-wabbits/"
+    ],
+    "references": [
+      "WAKFU · content.7.5539, content.48.434"
+    ]
+  },
+  {
+    "id": "wendy",
+    "letter": "W",
+    "title": "Wendy",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Wendy étudie à l’école de magie de Grilembore avec Fuli et Pym Éoliath, qui est amoureux d’elle. Sur l’ordre de Minuit, Léthaline enlève Wendy pour obliger Pym à la suivre dans l’Hormonde. Pour espérer retrouver son amie, le jeune Sacrieur doit se faire une place dans l’Arena.",
+    "links": {
+      "histoire/dofus-arena-manga": "DOFUS Arena — Manga",
+      "personnages/pym-eoliath": "Pym Eoliath",
+      "personnages/lethaline-sigisbul": "Léthaline Sigisbul",
+      "personnages/minuit": "Minuit"
+    },
+    "sources": [
+      "https://www.ankama-shop.com/fr/dofus/152-dofus-arena-tome-4.html"
+    ]
+  },
+  {
+    "id": "woundir",
+    "letter": "W",
+    "title": "Woundir",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Woundir est le capitaine de l’équipe rouge de Kokokolantha, sur la dune Kane. Avant les épreuves d’immunité contre l’équipe jaune de Kokoumba, ses recrues doivent participer aux corvées du camp.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "sources": [
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/"
+    ],
+    "references": [
+      "WAKFU · content.7.4854"
+    ]
+  },
+  {
+    "id": "wujinsha",
+    "letter": "W",
+    "title": "Wujinsha",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Wujinsha est un Yokai qui préfère effrayer les intrus pour éviter de les blesser. Avec Shun Gokong, il reconstitue les caractères gravés sur les parois d’une grotte et découvre une piste vers la Pandalousie.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandalousie": "Pandalousie"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/l-epopee-du-moine-pelerin.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 5942",
+      "Texte FR 881295, 881294, 874203…"
+    ],
+    "related": [
+      "zangzang",
+      "zhuba-jin"
+    ]
+  },
+  {
+    "id": "wulan",
+    "letter": "W",
+    "title": "Wulan",
+    "aliases": [
+      "Général Wulan"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Général au service de la Daimya Hikomi, Wulan rejoint les samouraïs du palais de bambou lorsqu’un piège menace la souveraine en pleine quête du Dofus Tacheté.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/deux-souffles-une-inspiration.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Wulan"
+    ],
+    "references": [
+      "DOFUS · PNJ 6110",
+      "Texte FR 877721, 877724, 902708…"
+    ],
+    "related": [
+      "dofus-tachete"
+    ]
+  },
+  {
+    "id": "xelora-fistol",
+    "letter": "X",
+    "title": "Xélora Fistol",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Au Zaap des Pâturages d’Incarnam, Xélora Fistol explique aux nouvelles âmes le fonctionnement de ces portails magiques. Ternette Nhin lui adresse les visiteurs désireux de parcourir l’île.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/incarnam": "Incarnam"
+    },
+    "sources": [
+      "https://teckium.fr/quetes-dofus/quete/1639-transport-peu-commun/?dofus=19629",
+      "https://krosmoz.fandom.com/fr/wiki/X%C3%A9lora_Fistol"
+    ],
+    "references": [
+      "DOFUS · PNJ 2882",
+      "Texte FR 541145, 943529, 541151…"
+    ]
+  },
+  {
+    "id": "xitebaflardro",
+    "letter": "X",
+    "title": "Xitébaflardro",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Xitébaflardro est le propriétaire du bateau dont la cale abrite un mystérieux inconnu repêché au large d’Ereboria. La découverte de cet Énutrof amnésique marque le début de l’enquête sur les crimes d’Aligias.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ereboria": "Ereboria"
+    },
+    "references": [
+      "WAKFU · content.64.11685, content.7.5902, content.64.11687"
+    ]
+  },
+  {
+    "id": "yau-lo",
+    "letter": "Y",
+    "title": "Yau Lô",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Yau Lô est le trésorier du Comptoir des mercenaires. Sa disparition inquiète tout particulièrement les employés qui attendent leur paie. Sur le bas flanc du mont Zinit, une explosion qu’il a provoquée propulse Ruel au loin et fait pleuvoir des Phorreurs sur la montagne.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/mont-zinit": "Mont Zinit",
+      "personnages/ruel-stroud": "Ruel Stroud"
+    },
+    "references": [
+      "WAKFU · content.63.3327, content.63.3328, content.63.3329, content.63.3330, content.7.4323"
+    ]
+  },
+  {
+    "id": "ynaklab",
+    "letter": "Y",
+    "title": "Ynaklab",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ynaklab est un ministre de Bonta aperçu en compagnie d’un Xélor pendant l’Éliocalypse. Géror Jugnol organise une entrevue nocturne pour que le ministre révèle aux enquêteurs ce qu’il sait du passage de l’inconnu dans la cité.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/bonta": "Bonta"
+    },
+    "references": [
+      "WAKFU · content.75.4738, content.64.9756"
+    ]
+  },
+  {
+    "id": "yova-etna",
+    "letter": "Y",
+    "title": "Yova Etna",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Sous sa tente à la Foire du Trool, la voyante Yova Etna prédit quelle attraction sera la plus favorable à chaque visiteur. Selon la prédiction, la chance peut lui sourire à la course de larves ou à la pêche aux Koinkoins.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/foire-du-trool": "Foire du Trool"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-foire-du-trool.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 393",
+      "Texte FR 1100239, 670381, 670332…"
+    ]
+  },
+  {
+    "id": "yvain-dykt",
+    "letter": "Y",
+    "title": "Yvain Dykt",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À la Tour du Conseil, Yvain Dykt évalue les candidats à l’ordre des Chevaliers d’Astrub. Pour éprouver une recrue forgelance, il l’envoie seconder André Galaad dans une affaire de contrebande.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-routine-anodine-du-chevalier-citadin.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 6839",
+      "Texte FR 972039, 986576, 978649…"
+    ]
+  },
+  {
+    "id": "ywain",
+    "letter": "Y",
+    "title": "Ywain",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ywain doit se présenter en uniforme à la parade militaire de l’île des Wabbits. Avant de pouvoir défiler, il lui faut retrouver sa lance, son casque et son armure.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/ile-wabbits": "Île des Wabbits"
+    },
+    "references": [
+      "WAKFU · content.63.1478, content.64.2737, content.64.2743, content.64.2744, content.7.2585"
+    ]
+  },
+  {
+    "id": "yzua-le-suspect",
+    "letter": "Y",
+    "title": "Yzua le Suspect",
+    "aliases": [
+      "Yzua"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Yzua partage pendant deux ans la captivité de Brumen Tinctorias chez les Maciens. Les deux hommes s’évadent ensemble, puis se séparent lorsque Brumen entreprend de se venger. Yzua raconte leur histoire à Dida dans une auberge.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster — Brumen Tinctorias",
+      "personnages/brumen-tinctorias": "Brumen Tinctorias"
+    },
+    "sources": [
+      "https://www.otakia.com/29334/produit/bd/dofus-monster-tome-6-brumen-tinctorias/",
+      "https://krosmoz.fandom.com/fr/wiki/Yzua_le_suspect"
+    ],
+    "references": [
+      "DOFUS · PNJ 1409",
+      "Texte FR 427315, 16784, 483518"
+    ]
+  },
+  {
+    "id": "zangzang",
+    "letter": "Z",
+    "title": "Zangzang",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Guidé par les visions que lui envoie la déesse Pandawa, le moine Zangzang part à la recherche de la Pandalousie. Avec Shun Gokong, Zhuba Jin et Wujinsha, il retrouve le Grand Pouddah et choisit de rester auprès de lui pour suivre son enseignement.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala",
+      "regions/pandalousie": "Pandalousie",
+      "personnages/deesse-panda": "Déesse Pandawa"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/l-epopee-du-moine-pelerin.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 5718, 5719",
+      "Texte FR 881355, 897140, 872273…"
+    ],
+    "related": [
+      "zhuba-jin"
+    ]
+  },
+  {
+    "id": "zatoishwan",
+    "letter": "Z",
+    "title": "Zatoïshwan",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Maître de Daïgoro dans l’art du Pandawushu, Zatoïshwan est un Pandawa dont la tête est mise à prix par la milice. Les chasseurs de primes suivent sa trace jusqu’à Feudala, sur l’île de Pandala.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala",
+      "histoire/dofus-monster-zatoishwan": "Dofus Monster — Zatoïshwan",
+      "histoire/ogrest-episodes-36-a-43": "Ogrest — Épisodes 36 à 43",
+      "groupes/pandawas": "Les Pandawas"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/on-recherche-zatoishwan.html",
+      "https://dofus-rp.fandom.com/fr/wiki/Zato%C3%AFshwan"
+    ],
+    "references": [
+      "DOFUS · PNJ 689"
+    ]
+  },
+  {
+    "id": "zhoutan",
+    "letter": "Z",
+    "title": "Zhou’tan",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Zhou’tan a conçu un aspirateur capable de séparer un esprit de sa malédiction. Sur Grobe, il s’en sert pour délivrer le samouraï Minamoto Tsuneyoshi, mais le réservoir se fissure à la sortie du tombeau.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandala": "Pandala"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/ou-est-mon-samourai.html",
+      "https://krosmoz.fandom.com/fr/wiki/Zhou%27tan"
+    ],
+    "references": [
+      "DOFUS · PNJ 5860",
+      "Texte FR 857031, 857032, 856554…"
+    ]
+  },
+  {
+    "id": "zhuba-jin",
+    "letter": "Z",
+    "title": "Zhuba Jin",
+    "aliases": [
+      "Porcos pandalien"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Les Kwapas ont forcé Zhuba Jin à boire l’eau d’une source qui l’a changé en Porcos. Il se joint au pèlerinage de Zangzang dans l’espoir de retrouver son apparence et décide de suivre les enseignements du Grand Pouddah.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/pandalousie": "Pandalousie"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/l-epopee-du-moine-pelerin.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 5941",
+      "Texte FR 881280, 874167, 874412…"
+    ]
+  },
+  {
+    "id": "ziva-lefere",
+    "letter": "Z",
+    "title": "Ziva Lefére",
+    "aliases": [
+      "Ziva Lefère"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ziva Lefére enseigne l’ébénisterie à Astrub. Comme Tati Hacheum, Piokito et le chef Bologno, elle verse aux mercenaires la taxe de participation réclamée par Pépé Pâle.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://methodwakfu.com/artisanat/les-metiers/",
+      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-astrub/"
+    ],
+    "references": [
+      "WAKFU · content.7.3272"
+    ],
+    "related": [
+      "chef-bologno",
+      "contremaitre-piokito",
+      "pepe-pale"
+    ]
+  },
+  {
+    "id": "zuhul-le-gardien",
+    "letter": "Z",
+    "title": "Zuhul le Gardien",
+    "aliases": [
+      "Zuhul",
+      "Gardien de la Source"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Zuhul est le Titan chargé de garder la Source. Pour priver le gardien de son énergie, les sœurs de Tiama ont sacrifié leur vie en érigeant cinq barrages. Leur destruction permet à Tiama de reprendre le contrôle de Zuhul.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "groupes/dragons-primordiaux": "Dragons Primordiaux"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/la-justice-est-aveugle.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 8093",
+      "Texte FR 1231751, 1234564"
+    ],
+    "related": [
+      "tiama"
+    ]
+  },
+  {
+    "id": "maitre-bolet-lorose",
+    "letter": "M",
+    "title": "Maître Bolet (L’Île de Lorose)",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Maître Bolet raconte à Jeanjean et à ses compagnons l’histoire de Lorose, une île dont on a perdu la trace depuis l’âge des Dofus. Son récit pousse le Iop, Pedili et le chien fantôme à partir à sa recherche.",
+    "links": {
+      "histoire/wakfu-ile-de-lorose": "Wakfu Nébuleuse — L’Île de Lorose"
+    },
+    "sources": [
+      "https://www.bdtheque.com/series/10536/l-ile-de-lorose",
+      "https://scrin.is/fr/series/148593-wakfu-nebuleuses"
+    ]
+  },
+  {
+    "id": "youki",
+    "letter": "Y",
+    "title": "Youki",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Youki est le capitaine des Siamwa Lékama. Quand les Assassin’s Bworks l’aplatissent au cours du quart de finale, Atilah Stroud se retrouve à court de remplaçants. Kriss la Krass fait alors ses débuts sur le terrain.",
+    "links": {
+      "histoire/boufbowl": "Boufbowl"
+    },
+    "sources": [
+      "https://www.planetebd.com/comics/ankama/boufbowl/boufbowl-t2/14075.html",
+      "https://www.otakia.com/34218/produit/comics/boufbowl-numero-2-critique-anecdote-resume/",
+      "https://www.fnac.com/livre-numerique/a19009840/Maxe-L-Hermenier-Wakfu-Heroes-Boufbowl-Tome-2"
+    ]
+  },
+  {
+    "id": "strig",
+    "letter": "S",
+    "title": "Strig",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Strig est la chouette qui accompagne Mériana. Toutes deux prêtent leur aide à la recrue des Kerubims partie sur les traces du Dark Vlad et du Dofus Émeraude.",
+    "links": {
+      "histoire/dofus-livres-jeux": "Dofus — Vous êtes maître du récit"
+    },
+    "sources": [
+      "https://www.otakia.com/55114/produit/les-livres/livres/dofus-tome-1-les-vents-d-emeraudes-critique-test-analyse-anecdotes/"
+    ]
+  },
+  {
+    "id": "ober-smisse",
+    "letter": "O",
+    "title": "Ober Smisse",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Ober Smisse commande l’un des dirigeables qui attaquent le navire de la Confrérie du Tofu. Passionné de taxidermie, il réserve un triste sort au petit Az. Les flèches glacées d’Évangelyne l’obligent à se poser sur une île, où Yugo et ses compagnons lui reprennent le Tofu et s’emparent de son appareil.",
+    "links": {
+      "histoire/wakfu-romans": "Wakfu — Les romans"
+    },
+    "sources": [
+      "https://www.otakia.com/50620/produit/les-livres/livres/bayard-roman-wakfu-tome-1-attaque-surprise-critique-test-analyse-resume/",
+      "https://www.otakia.com/50691/produit/les-livres/livres/bayard-roman-wakfu-tome-2-le-repere-des-roublards-critique-test-analyse-resume/"
+    ]
+  },
+  {
+    "id": "missiz-smisse",
+    "letter": "M",
+    "title": "Missiz Smisse",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Missiz Smisse organise avec Messer une vente aux enchères sur l’île Flottante. Parmi les lots figure le Havre-Sac volé à Ruel. Les deux Roublards comptent sur l’attachement de l’Enutrof à son bien pour faire tomber toute la Confrérie dans leur piège.",
+    "links": {
+      "histoire/wakfu-romans": "Wakfu — Les romans"
+    },
+    "sources": [
+      "https://www.mollat.com/livres/1021822/christophe-lambert-wakfu-vol-3-l-affaire-est-dans-le-sac",
+      "https://www.otakia.com/55352/produit/les-livres/livres/roman-wakfu-tome-3-l-affaire-est-dans-le-sac-critique-test-analyse-resume/"
     ]
   }
 ];

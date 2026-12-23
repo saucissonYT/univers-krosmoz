@@ -1181,6 +1181,7 @@ function getCharacterTexts(group) {
 }
 
 function repairAffinityPortraits(svg) {
+  const portraits = window.KROSMOZ.helpers.createImageLoader(loadAffinityPortrait);
   getCharacterGroups(svg).forEach((group) => {
     const texts = getCharacterTexts(group);
     const name = cleanLabel(texts[0]?.textContent || "");
@@ -1194,16 +1195,14 @@ function repairAffinityPortraits(svg) {
     }
 
     const icon = getAffinityIconForName(name);
-    const image = group.querySelector("image") ?? createSvgPortraitImage(group, name, icon);
+    const image = group.querySelector("image") ?? createSvgPortraitImage(group, name);
     if (!image) {
       return;
     }
 
     image.dataset.affinityName = name;
-    image.addEventListener("error", () => setMissingPortrait(image, "href"), { once: true });
-    image.setAttribute("href", icon);
-    image.setAttributeNS("http://www.w3.org/1999/xlink", "href", icon);
     alignSvgPortraitToCircle(group, image);
+    portraits.load(image, icon);
   });
 }
 
@@ -1263,7 +1262,7 @@ function ensureSvgPortraitClipPath(group, image, cx, cy, r) {
   return clipPath;
 }
 
-function createSvgPortraitImage(group, name, icon) {
+function createSvgPortraitImage(group, name) {
   const circles = Array.from(group.children).filter((child) => child.tagName?.toLowerCase() === "circle");
   const circle = circles[circles.length - 1] || null;
   if (!circle) {
@@ -1274,8 +1273,6 @@ function createSvgPortraitImage(group, name, icon) {
   const cy = Number(circle.getAttribute("cy") || 0);
   const r = Number(circle.getAttribute("r") || 48);
   const image = document.createElementNS("http://www.w3.org/2000/svg", "image");
-  image.setAttribute("href", icon);
-  image.setAttributeNS("http://www.w3.org/1999/xlink", "href", icon);
   image.setAttribute("x", String(cx - r));
   image.setAttribute("y", String(cy - r));
   image.setAttribute("width", String(r * 2));
@@ -1296,6 +1293,25 @@ function setMissingPortrait(image, attribute = "src") {
   if (attribute === "href") {
     image.removeAttributeNS("http://www.w3.org/1999/xlink", "href");
   }
+}
+
+// Les petits portraits et les emblèmes vectoriels peuvent être utilisés tels quels.
+// Les cartes HD ont une vignette carrée générée par tools/generate-affinity-thumbnails.mjs.
+function affinityThumbnail(source) {
+  return source.replace(/^\.\.\/\.\.\/assets\/(?!affinites\/)(.+\.webp)$/, "../../assets/affinites/miniatures/$1");
+}
+
+function loadAffinityPortrait(image, source, entry) {
+  const attribute = image.localName === "image" ? "href" : "src";
+  const pixels = (entry?.boundingClientRect.width || 0) * (window.devicePixelRatio || 1);
+  const url = pixels > 192 ? source : affinityThumbnail(source);
+  const original = () => {
+    image.addEventListener("error", () => setMissingPortrait(image, attribute), { once: true });
+    image.setAttribute(attribute, source);
+  };
+  if (url === source) return original();
+  image.addEventListener("error", original, { once: true });
+  image.setAttribute(attribute, url);
 }
 
 function setupAffinityTree(svg, select, reset, details) {
@@ -1562,6 +1578,8 @@ function setupAffinityCharacterDropdown(select) {
     return;
   }
 
+  const portraits = window.KROSMOZ.helpers.createImageLoader(loadAffinityPortrait);
+
   function closeMenu() {
     dropdown.classList.remove("is-open");
     toggle.setAttribute("aria-expanded", "false");
@@ -1587,10 +1605,8 @@ function setupAffinityCharacterDropdown(select) {
       }
       toggleIcon.replaceChildren();
       const image = document.createElement("img");
-      image.src = selectedIcon;
       image.alt = "";
-      image.loading = "lazy";
-      image.addEventListener("error", () => setMissingPortrait(image), { once: true });
+      loadAffinityPortrait(image, selectedIcon);
       toggleIcon.append(image);
     } else if (selected?.value) {
       toggleIcon?.remove();
@@ -1610,6 +1626,7 @@ function setupAffinityCharacterDropdown(select) {
   }
 
   function renderOptions() {
+    portraits.clear();
     menu.replaceChildren();
     Array.from(select.options).forEach((nativeOption) => {
       const option = document.createElement("button");
@@ -1623,10 +1640,8 @@ function setupAffinityCharacterDropdown(select) {
       iconWrap.className = "affinities-character-option-icon";
       if (icon) {
         const image = document.createElement("img");
-        image.src = icon;
         image.alt = "";
-        image.loading = "lazy";
-        image.addEventListener("error", () => setMissingPortrait(image), { once: true });
+        portraits.load(image, icon);
         iconWrap.append(image);
       } else {
         iconWrap.append(createQuestionIcon());
@@ -1924,10 +1939,9 @@ function createRelationIcon(name, panel, type) {
   button.addEventListener("click", () => selectAffinityByName(displayName, panel));
 
   const img = document.createElement("img");
-  img.src = icon;
   img.alt = "";
   img.loading = "lazy";
-  img.addEventListener("error", () => setMissingPortrait(img), { once: true });
+  loadAffinityPortrait(img, icon);
   button.append(img);
 
   const hoverName = document.createElement("span");
@@ -3105,6 +3119,7 @@ function slugify(value) {
 
 window.KrosmozAffinities = {
   sections: AFFINITY_SECTIONS,
+  loadPortrait: loadAffinityPortrait,
   getRelations(name) {
     return getAffinityRelations(name, []);
   },

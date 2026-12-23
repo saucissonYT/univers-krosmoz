@@ -93,7 +93,12 @@ try {
   for (const url of configured.sameDateOrder) {
     assert.ok(visibleUrls.has(url), `Fiche publiée visible : ${url}`);
   }
-  for (const url of ["/pages/personnages/blair", "/pages/groupes/trepasseurs"]) {
+  for (const url of [
+    "/pages/personnages/blair", "/pages/groupes/trepasseurs",
+    "/pages/personnages/manitou-zoth", "/pages/personnages/silas",
+    "/pages/histoire/boufbowl", "/pages/histoire/wakfu-les-larmes-de-sang",
+    "/pages/groupes/flaqueux", "/pages/groupes/flaqueux-biographie"
+  ]) {
     assert.ok(projectItems.some(item => item.url === url), `Fiche conservée : ${url}`);
     assert.ok(!visibleUrls.has(url), `Fiche exclue des nouveautés : ${url}`);
   }
@@ -101,7 +106,15 @@ try {
   for (const url of configured.excludedUrls.filter(url => url.startsWith("/pages/personnages/")).slice(0, 3)) await page(url.split("/").at(-1), "<h1>Petite mise à jour</h1>");
   for (const url of configured.sameDateOrder) await page(url.split("/").at(-1), `<h1>${url.split("/").at(-1)}</h1>`);
   const configuredItems = await scan(new Date("2026-11-22T10:00:00Z"));
-  assert.deepEqual(configuredItems.map((item) => item.url), configured.sameDateOrder);
+  const sheranSharm = ["welsh", "shedar", "annette", "canelle", "zabel"]
+    .map(name => `/pages/personnages/${name}-sheran-sharm`);
+  assert.deepEqual(configuredItems.map(item => item.url), sheranSharm);
+  await page("manitou-zoth", "<h1>Manitou Zoth</h1>");
+  assert.deepEqual((await scan(new Date("2026-12-23T10:00:00Z"))).map(item => item.url), sheranSharm,
+    "Le lot de décembre ne remplace pas la sélection Welsh & Shedar");
+  await page("apres-mise-a-jour", "<h1>Prochaine fiche</h1>");
+  assert.deepEqual((await scan(new Date("2026-12-24T10:00:00Z"))).map(item => item.url),
+    ["/pages/personnages/apres-mise-a-jour", ...sheranSharm.slice(0, 4)], "La sélection évolue à la publication suivante");
 
   // Exécuter le script navigateur réel sans serveur ni navigateur.
   const source = await readFile(new URL("../scripts/latest-fiches.js", import.meta.url), "utf8");
@@ -109,7 +122,9 @@ try {
     children: [], style: { setProperty() {} },
     append(...children) { this.children.push(...children); },
     replaceChildren(...children) { this.children = children; },
-    setAttribute() {}
+    attributes: new Map(),
+    setAttribute(name, value) { this.attributes.set(name, value); },
+    removeAttribute(name) { this.attributes.delete(name); }
   });
   async function render(fetch) {
     const section = {};
@@ -124,6 +139,7 @@ try {
       }
     });
     await init();
+    assert.ok(!grid.attributes.has("aria-busy"), "Grille sortie de l'état de chargement");
     return { section, grid };
   }
   const rendered = await render(async (url) => {

@@ -277,6 +277,23 @@ const works = [
     preview: 'Les coulisses du manga DOFUS et le récit inédit Il faut sauver Li Crounch, consacré à son voyage dans les méandres du temps.',
   },
   {
+    era: "dofus",
+    date: "Âge des Dofus",
+    title: "Dofus Quest — Les Mains d’Eniripsa",
+    type: "BD",
+    href: "../histoire/dofus-les-mains-eniripsa",
+    image: "../../assets/oeuvres/livres/dofus-les-mains-eniripsa.webp",
+    heroImage: "../../assets/oeuvres/bannieres/dofus-les-mains-eniripsa.webp",
+    linkLabel: "Fiche",
+    preview: "Deux guérisseurs cherchent les fleurs de Dzibi, sous les yeux de la déesse Eniripsa et de Rushu.",
+    extent: "1 album",
+    years: "2008",
+    category: "bd",
+    keywords: "Nicolas Devos et Arnaud Dewaele",
+    characters: ["brumenie", "elexter", "rushu", "deesse-eniripsa", "swen-flowa"],
+    details: ["À l’âge des Dofus, sur les routes de Dzibilie."]
+  },
+  {
     era: 'dofus',
     date: 'Âge des Dofus',
     title: 'Dofus aux trésors de Kerubim',
@@ -286,6 +303,24 @@ const works = [
     linkLabel: 'Fiche',
     preview: 'Kerubim Crépin, vieil Ecaflip installé à Astrub avec Joris, raconte ses souvenirs d\'aventures à travers les objets de sa boutique.',
     details: ['Fiche dédiée à Aux trésors de Kerubim.']
+  },
+  {
+    era: "dofus",
+    date: "Aux trésors de Kerubim",
+    title: "Dofus — Aux trésors de Kerubim (romans)",
+    type: "Roman",
+    href: "../histoire/dofus-aux-tresors-kerubim-romans",
+    image: "../../assets/oeuvres/livres/dofus-aux-tresors-kerubim-romans.webp",
+    heroImage: "../../assets/oeuvres/bannieres/dofus-aux-tresors-kerubim-romans.webp",
+    linkLabel: "Fiche",
+    preview: "À Astrub, Joris écoute les exploits de son Papycha avant de partir lui-même à l’aventure avec Simone.",
+    extent: "5 romans",
+    years: "2014–2015",
+    category: "romans",
+    keywords: "Christophe Lambert, avec la participation de Tot Le Ciel sur la tête Une étoile pour le shérif Panique à Astrub ! Le Décapiteur de Soiffard Tous en piste !",
+    characters: ["kerubim-crepin", "joris-jurgen", "simone", "lou", "tortue-brutale", "kanigroo", "crocosec", "indie-delagrandaventure"],
+    details: ["Les scènes à Astrub se déroulent pendant la série animée Aux trésors de Kerubim, lorsque Simone vit chez Kerubim et Joris."],
+    showDate: true
   },
   {
     era: 'dofus',
@@ -320,6 +355,23 @@ const works = [
     preview: "Le MMORPG DOFUS, point d'entrée majeur de l'Âge des Dofus.",
     details: ['Lien associé à l’icône game.'],
     major: true
+  },
+  {
+    era: "dofus",
+    date: "Âge des Dofus",
+    title: "Dofus — Vous êtes maître du récit",
+    type: "Livre-jeu",
+    href: "../histoire/dofus-livres-jeux",
+    image: "../../assets/oeuvres/livres/dofus-livres-jeux.webp",
+    heroImage: "../../assets/oeuvres/bannieres/dofus-livres-jeux.webp",
+    linkLabel: "Fiche",
+    preview: "À vous de choisir votre classe et de partir sur les traces des six Dofus primordiaux avec Mériana.",
+    extent: "6 livres-jeux",
+    years: "2013–2019",
+    category: "romans",
+    keywords: "livres jeux livres dont vous êtes le héros LDVELH Halden (Bruno Martin), avec la participation de Tot Les Vents d’émeraude Le Fil pourpre Les Larmes turquoise La Pyramide ocre De cendre et d’ivoire La Lune d’ébène",
+    characters: ["meriana", "dark-vlad", "goultard", "kerubim-crepin", "dragon-cochon", "chene-mou", "aguabrial", "otomai", "prosperus-elementor", "terrakourial", "dardondakal"],
+    details: ["À l’âge des Dofus, la quête débute à Incarnam et se poursuit jusque dans l’Éther et à Externam."]
   },
   {
     era: 'dofus',
@@ -464,6 +516,24 @@ const works = [
     details: ['Même lien que Ogrest - Épisodes 36 à 43.']
   },
   {
+    era: "wakfu",
+    date: "Avant la saison 1",
+    title: "Wakfu Heroes — Percimol",
+    type: "BD",
+    href: "../histoire/wakfu-heroes-percimol",
+    image: "../../assets/oeuvres/livres/wakfu-heroes-percimol.webp",
+    heroImage: "../../assets/oeuvres/bannieres/wakfu-heroes-percimol.webp",
+    linkLabel: "Fiche",
+    preview: "Armé de son marteau, Percimol se dresse contre les Taures qui pillent le village des Flaqueux.",
+    extent: "Tome 2",
+    years: "2010",
+    category: "bd",
+    keywords: "Percimole Maxe L’Hermenier et Wuye Changjie",
+    characters: ["percimol", "aureal", "chinopet", "jackapal"],
+    details: ["Avant la visite de Yugo au village des Flaqueux dans l’épisode 5 de la saison 1 de Wakfu."],
+    showDate: true
+  },
+  {
     era: 'wakfu',
     date: 'Debut de l ère Wakfu',
     title: 'Le Corbeau Noir',
@@ -498,6 +568,40 @@ const works = [
     major: true
   },
   {
+    era: "wakfu",
+    date: "Ère du Wakfu",
+    title: "Wakfu — Les Larmes de sang",
+    type: "BD",
+    href: "../histoire/wakfu-les-larmes-de-sang",
+    image: "../../assets/oeuvres/livres/wakfu-les-larmes-de-sang.webp",
+    heroImage: "../../assets/oeuvres/bannieres/wakfu-les-larmes-de-sang.webp",
+    linkLabel: "Fiche",
+    preview: "Silas, un jeune Sacrieur, apprend à maîtriser la magie du sang pour protéger Naïma.",
+    extent: "2 tomes",
+    years: "2009–2011",
+    category: "bd",
+    keywords: "Grégory Charlet Silas Naïma",
+    characters: ["silas", "naima", "infectious", "deesse-sacrieur", "nox", "nausea"],
+    details: ["À l’ère du Wakfu, à une date indéterminée."]
+  },
+  {
+    era: "wakfu",
+    date: "Ère du Wakfu",
+    title: "Wakfu Nébuleuse — L’Île de Lorose",
+    type: "BD",
+    href: "../histoire/wakfu-ile-de-lorose",
+    image: "../../assets/oeuvres/livres/wakfu-ile-de-lorose.webp",
+    heroImage: "../../assets/oeuvres/bannieres/wakfu-ile-de-lorose.webp",
+    linkLabel: "Fiche",
+    preview: "Un Iop, une Sadida et un chien fantôme cherchent une île effacée des cartes depuis l’âge des Dofus.",
+    extent: "1 album",
+    years: "2010",
+    category: "bd",
+    keywords: "Nébuleuses Toshy",
+    characters: ["jeanjean", "pedili"],
+    details: ["À l’ère du Wakfu, à une date indéterminée."]
+  },
+  {
     era: 'wakfu',
     date: 'Ère du Wakfu',
     title: 'Remington',
@@ -520,6 +624,24 @@ const works = [
     details: ['Fiche dédiée à Maskemane.']
   },
   {
+    era: "wakfu",
+    date: "Avant la saison 1",
+    title: "Boufbowl",
+    type: "Comics",
+    href: "../histoire/boufbowl",
+    image: "../../assets/oeuvres/livres/boufbowl.webp",
+    heroImage: "../../assets/oeuvres/bannieres/boufbowl.webp",
+    linkLabel: "Fiche",
+    preview: "Sur une plage de Sidimote, Kriss la Krass renvoie le tir de Shura sous les yeux d’Atilah Stroud.",
+    extent: "4 numéros",
+    years: "2011",
+    category: "bd",
+    keywords: "Kriss la Krass Atilah Stroud Maxe L’Hermenier et Grelin",
+    characters: ["kriss-la-krass", "atilah-stroud", "shura", "ekmo"],
+    details: ["Avant la rencontre de Kriss la Krass avec la Confrérie du Tofu dans la saison 1 de Wakfu."],
+    showDate: true
+  },
+  {
     era: 'wakfu',
     date: 'Ère du Wakfu',
     title: 'Ogrest la Legende',
@@ -531,6 +653,24 @@ const works = [
     details: ['Fiche dédiée à Ogrest la Légende.']
   },
   {
+    era: "wakfu",
+    date: "Avant l’épisode 1",
+    title: "Les Chroniques de Wakfu — Maille à partir",
+    type: "BD",
+    href: "../histoire/les-chroniques-de-wakfu",
+    image: "../../assets/oeuvres/livres/les-chroniques-de-wakfu.webp",
+    heroImage: "../../assets/oeuvres/bannieres/les-chroniques-de-wakfu.webp",
+    linkLabel: "Fiche",
+    preview: "Six récits suivent un kama de poche en poche, de la boutique d’un marchand au chemin où commence la série Wakfu.",
+    extent: "1 album",
+    years: "2009",
+    category: "bd",
+    keywords: "Collectif",
+    characters: [],
+    details: ["Le parcours du kama s’achève dans L’Enfant des brumes, premier épisode de Wakfu."],
+    showDate: true
+  },
+  {
     era: 'wakfu',
     date: 'Ère du Wakfu',
     title: 'Wakfu - Saison 1',
@@ -540,6 +680,23 @@ const works = [
     linkLabel: 'Fiche',
     preview: 'Yugo découvre ses pouvoirs d\'Eliatrope et forme la Confrérie du Tofu pour affronter Nox, un Xélor prêt à tout pour remonter le temps.',
     details: ['Fiche dédiée à la première saison de Wakfu.']
+  },
+  {
+    era: "wakfu",
+    date: "Saison 1",
+    title: "Wakfu — Les romans",
+    type: "Roman",
+    href: "../histoire/wakfu-romans",
+    image: "../../assets/oeuvres/livres/wakfu-romans.webp",
+    heroImage: "../../assets/oeuvres/bannieres/wakfu-romans.webp",
+    linkLabel: "Fiche",
+    preview: "Des Roublards en dirigeable dévalisent la Confrérie du Tofu pendant la traversée vers l’île d’Oma.",
+    extent: "9 romans",
+    years: "2013–2015",
+    category: "romans",
+    keywords: "Christophe Lambert, avec la participation de Tot L’Attaque surprise Le Repaire des Roublards L’Affaire est dans le sac L’Eau et la Glace Danger dans la jungle Réunion de famille Les Naufrageurs L’Île de Gingerbrède Le Spectre aux doigts d’or",
+    characters: ["yugo", "gruffon", "tristepin", "evangelyne", "ruel-stroud", "amalia-sheran-sharm", "rubilax", "az", "nox"],
+    showDate: true
   },
   {
     era: 'wakfu',
@@ -584,6 +741,52 @@ const works = [
     linkLabel: 'Fiche',
     preview: 'Yugo rencontre Qilby et découvre les secrets enfouis des Eliatropes, entre mémoire absolue, dragons primitifs et trahisons.',
     details: ['Fiche dédiée à la deuxième saison de Wakfu.']
+  },
+  {
+    era: "wakfu",
+    date: "Saisons 1 et 2",
+    title: "Wakfu — La série BD",
+    type: "BD",
+    href: "../histoire/wakfu-la-serie-bd",
+    image: "../../assets/oeuvres/livres/wakfu-la-serie-bd.webp",
+    heroImage: "../../assets/oeuvres/bannieres/wakfu-la-serie-bd.webp",
+    linkLabel: "Fiche",
+    preview: "De Shak Shaka au Théâtre maudit, la Confrérie du Tofu vit trois aventures entre les épisodes de Wakfu.",
+    extent: "5 tomes",
+    years: "2011–2013",
+    category: "bd",
+    keywords: "Isabelle Bauthian, Wuye Changjie, Kahel, Mig, Saturax, Laurent Bramardi et Tom Gobart Les Kamas de la soif — Partie 1 Les Kamas de la soif — Partie 2 Shak Shaka — Partie 1 Shak Shaka — Partie 2 Le Théâtre maudit",
+    characters: ["yugo", "ruel-stroud", "tristepin", "evangelyne", "amalia-sheran-sharm", "rubilax", "az", "gruffon", "shak-shaka", "pashups", "robber-smisse"],
+    details: ["Shak Shaka se déroule pendant la saison 1 de Wakfu. Les Kamas de la soif et Le Théâtre maudit se situent pendant la saison 2."],
+    showDate: true,
+    timelinePlacements: [
+      {
+        after: "wakfu-saison-1",
+        date: "Saison 1",
+        title: "Wakfu — Shak Shaka",
+        fragment: "shak-shaka",
+          image: "../../assets/oeuvres/livres/wakfu-shak-shaka.webp",
+        keywords: "Wakfu La série BD",
+        preview: "Sur la route de l’île d’Oma, un roi propose à la Confrérie de profiter gratuitement de son parc d’attractions."
+      },
+      {
+        after: "wakfu-saison-2",
+        date: "Saison 2",
+        title: "Wakfu — Les Kamas de la soif",
+        fragment: "les-kamas-de-la-soif",
+        keywords: "Wakfu La série BD",
+        preview: "Dans le désert, Yugo et ses amis cherchent les Gélutins qui approvisionnaient une station thermale en eau."
+      },
+      {
+        before: "wakfu-manga",
+        date: "Saison 2",
+        title: "Wakfu — Le Théâtre maudit",
+        fragment: "le-theatre-maudit",
+          image: "../../assets/oeuvres/livres/wakfu-le-theatre-maudit.webp",
+        keywords: "Wakfu La série BD",
+        preview: "Une troupe rejoue les exploits de la Confrérie. Après une représentation, Amalia disparaît."
+      }
+    ]
   },
   {
     era: 'wakfu',
@@ -796,6 +999,9 @@ works.forEach((work) => {
   const count = (usedWorkSlugs.get(base) || 0) + 1;
   usedWorkSlugs.set(base, count);
   work.slug = count === 1 ? base : `${base}-${count}`;
+  // Les anciennes adresses des livres présentent désormais l’œuvre par défaut.
+  work.catalogueHref = 'oeuvre-detail?work=' + encodeURIComponent(work.slug);
+  if (work.category && work.href) work.readingHref = work.href + '?lecture=1';
 });
 
 window.KROSMOZ_WORKS = works;
@@ -820,6 +1026,7 @@ function escapeHtml(value) {
 
 // Transforme linkType en URL finale pour éviter de recopier les mêmes liens.
 function getWorkUrl(work) {
+  if (work.readingHref && !work.href.includes('#')) return work.catalogueHref;
   if (work.href) {
     return work.href;
   }
@@ -866,9 +1073,6 @@ function renderMeta(work) {
 const worksTimeline = document.getElementById('works-timeline');
 
 if (worksTimeline) {
-  const scriptAssetPath = '/scripts/chronologie-oeuvres' + '.js';
-  const cropsAssetPath = '/data/oeuvres/works-crops' + '.js';
-
   window.KROSMOZ.timelineEngine({
     containerId: 'works-timeline',
     layout: 'horizontal-scroll',
@@ -889,7 +1093,7 @@ if (worksTimeline) {
         {
           href: '/pages/chronologies/chronologie-oeuvres',
           aria: 'Ouvrir la chronologie des œuvres',
-          label: 'Animation · Jeux · Webtoon',
+          label: 'Animation · Jeux · Livres',
           title: 'Œuvres',
           image: '../../assets/oeuvres/oeuvres-hero-banner.webp'
         }
@@ -962,6 +1166,9 @@ if (worksTimeline) {
 // Les fiches de la frise chronologique utilisent les mêmes données de
 // cadrage que l'index Œuvres pour un rendu visuel cohérent.
 (function applyTimelineCrops() {
+  if (!worksTimeline) return;
+  const scriptAssetPath = '/scripts/chronologie-oeuvres' + '.js';
+  const cropsAssetPath = '/data/oeuvres/works-crops' + '.js';
   let resizeFrame = 0;
   let cropScriptRequested = false;
 

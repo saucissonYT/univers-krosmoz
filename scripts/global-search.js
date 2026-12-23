@@ -544,13 +544,6 @@
     return false;
   };
 
-  const readDocument = async (href) => {
-    const response = await fetch(absoluteHref(href), { cache: "force-cache" });
-    if (!response.ok) throw new Error(`Impossible de charger ${href}`);
-    const html = await response.text();
-    return new DOMParser().parseFromString(html, "text/html");
-  };
-
   const createBaseEntries = () => seedEntries.map((entry) => ({
     ...entry,
     href: absoluteHref(entry.href),
@@ -594,7 +587,7 @@
       }
 
       const script = document.createElement("script");
-      script.src = new URL("data/search/search-data.js?v=cc1b5b9de1", siteRoot).href;
+      script.src = new URL("data/search/search-data.js?v=128138a417", siteRoot).href;
       script.dataset.krosmozSearchData = "true";
       script.addEventListener("load", waitForData, { once: true });
       script.addEventListener("error", resolve, { once: true });
@@ -603,51 +596,36 @@
   };
 
   const buildIndexCardEntries = async () => {
-    const doc = await readDocument("personnages");
-    const characterEntries = Array.from(doc.querySelectorAll(".character-card[data-character]")).map((card) => {
-      const title = card.querySelector("strong")?.textContent || card.querySelector("img")?.alt || "Personnage";
-      const rôle = card.querySelector(".character-card-copy span")?.textContent || card.dataset.classLabel || "";
-      const groups = (card.dataset.groupLabel || "").replace(/\|\|/g, ", ");
-      const universes = (card.dataset.universeLabel || "").replace(/\|\|/g, ", ");
-      const summaryParts = [rôle, groups, universes].filter(Boolean);
+    const { relatedCharacters, groupCards } = await window.KROSMOZ.helpers.loadCharacterIndex();
+    const characterEntries = relatedCharacters.map((card) => {
+      const groups = card.groups.join(", ");
+      const universes = card.universeLabel.replace(/\|\|/g, ", ");
+      const summaryParts = [card.role, groups, universes].filter(Boolean);
       const summary = summaryParts.length ? `Fiche biographique - ${summaryParts.join(" - ")}` : "Fiche biographique du Krosmoz.";
-      const href = String(card.getAttribute("href") || "");
-      const characterHref = href.startsWith("/")
-        ? href.replace(/^\/+/, "")
-        : `pages/personnages/${href}`;
 
       return {
-        title,
+        title: card.name,
         type: "Personnage",
-        href: absoluteHref(characterHref),
+        href: absoluteHref(`pages/personnages/${card.href}`),
         summary,
-        searchText: normalize(`${title} ${rôle} ${groups} ${universes} ${card.dataset.character || ""}`)
+        searchText: normalize(`${card.name} ${card.role} ${groups} ${universes} ${card.keywords}`)
       };
     });
 
-    const groupEntries = Array.from(doc.querySelectorAll(".group-card[data-group]")).map((card) => {
-      const title = card.querySelector("strong")?.textContent || card.querySelector("img")?.alt || "Groupe";
-      const subtitle = card.querySelector(".group-card-copy span")?.textContent || "Groupe du Krosmoz";
-      const href = String(card.getAttribute("href") || "");
-      const groupHref = href.startsWith("/")
-        ? href.replace(/^\/+/, "")
-        : `pages/groupes/${href}`;
-
-      return {
-        title,
-        type: "Groupe",
-        href: absoluteHref(groupHref),
-        summary: subtitle,
-        searchText: normalize(`${title} ${subtitle} ${card.dataset.group || ""} ${card.dataset.universe || ""}`)
-      };
-    });
+    const groupEntries = groupCards.map((card) => ({
+      title: card.name,
+      type: "Groupe",
+      href: absoluteHref(`pages/groupes/${card.href}`),
+      summary: card.subtitle,
+      searchText: normalize(`${card.name} ${card.subtitle} ${card.keywords || ""} ${card.universe || ""}`)
+    }));
 
     return [...characterEntries, ...groupEntries];
   };
 
   const buildLexiconEntries = async () => {
     const sources = [
-      ["KROSMOZ_LEXICON_ENTRIES", "data/lexique/entries.js?v=77d3f3a50a"],
+      ["KROSMOZ_LEXICON_ENTRIES", "data/lexique/entries.js?v=89f3752d28"],
       ["KROSMOZ_CHRONICLE_LEXICON_ENTRIES", "data/lexique/chronicle-entries.js?v=0729daa5ce"]
     ];
     // Une source indisponible ne doit pas masquer les entrées de l'autre.
@@ -679,7 +657,7 @@
         type: `Lexique - ${category}`,
         href: absoluteHref(`pages/lexique?q=${encodeURIComponent(title)}#${id}`),
         summary: compactText(description),
-        searchText: normalize(`${title} ${(entry.aliases || []).join(" ")} ${category} ${description}`)
+        searchText: normalize([title, ...(entry.aliases || []), category, description, ...Object.values(entry.links || {})].join(" "))
       };
     });
   };
@@ -687,12 +665,12 @@
   let indexPromise;
   const loadIndex = () => {
     if (!indexPromise) {
-      indexPromise = ensureStaticSearchData().then(() => Promise.allSettled([
+      indexPromise = Promise.allSettled([
         Promise.resolve(createBaseEntries()),
-        Promise.resolve(getStaticSearchEntries()),
+        ensureStaticSearchData().then(getStaticSearchEntries),
         buildIndexCardEntries(),
         buildLexiconEntries()
-      ])).then((groups) => {
+      ]).then((groups) => {
         const entries = groups.flatMap((group) => group.status === "fulfilled" ? group.value : []);
         const seen = new Set();
         return entries.filter((entry) => {
@@ -705,200 +683,6 @@
       });
     }
     return indexPromise;
-  };
-
-  const createSearchStyle = () => {
-    if (document.getElementById("krosmoz-global-search-style")) return;
-
-    const style = document.createElement("style");
-    style.id = "krosmoz-global-search-style";
-    style.textContent = `
-      .krosmoz-global-search {
-        position: relative;
-        display: inline-flex;
-        align-items: center;
-        margin-left: auto;
-        flex-shrink: 0;
-      }
-
-      .site-topbar .krosmoz-global-search + .krosmoz-top-social-links {
-        margin-left: 0;
-      }
-
-      .krosmoz-search-toggle {
-        width: 38px;
-        height: 38px;
-        display: inline-grid;
-        place-items: center;
-        border: 1px solid transparent;
-        background: transparent;
-        color: #f6f2e7;
-        cursor: pointer;
-        box-shadow: none;
-        transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease, filter 0.2s ease, transform 0.2s ease;
-      }
-
-      .krosmoz-search-toggle:hover,
-      .krosmoz-search-toggle:focus-visible {
-        color: var(--gold-light, #e8c97a);
-        border-color: rgba(232,201,122,0.38);
-        background: rgba(255,247,223,0.035);
-        filter: brightness(1.16);
-        transform: translateY(-1px);
-        outline: none;
-      }
-
-      .krosmoz-search-toggle svg {
-        width: 18px;
-        height: 18px;
-        fill: currentColor;
-      }
-
-      .krosmoz-search-layer {
-        position: fixed;
-        inset: 0;
-        z-index: 1000;
-        display: none;
-        align-items: flex-start;
-        justify-content: center;
-        padding: clamp(4rem, 12vh, 7rem) 1rem 2rem;
-        background: rgba(3, 3, 8, 0.72);
-        backdrop-filter: blur(8px);
-      }
-
-      .krosmoz-search-layer.is-open {
-        display: flex;
-      }
-
-      .krosmoz-search-panel {
-        width: min(760px, 100%);
-        max-height: min(720px, calc(100dvh - 6rem));
-        display: grid;
-        grid-template-rows: auto 1fr;
-        border: 1px solid rgba(201,168,76,0.28);
-        background: rgba(10, 10, 17, 0.98);
-        box-shadow: 0 28px 80px rgba(0,0,0,0.58);
-      }
-
-      .krosmoz-search-head {
-        display: grid;
-        grid-template-columns: 1fr auto;
-        gap: 0.75rem;
-        padding: 0.85rem;
-        border-bottom: 1px solid rgba(201,168,76,0.18);
-      }
-
-      .krosmoz-search-field {
-        min-width: 0;
-        width: 100%;
-        padding: 0.85rem 1rem;
-        border: 1px solid rgba(201,168,76,0.22);
-        background: rgba(255,255,255,0.04);
-        color: #f8f1df;
-        font: 600 1rem/1.2 'Cinzel', serif;
-        letter-spacing: 0;
-        outline: none;
-      }
-
-      .krosmoz-search-field:focus {
-        border-color: rgba(232,201,122,0.7);
-        box-shadow: 0 0 0 3px rgba(201,168,76,0.1);
-      }
-
-      .krosmoz-search-close {
-        width: 44px;
-        height: 44px;
-        border: 1px solid rgba(201,168,76,0.2);
-        background: transparent;
-        color: #f6f2e7;
-        font: 600 1.2rem/1 'Cinzel', serif;
-        cursor: pointer;
-      }
-
-      .krosmoz-search-close:hover,
-      .krosmoz-search-close:focus-visible {
-        color: var(--gold-light, #e8c97a);
-        background: rgba(201,168,76,0.08);
-        outline: none;
-      }
-
-      .krosmoz-search-results {
-        overflow: auto;
-        padding: 0.45rem;
-      }
-
-      .krosmoz-search-empty,
-      .krosmoz-search-loading {
-        padding: 1.3rem;
-        color: var(--text-muted, #a99d88);
-        font-size: 1rem;
-        text-align: center;
-      }
-
-      .krosmoz-search-group {
-        padding: 0.45rem 0.35rem 0.25rem;
-      }
-
-      .krosmoz-search-group-title {
-        padding: 0.4rem 0.5rem;
-        color: var(--gold-light, #e8c97a);
-        font: 700 0.72rem/1.2 'Cinzel', serif;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-      }
-
-      .krosmoz-search-result {
-        display: block;
-        padding: 0.82rem 0.9rem;
-        border: 1px solid transparent;
-        color: var(--text-main, #e8e0d0);
-        text-decoration: none;
-      }
-
-      .krosmoz-search-result:hover,
-      .krosmoz-search-result:focus-visible,
-      .krosmoz-search-result.is-active {
-        border-color: rgba(201,168,76,0.22);
-        background: rgba(201,168,76,0.08);
-        outline: none;
-      }
-
-      .krosmoz-search-result strong {
-        display: block;
-        color: #fff7df;
-        font: 700 0.92rem/1.25 'Cinzel', serif;
-        letter-spacing: 0;
-      }
-
-      .krosmoz-search-result span {
-        display: block;
-        margin-top: 0.25rem;
-        color: var(--text-muted, #a99d88);
-        font-size: 0.95rem;
-        line-height: 1.35;
-      }
-
-      @media (max-width: 1024px) {
-        .site-topbar {
-          flex-wrap: wrap;
-        }
-
-        .krosmoz-global-search {
-          margin-left: 0 !important;
-          order: 3 !important;
-          justify-self: end;
-        }
-
-        .site-topbar .krosmoz-global-search + .krosmoz-top-social-links {
-          display: none !important;
-        }
-
-        .krosmoz-search-panel {
-          max-height: calc(100dvh - 3rem);
-        }
-      }
-    `;
-    document.head.append(style);
   };
 
   const scoreEntry = (entry, terms) => {
@@ -996,21 +780,23 @@
     const topbar = document.querySelector(".site-topbar");
     if (!topbar || document.querySelector(".krosmoz-global-search")) return;
 
-    createSearchStyle();
-
     const searchMount = document.createElement("div");
     searchMount.className = "krosmoz-global-search";
     searchMount.innerHTML = `
-      <button class="krosmoz-search-toggle" type="button" aria-label="Ouvrir la recherche" title="Rechercher">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.8 4a6.8 6.8 0 1 0 4.2 12.1l3.9 3.9 1.1-1.1-3.9-3.9A6.8 6.8 0 0 0 10.8 4Zm0 1.6a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4Z"/></svg>
+      <button class="krosmoz-search-toggle" type="button" aria-label="Ouvrir la recherche">
+        <img src="${new URL("assets/icons/navbar-search.svg", siteRoot).href}" width="18" height="18" alt="">
+        <span class="navbar-tooltip" aria-hidden="true">Rechercher</span>
       </button>
     `;
 
     const language = topbar.querySelector(".krosmoz-language");
     const contact = topbar.querySelector(".krosmoz-header-contact");
+    const navigation = topbar.querySelector(".top-nav");
     const socials = topbar.querySelector(".krosmoz-top-social-links");
     if (contact) {
       topbar.insertBefore(searchMount, contact);
+    } else if (navigation?.querySelector(".nav-contact")) {
+      topbar.insertBefore(searchMount, navigation.nextSibling);
     } else if (language) {
       topbar.insertBefore(searchMount, language);
     } else if (socials) {
@@ -1021,6 +807,7 @@
 
     const layer = document.createElement("div");
     layer.className = "krosmoz-search-layer";
+    layer.hidden = true;
     layer.setAttribute("role", "dialog");
     layer.setAttribute("aria-modal", "true");
     layer.setAttribute("aria-label", "Recherche globale");
@@ -1044,6 +831,7 @@
     let entries = [];
 
     const openSearch = async () => {
+      layer.hidden = false;
       layer.classList.add("is-open");
       document.body.style.overflow = "hidden";
       window.setTimeout(() => input.focus(), 0);
@@ -1057,6 +845,7 @@
 
     const closeSearch = () => {
       layer.classList.remove("is-open");
+      layer.hidden = true;
       document.body.style.overflow = "";
       toggle.focus();
     };

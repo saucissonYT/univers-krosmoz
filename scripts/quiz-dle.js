@@ -6,103 +6,22 @@
 */
 
 (async function () {
-  const DIFFICULTIES = ["facile", "moyen", "difficile"];
+  const { DIFFICULTIES, normalizeSource, questionsFromCsv, uniqueQuestions } = window.KROSMOZ.quizQuestions;
   const STORAGE_PREFIX = "univers-krosmoz:quiz-dle:v2:";
   const PLAYER_KEY = "univers-krosmoz:dle:voter-id";
   const engine = window.KROSMOZ.dleEngine;
 
-  // ---- CSV ----
-  const parseCsv = (text) => {
-    const rows = [];
-    let row = [];
-    let value = "";
-    let quoted = false;
-
-    for (let index = 0; index < text.length; index += 1) {
-      const char = text[index];
-      const next = text[index + 1];
-      if (quoted) {
-        if (char === '"' && next === '"') {
-          value += '"';
-          index += 1;
-        } else if (char === '"') {
-          quoted = false;
-        } else {
-          value += char;
-        }
-        continue;
-      }
-      if (char === '"') quoted = true;
-      else if (char === ",") {
-        row.push(value);
-        value = "";
-      } else if (char === "\n") {
-        row.push(value);
-        rows.push(row);
-        row = [];
-        value = "";
-      } else if (char !== "\r") value += char;
-    }
-    if (value || row.length) {
-      row.push(value);
-      rows.push(row);
-    }
-    return rows.filter((item) => item.some((cell) => cell.trim() !== ""));
-  };
-
-  const normalizeSource = (href) => {
-    const value = String(href || "").trim();
-    if (!value) return "";
-    if (!value.startsWith("/")) return value;
-    const [pathAndQuery, hash = ""] = value.split("#", 2);
-    const [path, query = ""] = pathAndQuery.split("?", 2);
-    const normalizedPath = path.length > 1 ? path.replace(/\/+$/, "") : path;
-    return `${normalizedPath}${query ? `?${query}` : ""}${hash ? `#${hash}` : ""}`;
-  };
-
-  const questionsFromCsv = (text) => {
-    const rows = parseCsv(text);
-    const headers = (rows[0] || []).map((header, index) => (
-      index === 0 ? header.replace(/^\uFEFF/, "") : header
-    ));
-    const letters = ["A", "B", "C", "D"];
-    return rows.slice(1).map((row) => {
-      const record = {};
-      headers.forEach((header, index) => { record[header] = row[index] || ""; });
-      return {
-        id: record.id.trim(),
-        category: record.category.trim(),
-        difficulty: record.difficulty.trim().toLowerCase(),
-        question: record.question.trim(),
-        answers: [record.answer_a, record.answer_b, record.answer_c, record.answer_d].map((item) => item.trim()),
-        correct: letters.indexOf(record.correct_answer.trim().toUpperCase()),
-        explanation: record.explanation.trim(),
-        source: normalizeSource(record.source)
-      };
-    }).filter((question) => (
-      question.id && question.category && DIFFICULTIES.includes(question.difficulty) && question.question &&
-      question.answers.every(Boolean) && question.correct >= 0
-    ));
-  };
-
   const loadQuestions = async () => {
+    try {
+      const response = await fetch(`/api/quiz-dle-catalogue?day=${encodeURIComponent(dayKey)}`, { cache: "no-store" });
+      if (response.ok) {
+        const catalogue = await response.json();
+        if (Array.isArray(catalogue.questions)) return catalogue.questions;
+      }
+    } catch { /* Le CSV reste utilisable avec un hébergement statique. */ }
     const response = await fetch(`../../data/games/krosmoz-quiz.csv?v=${Date.now()}`, { cache: "no-store" });
     if (!response.ok) throw new Error("CSV introuvable");
-    return questionsFromCsv(await response.text());
-  };
-
-  const normalizeKey = (value) => String(value || "").trim().replace(/[’']/g, "'").replace(/\s+/g, " ").toLocaleLowerCase("fr");
-  const uniqueQuestions = (items) => {
-    const ids = new Set();
-    const texts = new Set();
-    return items.filter((question) => {
-      const id = normalizeKey(question.id);
-      const text = normalizeKey(question.question);
-      if (ids.has(id) || texts.has(text)) return false;
-      ids.add(id);
-      texts.add(text);
-      return true;
-    });
+    return questionsFromCsv(await response.text()).filter(question => !question.availableFrom || question.availableFrom <= dayKey);
   };
 
   // ---- graine quotidienne ----
@@ -188,7 +107,7 @@
 
   const sourceLabel = (href) => {
     const value = String(href || "");
-    const hash = value.includes("#") ? decodeURIComponent(value.split("#").pop()).toLowerCase() : "";
+    const hash = value.includes("#") ? decodeURIComponent(value.split("#").pop()).toLowerCase().replace(/-title$/, "") : "";
     if (value.includes("/artefacts/") && artifactSourceLabels[hash]) return artifactSourceLabels[hash];
     if (value.includes("/almanax/")) return "Voir l’Almanax";
     if (value.includes("/personnages/")) return "Voir la fiche du personnage";
@@ -197,6 +116,7 @@
     if (value.includes("/chronologies/")) return "Voir la chronologie";
     if (value.includes("/histoire/")) return "Voir l'histoire";
     if (value.includes("/artefacts/")) return "Voir les artefacts";
+    if (value.includes("/bestiaire/")) return "Voir la fiche du bestiaire";
     if (value.includes("/lexique/")) return "Voir le lexique";
     return "Voir la source";
   };

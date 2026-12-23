@@ -14,7 +14,7 @@
     return String(value || "").replace(/\s+/g, " ").trim();
   }
 
-  function createLinkedName(name) {
+  function createLinkedName(name, portraits) {
     const item = document.createElement("li");
     const link = document.createElement("a");
     const api = window.KrosmozAffinities;
@@ -26,19 +26,16 @@
     link.setAttribute("aria-label", description);
 
     const image = document.createElement("img");
-    image.src = api.getIcon(name);
     image.alt = "";
     image.loading = "lazy";
-    image.addEventListener("error", () => {
-      image.src = "../../assets/personnages/cartes/notfound.webp";
-    }, { once: true });
+    portraits.push({ image, name });
     link.append(image);
 
     item.append(link);
     return item;
   }
 
-  function createRelationGroup(title, entries) {
+  function createRelationGroup(title, entries, portraits) {
     const group = document.createElement("section");
     group.className = "character-affinity-group";
 
@@ -67,7 +64,7 @@
 
       const list = document.createElement("ul");
       list.className = "character-affinity-list";
-      entry.names.forEach((name) => list.append(createLinkedName(name)));
+      entry.names.forEach((name) => list.append(createLinkedName(name, portraits)));
       block.append(list);
       group.append(block);
     });
@@ -141,11 +138,12 @@
     content.setAttribute("aria-hidden", "true");
     content.inert = true;
 
+    const portraits = [];
     if (hasAnyRelation) {
       const grid = document.createElement("div");
       grid.className = "character-affinity-grid";
       sections.forEach(([key, sectionTitle]) => {
-        grid.append(createRelationGroup(sectionTitle, relations[key]));
+        grid.append(createRelationGroup(sectionTitle, relations[key], portraits));
       });
       content.append(grid);
     }
@@ -159,6 +157,10 @@
       toggle.querySelector("span").textContent = isOpen ? "Masquer" : "Afficher";
       content.setAttribute("aria-hidden", String(!isOpen));
       content.inert = !isOpen;
+      if (isOpen && portraits.length) {
+        portraits.forEach(({ image, name }) => api.loadPortrait(image, api.getIcon(name)));
+        portraits.length = 0;
+      }
     });
 
     const backLink = bio.querySelector(".back-link");

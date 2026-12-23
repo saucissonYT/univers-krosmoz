@@ -22,13 +22,17 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
 <link rel="preload" as="image" href="/api/splash-dle-today/image" fetchpriority="high">
-<link rel="stylesheet" href="../../assets/fonts/fonts.css?v=9a47a2ce89">
+<link rel="preload" href="../../assets/fonts/cinzel-decorative-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/crimson-text-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/cinzel-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/cinzel-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css?v=d8d2f91872">
 
-<link rel="stylesheet" href="../../styles/common.css?v=804972d6d7">
+<link rel="stylesheet" href="../../styles/common.css?v=129e0ab0e5">
 <link rel="stylesheet" href="../../styles/legal-notice.css?v=4757412bf5">
 <link rel="stylesheet" href="../../styles/jeux/hub-dle.css?v=04666e4749">
 <script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"WebApplication","name":"Krosmozdle | Jeux de l’Univers Krosmoz","headline":"Krosmozdle | Jeux de l’Univers Krosmoz","description":"Jouez aux modes DLE du Krosmoz : devinez personnages, citations, silhouettes et indices issus de Dofus, Wakfu, Waven et de l’univers Ankama.","url":"https://univers-krosmoz.fr/hub-dle","image":"https://univers-krosmoz.fr/assets/jeux/dle.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"},"publisher":{"@type":"Organization","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}}}</script>
-<script src="../../scripts/site-common.js?v=a1bc7aebb7" defer></script>
+<script src="../../scripts/site-common.js?v=74f75f5e7d" defer></script>
 </head>
 
 <body class="dle-hub-page">
@@ -37,7 +41,7 @@
 <main class="dle-hub-main">
 <div class="dle-hub-layout">
   <div class="dle-hub-toolbar">
-    <a class="dle-hub-back" href="/pages/explorer?category=jeux">← Retour aux jeux</a>
+    <a class="dle-hub-back" href="/jeux">← Retour aux jeux</a>
   <button class="dle-hub-howto" type="button" data-howto-open>Comment jouer</button>
   </div>
   <section class="dle-hub-hero" aria-labelledby="dle-hub-title">
@@ -124,21 +128,21 @@
         <span class="howto-step-num" aria-hidden="true">1</span>
         <div>
           <h3>Choisis ton mode</h3>
-          <p>Quatre défis quotidiens t&rsquo;attendent : Classique, Citation, Splash et Quizdle. Les trois premiers cachent le même personnage mystère, chacun avec une approche différente.</p>
+          <p>Quatre défis quotidiens t&rsquo;attendent : Classique, Citation, Splash et Quizdle. Chaque mode a son propre défi.</p>
         </div>
       </div>
       <div class="howto-step">
         <span class="howto-step-num" aria-hidden="true">2</span>
         <div>
           <h3>Quatre façons de jouer</h3>
-          <p>Classique te fait deviner le personnage du jour ; Citation à partir d&rsquo;une réplique ; Splash à partir d&rsquo;une image progressivement dézoomée ; Quizdle te fait répondre à la question du jour sur le Krosmoz.</p>
+          <p>Classique te fait deviner le personnage du jour ; Citation à partir d&rsquo;une réplique ; Splash à partir d&rsquo;une image progressivement dézoomée ; Quizdle te propose une question sur le Krosmoz par difficulté.</p>
         </div>
       </div>
       <div class="howto-step">
         <span class="howto-step-num" aria-hidden="true">3</span>
         <div>
           <h3>Reviens chaque jour</h3>
-          <p>Un nouveau personnage à découvrir quotidiennement. Plus tu joues, plus tu aiguises ta connaissance du Krosmoz.</p>
+          <p>De nouveaux défis t’attendent chaque jour. Plus tu joues, plus tu aiguises ta connaissance du Krosmoz.</p>
         </div>
       </div>
     </div>
@@ -169,8 +173,8 @@
 </script>
 
 <script src="../../scripts/safe-storage.js?v=60f0a9d6bc" defer></script>
-<script src="../../scripts/dle-engine.js?v=f2948a0c97" defer></script>
+<script src="../../scripts/dle-engine.js?v=9fe97aed1a" defer></script>
 <script src="../../scripts/hub-dle.js?v=054f87ca66" defer></script>
-<script src="../../scripts/legal-notice.js?v=85471d3b9e"></script>
+<script src="../../scripts/legal-notice.js?v=bb7169478a"></script>
 </body>
 </html>

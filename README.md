@@ -14,6 +14,7 @@ Dans quel ordre découvrir les œuvres du Krosmoz ? À quelle époque se déroul
 | [Chronologie des œuvres](https://univers-krosmoz.fr/pages/chronologies/chronologie-oeuvres) | Les liens entre les récits racontés sur différents supports. |
 | [Personnages et groupes](https://univers-krosmoz.fr/personnages) | Le parcours des personnages, leurs alliances et leurs apparitions. |
 | [Almanax](https://univers-krosmoz.fr/almanax) | Les Mérydes et les gardiens des mois. |
+| [Ban’Kama](https://univers-krosmoz.fr/bankama) | Un jeu incrémental où tu bannis des bots du Zaap d’Astrub aux Songes infinis. |
 | [Krosmozdle](https://univers-krosmoz.fr/classique-dle) | Un personnage à deviner chaque jour, avec des variantes autour des citations et des illustrations. |
 
 ## Équipe et contributions
@@ -44,6 +45,8 @@ Le formulaire de contact utilise `RESEND_API_KEY`, `RESEND_FROM` et `CONTACT_TO`
 - `data/` contient notamment les catalogues, l’index de recherche et les données des jeux.
 - `server.js` et `lib/` assurent le service des pages, les API et la persistance.
 - `tools/` rassemble les générateurs, les contrôles et les tests.
+
+Pour mettre à jour Ban’Kama, lance `node tools/import-bankama.mjs "D:\banhammer\index.html"` depuis la racine du site avec le jeu vierge. L’import régénère la page, le script du jeu et ses ressources. Le serveur du site fonctionne ensuite sans le dossier d’origine. La progression se conserve dans le navigateur. Pour reprendre une partie jouée à une autre adresse, exporte-la en HTML depuis le menu Pause puis utilise « Charger une partie » sur le site.
 
 Sur Railway, conserve la commande de démarrage de [`railway.toml`](railway.toml) et utilise un volume persistant pour les bases SQLite. Le [guide de maintenance](docs/maintenance.md) détaille les réglages de production, la mise à jour des fiches, le versionnement des ressources et les tests ciblés.
 

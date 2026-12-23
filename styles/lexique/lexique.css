@@ -379,6 +379,34 @@ body::after {
   line-height: 1.62;
 }
 
+.lexicon-entry:target {
+  border-color: var(--gold-light);
+  box-shadow: inset 0 0 0 1px rgba(232, 201, 122, 0.4);
+}
+
+.lexicon-scope:not([hidden]), .lexicon-empty:not([hidden]) {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.6rem 1.25rem;
+  flex-wrap: wrap;
+  color: #fff7df;
+  margin-bottom: 1.25rem;
+}
+
+.lexicon-scope a, .lexicon-empty a {
+  color: var(--gold-light);
+  text-underline-offset: 0.22em;
+}
+
+/* Une sélection liée à une fiche se lit en continu, même avec une entrée par lettre. */
+.lexicon-scope:not([hidden]) ~ .lexicon-layout {
+  display: block;
+}
+.lexicon-scope:not([hidden]) ~ .lexicon-layout :is(.lexicon-index, .lexicon-letter) {
+  display: none;
+}
+
 .lexicon-links {
   display: flex;
   flex-wrap: wrap;
@@ -387,6 +415,8 @@ body::after {
 }
 
 .lexicon-links a {
+  max-width: 100%;
+  overflow-wrap: anywhere;
   display: inline-flex;
   align-items: center;
   min-height: 34px;

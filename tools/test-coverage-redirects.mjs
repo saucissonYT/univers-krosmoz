@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { runInNewContext } from "node:vm";
 import { Writable } from "node:stream";
 import { finished } from "node:stream/promises";
 import { serveStatic } from "../lib/server/static.mjs";
@@ -145,6 +146,20 @@ const anciensLiens = [
   ["/pages/chronologies/oeuvre-detail?work=histoire-ere-piraterie", piraterie],
   ["/pages/chronologies/oeuvre-detail.html?work=pandala-2", pandala]
 ];
+// Le lexique crée ses ancres à partir des entrées chargées côté client.
+const lexique = {};
+runInNewContext(readFileSync(new URL("../data/lexique/entries.js", import.meta.url), "utf8"), { window: lexique });
+const pageLexique = await request("/pages/lexique");
+assert.equal(pageLexique.status, 200);
+for (const slug of ["oskar-khas", "furye", "loutonis"]) {
+  assert.equal(lexique.KROSMOZ_LEXICON_ENTRIES.filter(entry => entry.id === slug).length, 1, slug);
+  const cible = "/pages/lexique#" + slug;
+  for (const dossier of ["/pages/personnages/", "/personnages/", "/personnages-html/"]) {
+    anciensLiens.push([dossier + slug, cible], [dossier + slug + ".html", cible]);
+  }
+  anciensLiens.push(["/" + slug + ".html", cible]);
+}
+
 for (const [source, destination] of anciensLiens) {
   const ancienne = new URL(source, origin);
   const cible = new URL(destination, origin);

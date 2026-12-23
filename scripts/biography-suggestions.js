@@ -90,6 +90,7 @@
     { slug: 'eniripsas', name: 'Les Eniripsas', image: '../../assets/groupes/cartes/eniripsas.webp' },
     { slug: 'enutrofs', name: 'Les Enutrofs', image: '../../assets/groupes/cartes/enutrofs.webp' },
     { slug: 'fecas', name: 'Les Fécas', image: '../../assets/groupes/cartes/fecas.webp' },
+    { slug: 'flaqueux', name: 'Les Flaqueux', image: '../../assets/groupes/cartes/flaqueux.webp' },
     { slug: 'fratrie-des-oublies', name: 'La Fratrie des Oubliés', image: '../../assets/groupes/cartes/fratrie-des-oublies.webp' },
     { slug: 'forgelances', name: 'Les Forgelances', image: '../../assets/groupes/cartes/forgelances.webp' },
     { slug: 'gardiens-des-mois', name: 'Les Gardiens des Mois', image: '../../assets/groupes/cartes/gardiens-des-mois.webp' },

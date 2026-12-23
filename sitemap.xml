@@ -12,6 +12,10 @@
     <lastmod>2026-06-04</lastmod>
   </url>
   <url>
+    <loc>https://univers-krosmoz.fr/bankama</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
     <loc>https://univers-krosmoz.fr/bestiaire</loc>
     <lastmod>2026-06-04</lastmod>
   </url>
@@ -30,6 +34,10 @@
   <url>
     <loc>https://univers-krosmoz.fr/hub-dle</loc>
     <lastmod>2026-08-18</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/jeux</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/about/a-propos</loc>
@@ -111,7 +119,13 @@
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=la-bilbible-dofus</loc>
   </url>
   <url>
+    <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=dofus-les-mains-eniripsa</loc>
+  </url>
+  <url>
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=dofus-aux-tresors-kerubim</loc>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=dofus-aux-tresors-kerubim-romans</loc>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=dofus-le-film</loc>
@@ -121,6 +135,9 @@
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=dofus-mmo</loc>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=dofus-livres-jeux</loc>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=julith-jahash-bd</loc>
@@ -159,6 +176,9 @@
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=ogrest-episodes-44-a-52</loc>
   </url>
   <url>
+    <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=wakfu-heroes-percimol</loc>
+  </url>
+  <url>
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=corbeau-noir</loc>
   </url>
   <url>
@@ -168,16 +188,31 @@
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=wakfu-mmo</loc>
   </url>
   <url>
+    <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=wakfu-les-larmes-de-sang</loc>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=wakfu-ile-de-lorose</loc>
+  </url>
+  <url>
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=remington</loc>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=maskemane</loc>
   </url>
   <url>
+    <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=boufbowl</loc>
+  </url>
+  <url>
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=ogrest-la-legende</loc>
   </url>
   <url>
+    <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=les-chroniques-de-wakfu</loc>
+  </url>
+  <url>
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=wakfu-saison-1</loc>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=wakfu-romans</loc>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=wakfu-gardiens-1</loc>
@@ -190,6 +225,9 @@
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=wakfu-saison-2</loc>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=wakfu-la-serie-bd</loc>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=wakfu-manga</loc>
@@ -235,12 +273,38 @@
   </url>
   <!-- Œuvres : fin -->
   <url>
-    <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvres</loc>
-    <lastmod>2026-06-04</lastmod>
+    <loc>https://univers-krosmoz.fr/pages/histoire/dofus-les-mains-eniripsa?lecture=1</loc>
   </url>
   <url>
-    <loc>https://univers-krosmoz.fr/pages/explorer</loc>
-    <lastmod>2026-08-29</lastmod>
+    <loc>https://univers-krosmoz.fr/pages/histoire/wakfu-les-larmes-de-sang?lecture=1</loc>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/wakfu-heroes-percimol?lecture=1</loc>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/boufbowl?lecture=1</loc>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/wakfu-la-serie-bd?lecture=1</loc>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/wakfu-ile-de-lorose?lecture=1</loc>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/les-chroniques-de-wakfu?lecture=1</loc>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/dofus-livres-jeux?lecture=1</loc>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/dofus-aux-tresors-kerubim-romans?lecture=1</loc>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/histoire/wakfu-romans?lecture=1</loc>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvres</loc>
+    <lastmod>2026-06-04</lastmod>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/explorer-videos</loc>
@@ -373,6 +437,14 @@
   <url>
     <loc>https://univers-krosmoz.fr/pages/groupes/fecas-biographie</loc>
     <lastmod>2026-06-05</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/groupes/flaqueux</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/groupes/flaqueux-biographie</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://univers-krosmoz.fr/pages/groupes/forgelances</loc>
@@ -2763,6 +2835,10 @@
     <lastmod>2026-11-17</lastmod>
   </url>
   <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/manitou-zoth</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://univers-krosmoz.fr/pages/personnages/mandhal</loc>
     <lastmod>2026-11-17</lastmod>
   </url>
@@ -2839,5 +2915,73 @@
   <url>
     <loc>https://univers-krosmoz.fr/pages/personnages/tortue-brutale</loc>
     <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/silas</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/naima</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/infectious</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/jeanjean</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/pedili</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/brumenie</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/elexter</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/swen-flowa</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/atilah-stroud</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/ekmo</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/shura</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/aureal</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/chinopet</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/jackapal</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/shak-shaka</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/pashups</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://univers-krosmoz.fr/pages/personnages/robber-smisse</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
 </urlset>

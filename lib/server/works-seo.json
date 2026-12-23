@@ -132,10 +132,22 @@
     "image": "https://univers-krosmoz.fr/assets/oeuvres/mangas/la-bilbible-dofus-couverture.jpg"
   },
   {
+    "slug": "dofus-les-mains-eniripsa",
+    "title": "Dofus Quest — Les Mains d’Eniripsa",
+    "description": "Deux guérisseurs cherchent les fleurs de Dzibi, sous les yeux de la déesse Eniripsa et de Rushu.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/livres/dofus-les-mains-eniripsa.webp"
+  },
+  {
     "slug": "dofus-aux-tresors-kerubim",
     "title": "Dofus aux trésors de Kerubim",
     "description": "Kerubim Crépin, vieil Ecaflip installé à Astrub avec Joris, raconte ses souvenirs d'aventures à travers les objets de sa boutique.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/dofus-aux-tresors-kerubim.webp"
+  },
+  {
+    "slug": "dofus-aux-tresors-kerubim-romans",
+    "title": "Dofus — Aux trésors de Kerubim (romans)",
+    "description": "À Astrub, Joris écoute les exploits de son Papycha avant de partir lui-même à l’aventure avec Simone.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/livres/dofus-aux-tresors-kerubim-romans.webp"
   },
   {
     "slug": "dofus-le-film",
@@ -154,6 +166,12 @@
     "title": "Dofus",
     "description": "Le MMORPG DOFUS, point d'entrée majeur de l'Âge des Dofus.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/dofus-mmo-showcase.webp"
+  },
+  {
+    "slug": "dofus-livres-jeux",
+    "title": "Dofus — Vous êtes maître du récit",
+    "description": "À vous de choisir votre classe et de partir sur les traces des six Dofus primordiaux avec Mériana.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/livres/dofus-livres-jeux.webp"
   },
   {
     "slug": "julith-jahash-bd",
@@ -228,6 +246,12 @@
     "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/ogrest-tome-5.webp"
   },
   {
+    "slug": "wakfu-heroes-percimol",
+    "title": "Wakfu Heroes — Percimol",
+    "description": "Armé de son marteau, Percimol se dresse contre les Taures qui pillent le village des Flaqueux.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/livres/wakfu-heroes-percimol.webp"
+  },
+  {
     "slug": "corbeau-noir",
     "title": "Le Corbeau Noir",
     "description": "Kabrok, aventurier vieillissant, voit sa vie basculer quand Korvus, le premier Corbeau Noir, réapparaît pour un ultime duel.",
@@ -246,6 +270,18 @@
     "image": "https://univers-krosmoz.fr/assets/oeuvres/wakfu-mmo-showcase.webp"
   },
   {
+    "slug": "wakfu-les-larmes-de-sang",
+    "title": "Wakfu — Les Larmes de sang",
+    "description": "Silas, un jeune Sacrieur, apprend à maîtriser la magie du sang pour protéger Naïma.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/livres/wakfu-les-larmes-de-sang.webp"
+  },
+  {
+    "slug": "wakfu-ile-de-lorose",
+    "title": "Wakfu Nébuleuse — L’Île de Lorose",
+    "description": "Un Iop, une Sadida et un chien fantôme cherchent une île effacée des cartes depuis l’âge des Dofus.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/livres/wakfu-ile-de-lorose.webp"
+  },
+  {
     "slug": "remington",
     "title": "Remington",
     "description": "Remington et Grany Smisse, deux frères roublards, affrontent Ush Galesh et partent en quête d'une malédiction.",
@@ -258,16 +294,34 @@
     "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/maskemane.webp"
   },
   {
+    "slug": "boufbowl",
+    "title": "Boufbowl",
+    "description": "Sur une plage de Sidimote, Kriss la Krass renvoie le tir de Shura sous les yeux d’Atilah Stroud.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/livres/boufbowl.webp"
+  },
+  {
     "slug": "ogrest-la-legende",
     "title": "Ogrest la Legende",
     "description": "Alibert raconte à Yugo et Az les origines bouleversantes de l'ogre dont les larmes changeront le monde à jamais.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/ogrest-la-legende.webp"
   },
   {
+    "slug": "les-chroniques-de-wakfu",
+    "title": "Les Chroniques de Wakfu — Maille à partir",
+    "description": "Six récits suivent un kama de poche en poche, de la boutique d’un marchand au chemin où commence la série Wakfu.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/livres/les-chroniques-de-wakfu.webp"
+  },
+  {
     "slug": "wakfu-saison-1",
     "title": "Wakfu - Saison 1",
     "description": "Yugo découvre ses pouvoirs d'Eliatrope et forme la Confrérie du Tofu pour affronter Nox, un Xélor prêt à tout pour remonter le temps.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/wakfu-saison-1.webp"
+  },
+  {
+    "slug": "wakfu-romans",
+    "title": "Wakfu — Les romans",
+    "description": "Des Roublards en dirigeable dévalisent la Confrérie du Tofu pendant la traversée vers l’île d’Oma.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/livres/wakfu-romans.webp"
   },
   {
     "slug": "wakfu-gardiens-1",
@@ -292,6 +346,12 @@
     "title": "Wakfu - Saison 2",
     "description": "Yugo rencontre Qilby et découvre les secrets enfouis des Eliatropes, entre mémoire absolue, dragons primitifs et trahisons.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/wakfu-saison-2.webp"
+  },
+  {
+    "slug": "wakfu-la-serie-bd",
+    "title": "Wakfu — La série BD",
+    "description": "De Shak Shaka au Théâtre maudit, la Confrérie du Tofu vit trois aventures entre les épisodes de Wakfu.",
+    "image": "https://univers-krosmoz.fr/assets/oeuvres/livres/wakfu-la-serie-bd.webp"
   },
   {
     "slug": "wakfu-manga",

@@ -6,6 +6,93 @@
 */
 
 window.KROSMOZ_SEARCH_DATA = [
+{"title":"Silas","type":"Personnage","href":"pages/personnages/silas","summary":"Silas est le fils de Baajah et d’Elina.","keywords":"Silas silas Gardien de Naïma Sacrieur Les Sacrieurs Wakfu — Les Larmes de sang Wakfu (Livres)"},
+{"title":"Naïma","type":"Personnage","href":"pages/personnages/naima","summary":"Naïma vit seule à l’écart d’un village dont les habitants se méfient d’elle.","keywords":"Naïma naima Sœur d’Infectious Shushu Les Shushus Wakfu — Les Larmes de sang Wakfu (Livres)"},
+{"title":"Infectious","type":"Personnage","href":"pages/personnages/infectious","summary":"Infectious appartient à une fratrie de cinq Shushus chargés d’ouvrir un passage aux armées de Rushu.","keywords":"Infectious infectious Frère de Naïma Shushu Les Shushus Wakfu — Les Larmes de sang Wakfu (Livres)"},
+{"title":"Jeanjean","type":"Personnage","href":"pages/personnages/jeanjean","summary":"Jeanjean est un Iop de haute taille qui parcourt le Monde des Douze avec une épée gigantesque.","keywords":"Jeanjean jeanjean Voyageur en quête de Lorose Iop Les Iops Wakfu Nébuleuse — L’Île de Lorose Wakfu (Livres)"},
+{"title":"Pedili","type":"Personnage","href":"pages/personnages/pedili","summary":"Pedili est la Sadida qui accompagne Jeanjean dans sa quête de l’île de Lorose.","keywords":"Pedili pedili Voyageuse en quête de Lorose Sadida Les Sadidas Wakfu Nébuleuse — L’Île de Lorose Wakfu (Livres)"},
+{"title":"Bruménie","type":"Personnage","href":"pages/personnages/brumenie","summary":"Bruménie rêve de mettre fin aux combats grâce à une fleur.","keywords":"Bruménie brumenie En quête des fleurs de Dzibi Eniripsa Les Eniripsas Dofus Quest — Les Mains d’Eniripsa Dofus (Livres)"},
+{"title":"Elexter","type":"Personnage","href":"pages/personnages/elexter","summary":"Elexter accompagne Bruménie sur la route de Dzibilie.","keywords":"Elexter elexter En quête des fleurs de Dzibi Eniripsa Les Eniripsas Dofus Quest — Les Mains d’Eniripsa Dofus (Livres)"},
+{"title":"Swen Flowa","type":"Personnage","href":"pages/personnages/swen-flowa","summary":"Swen Flowa est un guerrier sadida qui veille sur les fleurs de Dzibi.","keywords":"Swen Flowa swen flowa Protecteur des Dzibis Sadida Les Sadidas Dofus Quest — Les Mains d’Eniripsa Dofus (Livres)"},
+{"title":"Atilah Stroud","type":"Personnage","href":"pages/personnages/atilah-stroud","summary":"Atilah Stroud entraîne les Siamwa Lékama.","keywords":"Atilah Stroud atilah stroud Entraîneuse des Siamwa Lékama Enutrof Les Enutrofs Boufbowl Wakfu (Livres) Milieu du Boufbowl"},
+{"title":"Ekmo","type":"Personnage","href":"pages/personnages/ekmo","summary":"Sous le surnom de Boucher sanglant, Ekmo a mené les Boufrogs Noirs à la victoire en coupe de Sidimote.","keywords":"Ekmo le Boucher Ancien boufbowler et père de Kriss Inconnu Milieu du Boufbowl Wakfu (Livres)"},
+{"title":"Shura","type":"Personnage","href":"pages/personnages/shura","summary":"Shura est le capitaine des Scorbutes, l’équipe entraînée par son père Otcho.","keywords":"Shura shura Capitaine des Scorbutes Inconnue Boufbowl Wakfu (Livres) Milieu du Boufbowl"},
+{"title":"Auréal","type":"Personnage","href":"pages/personnages/aureal","summary":"Auréal vit avec son époux Percimol au village des Flaqueux.","keywords":"Auréal aureal Épouse de Percimol Flaqueuse Les Flaqueux Wakfu Heroes — Percimol Wakfu (Livres)"},
+{"title":"Chinopet","type":"Personnage","href":"pages/personnages/chinopet","summary":"Chinopet dirige le village des Flaqueux.","keywords":"Chinopet chinopet Chef du village des Flaqueux Flaqueux Les Flaqueux Wakfu Heroes — Percimol Wakfu (Livres)"},
+{"title":"Jackapal","type":"Personnage","href":"pages/personnages/jackapal","summary":"Jackapal est un Flaqueux qui vient de perdre sa femme Mina lorsque Percimol appelle le village à se défendre contre les Taures.","keywords":"Jackapal jackapal Ami de Percimol et boufbowler Flaqueux Les Flaqueux Wakfu Heroes — Percimol Wakfu (Livres) Milieu du Boufbowl"},
+{"title":"Shak Shaka","type":"Personnage","href":"pages/personnages/shak-shaka","summary":"Shak Shaka règne sur le Shakopark, une ville entière consacrée aux divertissements.","keywords":"Shak Shaka shak shaka Roi du Shakopark Inconnue Wakfu — La série BD Wakfu (Livres)"},
+{"title":"Pashups","type":"Personnage","href":"pages/personnages/pashups","summary":"Pashups est un Shushu prisonnier d’un miroir du Shakopark.","keywords":"Pashups pashups Démon du palais des glaces Shushu Les Shushus Wakfu — La série BD Wakfu (Livres)"},
+{"title":"Robber Smisse","type":"Personnage","href":"pages/personnages/robber-smisse","summary":"Robber Smisse est le chef des Roublards qui approvisionnent Quézaquo en eau depuis la disparition de ses Gélutins.","keywords":"Robber Smisse robber smisse Marchand d’eau et musicien Roublard Les Roublards Wakfu — La série BD Wakfu (Livres)"},
+  {
+    "title": "Dofus Quest — Les Mains d’Eniripsa",
+    "type": "BD",
+    "href": "pages/chronologies/oeuvre-detail?work=dofus-les-mains-eniripsa",
+    "summary": "Deux guérisseurs cherchent les fleurs de Dzibi, sous les yeux de la déesse Eniripsa et de Rushu.",
+    "keywords": "Nicolas Devos et Arnaud Dewaele Ankama Éditions 2008"
+  },
+  {
+    "title": "Wakfu — Les Larmes de sang",
+    "type": "BD",
+    "href": "pages/chronologies/oeuvre-detail?work=wakfu-les-larmes-de-sang",
+    "summary": "Silas, un jeune Sacrieur, apprend à maîtriser la magie du sang pour protéger Naïma.",
+    "keywords": "Grégory Charlet Silas Naïma Ankama Éditions 2009–2011"
+  },
+  {
+    "title": "Wakfu Heroes — Percimol",
+    "type": "BD",
+    "href": "pages/chronologies/oeuvre-detail?work=wakfu-heroes-percimol",
+    "summary": "Armé de son marteau, Percimol se dresse contre les Taures qui pillent le village des Flaqueux.",
+    "keywords": "Percimole Maxe L’Hermenier et Wuye Changjie Ankama Éditions 2010"
+  },
+  {
+    "title": "Boufbowl",
+    "type": "Comics",
+    "href": "pages/chronologies/oeuvre-detail?work=boufbowl",
+    "summary": "Repéré pendant un entraînement clandestin, Kriss la Krass fait ses débuts chez les professionnels.",
+    "keywords": "Kriss la Krass Atilah Stroud Maxe L’Hermenier et Grelin Ankama Éditions 2011"
+  },
+  {
+    "title": "Wakfu — La série BD",
+    "type": "BD",
+    "href": "pages/chronologies/oeuvre-detail?work=wakfu-la-serie-bd",
+    "summary": "De Shak Shaka au Théâtre maudit, la Confrérie du Tofu vit trois aventures entre les épisodes de Wakfu.",
+    "keywords": "Isabelle Bauthian, Wuye Changjie, Kahel, Mig, Saturax, Laurent Bramardi et Tom Gobart Les Kamas de la soif — Partie 1 Les Kamas de la soif — Partie 2 Shak Shaka — Partie 1 Shak Shaka — Partie 2 Le Théâtre maudit Ankama Éditions 2011–2013"
+  },
+  {
+    "title": "Wakfu Nébuleuse — L’Île de Lorose",
+    "type": "BD",
+    "href": "pages/chronologies/oeuvre-detail?work=wakfu-ile-de-lorose",
+    "summary": "Un Iop, une Sadida et un chien fantôme cherchent une île effacée des cartes depuis l’âge des Dofus.",
+    "keywords": "Nébuleuses Toshy Ankama Éditions 2010"
+  },
+  {
+    "title": "Les Chroniques de Wakfu — Maille à partir",
+    "type": "BD",
+    "href": "pages/chronologies/oeuvre-detail?work=les-chroniques-de-wakfu",
+    "summary": "Six récits suivent un kama de poche en poche, de la boutique d’un marchand au chemin où commence la série Wakfu.",
+    "keywords": "Collectif Ankama Éditions 2009"
+  },
+  {
+    "title": "Dofus — Vous êtes maître du récit",
+    "type": "Livre-jeu",
+    "href": "pages/chronologies/oeuvre-detail?work=dofus-livres-jeux",
+    "summary": "À vous de choisir votre classe et de partir sur les traces des six Dofus primordiaux avec Mériana.",
+    "keywords": "livres jeux livres dont vous êtes le héros LDVELH Halden (Bruno Martin), avec la participation de Tot Les Vents d’émeraude Le Fil pourpre Les Larmes turquoise La Pyramide ocre De cendre et d’ivoire La Lune d’ébène Bayard Jeunesse 2013–2019"
+  },
+  {
+    "title": "Dofus — Aux trésors de Kerubim (romans)",
+    "type": "Roman",
+    "href": "pages/chronologies/oeuvre-detail?work=dofus-aux-tresors-kerubim-romans",
+    "summary": "Dans la boutique d’Astrub, Joris découvre cinq aventures de jeunesse de son Papycha.",
+    "keywords": "Christophe Lambert, avec la participation de Tot Le Ciel sur la tête Une étoile pour le shérif Panique à Astrub ! Le Décapiteur de Soiffard Tous en piste ! Bayard Jeunesse 2014–2015"
+  },
+  {
+    "title": "Wakfu — Les romans",
+    "type": "Roman",
+    "href": "pages/chronologies/oeuvre-detail?work=wakfu-romans",
+    "summary": "Des Roublards en dirigeable dévalisent la Confrérie du Tofu pendant la traversée vers l’île d’Oma.",
+    "keywords": "Christophe Lambert, avec la participation de Tot L’Attaque surprise Le Repaire des Roublards L’Affaire est dans le sac L’Eau et la Glace Danger dans la jungle Réunion de famille Les Naufrageurs L’Île de Gingerbrède Le Spectre aux doigts d’or Bayard Jeunesse 2013–2015"
+  },
 {"title":"Blair","type":"Personnage","href":"pages/personnages/blair","summary":"Blair, ancienne apprentie du Maître Corbac, est une chasseuse de démons liée aux Trépasseurs dans DOFUS Touch.","keywords":"Blair Maître Corbac Trépasseurs apprentie chasseuse démons Dofus Touch"},
 {"title":"Les Trépasseurs","type":"Groupe","href":"pages/groupes/trepasseurs","summary":"Les Trépasseurs guident les âmes vers Externam au service de Thanatena. Découvrez le Maître Corbac, Blair, Karon et Itspi.","keywords":"Trépasseurs Maître Corbac Blair Karon Itspi Thanatena Externam âmes"},
 {"title":"Tortue Brutale","type":"Personnage","href":"pages/personnages/tortue-brutale","summary":"Tortue Brutale, expert en explosifs, accompagne Kerubim Crépin, Crocosec et Kanigroo dans leurs aventures.","keywords":"Tortue Brutale Kerubim Crocosec Kanigroo Kanigrou Tortue Brutale Dofus Aux trésors de Kerubim"},
@@ -15,7 +102,7 @@ window.KROSMOZ_SEARCH_DATA = [
 {"title":"Sho Bubu","type":"Personnage","href":"pages/personnages/sho-bubu","summary":"Sho Bubu, époux de Mélo, est libéré de son anneau dans Le Silence des Anneaux, un épisode de Wakfu.","keywords":"Sho Bubu Sho-Bubu Shu Bubu Sho Boubou Écaflip Breta Cassis Le Silence des Anneaux Wakfu"},
 {"title":"Maître Nabur","type":"Personnage","href":"pages/personnages/maitre-nabur","summary":"Découvrez Maître Nabur, maître de Kerubim, Indie et Crail, de son enseignement des arts du combat à sa dernière quête pour retrouver sa famille.","keywords":"Nabur maître Kerubim Indie Crail ceinture Ding-Dong Nabura Dulcinea Una"},
 {"title":"Mylaise","type":"Personnage","href":"pages/personnages/mylaise","summary":"Découvrez Mylaise, prêtresse de l’Amour et alliée de Mamie Bonbon et Kuri, dont les chats de combat barrent la route à Arty dans la tour Enfer Mâle.","keywords":"Mylaise Écaflip Prêtresse Amour Mamie Bonbon Kuri tour Enfer Mâle DOFUS"},
-{"title":"Lupa","type":"Personnage","href":"pages/personnages/lupa","summary":"Découvrez Lupa, fille de Sacrieur, recruteuse de la Fratrie des Oubliés et protectrice d’une famille bouleversée par les événements du manga Ogrest.","keywords":"Lupa La protectrice des enfants oubliés SACRIEUR Dofus"},
+{"title":"Lupa","type":"Personnage","href":"pages/personnages/lupa","summary":"Découvrez Lupa, fille de Sacrieur, recruteuse de la Fratrie des Oubliés et protectrice d’une famille bouleversée par les événements du manga Ogrest.","keywords":"Lupa La protectrice des enfants oubliés SACRIEUR Dofus Les Sacrieurs La Fratrie des Oubliés"},
 {"title":"Merkator","type":"Personnage","href":"pages/personnages/merkator","summary":"Découvrez Merkator, adversaire de Captain Amakna, maître de l’Aquadôme de Sufokia et prisonnier dangereux d’Alkatrool à l’ère du Wakfu.","keywords":"Merkator Le maître de l’Aquadôme STEAMER Dofus, Wakfu"},
 {"title":"Roi Beldarion","type":"Personnage","href":"pages/personnages/roi-beldarion","summary":"Découvrez Beldarion, roi de Bonta, souverain impliqué dans les affaires de la cité et guerrier capable de remplacer Ilyzaelle.","keywords":"Roi Beldarion Le souverain de la cité blanche INCONNUE Dofus"},
 {"title":"Li Crounch del Toro","type":"Personnage","href":"pages/personnages/li-crounch-del-toro","summary":"Découvrez Li Crounch del Toro, le Sadida dessinateur qui accompagne Arty et Vald jusque dans les coulisses du temps.","keywords":"Li Crounch del Toro L’artiste des grandes aventures SADIDA Dofus"},
@@ -26,23 +113,24 @@ window.KROSMOZ_SEARCH_DATA = [
 {"title":"Kara","type":"Personnage","href":"pages/personnages/kara","summary":"Kara, fille de Khan Karkass et de Bakara, partage la passion du Boufbowl de ses sœurs Blitz et Tess dans Welsh & Shedar.","keywords":"Kara Blitz Tess Kara Khan Karkass Bakara boufbowl Welsh Shedar"},
 {"title":"Tess","type":"Personnage","href":"pages/personnages/tess","summary":"Tess, fille de Khan Karkass et de Bakara, pratique le Boufbowl avec ses sœurs Blitz et Kara dans Welsh & Shedar.","keywords":"Tess Blitz Tess Kara Khan Karkass Bakara boufbowl Welsh Shedar"},
 {"title":"Blitz","type":"Personnage","href":"pages/personnages/blitz","summary":"Blitz, fille de Khan Karkass et de Bakara, partage avec ses sœurs Tess et Kara la passion du Boufbowl dans Welsh & Shedar.","keywords":"Blitz Blitz Tess Kara Khan Karkass Bakara boufbowl Welsh Shedar"},
-{"title":"Actator","type":"Personnage","href":"pages/personnages/actator","summary":"Actator, puissant Pandawa des Brak’n’Black, affronte Kriss la Krass et ses alliés dans le tournoi de Boufbowl de Brâkmar.","keywords":"Actator La massue de Brâkmar Aktator massue Brakmar Maude Kriss Boufbowl Pandawa Brak’n’Black Les Pandawas Wakfu"},
+{"title":"Actator","type":"Personnage","href":"pages/personnages/actator","summary":"Actator, puissant Pandawa des Brak’n’Black, affronte Kriss la Krass et ses alliés dans le tournoi de Boufbowl de Brâkmar.","keywords":"Actator La massue de Brâkmar Aktator massue Brakmar Maude Kriss Boufbowl Pandawa Brak’n’Black Les Pandawas Wakfu Milieu du Boufbowl"},
 {"title":"Deserboss","type":"Personnage","href":"pages/personnages/deserboss","summary":"Deserboss est le Sadida corrompu qui prépare l’invasion du royaume Sadida pour Nox, grâce à ses poupées et à un portail végétal.","keywords":"Deserboss Le Sadida corrompu de Nox Déserboss Déserbos Deserbos Nox royaume Sadida arbre vie SADIDA Armée de Nox Les Sadidas Wakfu"},
 {"title":"Jactance Alamogorda","type":"Personnage","href":"pages/personnages/jactance-alamogorda","summary":"Jactance Alamogorda commente le Boufbowl à Bonta puis à Brâkmar, où il retrouve son frère Tendynite et intervient en faveur de Kriss la Krass.","keywords":"Jactance Alamogorda La voix du Boufbowl Jactance commentateur Bonta Brakmar Tendynite Kriss Inconnu Milieu du Boufbowl Wakfu"},
-{"title":"Mandhal","type":"Personnage","href":"pages/personnages/mandhal","summary":"Mandhal, chef d’une bande de Taures, terrorise les Flaqueux avant de se heurter à Yugo et à la résistance du village.","keywords":"Mandhal Le chef des Taures Mandale Mandal Taure Taures Flaqueux Percimol Mork MONSTRE Bande de Taures Wakfu"},
+{"title":"Manitou Zoth","type":"Personnage","href":"pages/personnages/manitou-zoth","summary":"Chef des Zoths de l’île d’Otomaï, le Manitou invoque des esprits élémentaires dans la maison de Bob l’Enutrof.","keywords":"Manitou Zoth chef des Zoths monstre compagnon DOFUS île d’Otomaï Cania Bob l’Enutrof Haku Turyé Le petit Manitou Le Grand Manitou Les Monstres"},
+{"title":"Mandhal","type":"Personnage","href":"pages/personnages/mandhal","summary":"Mandhal, chef d’une bande de Taures, terrorise les Flaqueux avant de se heurter à Yugo et à la résistance du village.","keywords":"Mandhal Le chef des Taures Mandale Mandal Taure Taures Flaqueux Percimol Mork MONSTRE Bande de Taures Wakfu Les Monstres"},
 {"title":"Nauséa","type":"Personnage","href":"pages/personnages/nausea","summary":"Nauséa, soigneuse Eniripsa d’Obecalp, prend en charge Amalia empoisonnée et envoie Yugo chercher le Sévérum dans la Forêt Maléfique.","keywords":"Nauséa La soigneuse d’Obecalp Nausea Obecalp Severum Sévérum Amalia Vénéneuse Ruel ENIRIPSA Les Eniripsas Wakfu"},
 {"title":"Riglesse","type":"Personnage","href":"pages/personnages/riglesse","summary":"Riglesse dirige les Magik Riktus qui attaquent la cabine de Moumoune au Passe du Grippe-sou dans l’épisode Guet-apens.","keywords":"Riglesse Le chef des Magik Riktus Magik Riktus Moumoune Orifan Passe Grippe-sou Guet-apens Non précisée Magik Riktus Wakfu"},
 {"title":"Sybannak","type":"Personnage","href":"pages/personnages/sybannak","summary":"Sybannak vit dans l’arbre qui produit le Sévérum, au cœur de la Forêt Maléfique. Yugo et Ruel la rencontrent en cherchant à sauver Amalia.","keywords":"Sybannak La Sadida de la Forêt Maléfique Sybannak Severum Sévérum Forêt Maléfique Ruel Amalia Sadida Les Sadidas Wakfu"},
 {"title":"Tendynite","type":"Personnage","href":"pages/personnages/tendynite","summary":"Tendynite commente les matchs de Boufbowl de Brâkmar aux côtés de son frère Jactance Alamogorda.","keywords":"Tendynite Le commentateur de Brâkmar Tendynite Jactance Alamogorda commentateur Boufbowl Brakmar Non précisée Milieu du Boufbowl Wakfu"},
 {"title":"Les Pantins de Nox","type":"Personnage","href":"pages/personnages/pantins-de-nox","summary":"Marama, Frisco et Tartufo sont les trois pantins de Nox : un Féca, un Crâ et un Sacrieur dont les techniques se complètent au combat.","keywords":"Les Pantins de Nox Marama, Frisco et Tartufo Marama Frisco Tartufo momies Nox Grougaloragran Feca Cra Sacrieur Féca · Crâ · Sacrieur Armée de Nox Wakfu"},
-{"title":"Gonard","type":"Personnage","href":"pages/personnages/gonard","summary":"Gonard, génie absorbant de Wakfu, dévore les kamas de Ruel Stroud. Les pièces en chocolat de Xav permettent de le vaincre.","keywords":"Gonard génie absorbant héraut cambrioleur or kamas chocolat Ruel Stroud Yugo Xav le Boulanger Wakfu Le sac de Ruel"},
+{"title":"Gonard","type":"Personnage","href":"pages/personnages/gonard","summary":"Gonard, génie absorbant de Wakfu, dévore les kamas de Ruel Stroud. Les pièces en chocolat de Xav permettent de le vaincre.","keywords":"Gonard génie absorbant héraut cambrioleur or kamas chocolat Ruel Stroud Yugo Xav le Boulanger Wakfu Le sac de Ruel Les Monstres"},
 {"title": "Béchamel", "type": "Personnage", "href": "pages/personnages/bechamel", "summary": "Béchamel, surnommée Bécha par Welsh, est son amie d’enfance à Brassica. Réfugiée après le passage des troupes de Zabel, elle décide de le soutenir.", "keywords": "Béchamel Marchande de Brassica et amie de Welsh Welsh Shedar Bécha Becha Bechamel écaflip"},
 {"title": "Shedar Sheran Sharm", "type": "Personnage", "href": "pages/personnages/shedar-sheran-sharm", "summary": "Shedar Sheran Sharm, fils de Zabel et prince de Bonta, reçoit une vision de Dardondakal avant de poursuivre son cousin Welsh avec Sipho.", "keywords": "Shedar Sheran Sharm Prince de Bonta Welsh Shedar Zabel Sipho Dofus Émeraude"},
 {"title": "Welsh Sheran Sharm", "type": "Personnage", "href": "pages/personnages/welsh-sheran-sharm", "summary": "Welsh Sheran Sharm, fils de Canelle et d’Annette, grandit auprès de Marmiton à Brassica avant de découvrir son héritage et la menace de sa tante Zabel.", "keywords": "Welsh Sheran Sharm héritier Bonta Canelle Annette Marmiton Brassica Mou Dofus Ivoire"},
 {"title": "Annette Sheran Sharm", "type": "Personnage", "href": "pages/personnages/annette-sheran-sharm", "summary": "Annette Sheran Sharm, Bellaphone, reine de Bonta et épouse de Canelle, confie leur fils Welsh à Joris avant de mourir dans Welsh & Shedar.", "keywords": "Annette Anette Sheran Sharm Bellaphone reine Bonta épouse Canelle mère Welsh Joris"},
 {"title": "Barak Zar", "type": "Personnage", "href": "pages/personnages/barak-zar", "summary": "Barak Zar, souverain Ouginak et demi-dieu, est le gardien du Dofus Pourpre que Zabel Sheran Sharm lui arrache dans Welsh & Shedar.", "keywords": "Barak Zar Ouginak demi-dieu gardien Dofus Pourpre Welsh Shedar Zabel Grivas"},
 {"title": "Brassica", "type": "Région", "href": "pages/regions/brassica", "summary": "Brassica, village rural du Monde des Douze, est le foyer de Welsh, Marmiton et Mou. Son marché et son histoire sont liés aux luttes pour le trône de Bonta.", "keywords": "Brassica village Monde des Douze Welsh Shedar Marmiton Mou marché Grimalkine Zabelle"},
-{"title": "Mou", "type": "Personnage", "href": "pages/personnages/mou", "summary": "Mou est le chacha de Welsh, élevé à Brassica auprès de Marmiton. Gourmand et facétieux, il veille sur le garçon depuis sa naissance dans Welsh & Shedar.", "keywords": "Mou chacha chat Welsh Shedar Marmiton Brassica Asalar"},
+{"title": "Mou", "type": "Personnage", "href": "pages/personnages/mou", "summary": "Mou est le chacha de Welsh, élevé à Brassica auprès de Marmiton. Gourmand et facétieux, il veille sur le garçon depuis sa naissance dans Welsh & Shedar.", "keywords": "Mou chacha chat Welsh Shedar Marmiton Brassica Asalar Les Ecaflips"},
 {"title": "Canelle Sheran Sharm", "type": "Personnage", "href": "pages/personnages/canelle-sheran-sharm", "summary": "Canelle Sheran Sharm, Huppermage, roi de Bonta et gardien du Dofus Ivoire, est le frère jumeau de Zabel, l’époux d’Annette et le père de Welsh.", "keywords": "Canelle Sheran Sharm Huppermage famille roi Bonta Dofus Ivoire Annette Welsh Zabel"},
 {"title": "Zabel Sheran Sharm", "type": "Personnage", "href": "pages/personnages/zabel-sheran-sharm", "summary": "Zabel Sheran Sharm, Huppermage et Reine Noire de Welsh & Shedar, est la gardienne du Dofus Ébène, la sœur de Canelle et la mère du prince Shedar.", "keywords": "Zabel Zabelle Sheran Sharm Huppermage famille Reine Noire Canelle Shedar Welsh Dofus Ébène Asalar"},
 {"title": "Marmiton", "type": "Personnage", "href": "pages/personnages/marmiton", "summary": "Marmiton, Iop et cuisinière de Brassica, a élevé Welsh comme son fils. Elle affronte Asalar pour le protéger dans Welsh & Shedar.", "keywords": "Marmiton cuisinière Brassica Welsh Shedar iop générale mère adoptive"},
@@ -269,7 +357,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/atone",
     "summary": "Découvrez Atone, personnage du Krosmoz : À la recherche d'émotions, classe, groupe, univers et biographie.",
-    "keywords": "Atone atone Atone Fiche personnage"
+    "keywords": "Atone atone Atone Fiche personnage Les Éliotropes La Fratrie des Oubliés"
   },
   {
     "title": "Aurora",
@@ -296,8 +384,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Bakara Jurgen",
     "type": "Personnage",
     "href": "pages/personnages/bakara-jurgen",
-    "summary": "Découvrez Bakara Jurgen, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Bakara Jurgen bakara jurgen Bakara Jurgen Fiche personnage"
+    "summary": "Bakara Jurgen, Huppermage de Bonta et sœur de Jahash, devient gardienne du Dofus Ivoire. Dans Welsh & Shedar, elle met les deux princes à l’épreuve.",
+    "keywords": "Bakara Jurgen Huppermage de génie gardienne du Dofus Ivoire Dardondakal Jahash Joris Khan Karkass Welsh Shedar"
   },
   {
     "title": "Balance Krosmique",
@@ -444,7 +532,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/bouillon",
     "summary": "Découvrez Bouillon, personnage du Krosmoz : Le plus fort des Éliotropes, classe, groupe, univers et biographie.",
-    "keywords": "Bouillon bouillon Bouillon Fiche personnage"
+    "keywords": "Bouillon bouillon Bouillon Fiche personnage Les Éliotropes La Fratrie des Oubliés"
   },
   {
     "title": "Bowisse",
@@ -612,7 +700,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/coqueline",
     "summary": "Coqueline est une Demi-Déesse Osamodas et l’un des membres les plus singuliers de la Fratrie des Oubliés. Profondément attachée au monde animal, elle consacre son existence…",
-    "keywords": "Coqueline coqueline Coqueline Fiche personnage"
+    "keywords": "Coqueline coqueline Coqueline Fiche personnage La Fratrie des Oubliés Les Osamodas"
   },
   {
     "title": "Corbeau Noir",
@@ -1088,14 +1176,14 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/elante",
     "summary": "L’Élante est une créature légendaire du Monde des Douze et la dernière représentante connue de son espèce. Entourée de mythes et de croyances anciennes liées au Royaume…",
-    "keywords": "Élante elante Élante Fiche personnage"
+    "keywords": "Élante elante Élante Fiche personnage Les Monstres"
   },
   {
     "title": "Elely de Percedal",
     "type": "Personnage",
     "href": "pages/personnages/elely-de-percedal",
     "summary": "Découvrez Elely de Percedal, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Elely de Percedal elely de percedal Elely de Percedal Fiche personnage"
+    "keywords": "Elely de Percedal elely de percedal Elely de Percedal Fiche personnage Famille Percedal Les Iops"
   },
   {
     "title": "Emelka",
@@ -1179,7 +1267,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/evangelyne",
     "summary": "Découvrez Evangelyne, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Evangelyne evangelyne Evangelyne Fiche personnage"
+    "keywords": "Evangelyne evangelyne Evangelyne Fiche personnage La Confrérie du Tofu Famille Percedal Les Crâs"
   },
   {
     "title": "Externam",
@@ -1214,7 +1302,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/flopin-de-percedal",
     "summary": "Découvrez Flopin de Percedal, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Flopin de Percedal flopin de percedal Flopin de Percedal Fiche personnage"
+    "keywords": "Flopin de Percedal flopin de percedal Flopin de Percedal Fiche personnage Famille Percedal Les Crâs"
   },
   {
     "title": "Foire du Trool",
@@ -1256,7 +1344,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/galanthe",
     "summary": "Inconnue - Figurants - Dofus",
-    "keywords": "Galanthe Épouse de Noximilien Colxen IOP Figurants Dofus Découvrez Galanthe Colxen, épouse de Noximilien et mère de Quartz, Aiguille et Pulsar, disparue dans le chaos d'Ogrest."
+    "keywords": "Galanthe Épouse de Noximilien Colxen IOP Dofus Découvrez Galanthe Colxen, épouse de Noximilien et mère de Quartz, Aiguille et Pulsar, disparue dans le chaos d'Ogrest. Les Iops"
   },
   {
     "title": "Galerie",
@@ -1312,7 +1400,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/goultard",
     "summary": "Découvrez Goultard, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Goultard goultard Goultard Fiche personnage famille-percedal Les Iops Les Gardiens"
+    "keywords": "Goultard goultard Goultard Fiche personnage Famille Percedal Les Iops Les Gardiens"
   },
   {
     "title": "Goultard le Barbare",
@@ -1361,7 +1449,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/groukakoss",
     "summary": "DRAGON - Dragons - Dofus",
-    "keywords": "Groukakoss groukakoss dragon dragons dragonne gardienne d un dofus"
+    "keywords": "Groukakoss groukakoss dragon dragons dragonne gardienne d un dofus Les Dragons Famille Sheran Sharm"
   },
   {
     "title": "Groupes",
@@ -1767,7 +1855,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/katar",
     "summary": "Katar est un ancien Sacrieur bontarien devenu l’un des plus redoutables serviteurs des forces démoniaques de Brâkmar. Son nom reste à jamais lié à la…",
-    "keywords": "Katar katar Katar Fiche personnage Les Sacrieurs L’Armée des Morts-Croisés"
+    "keywords": "Katar katar Katar Fiche personnage Les Sacrieurs L’Armée des Morts-Croisés L’Ordre du Cœur Vaillant"
   },
   {
     "title": "Katrepat",
@@ -1809,7 +1897,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/kerubim-crepin",
     "summary": "Découvrez Kerubim Crépin, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Kerubim Crépin kerubim crepin Kerubim Crépin Fiche personnage"
+    "keywords": "Kerubim Crépin kerubim crepin Kerubim Crépin Fiche personnage Les Ecaflips Les Gardiens"
   },
   {
     "title": "Khan Karkass",
@@ -1858,7 +1946,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/kriss-la-krass",
     "summary": "Découvrez Kriss la Krass, personnage du Krosmoz : Le plus grand Boufbowler brâkmarien, classe, groupe, univers et biographie.",
-    "keywords": "Kriss la Krass kriss la krass Kriss la Krass Fiche personnage"
+    "keywords": "Kriss la Krass kriss la krass Kriss la Krass Fiche personnage Les Sacrieurs Milieu du Boufbowl"
   },
   {
     "title": "Krosmoz",
@@ -2435,6 +2523,20 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Les Fécas fecas biographie Les Fécas"
   },
   {
+    "title": "Les Flaqueux",
+    "type": "Groupe",
+    "href": "pages/groupes/flaqueux",
+    "summary": "Les Flaqueux se liquéfient à la moindre frayeur. Quand les Taures s’en prennent à leurs récoltes, un villageois masqué décide de leur tenir tête.",
+    "keywords": "Les Flaqueux Flaqueuse Wakfu Percimol Chinopet Auréal Jackapal Grande Eau Taures Épouvantail"
+  },
+  {
+    "title": "Les Flaqueux",
+    "type": "Groupe",
+    "href": "pages/groupes/flaqueux-biographie",
+    "summary": "Des récoltes pillées par les Taures à la visite de Yugo et de ses compagnons, découvrez comment les Flaqueux ont appris à défendre leur village.",
+    "keywords": "Les Flaqueux Flaqueuse Wakfu Percimol Chinopet Auréal Jackapal Grande Eau Taures Épouvantail biographie"
+  },
+  {
     "title": "Les Forgelances",
     "type": "Groupe",
     "href": "pages/groupes/forgelances",
@@ -2571,8 +2673,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Les œuvres du Krosmoz",
     "type": "Chronologie",
     "href": "pages/chronologies/oeuvres",
-    "summary": "Une vitrine des œuvres du Krosmoz pour choisir par où entrer dans l'univers : séries, jeux, webtoons, films et récits majeurs.",
-    "keywords": "Les œuvres du Krosmoz oeuvres Les œuvres du Krosmoz Coups de cœur Animation Ankama Ankama Games Webtoons et mangas"
+    "summary": "Une vitrine des œuvres du Krosmoz pour choisir par où entrer dans l'univers : animation, jeux, webtoons, mangas, BD, comics, romans et livres-jeux.",
+    "keywords": "Les œuvres du Krosmoz oeuvres Les œuvres du Krosmoz Animation Jeux Webtoons mangas bandes dessinées comics romans et livres-jeux"
   },
   {
     "title": "Les Osamodas",
@@ -2880,7 +2982,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/maude",
     "summary": "Découvrez Maude, personnage du Krosmoz : Boufbowleuse masquée, classe, groupe, univers et biographie.",
-    "keywords": "Maude maude Maude Fiche personnage"
+    "keywords": "Maude maude Maude Fiche personnage Les Srams Brak’n’Black Milieu du Boufbowl"
   },
   {
     "title": "Médoroziam",
@@ -3083,7 +3185,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/nimoda",
     "summary": "Nimoda est une Osamodas de l’Ère de Waven, connue pour son rôle dans la légende de l’Élante ainsi que pour le destin tragique qui l’oppose à sa sœur Yrehn. Son histoire est…",
-    "keywords": "Nimoda nimoda Nimoda Fiche personnage"
+    "keywords": "Nimoda nimoda Nimoda Fiche personnage Les Osamodas"
   },
   {
     "title": "Nimotopia",
@@ -3132,7 +3234,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/nox",
     "summary": "Découvrez Nox, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Nox nox Nox Fiche personnage"
+    "keywords": "Nox nox Nox Fiche personnage Les Xélors Armée de Nox"
   },
   {
     "title": "OAV Noximilien l'horloger",
@@ -3314,7 +3416,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/percimol",
     "summary": "Découvrez Percimol, personnage du Krosmoz : Légende des Flaqueux, classe, groupe, univers et biographie.",
-    "keywords": "Percimol percimol Percimol Fiche personnage"
+    "keywords": "Percimol percimol Percimol Fiche personnage Les Monstres Les Flaqueux"
   },
   {
     "title": "Personnages",
@@ -3335,7 +3437,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/pin-de-percedal",
     "summary": "Découvrez Pin de Percedal, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Pin de Percedal pin de percedal Pin de Percedal Fiche personnage"
+    "keywords": "Pin de Percedal pin de percedal Pin de Percedal Fiche personnage Famille Percedal Les Iops"
   },
   {
     "title": "Plaines de Cania",
@@ -3412,7 +3514,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/pym-eoliath",
     "summary": "SACRIEUR - Démons des Heures - Dofus",
-    "keywords": "Pym Eoliath pym eoliath sacrieur demons-heures sacrieur lie a l hormonde"
+    "keywords": "Pym Eoliath pym eoliath sacrieur sacrieur lie a l hormonde Les Sacrieurs"
   },
   {
     "title": "Pyramide Ocre",
@@ -3468,7 +3570,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/raval",
     "summary": "Découvrez Raval, protecteur du mois de Septange, nécromancien lié aux trépamorts, à l’Aurore Pourpre et à la Fratrie des Oubliés.",
-    "keywords": "Raval raval Raval Fiche personnage Les Gardiens des Mois La Fratrie des Oubliés"
+    "keywords": "Raval raval Raval Fiche personnage Les Gardiens des Mois La Fratrie des Oubliés Les Roublards"
   },
   {
     "title": "Razeriane",
@@ -3482,7 +3584,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/razortemps",
     "summary": "Découvrez Razortemps, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Razortemps razortemps Razortemps Fiche personnage"
+    "keywords": "Razortemps razortemps Razortemps Fiche personnage Armée de Nox"
   },
   {
     "title": "Régions",
@@ -3566,7 +3668,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/rotalstrom",
     "summary": "Découvrez Rotalström, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Rotalström rotalström Rotalström Fiche personnage"
+    "keywords": "Rotalström rotalström Rotalström Fiche personnage Les Nécromes Les Dragons Dragons Primordiaux"
   },
   {
     "title": "Royaume Chuchoku",
@@ -3839,7 +3941,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/tristepin",
     "summary": "Découvrez Tristepin de Percedal, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Tristepin de Percedal tristepin Tristepin de Percedal Fiche personnage"
+    "keywords": "Tristepin de Percedal tristepin Tristepin de Percedal Fiche personnage La Confrérie du Tofu Famille Percedal Les Iops"
   },
   {
     "title": "Tylezia",
@@ -3902,7 +4004,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/volkaragnar",
     "summary": "Dragon - Mythe & légende - Dofus",
-    "keywords": "Volkaragnar Forgeron dragon de Sidimote Dragon Mythe & légende Dofus Découvrez Volkaragnar, dragon forgeron des Landes de Sidimote, créateur de Crocobur et pondeur du Dofus Forgelave."
+    "keywords": "Volkaragnar Forgeron dragon de Sidimote Dragon Mythe & légende Dofus Découvrez Volkaragnar, dragon forgeron des Landes de Sidimote, créateur de Crocobur et pondeur du Dofus Forgelave. Les Dragons La Fratrie des Oubliés"
   },
   {
     "title": "Wa Wabbit",
@@ -4042,14 +4144,14 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/yrehn",
     "summary": "Yrehn est une Osamodas de l’Ère de Waven et la dernière gardienne connue de L’Élante, une créature légendaire considérée comme l’ultime représentante de son espèce. Protectrice…",
-    "keywords": "Yrehn yrehn Yrehn Fiche personnage"
+    "keywords": "Yrehn yrehn Yrehn Fiche personnage Les Osamodas"
   },
   {
     "title": "Yugo",
     "type": "Personnage",
     "href": "pages/personnages/yugo",
     "summary": "Découvrez Yugo, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Yugo yugo Yugo Fiche personnage La Confrérie du Tofu Les Eliatropes Le Conseil des Six"
+    "keywords": "Yugo yugo Yugo Fiche personnage La Confrérie du Tofu Les Eliatropes Le Conseil des Six Famille Sheran Sharm"
   },
   {
     "title": "Clustus Sheran Sharm",

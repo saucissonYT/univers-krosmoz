@@ -2,19 +2,37 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 
-// Appartenances validées lors du contrôle éditorial du 9 décembre 2026.
+// Appartenances validées lors des contrôles éditoriaux de décembre 2026.
 // Les affiliations incertaines déjà présentes ne sont pas retirées ici.
 export const confirmedGroupMembers = {
   'gardiens-des-mois': ['djaul', 'sumens', 'solar'],
   'conseil-des-six': ['yugo', 'adamai', 'chibi', 'grougaloragran', 'mina', 'phaeris', 'qilby', 'shinonome', 'glip', 'balthazar', 'nora', 'efrim'],
   dieux: ['deesse-feca', 'dieu-osamodas', 'dieu-enutrof', 'dieu-sram', 'dieu-xelor', 'dieu-ecaflip', 'deesse-eniripsa', 'dieu-iop', 'deesse-cra', 'dieu-sadida', 'deesse-sacrieur', 'deesse-panda'],
   'guilde-allister': ['allister', 'ecaron'],
-  'ordre-du-coeur-vaillant': ['menalt'],
-  gardiens: ['arty', 'goultard', 'dodge', 'vil-smisse'],
-  'fratrie-des-oublies': ['adamai', 'dathura', 'lacrima', 'raval'],
+  'ordre-du-coeur-vaillant': ['menalt', 'katar'],
+  gardiens: ['arty', 'goultard', 'dodge', 'vil-smisse', 'kerubim-crepin'],
+  'fratrie-des-oublies': ['adamai', 'dathura', 'lacrima', 'raval', 'atone', 'bouillon', 'volkaragnar'],
+  'brak-n-black': ['maude'],
+  'armee-de-nox': ['nox', 'razortemps'],
+  'famille-sheran-sharm': ['yugo', 'groukakoss'],
+  roublards: ['raval'],
+  monstres: ['mandhal', 'manitou-zoth'],
   trepamorts: ['bethel-akarna', 'solar'],
   'voyageurs-dimensionnels': ['echo', 'major-qiu'],
   'armee-morts-croises': ['cornu-mollu', 'djaul', 'brumaire', 'katar', 'lethaline-sigisbul'],
+  flaqueux: ['aureal', 'chinopet', 'jackapal', 'percimol'],
+  'milieu-du-boufbowl': ['atilah-stroud', 'ekmo', 'shura', 'jackapal', 'kriss-la-krass', 'actator', 'maude'],
+};
+
+// Une relation avec une organisation ou une apparition ne vaut pas adhésion.
+export const excludedGroupMembers = {
+  trepasseurs: ['blair'],
+  'culte-ogrest': ['ogrest'],
+  'demons-heures': ['pym-eoliath'],
+  lancedur: ['cire-momore'],
+  osamodas: ['elante'],
+  sacrieurs: ['ekmo'],
+  bestiale: ['coqueline', 'elante', 'nimoda', 'yrehn'],
 };
 
 export const confirmedGroupLabels = {
@@ -25,9 +43,16 @@ export const confirmedGroupLabels = {
   'ordre-du-coeur-vaillant': 'L’Ordre du Cœur Vaillant',
   gardiens: 'Les Gardiens',
   'fratrie-des-oublies': 'La Fratrie des Oubliés',
+  'brak-n-black': 'Brak’n’Black',
+  'armee-de-nox': 'Armée de Nox',
+  'famille-sheran-sharm': 'Famille Sheran Sharm',
+  roublards: 'Les Roublards',
+  monstres: 'Les Monstres',
   trepamorts: 'Les Trépamorts',
   'voyageurs-dimensionnels': 'Les Voyageurs Dimensionnels',
   'armee-morts-croises': 'L’Armée des Morts-Croisés',
+  flaqueux: 'Les Flaqueux',
+  'milieu-du-boufbowl': 'Milieu du Boufbowl',
 };
 
 export const confirmedGroupsFor = slug => Object.entries(confirmedGroupMembers)
@@ -47,6 +72,16 @@ const attr = (html, name) => html.match(new RegExp(`\\b${name}="([^"]*)"`))?.[1]
 const setAttr = (html, name, value) => html.replace(new RegExp(`\\b${name}="[^"]*"`), `${name}="${escape(value)}"`);
 
 export function historicalGroupNote(slug, id) {
+  if (id === 'fratrie-des-oublies' && ['atone', 'bouillon'].includes(slug)) return 'Premier cercle d’Oropo';
+  if (id === 'fratrie-des-oublies' && slug === 'volkaragnar') return '';
+  if (id === 'gardiens' && slug === 'kerubim-crepin') return 'Première génération des Gardiens';
+  if (id === 'ordre-du-coeur-vaillant' && slug === 'katar') return 'Ancien membre, avant sa possession';
+  if (id === 'brak-n-black' && slug === 'maude') return 'Capitaine masquée';
+  if (id === 'armee-de-nox' && slug === 'nox') return 'Chef de l’armée';
+  if (id === 'armee-de-nox' && slug === 'razortemps') return 'Machine de guerre conçue par Nox';
+  if (id === 'famille-sheran-sharm' && slug === 'yugo') return 'Époux d’Amalia';
+  if (id === 'famille-sheran-sharm' && slug === 'groukakoss') return 'Épouse de Clustus';
+  if (id === 'roublards' && slug === 'raval') return 'Fondateur historique du clan des Roublards';
   if (id === 'fratrie-des-oublies' && confirmedGroupMembers[id].includes(slug)) return 'Ancienne appartenance à la Fratrie des Oubliés';
   if (id === 'armee-morts-croises') return 'Affiliation durant la campagne de Cornu Mollu';
   if (slug === 'solar' && id === 'gardiens-des-mois') return 'Ancienne appartenance : premier protecteur de Javian';
@@ -72,7 +107,7 @@ export function applyConfirmedGroups(root, { check = false } = {}) {
     const next = old.includes('\r\n') ? value.replace(/\r?\n/g, '\r\n') : value;
     if (old !== next) pending.set(file, next);
   };
-  const selected = new Set(Object.values(confirmedGroupMembers).flat());
+  const selected = new Set([...Object.values(confirmedGroupMembers).flat(), ...Object.values(excludedGroupMembers).flat()]);
   const records = new Map();
   const indexFile = 'pages/personnages/personnages.html';
   const cardPattern = /<a\b[^>]*class="character-card"[^>]*href="\/pages\/personnages\/[^"?#]+"[^>]*>[\s\S]*?<\/a>/g;
@@ -80,7 +115,13 @@ export function applyConfirmedGroups(root, { check = false } = {}) {
     const slug = attr(card, 'href').split('/').pop();
     if (!selected.has(slug)) return card;
     const groups = attr(card, 'data-group').split(/\s+/).filter(Boolean);
-    const labels = attr(card, 'data-group-label').split('||');
+    const labels = attr(card, 'data-group-label').split('||').filter(Boolean);
+    for (let i = groups.length - 1; i >= 0; i--) {
+      if (excludedGroupMembers[groups[i]]?.includes(slug)) {
+        groups.splice(i, 1);
+        labels.splice(i, 1);
+      }
+    }
     for (const id of confirmedGroupsFor(slug)) if (!groups.includes(id)) {
       groups.push(id); labels.push(confirmedGroupLabels[id]);
     }
@@ -103,11 +144,13 @@ export function applyConfirmedGroups(root, { check = false } = {}) {
     }));
     const value = record.groups.map((id, i) => {
       const link = existing.get(id);
-      if (!link) return groupLink(root, slug, id, record.labels[i]);
+      if (!link || (attr(link, 'href').includes('?group=') && fs.existsSync(path.join(root, 'pages/groupes', `${id}.html`)))) {
+        return groupLink(root, slug, id, record.labels[i]);
+      }
       const note = historicalGroupNote(slug, id);
       return note && !/\btitle=/.test(link) ? link.replace('<a ', `<a title="${escape(note)}" `) : link;
     }).join(', ');
-    stage(file, html.replace(re, (_, before, old, after) => before + value + after));
+    stage(file, html.replace(re, (_, before, old, after) => before + (value || 'Aucun groupe') + after));
   }
 
   // Ne pas reconstruire les grilles entières : leurs images et leur ordre sont éditoriaux.
@@ -115,8 +158,9 @@ export function applyConfirmedGroups(root, { check = false } = {}) {
     const file = `pages/groupes/${name}`, id = name.slice(0, -5);
     let html = read(file);
     const seen = new Set();
-    html = html.replace(/<a\b[^>]*class="character-card[^>]*href="[^"?#]*\/personnages\/[^"?#]+"[^>]*>[\s\S]*?<\/a>/g, card => {
+    html = html.replace(/(?:\r?\n[ \t]*)?<a\b[^>]*class="character-card[^>]*href="[^"?#]*\/personnages\/[^"?#]+"[^>]*>[\s\S]*?<\/a>/g, card => {
       const slug = attr(card, 'href').split('/').pop();
+      if (excludedGroupMembers[id]?.includes(slug) && !card.includes('data-related-character')) return '';
       seen.add(slug);
       const record = records.get(slug);
       return record ? setAttr(setAttr(card, 'data-group', record.groups.join(' ')), 'data-group-label', record.labels.join('||')) : card;
@@ -126,7 +170,7 @@ export function applyConfirmedGroups(root, { check = false } = {}) {
       const grid = /(<div class="region-characters-grid"[^>]*>)([\s\S]*?)(<\/div>)/;
       if (!grid.test(html)) throw new Error(`Grille des membres absente : ${file}`);
       const markup = additions.map(r => {
-        const candidates = [`assets/personnages/membres/${r.slug}.webp`, `assets/personnages/cartes/${r.slug}.webp`];
+        const candidates = [`assets/personnages/membres/${r.slug}.webp`, `assets/personnages/cartes/${r.slug}.webp`, `assets/personnages/${r.slug}-portrait-hd.webp`];
         const image = candidates.find(p => fs.existsSync(path.join(root, p)));
         if (!image) throw new Error(`Portrait absent : ${r.slug}`);
         const cls = attr(r.card, 'data-class'), universe = attr(r.card, 'data-universe');
@@ -144,12 +188,13 @@ export function applyConfirmedGroups(root, { check = false } = {}) {
     const visit = value => {
       if (!value || typeof value !== 'object') return;
       const record = records.get(value[key]);
-      if (record && Array.isArray(value[field])) {
+      const labels = record?.labels.map(plain);
+      if (labels && Array.isArray(value[field]) && JSON.stringify(labels) !== JSON.stringify(value[field])) {
         const re = new RegExp(`("${key}":\\s*"${record.slug}"[^{}]*?"${field}":\\s*)\\[[^\\]]*\\]`);
         const match = output.match(re);
         if (!match) throw new Error(`Groupes introuvables dans ${file} : ${record.slug}`);
-        const indent = field === 'groupe' ? '    ' : '      ';
-        const array = '[\n' + record.labels.map(label => indent + '  ' + JSON.stringify(plain(label))).join(',\n') + '\n' + indent + ']';
+        // Le catalogue de liens conserve une ligne par fiche, le DLE est indenté.
+        const array = field === 'groups' ? JSON.stringify(labels) : JSON.stringify(labels, null, 2).replace(/\n/g, '\n    ');
         output = output.replace(re, (_, prefix) => prefix + array);
       }
       for (const child of Object.values(value)) visit(child);
@@ -165,6 +210,7 @@ export function applyConfirmedGroups(root, { check = false } = {}) {
     const record = records.get(row.href.replace(/\.html$/, '').split('/').pop());
     if (!record || !/personnages\//.test(row.href)) continue;
     let keywords = row.keywords || '';
+    if (record.slug === 'pym-eoliath') keywords = keywords.replace(/\bdemons-heures\s*/g, '');
     for (const label of record.labels.map(plain)) if (!keywords.includes(label)) keywords += ' ' + label;
     const re = new RegExp(`("href"\\s*:\\s*${JSON.stringify(row.href).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[^{}]*?"keywords"\\s*:\\s*)"(?:\\\\.|[^"\\\\])*"`);
     if (!re.test(updatedSearch)) throw new Error(`Entrée de recherche absente : ${record.slug}`);

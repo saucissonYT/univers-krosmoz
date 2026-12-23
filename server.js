@@ -37,10 +37,21 @@ import { rejectApiAbuse } from "./lib/server/api-abuse.mjs";
 import { rejectUnsafeApiWrite } from "./lib/server/api-request.mjs";
 import { logger } from "./lib/server/logger.mjs";
 import { initializeLatestFiches } from "./lib/server/latest-fiches.mjs";
+import { handleHomeMeryde } from "./lib/server/home-meryde.mjs";
 import { handleNewsFeed, handleNewsImage } from "./lib/server/news-feed.mjs";
+import { handleClassicCatalog } from "./lib/server/classic-catalog.mjs";
+import { handleClassicSession } from "./lib/server/classic-session.mjs";
+import { createBankamaApi } from "./lib/server/bankama-api.mjs";
+import * as bankamaEngine from "./lib/server/bankama-engine.mjs";
+import { handleQuizCatalogue } from "./lib/server/quiz-catalogue.mjs";
+import { handleContentTarget, initializeLegacyContentTransition, resolveContentTarget } from "./lib/server/content-dle.mjs";
+import { getParisDayKey } from "./lib/server/http.mjs";
+import { characterChoices, readCharacterFiches } from "./lib/server/character-fiches.mjs";
 
 await initializeRequiredDatabase({ getDatabase, closeDatabase, logger });
+await initializeLegacyContentTransition(await getDatabase());
 const latestFiches = await initializeLatestFiches({ root, database: await getDatabase() });
+const handleBankama = createBankamaApi({ db: await getDatabase(), engine: bankamaEngine });
 
 const server = createServer(async (request, response) => {
   try {
@@ -53,6 +64,36 @@ const server = createServer(async (request, response) => {
     // Contrôles avant lecture du corps et avant toute ouverture/écriture en base.
     if (rejectUnsafeApiWrite(request, response, url)) return;
     if (rejectApiAbuse(request, response, url)) return;
+
+    if (url.pathname.startsWith("/api/bankama/")) {
+      await handleBankama(request, response, url);
+      return;
+    }
+
+    if (url.pathname === '/api/quiz-dle-catalogue') {
+      await handleQuizCatalogue(request, response, url);
+      return;
+    }
+    if (url.pathname === '/api/classique-catalog') {
+      handleClassicCatalog(request,response);return;
+    }
+    if (url.pathname === '/api/classique-session') {
+      handleClassicSession(request,response,url,await getDatabase());return;
+    }
+    if (url.pathname === '/api/content-dle-target') {
+      await handleContentTarget(request, response, url, await getDatabase());
+      return;
+    }
+    if (url.pathname === '/api/dle-characters') {
+      if (request.method !== 'GET') return sendJson(response, 405, { ok: false, message: 'Lecture uniquement.' });
+      const fiches = await readCharacterFiches();
+      return sendJson(response, 200, { ok: true, characters: characterChoices(fiches) });
+    }
+
+    if (url.pathname === "/api/meryde") {
+      await handleHomeMeryde(request, response, url);
+      return;
+    }
 
     if (request.method === "GET" && url.pathname === "/api/latest-fiches") {
       sendJson(response, 200, { items: latestFiches });
@@ -85,7 +126,7 @@ const server = createServer(async (request, response) => {
     }
 
     if (url.pathname === "/api/splash-dle-today/image") {
-      await handleSplashDleTodayImage(request, response);
+      await handleSplashDleTodayImage(request, response, async () => resolveContentTarget(await getDatabase(),'splash',getParisDayKey()));
       return;
     }
 

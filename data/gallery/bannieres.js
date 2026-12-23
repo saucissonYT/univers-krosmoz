@@ -938,6 +938,13 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "personnages"
     },
     {
+        "name":  "Manitou Zoth",
+        "href":  "manitou-zoth",
+        "slug":  "manitou-zoth",
+        "path":  "assets/personnages/cartes/manitou-zoth.webp",
+        "category":  "personnages"
+    },
+    {
         "name":  "Maskemane",
         "href":  "maskemane",
         "slug":  "maskemane",

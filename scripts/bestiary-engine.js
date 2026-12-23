@@ -53,6 +53,7 @@
     const filterCount = document.querySelector("[data-bestiary-filter-count]");
     const hunter = document.querySelector("[data-bestiary-hunter]");
     const hunterList = document.querySelector("[data-bestiary-hunter-list]");
+    const tileImages = window.KROSMOZ.helpers.createImageLoader();
     const hunterDetail = document.querySelector("[data-bestiary-hunter-detail]");
     const hunterImage = document.querySelector("[data-bestiary-hunter-image]");
     const hunterNumber = document.querySelector("[data-bestiary-hunter-number]");
@@ -202,7 +203,8 @@
 
     const buildEntries = (pageNodes, mode = selectedMode) => {
       const builtEntries = pageNodes.map((page, index) => {
-        const title = page.querySelector("h2")?.textContent?.trim() || `Fiche ${index + 1}`;
+        const heading = page.querySelector("h2");
+        const title = heading?.textContent?.trim() || `Fiche ${index + 1}`;
         const kicker = page.querySelector(".bestiary-kicker")?.textContent?.trim() || "";
         const image = page.querySelector(".bestiary-illustration img");
         const paragraphs = Array.from(page.querySelectorAll(".bestiary-scroll p"))
@@ -221,6 +223,7 @@
           compactParagraphs: getOnePageParagraphs(paragraphs),
           popupParagraphs: getPopupParagraphs(paragraphs),
           slug: getEntrySlug(title),
+          anchor: heading?.id || "",
           mode,
           titleSearch: normalize(title),
           search: normalize(`${title} ${kicker} ${page.textContent || ""}`),
@@ -474,8 +477,9 @@
       const start = hunterIndexPage * hunterPageSize;
       const visibleEntries = getVisibleEntries().slice(start, start + hunterPageSize);
 
+      tileImages.clear();
       hunterList.replaceChildren();
-      visibleEntries.forEach((entry) => {
+      visibleEntries.forEach((entry, position) => {
         const item = document.createElement("button");
         item.className = "bestiary-hunter-item";
         item.type = "button";
@@ -496,14 +500,13 @@
 
         const image = document.createElement("img");
         if (entry.isFallbackImage) image.classList.add("is-not-found");
-        image.src = entry.imageSrc;
         image.alt = "";
-        image.loading = "lazy";
         image.decoding = "async";
         image.addEventListener("error", () => {
           image.classList.add("is-not-found");
           image.src = "/assets/artefacts/notfound.webp";
         }, { once: true });
+        tileImages.load(image, entry.imageSrc, position < 6);
         medallion.appendChild(image);
 
         const copy = document.createElement("span");
@@ -1236,7 +1239,7 @@
 
       const findEntry = (mode) => {
         const modeData = modeEntries.get(mode);
-        return modeData?.entries?.find((entry) => entry.slug === targetSlug) || null;
+        return modeData?.entries?.find((entry) => entry.slug === targetSlug || entry.anchor === slug) || null;
       };
 
       let entry = findEntry(selectedMode);

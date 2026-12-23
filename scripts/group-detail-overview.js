@@ -9,7 +9,7 @@ window.KROSMOZ.detailOverviewEngine({
   pageClass: "group-overview-page",
   directorySegment: "groupes",
   fallbackTitle: "le groupe",
-  membersTitle: "Membres de ce groupe",
+  membersTitle: document.querySelector(".region-characters-section h2")?.textContent.trim() || "Membres de ce groupe",
   membersLimit: /\/dragons-primordiaux(?:\.html)?\/?$/.test(window.location.pathname) ? 7 : 6,
   entityLabel: "Groupe",
   items: [
@@ -32,6 +32,7 @@ window.KROSMOZ.detailOverviewEngine({
     { slug: 'eniripsas', name: 'Les Eniripsas', image: 'cartes/eniripsas.webp' },
     { slug: 'enutrofs', name: 'Les Enutrofs', image: 'cartes/enutrofs.webp' },
     { slug: 'fecas', name: 'Les Fécas', image: 'cartes/fecas.webp' },
+    { slug: 'flaqueux', name: 'Les Flaqueux', image: 'cartes/flaqueux.webp' },
     { slug: 'fratrie-des-oublies', name: 'La Fratrie des Oubliés', image: 'cartes/fratrie-des-oublies.webp' },
     { slug: 'forgelances', name: 'Les Forgelances', image: 'cartes/forgelances.webp' },
     { slug: 'gardiens-des-mois', name: 'Les Gardiens des Mois', image: 'cartes/gardiens-des-mois.webp' },

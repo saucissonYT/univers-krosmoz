@@ -150,11 +150,19 @@ export function buildPublication(root = defaultRoot) {
     const pageStories = isWork ? new Map([...stories].map(([slug, text]) => [slug,
       text.replace(/href="([a-z0-9-]+)([?#][^"]*)?"/g, 'href="../personnages/$1$2"')
     ])) : stories;
-    html = html.replace(new RegExp(escapeRegex(startMarker) + '[\\s\\S]*?' + escapeRegex(endMarker) + '\\s*'), '');
-    // Migration du prototype déjà présent sur Kerubim.
-    html = html.replace(/  <section class="character-chronicles"[\s\S]*?<\/section>\s*/g, '')
-      .replace(/\s*<template id="chronique-[^"]+">[\s\S]*?<\/template>/g, '');
-    if (selected.length || relocated.length) html = html.replace('</main>', renderSection(characterName, selected, people, pageStories, workLinks, relocated).replace(/\r?\n/g, newline) + newline + '</main>');
+    const section = selected.length || relocated.length
+      ? renderSection(characterName, selected, people, pageStories, workLinks, relocated).replace(/\r?\n/g, newline) + newline
+      : '';
+    const published = new RegExp(escapeRegex(startMarker) + '[\\s\\S]*?' + escapeRegex(endMarker) + '(?:\\r?\\n)?');
+    if (published.test(html)) {
+      // Conserver l’emplacement des chroniques, notamment avant la galerie de médias.
+      html = html.replace(published, () => section);
+    } else {
+      // Migration du prototype déjà présent sur Kerubim.
+      html = html.replace(/  <section class="character-chronicles"[\s\S]*?<\/section>\s*/g, '')
+        .replace(/\s*<template id="chronique-[^"]+">[\s\S]*?<\/template>/g, '');
+      if (section) html = html.replace('</main>', () => section + '</main>');
+    }
     for (const asset of ['styles/personnages/character-chronicles.css', 'scripts/character-chronicles.js']) {
       html = html.replace(new RegExp(`<${asset.endsWith('.css') ? 'link' : 'script'}[^>]*(?:href|src)="../../${escapeRegex(asset)}[^" ]*"[^>]*>${asset.endsWith('.js') ? '<\\/script>' : ''}\\r?\\n?`, 'g'), '');
       if (selected.length || relocated.length) {

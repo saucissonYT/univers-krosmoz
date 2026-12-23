@@ -1,14 +1,15 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { runInNewContext } from "node:vm";
 import { Writable } from "node:stream";
 import { finished } from "node:stream/promises";
 import { serveStatic } from "../lib/server/static.mjs";
 
 // Vérifie les destinations réellement servies, sans ouvrir de port réseau.
-const context = { window: {} };
-runInNewContext(await readFile(new URL("../data/search/search-data.js", import.meta.url), "utf8"), context, { timeout: 1000 });
-const entries = context.window.KROSMOZ_SEARCH_DATA;
+// Le serveur des tendances lit le tableau en JSON strict.
+const source = await readFile(new URL("../data/search/search-data.js", import.meta.url), "utf8");
+const match = source.match(/window\.KROSMOZ_SEARCH_DATA\s*=\s*(\[[\s\S]*\])\s*;/);
+assert.ok(match, "Catalogue de recherche introuvable");
+const entries = JSON.parse(match[1]);
 assert.ok(Array.isArray(entries) && entries.length > 0, "Index de recherche vide ou invalide");
 async function request(url) {
   const req = { url, method: "HEAD", headers: { host: "univers-krosmoz.fr" }, socket: { remoteAddress: "203.0.113.42" } };

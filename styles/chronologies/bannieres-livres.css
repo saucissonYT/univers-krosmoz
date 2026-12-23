@@ -1,0 +1,23 @@
+/* Même cadrage pour la fiche et la lecture. Les versions verticales réservent
+   le bas du dessin au titre et gardent les visages dans le tiers supérieur. */
+body .history-detail-hero:is([data-work="dofus-livres-jeux"], [data-work="les-chroniques-de-wakfu"])::before {
+  background-position: center top;
+}
+
+@media (orientation: portrait) {
+  [data-work="wakfu-heroes-percimol"] { --book-position: center top; --book-portrait: url('../../assets/oeuvres/bannieres/portrait/wakfu-heroes-percimol.webp'); }
+  [data-work="wakfu-la-serie-bd"] { --book-position: center top; --book-portrait: url('../../assets/oeuvres/bannieres/portrait/wakfu-la-serie-bd.webp'); }
+  [data-work="wakfu-romans"] { --book-position: center top; --book-portrait: url('../../assets/oeuvres/bannieres/portrait/wakfu-romans.webp'); }
+  [data-work="boufbowl"] { --book-position: center top; --book-portrait: url('../../assets/oeuvres/bannieres/portrait/boufbowl.webp'); }
+  [data-work="dofus-livres-jeux"] { --book-position: center top; --book-portrait: url('../../assets/oeuvres/bannieres/portrait/dofus-livres-jeux.webp'); }
+  [data-work="les-chroniques-de-wakfu"] { --book-position: center top; --book-portrait: url('../../assets/oeuvres/bannieres/portrait/les-chroniques-de-wakfu.webp'); }
+
+  #oeuvre-hero[data-work]::before {
+    background-image: var(--book-portrait, var(--region-hero-image));
+    background-position: var(--book-position, var(--region-hero-position, center));
+  }
+  body.history-immersive-page .history-detail-hero[data-work]::before {
+    background-image: var(--book-portrait);
+    background-position: center top;
+  }
+}

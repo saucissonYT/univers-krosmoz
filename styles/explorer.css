@@ -14,7 +14,7 @@ body.explorer-page::before {
   background:
     linear-gradient(180deg, rgba(2,3,8,.82), rgba(2,3,8,.93)),
     radial-gradient(circle at 50% 22%, rgba(0,0,0,.16), transparent 30rem),
-    url('../assets/explorer/backgrounds/bg-explorer.webp') center / cover no-repeat;
+    url('../assets/ui/bg-explorer.webp') center / cover no-repeat;
   opacity: .42;
 }
 body.explorer-chroniques-active::before {
@@ -52,7 +52,7 @@ body.explorer-chroniques-active::before {
   top: 50%;
   width: clamp(15px, 1.4vw, 22px);
   height: clamp(15px, 1.4vw, 22px);
-  background: url('../assets/personnages/ELIACUBE.webp') center / contain no-repeat;
+  background: url('../assets/ui/eliacube.webp') center / contain no-repeat;
   filter: drop-shadow(0 0 7px rgba(46,207,176,.58)) drop-shadow(0 0 14px rgba(46,207,176,.2));
   transform: translateY(-50%);
 }

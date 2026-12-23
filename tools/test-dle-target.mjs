@@ -3,6 +3,7 @@ import { readFile } from "node:fs/promises";
 import vm from "node:vm";
 import { resolveDleTarget } from "../lib/server/storage.mjs";
 import { calculateDailyTarget, getDailyCharacters } from "../lib/server/dle-target.mjs";
+import { resolveClassicSession } from "../lib/server/classic-session.mjs";
 import { getParisDayKey } from "../lib/server/http.mjs";
 
 // Base éphémère uniquement : aucun démarrage HTTP et aucune donnée locale modifiée.
@@ -38,7 +39,7 @@ try {
   const context = vm.createContext({
     getDatabase: async () => { databaseReads++; return db; },
     getParisDayKey: () => getParisDayKey(date),
-    resolveDleTarget,
+    resolveClassicSession: (database, day) => resolveClassicSession(database, day, { today: getParisDayKey(date) }),
     sendJson: (response, status, payload) => Object.assign(response, { status, payload })
   });
   vm.runInContext(handlerSource.replace("export ", ""), context);
@@ -47,7 +48,8 @@ try {
     await context.handleDleTarget({}, response, new URL("http://localhost/api/dle-target?" + query));
     return response;
   };
-  for (const candidate of [other, "absent-du-catalogue", "../../.env", ""]) {
+  for (const [index, candidate] of [other, "absent-du-catalogue", "../../.env", ""].entries()) {
+    if (index) db.prepare("DELETE FROM classic_dle_sessions WHERE day = ?").run(day);
     db.prepare("DELETE FROM dle_targets WHERE day = ?").run(day);
     const result = await request("game=classique&day=1999-01-01&candidate=" + encodeURIComponent(candidate));
     assert.equal(result.status, 200);

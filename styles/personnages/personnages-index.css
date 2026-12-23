@@ -842,17 +842,28 @@ body.characters-index-page.p2-page .characters-heading.p2-heading #p2-title::aft
 
 @media (max-width: 430px) {
   body.characters-index-page.p2-page .character-card {
-    grid-template-columns: 116px minmax(0, 1fr) auto !important;
-    min-height: 116px !important;
+    --portrait-size: clamp(80px, 26vw, 112px);
+    grid-template-columns: var(--portrait-size) minmax(0, 1fr) auto !important;
+    min-height: var(--portrait-size) !important;
   }
 
   body.characters-index-page.p2-page .character-card img {
-    width: 116px !important;
-    height: 116px !important;
+    width: var(--portrait-size) !important;
+    height: var(--portrait-size) !important;
+  }
+
+  body.characters-index-page.p2-page .character-card-copy {
+    padding-inline: 3vw 1vw !important;
+  }
+
+  body.characters-index-page.p2-page .character-card-copy strong {
+    font-size: clamp(0.88rem, 4.3vw, 1.14rem) !important;
+    letter-spacing: 0.08em !important;
   }
 
   body.characters-index-page.p2-page .character-card::after {
-    display: block !important;
+    padding-inline: 0.25rem 0.6rem !important;
+    letter-spacing: 0.1em !important;
   }
 }
 /* p2-mobile-cards-match-oeuvres:end */

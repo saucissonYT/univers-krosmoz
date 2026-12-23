@@ -51,3 +51,7 @@ __pycache__/
 # Fichiers de travail et exports locaux.
 /tmp/
 /exports/
+
+# Instructions de travail locales, jamais publiées.
+/AGENTS.md
+/.codex/config.toml

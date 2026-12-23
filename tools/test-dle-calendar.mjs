@@ -56,6 +56,7 @@ for (const size of [1, 3, 10, 11]) {
 // Les copies navigateur/serveurs doivent rester identiques.
 const core = (text) => text
   .slice(text.indexOf("  // Un calendrier continu"), text.indexOf("\n  };", text.indexOf("const selectDailyItem =")) + 5)
+  .replaceAll("\r\n", "\n")
   .replace("  export const selectDailyItem =", "  const selectDailyItem =");
 for (const file of ["dle-target.mjs", "splash.mjs"]) {
   assert.equal(core(await readFile(new URL("../lib/server/" + file, import.meta.url), "utf8")), core(source));

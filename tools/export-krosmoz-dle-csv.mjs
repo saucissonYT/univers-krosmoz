@@ -7,11 +7,13 @@ const columns = [
   "nom",
   "sexe",
   "classe",
-  "role",
   "groupe",
-  "origine",
-  "univers",
+  "apparitions",
   "region",
+  "status",
+  "hint",
+  "hintStatus",
+  "availableFrom",
   "image",
   "lien"
 ];

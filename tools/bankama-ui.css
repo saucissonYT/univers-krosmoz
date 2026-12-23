@@ -1,0 +1,150 @@
+/* Classement et compte, à droite de la barre de jeu. */
+#navClassement{height:100%;color:#fff;font:800 clamp(14px,1.08vw,18px)/1.2 var(--font);letter-spacing:-.012em}
+#navClassement:is(:hover,:focus-visible){color:#c3df47}
+#navDiscord i{color:#99a5ff;filter:drop-shadow(0 2px 1px #121426)}
+#navDiscord:is(:hover,:focus-visible) i{color:#c5ccff}
+@media(min-width:1561px) and (max-width:1720px){
+  header #navs{gap:15px}
+}
+@media(max-width:1300px){
+  #navClassement{font-size:13px}
+  header .tools{gap:7px}
+}
+@media(max-width:530px), (min-width:800px) and (max-width:1030px){
+  header #logo{display:none}
+  header .brand{flex:1 1 0;min-width:0;max-width:148px;margin-right:10px}
+  header #brandMark{width:100%;min-width:0}
+  #navClassement{font-size:12px}
+}
+@media(min-width:800px) and (max-width:890px){
+  header .tools{gap:4px;padding-right:6px;padding-left:10px}
+}
+@media(max-width:530px){
+  header .tools{gap:4px}
+}
+@media(max-width:365px){
+  header .tools{gap:3px;padding-right:4px}
+  header .tools .round{width:26px}
+}
+@media(max-width:345px){
+  #brandMark .seal{display:none}
+  #brandMark svg:last-child{width:90%}
+}
+
+/* Compte Discord facultatif, progression commune */
+.bkActions{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:10px}
+#dialogbody .bkDiscord{gap:8px;line-height:1.2;font-size:15px;min-width:0}
+.bkIdentite strong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bkDiscord .picto{width:24px;height:24px}
+#dialogbody .bkDiscord{background:#535fcf;color:white;font-weight:800}
+#dialogbody .bkDiscord:is(:hover,:focus-visible){background:#414dbf}
+#dialogbody:has(.bkCompte,.bkClassement){grid-template-columns:minmax(0,1fr)}
+.bkCompte,.bkClassement{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.bkIdentite{display:flex;align-items:center;gap:14px;padding:13px 15px;border-radius:8px;background:#e9eee2}
+.bkIdentite>div{min-width:0}
+.bkIdentite .picto{width:48px;height:48px}
+.bkIdentite small{color:#54654b;font-weight:700}
+.bkIdentite strong{font-size:21px;letter-spacing:-.03em}
+.bkExplication{color:#465348;line-height:1.5;text-wrap:pretty}
+#dialogbody .bkHistorique{margin:8px 0 0;padding-left:9px;border-left:3px solid #97b800;color:var(--muted);font-size:13px}
+#dialogbody .bkHorsLigne{margin:9px 0 0;padding:7px 10px;color:#664809;background:#fff3ce;border-radius:6px;font-size:13px}
+.bkScores{display:grid;grid-template-columns:repeat(4,1fr);margin:0;gap:4px;text-align:center}
+.bkScores>div{min-width:0}
+.bkScores dt{font-size:12px;color:var(--muted)}
+.bkScores .picto{width:28px;height:28px;margin:0 auto 2px}
+.bkScores dd{margin:0;font-size:14px;font-weight:800;overflow-wrap:anywhere}
+.bkLiens{display:flex;align-items:center;justify-content:space-around;gap:6px;flex-wrap:wrap}
+.bkLien{font-size:13px;font-weight:700;padding:5px;color:#445728;text-decoration:underline;text-underline-offset:3px}
+.bkLien:hover{color:#253507}
+
+/* Classements */
+dialog#modal:has(.bkClassement){max-width:min(96vw,780px);max-height:96svh}
+.bkTris{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.bkTris button{display:flex;align-items:center;justify-content:center;gap:8px;padding:10px 4px;line-height:1.2;font-size:14px;font-weight:800;border:1px solid var(--line);border-radius:8px;background:#fff}
+.bkTris .picto{width:32px;height:32px}
+.bkTris button:hover{background:#eef1e7;border-color:#a6b492}
+.bkTris button[aria-pressed=true]{background:#edf5d5;border-color:#8ba911;box-shadow:inset 0 0 0 1px #8ba911;color:#3e500d}
+.bkCritere,.bkMaPlace{display:flex;align-items:center;gap:8px}
+.bkCritere{justify-content:space-between;font-size:14px;line-height:1.25}
+.bkCritere span{flex:none;color:var(--muted);font-weight:700;font-size:12px;text-transform:uppercase}
+.bkListe{max-height:clamp(130px,calc(92svh - 325px),405px);overflow:auto;scrollbar-width:thin;background:white;border:1px solid var(--line);border-radius:8px}
+.bkMessage:not([hidden]){display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px;gap:8px;text-align:center;min-height:110px;font-size:14px;color:var(--muted);text-wrap:balance}
+.bkMessage .picto{height:48px;width:48px}
+.bkMessage strong{color:var(--ink);font-size:18px}
+.bkListe table{border-collapse:separate;border-spacing:0;width:100%;font-size:14px;text-align:right;font-variant-numeric:tabular-nums}
+.bkListe :is(td,th){padding:9px 12px;white-space:nowrap}
+.bkListe tr>:first-child{width:58px;text-align:center}
+.bkListe tr>:nth-child(2){text-align:left;width:32%}
+.bkListe thead th{position:sticky;top:0;background:#e8ebe3;color:#526052;font-size:12px;z-index:1}
+.bkListe .bkTriActif{font-weight:800;color:#455909}
+.bkListe thead .bkTriActif{background:#dce7bd}
+.bkListe tbody th{max-width:0;text-overflow:ellipsis;overflow:hidden;font-weight:700}
+.bkListe tbody tr+tr>:is(td,th){border-top:1px solid #e8ebe3}
+.bkListe tbody td:first-child span{display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 3px;border-radius:50%;font-weight:800;font-size:13px;color:var(--muted)}
+.bkListe tr[data-rang="1"]{--metal:#ffce42;--bord:#ca8d13;background:#fff6d8}
+.bkListe tr[data-rang="2"]{--metal:#d7e4ea;--bord:#90a4b1;background:#f0f5f7}
+.bkListe tr[data-rang="3"]{--metal:#f3b982;--bord:#b57040;background:#fff1e3}
+.bkListe tr:is([data-rang="1"],[data-rang="2"],[data-rang="3"]) td:first-child span{color:#382e19;background:var(--metal);border:1px solid var(--bord);box-shadow:inset 0 1px 1px #fff9,0 1px 0 var(--bord)}
+.bkListe .bkMoi th{color:#475812}
+.bkListe .bkMoi td:first-child{box-shadow:inset 4px 0 #92ae12}
+.bkMaPlace:not(:empty){padding:10px 13px;border-radius:7px;background:#e9eee2;font-size:13px;color:#45523d}
+.bkMaPlace .picto{width:24px;height:24px}
+.bkMaPlace span{margin-left:auto;font-weight:700}
+.bkActions{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)}
+
+@media(max-width:670px),(max-height:600px){
+ dialog#modal:has(.bkClassement,.bkCompte){--pad:12px;--pad-y:11px;max-height:96svh}
+ #modal:has(.bkClassement,.bkCompte) .dialogtop{padding-block:8px}
+ #dialogbody:has(.bkClassement,.bkCompte),.bkClassement,.bkCompte{gap:9px}
+ .bkTris{gap:5px}
+ .bkTris button{font-size:12px;padding:6px 2px;gap:5px}
+ .bkTris .picto{width:25px;height:25px}
+ .bkListe{max-height:clamp(112px,calc(92svh - 276px),380px)}
+ .bkListe :is(td,th){padding:6px 8px}
+ .bkListe tr>:first-child{width:42px}
+ .bkCritere,.bkMaPlace:not(:empty){font-size:12px}
+ .bkMaPlace:not(:empty){padding:7px 10px}
+ #dialogbody .bkDiscord{font-size:13px;gap:5px;padding:7px}
+ #dialogbody .bkActions button{font-size:13px;padding:8px}
+ .bkScores dd{font-size:12px}
+}
+@media(max-width:670px){
+ .bkTris button{flex-direction:column;font-size:clamp(10px,2.9vw,13px)}
+ .bkListe [data-score]:not(.bkTriActif){display:none}
+ .bkListe table{font-size:13px}
+ .bkListe .bkTriActif{width:30%}
+ .bkListe tr>:nth-child(2){width:auto}
+ .bkMessage:not([hidden]){font-size:13px;padding:12px}
+ .bkMaPlace:not(:empty){gap:5px}
+}
+@media(max-width:390px){
+ .bkMaPlace .picto{display:none}
+ .bkActions{gap:6px}
+ .bkScores{grid-template-columns:1fr 1fr}
+ .bkLien{font-size:12px}
+}
+@media(max-height:550px){
+ .bkExplication{font-size:13px;line-height:1.4}
+ .bkIdentite{padding:7px;gap:8px}
+ .bkIdentite .picto{width:31px;height:31px}
+ .bkIdentite strong{font-size:16px}
+ .bkScores{grid-template-columns:repeat(4,1fr)}
+ .bkScores .picto{width:23px;height:23px}
+ #dialogbody:has(.bkCompte) button{font-size:13px;padding-block:6px}
+}
+@media(max-height:460px){
+ dialog#modal:has(.bkClassement){--pad-y:6px}
+ #modal:has(.bkClassement) .dialogtop{padding-block:4px}
+ #dialogbody:has(.bkClassement),.bkClassement{gap:6px}
+ .bkTris button{flex-direction:row;padding:5px 2px}
+ .bkListe{max-height:clamp(100px,calc(96svh - 215px),205px)}
+ .bkMessage .picto{display:none}
+ .bkMessage:not([hidden]){min-height:95px;gap:3px}
+ .bkMaPlace:not(:empty){padding:5px 9px}
+}
+@media(min-width:540px) and (max-height:460px){
+ dialog#modal:has(.bkCompte){max-width:min(96vw,730px)}
+ #dialogbody:has(.bkCompte){grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-content:center;gap:6px 12px}
+ .bkCompte{grid-row:1/span 3;align-content:center}
+ .bkLiens{gap:0}
+}

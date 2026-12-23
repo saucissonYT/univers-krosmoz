@@ -15,24 +15,52 @@
   const basePath = stripFileName(currentPath);
   const rootUrl = new URL(document.currentScript ? "../" : "./", document.currentScript ? document.currentScript.src : window.location.href);
 
+  const isLocalPreview = ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname);
+  const overviewPath = "/pages/chronologies/oeuvre-detail";
+
+  // En développement, un serveur démarré avant la mise à jour du catalogue
+  // peut encore renvoyer 404 pour une œuvre disponible dans le navigateur.
+  async function resolveOverview(url) {
+    if (isLocalPreview) {
+      const response = await fetch(url, { method: "HEAD" }).catch(() => null);
+      if (response?.status === 404) {
+        url.searchParams.set("apercu", url.searchParams.get("work"));
+        url.searchParams.delete("work");
+      }
+    }
+    return url.href;
+  }
+
+  // Les anciennes adresses des livres étaient aussi des liens de présentation.
+  // Une demande explicite de lecture ou un lien vers un passage garde le récit.
+  if (document.body?.classList.contains("history-work-page")
+      && new URLSearchParams(location.search).get("lecture") !== "1"
+      && !document.getElementById(location.hash.slice(1))) {
+    const slug = currentPath.split("/").pop().replace(/\.html$/i, "");
+    const overview = new URL(overviewPath, rootUrl);
+    overview.searchParams.set("work", slug);
+    document.documentElement.hidden = true;
+    resolveOverview(overview).then((href) => location.replace(href));
+    return;
+  }
+
+  if (isLocalPreview) {
+    document.addEventListener("click", (event) => {
+      if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const link = event.target.closest("a[href]");
+      if (!link || link.target || link.origin !== location.origin || link.pathname !== overviewPath) return;
+      const url = new URL(link.href);
+      if (!url.searchParams.has("work")) return;
+      event.preventDefault();
+      resolveOverview(url).then((href) => location.assign(href));
+    });
+  }
+
   const links = [
-    {
-      label: "Explorer",
-      href: "pages/explorer",
-      match: "/pages/explorer",
-      items: [
-        { label: "Vidéos", href: "pages/explorer?category=videos" },
-        { label: "Actualités", href: "pages/explorer?category=actualites" },
-        { label: "Jeux", href: "pages/explorer?category=jeux" },
-        { label: "Chroniques", href: "pages/explorer?category=chroniques" },
-        { label: "Lexique", href: "pages/explorer?category=lexique" },
-        { label: "Galerie", href: "pages/explorer?category=galerie" }
-      ]
-    },
     {
       label: "Chronologie",
       href: "pages/chronologies/chronologie-historique",
-      match: ["/pages/chronologies/chronologie-historique", "/pages/histoire/"],
+      match: ["/pages/chronologies/chronologie-historique", "/pages/chronologies/chronologie-oeuvres", "/pages/histoire/"],
       items: [
         { label: "Récit", href: "pages/histoire/histoire-krosmoz" },
         { label: "Histoire", href: "pages/chronologies/chronologie-historique" },
@@ -46,16 +74,23 @@
       items: [
         { label: "Animation", href: "pages/chronologies/oeuvres#animation" },
         { label: "Jeux", href: "pages/chronologies/oeuvres#jeux" },
-        { label: "Webtoon", href: "pages/chronologies/oeuvres#webtoon" }
+        { label: "Webtoon", href: "pages/chronologies/oeuvres#webtoon" },
+        { label: "BD & comics", href: "pages/chronologies/oeuvres#bd" },
+        { label: "Romans & livres-jeux", href: "pages/chronologies/oeuvres#romans" }
       ]
     },
     {
-      label: "Personnages",
+      label: "Encyclopédie",
       href: "personnages",
-      match: ["/personnages", "/pages/personnages"],
+      match: ["/personnages", "/pages/personnages", "/bestiaire", "/artefacts", "/pages/artefacts/"],
       items: [
         { label: "Personnages", href: "personnages" },
-        { label: "Groupes", href: "personnages#groupes" }
+        { label: "Groupes", href: "personnages#groupes" },
+        { label: "Monstres", href: "bestiaire" },
+        { label: "Boss", href: "bestiaire#boss" },
+        { label: "Créatures", href: "bestiaire#creatures" },
+        { label: "Reliques", href: "artefacts#reliques" },
+        { label: "Objets", href: "artefacts#objets" }
       ]
     },
     {
@@ -63,28 +98,20 @@
       href: "pages/regions",
       match: "/pages/regions",
       items: [
-        { label: "Plan", href: "pages/regions#plans" },
-        { label: "Dimension", href: "pages/regions#dimensions" },
-        { label: "Monde", href: "pages/regions#monde" }
+        { label: "Plans", href: "pages/regions#plans" },
+        { label: "Dimensions", href: "pages/regions#dimensions" },
+        { label: "Mondes", href: "pages/regions#monde" }
       ]
     },
     {
-      label: "Bestiaire",
-      href: "bestiaire",
-      match: "/bestiaire",
+      label: "Autres",
+      href: "lexique",
+      match: ["/lexique", "/pages/lexique", "/pages/media/galerie", "/jeux", "/pages/media/arbre-affinites"],
       items: [
-        { label: "Monstres", href: "bestiaire" },
-        { label: "Boss", href: "bestiaire#boss" },
-        { label: "Créatures", href: "bestiaire#creatures" }
-      ]
-    },
-    {
-      label: "Artefacts",
-      href: "artefacts",
-      match: ["/artefacts", "/pages/artefacts/"],
-      items: [
-        { label: "Reliques", href: "artefacts#reliques" },
-        { label: "Objets", href: "artefacts#objets" }
+        { label: "Lexique", href: "lexique" },
+        { label: "Galerie", href: "pages/media/galerie" },
+        { label: "Jeux", href: "jeux" },
+        { label: "Arbre des affinités", href: "pages/media/arbre-affinites" }
       ]
     },
     { label: "Contactez-nous", href: "contact", match: ["/contact", "/pages/contact/"] }
@@ -110,6 +137,9 @@
 
   window.KROSMOZ = window.KROSMOZ || {};
   window.KROSMOZ.socialLinks = socialLinks;
+  if (isLocalPreview && currentPath === overviewPath) {
+    window.KROSMOZ.previewWork = new URLSearchParams(location.search).get("apercu");
+  }
 
   const sharedSplitSentences = (text) => {
     const normalizedText = (text || "").replace(/\s+/g, " ").trim();
@@ -204,7 +234,59 @@
     .replace(/\s+/g, " ")
     .trim();
 
+  // Limiter les longues grilles à la zone visible et aux prochaines lignes.
+  // Un observateur par liste permet de libérer les anciennes cartes au filtrage.
+  const createImageLoader = (assign = (image, url) => { image.src = url; }) => {
+    const pending = new WeakMap();
+    const observer = typeof IntersectionObserver === "function"
+      ? new IntersectionObserver((entries) => {
+          for (const entry of entries) {
+            if (!entry.isIntersecting) continue;
+            const image = entry.target;
+            observer.unobserve(image);
+            const url = pending.get(image);
+            pending.delete(image);
+            if (url && image.isConnected) assign(image, url, entry);
+          }
+        }, { rootMargin: "350px 0px" })
+      : null;
+    return {
+      load(image, url, immediate = false) {
+        if (!url) return;
+        if (!observer || immediate) {
+          assign(image, url);
+          return;
+        }
+        pending.set(image, url);
+        observer.observe(image);
+      },
+      clear() {
+        observer?.disconnect();
+        observer?.takeRecords();
+      }
+    };
+  };
+
+  // La recherche, la galerie et les fiches réutilisent la même requête sur une page.
+  let characterIndex;
+  const loadCharacterIndex = () => {
+    if (!characterIndex) {
+      characterIndex = fetch(new URL("data/personnages/character-links.json", rootUrl))
+        .then(response => {
+          if (!response.ok) throw new Error("Index des personnages indisponible");
+          return response.json();
+        })
+        .catch(error => {
+          characterIndex = null;
+          throw error;
+        });
+    }
+    return characterIndex;
+  };
+
   window.KROSMOZ.helpers = {
+    loadCharacterIndex,
+    createImageLoader,
     splitSentences: sharedSplitSentences,
     toRoman: sharedToRoman,
     parisDateParts: sharedParisDateParts,
@@ -218,6 +300,7 @@
   const relativeFromPage = (sitePath) => {
     const target = new URL(sitePath, rootUrl);
     const targetPath = `${target.pathname}${target.search}${target.hash}`;
+    if (target.pathname === "/" && target.hash) return targetPath;
     return target.pathname.startsWith(basePath)
       ? `${target.pathname.slice(basePath.length)}${target.search}${target.hash}`
       : targetPath;
@@ -456,6 +539,9 @@
     }
 
     const active = isActive(entry) ? " active" : "";
+    if (entry.href === "contact") {
+      return `<a class="nav-link nav-contact${active}" href="${relativeFromPage(entry.href)}" aria-label="${entry.label}"><img src="${relativeFromPage("assets/icons/navbar-contact.svg")}" width="18" height="18" alt=""><span class="navbar-tooltip" aria-hidden="true">Contactez-nous</span></a>`;
+    }
     return `<a class="nav-link${active}" href="${relativeFromPage(entry.href)}">${entry.label}</a>`;
   };
 
@@ -509,7 +595,7 @@
   <div class="site-topbar">
     <div class="brand-shell">
       <a class="brand" href="/" aria-label="Univers Krosmoz">
-        <img src="${relativeFromPage("assets/logo-krosmoz.webp")}" alt="">
+        <img src="${relativeFromPage("assets/ui/logo-krosmoz.webp")}" alt="">
         <span>Univers Krosmoz</span>
       </a>
     </div>
@@ -600,7 +686,7 @@
     const regionOverviewMatch = path.match(/^\/pages\/regions\/([a-z0-9-]+)$/i);
     const groupOverviewMatch = path.match(/^\/pages\/groupes\/([a-z0-9-]+)$/i);
     const workOverviewMatch = path.match(/^\/pages\/chronologies\/oeuvre-detail$/i);
-    const workSlug = new URLSearchParams(window.location.search).get("work") || "";
+    const workSlug = pageParams.get("work") || window.KROSMOZ?.previewWork || "";
     const isCharacterPage = Boolean(characterMatch) && characterMatch[1] !== "personnages";
     const isRegionBiography = document.body.classList.contains("region-biography-page")
       && /^\/pages\/regions\/[a-z0-9-]+-biographie$/i.test(path);
@@ -1314,6 +1400,31 @@
     mountReadingHeading(config);
     mountReadingProgress(config);
   };
+
+  // Les fiches et les œuvres partagent le même accès au lexique contextualisé.
+  const mountLexiconShortcut = async (summary, page) => {
+    if (!summary) return;
+    try {
+      const { default: counts } = await import("./lexicon-linked-pages.js?v=77649f5bc2");
+      const count = counts[page];
+      if (!count) return;
+      const url = new URL("pages/lexique", rootUrl);
+      url.searchParams.set("lie", page);
+      const link = document.createElement("a");
+      link.className = "lexicon-shortcut";
+      link.href = url.href;
+      link.textContent = count === 1 ? "1 notice liée dans le lexique" : count + " notices liées dans le lexique";
+      summary.insertBefore(link, summary.querySelector(":scope > .history-back-link, :scope > .page-like"));
+    } catch {
+      // Une fiche reste lisible même si l’index des liens est indisponible.
+    }
+  };
+  window.KROSMOZ.mountLexiconShortcut = mountLexiconShortcut;
+  window.addEventListener("DOMContentLoaded", () => {
+    if (currentPath === overviewPath) return; // Le résumé de l’œuvre est créé après le chargement.
+    const summary = document.querySelector(".region-overview-summary, .character-overview-summary, .history-detail-panel");
+    mountLexiconShortcut(summary, currentPath.split("/pages/").pop().replace(/\.html$/, ""));
+  }, { once: true });
 
   /* ─── Correction globale des deux O consécutifs (Cinzel Decorative) ───
      Dans Cinzel Decorative, les glyphes O pendent et se chevauchent dans les

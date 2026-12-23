@@ -7,6 +7,16 @@
 
 (function () {
   const works = [
+    { title: "Dofus Quest — Les Mains d’Eniripsa", href: 'dofus-les-mains-eniripsa', image: '../../assets/oeuvres/livres/dofus-les-mains-eniripsa.webp', type: 'BD', era: 'dofus' },
+    { title: "Wakfu — Les Larmes de sang", href: 'wakfu-les-larmes-de-sang', image: '../../assets/oeuvres/livres/wakfu-les-larmes-de-sang.webp', type: 'BD', era: 'wakfu' },
+    { title: "Wakfu Heroes — Percimol", href: 'wakfu-heroes-percimol', image: '../../assets/oeuvres/livres/wakfu-heroes-percimol.webp', type: 'BD', era: 'wakfu' },
+    { title: "Boufbowl", href: 'boufbowl', image: '../../assets/oeuvres/livres/boufbowl.webp', type: 'Comics', era: 'wakfu' },
+    { title: "Wakfu — La série BD", href: 'wakfu-la-serie-bd', image: '../../assets/oeuvres/livres/wakfu-la-serie-bd.webp', type: 'BD', era: 'wakfu' },
+    { title: "Wakfu Nébuleuse — L’Île de Lorose", href: 'wakfu-ile-de-lorose', image: '../../assets/oeuvres/livres/wakfu-ile-de-lorose.webp', type: 'BD', era: 'wakfu' },
+    { title: "Les Chroniques de Wakfu — Maille à partir", href: 'les-chroniques-de-wakfu', image: '../../assets/oeuvres/livres/les-chroniques-de-wakfu.webp', type: 'BD', era: 'wakfu' },
+    { title: "Dofus — Vous êtes maître du récit", href: 'dofus-livres-jeux', image: '../../assets/oeuvres/livres/dofus-livres-jeux.webp', type: 'Livre-jeu', era: 'dofus' },
+    { title: "Dofus — Aux trésors de Kerubim (romans)", href: 'dofus-aux-tresors-kerubim-romans', image: '../../assets/oeuvres/livres/dofus-aux-tresors-kerubim-romans.webp', type: 'Roman', era: 'dofus' },
+    { title: "Wakfu — Les romans", href: 'wakfu-romans', image: '../../assets/oeuvres/livres/wakfu-romans.webp', type: 'Roman', era: 'wakfu' },
     { title: "DOFUS Arena — Manga", href: 'dofus-arena-manga', image: '../../assets/oeuvres/mangas/dofus-arena-manga-couverture.jpg', type: 'Manga', era: 'dofus' },
     { title: "Les Shushus de Rushu", href: 'les-shushus-de-rushu', image: '../../assets/oeuvres/mangas/les-shushus-de-rushu-couverture.jpg', type: 'Manga', era: 'dofus' },
     { title: "La Bilbible DOFUS", href: 'la-bilbible-dofus', image: '../../assets/oeuvres/mangas/la-bilbible-dofus-couverture.jpg', type: 'Manga', era: 'dofus' },

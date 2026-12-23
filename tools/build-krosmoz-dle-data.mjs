@@ -1,126 +1,28 @@
-﻿import fs from "node:fs";
+import fs from "node:fs";
 import path from "node:path";
+import { readClassicFicheMetadata } from "../lib/server/classic-fiches.mjs";
+import { gameCharacter } from "../lib/server/classic-catalog.mjs";
 
 const root = process.cwd();
-const charactersDir = path.join(root, "pages", "personnages");
 const outputFile = path.join(root, "data", "krosmoz-dle.json");
-const existingCharacters = new Map((fs.existsSync(outputFile) ? JSON.parse(fs.readFileSync(outputFile, "utf8")) : []).map(character => [character.slug, character]));
+const existing = fs.existsSync(outputFile) ? JSON.parse(fs.readFileSync(outputFile, "utf8")) : [];
+const catalog = new Map(existing.map(character => [character.slug, character]));
+const { characters: fiches, index } = readClassicFicheMetadata({ baseRoot: root });
+if (index.missingPages.length) throw new Error(`Fiches introuvables : ${index.missingPages.join(", ")}`);
 
-const fixMojibake = (value = "") => {
-  if (!/[ÃÂ]/.test(value)) return value;
-
-  try {
-    return Buffer.from(value, "latin1").toString("utf8");
-  } catch {
-    return value;
-  }
-};
-
-const decodeHtml = (value = "") =>
-  fixMojibake(
-    value
-      .replace(/&amp;/gi, "&")
-      .replace(/&quot;/gi, '"')
-      .replace(/&#39;/gi, "'")
-      .replace(/&apos;/gi, "'")
-      .replace(/&nbsp;/gi, " ")
-      .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
-      .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
-  );
-
-const clean = (value = "") =>
-  decodeHtml(
-    value
-      .replace(/<br\s*\/?>/gi, ", ")
-      .replace(/<[^>]+>/g, " ")
-  )
-    .replace(/\s+/g, " ")
-    .trim();
-
-const normalizeUnknown = (value) => {
-  const v = clean(value);
-  if (!v) return "Inconnu";
-  if (/^(inconnue?|non renseign[eé]e?|n\/a)$/i.test(v)) return "Inconnu";
-  return v;
-};
-
-const splitMulti = (value) => {
-  const cleaned = normalizeUnknown(value);
-  if (cleaned === "Inconnu") return [];
-  return cleaned
-    .split(/\s*,\s*/)
-    .map((part) => part.trim())
-    .filter(Boolean);
-};
-
-const files = fs
-  .readdirSync(charactersDir, { withFileTypes: true })
-  .filter((entry) => entry.isFile() && entry.name.endsWith(".html"))
-  .map((entry) => entry.name);
-
-const characters = [];
-
-for (const file of files) {
-  const fullPath = path.join(charactersDir, file);
-  const html = fs.readFileSync(fullPath, "utf8");
-
-  const nameMatch = html.match(/<h1[^>]*class=["'][^"']*\bhero-name\b[^"']*["'][^>]*>([\s\S]*?)<\/h1>/i);
-  if (!nameMatch) continue;
-
-  const nom = clean(nameMatch[1]);
-  if (!nom) continue;
-
-  const info = {};
-  const blockRegex = /<div[^>]*class=["'][^"']*\binfo-block\b[^"']*["'][^>]*>\s*<div[^>]*class=["'][^"']*\binfo-label\b[^"']*["'][^>]*>([\s\S]*?)<\/div>\s*<div[^>]*class=["'][^"']*\binfo-value\b[^"']*["'][^>]*>([\s\S]*?)<\/div>\s*<\/div>/gi;
-
-  let blockMatch;
-  while ((blockMatch = blockRegex.exec(html)) !== null) {
-    const label = clean(blockMatch[1]).toLowerCase();
-    info[label] = clean(blockMatch[2]);
-  }
-
-  const ogImageMatch = html.match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["'][^>]*>/i);
-  let image = `/assets/personnages/cartes/${path.basename(file, ".html")}.webp`;
-
-  if (ogImageMatch) {
-    try {
-      const url = new URL(ogImageMatch[1]);
-      image = url.pathname;
-    } catch {
-      if (ogImageMatch[1].startsWith("/")) image = ogImageMatch[1];
-    }
-  }
-
-  const existing = existingCharacters.get(path.basename(file, ".html"));
-  characters.push({
-    ...existing,
-    slug: path.basename(file, ".html"),
-    nom,
-    image,
-    lien: `/pages/personnages/${path.basename(file, ".html")}`,
-    sexe: normalizeUnknown(info["sexe"] ?? existing?.sexe),
-    classe: normalizeUnknown(info["classe"]),
-    role: normalizeUnknown(info["rôle"] ?? info["role"]),
-    groupe: splitMulti(info["groupe"]),
-    ...(existing?.region ? {} : { origine: existing?.origine ?? "Inconnu" }),
-    univers: splitMulti(info["apparitions"] ?? info["univers"])
+// Même lecture des classes, groupes et apparitions que le serveur. Conserver
+// l’ordre, les indices et les décisions de publication du catalogue éditorial.
+for (const fiche of fiches) {
+  const previous = catalog.get(fiche.slug);
+  const metadata = gameCharacter(fiche);
+  if (!metadata.image && previous?.image) metadata.image = previous.image;
+  catalog.set(fiche.slug, previous ? { ...previous, ...metadata } : {
+    ...metadata, region: [], status: "a_verifier", hint: "", hintStatus: "a_verifier", availableFrom: ""
   });
 }
 
-characters.sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
-
+const characters = [...catalog.values()];
 fs.mkdirSync(path.dirname(outputFile), { recursive: true });
 fs.writeFileSync(outputFile, JSON.stringify(characters, null, 2) + "\n", "utf8");
-
-const withClass = characters.filter((c) => c.classe !== "Inconnu").length;
-const withRole = characters.filter((c) => c.role !== "Inconnu").length;
-const withGroup = characters.filter((c) => c.groupe.length).length;
-const withUniverse = characters.filter((c) => c.univers.length).length;
-
-console.log(`Krosmoz Dle : ${characters.length} personnages générés.`);
-console.log(`Classe : ${withClass}/${characters.length}`);
-console.log(`Rôle : ${withRole}/${characters.length}`);
-console.log(`Groupe : ${withGroup}/${characters.length}`);
-console.log(`Univers : ${withUniverse}/${characters.length}`);
-console.log(`Fichier : ${path.relative(root, outputFile)}`);
+console.log(`Krosmoz Dle : ${fiches.length} fiches synchronisées dans ${path.relative(root, outputFile)}.`);
 

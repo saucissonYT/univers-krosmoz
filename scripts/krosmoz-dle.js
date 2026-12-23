@@ -1,5 +1,8 @@
 const DATA_URL = "../../data/krosmoz-dle.json";
 const TARGET_URL = "/api/dle-target";
+const CATALOG_URL = "/api/classique-catalog";
+const SESSION_URL = "/api/classique-session";
+const HINT_UNLOCK_ERRORS = 5;
 const UNKNOWN = "Inconnu";
 const STORAGE_PREFIX = "krosmoz-dle:fr";
 const DLE_GAME_KEY = "classique";
@@ -17,6 +20,14 @@ const messageEl = document.querySelector("#dle-message");
 const foundCountEl = document.querySelector("#dle-found-count");
 const yesterdayCharacterLink = document.querySelector("#dle-yesterday-character");
 const resultButton = document.querySelector("#dle-result-button");
+const hintSection = document.querySelector("#classic-hint-section");
+const hintTools = document.querySelector("#classic-hint-tools");
+const hintButton = document.querySelector("#classic-hint-button");
+const hintLabel = document.querySelector("#classic-hint-label");
+const hintCounter = document.querySelector("#classic-hint-counter");
+const hintHelp = document.querySelector("#classic-hint-help");
+const hintBox = document.querySelector("#classic-hint-box");
+const hintText = document.querySelector("#classic-hint-text");
 
 const winModal = document.querySelector("#dle-win-modal");
 const winImage = document.querySelector("#dle-win-image");
@@ -42,12 +53,24 @@ let selectedSlug = null;
 let guessedSlugs = new Set();
 let latestWinCharacter = null;
 let latestWinStats = null;
+let hintUsed = false;
+let yesterdayTarget = null;
+let unreadableSavedState = false;
+let legacyCharacters = [];
+let legacyThrough = "";
+let legacyComparisons = false;
+const guessSnapshots = new Map();
 
 const engine = window.KROSMOZ.dleEngine;
 const sessionDay = window.KROSMOZ.helpers.dayKey();
 const dayKey = () => sessionDay;
 const normalize = engine.normalize;
-const dailyCharacter = (key) => engine.selectDailyItem(characters, key, {
+const isPlayableCharacter = (character) => (character.status || "actif") === "actif" && character.playable !== false
+  && (!character.availableFrom || character.availableFrom <= sessionDay);
+const answerCharacters = () => legacyComparisons && legacyCharacters.length ? legacyCharacters : characters;
+const guessableCharacters = () => answerCharacters().filter(character => isPlayableCharacter(character) || character.slug === target?.slug || guessedSlugs.has(character.slug));
+const characterBySlug = (slug) => guessSnapshots.get(slug) || (target?.slug === slug ? target : answerCharacters().find(character => character.slug === slug));
+const dailyCharacter = (key) => engine.selectDailyItem(characters.filter(isPlayableCharacter), key, {
   namespace: DLE_GAME_KEY,
   minGapDays: 10,
   getId: (character) => character.slug
@@ -60,12 +83,68 @@ const stats = engine.createStats({
   statsVersion: "v2",
   bestLabel: "Meilleur score",
   getTargetSlug: () => target?.slug || "",
-  getDayExtra: () => ({})
+  getDayExtra: () => ({ hintUsed })
 });
 const { storageKey } = stats;
 const targetStorageKey = () => `${storageKey()}:target`;
 
+const validSnapshot = (character) => character && typeof character === "object"
+  && /^[a-z0-9-]{1,80}$/.test(character.slug || "") && typeof character.nom === "string" && character.nom.trim()
+  ? normalizeEntry({ ...character, apparitions: character.apparitions || character.univers || [] }) : null;
+const wrongAttemptCount = () => [...guessedSlugs].filter(slug => slug !== target?.slug).length;
+const hasHint = () => target?.hintStatus === "actif" && typeof target.hint === "string" && target.hint.trim();
+function updateHintAvailability() {
+  if (!hintButton) return;
+  const errors = wrongAttemptCount();
+  const solved = guessedSlugs.has(target?.slug);
+  const available = Boolean(hasHint());
+  const revealed = available && hintUsed;
+  const locked = errors < HINT_UNLOCK_ERRORS;
+
+  if (hintSection) hintSection.hidden = solved && !revealed;
+  if (hintTools) hintTools.hidden = revealed || solved;
+  hintButton.disabled = !available || solved || revealed || locked;
+  hintButton.setAttribute("aria-expanded", String(revealed));
+  if (hintLabel) hintLabel.textContent = available ? "Afficher l’indice" : "Indice indisponible";
+  if (hintCounter) {
+    hintCounter.hidden = !available;
+    hintCounter.textContent = `${Math.min(errors, HINT_UNLOCK_ERRORS)}/${HINT_UNLOCK_ERRORS}`;
+  }
+  if (hintHelp) hintHelp.hidden = !available;
+  if (hintText) hintText.textContent = revealed ? target.hint : "";
+  if (hintBox) hintBox.hidden = !revealed;
+}
+function revealHint() {
+  if (!hasHint() || hintUsed || guessedSlugs.has(target?.slug) || wrongAttemptCount() < HINT_UNLOCK_ERRORS) return;
+  hintUsed = true;
+  updateHintAvailability();
+  hintBox?.focus({ preventScroll: true });
+  stats.recordPlayed();
+  saveState();
+}
+
 const asArray = (value) => Array.isArray(value) ? value : [value].filter(Boolean);
+
+// Une classe composée compte pour chaque composante, sans découper les
+// libellés de plusieurs mots comme « Gardien des mois ».
+const classValues = (value) => asArray(value)
+  .flatMap(label => label.split(/[,/]/))
+  .map(label => label.trim())
+  .filter(Boolean)
+  .flatMap(label => normalize(label) === "dragon eliatrope" ? label.split(/\s+/) : [label]);
+
+const groupValues = (value) => asArray(value)
+  .flatMap(label => label.split(/,|\|\|/))
+  .map(label => label.trim())
+  .filter(label => label && !/^(?:aucun groupe(?: connu)?|inconnue?|non precisee?)$/.test(normalize(label)));
+
+const displayGroups = (groups) => groups.length ? groups.join(", ") : "Aucun groupe";
+
+const normalizeEntry = (character) => {
+  character.classe = classValues(character.classe);
+  character.groupe = groupValues(character.groupe);
+  return character;
+};
 
 const isUnknown = (value) => {
   if (Array.isArray(value)) return value.length === 0 || value.every(isUnknown);
@@ -112,7 +191,7 @@ const characterArticle = (character) =>
 
 const renderYesterdayCharacter = () => {
   if (!yesterdayCharacterLink || !characters.length) return;
-  const yesterday = dailyCharacter(window.KROSMOZ.helpers.previousDayKey(dayKey()));
+  const yesterday = yesterdayTarget || dailyCharacter(window.KROSMOZ.helpers.previousDayKey(dayKey()));
   if (!yesterday) return;
 
   yesterdayCharacterLink.textContent = yesterday.nom;
@@ -127,7 +206,7 @@ function renderSuggestions(query) {
     return;
   }
 
-  const matches = characters
+  const matches = guessableCharacters()
     .filter((character) => !guessedSlugs.has(character.slug))
     .filter((character) => normalize(character.nom).includes(q))
     .slice(0, 8);
@@ -173,6 +252,28 @@ function makeCell(text, status) {
   return cell;
 }
 
+function makeGroupCell(character, status) {
+  const cell = makeCell("", status);
+  const groups = asArray(character.groupe).filter(Boolean);
+  if (!groups.length) { cell.textContent = displayGroups(groups); return cell; }
+  const content = document.createElement('span');
+  content.className='classic-group-values';
+  for (const [index,name] of groups.entries()) {
+    if (index) content.append(document.createTextNode(", "));
+    const group = (character.groupLinks || []).find(entry => normalize(entry.name) === normalize(name));
+    const groupHref = typeof group?.href === "string" && /^\/pages\/groupes\/[a-z0-9-]+(?:\.html)?(?:#[^\s]*)?$/.test(group.href) ? group.href : null;
+    const ficheHref = typeof character.lien === "string" && /^\/pages\/personnages\/[a-z0-9-]+(?:\.html)?$/.test(character.lien) ? character.lien : null;
+    if (groupHref || ficheHref) {
+      const link = document.createElement("a"); link.textContent = name; link.href = groupHref || ficheHref;
+      link.className = "classic-group-link"; link.target = "_blank"; link.rel = "noopener";
+      link.title = groupHref ? `Voir le groupe ${name}` : "Voir le groupe dans la fiche du personnage";
+      content.append(link);
+    } else content.append(document.createTextNode(name));
+  }
+  cell.append(content);
+  return cell;
+}
+
 function withRevealDelay(element, delay) {
   element.style.setProperty("--dle-reveal-delay", `${delay}s`);
   return element;
@@ -193,10 +294,10 @@ function makeResultCell(isCorrect) {
 
 const guessStatuses = (character) => [
   statusFor(character.sexe, target.sexe),
-  statusFor(character.classe, target.classe),
+  statusFor(character.classe, target.classe, true),
   statusFor(character.groupe, target.groupe, true),
   statusFor(character.region, target.region, true),
-  statusFor(character.univers, target.univers, true)
+  statusFor(character.apparitions, target.apparitions, true)
 ];
 
 const statusSquare = (status) => {
@@ -216,7 +317,7 @@ const SHARE_GRID_START_Y = 236;
 const shareText = () => {
   const attempts = guessedSlugs.size;
   const rows = [...guessedSlugs]
-    .map((slug) => characters.find((character) => character.slug === slug))
+    .map(characterBySlug)
     .filter(Boolean)
     .map((character) => guessStatuses(character).map(statusSquare).join(""))
     .join("\n");
@@ -231,7 +332,7 @@ const shareText = () => {
 };
 
 const shareGridRows = () => [...guessedSlugs]
-    .map((slug) => characters.find((character) => character.slug === slug))
+    .map(characterBySlug)
     .filter(Boolean)
     .map((character) => guessStatuses(character));
 
@@ -360,9 +461,9 @@ function drawCharacterInfo(context, character, image) {
   const infoItems = [
     ["Sexe", displayValue(character.sexe)],
     ["Classe", displayValue(character.classe)],
-    ["Affiliation", displayValue(character.groupe)],
+    ["Groupe", displayGroups(character.groupe)],
     ["Région", displayValue(character.region)],
-    ["Apparition", displayValue(character.univers)]
+    ["Apparitions", displayValue(character.apparitions)]
   ];
 
   infoItems.forEach(([label, value], index) => {
@@ -471,10 +572,13 @@ const enableResultButton = (character, statsData) => {
 
 function renderGuess(character, persist = true) {
   if (!target || guessedSlugs.has(character.slug)) return;
+  if (character.slug === target.slug) character = target;
 
   guessedSlugs.add(character.slug);
+  guessSnapshots.set(character.slug, structuredClone(character));
   emptyEl.hidden = true;
   if (persist) stats.recordPlayed();
+  updateHintAvailability();
 
   const row = document.createElement("div");
   row.className = persist ? "dle-row is-revealing" : "dle-row";
@@ -497,11 +601,12 @@ function renderGuess(character, persist = true) {
   characterCell.append(portraitFrame);
   row.appendChild(characterCell);
 
-  row.appendChild(withRevealDelay(makeCell(displayValue(character.sexe), statusFor(character.sexe, target.sexe)), 0));
-  row.appendChild(withRevealDelay(makeCell(displayValue(character.classe), statusFor(character.classe, target.classe)), 0.5));
-  row.appendChild(withRevealDelay(makeCell(displayValue(character.groupe), statusFor(character.groupe, target.groupe, true)), 1));
-  row.appendChild(withRevealDelay(makeCell(displayValue(character.region), statusFor(character.region, target.region, true)), 1.5));
-  row.appendChild(withRevealDelay(makeCell(displayValue(character.univers), statusFor(character.univers, target.univers, true)), 2));
+  const statuses = guessStatuses(character);
+  row.appendChild(withRevealDelay(makeCell(displayValue(character.sexe), statuses[0]), 0));
+  row.appendChild(withRevealDelay(makeCell(displayValue(character.classe), statuses[1]), 0.5));
+  row.appendChild(withRevealDelay(makeGroupCell(character, statuses[2]), 1));
+  row.appendChild(withRevealDelay(makeCell(displayValue(character.region), statuses[3]), 1.5));
+  row.appendChild(withRevealDelay(makeCell(displayValue(character.apparitions), statuses[4]), 2));
   const resultCell = withRevealDelay(makeResultCell(character.slug === target.slug), 2.5);
   row.appendChild(resultCell);
 
@@ -591,52 +696,86 @@ share.bind();
 function saveState() {
   globalThis.KROSMOZ.safeStorage.setItem(storageKey(), JSON.stringify({
     target: target?.slug || "",
-    guesses: [...guessedSlugs]
+    targetSnapshot: target,
+    yesterdaySnapshot: yesterdayTarget,
+    guesses: [...guessedSlugs],
+    guessSnapshots: [...guessSnapshots.values()],
+    hintUsed,
+    legacyComparisons
   }));
   if (target?.slug) {
     globalThis.KROSMOZ.safeStorage.setItem(targetStorageKey(), target.slug);
   }
 }
 
+function readSavedState() {
+  try {
+    return JSON.parse(globalThis.KROSMOZ.safeStorage.getItem(storageKey()) || "null");
+  } catch {
+    unreadableSavedState = true;
+    return null;
+  }
+}
+
 function loadState() {
   try {
-    const saved = JSON.parse(globalThis.KROSMOZ.safeStorage.getItem(storageKey()) || "[]");
+    const saved = readSavedState();
+    if (unreadableSavedState) return false;
     const guesses = Array.isArray(saved) ? saved : saved?.guesses;
-    if (!Array.isArray(guesses)) return;
-    if (!target && saved?.target) {
-      target = characters.find((character) => character.slug === saved.target) || null;
+    if (saved == null) return true;
+    if (!Array.isArray(guesses)) {
+      messageEl.textContent = "La sauvegarde précédente est conservée mais son format doit être vérifié.";
+      return false;
+    }
+    hintUsed = Boolean(saved.hintUsed);
+    for (const snapshot of Array.isArray(saved.guessSnapshots) ? saved.guessSnapshots : []) {
+      const character = validSnapshot(snapshot);
+      if (character) guessSnapshots.set(character.slug, character);
     }
     for (const slug of guesses) {
-      const character = characters.find((c) => c.slug === slug);
-      if (character) renderGuess(character, false);
+      if (typeof slug !== "string" || !/^[a-z0-9-]{1,80}$/.test(slug)) throw new Error("invalid_saved_guess");
+      const character = characterBySlug(slug) || { slug, nom: slug, image: "", sexe: UNKNOWN, classe: UNKNOWN, groupe: [], region: [], apparitions: [] };
+      renderGuess(character, false);
     }
+    updateHintAvailability();
+    return true;
   } catch {
-    globalThis.KROSMOZ.safeStorage.removeItem(storageKey());
-    globalThis.KROSMOZ.safeStorage.removeItem(targetStorageKey());
+    messageEl.textContent = "La sauvegarde précédente est conservée mais ses essais doivent être vérifiés.";
+    return false;
   }
 }
 
 function getSavedTarget() {
+  const saved = readSavedState();
+  if (unreadableSavedState) throw new Error("La sauvegarde précédente est illisible et a été conservée.");
+  yesterdayTarget = validSnapshot(saved?.yesterdaySnapshot);
+  legacyComparisons = Boolean(saved?.legacyComparisons);
+  const snapshot = validSnapshot(saved?.targetSnapshot);
+  if (snapshot) return snapshot;
+  const previousCharacter = slug => {
+    if (legacyThrough && sessionDay <= legacyThrough) {
+      const legacy = legacyCharacters.find(entry => entry.slug === slug);
+      if (legacy) { legacyComparisons = true; return legacy; }
+    }
+    return characters.find(entry => entry.slug === slug);
+  };
+  if (saved?.target) {
+    const character = previousCharacter(saved.target);
+    if (character) return character;
+    throw new Error("Le personnage de la partie commencée est absent du catalogue ; la sauvegarde est conservée.");
+  }
   const savedTarget = globalThis.KROSMOZ.safeStorage.getItem(targetStorageKey());
   if (savedTarget) {
-    const character = characters.find((entry) => entry.slug === savedTarget);
+    const character = previousCharacter(savedTarget);
     if (character) return character;
-  }
-
-  try {
-    const saved = JSON.parse(globalThis.KROSMOZ.safeStorage.getItem(storageKey()) || "null");
-    if (saved && !Array.isArray(saved) && saved.target) {
-      const character = characters.find((entry) => entry.slug === saved.target);
-      if (character) return character;
-    }
-  } catch {
-    globalThis.KROSMOZ.safeStorage.removeItem(storageKey());
+    throw new Error("Le personnage déjà ouvert est absent du catalogue ; la sauvegarde est conservée.");
   }
 
   const savedStatsTarget = stats.loadStats()?.days?.[dayKey()]?.target;
   if (savedStatsTarget) {
-    const character = characters.find((entry) => entry.slug === savedStatsTarget);
+    const character = previousCharacter(savedStatsTarget);
     if (character) return character;
+    throw new Error("Le personnage enregistré dans les statistiques est absent du catalogue ; les statistiques sont conservées.");
   }
 
   return null;
@@ -644,42 +783,57 @@ function getSavedTarget() {
 
 async function resolveDailyTarget(candidate) {
   const savedTarget = getSavedTarget();
-  if (savedTarget) return savedTarget;
-
-  try {
-    const params = new URLSearchParams({
-      game: DLE_GAME_KEY
-    });
-    const response = await fetch(`${TARGET_URL}?${params.toString()}`, { cache: "no-store" });
-    if (!response.ok) throw new Error("dle_target_failed");
-
-    const data = await response.json();
-    if (data.day !== sessionDay) {
-      window.location.reload();
-      throw new Error("dle_session_changed");
+  if (savedTarget) {
+    if (!yesterdayTarget) {
+      try {
+        const response=await fetch(`${SESSION_URL}?day=${encodeURIComponent(sessionDay)}`,{cache:'no-store'});
+        if(response.ok){const data=await response.json();if(data.ok!==false && data.day===sessionDay)yesterdayTarget=validSnapshot(data.yesterday);}
+      } catch { /* L'absence du nom d'hier ne bloque jamais une reprise locale. */ }
     }
-    const lockedTarget = characters.find((character) => character.slug === data?.target);
-    if (lockedTarget) {
-      globalThis.KROSMOZ.safeStorage.setItem(targetStorageKey(), lockedTarget.slug);
-      return lockedTarget;
-    }
-  } catch (error) {
-    if (error.message === "dle_session_changed") throw error;
-    // Le mode statique doit rester jouable : on garde la cible calculée localement.
+    return savedTarget;
   }
 
-  globalThis.KROSMOZ.safeStorage.setItem(targetStorageKey(), candidate.slug);
+  let response;
+  try {
+    response = await fetch(`${SESSION_URL}?day=${encodeURIComponent(sessionDay)}`, { cache: "no-store" });
+  } catch {
+    messageEl.textContent = "Serveur indisponible : défi calculé depuis le catalogue local.";
+    return candidate;
+  }
+  if (response.status !== 404) {
+    if (!response.ok) throw new Error(`Fournisseur quotidien indisponible (HTTP ${response.status}).`);
+    const data = await response.json();
+    const lockedTarget = validSnapshot(data.target);
+    if (data.ok === false || data.day !== sessionDay || !lockedTarget) throw new Error("Réponse du défi quotidien invalide ; aucune partie précédente n’a été modifiée.");
+    yesterdayTarget = validSnapshot(data.yesterday);
+    if (Array.isArray(data.characters) && data.characters.length) characters = data.characters.map(normalizeEntry);
+    if (data.preserved) messageEl.textContent = "Le défi déjà ouvert est conservé. Les nouveaux réglages serviront aux prochains défis.";
+    return lockedTarget;
+  }
+  // Compatibilité avec un ancien serveur, puis un hébergement statique.
+  const legacyResponse = await fetch(`${TARGET_URL}?game=${DLE_GAME_KEY}`, { cache: "no-store" }).catch(() => null);
+  if (legacyResponse?.ok) {
+    const data = await legacyResponse.json();
+    if (data.day !== sessionDay) throw new Error("La date de la partie a changé ; la sauvegarde précédente est conservée.");
+    const lockedTarget = characters.find(character => character.slug === data.target);
+    if (lockedTarget) return lockedTarget;
+  } else if (legacyResponse && legacyResponse.status !== 404) {
+    throw new Error(`Fournisseur quotidien indisponible (HTTP ${legacyResponse.status}).`);
+  }
+  messageEl.textContent = "Mode statique : défi calculé depuis le catalogue disponible.";
   return candidate;
 }
 
 function submitGuess() {
   const typed = normalize(searchInput.value);
+  if (!target || guessedSlugs.has(target.slug)) return;
+  const choices = guessableCharacters();
   let character = selectedSlug
-    ? characters.find((c) => c.slug === selectedSlug)
+    ? choices.find((c) => c.slug === selectedSlug)
     : null;
 
   if (!character || normalize(character.nom) !== typed) {
-    character = characters.find((c) => normalize(c.nom) === typed);
+    character = choices.find((c) => normalize(c.nom) === typed);
   }
 
   if (!character) {
@@ -700,16 +854,29 @@ function submitGuess() {
 
 async function init() {
   try {
-    const response = await fetch(DATA_URL, { cache: "no-store" });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    characters = await response.json();
+    let response = await fetch(CATALOG_URL, { cache: "no-store" }).catch(() => null);
+    if (!response || response.status === 404) {
+      response = await fetch(DATA_URL, { cache: "no-store" });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      characters = await response.json();
+    } else {
+      if (!response.ok) throw new Error(`Catalogue indisponible (HTTP ${response.status}).`);
+      const catalog = await response.json();
+      characters = catalog.characters;
+      legacyCharacters = Array.isArray(catalog.legacyCharacters) ? catalog.legacyCharacters : [];
+      legacyThrough = typeof catalog.legacyThrough === "string" ? catalog.legacyThrough : "";
+    }
 
     if (!Array.isArray(characters) || characters.length === 0) {
       throw new Error("Base de personnages vide");
     }
 
+    characters.forEach(normalizeEntry);
+    legacyCharacters.forEach(normalizeEntry);
     characters.sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
     target = await resolveDailyTarget(dailyCharacter(dayKey()));
+    if (!target) throw new Error("Aucun personnage validé n’est disponible pour cette date.");
+    if (!characters.some(character => character.slug === target.slug)) characters.push(target);
     renderYesterdayCharacter();
     wins.refreshFoundCount();
 
@@ -719,11 +886,15 @@ async function init() {
     });
 
     searchInput.addEventListener("keydown", (event) => {
-      if (event.key === "Enter") submitGuess();
+      if (event.key === "Enter") {
+        event.preventDefault();
+        submitGuess();
+      }
       if (event.key === "Escape") suggestionsEl.classList.remove("open");
     });
 
     guessButton.addEventListener("click", submitGuess);
+    hintButton?.addEventListener("click", revealHint);
 
     document.addEventListener("click", (event) => {
       if (!event.target.closest(".dle-search-input")) {
@@ -731,10 +902,17 @@ async function init() {
       }
     });
 
-    loadState();
+    if (loadState()) saveState();
+    else {
+      searchInput.disabled = true;
+      guessButton.disabled = true;
+      if (hintButton) hintButton.disabled = true;
+      return;
+    }
+    updateHintAvailability();
   } catch (error) {
     console.error(error);
-    messageEl.textContent = "Impossible de charger les personnages. Regénère la base puis recharge la page.";
+    messageEl.textContent = `Impossible de charger le Classique DLE. ${error.message}`;
   }
 }
 

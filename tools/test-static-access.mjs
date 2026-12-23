@@ -21,13 +21,52 @@ async function request(path, { local = false, method = "HEAD", headers = {} } = 
 }
 
 
+// Les fiches doivent pouvoir charger le même catalogue sur les deux serveurs.
+const cataloguePath = "/data/personnages/character-links.json";
+const commonScript = (await request("/scripts/site-common.js", { method: "GET" })).body;
+assert.ok(commonScript.includes(cataloguePath.slice(1)), "Adresse du catalogue des personnages");
+
+// L’accueil affiche son menu avant que le script commun monte la navigation.
+const home = (await request("/", { method: "GET" })).body;
+const homeNav = home.match(/<nav\b[^>]*\bclass="top-nav"[^>]*>[\s\S]*?<\/nav>/)?.[0];
+const sharedNav = commonScript.match(/const links = \[[\s\S]*?\n  \];/)?.[0];
+for (const nav of [homeNav, sharedNav]) {
+  assert.match(nav, /Autres/);
+  assert.doesNotMatch(nav, /\bchroniques?\b/i, "Les chroniques restent hors de la navigation principale");
+}
+
+for (const local of [true, false]) {
+  const result = await request(cataloguePath, { local, method: "GET" });
+  assert.equal(result.status, 200);
+  const { relatedCharacters } = JSON.parse(result.body);
+  const aerafal = relatedCharacters.find(card => card.href === "aerafal");
+  assert.equal(aerafal.groups[0], "Les Dragons");
+  const dragons = relatedCharacters.filter(card => card !== aerafal && card.groups.includes(aerafal.groups[0]));
+  assert.ok(dragons.length >= 3, "Trois autres dragons pour le panneau d’Aerafal");
+}
+
 // Les anciennes adresses publiques renvoient vers les jeux restants.
 for (const path of ["/krosmoz-fighting","/krosmoz-fighting.html","/jeux/krosmoz-fighting","/jeux/krosmoz-fighting.html","/pages/jeux/krosmoz-fighting","/pages/jeux/krosmoz-fighting.html"]) {
   for (const method of ["GET", "HEAD"]) {
     const result = await request(path, { method });
     assert.equal(result.status, 301, path);
-    assert.equal(result.headers.location, "/pages/explorer?category=jeux", path);
+    assert.equal(result.headers.location, "/jeux", path);
   }
+}
+for (const [path, destination] of [
+  ["/explorer", "/"], ["/pages/explorer", "/"], ["/pages/explorer.html?category=videos", "/#videos"],
+  ["/pages/explorer?category=actualites", "/#actualites"], ["/explorer?category=jeux", "/jeux"],
+  ["/explorer?category=actualites", "/#actualites"], ["/actualites", "/#actualites"],
+  ["/actualites/", "/#actualites"], ["/actualites.html", "/#actualites"],
+  ["/pages/actualites", "/#actualites"], ["/pages/actualites/", "/#actualites"],
+  ["/pages/actualites/actualites", "/#actualites"], ["/pages/actualites/actualites.html", "/#actualites"],
+  ["/actualites?utm_source=discord", "/?utm_source=discord#actualites"],
+  ["/pages/explorer?category=chroniques", "/chroniques"], ["/pages/explorer?category=lexique", "/lexique"],
+  ["/pages/explorer?category=galerie", "/pages/media/galerie"]
+]) {
+  const result = await request(path);
+  assert.equal(result.status, 301, path);
+  assert.equal(result.headers.location, destination, path);
 }
 for (const path of ["/krosmoz-fighting-cadrage", "/scripts/krosmoz-fighting/krosmoz-fighting.js", "/data/krosmoz-fighting/combatants.js", "/assets/jeux/krosmoz-fighting.webp"]) {
   for (const local of [false, true]) assert.equal((await request(path, { local })).status, 404, path);
@@ -87,6 +126,69 @@ for (const path of ["/", "/favicon.ico", "/robots.txt", "/sitemap.xml", "/pages/
 for (const [route] of cleanRouteFiles) {
   assert.equal((await request(route)).status, 200, route);
 }
+
+// Suivre la carte comme le navigateur, sans réécriture JavaScript de l'URL.
+const catalogue = await request("/jeux", { method: "GET" });
+assert.equal(catalogue.status, 200);
+const carte = [...catalogue.body.matchAll(/<a\b[^>]*\bhref="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)]
+  .find(([, , contenu]) => /Ban['’]Kama/.test(contenu));
+assert.ok(carte, "Carte Ban’Kama manquante dans /jeux");
+let destination = carte[1];
+if (destination !== "/bankama") {
+  const lancement = await request(destination, { method: "GET" });
+  assert.equal(lancement.status, 301);
+  destination = lancement.headers.location;
+}
+assert.equal(destination, "/bankama");
+assert.doesNotMatch(catalogue.body, /src="\/scripts\/bankama/);
+for (const path of ["/pages/jeux/bankama", "/pages/jeux/bankama.html", "/bankama/", "/bankama.html", "/jeux/bankama", "/jeux/bankama.html"]) {
+  const redirect = await request(path + "?dev=1&zone=13");
+  assert.equal(redirect.status, 301, path);
+  assert.equal(redirect.headers.location, "/bankama?dev=1&zone=13", path);
+}
+const bankama = await request(destination, { method: "GET" });
+assert.equal(bankama.status, 200);
+assert.match(bankama.body, /<link rel="canonical" href="https:\/\/univers-krosmoz\.fr\/bankama">/);
+assert.match(bankama.body, /<script id="data" type="application\/json">null<\/script>/);
+assert.match(bankama.body, /id="field"/);
+const outils = bankama.body.match(/<div class="row tools">([\s\S]*?)<\/div>/)[1];
+assert.match(outils, /id="navClassement"[^>]*>Classement<\/button>/);
+assert.deepEqual([...outils.matchAll(/<button\b[^>]*\bid="([^"]+)"/g)].slice(0, 4).map(m => m[1]),
+  ["navClassement", "navDiscord", "audio", "musique"]);
+const scriptsJeu = [...bankama.body.matchAll(/<script\b[^>]*\bsrc="([^"]+)"/g)].map(match => match[1]);
+assert.doesNotMatch(bankama.body, /bankama-export/);
+for (const src of scriptsJeu) assert.equal((await request(src)).status, 200, src);
+const scriptMoteur = scriptsJeu.find(src => src.split("?")[0] === "/scripts/bankama.js");
+assert.ok(scriptMoteur);
+const moteur = await request(scriptMoteur, { method: "GET" });
+assert.equal(moteur.status, 200);
+assert.doesNotMatch(moteur.body, /showSaveFilePicker|preparerExportBanKama|choisirPartie|partieHTML|Exporter ma partie/);
+assert.equal((await request("/data/games/bankama-export.json")).status, 404);
+assert.equal((await request("/scripts/bankama-export.js")).status, 404);
+const ressources = new Set((bankama.body + moteur.body).match(/\/assets\/jeux\/bankama\/[\w-]+\.\w+/g));
+for (const path of ressources) assert.equal((await request(path)).status, 200, path);
+// Chaque tenue utilise sa propre planche pour le chargement à la demande.
+const enLigne = JSON.parse(moteur.body.match(/const craData=(.+);/)[1]).equipment;
+assert.ok(enLigne.sets.length > 0);
+assert.equal(enLigne.sheets.length, enLigne.sets.length);
+for (const [i, tenue] of enLigne.sets.entries()) {
+  assert.match(enLigne.sheets[i], /\/tenue-[a-f0-9]+\.webp$/);
+  assert.ok(tenue.pieces.length && Object.keys(tenue.fixed).length);
+  for (const sprite of Object.values(tenue.fixed)) {
+    assert.equal(sprite[7], i);
+    assert.ok(sprite[2] > 0 && sprite[3] > 0);
+  }
+}
+for (const path of ["/assets/audio/repliques/q001.ogg", "/assets/audio/repliques/q072.ogg"]) {
+  assert.equal((await request(path)).status, 200, path);
+}
+const piste = [...ressources].find(path => path.endsWith(".mp3"));
+assert.ok(piste);
+const extrait = await request(piste, { method: "GET", headers: { range: "bytes=0-63" } });
+assert.equal(extrait.status, 206);
+assert.equal(extrait.headers["content-type"], "audio/mpeg");
+assert.equal(extrait.headers["content-length"], 64);
+
 assert.equal((await request('/index.html')).headers.location, '/');
 assert.equal((await request('/pages/personnages/yugo.html')).headers.location, '/pages/personnages/yugo');
 const script = await request('/scripts/site-common.js', { method: 'GET' });

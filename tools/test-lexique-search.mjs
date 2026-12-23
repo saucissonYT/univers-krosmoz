@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import vm from 'node:vm';
 
 const source = readFileSync('scripts/global-search.js', 'utf8');
@@ -21,7 +21,14 @@ vm.runInNewContext(data, dataContext);
 vm.runInNewContext(chronicleData, dataContext);
 const baseEntries = dataContext.window.KROSMOZ_LEXICON_ENTRIES;
 const chronicleEntries = dataContext.window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES;
-const entries = [...baseEntries, ...chronicleEntries];
+// Une fiche commune au lexique et aux chroniques (ex. Mage Ax) n'a qu'une ancre.
+const { slugifyLexiconEntry } = setup();
+const entryId = entry => entry.id || slugifyLexiconEntry(entry.title);
+const baseIds = new Set(baseEntries.map(entryId));
+const entries = [...baseEntries, ...chronicleEntries.filter(entry => !baseIds.has(entryId(entry)))];
+for (const entry of baseEntries) {
+  if (entry.image) assert(existsSync('.' + entry.image), `${entry.title} : ${entry.image}`);
+}
 
 function setup({ preloaded = false, fail = false } = {}) {
   const scripts = [];
@@ -29,6 +36,7 @@ function setup({ preloaded = false, fail = false } = {}) {
     URL,
     baseEntries,
     chronicleEntries,
+    pages: new URL('https://example.test/krosmoz/pages/'),
     siteRoot: new URL('https://example.test/krosmoz/'),
     seedEntries: [{ title: 'Accueil', type: 'Page', href: '', summary: 'Accueil' }],
     window: {
@@ -59,12 +67,12 @@ function setup({ preloaded = false, fail = false } = {}) {
     }
   });
   const api = vm.runInContext(
-    extract(source, '  const normalize =', '  const createSearchStyle =')
+    extract(source, '  const normalize =', '  const mountGlobalSearch =')
     + '({ buildLexiconEntries, loadIndex });', context
   );
   const local = vm.runInContext(
     extract(lexicon, '  const normalizeSearch =', '  const renderEntries =')
-    + '({ slugifyLexiconEntry, buildSearchText, resolveEntryId });', context
+    + '({ slugifyLexiconEntry, buildSearchText, resolveEntryId, redirectFormerCharacter });', context
   );
   return { ...api, ...local, scripts, context };
 }
@@ -84,6 +92,10 @@ for (const preloaded of [false, true]) {
     assert.equal(url.hash.slice(1), entry.id || api.slugifyLexiconEntry(entry.title));
     assert(result.searchText.includes(normalizeSearch(entry.description)), entry.title);
     assert(api.buildSearchText(entry).includes(normalizeSearch(entry.title)), entry.title);
+    for (const label of Object.values(entry.links || {})) {
+      assert(result.searchText.includes(normalizeSearch(label)), label);
+      assert(api.buildSearchText(entry).includes(normalizeSearch(label)), label);
+    }
     for (const alias of entry.aliases || []) {
       assert(result.searchText.includes(normalizeSearch(alias)), alias);
       assert(api.buildSearchText(entry).includes(normalizeSearch(alias)), alias);
@@ -93,6 +105,68 @@ for (const preloaded of [false, true]) {
 }
 
 const loaded = setup();
+const byId = new Map(entries.map(entry => [entryId(entry), entry]));
+const linked = (from, to) => byId.get(from)?.related?.includes(to) || byId.get(to)?.related?.includes(from);
+assert(linked('eratz-le-revendicateur', 'edasse-le-trouble-fete'));
+// Une fiche personnage reste l'unique destination de son nom dans la recherche.
+const searchContext = { window: {} };
+vm.runInNewContext(readFileSync('data/search/search-data.js', 'utf8'), searchContext);
+const profiles = searchContext.window.KROSMOZ_SEARCH_DATA.filter(item =>
+  item.href.startsWith('pages/personnages/') && item.type === 'Personnage');
+assert(profiles.length > 0);
+for (const {title} of profiles) {
+  assert(!byId.has(slugifyLexiconEntry(title)), `Notice en double pour ${title}`);
+}
+const oldAnchor = fragment => {
+  let destination = null;
+  loaded.context.window.location = { hash: '#' + fragment, replace: url => { destination = url; } };
+  loaded.redirectFormerCharacter();
+  return destination;
+};
+for (const [anchor, slug] of [
+  ['jackapal', 'jackapal'], ['silas', 'silas'], ['Na%C3%AFma', 'naima'],
+  ['atilah', 'atilah-stroud'], ['ekmo-le-boucher', 'ekmo'], ['major-qiu', 'major-qiu'],
+  ['chene-mou', 'chene-mou'], ['corbeau-noir', 'corbeau-noir'], ['dragon-cochon', 'dragon-cochon'],
+  ['moon', 'moon'], ['nogord-lezarele', 'nogord-l-ezarale'], ['roi-nidas', 'roi-nidas'], ['wa-wabbit', 'wa-wabbit']
+]) {
+  assert.equal(oldAnchor(anchor), 'https://example.test/krosmoz/pages/personnages/' + slug);
+  assert(profiles.some(profile => profile.href === 'pages/personnages/' + slug), slug);
+}
+for (const anchor of ['loutonis', 'oskar-khas', 'furye', 'ile-de-moon', '%invalide', 'inconnu']) {
+  assert.equal(oldAnchor(anchor), null, anchor);
+}
+for (const [notice, slug] of [
+  ['mufasa', 'naima'], ['elina', 'silas'], ['gregretine', 'brumenie'],
+  ['otcho', 'ekmo'], ['boufbowl', 'atilah-stroud'], ['loutonis', 'pedili'], ['loutonis', 'jeanjean']
+]) {
+  assert(byId.get(notice).links['personnages/' + slug], `${notice} → ${slug}`);
+}
+assert(linked('crocatzin', 'dofus-ebene'));
+assert.equal(loaded.resolveEntryId('Michelène Tordsabots'), 'mimi-la-merveilleuse');
+assert.equal(loaded.resolveEntryId('Explorancienne'), 'lexplorancienne');
+assert(byId.get('lexplorancienne').links['personnages/echo']);
+assert(byId.get('capitaine-lily').links['regions/ile-wabbits']);
+assert(!byId.get('capitaine-lily').links['personnages/lily']);
+assert(!byId.get('baal-stroud').links['personnages/kara']);
+assert(!byId.get('mori-arty').links['personnages/arty']);
+assert(!linked('gromulet', 'mimi'));
+assert(!linked('mimi-la-merveilleuse', 'mimi-l-arakne'));
+
+// Un raccourci peut viser une tribu ou plusieurs catégories à la fois.
+const scopedCategory = (page, entriesData = entries) => vm.runInNewContext(
+  extract(lexicon, '  let activeCategory =', '  const list =') +
+  extract(lexicon, '  const linkedPage =', '  const clearScope =') + 'activeCategory;',
+  {
+    URLSearchParams, entriesData, location: { search: '?lie=' + encodeURIComponent(page) },
+    document: { querySelector: () => ({ querySelector: () => ({}) }) },
+    options: []
+  }
+);
+assert.equal(scopedCategory('personnages/manitou-zoth'), 'monstres');
+assert.equal(scopedCategory('personnages/nomekop'), 'personnages');
+assert.equal(scopedCategory('regions/test', ['monstres', 'personnages'].map(category =>
+  ({ category, links: { 'regions/test': 'Test' } }))), 'all');
+
 const index = await loaded.loadIndex();
 assert.equal(index.filter(entry => entry.type.startsWith('Lexique - ')).length, entries.length);
 assert.equal(await loaded.loadIndex(), index);

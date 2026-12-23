@@ -85,6 +85,8 @@ body.is-quiz-dle-result-open { overflow: hidden; }
 
 .quiz-dle-difficulty-card {
   position: relative;
+  width: 100%;
+  min-width: 0;
   aspect-ratio: 1 / .96;
   min-height: 255px;
   display: flex;

@@ -247,6 +247,46 @@ body::before {
   text-transform: uppercase;
 }
 
+/* Intertitres du récit, y compris les histoires réunies dans un recueil. */
+:is(.history-detail-panel, .manga-story) > h2 {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 0.25em 0.55em;
+  margin: clamp(2.75rem, 5vw, 4.5rem) auto clamp(1.35rem, 2.5vw, 2rem);
+  scroll-margin-top: 6rem;
+  color: var(--gold-light);
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: clamp(1.75rem, 3.25vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-wrap: balance;
+}
+
+:is(.history-detail-panel, .manga-story) > h2::before,
+:is(.history-detail-panel, .manga-story) > h2::after {
+  content: '';
+  grid-area: 1 / 1;
+  justify-self: end;
+  width: min(100%, 3.75em);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(232, 201, 122, 0.7));
+}
+
+:is(.history-detail-panel, .manga-story) > h2::after {
+  grid-column: 3;
+  justify-self: start;
+  transform: scaleX(-1);
+}
+
+.history-volume-title {
+  grid-column: 1 / -1;
+  color: #fff6d7;
+  font-size: 0.85em;
+  font-weight: 600;
+}
+
 .history-detail-panel p {
   margin-bottom: 1.25rem;
   color: #d7ccba;
@@ -650,6 +690,8 @@ body::before {
   object-position: center center;
 }
 
+.work-related-card img[src*="/oeuvres/livres/"],
+.work-cross-era-card img[src*="/oeuvres/livres/"],
 .work-cross-era-card img[src$="goultard-bazar-couverture.jpg"],
 .work-cross-era-card img[src$="dofus-arena-manga-couverture.jpg"],
 .work-cross-era-card img[src$="les-shushus-de-rushu-couverture.jpg"],
@@ -1194,6 +1236,11 @@ body.history-immersive-page .history-detail-hero::after {
   box-shadow: none;
   will-change: opacity;
   transition: opacity 0.08s linear;
+}
+
+/* Le papier crème des couvertures demande un voile plus foncé sous le texte clair. */
+body.history-immersive-page:is(.dofus-les-mains-eniripsa-page, .les-chroniques-de-wakfu-page, .wakfu-ile-de-lorose-page) .history-detail-hero::after {
+  opacity: calc(0.60 + (var(--history-bio-fade, 0) * 0.40));
 }
 
 body.history-immersive-page .history-detail-hero > * {
@@ -1783,6 +1830,7 @@ body.history-immersive-page .history-detail-main > .krosmoz-contribution-link {
 /* ===== Styles de page extraits des <style> inline (2026-08-22) ===== */
 
 /* Liens du panneau de détail — partagés entre les pages histoire */
+body.history-work-page .history-detail-panel p a:not(.history-back-link),
 body.bestiale-page .history-detail-panel p a:not(.history-back-link),
 body.cire-momore-page .history-detail-panel p a:not(.history-back-link),
 body.dofus-aux-tresors-kerubim-page .history-detail-panel p a:not(.history-back-link),
@@ -1812,6 +1860,7 @@ body.waven-jeu-page .history-detail-panel p a:not(.history-back-link) {
   transition: color 0.18s ease, text-decoration-color 0.18s ease;
 }
 
+body.history-work-page .history-detail-panel p a:not(.history-back-link):visited,
 body.bestiale-page .history-detail-panel p a:not(.history-back-link):visited,
 body.cire-momore-page .history-detail-panel p a:not(.history-back-link):visited,
 body.dofus-aux-tresors-kerubim-page .history-detail-panel p a:not(.history-back-link):visited,
@@ -1836,6 +1885,8 @@ body.waven-jeu-page .history-detail-panel p a:not(.history-back-link):visited {
   color: #ded2bf;
 }
 
+body.history-work-page .history-detail-panel p a:not(.history-back-link):hover,
+body.history-work-page .history-detail-panel p a:not(.history-back-link):focus-visible,
 body.bestiale-page .history-detail-panel p a:not(.history-back-link):hover,
 body.bestiale-page .history-detail-panel p a:not(.history-back-link):focus-visible,
 body.cire-momore-page .history-detail-panel p a:not(.history-back-link):hover,
@@ -1883,6 +1934,46 @@ body.waven-jeu-page .history-detail-panel p a:not(.history-back-link):focus-visi
 }
 
 /* Position du héros — propre à chaque page */
+body.dofus-livres-jeux-page .history-detail-hero::before {
+  background-position: 36% 30%;
+}
+
+body.wakfu-romans-page .history-detail-hero::before {
+  background-position: 38% 40%;
+}
+
+body.wakfu-heroes-percimol-page .history-detail-hero::before {
+  background-position: 30% 59%;
+}
+
+body.dofus-aux-tresors-kerubim-romans-page .history-detail-hero::before {
+  background-position: 47% 10%;
+}
+
+body.wakfu-les-larmes-de-sang-page .history-detail-hero::before {
+  background-position: 30% 12%;
+}
+
+body.wakfu-ile-de-lorose-page .history-detail-hero::before {
+  background-position: 43% 32%;
+}
+
+body.boufbowl-page .history-detail-hero::before {
+  background-position: center top;
+}
+
+body.dofus-les-mains-eniripsa-page .history-detail-hero::before {
+  background-position: 50% 29%;
+}
+
+body.les-chroniques-de-wakfu-page .history-detail-hero::before {
+  background-position: 41% 15%;
+}
+
+body.wakfu-la-serie-bd-page .history-detail-hero::before {
+  background-position: 44% 45%;
+}
+
 body.bestiale-page .history-detail-hero::before {
   background-position: center 38%;
 }
