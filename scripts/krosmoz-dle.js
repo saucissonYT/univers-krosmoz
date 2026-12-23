@@ -15,6 +15,7 @@ const searchInput = document.querySelector("#character-search");
 const guessButton = document.querySelector("#guess-button");
 const suggestionsEl = document.querySelector("#suggestions");
 const guessesEl = document.querySelector("#guesses");
+const columnLabels = document.querySelectorAll(".dle-head span");
 const emptyEl = document.querySelector("#dle-empty");
 const messageEl = document.querySelector("#dle-message");
 const foundCountEl = document.querySelector("#dle-found-count");
@@ -72,7 +73,6 @@ const guessableCharacters = () => answerCharacters().filter(character => isPlaya
 const characterBySlug = (slug) => guessSnapshots.get(slug) || (target?.slug === slug ? target : answerCharacters().find(character => character.slug === slug));
 const dailyCharacter = (key) => engine.selectDailyItem(characters.filter(isPlayableCharacter), key, {
   namespace: DLE_GAME_KEY,
-  minGapDays: 10,
   getId: (character) => character.slug
 });
 const countdown = engine.createCountdown(nextCountdown, sessionDay);
@@ -90,7 +90,7 @@ const targetStorageKey = () => `${storageKey()}:target`;
 
 const validSnapshot = (character) => character && typeof character === "object"
   && /^[a-z0-9-]{1,80}$/.test(character.slug || "") && typeof character.nom === "string" && character.nom.trim()
-  ? normalizeEntry({ ...character, apparitions: character.apparitions || character.univers || [] }) : null;
+  ? normalizeEntry({ ...character }) : null;
 const wrongAttemptCount = () => [...guessedSlugs].filter(slug => slug !== target?.slug).length;
 const hasHint = () => target?.hintStatus === "actif" && typeof target.hint === "string" && target.hint.trim();
 function updateHintAvailability() {
@@ -125,61 +125,8 @@ function revealHint() {
 
 const asArray = (value) => Array.isArray(value) ? value : [value].filter(Boolean);
 
-// Une classe composée compte pour chaque composante, sans découper les
-// libellés de plusieurs mots comme « Gardien des mois ».
-const classValues = (value) => asArray(value)
-  .flatMap(label => label.split(/[,/]/))
-  .map(label => label.trim())
-  .filter(Boolean)
-  .flatMap(label => normalize(label) === "dragon eliatrope" ? label.split(/\s+/) : [label]);
-
-const groupValues = (value) => asArray(value)
-  .flatMap(label => label.split(/,|\|\|/))
-  .map(label => label.trim())
-  .filter(label => label && !/^(?:aucun groupe(?: connu)?|inconnue?|non precisee?)$/.test(normalize(label)));
-
+const { normalizeEntry } = engine.classic;
 const displayGroups = (groups) => groups.length ? groups.join(", ") : "Aucun groupe";
-
-const normalizeEntry = (character) => {
-  character.classe = classValues(character.classe);
-  character.groupe = groupValues(character.groupe);
-  return character;
-};
-
-const isUnknown = (value) => {
-  if (Array.isArray(value)) return value.length === 0 || value.every(isUnknown);
-  const n = normalize(String(value ?? ""));
-  return !n || n === "inconnu" || n === "inconnue" || n === "aucune information";
-};
-
-const sameSet = (a, b) => {
-  const aa = [...new Set(asArray(a).map(normalize).filter(Boolean))].sort();
-  const bb = [...new Set(asArray(b).map(normalize).filter(Boolean))].sort();
-  return aa.length === bb.length && aa.every((v, i) => v === bb[i]);
-};
-
-const intersects = (a, b) => {
-  const aa = new Set(asArray(a).map(normalize).filter(Boolean));
-  return asArray(b).map(normalize).some((v) => aa.has(v));
-};
-
-const statusFor = (guessValue, targetValue, multi = false) => {
-  const guessUnknown = isUnknown(guessValue);
-  const targetUnknown = isUnknown(targetValue);
-
-  if (guessUnknown && targetUnknown) return "correct";
-  if (guessUnknown || targetUnknown) return "wrong";
-
-  if (multi) {
-    if (sameSet(guessValue, targetValue)) return "correct";
-    if (intersects(guessValue, targetValue)) return "partial";
-    return "wrong";
-  }
-
-  return normalize(String(guessValue)) === normalize(String(targetValue))
-    ? "correct"
-    : "wrong";
-};
 
 const displayValue = (value) => {
   if (Array.isArray(value)) return value.length ? value.join(", ") : UNKNOWN;
@@ -292,13 +239,7 @@ function makeResultCell(isCorrect) {
   return cell;
 }
 
-const guessStatuses = (character) => [
-  statusFor(character.sexe, target.sexe),
-  statusFor(character.classe, target.classe, true),
-  statusFor(character.groupe, target.groupe, true),
-  statusFor(character.region, target.region, true),
-  statusFor(character.apparitions, target.apparitions, true)
-];
+const guessStatuses = (character) => engine.classic.guessStatuses(character, target);
 
 const statusSquare = (status) => {
   if (status === "correct") return "🟩";
@@ -610,6 +551,9 @@ function renderGuess(character, persist = true) {
   const resultCell = withRevealDelay(makeResultCell(character.slug === target.slug), 2.5);
   row.appendChild(resultCell);
 
+  columnLabels.forEach((label, index) => {
+    row.children[index].setAttribute("data-label", label.textContent);
+  });
   guessesEl.prepend(row);
 
   if (persist) saveState();

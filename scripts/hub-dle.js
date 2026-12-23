@@ -1,4 +1,4 @@
-(async () => {
+(() => {
   "use strict";
 
   const helpers = window.KROSMOZ?.helpers;
@@ -12,15 +12,16 @@
       const won = Boolean(stats?.days?.[day]?.won);
       const state = readJson(`krosmoz-dle:fr:${day}`);
       const guesses = Array.isArray(state) ? state : Array.isArray(state?.guesses) ? state.guesses : [];
-      const targetSlug = state && !Array.isArray(state)
-        ? state.target || globalThis.KROSMOZ.safeStorage.getItem(`krosmoz-dle:fr:${day}:target`) || stats?.days?.[day]?.target || ""
-        : globalThis.KROSMOZ.safeStorage.getItem(`krosmoz-dle:fr:${day}:target`) || stats?.days?.[day]?.target || "";
-      return { complete: won, attempts: guesses.length, guesses, targetSlug };
+      const targetSlug = state?.targetSnapshot?.slug || state?.target ||
+        globalThis.KROSMOZ.safeStorage.getItem(`krosmoz-dle:fr:${day}:target`) || stats?.days?.[day]?.target || guesses.at(-1);
+      const snapshots = Array.isArray(state?.guessSnapshots) ? state.guessSnapshots : [];
+      return { complete: won, attempts: guesses.length || stats?.days?.[day]?.attempts || 0,
+        guesses, targetSlug, snapshots, targetSnapshot: state?.targetSnapshot };
     },
     citation() {
       const state = readJson(`citation-dle:fr:${day}`);
       const stats = readJson("citation-dle:fr:stats:v1");
-      const complete = Boolean(state?.won || stats?.days?.[day]?.won);
+      const complete = Boolean(state?.finished || state?.won || stats?.days?.[day]?.won);
       const guesses = Array.isArray(state?.guessedSlugs) ? state.guessedSlugs : [];
       return { complete, attempts: guesses.length };
     },
@@ -30,73 +31,37 @@
       const dayStats = stats?.days?.[day] || {};
       const guesses = Array.isArray(state?.guesses) ? state.guesses : [];
       const attempts = guesses.length || dayStats.attempts || 0;
-      return {
-        complete: Boolean(state?.won || dayStats.won),
-        won: Boolean(state?.won || dayStats.won),
-        attempts,
-        guesses,
-        targetSlug: state?.targetSlug || dayStats.target || "",
-        splashId: state?.splashId || ""
-      };
+      // Respecter la partie réellement jouée, y compris les cadrages personnalisés.
+      return { complete: Boolean(state?.won || dayStats.won), attempts };
     },
     quiz() {
       const statuses = {};
       ["facile", "moyen", "difficile"].forEach((difficulty) => {
         const result = readJson(`univers-krosmoz:quiz-dle:v2:${day}:${difficulty}`);
-        statuses[difficulty] = result ? (result.correct ? "Réussi" : "Raté") : "À faire";
+        statuses[difficulty] = result?.questionId ? (result.correct ? "Réussi" : "Raté") : "À faire";
       });
       return { complete: Object.values(statuses).every((value) => value !== "À faire"), statuses };
     }
   };
 
-  const states = Object.fromEntries(Object.entries(gameState).map(([key, getter]) => [key, getter()]));
-
-  const resolveSplashCompletion = async () => {
-    const splash = states.splash;
-    if (!splash?.won || !engine?.selectDailyItem) return;
-
-    try {
-      const response = await fetch("/api/splash-dle-catalog", { cache: "no-store" });
-      if (!response.ok) return;
-
-      const catalog = await response.json();
-      const splashes = Array.isArray(catalog.splashes) ? catalog.splashes : [];
-      const playable = splashes.filter((entry) =>
-        entry?.characterSlug &&
-        entry.status !== "inactif" &&
-        Array.isArray(entry.levelImages) &&
-        entry.levelImages.length === 10
-      );
-      if (!playable.length) return;
-
-      const target = engine.selectDailyItem(playable, day, {
-        namespace: "splash",
-        minGapDays: 10,
-        getId: (entry) => entry.id || entry.characterSlug
-      });
-      splash.complete = Boolean(
-        target?.characterSlug &&
-        splash.targetSlug === target.characterSlug &&
-        (!splash.guesses.length || splash.guesses.includes(target.characterSlug))
-      );
-    } catch {
-      splash.complete = Boolean(splash.won);
-    }
-  };
-
-  await resolveSplashCompletion();
-
-  document.querySelectorAll("[data-dle-game]").forEach((card) => {
-    const complete = Boolean(states[card.dataset.dleGame]?.complete);
-    card.classList.toggle("is-wakfu-complete", complete);
-    const badge = card.querySelector("[data-dle-success-badge]");
-    if (badge) badge.hidden = !complete;
-  });
-
-  const allComplete = Object.values(states).every((state) => state.complete);
+  const states = {};
   const shareSection = document.querySelector("[data-dle-global-share]");
-  if (shareSection) shareSection.hidden = !allComplete;
-  if (!allComplete || !engine) return;
+  const refreshResults = () => {
+    for (const [mode, read] of Object.entries(gameState)) states[mode] = read();
+    document.querySelectorAll("[data-dle-game]").forEach((card) => {
+      const complete = Boolean(states[card.dataset.dleGame]?.complete);
+      card.classList.toggle("is-wakfu-complete", complete);
+      const badge = card.querySelector("[data-dle-success-badge]");
+      if (badge) badge.hidden = !complete;
+    });
+    if (shareSection) shareSection.hidden = !Object.values(states).every(state => state.complete);
+  };
+  refreshResults();
+  // Le bouton Retour peut restaurer le hub sans réexécuter ce script.
+  window.addEventListener("pageshow", event => {
+    if (event.persisted) refreshResults();
+  });
+  if (!engine) return;
 
   const modal = document.querySelector("[data-dle-global-share-modal]");
   const image = document.querySelector("[data-dle-global-share-image]");
@@ -109,13 +74,26 @@
   let objectUrl = "";
 
   const loadClassicGrid = async () => {
+    const { guesses, targetSlug, snapshots, targetSnapshot } = states.classique;
+    if (!targetSlug || !guesses.length) return [];
     try {
-      const response = await fetch("/data/krosmoz-dle.json"); if (!response.ok) return []; const characters = await response.json(); if (!Array.isArray(characters) || !characters.length) return [];
-      const bySlug = new Map(characters.map((character) => [character.slug, character]));
-      const target = bySlug.get(states.classique.targetSlug) || characters[engine.characterIndexForDay(day, characters.length)];
-      const normalize = engine.normalize; const asArray = (value) => Array.isArray(value) ? value : [value].filter(Boolean);
-      const statusFor = (actual, expected, partial = false) => { const left = [...new Set(asArray(actual).map(normalize).filter(Boolean))]; const right = [...new Set(asArray(expected).map(normalize).filter(Boolean))]; if (left.length === right.length && left.every((value) => right.includes(value))) return "correct"; if (partial && left.some((value) => right.includes(value))) return "partial"; return "wrong"; };
-      return states.classique.guesses.map((slug) => bySlug.get(slug)).filter(Boolean).map((character) => [statusFor(character.sexe, target.sexe), statusFor(character.classe, target.classe), statusFor(character.groupe, target.groupe, true), statusFor(character.region, target.region, true), statusFor(character.univers, target.univers, true)]);
+      const bySlug = new Map();
+      for (const entry of [...snapshots, targetSnapshot]) {
+        if (entry?.slug) bySlug.set(entry.slug, entry);
+      }
+      // Les anciennes sauvegardes ne contiennent que les identifiants.
+      if (!bySlug.has(targetSlug) || guesses.some(slug => !bySlug.has(slug))) {
+        const response = await fetch("/data/krosmoz-dle.json", { cache: "no-store" });
+        if (!response.ok) return [];
+        for (const entry of await response.json()) {
+          if (!bySlug.has(entry.slug)) bySlug.set(entry.slug, entry);
+        }
+      }
+      const { normalizeEntry, guessStatuses } = engine.classic;
+      if (!bySlug.has(targetSlug)) return [];
+      const target = normalizeEntry(bySlug.get(targetSlug));
+      return guesses.map(slug => bySlug.get(slug)).filter(Boolean)
+        .map(character => guessStatuses(normalizeEntry(character), target));
     } catch { return []; }
   };
 
@@ -154,7 +132,16 @@
       return false;
     }
   };
-  const open = async () => { status.textContent = "Préparation du résultat…"; const card = await createCard(); if (!card) { status.textContent = "Le résultat n’a pas pu être généré."; return; } modal.hidden = false; document.body.classList.add("dle-hub-share-open"); status.textContent = ""; modal.querySelector("button")?.focus(); };
+  const open = async () => {
+    if (!shareSection || shareSection.hidden) return;
+    status.textContent = "Préparation du résultat…";
+    const card = await createCard();
+    if (!card) { status.textContent = "Le résultat n’a pas pu être généré."; return; }
+    modal.hidden = false;
+    document.body.classList.add("dle-hub-share-open");
+    status.textContent = "";
+    modal.querySelector("button")?.focus();
+  };
   const close = () => { modal.hidden = true; document.body.classList.remove("dle-hub-share-open"); };
   openButton?.addEventListener("click", open); closeButtons.forEach((button) => button.addEventListener("click", close));
   nativeButton?.addEventListener("click", copyImage);

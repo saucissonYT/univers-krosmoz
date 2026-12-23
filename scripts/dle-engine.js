@@ -16,6 +16,76 @@
   const normalize = (value = "") =>
     window.KROSMOZ?.helpers?.normalizeSearch?.(value) ?? String(value);
 
+  // La grille du Classique et le partage global comparent les mêmes données.
+  const classic = (() => {
+    const asArray = (value) => Array.isArray(value) ? value : [value].filter(Boolean);
+
+    // Une classe composée compte pour chaque composante, sans découper les
+    // libellés de plusieurs mots comme « Gardien des mois ».
+    const classValues = (value) => asArray(value)
+      .flatMap(label => label.split(/[,/]/))
+      .map(label => label.trim())
+      .filter(Boolean)
+      .flatMap(label => normalize(label) === "dragon eliatrope" ? label.split(/\s+/) : [label]);
+
+    const groupValues = (value) => asArray(value)
+      .flatMap(label => label.split(/,|\|\|/))
+      .map(label => label.trim())
+      .filter(label => label && !/^(?:aucun groupe(?: connu)?|inconnue?|non precisee?)$/.test(normalize(label)));
+
+    const normalizeEntry = (character) => {
+      character.classe = classValues(character.classe);
+      character.groupe = groupValues(character.groupe);
+      character.apparitions ??= character.univers || [];
+      return character;
+    };
+
+    const isUnknown = (value) => {
+      if (Array.isArray(value)) return value.length === 0 || value.every(isUnknown);
+      const n = normalize(String(value ?? ""));
+      return !n || n === "inconnu" || n === "inconnue" || n === "aucune information";
+    };
+
+    const sameSet = (a, b) => {
+      const aa = [...new Set(asArray(a).map(normalize).filter(Boolean))].sort();
+      const bb = [...new Set(asArray(b).map(normalize).filter(Boolean))].sort();
+      return aa.length === bb.length && aa.every((v, i) => v === bb[i]);
+    };
+
+    const intersects = (a, b) => {
+      const aa = new Set(asArray(a).map(normalize).filter(Boolean));
+      return asArray(b).map(normalize).some((v) => aa.has(v));
+    };
+
+    const statusFor = (guessValue, targetValue, multi = false) => {
+      const guessUnknown = isUnknown(guessValue);
+      const targetUnknown = isUnknown(targetValue);
+
+      if (guessUnknown && targetUnknown) return "correct";
+      if (guessUnknown || targetUnknown) return "wrong";
+
+      if (multi) {
+        if (sameSet(guessValue, targetValue)) return "correct";
+        if (intersects(guessValue, targetValue)) return "partial";
+        return "wrong";
+      }
+
+      return normalize(String(guessValue)) === normalize(String(targetValue))
+        ? "correct"
+        : "wrong";
+    };
+
+    const guessStatuses = (character, target) => [
+      statusFor(character.sexe, target.sexe),
+      statusFor(character.classe, target.classe, true),
+      statusFor(character.groupe, target.groupe, true),
+      statusFor(character.region, target.region, true),
+      statusFor(character.apparitions, target.apparitions, true)
+    ];
+
+    return { normalizeEntry, guessStatuses, classValues, groupValues, statusFor };
+  })();
+
   const nextParisMidnight = (now = Date.now(), currentKey = dayKey(new Date(now))) => {
     // Recherche binaire à la seconde, même pour les journées de 23 ou 25 heures.
     let low = Math.floor(now / 1000);
@@ -149,10 +219,11 @@
   // Un calendrier continu depuis une date fixe : chaque jour réutilise l'historique réel du calcul.
   // Le cache est borné et ne change pas le résultat après un redémarrage.
   const dailyCalendars = new Map();
+  const dailyGapDays = 50;
   const dailyEpoch = Date.UTC(1970, 0, 1);
   const dailyMilliseconds = 86400000;
   const selectDailyItem = (pool, key, options = {}) => {
-    const { namespace = "dle", minGapDays = 10, previousTargets = [], onPreviousOccurrences,
+    const { namespace = "dle", minGapDays = dailyGapDays, previousTargets = [], onPreviousOccurrences,
       getId = (item) => item?.id || item?.slug || item?.characterSlug || "" } = options;
     const byId = new Map();
     for (const item of Array.isArray(pool) ? pool : []) {
@@ -188,7 +259,7 @@
       for (let offset = 0; offset < eligible.length; offset++) {
         const id = eligible[(start + offset * step) % eligible.length];
         const last = calendar.lastSeen.get(id) ?? -Infinity;
-        // Exclure les dix jours précédents, donc retour au plus tôt à J+11.
+        // Une cible tirée le jour J reste exclue de J+1 à J+gap inclus.
         if (day - last > gap) { chosen = id; break; }
         // Catalogue trop petit : retenir la cible absente depuis le plus longtemps.
         if (last < oldest) { oldest = last; chosen = id; }
@@ -766,6 +837,7 @@
 
   window.KROSMOZ.dleEngine = {
     normalize,
+    classic,
     nextParisMidnight,
     formatCountdown,
     characterIndexForDay,

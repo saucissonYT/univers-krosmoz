@@ -128,17 +128,3 @@
 .classique-dle-page .classic-group-link:hover,.classique-dle-page .classic-group-link:focus-visible{text-decoration:underline;text-underline-offset:3px}
 .classique-dle-page .dle-cell{overflow-wrap:anywhere}
 .classique-dle-page .classic-group-values{display:block;min-width:0}
-
-/* Les listes d’apparitions restent complètes sans former une colonne étroite. */
-@media(max-width:760px){
-  .classique-dle-page .dle-head,.classique-dle-page .dle-row{grid-template-columns:72px repeat(2,minmax(0,1fr)) 44px}
-  .classique-dle-page .dle-row>.dle-cell{font-size:.67rem;line-height:1.3}
-  .classique-dle-page .dle-head span{min-height:40px}
-  .classique-dle-page .dle-character,.classique-dle-page .dle-head span:nth-child(1){grid-column:1;grid-row:1/span 3}
-  .classique-dle-page .dle-head span:nth-child(7),.classique-dle-page .dle-row>:nth-child(7){grid-column:4;grid-row:1/span 3}
-  .classique-dle-page .dle-head span:nth-child(4),.classique-dle-page .dle-row>:nth-child(4){grid-column:2/span 2;grid-row:2}
-  .classique-dle-page .dle-head span:nth-child(5),.classique-dle-page .dle-row>:nth-child(5){grid-column:2/span 2;grid-row:3}
-  .classique-dle-page .dle-head span:nth-child(6),.classique-dle-page .dle-row>:nth-child(6){grid-column:1/-1;grid-row:4;min-height:0;padding:.5rem .65rem}
-  .classique-dle-page .dle-row>:nth-child(6){justify-content:flex-start;text-align:left;font-size:.67rem;line-height:1.4}
-  .classique-dle-page .dle-character-portrait{width:72px;height:112px}
-}

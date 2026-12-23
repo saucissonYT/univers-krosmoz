@@ -68,7 +68,6 @@
   const selectDailyQuestion = (pool, dayKey, difficulty) => {
     return engine.selectDailyItem(pool, dayKey, {
       namespace: `quiz-dle:${difficulty}`,
-      minGapDays: 10,
       getId: (question) => question.id || question.question
     });
   };
@@ -353,20 +352,26 @@
     } catch { return ""; }
   };
 
+  const showFoundCount = (count) => {
+    foundCount.textContent = count
+      ? `${count} ${count === 1 ? "personne a" : "personnes ont"} terminé les trois difficultés aujourd’hui !`
+      : "Terminez les trois difficultés pour être compté aujourd’hui !";
+  };
+
   const refreshFoundCount = async () => {
     try {
       const response = await fetch(`/api/dle-wins?game=quiz-dle&day=${dayKey}`, { cache: "no-store" });
       if (!response.ok) throw new Error("count");
       const data = await response.json();
       const count = Number.parseInt(data.count || 0, 10) || 0;
-      foundCount.textContent = count ? `${count} personne${count > 1 ? "s" : ""} ont déjà joué pour ce défi !` : "Soyez le premier à jouer pour ce défi !";
+      showFoundCount(count);
     } catch {
       foundCount.textContent = "";
     }
   };
 
   const sendDailyPlay = async () => {
-    const marker = `${STORAGE_PREFIX}${dayKey}:play-sent`;
+    const marker = `${STORAGE_PREFIX}${dayKey}:completed-sent`;
     try {
       if (globalThis.KROSMOZ.safeStorage.getItem(marker)) return;
       const voterId = getVoterId();
@@ -374,13 +379,13 @@
       const response = await fetch("/api/dle-wins", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ game: "quiz-dle", day: dayKey, voterId, target: "quiz-dle", attempts: 1 })
+        body: JSON.stringify({ game: "quiz-dle", day: dayKey, voterId, target: "quiz-dle", attempts: DIFFICULTIES.length })
       });
       if (response.ok) {
         globalThis.KROSMOZ.safeStorage.setItem(marker, "1");
         const data = await response.json().catch(() => ({}));
         const count = Number.parseInt(data.count, 10);
-        if (Number.isFinite(count)) foundCount.textContent = `${count} personne${count > 1 ? "s" : ""} ont déjà joué pour ce défi !`;
+        if (Number.isFinite(count)) showFoundCount(count);
       }
     } catch { /* compteur facultatif */ }
   };
@@ -414,8 +419,8 @@
     saveResult(currentDifficulty, result);
     share.reset();
     renderDifficultyCards();
-    sendDailyPlay();
     const dailyResult = buildDailyResult();
+    if (dailyResult) sendDailyPlay();
     window.setTimeout(() => openResultModal(dailyResult || result), 260);
   };
 
@@ -535,5 +540,6 @@
   if (dailyResult) window.setTimeout(() => openResultModal(dailyResult), 260);
   engine.createCountdown(countdown, dayKey).start();
   engine.createCountdown(resultCountdown, dayKey).start();
-  refreshFoundCount();
+  await refreshFoundCount();
+  if (dailyResult) sendDailyPlay();
 })();

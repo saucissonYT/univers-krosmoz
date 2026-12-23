@@ -39,9 +39,14 @@ const sandbox = vm.createContext({
   console: { error: error => { throw error; } }
 });
 const run = source => vm.runInContext(source, sandbox);
+const stubs = KROSMOZ.dleEngine;
+KROSMOZ.helpers.normalizeSearch = stubs.normalize;
+run(read('scripts/dle-engine.js'));
+Object.assign(KROSMOZ.dleEngine, stubs);
 await run(read('scripts/krosmoz-dle.js'));
-const { guessStatuses, classValues, groupValues, displayGroups, renderGuess, statusFor, target } =
-  run('({ guessStatuses, classValues, groupValues, displayGroups, renderGuess, statusFor, target })');
+const { classValues, groupValues, statusFor } = KROSMOZ.dleEngine.classic;
+const { guessStatuses, displayGroups, renderGuess, target } =
+  run('({ guessStatuses, displayGroups, renderGuess, target })');
 assert.equal(target.slug, 'cornu-mollu');
 assert.deepEqual([...target.classe], ['SADIDA', 'IOP']);
 for (const [slug, expected] of [['chevalier-justice', 'partial'], ['amalia-sheran-sharm', 'partial'], ['cleophee', 'wrong']]) {
@@ -65,6 +70,16 @@ for (const empty of [[], ['Aucun groupe'], ['AUCUN GROUPE CONNU'], ['Non précis
 }
 assert.equal(statusFor(groupValues(['Les Iops, Les Sadidas']), target.groupe, true), 'partial');
 assert.equal(statusFor([...target.groupe].reverse(), target.groupe, true), 'correct');
+// Même cinquième case dans la grille et le récapitulatif, y compris pour les anciennes parties.
+const classic = KROSMOZ.dleEngine.classic;
+const example = classic.normalizeEntry({ apparitions: ['Wakfu', 'Waven'] });
+for (const [entry, expected] of [
+  [{ apparitions: ['Dofus'], univers: ['Wakfu'] }, 'wrong'],
+  [{ apparitions: ['Wakfu'] }, 'partial'],
+  [{ univers: ['Waven', 'Wakfu'] }, 'correct']
+]) {
+  assert.equal(classic.guessStatuses(classic.normalizeEntry(entry), example)[4], expected);
+}
 const hint = run('hintButton');
 const guessBySlug = slug => run('characters').find(c => c.slug === slug);
 renderGuess(guessBySlug('cleophee'), false);

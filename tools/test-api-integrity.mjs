@@ -31,10 +31,14 @@ const count = () => db.prepare("SELECT COUNT(*) AS n FROM dle_wins").get().n;
 try {
   for (const game of ["classique", "citation", "splash", "quiz-dle"]) {
     const target = await expectedWinTarget(db, game, day);
-    const body = { game, day, target, voterId: "joueur-test-0001", attempts: 1 };
+    const body = { game, day, target, voterId: "joueur-test-0001", attempts: game === "quiz-dle" ? 3 : 1 };
     const before = count();
     assert.equal((await request("handleDleWins", {...body, target: "cible-inexistante"})).status, 400);
-    if (game !== "quiz-dle") {
+    if (game === "quiz-dle") {
+      for (const attempts of [1, 2, 4]) {
+        assert.equal((await request("handleDleWins", {...body, attempts})).status, 400);
+      }
+    } else {
       const other = getDailyCharacters().find(c => c.slug !== target).slug;
       assert.equal((await request("handleDleWins", {...body, target: other})).status, 400);
     }
@@ -46,6 +50,15 @@ try {
     assert.equal((await request("handleDleWins", body)).payload.count, 1);
     assert.equal(count(), before + 1);
   }
+  // Une partie commencée avant la mise à jour ne compte qu’une fois terminée.
+  const oldPlayer = { game: "quiz-dle", day, target: "quiz-dle", voterId: "joueur-test-0002", attempts: 3 };
+  db.prepare("INSERT INTO dle_wins VALUES (?, ?, ?, ?, 1)").run(
+    oldPlayer.game, day, context.getDleVoterHash(oldPlayer.game, day, oldPlayer.voterId), oldPlayer.target);
+  const oldCount = count();
+  assert.equal(getDleWinCount(db, oldPlayer.game, day), 1);
+  assert.equal((await request("handleDleWins", oldPlayer)).payload.count, 2);
+  assert.equal((await request("handleDleWins", oldPlayer)).payload.count, 2);
+  assert.equal(count(), oldCount);
   assert.equal((await request("handleDleWins", {game:"inconnu",day,target:"yugo",voterId:"joueur-test-0001",attempts:1})).status,400);
   assert.equal((await request("handleDleWins", null, "GET", "game=inconnu")).status,400);
   await assert.rejects(recordDleWin(db,"inconnu",day,"hash","yugo",1), /invalid_dle_win/);

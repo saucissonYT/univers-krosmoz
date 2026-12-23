@@ -74,7 +74,7 @@ try {
     assert.match(element.textContent, /Nouveau défi/);
     assert.equal(element.link.href, browser.window.location.href);
     // Une requête déjà en transit à minuit reste attribuée à sa date de session.
-    const payload = { game: "quiz-dle", voterId: "quiz-voter", target: "quiz-dle", attempts: 1, day: before };
+    const payload = { game: "quiz-dle", voterId: "quiz-voter", target: "quiz-dle", attempts: 3, day: before };
     assert.equal((await request("/api/dle-wins", { method: "POST", body: JSON.stringify(payload) })).status, 200);
     assert.equal(getDleWinCount(db, "quiz-dle", after), 0);
     for (const day of [undefined, "", "2026-02-30", previousDayKey(before), "2099-01-01"]) {

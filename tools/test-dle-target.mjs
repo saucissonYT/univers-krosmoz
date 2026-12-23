@@ -76,16 +76,17 @@ try {
   for (let offset = 0; offset < 365; offset++) {
     const key = new Date(Date.UTC(2026, 0, 1 + offset)).toISOString().slice(0, 10);
     const target = browser.window.KROSMOZ.dleEngine.selectDailyItem(getDailyCharacters(), key, {
-      namespace: "classique", minGapDays: 10, getId: (character) => character.slug
+      namespace: "classique", minGapDays: 50, getId: (character) => character.slug
     });
     assert.equal(calculateDailyTarget(key), target.slug, key);
   }
   // Une cible enregistrée avec l'ancien calendrier doit bloquer sa réapparition.
   const migrationDay = "2026-12-15";
+  // La cible du 26 octobre est encore exclue le 15 décembre (J+50).
   const predicted = calculateDailyTarget(migrationDay);
-  db.prepare("INSERT INTO dle_targets (game, day, target) VALUES (?, ?, ?)").run("classique", "2026-12-14", predicted);
+  db.prepare("INSERT INTO dle_targets (game, day, target) VALUES (?, ?, ?)").run("classique", "2026-10-26", predicted);
   assert.notEqual(resolveDleTarget(db, "classique", migrationDay), predicted);
-  assert.equal(resolveDleTarget(db, "classique", "2026-12-14"), predicted, "Ne pas réécrire une partie existante");
+  assert.equal(resolveDleTarget(db, "classique", "2026-10-26"), predicted, "Ne pas réécrire une partie existante");
   console.log("Cible DLE OK : candidats ignorés, jeux refusés, persistance, réparation, date de Paris et 365 jours de parité vérifiés.");
 } finally {
   db.close();

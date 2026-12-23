@@ -53,7 +53,6 @@
     let previousOccurrences = [];
     const speaker = selectDailyItem([...speakers.values()], day, {
       namespace: 'citation-personnage',
-      minGapDays: 10,
       getId: item => item.slug,
       previousTargets,
       onPreviousOccurrences: dates => { previousOccurrences = dates; }

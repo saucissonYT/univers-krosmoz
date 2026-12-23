@@ -394,7 +394,6 @@ async function init() {
     const preservedTarget = !savedState?.targetSnapshot && savedTarget?.id === serverTarget?.id ? serverTarget : savedTarget;
     target = preservedTarget || serverTarget || engine.selectDailyItem(playable, dayKey(), {
       namespace: DLE_GAME_KEY,
-      minGapDays: 10,
       getId: (splash) => splash.id || splash.characterSlug
     });
     if (!target) throw new Error("Aucun Splash jouable");
@@ -404,7 +403,6 @@ async function init() {
 
     const yesterday = serverYesterday || engine.selectDailyItem(playable, previousDayKey(dayKey()), {
       namespace: DLE_GAME_KEY,
-      minGapDays: 10,
       getId: (splash) => splash.id || splash.characterSlug
     });
     const yesterdayCharacter = getCharacter(yesterday?.characterSlug);
@@ -420,7 +418,11 @@ async function init() {
       renderSuggestions(searchInput.value);
     });
     searchInput.addEventListener("keydown", event => {
-      if (event.key === "Enter") submitGuess();
+      if (event.key === "Enter" && !event.isComposing) {
+        // Le dialogue prend le focus pendant la validation. Ne pas activer son bouton Fermer.
+        event.preventDefault();
+        submitGuess();
+      }
       if (event.key === "Escape") suggestionsEl.classList.remove("open");
     });
     guessButton.addEventListener("click", submitGuess);

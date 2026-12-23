@@ -164,20 +164,19 @@ const targetForToday = async () => {
   return dailyTarget;
 };
 
+const mediaLabel = (question) => {
+  const title = question.workLabel?.trim();
+  if (title) return title;
+  const parts = [question.series];
+  if (question.media === "OAV") parts.push("OAV");
+  else if (Number(question.season) > 0) parts.push(`Saison ${question.season}`);
+  return parts.filter(Boolean).join(" · ");
+};
+
 const sourceText = (question) => {
-  const parts = [question.workLabel || question.series].filter(Boolean);
-
-  if (!question.workLabel && question.media === "OAV") {
-    parts.push("OAV");
-  } else if (!question.workLabel && question.season !== null && question.season !== undefined) {
-    parts.push(`Saison ${question.season}`);
-  }
-
-  if (question.episode !== null && question.episode !== undefined) {
-    parts.push(`Épisode ${question.episode}`);
-  }
-
-  return parts.join(" · ");
+  const label = mediaLabel(question);
+  const episode = Number(question.episode);
+  return Number.isInteger(episode) && episode > 0 ? `${label} · Épisode ${episode}` : label;
 };
 
 const characterLink = (slug) => {
@@ -342,7 +341,6 @@ function revealHint() {
   if (wrongAttemptCount() < HINT_UNLOCK_ATTEMPTS) return;
 
   hintUsed = true;
-  hintText.textContent = target.hint;
   hintBox.hidden = false;
   updateClueAvailability();
   stats.recordPlayed();
@@ -370,7 +368,7 @@ async function revealAudioHint() {
 
 function renderQuestion() {
   quoteText.textContent = target.quote;
-  hintText.textContent = target.hint;
+  hintText.textContent = target.hint?.trim() || mediaLabel(target);
   window.KROSMOZ.repliquePlayer.configure(questionAudio, target);
   updateClueAvailability();
 }
@@ -617,7 +615,7 @@ async function createShareCard() {
 
   context.fillStyle = "#e8c97a";
   context.font = "700 18px Cinzel, Georgia, serif";
-  context.fillText(sourceText(target).toUpperCase(), 390, 542);
+  context.fillText(sourceText(target).toUpperCase(), 390, 542, 680);
 
   const siteLabel = "univers-krosmoz.fr";
   context.font = "700 21px Cinzel, Georgia, serif";
@@ -688,7 +686,11 @@ async function init() {
     });
 
     searchInput.addEventListener("keydown", (event) => {
-      if (event.key === "Enter") submitGuess();
+      if (event.key === "Enter" && !event.isComposing) {
+        // Le dialogue prend le focus pendant la validation. Ne pas activer son bouton Fermer.
+        event.preventDefault();
+        submitGuess();
+      }
       if (event.key === "Escape") suggestionsEl.classList.remove("open");
     });
 
