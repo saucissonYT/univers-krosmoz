@@ -138,7 +138,7 @@
     .map((item) => {
       const category = item.category || "personnages";
       const imagePath = item.path || ("assets/personnages/" + item.image);
-      const imageFile = imagePath.split("/").pop();
+      const imageFile = imagePath.split(/[?#]/)[0].split("/").pop();
       const slug = item.slug || imageFile.replace(/\.(webp|png|jpe?g)$/i, "");
       const href = item.href.includes("/") ? item.href : (categoryBase[category] || characterBase) + item.href;
 
@@ -157,7 +157,7 @@
       return "";
     }
 
-    return value.replace(/^(?:\.\.\/)+/, "").replace(/^\/+/, "");
+    return value.split(/[?#]/)[0].replace(/^(?:\.\.\/)+/, "").replace(/^\/+/, "");
   };
 
   const getImageIdentity = (item) => {
@@ -176,7 +176,7 @@
   const sortByName = (a, b) => a.name.localeCompare(b.name, "fr", { sensitivity: "base" });
 
   const affinityImages = portraits => portraits.map((portrait) => {
-    const fileName = portrait.image.split("/").pop();
+    const fileName = normalizeGalleryPath(portrait.image).split("/").pop();
     const slug = fileName.replace(/\.(webp|png|jpe?g|svg)$/i, "");
     const name = fileNameToTitle(portrait.name);
     return {
@@ -192,7 +192,7 @@
   const characterImages = cards => cards
     .filter(card => normalizeGalleryPath(card.image).startsWith("assets/personnages/cartes/"))
     .map((card) => {
-      const fileName = card.image.split("/").pop();
+      const fileName = normalizeGalleryPath(card.image).split("/").pop();
       const slug = fileName.replace(/\.(webp|png|jpe?g)$/i, "");
       const meta = [card.keywords, card.classLabel, card.groups.join("||"), card.universeLabel]
         .filter(Boolean).join(" ");
@@ -309,7 +309,7 @@
     let selectedItem;
     items.forEach((item) => {
       const key = getImageIdentity(item);
-      if (requestedImage && normalizeGalleryPath(item.image) === requestedImage) {
+      if (requestedImage && normalizeGalleryPath(item.image) === normalizeGalleryPath(requestedImage)) {
         selectedItem = item;
       }
       if (!cardsByIdentity.has(key)) {

@@ -5,6 +5,8 @@
   Recherche et édition : Zaki & B.
 */
 
+// Renseigné à la publication, y compris pour les chemins calculés par slug.
+const AFFINITY_IMAGE_VERSION = "";
 const AFFINITY_SECTIONS = Object.freeze({
   family: "Famille",
   couples: "Unions et couples",
@@ -1298,7 +1300,7 @@ function setMissingPortrait(image, attribute = "src") {
 // Les petits portraits et les emblèmes vectoriels peuvent être utilisés tels quels.
 // Les cartes HD ont une vignette carrée générée par tools/generate-affinity-thumbnails.mjs.
 function affinityThumbnail(source) {
-  return source.replace(/^\.\.\/\.\.\/assets\/(?!affinites\/)(.+\.webp)$/, "../../assets/affinites/miniatures/$1");
+  return source.replace(/^\.\.\/\.\.\/assets\/(?!affinites\/)(.+\.webp)(?=\?|$)/, "../../assets/affinites/miniatures/$1");
 }
 
 function loadAffinityPortrait(image, source, entry) {
@@ -1827,7 +1829,9 @@ const AFFINITY_PORTRAIT_PATHS = {
 function getAffinityIconForName(name) {
   const key = getAffinityLookupKey(name);
   const path = AFFINITY_PORTRAIT_PATHS[key] ?? `assets/personnages/cartes/${slugify(key)}.webp`;
-  return `../../${path}`;
+  return AFFINITY_IMAGE_VERSION
+    ? `../../${path.split("?")[0]}?v=${AFFINITY_IMAGE_VERSION}`
+    : `../../${path}`;
 }
 
 function getAffinityPortraitCaption(name, caption = "") {

@@ -1,2 +1,5 @@
+[build]
+buildCommand = "node tools/version-assets.mjs --publish"
+
 [deploy]
-startCommand = "node server.js"
+startCommand = "node server.js --published"

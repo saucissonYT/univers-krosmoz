@@ -4,6 +4,7 @@ import { existsSync } from "node:fs";
 import { Writable } from "node:stream";
 import { finished } from "node:stream/promises";
 import { serveStatic } from "../lib/server/static.mjs";
+import { publicJson, versionImages } from "../lib/server/published-images.mjs";
 import { cleanRouteFiles } from "../lib/server/redirects.mjs";
 import { isLocalMapPath, isLocalStaticRequest } from "../lib/server/static-access.mjs";
 
@@ -192,7 +193,29 @@ assert.equal(extrait.headers["content-length"], 64);
 assert.equal((await request('/index.html')).headers.location, '/');
 assert.equal((await request('/pages/personnages/yugo.html')).headers.location, '/pages/personnages/yugo');
 const script = await request('/scripts/site-common.js', { method: 'GET' });
-assert.equal(script.body, await readFile('scripts/site-common.js', 'utf8'));
+const published = process.argv.includes("--published");
+assert.equal(script.body, await readFile((published ? 'output/publication/' : '') + 'scripts/site-common.js', 'utf8'));
+if (published) {
+  const image = "/assets/personnages/cartes/oto-mustam.webp";
+  const level = "/assets/jeux/assets-dle/splash-dle/oto-mustam/niveau-01.webp";
+  const saved = { image: image + "?v=ancienne", portrait: image, levelImages: [level], message: image };
+  const served = JSON.parse(publicJson(saved));
+  assert.match(served.image, /oto-mustam\.webp\?v=[a-f0-9]{10}$/);
+  assert.equal(served.portrait, served.image);
+  assert.match(served.levelImages[0], /niveau-01\.webp\?v=[a-f0-9]{10}$/);
+  assert.equal(served.message, image);
+  assert.equal(saved.image, image + "?v=ancienne");
+  const page = (await request("/pages/personnages/oto-mustam", { method: "GET" })).body;
+  assert.ok(page.includes(served.image));
+  const css = page.match(/styles\/personnages\/personnages\.css\?v=[a-f0-9]+/)[0];
+  assert.ok((await request("/" + css, { method: "GET" })).body.includes(served.image));
+  const cards = (await request("/personnages", { method: "GET" })).body;
+  for (const screen of ["m", "d"]) {
+    const crop = image.replace("/cartes/", "/cartes/crops/" + screen + "/");
+    assert.notEqual(versionImages(crop), crop);
+    assert.ok(cards.includes(versionImages(crop)));
+  }
+}
 assert.equal((await request('/scripts/site-common.js', { headers: { 'if-none-match': script.headers.etag } })).status, 304);
 assert.equal((await request('/server.js', { headers: { 'if-none-match': script.headers.etag } })).status, 404);
 

@@ -38,4 +38,6 @@ jobs:
           npm run test:dle-calendar
           npm run test:dle-target
           npm run test:static-access
+          node tools/version-assets.mjs --publish
+          node tools/test-static-access.mjs --published
           npm run test:youtube-proxy
