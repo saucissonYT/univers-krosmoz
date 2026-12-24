@@ -321,14 +321,37 @@ body.dle-body .krosmoz-about-link:focus-visible {
   transition: border-color .2s ease, background .2s ease, color .2s ease, box-shadow .2s ease, transform .2s ease;
 }
 
-.dle-search button:hover,
-.dle-search button:focus-visible {
+.dle-search button:enabled:hover,
+.dle-search button:enabled:focus-visible {
   border-color: rgba(232,201,122,.78);
   background: rgba(8,8,16,.82);
   color: #fff7df;
   box-shadow: 0 0 24px rgba(201,168,76,.18);
   transform: translateY(-1px);
   outline: none;
+}
+
+.dle-search #guess-button:disabled {
+  background: rgba(38,40,46,.76);
+  border-color: rgba(200,201,207,.21);
+  color: #aaaab1;
+  box-shadow: none;
+  transform: none;
+  transition: none;
+  cursor: default;
+}
+
+.dle-search input:disabled {
+  cursor: default;
+}
+
+/* Centrer le visage dans les vignettes carrées des deux poupées. */
+.dle-body img[src*="/cartes/crops/d/bellodana.webp"] {
+  object-position: 50% 71%;
+}
+
+.dle-body img[src*="/cartes/crops/d/razeriane.webp"] {
+  object-position: 50% 77%;
 }
 
 .dle-message {

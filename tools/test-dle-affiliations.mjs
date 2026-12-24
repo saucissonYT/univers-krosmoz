@@ -5,23 +5,24 @@ import vm from 'node:vm';
 const read = file => fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8');
 const catalog = JSON.parse(read('data/krosmoz-dle.json'));
 const noop = () => {};
+const flip = Promise.withResolvers();
 const element = () => ({
   children: [], style: { setProperty: noop }, addEventListener: noop,
-  setAttribute: noop, classList: { remove: noop },
+  setAttribute: noop, removeAttribute: noop, classList: { remove: noop },
+  getAnimations: () => [{ animationName: 'dle-cell-flip', finished: flip.promise }],
   append(...items) { this.children.push(...items); },
   appendChild(item) { this.children.push(item); },
   prepend(item) { this.children.unshift(item); }
 });
 const board = element();
 const KROSMOZ = {
-  helpers: { dayKey: () => '2026-12-12' },
+  helpers: { dayKey: () => '2026-12-12', previousDayKey: () => '2026-12-11' },
   safeStorage: { getItem: key => key.endsWith(':target') ? 'cornu-mollu' : null, setItem: noop, removeItem: noop },
   dleEngine: {
     normalize: s => s.normalize('NFD').replace(/\p{M}/gu, '').trim().toLowerCase(),
-    selectDailyItem: rows => rows[0], createCountdown: noop,
-    createStats: () => ({ storageKey: () => 'test' }),
-    createWins: () => ({ refreshFoundCount: noop }),
-    createWinModal: () => ({ bind: noop }), createShareModal: () => ({ bind: noop })
+    selectDailyItem: rows => rows[0], createCountdown: () => ({ start: noop }),
+    createWins: () => ({ refreshFoundCount: noop, sendWin: noop }),
+    createWinModal: () => ({ bind: noop, show: fill => fill() }), createShareModal: () => ({ bind: noop })
   }
 };
 const sandbox = vm.createContext({
@@ -90,4 +91,17 @@ for (const slug of ['yugo', 'nox']) {
 }
 assert.equal(run('wrongAttemptCount()'), 5);
 assert.equal(hint.disabled, false);
+
+// Indice débloqué mais jamais demandé. Aucun signe de victoire avant la dernière case.
+const result = renderGuess(target);
+assert.equal(run('hintBox.hidden'), true);
+assert.equal(run('latestWinCharacter'), null);
+assert.ok(!run('guessButton.disabled'));
+flip.resolve();
+await result;
+assert.equal(run('hintUsed'), false);
+assert.equal(run('hintBox.hidden || winClue.hidden'), false);
+assert.equal(run('hintText.textContent'), target.hint);
+assert.equal(run('winClueText.textContent'), target.hint);
+assert.equal(run('guessButton.disabled && searchInput.disabled'), true);
 console.log('DLE : sauvegarde, classes, affiliations, couleurs, partage et indice à cinq erreurs distinctes validés.');

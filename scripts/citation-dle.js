@@ -85,12 +85,10 @@ const PORTRAIT_FILES = {
   "blitz": "blitz.jpg",
   "actator": "actator-portrait-hd.webp",
   "deserboss": "deserboss-portrait-hd-v3.webp",
-  "jactance-alamogorda": "jactance-alamogorda-portrait-hd.webp",
   "mandhal": "mandhal-portrait-hd.webp",
   "nausea": "nausea-portrait-hd.webp",
   "riglesse": "riglesse-portrait-hd.webp",
   "sybannak": "sybannak-portrait-hd.webp",
-  "tendynite": "tendynite-portrait-hd.webp",
   "pantins-de-nox": "pantins-de-nox-hd-v2.webp",
   "gonard": "gonard-hd.png",
   "bechamel": "bechamel.png",
@@ -105,7 +103,8 @@ const PORTRAIT_FILES = {
   "soeurs-grimalkine": "soeurs-grimalkine.png?v=a6aa0c8fbf",
   "djaul": "cartes/djaul-2026.webp"
 };
-const portraitForSlug = (slug) => `/assets/personnages/${PORTRAIT_FILES[slug] || `cartes/${slug}.webp`}`;
+const portraitForSlug = (slug) => engine.portraitForCharacter(slug,
+  `/assets/personnages/${PORTRAIT_FILES[slug] || `cartes/${slug}.webp`}`);
 
 const questionForDay = key => window.KROSMOZ.repliqueRules.selectDailyQuote(questions, key, engine.selectDailyItem);
 

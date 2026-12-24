@@ -12,6 +12,7 @@ const RESULT_ICONS = {
 };
 
 const searchInput = document.querySelector("#character-search");
+const searchLine = document.querySelector(".dle-search-line");
 const guessButton = document.querySelector("#guess-button");
 const suggestionsEl = document.querySelector("#suggestions");
 const guessesEl = document.querySelector("#guesses");
@@ -35,6 +36,8 @@ const winImage = document.querySelector("#dle-win-image");
 const winName = document.querySelector("#dle-win-name");
 const winAttempts = document.querySelector("#dle-win-attempts");
 const winStats = document.querySelector("#dle-win-stats");
+const winClue = document.querySelector("#win-clue");
+const winClueText = document.querySelector("#win-clue-text");
 const winShare = document.querySelector("#dle-win-share");
 const shareStatus = document.querySelector("#dle-share-status");
 const nextCountdown = document.querySelector("#dle-next-countdown");
@@ -98,7 +101,7 @@ function updateHintAvailability() {
   const errors = wrongAttemptCount();
   const solved = guessedSlugs.has(target?.slug);
   const available = Boolean(hasHint());
-  const revealed = available && hintUsed;
+  const revealed = available && (hintUsed || solved);
   const locked = errors < HINT_UNLOCK_ERRORS;
 
   if (hintSection) hintSection.hidden = solved && !revealed;
@@ -115,6 +118,7 @@ function updateHintAvailability() {
   if (hintBox) hintBox.hidden = !revealed;
 }
 function revealHint() {
+  if (hintTools.inert) return;
   if (!hasHint() || hintUsed || guessedSlugs.has(target?.slug) || wrongAttemptCount() < HINT_UNLOCK_ERRORS) return;
   hintUsed = true;
   updateHintAvailability();
@@ -166,7 +170,7 @@ function renderSuggestions(query) {
     button.className = "dle-suggestion";
     button.setAttribute("role", "option");
     const image = document.createElement("img");
-    image.src = character.image;
+    image.src = engine.portraitForCharacter(character.slug, character.image);
     image.alt = "";
     image.loading = "lazy";
 
@@ -519,7 +523,6 @@ function renderGuess(character, persist = true) {
   guessSnapshots.set(character.slug, structuredClone(character));
   emptyEl.hidden = true;
   if (persist) stats.recordPlayed();
-  updateHintAvailability();
 
   const row = document.createElement("div");
   row.className = persist ? "dle-row is-revealing" : "dle-row";
@@ -530,7 +533,7 @@ function renderGuess(character, persist = true) {
   portraitFrame.className = "dle-character-portrait";
   portraitFrame.title = character.nom;
   const portrait = document.createElement("img");
-  portrait.src = character.image;
+  portrait.src = engine.portraitForCharacter(character.slug, character.image);
   portrait.alt = character.nom;
   portrait.loading = "lazy";
   portraitFrame.append(portrait);
@@ -557,62 +560,61 @@ function renderGuess(character, persist = true) {
   guessesEl.prepend(row);
 
   if (persist) saveState();
+  messageEl.textContent = "";
 
-  if (character.slug === target.slug) {
+  // Enregistrer tout de suite, mais garder le même affichage pour un échec et
+  // une victoire jusqu'au retournement de la dernière case.
+  const won = character.slug === target.slug;
+  const flip = persist && resultCell.getAnimations().find(animation => animation.animationName === "dle-cell-flip");
+  // Une animation annulée (réduction des mouvements) libère aussi la saisie.
+  const revealFinished = flip && flip.finished.catch(() => {});
+  let statsData;
+  if (won) {
+    statsData = persist ? stats.computedStats(stats.recordWin(guessedSlugs.size)) : stats.computedStats();
+    if (persist) wins.sendWin(character.slug, guessedSlugs.size, revealFinished);
+  }
+
+  const publishResult = () => {
+    updateHintAvailability();
+    if (!won) return;
     searchInput.disabled = true;
     guessButton.disabled = true;
     suggestionsEl.classList.remove("open");
+    messageEl.textContent = "Trouvé ! Le personnage du jour était : ";
+    const targetLink = document.createElement("a");
+    targetLink.href = target.lien || "#";
+    targetLink.textContent = target.nom;
+    messageEl.append(targetLink, ".");
+    enableResultButton(character, statsData);
+    showWin(character, statsData);
+  };
 
-    const renderSolvedState = (statsData) => {
-      messageEl.textContent = "Trouvé ! Le personnage du jour était : ";
-      const targetLink = document.createElement("a");
-      targetLink.href = target.lien || "#";
-      targetLink.textContent = target.nom;
-      messageEl.append(targetLink, ".");
-      enableResultButton(character, statsData);
-    };
-
-    // Une partie restaurée est déjà enregistrée : ne renvoie pas la victoire.
-    if (!persist) {
-      const statsData = stats.computedStats();
-      renderSolvedState(statsData);
-      showWin(character, statsData);
-      return;
+  // Reprise d'une partie ou animations réduites.
+  if (!revealFinished) return publishResult();
+  const wasTyping = document.activeElement === searchInput;
+  guessesEl.setAttribute("aria-busy", "true");
+  row.setAttribute("aria-hidden", "true");
+  searchLine.inert = true;
+  hintTools.inert = true;
+  return revealFinished.then(() => {
+    searchLine.inert = false;
+    hintTools.inert = false;
+    row.removeAttribute("aria-hidden");
+    guessesEl.removeAttribute("aria-busy");
+    publishResult();
+    if (!won && wasTyping && document.activeElement === document.body && window.matchMedia("(pointer: fine)").matches) {
+      searchInput.focus({ preventScroll: true });
     }
-
-    const recordedStats = stats.recordWin(guessedSlugs.size);
-    const statsData = stats.computedStats(recordedStats);
-    wins.sendWin(character.slug, guessedSlugs.size);
-
-    const revealWin = () => {
-      renderSolvedState(statsData);
-      showWin(character, statsData);
-    };
-
-    // Attend la fin de la dernière animation verte avant la modale.
-    const animation = getComputedStyle(resultCell).animationName;
-    if (animation === "none") {
-      revealWin();
-    } else {
-      let revealed = false;
-      const finishReveal = () => {
-        if (revealed) return;
-        revealed = true;
-        revealWin();
-      };
-      resultCell.addEventListener("animationend", finishReveal, { once: true });
-      window.setTimeout(finishReveal, 3600);
-    }
-  } else {
-    messageEl.textContent = "";
-  }
+  });
 }
 
 function showWin(character, statsData = stats.computedStats()) {
   win.show(() => {
-    winImage.src = character.image;
+    winImage.src = engine.portraitForCharacter(character.slug, character.image);
     winImage.alt = character.nom;
     winName.textContent = character.nom;
+    winClue.hidden = !hasHint();
+    winClueText.textContent = winClue.hidden ? "" : target.hint;
     if (winAttempts) {
       const attempts = guessedSlugs.size;
       winAttempts.textContent = `${attempts} tentative${attempts > 1 ? "s" : ""}`;
@@ -769,6 +771,7 @@ async function resolveDailyTarget(candidate) {
 }
 
 function submitGuess() {
+  if (searchLine.inert) return;
   const typed = normalize(searchInput.value);
   if (!target || guessedSlugs.has(target.slug)) return;
   const choices = guessableCharacters();

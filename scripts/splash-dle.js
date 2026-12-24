@@ -221,7 +221,7 @@ function renderGuess(character, correct) {
   const row = document.createElement("div");
   row.className = `splash-guess ${correct ? "is-correct" : "is-wrong"}`;
   const img = document.createElement("img");
-  img.src = character.portrait;
+  img.src = engine.portraitForCharacter(character.slug, character.portrait);
   img.alt = "";
   const name = document.createElement("strong");
   name.textContent = character.nom;
@@ -289,6 +289,7 @@ function showWin(statsData = latestWinStats || stats.computedStats()) {
 }
 
 function submitGuess() {
+  if (guessButton.disabled) return;
   if (!targetCharacter) {
     messageEl.textContent = "Ce Splash n'est pas encore lié à un personnage.";
     return;

@@ -8,11 +8,14 @@ const helpers = source.slice(source.indexOf("const PORTRAIT_FILES ="), source.in
 const loadCharacters = source.slice(source.indexOf("async function loadCharacters()"), source.indexOf("function renderSuggestions("));
 const choices = characterChoices(await readCharacterFiches());
 const context = vm.createContext({
+  window: { KROSMOZ: { helpers: {} } },
   fetch: async url => {
     assert.equal(url, "/api/dle-characters");
     return { ok: true, json: async () => ({ characters: choices }) };
   }
 });
+vm.runInContext(fs.readFileSync("scripts/dle-engine.js", "utf8"), context);
+context.engine = context.window.KROSMOZ.dleEngine;
 await vm.runInContext(`let characters = [];\n${helpers}\n${loadCharacters}\nloadCharacters();`, context);
 const characters = vm.runInContext("characters.map(character => ({ ...character, image: portraitForSlug(character.slug) }))", context);
 
@@ -20,6 +23,15 @@ assert.ok(characters.length > 0);
 assert.equal(characters.some(character => character.slug === "personnages"), false, "Le catalogue ne doit pas être proposé comme personnage");
 assert.equal(characters.length, choices.length);
 assert.equal(characters.find(character => character.slug === "actator")?.image, "/assets/personnages/actator-portrait-hd.webp");
+for (const [slug, file] of Object.entries({
+  bellodana: "cartes/crops/d/bellodana.webp",
+  razeriane: "cartes/crops/d/razeriane.webp",
+  "jactance-alamogorda": "jactance-alamogorda-portrait-hd.webp",
+  tendynite: "tendynite-portrait-hd.webp"
+})) {
+  assert.equal(characters.find(character => character.slug === slug)?.image, `/assets/personnages/${file}`);
+}
+assert.equal(context.engine.portraitForCharacter("yugo", "original.webp"), "original.webp");
 
 function assertImageExists(image, name) {
   const pathname = new URL(image, "https://univers-krosmoz.fr").pathname;

@@ -16,6 +16,15 @@
   const normalize = (value = "") =>
     window.KROSMOZ?.helpers?.normalizeSearch?.(value) ?? String(value);
 
+  // Les illustrations de groupe restent sur les fiches et dans les énigmes Splash.
+  const individualPortraits = new Map([
+    ["bellodana", "/assets/personnages/cartes/crops/d/bellodana.webp"],
+    ["razeriane", "/assets/personnages/cartes/crops/d/razeriane.webp"],
+    ["jactance-alamogorda", "/assets/personnages/jactance-alamogorda-portrait-hd.webp"],
+    ["tendynite", "/assets/personnages/tendynite-portrait-hd.webp"]
+  ]);
+  const portraitForCharacter = (slug, fallback) => individualPortraits.get(slug) ?? fallback;
+
   // La grille du Classique et le partage global comparent les mêmes données.
   const classic = (() => {
     const asArray = (value) => Array.isArray(value) ? value : [value].filter(Boolean);
@@ -318,7 +327,7 @@
       }
     };
 
-    const sendWin = async (targetSlug, attempts) => {
+    const sendWin = async (targetSlug, attempts, displayAfter) => {
       const voterId = getVoterId();
       if (!voterId) return;
 
@@ -336,12 +345,15 @@
         });
         const payload = await response.json().catch(() => ({}));
         const count = Number.parseInt(payload.count, 10);
+        // Le compteur public ne doit pas dévoiler une victoire pendant l'animation.
+        if (displayAfter) await displayAfter;
         if (Number.isFinite(count)) {
           setFoundCount(count);
         } else if (!response.ok) {
           await refreshFoundCount();
         }
       } catch {
+        if (displayAfter) await displayAfter;
         await refreshFoundCount();
       }
     };
@@ -837,6 +849,7 @@
 
   window.KROSMOZ.dleEngine = {
     normalize,
+    portraitForCharacter,
     classic,
     nextParisMidnight,
     formatCountdown,
