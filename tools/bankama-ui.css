@@ -1,3 +1,9 @@
+/* Sur grand écran, conserver les proportions du plateau et réserver 180 px aux barres et marges. */
+@media(min-width:1650px) and (min-height:1080px){
+  main,footer{max-width:clamp(1570px,(100svh - 180px) * 1570 / 900,2200px)}
+  main{height:auto;aspect-ratio:1570 / 900;grid-template-columns:minmax(0,1fr) 29.5%}
+}
+
 /* Classement et compte, à droite de la barre de jeu. */
 #navClassement{height:100%;color:#fff;font:800 clamp(14px,1.08vw,18px)/1.2 var(--font);letter-spacing:-.012em}
 #navClassement:is(:hover,:focus-visible){color:#c3df47}

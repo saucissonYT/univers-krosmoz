@@ -665,23 +665,6 @@ dialog#modal:has(.atlas){max-width:min(96vw,758px);--pad:18px;--pad-y:16px}
 .evoRule>div,.evoNav>div{min-width:0}
 .evoSuite i{width:18px;height:18px;vertical-align:middle;margin-right:5px}
 .evoSuite b:has(i){color:#565a59!important}
-/* Le losange reste sur le pixel visé pendant toute la frappe. */
-html.sourisMarteau,html.sourisMarteau *,html.sourisMarteau .doll::before,
-html.sourisMarteau .doll::after,html.sourisMarteau dialog::backdrop{cursor:none!important}
-#marteauSouris{
- position:fixed;inset:0 auto auto 0;width:0;height:0;z-index:100;
- background:none;border:0;margin:0;padding:0;overflow:visible;
- pointer-events:none;user-select:none;visibility:hidden;will-change:transform
-}
-.sourisMarteau #marteauSouris{visibility:visible}
-#marteauSouris .picto{
- position:absolute;left:9px;top:-40px;width:44px;height:44px;
- transform-origin:50% 80%;transform:rotate(-32deg);filter:drop-shadow(0 2px 1px #1119)
-}
-#marteauSouris::after{
- content:'';position:absolute;left:-3px;top:-3px;width:4px;height:4px;
- background:#fffce3;border:1px solid #25170c;box-shadow:0 0 2px #ffcf61;transform:rotate(45deg)
-}
 /* Les pactes laissent la silhouette et la cible du bot entièrement accessibles. */
 #field .bot.copie:not(.visee) .doll{filter:drop-shadow(0 1px 1px #491485) drop-shadow(0 0 3px #be71ff)}
 #field .bot.porteur:not(.visee) .doll{filter:drop-shadow(0 1px 1px #774208) drop-shadow(0 0 4px #ffcf39)}
@@ -773,6 +756,12 @@ dialog#modal:has(.retourKrosmoz){max-height:96svh}
  .sauvegardeAccueil{padding:4px 8px}
  .sauvegardeAccueil .picto{width:21px;height:21px}
 }
+/* Sur grand écran, conserver les proportions du plateau et réserver 180 px aux barres et marges. */
+@media(min-width:1650px) and (min-height:1080px){
+  main,footer{max-width:clamp(1570px,(100svh - 180px) * 1570 / 900,2200px)}
+  main{height:auto;aspect-ratio:1570 / 900;grid-template-columns:minmax(0,1fr) 29.5%}
+}
+
 /* Classement et compte, à droite de la barre de jeu. */
 #navClassement{height:100%;color:#fff;font:800 clamp(14px,1.08vw,18px)/1.2 var(--font);letter-spacing:-.012em}
 #navClassement:is(:hover,:focus-visible){color:#c3df47}
@@ -1119,7 +1108,7 @@ dialog#modal:has(.acRewards){width:670px}
 .acRecent{min-height:56px;padding:8px;gap:6px}
 }
 /* L'écran est déjà visible pendant la lecture des données du jeu. */
-body.demarrage > :is(header,main,footer,#courriers,#modal,#marteauSouris){visibility:hidden}
+body.demarrage > :is(header,main,footer,#courriers,#modal){visibility:hidden}
 body.demarrage #modal::backdrop{background:none;backdrop-filter:none}
 #chargement{
  position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;isolation:isolate;
@@ -1963,5 +1952,5 @@ body.dernierSoir #scene #field:after{background:radial-gradient(ellipse at 50% v
 <script type="audio/mpeg" id="piste-4294ccfc96fa06">/assets/jeux/bankama/piste-4294ccfc96fa06.mp3</script>
 <script type="audio/mpeg" id="piste-24202bed51b5b7">/assets/jeux/bankama/piste-24202bed51b5b7.mp3</script>
 <script id="data" type="application/json">null</script>
-<script id="bankama-script" src="/scripts/bankama.js?v=cd1c41d3fb"></script>
+<script id="bankama-script" src="/scripts/bankama.js?v=86570ad87d"></script>
 </body></html>

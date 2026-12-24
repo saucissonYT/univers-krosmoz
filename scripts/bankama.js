@@ -2286,9 +2286,6 @@ function open(title,html,controle=false){
  }
  if(!modal.open){
   modal.showModal();
-  // Le dialogue natif passe au-dessus de tous les z-index.
-  if(curseur.showPopover){curseur.popover='manual';curseur.showPopover()}
-  else modal.append(curseur)
  }
  modal.scrollTop=0;
  if(controle){$('dt').tabIndex=-1;$('dt').focus({preventScroll:true})}
@@ -2303,8 +2300,6 @@ function close(){
  modal.removeAttribute('closedby');
  
  modal.close();paused=false;$('scene').classList.remove('paused');
- if(curseur.showPopover)curseur.removeAttribute('popover');
- else document.body.append(curseur)
 }
 $('close').onclick=close;modal.oncancel=e=>{e.preventDefault();close()};modal.onclick=e=>{if(e.target===modal){let b=modal.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)close()}};
 function action(label,fn,cls='primary'){let b=document.createElement('button');b.textContent=label;b.className=cls;b.onclick=fn;body.append(b);return b}
@@ -4435,44 +4430,6 @@ function cibleAuPoint(x,y,element,tactile){
  // Garder aussi le bouton d'origine pour les interstices entre les jambes.
  return choix||direct
 }
-// Le marteau est purement visuel. Le terrain garde le clic et ses coordonnées exactes.
-const curseur=document.createElement('div');
-curseur.id='marteauSouris';
-curseur.setAttribute('aria-hidden','true');
-curseur.innerHTML=hammer;
-document.body.append(curseur);
-let frappe;
-function masquerMarteau(){
- document.documentElement.classList.toggle('sourisMarteau',false);
- frappe?.cancel()
-}
-function suivreMarteau(e){
- if(!partiePrete||e.pointerType!=='mouse'){masquerMarteau();return}
- const {clientX:x,clientY:y}=e;
- // Garder le manche à l'intérieur de la fenêtre près des bords.
- const sens=x>innerWidth-42?-1:1,angle=Math.max(0,38-y)*2.3;
- curseur.style.transform=`translate3d(${x}px,${y}px,0) scaleX(${sens}) rotate(${angle}deg)`;
- document.documentElement.classList.toggle('sourisMarteau',true)
-}
-document.addEventListener('pointermove',suivreMarteau,true);
-document.addEventListener('pointerdown',e=>{
- suivreMarteau(e);
- if(e.pointerType!=='mouse'||e.button!==0||reduce)return;
- // Pivot dans la poignée. À l'impact, la face gauche de la tête rejoint le losange.
- frappe?.cancel();
- frappe=curseur.firstElementChild.animate([
-  {transform:'rotate(-32deg)',easing:'ease-in'},
-  {transform:'translate(-8px,-8px) rotate(-84deg)',offset:.27},
-  {transform:'translate(-8px,-8px) rotate(-84deg)',offset:.36,easing:'ease-out'},
-  {transform:'translate(1px,1px) rotate(-26deg)',offset:.78,easing:'ease-in-out'},
-  {transform:'rotate(-32deg)'}
- ],190)
-},true);
-document.documentElement.addEventListener('pointerleave',masquerMarteau);
-document.addEventListener('pointercancel',masquerMarteau);
-window.addEventListener('blur',masquerMarteau);
-document.addEventListener('visibilitychange',masquerMarteau);
-
 // Même cible pour le contour blanc et le coup, y compris si un bot
 // passe sous une souris immobile. Aucun sondage tactile entre les appuis.
 let souris=null,visee=null;

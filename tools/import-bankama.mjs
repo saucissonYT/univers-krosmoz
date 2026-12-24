@@ -301,6 +301,14 @@ code = remplacerBloc(code, "function choisirPartie(){", "function paysage(el,i,u
 
 const moteur = construireMoteur(code);
 code = connecter(code,hash(moteur));
+
+// Conserver le curseur natif, y compris dans les boîtes de dialogue.
+html = remplacerBloc(html, "/* Le losange reste sur le pixel", "/* Les pactes laissent la silhouette");
+html = remplacer(html, ",#marteauSouris", "");
+code = remplacerBloc(code, "// Le marteau est purement visuel.", "// Même cible pour le contour blanc");
+code = remplacerBloc(code, "  // Le dialogue natif passe au-dessus", " }\n modal.scrollTop=0;");
+code = remplacerBloc(code, "\n if(curseur.showPopover)curseur.removeAttribute", "\n}");
+
 html = remplacer(html, '<div class="row tools">', '<div class="row tools">'+
   '<button type="button" id="navClassement" aria-haspopup="dialog">Classement</button>'+
   '<button class="round" type="button" id="navDiscord" title="Mon compte Discord" aria-label="Mon compte Discord" aria-haspopup="dialog"></button>');
