@@ -2,7 +2,7 @@
 // Les objets du moteur ne sont jamais envoyés par le navigateur.
 let patrouilleBK=null, resteBK=0;
 function jouerBK(...event) {
-  const avant=st.total;
+  const avant=st.voyage;
   const r=patrouilleBK.act(event);
   const jeu=patrouilleBK.game;
   if(st!==jeu.partie)Object.assign(jeu.partie,preferencesSon(st));
@@ -10,8 +10,8 @@ function jouerBK(...event) {
   psFraction=jeu.psFraction;
   attenteSupport=jeu.attenteSupport;
   envoyerActionBK(event);
-  if(st.total>avant){
-    const t=territoires.find((t,i)=>i&&avant<t.seuil&&st.total>=t.seuil);
+  if(st.voyage>avant){
+    const t=territoires.find(t=>avant<t.seuil&&st.voyage>=t.seuil&&!st.accesAnciens?.includes(t.id));
     if(t){const note=t.nom+' disponible dans Territoires !';log(note);toast(note)}
   }
   return r;

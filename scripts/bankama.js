@@ -408,7 +408,7 @@ const chapitres=[
  ['De Nowel à Enutrosor','Des cadeaux aux dimensions'],
  ['Le très haut niveau','Des passages aux Songes infinis']
 ];
-const versionCarte=6;
+const versionCarte=7;
 const territoires=[
  {id:'zaap',nom:'Zaap d’Astrub',groupe:'Bots de chat',seuil:0,
   journal:'Les canaux /b et /r ont fusionné. On appelle ça le spam.',phrases:chatZaap.messages},
@@ -424,7 +424,7 @@ const territoires=[
    "livraison fer toute les 30min mp ABONNE",
    "pas de groupe svp compte de livraison"
   ]},
- {id:'champs',nom:'Champs d’Astrub',groupe:'Bots paysans',seuil:1500,ligne:true,
+ {id:'champs',nom:'Champs d’Astrub',groupe:'Bots paysans',seuil:2100,ligne:true,
   journal:'Le même paysan vient de faucher son ombre trois fois.',
   phrases:[
    "BLE x1000 x5000 x10000 mp le chiffre",
@@ -436,7 +436,7 @@ const territoires=[
    "blé ou pain ? tape 1 blé / 2 pain",
    "stock blé plein relancé échange svp"
   ]},
- {id:'foret',nom:'Forêt d’Astrub',groupe:'Bots bûcherons',seuil:3800,
+ {id:'foret',nom:'Forêt d’Astrub',groupe:'Bots bûcherons',seuil:5700,
   journal:'La scierie ne comprend pas. Les arbres partent avant les commandes.',
   phrases:[
    "VEND FRENE x40.ooo en stock -35% hdv",
@@ -449,7 +449,7 @@ const territoires=[
    "vnd bois h24 pas la peine de dire slt"
   ]},
 
- {id:'calanques',nom:'Calanques d’Astrub',groupe:'Bots pêcheurs',seuil:8000,ligne:true,
+ {id:'calanques',nom:'Calanques d’Astrub',groupe:'Bots pêcheurs',seuil:12500,ligne:true,
   journal:'Le pêcheur a ferré un modérateur. Mauvaise pioche.',
   phrases:[
    "goujon x5000 banque astrub mp GO",
@@ -461,7 +461,7 @@ const territoires=[
    "krala unique 60% hdv je prend TOUT",
    "poisson en gros mp 1 / rare mp 2"
   ]},
- {id:'tainela',nom:'Tainéla',groupe:'Bots de farm',seuil:14500,
+ {id:'tainela',nom:'Tainéla',groupe:'Bots de farm',seuil:23000,
   journal:'La laine du jour est déjà en vente. Il reste à trouver un Bouftou.',
   phrases:[
    "laine = 1 corne = 2 répond juste le n°",
@@ -473,7 +473,7 @@ const territoires=[
    "laine a -40% hdv mp {pseudo} code BOUF",
    "commande clef dj bouf par x100 /w +++"
   ]},
- {id:'bonta',nom:'Hôtel de vente de Bonta',groupe:'Bots marchands',seuil:24000,
+ {id:'bonta',nom:'Hôtel de vente de Bonta',groupe:'Bots marchands',seuil:39000,
   journal:'Le prix du lot a baissé de 1 kama. Puis de 1 kama. Puis de 1 kama.',
   phrases:[
    "ACHETE OFFRE EN OR 50% HDV LINK ITEM",
@@ -485,7 +485,7 @@ const territoires=[
    "rachète banque entière mp valeur / 2",
    "achète ocre vuvu dolma tt jet mp prix"
   ]},
- {id:'cania',nom:'Plaines de Cania',groupe:'Bots de chasse au trésor',seuil:38000,
+ {id:'cania',nom:'Plaines de Cania',groupe:'Bots de chasse au trésor',seuil:63000,
   journal:'Le coffre contenait trois cartes identiques et une pelle en double.',
   phrases:[
    "VDS ROSES x50.000 -20% hdv mp qté",
@@ -498,7 +498,7 @@ const territoires=[
    "stock rose mis a jour 120.000 dispo ++"
   ]},
 
- {id:'koli',nom:'Kolizéum',groupe:'Bots de Kolizéum',seuil:58000,
+ {id:'koli',nom:'Kolizéum',groupe:'Bots de Kolizéum',seuil:98000,
   journal:'Fin du combat. Les six participants ont dit « gg » à la même seconde.',
   phrases:[
    "VEND GALET BRASILLANT x1oo mp qté",
@@ -510,7 +510,7 @@ const territoires=[
    "ACHETE tt vos galets lot mini x10",
    "farm koli 24/24 livré ce soir mp ++"
   ]},
- {id:'croca',nom:'Donjon de Crocabulia',groupe:'Bots de donjon',seuil:85000,
+ {id:'croca',nom:'Donjon de Crocabulia',groupe:'Bots de donjon',seuil:145000,
   journal:'Le garde du donjon vient de poinçonner la même clef pour la centième fois.',
   phrases:[
    "VDS CAPTU CROCA B8 x80 mp nb de lot",
@@ -522,7 +522,7 @@ const territoires=[
    "B8 croca livré arene 2min mp {pseudo}",
    "dragoeuf en masse -35%HDV mp liste"
   ]},
- {id:'hakam',nom:'Arbre Hakam',groupe:'Bots de farm',seuil:118000,
+ {id:'hakam',nom:'Arbre Hakam',groupe:'Bots de farm',seuil:205000,
   journal:'Même tout en haut de l’arbre, ils cherchent encore le chemin du Kimbo.',
   phrases:[
    "PASSE KIMBO pr restat mp KIM 7/8",
@@ -534,7 +534,7 @@ const territoires=[
    "PL arbre 20kk/cbt full sasa go mp +",
    "kimbo simple = 1 succes = 2 mp numero"
   ]},
- {id:'frigost',nom:'Île de Frigost',groupe:'Bots de Frigost',seuil:157000,
+ {id:'frigost',nom:'Île de Frigost',groupe:'Bots de Frigost',seuil:280000,
   journal:'Le Royalmouth a demandé des vacances. Les bots ont refusé.',
   phrases:[
    "PL RM 15kk/cbt full sasa mp +++",
@@ -547,7 +547,7 @@ const territoires=[
    "PL mouth abo 1h ou 10 cbt tape 1 ou 2"
   ]},
 
- {id:'nowel',nom:'Île de Nowel',groupe:'Bots cadeau',seuil:205000,
+ {id:'nowel',nom:'Île de Nowel',groupe:'Bots cadeau',seuil:375000,
   journal:'Un cadeau par compte. Ils ont créé 205 000 comptes.',
   phrases:[
    "KDO DE NOWEL OFFERT mp KDO 1/compte",
@@ -559,7 +559,7 @@ const territoires=[
    "dernier rappel colis de nowel /w {pseudo}",
    "10 petits kdo = 1 gros lance echange ici"
   ]},
- {id:'korriandre',nom:'Antre du Korriandre',groupe:'Bots de PL',seuil:270000,
+ {id:'korriandre',nom:'Antre du Korriandre',groupe:'Bots de PL',seuil:500000,
   journal:'Les clients voulaient passer 200. Ils sont passés hors ligne.',
   phrases:[
    "PL KORRI 40kk/cbt 7/8 mp vite +++",
@@ -571,7 +571,7 @@ const territoires=[
    "si full mp {pseudo} pr 2eme team",
    "arene bonta korri 7/8 mp + pas de slt"
   ]},
- {id:'harebourg',nom:'Château de Harebourg',groupe:'Bots de Frigost III',seuil:355000,
+ {id:'harebourg',nom:'Château de Harebourg',groupe:'Bots de Frigost III',seuil:665000,
   journal:'Même le Comte n’avait pas prévu qu’ils joueraient 26 heures par jour.',
   phrases:[
    "PASSE F3 les 5 dj / mp classe + lvl",
@@ -583,7 +583,7 @@ const territoires=[
    "passage comte en boucle 7/8 full sasa ok",
    "mp {pseudo} code F3 pr grille des prix"
   ]},
- {id:'enutrosor',nom:'Enutrosor',groupe:'Bots de PL au Nidas',seuil:465000,
+ {id:'enutrosor',nom:'Enutrosor',groupe:'Bots de PL au Nidas',seuil:880000,
   journal:'Le groupe du Nidas promet le niveau 200. Il reste toujours une place sur huit.',
   phrases:[
    "PL NIDAS 1 A 200 mp lvl + multi xp",
@@ -596,7 +596,7 @@ const territoires=[
    "nidas inv auto mp + une seule fois svp"
   ]},
 
- {id:'srambad',nom:'Srambad',groupe:'Passeurs de la Reine des Voleurs',seuil:625000,
+ {id:'srambad',nom:'Srambad',groupe:'Passeurs de la Reine des Voleurs',seuil:1180000,
   journal:'Le passeur est bien arrivé à destination. Son client aussi. Direction la prison.',
   phrases:[
    "PASSE REINE DES VOLEURS 800kk/perso",
@@ -608,7 +608,7 @@ const territoires=[
    "reine simple tape 1 avec succes tape 2",
    "passe reine h24 meme si t mort mp GO"
   ]},
- {id:'xelorium',nom:'Xélorium',groupe:'Vendeurs de succès Vortex',seuil:850000,
+ {id:'xelorium',nom:'Xélorium',groupe:'Vendeurs de succès Vortex',seuil:1600000,
   journal:'Le Vortex est à peine tombé que les succès sont déjà en promo.',
   phrases:[
    "VORTEX TOUS SUCCES mp ceux qui manque",
@@ -620,7 +620,7 @@ const territoires=[
    "mp {pseudo} code VORTEX duo sur resa",
    "VORTEX succes a la carte non stop mp ++"
   ]},
- {id:'abysses',nom:'Abysses de Sufokia',groupe:'Bots de récolte THL',seuil:1175000,
+ {id:'abysses',nom:'Abysses de Sufokia',groupe:'Bots de récolte THL',seuil:2200000,
   journal:'On a retrouvé la flotte entière au même point de récolte.',
   phrases:[
    "VDS ECUME DE MER x5000 -25% hdv",
@@ -632,7 +632,7 @@ const territoires=[
    "VEND LOT ABYSSES mini 10 lots no négo",
    "commande récolte en continu mp SUFO"
   ]},
- {id:'songes',nom:'Songes infinis',groupe:'Bots de reflets',seuil:1650000,
+ {id:'songes',nom:'Songes infinis',groupe:'Bots de reflets',seuil:3100000,
   journal:'Étage 400. Les huit comptes assurent qu’ils dorment tous.',
   phrases:[
    "ACHETE REFLETS x100.000 mini / no nego",
@@ -673,51 +673,62 @@ function migrerNowel(save){
 const seuilsV5=[0,350,1500,3800,8000,14500,24000,38000,67000,118000,200000,320000,480000,690000,960000,1300000,1710000,2200000,2800000,3500000];
 const seuilsV4=[0,350,1500,3800,8000,14500,24000,38000,58000,85000,118000,157000,205000,270000,355000,465000,625000,850000,1175000,1650000];
 const seuilsV3=[0,40,180,550,1350,2900,5500,10000,17000,28500,46000,71000,110000,165000,250000,375000,550000,810000,1175000,1650000];
-// Conserver la fraction parcourue sans modifier les bans réels. Le décalage
-// peut être négatif si les anciens seuils étaient plus élevés (v5). Cela
-// évite de sauter plusieurs zones à la reprise. La fusion le remet à zéro.
-function avanceReprise(total,seuils,version){
- const i=seuils.findIndex(seuil=>seuil>total);
- if(i<=1)return 0;
- const restant=seuils[i]-total,etape=seuils[i]-seuils[i-1];
- const cible=territoires[i].seuil,ecart=cible-territoires[i-1].seuil;
- const aFaire=Math.ceil(ecart*restant/etape);
- // Un objectif v5 déjà adapté à une ancienne partie ne doit pas s'allonger.
- return cible-total-(version===5?Math.min(restant,aFaire):aFaire)
+// Les bans restent intégralement rémunérés et comptés au classement. Seule
+// leur contribution automatique au trajet est plafonnée, même sans voyager.
+const dureeTrajetAuto=600;
+const seuilVoyage=i=>territoires[i]?.seuil;
+function productionVoyage(dt){
+ const taux=passive();
+ if(taux){
+  const i=territoires.findIndex(t=>t.seuil>st.voyage);
+  if(i>0){
+   const distance=seuilVoyage(i)-seuilVoyage(i-1);
+   st.resteVoyage+=Math.min(taux,distance/dureeTrajetAuto)*dt
+  }
+ }
+ return taux*dt
 }
-function seuilVoyage(i,partie=st){
- const cible=territoires[i]?.seuil;
- return cible&&partie.avanceTerritoires?Math.min(seuilsV5[i],Math.max(seuilsV3[i],cible-partie.avanceTerritoires)):cible
+function avancerVoyage(n,auto){
+ if(auto){
+  n=Math.min(n,Math.floor(st.resteVoyage+1e-9));
+  st.resteVoyage=Math.max(0,st.resteVoyage-n)
+ }
+ st.voyage=Math.min(territoires.at(-1).seuil,st.voyage+n)
+}
+
+// Replacer la partie au même pourcentage entre les deux anciens seuils.
+// Les versions 4 et 6 partageaient le même barème, avec un décalage possible.
+function reprendreVoyage(save){
+ const version=save.carteVersion,ancien=version===5?seuilsV5:seuilsV4;
+ const seuils=version===3?seuilsV3:version===2
+  ?[0,40,180,500,1100,2200,4100,7200,12000,20500,33500,51500,80000,120000,180000,270000,400000,600000,850000,1150000]
+  :ancien.map((s,i)=>Math.min(seuilsV5[i],Math.max(seuilsV3[i],s-(save.avanceTerritoires||0))));
+ const i=seuils.findIndex(s=>s>save.total);
+ save.voyage=territoires.at(-1).seuil;
+ if(i>0){
+  const parcouru=save.total-seuils[i-1],distance=seuilVoyage(i)-seuilVoyage(i-1);
+  save.voyage=seuilVoyage(i-1)+Math.floor(parcouru*distance/(seuils[i]-seuils[i-1]))
+ }
+ save.resteVoyage=0;
+ save.carteVersion=versionCarte;
+ delete save.avanceTerritoires
 }
 function normaliseTerritoires(save){
  migrerNowel(save);
  const ancien=['zaap','mines','croca','songes','frigost'];
- const migration=!save.carteVersion&&save.seen?.length===5;
- const visites=save.seen||[];
+ const visites=save.seen||[],migration=!save.carteVersion&&visites.length===5;
  if(migration){
   const seuils=[0,40,800,10000,120000];
-  save.accesAnciens=ancien.filter((id,i)=>save.total>=seuils[i]&&save.total<territoires[indexTerritoire(id)].seuil);
+  save.accesAnciens=ancien.filter((id,i)=>save.total>=seuils[i]);
   save.zone=indexTerritoire(ancien[save.zone]||'zaap')
  }
- // Conserver les accès débloqués avant le changement des seuils, même sans visite.
- if(!migration&&visites.length===territoires.length&&save.carteVersion!==versionCarte){
-  // Reconstituer les objectifs réellement affichés, y compris après plusieurs mises à jour.
-  const bareme=save.carteVersion===5?seuilsV5:save.carteVersion===4?seuilsV4:null;
-  const anciensSeuils=bareme
-   ?bareme.map((s,i)=>Math.max(seuilsV3[i],s-(save.avanceTerritoires||0)))
-   :save.carteVersion===3?seuilsV3:[0,40,180,500,1100,2200,4100,7200,12000,20500,33500,51500,80000,120000,180000,270000,400000,600000,850000,1150000];
-  // La v4 utilise déjà les mêmes seuils. Son éventuel décalage reste valable.
-  if(save.carteVersion===3||save.carteVersion===5)save.avanceTerritoires=avanceReprise(save.total,anciensSeuils,save.carteVersion);
-  const acquis=new Set(save.accesAnciens||[]);
-  territoires.forEach((t,i)=>{if(save.total>=anciensSeuils[i]&&save.total<seuilVoyage(i,save))acquis.add(t.id)});
-  save.accesAnciens=[...acquis]
- }
- save.carteVersion=versionCarte;
+ if(save.carteVersion!==versionCarte)reprendreVoyage(save);
  save.seen=territoires.map((t,i)=>!i||!!visites[migration?ancien.indexOf(t.id):i]);
  if(!territoires[save.zone]||!accessible(save.zone,save))save.zone=0;
  save.seen[save.zone]=true;
  return save
 }
+
 // Un contrôle explicite de sauvegarde utilise toujours les seuils normaux.
 let sessionDev=null;
 function accessible(i,partie){
@@ -725,10 +736,10 @@ function accessible(i,partie){
  if(!t)return false;
  if(!partie&&sessionDev&&!vueJoueur)return true;
  const etat=partie||st;
- return etat.total>=seuilVoyage(i,etat)||!!etat.accesAnciens?.includes(t.id)
+ return etat.voyage>=seuilVoyage(i)||!!etat.accesAnciens?.includes(t.id)
 }
 
-const catalogue={"titre":"Ban’Kama","groupes":["Modération et sécurité","Ankama et sa communication","Les grandes solutions techniques","La communauté à la rescousse","Les améliorations ultimes","Pactes démoniaques"],"familles":[{"id":"clic","groupe":0,"nom":"Coup de marteau","stat":"Bans par clic","regle":"Les fractions de ban se cumulent. Avec 1,2 ban par clic, cinq clics réussis rapportent six bans. Les kamas dépendent de la tenue du bot visé.","paliers":[{"rang":1,"nom":"Lire les CGU","prix":5,"valeur":2,"effet":"2 bans par clic","description":"Tu as vraiment lu jusqu’en bas ? On avait caché un poste de modo au paragraphe 12."},{"rang":2,"nom":"Marteau du modérateur","prix":55,"valeur":4,"effet":"4 bans par clic","description":"Forgé avec les enclumes des pêcheurs de bots."},{"rang":3,"nom":"Tolérance zéro","prix":760,"valeur":8,"effet":"8 bans par clic","description":"Même « vends pain » te paraît louche."},{"rang":4,"nom":"Ban définitif","prix":9600,"valeur":24,"effet":"24 bans par clic","description":"Il fait appel depuis son nouveau compte.","prixV5":22080},{"rang":5,"nom":"Jugement des Douze","prix":94000,"valeur":64,"effet":"64 bans par clic","description":"Douze dieux, douze voix pour. Le Crâ demande un recomptage.","prixV5":249100}]},{"id":"brigade","groupe":0,"nom":"Brigade de modération","stat":"Bans automatiques","regle":"Les bans de la brigade et du Support s’additionnent. La protection du compte augmente ensuite leur cadence.","paliers":[{"rang":1,"nom":"Délation","prix":12,"valeur":1,"effet":"+1 ban/s","description":"Ton voisin a récolté trois orties. Le dossier fait dix-sept pages."},{"rang":2,"nom":"Recrutement de modérateurs","prix":100,"valeur":2,"effet":"+2 bans/s","description":"Disponibilités exigées le mardi entre deux maintenances."},{"rang":3,"nom":"Modérateur bénévole","prix":1050,"valeur":4,"effet":"+4 bans/s","description":"Il a posé un RTT pour surveiller le zaap."},{"rang":4,"nom":"Modérateur invisible","prix":11500,"valeur":8,"effet":"+8 bans/s","description":"On l’a vu une fois. Sa carrière en a pris un coup.","prixV5":26450},{"rang":5,"nom":"Équipe de modération","prix":98000,"valeur":16,"effet":"+16 bans/s","description":"Pour la première fois, le canal de modération affiche « deux personnes écrivent ».","prixV5":259700}]},{"id":"support","groupe":0,"nom":"Le Support","stat":"Bans automatiques","regle":"Les tickets alimentent les bans automatiques, même quand tu ne cliques pas. Le gain s’ajoute à celui de la brigade.","paliers":[{"rang":1,"nom":"Le Support","prix":40,"valeur":4,"effet":"+4 bans/s","description":"Ton ticket a bien été transféré au bouton « Signaler »."},{"rang":2,"nom":"Réponse automatique","prix":225,"valeur":6,"effet":"+6 bans/s","description":"As-tu essayé de déconnecter puis reconnecter le bot ?"},{"rang":3,"nom":"Recrutement à Roubaix","prix":1820,"valeur":10,"effet":"+10 bans/s","description":"Un deuxième siège vient d’arriver au bureau des réclamations."},{"rang":4,"nom":"Intelligence artificielle","prix":19800,"valeur":18,"effet":"+18 bans/s","description":"Elle a repéré un comportement anormal. Un joueur lisait les CGU.","prixV5":45540},{"rang":5,"nom":"Réunion de crise à Roubaix","prix":145000,"valeur":32,"effet":"+32 bans/s","description":"Quelqu’un a branché le vidéoprojecteur. On a enfin le pseudo en grand.","prixV5":384250}]},{"id":"securite","groupe":0,"nom":"Protection du compte","stat":"Efficacité automatique","regle":"Ce multiplicateur profite aux quatre sources de bans automatiques. Active la brigade, le Support, la maintenance du mardi ou les guildes pour en profiter.","paliers":[{"rang":1,"nom":"Mesure anti-bot","prix":145,"valeur":2,"effet":"×2 bans automatiques","description":"On garde le fonctionnement secret. Même en interne."},{"rang":2,"nom":"Captcha","prix":640,"valeur":3,"effet":"×3 bans automatiques","description":"Sélectionne toutes les cases où il reste du minerai."},{"rang":3,"nom":"Vérification par SMS","prix":5200,"valeur":4,"effet":"×4 bans automatiques","description":"La grand-mère du Crâ vient de recevoir son 47ᵉ code."},{"rang":4,"nom":"Ankama Shield","prix":39600,"valeur":6,"effet":"×6 bans automatiques","description":"Ton ordinateur habituel aimerait refaire connaissance.","prixV5":91080},{"rang":5,"nom":"Ankama Authenticator","prix":235000,"valeur":8,"effet":"×8 bans automatiques","description":"Tu retrouves ton ancien téléphone. Les bots ont eu une belle vie.","prixV5":622750}]},{"id":"pano","groupe":1,"nom":"Boutique et abonnements","stat":"Tenues rares","regle":"Les deux tenues les plus rares de la carte passent ensemble de 15 % à 30 % des apparitions. Elles rapportent davantage de kamas au clic.","paliers":[{"rang":1,"nom":"Offre d’abonnement","prix":160,"valeur":18,"effet":"18 % de tenues rares","description":"Une cape offerte pour un an. Le bot a choisi le prélèvement automatique."},{"rang":2,"nom":"Week-end double XP","prix":820,"valeur":21,"effet":"21 % de tenues rares","description":"Ils étaient déjà niveau 200. Ils se sont rabattus sur la boutique."},{"rang":3,"nom":"Acheteur compulsif","prix":5700,"valeur":24,"effet":"24 % de tenues rares","description":"Un Crâ, quatre coiffes, aucun emplacement libre."},{"rang":4,"nom":"Boycott de la boutique","prix":30800,"valeur":27,"effet":"27 % de tenues rares","description":"Le mouvement tiendra jusqu’à la prochaine cape à effet.","prixV5":70840},{"rang":5,"nom":"Ankama Convention","prix":115000,"valeur":30,"effet":"30 % de tenues rares","description":"Ils sont venus à huit pour récupérer les cartes de loterie.","prixV5":304750}]},{"id":"moteur","groupe":2,"nom":"Changement de moteur","stat":"Retour des bots","regle":"Réduit le délai entre deux arrivées, de 0,43 s à 0,215 s au dernier rang. Le pacte « Le Monde des 12 000 Crâ » réduit ensuite le délai restant.","paliers":[{"rang":1,"nom":"Retour à la 1.29","prix":75,"valeur":10,"effet":"Délai d’apparition −10 %","description":"Le premier « vend code odio » vient de traverser le temps."},{"rang":2,"nom":"Passage à DOFUS 2.0","prix":320,"valeur":20,"effet":"Délai d’apparition −20 %","description":"Les bots découvrent qu’ils ont un dos."},{"rang":3,"nom":"Mise à jour du launcher","prix":1750,"valeur":30,"effet":"Délai d’apparition −30 %","description":"Il restait 12 Mo. Le calcul du temps restant fête ses trois ans."},{"rang":4,"nom":"Migration vers Unity","prix":8800,"valeur":40,"effet":"Délai d’apparition −40 %","description":"Les Crâ peuvent désormais rater le même virage à 144 images par seconde.","prixV5":20240},{"rang":5,"nom":"Correctif du correctif","prix":36500,"valeur":50,"effet":"Délai d’apparition −50 %","description":"La file d’attente est enfin fluide. Elle mène directement au zaap.","prixV5":96725}]},{"id":"affluence","groupe":2,"nom":"Population du serveur","stat":"Bots à l’écran","regle":"Chaque rang ajoute une place, jusqu’à 25 bots de plus. Les places se remplissent au rythme habituel. Les messages gardent la même fréquence.","paliers":[{"rang":1,"nom":"Serveur monocompte","prix":125,"valeur":5,"effet":"+5 bots à l’écran","description":"Une personne par compte. Cette famille est immense."},{"rang":2,"nom":"Renforts à Astrub","prix":580,"valeur":10,"effet":"+10 bots à l’écran","description":"Tu voulais réserver ton pseudo. Le bot aussi."},{"rang":3,"nom":"Migration payante","prix":3200,"valeur":15,"effet":"+15 bots à l’écran","description":"Le problème habite désormais sur un autre serveur."},{"rang":4,"nom":"Fusion des serveurs","prix":13200,"valeur":20,"effet":"+20 bots à l’écran","description":"Les deux plus grandes familles du serveur se rencontrent enfin.","prixV5":30360},{"rang":5,"nom":"Fermeture des inscriptions","prix":52000,"valeur":25,"effet":"+25 bots à l’écran","description":"Dernière inscription enregistrée à 23 h 59 min 59 s. Ils sont vingt.","prixV5":137800}]},{"id":"forum","groupe":3,"nom":"Mobilisation du serveur","stat":"Revenu automatique","regle":"Un ban automatique rapporte 1 kama au départ. Le bonus augmente la recette de tous les bans automatiques sans accélérer le compteur de bans.","paliers":[{"rang":1,"nom":"Topic JeuxOnline","prix":135,"valeur":1.05,"effet":"1,05 K par ban automatique","description":"Le débat a commencé en 2006. La page 842 apporte un élément nouveau."},{"rang":2,"nom":"Thread Twitter","prix":890,"valeur":1.1,"effet":"1,1 K par ban automatique","description":"Un screen, dix flèches rouges, une vidéo en 240p. Tout concorde."},{"rang":3,"nom":"Pétition Change.org","prix":4900,"valeur":1.2,"effet":"1,2 K par ban automatique","description":"Le premier signataire vient de proposer de doubler tes kamas."},{"rang":4,"nom":"Mobilisation des Français","prix":27700,"valeur":1.35,"effet":"1,35 K par ban automatique","description":"Même le canal recrutement s’est mis d’accord pendant onze secondes.","prixV5":63710},{"rang":5,"nom":"Grand nettoyage de printemps","prix":124000,"valeur":1.5,"effet":"1,5 K par ban automatique","description":"On a retrouvé un signalement de 2009 sous le tapis. Le Crâ est toujours là.","prixV5":328600}]},{"id":"saisie","groupe":4,"nom":"Saisie des kamas","stat":"Kamas au clic","regle":"Augmente les kamas gagnés au clic selon la tenue du bot. Les bans automatiques gardent leur tarif.","paliers":[{"rang":1,"nom":"Marché noir","prix":325,"valeur":10,"effet":"+10 % de kamas au clic","description":"Un type au fond de la milice propose de racheter les saisies."},{"rang":2,"nom":"Trafic de kamas","prix":1570,"valeur":20,"effet":"+20 % de kamas au clic","description":"Le sac est étiqueté « pains au blé complet ». Il pèse huit millions de kamas."},{"rang":3,"nom":"Saisie des biens","prix":9600,"valeur":30,"effet":"+30 % de kamas au clic","description":"Le coffre contient quatre coiffes, deux capes et une quantité suspecte de gelées."},{"rang":4,"nom":"Fermeture de la Bourse aux Kamas","prix":44300,"valeur":40,"effet":"+40 % de kamas au clic","description":"Le cours du pain vient de remplacer le cours de l’ogrine.","prixV5":101890},{"rang":5,"nom":"Ankama rachète les bots","prix":169000,"valeur":50,"effet":"+50 % de kamas au clic","description":"Le service comptable exige maintenant que chaque bot fournisse une facture.","prixV5":447850}]},{"id":"faille","groupe":5,"nom":"Le Monde des 12 000 Crâ","stat":"Renforts","regle":"Ce pacte ajoute jusqu’à 10 bots sur la carte et accélère leur retour. Ces places se cumulent avec Population du serveur. Les bots parlent toujours au même rythme.","paliers":[{"rang":1,"nom":"Modo déco, go farm","prix":55,"valeur":10,"effet":"+2 bots · délai −10 %","description":"Un modo a écrit « bonne nuit ». Le prix du blé a chuté de 80 % avant qu’il ferme le jeu."},{"rang":2,"nom":"Recrute Crâ blé 1/8","prix":320,"valeur":20,"effet":"+4 bots · délai −20 %","description":"« Cherche 7 Crâ pour farm blé, pas de bot svp. » Il s’est répondu sept fois."},{"rang":3,"nom":"Un Crâ par épi","prix":2050,"valeur":30,"effet":"+6 bots · délai −30 %","description":"Un vrai paysan a réussi à faucher du blé. Les Crâ l’ont signalé pour utilisation d’un bot."},{"rang":4,"nom":"Monocompte 8/8","prix":9700,"valeur":40,"effet":"+8 bots · délai −40 %","description":"Le meneur lance un contrôle de présence. Huit joueurs prêts, un seul clic.","prixV5":22310},{"rang":5,"nom":"12 847 en attente","prix":44500,"valeur":50,"effet":"+10 bots · délai −50 %","description":"Tu es le seul humain de Draconiros. Tu es aussi le dernier de la file.","prixV5":117925}],"icone":"breche"},{"id":"semelles","groupe":5,"nom":"Flèche multicompte","stat":"Clonage","regle":"Un original peut laisser deux copies. Chaque copie rapporte ses kamas et 50 % de bans supplémentaires, sans engendrer de copie. Six copies au maximum.","paliers":[{"rang":1,"nom":"C mon frere irl","prix":75,"valeur":10,"effet":"Deux clones dans 10 % des cas","description":"Tu bannis Xx-Legolas-xX. Xx-Legolas-xXx et Xx-Legolas-xXxx viennent contester le ban."},{"rang":2,"nom":"C mon autre frere","prix":435,"valeur":15,"effet":"Deux clones dans 15 % des cas","description":"« Vous êtes combien chez toi ? » « Ça dépend combien t’en as ban. »"},{"rang":3,"nom":"On é jumo","prix":2600,"valeur":20,"effet":"Deux clones dans 20 % des cas","description":"Même coiffe Bouftou, même cape, même faute à « bonjour ». Nés à la même milliseconde."},{"rang":4,"nom":"Mamie farm la nuit","prix":13800,"valeur":30,"effet":"Deux clones dans 30 % des cas","description":"« Elle dort peu depuis la retraite. » Ça fait 36 heures qu’elle coupe le même frêne.","prixV5":31740},{"rang":5,"nom":"Ma mère aussi est Crâ","prix":61000,"valeur":40,"effet":"Deux clones dans 40 % des cas","description":"Tu lui demandes de laisser sa mère écrire un mot. « slt dispo pr achat de k ? »","prixV5":161650}],"icone":"copies"},{"id":"bail","groupe":5,"nom":"La bourse ou le ban","stat":"Prime sur le porteur","regle":"Un bot porte une bourse dorée. Vise-le pour empocher la prime. À chaque départ ou ban du porteur, la bourse passe à un autre bot. Il n’y en a qu’une par carte.","paliers":[{"rang":1,"nom":"Vend code odio","prix":55,"valeur":100,"effet":"+100 % de K sur le porteur","description":"« no arnak g des témoins » Les trois témoins suivent le vendeur à la case près."},{"rang":2,"nom":"10 000 av 10 000 ap","prix":390,"valeur":200,"effet":"+200 % de K sur le porteur","description":"Tu lui donnes les 10 000 d’avant. Il te met en ennemi juste après."},{"rang":3,"nom":"Jdouble vos kamas","prix":2300,"valeur":300,"effet":"+300 % de K sur le porteur","description":"Il avait 2 millions. Tu lui en as donné 2. Il a tenu parole."},{"rang":4,"nom":"J’arrête DOFUS","prix":13500,"valeur":400,"effet":"+400 % de K sur le porteur","description":"Il donne toute sa fortune au Zaap d’Astrub. Tous les soirs à 18 h depuis la 1.29.","prixV5":31050},{"rang":5,"nom":"100M sur un lvl 1","prix":58000,"valeur":500,"effet":"+500 % de K sur le porteur","description":"« Je les ai drop sur un Piou. » Il refuse de préciser la couleur du Piou.","prixV5":153700}],"icone":"butin"},{"id":"aimant","groupe":5,"nom":"Colère de Modo","stat":"Série de bans","regle":"Enchaîne les bans à moins de 2,5 secondes d’intervalle. Chaque cran augmente les bans et les kamas, jusqu’à cinq crans. La bourse augmente uniquement les kamas.","paliers":[{"rang":1,"nom":"Focus le Crâ","prix":110,"valeur":5,"effet":"+5 % de bans et de K par cran","description":"« Lequel ? » « Oui. »"},{"rang":2,"nom":"Économe raté","prix":650,"valeur":10,"effet":"+10 % de bans et de K par cran","description":"Tu as utilisé deux fois le sort « Clic gauche ». Le Iop du groupe vient de t’insulter."},{"rang":3,"nom":"Blitzkrieg validé","prix":3950,"valeur":15,"effet":"+15 % de bans et de K par cran","description":"Le dernier Crâ a juste eu le temps d’écrire « no arn »."},{"rang":4,"nom":"Tu bot avec quoi ?","prix":23600,"valeur":20,"effet":"+20 % de bans et de K par cran","description":"Un Crâ vient de te MP pour avoir ton script. Il trouve que tu farmes plus vite que lui.","prixV5":54280},{"rang":5,"nom":"Captcha pour le modo","prix":128000,"valeur":25,"effet":"+25 % de bans et de K par cran","description":"« Sélectionnez toutes les cases contenant un Bouftou. » T’es au Zaap. Ils ont tous la coiffe.","prixV5":339200}],"icone":"furie"},{"id":"ip","groupe":2,"nom":"La famille IP","stat":"ip","regle":"Ces bans s’ajoutent à ceux du marteau à chaque clic.","paliers":[{"rang":1,"nom":"Même box, même peine","prix":75,"valeur":1,"effet":"+1 bans par clic","description":"Le Crâ, sa mule et le grille-pain avaient la même adresse."},{"rang":2,"nom":"Papa coupe le Wi-Fi","prix":590,"valeur":3,"effet":"+3 bans par clic","description":"Le temps de retrouver le mot de passe, tu as vidé la mine."},{"rang":3,"nom":"Câble Ethernet saisi","prix":4400,"valeur":6,"effet":"+6 bans par clic","description":"Un seul câble débranché. Huit archers en grève."},{"rang":4,"nom":"IP fixe, Crâ mobile","prix":28500,"valeur":12,"effet":"+12 bans par clic","description":"Il a changé de Zaap pour brouiller les pistes.","prixV5":65550},{"rang":5,"nom":"Ban de la multiprise","prix":149000,"valeur":25,"effet":"+25 bans par clic","description":"Le dernier voyant vert jouait encore un Enutrof.","prixV5":394850}],"format":"+@ bans par clic"},{"id":"mardi","groupe":2,"nom":"Le mardi matin","stat":"mardi","regle":"Ces bans par seconde profitent aussi de la protection du compte.","paliers":[{"rang":1,"nom":"Mardi, 8 h pile","prix":24,"valeur":1,"effet":"+1 bans/s","description":"Le bot vient de lancer sa capture. Quel dommage."},{"rang":2,"nom":"Maintenance prolongée","prix":185,"valeur":2,"effet":"+2 bans/s","description":"La barre est à 99 %. On a le temps de faire le ménage."},{"rang":3,"nom":"Redémarre ta box","prix":1480,"valeur":4,"effet":"+4 bans/s","description":"Le technicien ne sait plus quoi dire, mais il le dit très bien."},{"rang":4,"nom":"Rollback sélectif","prix":13500,"valeur":8,"effet":"+8 bans/s","description":"Seuls les bots retournent à Incarnam. À pied.","prixV5":31050},{"rang":5,"nom":"Disponible hier à 14 h","prix":108000,"valeur":15,"effet":"+15 bans/s","description":"Le serveur a rouvert si tôt que les bots ont raté le départ.","prixV5":286200}],"format":"+@ bans/s"},{"id":"spam","groupe":3,"nom":"La milice du canal commerce","stat":"spam","regle":"Prime fixe par bot cliqué, même si le marteau crédite plusieurs bans.","paliers":[{"rang":1,"nom":"G pa lu, g signalé","prix":35,"valeur":1,"effet":"+1 K par clic","description":"Deux lignes en majuscules et le doute était levé."},{"rang":2,"nom":"Screen ou fake","prix":260,"valeur":3,"effet":"+3 K par clic","description":"Le pseudo fait trois lignes. Il a fallu deux captures."},{"rang":3,"nom":"Le /r se rebiffe","prix":1700,"valeur":7,"effet":"+7 K par clic","description":"Pour la première fois, le canal recrutement recrute."},{"rang":4,"nom":"Modo t’es là ?","prix":11300,"valeur":14,"effet":"+14 K par clic","description":"Quarante-sept réponses. Aucune du modo.","prixV5":25990},{"rang":5,"nom":"Astrub a porté plainte","prix":52000,"valeur":30,"effet":"+30 K par clic","description":"Le Zaap s’est constitué partie civile.","prixV5":137800}],"format":"+@ K par clic"},{"id":"guilde","groupe":3,"nom":"Syndicat des guildes","stat":"guilde","regle":"Chaque numéro de tableau ajoute le même débit. Au tableau 10, multiplie la valeur par dix.","paliers":[{"rang":1,"nom":"Guilde niveau 1 recrute","prix":210,"valeur":0.25,"effet":"+0.25 ban/s × n° de zone","description":"Pas de vocal obligatoire. Juste un petit quota de dénonciations."},{"rang":2,"nom":"Bras droit du dimanche","prix":1480,"valeur":0.5,"effet":"+0.5 ban/s × n° de zone","description":"Il a enfin trouvé à quoi servaient ses droits."},{"rang":3,"nom":"Réunion au zaap","prix":9750,"valeur":1,"effet":"+1 ban/s × n° de zone","description":"On attend toujours celui qui a proposé 21 h."},{"rang":4,"nom":"Alliance sans le meneur","prix":57200,"valeur":2,"effet":"+2 ban/s × n° de zone","description":"Il est déco depuis huit ans. Les votes vont beaucoup plus vite.","prixV5":131560},{"rang":5,"nom":"AvA contre les Crâ","prix":295000,"valeur":3,"effet":"+3 ban/s × n° de zone","description":"Pour une fois, les cinq alliances visent la même équipe.","prixV5":781750}],"format":"+@ ban/s × n° de zone"},{"id":"perco","groupe":3,"nom":"Défense du percepteur","stat":"perco","regle":"Les deux tenues les plus rares du tableau rapportent cette prime par ban manuel.","paliers":[{"rang":1,"nom":"Perco en chaussettes","prix":115,"valeur":0.25,"effet":"+0.25 K/ban rare","description":"On l’a posé en urgence. Il a oublié ses sabots."},{"rang":2,"nom":"Déf perco svp","prix":820,"valeur":0.5,"effet":"+0.5 K/ban rare","description":"Quatre volontaires. Tous en mode marchand."},{"rang":3,"nom":"Poney fiscal","prix":5700,"valeur":1,"effet":"+1 K/ban rare","description":"Le cheval a trouvé un reçu dans la doublure de la cape."},{"rang":4,"nom":"Coffre à double fond","prix":30500,"valeur":1.5,"effet":"+1.5 K/ban rare","description":"En dessous des plumes de Piou, un deuxième inventaire.","prixV5":70150},{"rang":5,"nom":"Poney de course","prix":144000,"valeur":2,"effet":"+2 K/ban rare","description":"Il prélève la taxe avant même que le Crâ ne descende de sa monture.","prixV5":381600}],"format":"+@ K/ban rare"},{"id":"ultime","groupe":4,"nom":"Bouton rouge","stat":"ultime","regle":"Chaque clic a cette chance de doubler les bans du marteau et leur butin.","paliers":[{"rang":1,"nom":"Surtout, touche pas","prix":515,"valeur":5,"effet":"5 % de double ban","description":"Tu as touché."},{"rang":2,"nom":"Clic un peu appuyé","prix":2640,"valeur":10,"effet":"10 % de double ban","description":"Le bureau a gardé la forme de ton index."},{"rang":3,"nom":"Échec critique du bot","prix":14900,"valeur":20,"effet":"20 % de double ban","description":"Il a contesté son ban avec son deuxième compte."},{"rang":4,"nom":"Brochette de Crâ","prix":82500,"valeur":30,"effet":"30 % de double ban","description":"Il fallait éviter de courir en file indienne.","prixV5":189750},{"rang":5,"nom":"Ctrl + Alt + Astrub","prix":296000,"valeur":50,"effet":"50 % de double ban","description":"Deux fois plus de bans. Une seule touche encore en état.","prixV5":784400}],"format":"@ % de double ban"},{"id":"oeuf","groupe":4,"nom":"Omelette légendaire","stat":"oeuf","regle":"Augmente le total des bans automatiques après les autres bonus.","paliers":[{"rang":1,"nom":"Œuf de Piou suspect","prix":690,"valeur":5,"effet":"+5 % de bans/s","description":"Il brille dans le noir et réclame des droits de modération."},{"rang":2,"nom":"Dofus en chocolat","prix":3930,"valeur":10,"effet":"+10 % de bans/s","description":"Le premier qui le croque prend la relève de nuit."},{"rang":3,"nom":"Omelette à six œufs","prix":22400,"valeur":20,"effet":"+20 % de bans/s","description":"Le cuisinier vient de terminer la quête principale."},{"rang":4,"nom":"Dofus à la coque","prix":109000,"valeur":35,"effet":"+35 % de bans/s","description":"Le sablier sonne. Douze scripts sont déjà partis.","prixV5":250700},{"rang":5,"nom":"Le septième jaune","prix":460000,"valeur":60,"effet":"+60 % de bans/s","description":"Même les dragons aimeraient une explication.","prixV5":1219000}],"format":"+@ % de bans/s"},{"id":"rubis","groupe":4,"nom":"Fortune du vieux radin","stat":"rubis","regle":"Multiplie tous les gains en kamas, primes comprises. Les bans restent identiques.","paliers":[{"rang":1,"nom":"Énu sous la table","prix":790,"valeur":5,"effet":"+5 % de kamas","description":"Il attend que le premier kama tombe."},{"rang":2,"nom":"Épargne de Nowel","prix":4700,"valeur":10,"effet":"+10 % de kamas","description":"Le paquet était à ton nom. Les intérêts aussi."},{"rang":3,"nom":"Dragodinde de fonction","prix":25200,"valeur":15,"effet":"+15 % de kamas","description":"Les frais de Zaap passent désormais en notes de frais."},{"rang":4,"nom":"Secret bancaire brakmarien","prix":117500,"valeur":25,"effet":"+25 % de kamas","description":"Le banquier a mangé le registre.","prixV5":270250},{"rang":5,"nom":"Le coffre part en retraite","prix":350000,"valeur":40,"effet":"+40 % de kamas","description":"Il te laisse les intérêts et garde la clé.","prixV5":927500}],"format":"+@ % de kamas"},{"id":"tot","groupe":1,"nom":"Le fil de ToT","stat":"tot","regle":"Tous les dix clics réussis, des bans supplémentaires sont crédités au tarif de la tenue visée.","paliers":[{"rang":1,"nom":"Tweet de ToT","prix":55,"valeur":5,"effet":"+5 bans tous les 10 clics","description":"Le temps d’écrire le deuxième tweet, le premier est déjà sur le forum."},{"rang":2,"nom":"Je précise ma pensée","prix":490,"valeur":15,"effet":"+15 bans tous les 10 clics","description":"La précision tient en dix-sept messages."},{"rang":3,"nom":"Hors contexte","prix":3200,"valeur":35,"effet":"+35 bans tous les 10 clics","description":"Il manque juste les trois heures de discussion qui précèdent."},{"rang":4,"nom":"Tweet supprimé","prix":21400,"valeur":75,"effet":"+75 bans tous les 10 clics","description":"Trop tard. Astrub avait déjà fait une capture.","prixV5":49220},{"rang":5,"nom":"ToT reprend le clavier","prix":110000,"valeur":150,"effet":"+150 bans tous les 10 clics","description":"Le service com’ vient de poser sa semaine.","prixV5":291500}],"format":"+@ bans tous les 10 clics"},{"id":"annonce","groupe":1,"nom":"Le communiqué officiel","stat":"annonce","regle":"Cette prime augmente la valeur en kamas de chaque ban automatique, en plus du bonus du forum.","paliers":[{"rang":1,"nom":"On vous a entendus","prix":100,"valeur":5,"effet":"+5 % de K auto","description":"Le micro était resté ouvert."},{"rang":2,"nom":"Devblog de 42 pages","prix":790,"valeur":10,"effet":"+10 % de K auto","description":"Les bots ont accepté les conditions avant la fin du chargement."},{"rang":3,"nom":"Live sans le son","prix":4600,"valeur":15,"effet":"+15 % de K auto","description":"La moitié du chat travaille désormais au sous-titrage."},{"rang":4,"nom":"La FAQ sans le Q","prix":26500,"valeur":25,"effet":"+25 % de K auto","description":"Les réponses étaient prêtes avant les questions.","prixV5":60950},{"rang":5,"nom":"Annonce de l’annonce","prix":123000,"valeur":40,"effet":"+40 % de K auto","description":"Réservez votre mardi pour connaître la date du prochain mardi.","prixV5":325950}],"format":"+@ % de K auto"},{"id":"nerf","groupe":1,"nom":"En attendant Temporis","stat":"nerf","regle":"Chaque clic rapporte cette prime multipliée par le numéro de la zone actuelle.","paliers":[{"rang":1,"nom":"Temporis bientôt","prix":85,"valeur":0.25,"effet":"+0.25 K/clic × n° de zone","description":"La date sera communiquée prochainement."},{"rang":2,"nom":"Des nouvelles de Temporis ?","prix":700,"valeur":0.5,"effet":"+0.5 K/clic × n° de zone","description":"847 messages identiques dans le chat du live."},{"rang":3,"nom":"Pas cette année","prix":4600,"valeur":1,"effet":"+1 K/clic × n° de zone","description":"Mais on vous prépare de très belles choses."},{"rang":4,"nom":"Temporis en développement","prix":23900,"valeur":2,"effet":"+2 K/clic × n° de zone","description":"Un stagiaire vient de créer le dossier.","prixV5":54970},{"rang":5,"nom":"Temporis est sorti !","prix":112000,"valeur":4,"effet":"+4 K/clic × n° de zone","description":"Ah non, c’est un serveur privé.","prixV5":296800}],"format":"+@ K/clic × n° de zone"}],"achat":"Chaque amélioration propose cinq rangs. Acheter le rang V débloque la suivante dans sa famille. Les effets des familles se combinent.","seuil":1650000};
+const catalogue={"titre":"Ban’Kama","groupes":["Modération et sécurité","Ankama et sa communication","Les grandes solutions techniques","La communauté à la rescousse","Les améliorations ultimes","Pactes démoniaques"],"familles":[{"id":"clic","groupe":0,"nom":"Coup de marteau","stat":"Bans par clic","regle":"Les fractions de ban se cumulent. Avec 1,2 ban par clic, cinq clics réussis rapportent six bans. Les kamas dépendent de la tenue du bot visé.","paliers":[{"rang":1,"nom":"Lire les CGU","prix":5,"valeur":2,"effet":"2 bans par clic","description":"Tu as vraiment lu jusqu’en bas ? On avait caché un poste de modo au paragraphe 12."},{"rang":2,"nom":"Marteau du modérateur","prix":55,"valeur":4,"effet":"4 bans par clic","description":"Forgé avec les enclumes des pêcheurs de bots."},{"rang":3,"nom":"Tolérance zéro","prix":760,"valeur":8,"effet":"8 bans par clic","description":"Même « vends pain » te paraît louche."},{"rang":4,"nom":"Ban définitif","prix":9600,"valeur":24,"effet":"24 bans par clic","description":"Il fait appel depuis son nouveau compte.","prixV5":22080},{"rang":5,"nom":"Jugement des Douze","prix":94000,"valeur":64,"effet":"64 bans par clic","description":"Douze dieux, douze voix pour. Le Crâ demande un recomptage.","prixV5":249100}]},{"id":"brigade","groupe":0,"nom":"Brigade de modération","stat":"Bans automatiques","regle":"Les bans de la brigade et du Support s’additionnent. La protection du compte augmente ensuite leur cadence.","paliers":[{"rang":1,"nom":"Délation","prix":12,"valeur":1,"effet":"+1 ban/s","description":"Ton voisin a récolté trois orties. Le dossier fait dix-sept pages."},{"rang":2,"nom":"Recrutement de modérateurs","prix":100,"valeur":2,"effet":"+2 bans/s","description":"Disponibilités exigées le mardi entre deux maintenances."},{"rang":3,"nom":"Modérateur bénévole","prix":1050,"valeur":4,"effet":"+4 bans/s","description":"Il a posé un RTT pour surveiller le zaap."},{"rang":4,"nom":"Modérateur invisible","prix":11500,"valeur":8,"effet":"+8 bans/s","description":"On l’a vu une fois. Sa carrière en a pris un coup.","prixV5":26450},{"rang":5,"nom":"Équipe de modération","prix":98000,"valeur":16,"effet":"+16 bans/s","description":"Pour la première fois, le canal de modération affiche « deux personnes écrivent ».","prixV5":259700}]},{"id":"support","groupe":0,"nom":"Le Support","stat":"Bans automatiques","regle":"Les tickets alimentent les bans automatiques, même quand tu ne cliques pas. Le gain s’ajoute à celui de la brigade.","paliers":[{"rang":1,"nom":"Le Support","prix":40,"valeur":4,"effet":"+4 bans/s","description":"Ton ticket a bien été transféré au bouton « Signaler »."},{"rang":2,"nom":"Réponse automatique","prix":225,"valeur":6,"effet":"+6 bans/s","description":"As-tu essayé de déconnecter puis reconnecter le bot ?"},{"rang":3,"nom":"Recrutement à Roubaix","prix":1820,"valeur":10,"effet":"+10 bans/s","description":"Un deuxième siège vient d’arriver au bureau des réclamations."},{"rang":4,"nom":"Intelligence artificielle","prix":19800,"valeur":18,"effet":"+18 bans/s","description":"Elle a repéré un comportement anormal. Un joueur lisait les CGU.","prixV5":45540},{"rang":5,"nom":"Réunion de crise à Roubaix","prix":145000,"valeur":32,"effet":"+32 bans/s","description":"Quelqu’un a branché le vidéoprojecteur. On a enfin le pseudo en grand.","prixV5":384250}]},{"id":"securite","groupe":0,"nom":"Protection du compte","stat":"Efficacité automatique","regle":"Ce multiplicateur profite aux quatre sources de bans automatiques. Active la brigade, le Support, la maintenance du mardi ou les guildes pour en profiter.","paliers":[{"rang":1,"nom":"Mesure anti-bot","prix":145,"valeur":2,"effet":"×2 bans automatiques","description":"On garde le fonctionnement secret. Même en interne."},{"rang":2,"nom":"Captcha","prix":640,"valeur":3,"effet":"×3 bans automatiques","description":"Sélectionne toutes les cases où il reste du minerai."},{"rang":3,"nom":"Vérification par SMS","prix":5200,"valeur":4,"effet":"×4 bans automatiques","description":"La grand-mère du Crâ vient de recevoir son 47ᵉ code."},{"rang":4,"nom":"Ankama Shield","prix":39600,"valeur":6,"effet":"×6 bans automatiques","description":"Ton ordinateur habituel aimerait refaire connaissance.","prixV5":91080},{"rang":5,"nom":"Ankama Authenticator","prix":235000,"valeur":8,"effet":"×8 bans automatiques","description":"Tu retrouves ton ancien téléphone. Les bots ont eu une belle vie.","prixV5":622750}]},{"id":"pano","groupe":1,"nom":"Boutique et abonnements","stat":"Tenues rares","regle":"Les deux tenues les plus rares de la carte passent ensemble de 15 % à 30 % des apparitions. Elles rapportent davantage de kamas au clic.","paliers":[{"rang":1,"nom":"Offre d’abonnement","prix":160,"valeur":18,"effet":"18 % de tenues rares","description":"Une cape offerte pour un an. Le bot a choisi le prélèvement automatique."},{"rang":2,"nom":"Week-end double XP","prix":820,"valeur":21,"effet":"21 % de tenues rares","description":"Ils étaient déjà niveau 200. Ils se sont rabattus sur la boutique."},{"rang":3,"nom":"Acheteur compulsif","prix":5700,"valeur":24,"effet":"24 % de tenues rares","description":"Un Crâ, quatre coiffes, aucun emplacement libre."},{"rang":4,"nom":"Boycott de la boutique","prix":30800,"valeur":27,"effet":"27 % de tenues rares","description":"Le mouvement tiendra jusqu’à la prochaine cape à effet.","prixV5":70840},{"rang":5,"nom":"Ankama Convention","prix":115000,"valeur":30,"effet":"30 % de tenues rares","description":"Ils sont venus à huit pour récupérer les cartes de loterie.","prixV5":304750}]},{"id":"moteur","groupe":2,"nom":"Changement de moteur","stat":"Retour des bots","regle":"Réduit le délai entre deux arrivées, de 0,43 s à 0,215 s au dernier rang. Le pacte « Le Monde des 12 000 Crâ » réduit ensuite le délai restant.","paliers":[{"rang":1,"nom":"Retour à la 1.29","prix":75,"valeur":10,"effet":"Délai d’apparition −10 %","description":"Le premier « vend code odio » vient de traverser le temps."},{"rang":2,"nom":"Passage à DOFUS 2.0","prix":320,"valeur":20,"effet":"Délai d’apparition −20 %","description":"Les bots découvrent qu’ils ont un dos."},{"rang":3,"nom":"Mise à jour du launcher","prix":1750,"valeur":30,"effet":"Délai d’apparition −30 %","description":"Il restait 12 Mo. Le calcul du temps restant fête ses trois ans."},{"rang":4,"nom":"Migration vers Unity","prix":8800,"valeur":40,"effet":"Délai d’apparition −40 %","description":"Les Crâ peuvent désormais rater le même virage à 144 images par seconde.","prixV5":20240},{"rang":5,"nom":"Correctif du correctif","prix":36500,"valeur":50,"effet":"Délai d’apparition −50 %","description":"La file d’attente est enfin fluide. Elle mène directement au zaap.","prixV5":96725}]},{"id":"affluence","groupe":2,"nom":"Population du serveur","stat":"Bots à l’écran","regle":"Chaque rang ajoute une place, jusqu’à 25 bots de plus. Les places se remplissent au rythme habituel. Les messages gardent la même fréquence.","paliers":[{"rang":1,"nom":"Serveur monocompte","prix":125,"valeur":5,"effet":"+5 bots à l’écran","description":"Une personne par compte. Cette famille est immense."},{"rang":2,"nom":"Renforts à Astrub","prix":580,"valeur":10,"effet":"+10 bots à l’écran","description":"Tu voulais réserver ton pseudo. Le bot aussi."},{"rang":3,"nom":"Migration payante","prix":3200,"valeur":15,"effet":"+15 bots à l’écran","description":"Le problème habite désormais sur un autre serveur."},{"rang":4,"nom":"Fusion des serveurs","prix":13200,"valeur":20,"effet":"+20 bots à l’écran","description":"Les deux plus grandes familles du serveur se rencontrent enfin.","prixV5":30360},{"rang":5,"nom":"Fermeture des inscriptions","prix":52000,"valeur":25,"effet":"+25 bots à l’écran","description":"Dernière inscription enregistrée à 23 h 59 min 59 s. Ils sont vingt.","prixV5":137800}]},{"id":"forum","groupe":3,"nom":"Mobilisation du serveur","stat":"Revenu automatique","regle":"Un ban automatique rapporte 1 kama au départ. Le bonus augmente la recette de tous les bans automatiques sans accélérer le compteur de bans.","paliers":[{"rang":1,"nom":"Topic JeuxOnline","prix":135,"valeur":1.05,"effet":"1,05 K par ban automatique","description":"Le débat a commencé en 2006. La page 842 apporte un élément nouveau."},{"rang":2,"nom":"Thread Twitter","prix":890,"valeur":1.1,"effet":"1,1 K par ban automatique","description":"Un screen, dix flèches rouges, une vidéo en 240p. Tout concorde."},{"rang":3,"nom":"Pétition Change.org","prix":4900,"valeur":1.2,"effet":"1,2 K par ban automatique","description":"Le premier signataire vient de proposer de doubler tes kamas."},{"rang":4,"nom":"Mobilisation des Français","prix":27700,"valeur":1.35,"effet":"1,35 K par ban automatique","description":"Même le canal recrutement s’est mis d’accord pendant onze secondes.","prixV5":63710},{"rang":5,"nom":"Grand nettoyage de printemps","prix":124000,"valeur":1.5,"effet":"1,5 K par ban automatique","description":"On a retrouvé un signalement de 2009 sous le tapis. Le Crâ est toujours là.","prixV5":328600}]},{"id":"saisie","groupe":4,"nom":"Saisie des kamas","stat":"Kamas au clic","regle":"Augmente les kamas gagnés au clic selon la tenue du bot. Les bans automatiques gardent leur tarif.","paliers":[{"rang":1,"nom":"Marché noir","prix":325,"valeur":10,"effet":"+10 % de kamas au clic","description":"Un type au fond de la milice propose de racheter les saisies."},{"rang":2,"nom":"Trafic de kamas","prix":1570,"valeur":20,"effet":"+20 % de kamas au clic","description":"Le sac est étiqueté « pains au blé complet ». Il pèse huit millions de kamas."},{"rang":3,"nom":"Saisie des biens","prix":9600,"valeur":30,"effet":"+30 % de kamas au clic","description":"Le coffre contient quatre coiffes, deux capes et une quantité suspecte de gelées."},{"rang":4,"nom":"Fermeture de la Bourse aux Kamas","prix":44300,"valeur":40,"effet":"+40 % de kamas au clic","description":"Le cours du pain vient de remplacer le cours de l’ogrine.","prixV5":101890},{"rang":5,"nom":"Ankama rachète les bots","prix":169000,"valeur":50,"effet":"+50 % de kamas au clic","description":"Le service comptable exige maintenant que chaque bot fournisse une facture.","prixV5":447850}]},{"id":"faille","groupe":5,"nom":"Le Monde des 12 000 Crâ","stat":"Renforts","regle":"Ce pacte ajoute jusqu’à 10 bots sur la carte et accélère leur retour. Ces places se cumulent avec Population du serveur. Les bots parlent toujours au même rythme.","paliers":[{"rang":1,"nom":"Modo déco, go farm","prix":55,"valeur":10,"effet":"+2 bots · délai −10 %","description":"Un modo a écrit « bonne nuit ». Le prix du blé a chuté de 80 % avant qu’il ferme le jeu."},{"rang":2,"nom":"Recrute Crâ blé 1/8","prix":320,"valeur":20,"effet":"+4 bots · délai −20 %","description":"« Cherche 7 Crâ pour farm blé, pas de bot svp. » Il s’est répondu sept fois."},{"rang":3,"nom":"Un Crâ par épi","prix":2050,"valeur":30,"effet":"+6 bots · délai −30 %","description":"Un vrai paysan a réussi à faucher du blé. Les Crâ l’ont signalé pour utilisation d’un bot."},{"rang":4,"nom":"Monocompte 8/8","prix":9700,"valeur":40,"effet":"+8 bots · délai −40 %","description":"Le meneur lance un contrôle de présence. Huit joueurs prêts, un seul clic.","prixV5":22310},{"rang":5,"nom":"12 847 en attente","prix":44500,"valeur":50,"effet":"+10 bots · délai −50 %","description":"Tu es le seul humain de Draconiros. Tu es aussi le dernier de la file.","prixV5":117925}],"icone":"breche"},{"id":"semelles","groupe":5,"nom":"Flèche multicompte","stat":"Clonage","regle":"Un original peut laisser deux copies. Chaque copie rapporte ses kamas et 50 % de bans supplémentaires, sans engendrer de copie. Six copies au maximum.","paliers":[{"rang":1,"nom":"C mon frere irl","prix":75,"valeur":10,"effet":"Deux clones dans 10 % des cas","description":"Tu bannis Xx-Legolas-xX. Xx-Legolas-xXx et Xx-Legolas-xXxx viennent contester le ban."},{"rang":2,"nom":"C mon autre frere","prix":435,"valeur":15,"effet":"Deux clones dans 15 % des cas","description":"« Vous êtes combien chez toi ? » « Ça dépend combien t’en as ban. »"},{"rang":3,"nom":"On é jumo","prix":2600,"valeur":20,"effet":"Deux clones dans 20 % des cas","description":"Même coiffe Bouftou, même cape, même faute à « bonjour ». Nés à la même milliseconde."},{"rang":4,"nom":"Mamie farm la nuit","prix":13800,"valeur":30,"effet":"Deux clones dans 30 % des cas","description":"« Elle dort peu depuis la retraite. » Ça fait 36 heures qu’elle coupe le même frêne.","prixV5":31740},{"rang":5,"nom":"Ma mère aussi est Crâ","prix":61000,"valeur":40,"effet":"Deux clones dans 40 % des cas","description":"Tu lui demandes de laisser sa mère écrire un mot. « slt dispo pr achat de k ? »","prixV5":161650}],"icone":"copies"},{"id":"bail","groupe":5,"nom":"La bourse ou le ban","stat":"Prime sur le porteur","regle":"Un bot porte une bourse dorée. Vise-le pour empocher la prime. À chaque départ ou ban du porteur, la bourse passe à un autre bot. Il n’y en a qu’une par carte.","paliers":[{"rang":1,"nom":"Vend code odio","prix":55,"valeur":100,"effet":"+100 % de K sur le porteur","description":"« no arnak g des témoins » Les trois témoins suivent le vendeur à la case près."},{"rang":2,"nom":"10 000 av 10 000 ap","prix":390,"valeur":200,"effet":"+200 % de K sur le porteur","description":"Tu lui donnes les 10 000 d’avant. Il te met en ennemi juste après."},{"rang":3,"nom":"Jdouble vos kamas","prix":2300,"valeur":300,"effet":"+300 % de K sur le porteur","description":"Il avait 2 millions. Tu lui en as donné 2. Il a tenu parole."},{"rang":4,"nom":"J’arrête DOFUS","prix":13500,"valeur":400,"effet":"+400 % de K sur le porteur","description":"Il donne toute sa fortune au Zaap d’Astrub. Tous les soirs à 18 h depuis la 1.29.","prixV5":31050},{"rang":5,"nom":"100M sur un lvl 1","prix":58000,"valeur":500,"effet":"+500 % de K sur le porteur","description":"« Je les ai drop sur un Piou. » Il refuse de préciser la couleur du Piou.","prixV5":153700}],"icone":"butin"},{"id":"aimant","groupe":5,"nom":"Colère de Modo","stat":"Série de bans","regle":"Enchaîne les bans à moins de 2,5 secondes d’intervalle. Chaque cran augmente les bans et les kamas, jusqu’à cinq crans. La bourse augmente uniquement les kamas.","paliers":[{"rang":1,"nom":"Focus le Crâ","prix":110,"valeur":5,"effet":"+5 % de bans et de K par cran","description":"« Lequel ? » « Oui. »"},{"rang":2,"nom":"Économe raté","prix":650,"valeur":10,"effet":"+10 % de bans et de K par cran","description":"Tu as utilisé deux fois le sort « Clic gauche ». Le Iop du groupe vient de t’insulter."},{"rang":3,"nom":"Blitzkrieg validé","prix":3950,"valeur":15,"effet":"+15 % de bans et de K par cran","description":"Le dernier Crâ a juste eu le temps d’écrire « no arn »."},{"rang":4,"nom":"Tu bot avec quoi ?","prix":23600,"valeur":20,"effet":"+20 % de bans et de K par cran","description":"Un Crâ vient de te MP pour avoir ton script. Il trouve que tu farmes plus vite que lui.","prixV5":54280},{"rang":5,"nom":"Captcha pour le modo","prix":128000,"valeur":25,"effet":"+25 % de bans et de K par cran","description":"« Sélectionnez toutes les cases contenant un Bouftou. » T’es au Zaap. Ils ont tous la coiffe.","prixV5":339200}],"icone":"furie"},{"id":"ip","groupe":2,"nom":"La famille IP","stat":"ip","regle":"Ces bans s’ajoutent à ceux du marteau à chaque clic.","paliers":[{"rang":1,"nom":"Même box, même peine","prix":75,"valeur":1,"effet":"+1 bans par clic","description":"Le Crâ, sa mule et le grille-pain avaient la même adresse."},{"rang":2,"nom":"Papa coupe le Wi-Fi","prix":590,"valeur":3,"effet":"+3 bans par clic","description":"Le temps de retrouver le mot de passe, tu as vidé la mine."},{"rang":3,"nom":"Câble Ethernet saisi","prix":4400,"valeur":6,"effet":"+6 bans par clic","description":"Un seul câble débranché. Huit archers en grève."},{"rang":4,"nom":"IP fixe, Crâ mobile","prix":28500,"valeur":12,"effet":"+12 bans par clic","description":"Il a changé de Zaap pour brouiller les pistes.","prixV5":65550},{"rang":5,"nom":"Ban de la multiprise","prix":149000,"valeur":25,"effet":"+25 bans par clic","description":"Le dernier voyant vert jouait encore un Enutrof.","prixV5":394850}],"format":"+@ bans par clic"},{"id":"mardi","groupe":2,"nom":"Le mardi matin","stat":"mardi","regle":"Ces bans par seconde profitent aussi de la protection du compte.","paliers":[{"rang":1,"nom":"Mardi, 8 h pile","prix":24,"valeur":1,"effet":"+1 bans/s","description":"Le bot vient de lancer sa capture. Quel dommage."},{"rang":2,"nom":"Maintenance prolongée","prix":185,"valeur":2,"effet":"+2 bans/s","description":"La barre est à 99 %. On a le temps de faire le ménage."},{"rang":3,"nom":"Redémarre ta box","prix":1480,"valeur":4,"effet":"+4 bans/s","description":"Le technicien ne sait plus quoi dire, mais il le dit très bien."},{"rang":4,"nom":"Rollback sélectif","prix":13500,"valeur":8,"effet":"+8 bans/s","description":"Seuls les bots retournent à Incarnam. À pied.","prixV5":31050},{"rang":5,"nom":"Disponible hier à 14 h","prix":108000,"valeur":15,"effet":"+15 bans/s","description":"Le serveur a rouvert si tôt que les bots ont raté le départ.","prixV5":286200}],"format":"+@ bans/s"},{"id":"spam","groupe":3,"nom":"La milice du canal commerce","stat":"spam","regle":"Prime fixe par bot cliqué, même si le marteau crédite plusieurs bans.","paliers":[{"rang":1,"nom":"G pa lu, g signalé","prix":35,"valeur":1,"effet":"+1 K par clic","description":"Deux lignes en majuscules et le doute était levé."},{"rang":2,"nom":"Screen ou fake","prix":260,"valeur":3,"effet":"+3 K par clic","description":"Le pseudo fait trois lignes. Il a fallu deux captures."},{"rang":3,"nom":"Le /r se rebiffe","prix":1700,"valeur":7,"effet":"+7 K par clic","description":"Pour la première fois, le canal recrutement recrute."},{"rang":4,"nom":"Modo t’es là ?","prix":11300,"valeur":14,"effet":"+14 K par clic","description":"Quarante-sept réponses. Aucune du modo.","prixV5":25990},{"rang":5,"nom":"Astrub a porté plainte","prix":52000,"valeur":30,"effet":"+30 K par clic","description":"Le Zaap s’est constitué partie civile.","prixV5":137800}],"format":"+@ K par clic"},{"id":"guilde","groupe":3,"nom":"Syndicat des guildes","stat":"guilde","regle":"Chaque numéro de tableau ajoute le même débit. Au tableau 10, multiplie la valeur par dix.","paliers":[{"rang":1,"nom":"Guilde niveau 1 recrute","prix":210,"valeur":0.25,"effet":"+0.25 ban/s × n° de zone","description":"Pas de vocal obligatoire. Juste un petit quota de dénonciations."},{"rang":2,"nom":"Bras droit du dimanche","prix":1480,"valeur":0.5,"effet":"+0.5 ban/s × n° de zone","description":"Il a enfin trouvé à quoi servaient ses droits."},{"rang":3,"nom":"Réunion au zaap","prix":9750,"valeur":1,"effet":"+1 ban/s × n° de zone","description":"On attend toujours celui qui a proposé 21 h."},{"rang":4,"nom":"Alliance sans le meneur","prix":57200,"valeur":2,"effet":"+2 ban/s × n° de zone","description":"Il est déco depuis huit ans. Les votes vont beaucoup plus vite.","prixV5":131560},{"rang":5,"nom":"AvA contre les Crâ","prix":295000,"valeur":3,"effet":"+3 ban/s × n° de zone","description":"Pour une fois, les cinq alliances visent la même équipe.","prixV5":781750}],"format":"+@ ban/s × n° de zone"},{"id":"perco","groupe":3,"nom":"Défense du percepteur","stat":"perco","regle":"Les deux tenues les plus rares du tableau rapportent cette prime par ban manuel.","paliers":[{"rang":1,"nom":"Perco en chaussettes","prix":115,"valeur":0.25,"effet":"+0.25 K/ban rare","description":"On l’a posé en urgence. Il a oublié ses sabots."},{"rang":2,"nom":"Déf perco svp","prix":820,"valeur":0.5,"effet":"+0.5 K/ban rare","description":"Quatre volontaires. Tous en mode marchand."},{"rang":3,"nom":"Poney fiscal","prix":5700,"valeur":1,"effet":"+1 K/ban rare","description":"Le cheval a trouvé un reçu dans la doublure de la cape."},{"rang":4,"nom":"Coffre à double fond","prix":30500,"valeur":1.5,"effet":"+1.5 K/ban rare","description":"En dessous des plumes de Piou, un deuxième inventaire.","prixV5":70150},{"rang":5,"nom":"Poney de course","prix":144000,"valeur":2,"effet":"+2 K/ban rare","description":"Il prélève la taxe avant même que le Crâ ne descende de sa monture.","prixV5":381600}],"format":"+@ K/ban rare"},{"id":"ultime","groupe":4,"nom":"Bouton rouge","stat":"ultime","regle":"Chaque clic a cette chance de doubler les bans du marteau et leur butin.","paliers":[{"rang":1,"nom":"Surtout, touche pas","prix":515,"valeur":5,"effet":"5 % de double ban","description":"Tu as touché."},{"rang":2,"nom":"Clic un peu appuyé","prix":2640,"valeur":10,"effet":"10 % de double ban","description":"Le bureau a gardé la forme de ton index."},{"rang":3,"nom":"Échec critique du bot","prix":14900,"valeur":20,"effet":"20 % de double ban","description":"Il a contesté son ban avec son deuxième compte."},{"rang":4,"nom":"Brochette de Crâ","prix":82500,"valeur":30,"effet":"30 % de double ban","description":"Il fallait éviter de courir en file indienne.","prixV5":189750},{"rang":5,"nom":"Ctrl + Alt + Astrub","prix":296000,"valeur":50,"effet":"50 % de double ban","description":"Deux fois plus de bans. Une seule touche encore en état.","prixV5":784400}],"format":"@ % de double ban"},{"id":"oeuf","groupe":4,"nom":"Omelette légendaire","stat":"oeuf","regle":"Augmente le total des bans automatiques après les autres bonus.","paliers":[{"rang":1,"nom":"Œuf de Piou suspect","prix":690,"valeur":5,"effet":"+5 % de bans/s","description":"Il brille dans le noir et réclame des droits de modération."},{"rang":2,"nom":"Dofus en chocolat","prix":3930,"valeur":10,"effet":"+10 % de bans/s","description":"Le premier qui le croque prend la relève de nuit."},{"rang":3,"nom":"Omelette à six œufs","prix":22400,"valeur":20,"effet":"+20 % de bans/s","description":"Le cuisinier vient de terminer la quête principale."},{"rang":4,"nom":"Dofus à la coque","prix":109000,"valeur":35,"effet":"+35 % de bans/s","description":"Le sablier sonne. Douze scripts sont déjà partis.","prixV5":250700},{"rang":5,"nom":"Le septième jaune","prix":460000,"valeur":60,"effet":"+60 % de bans/s","description":"Même les dragons aimeraient une explication.","prixV5":1219000}],"format":"+@ % de bans/s"},{"id":"rubis","groupe":4,"nom":"Fortune du vieux radin","stat":"rubis","regle":"Multiplie tous les gains en kamas, primes comprises. Les bans restent identiques.","paliers":[{"rang":1,"nom":"Énu sous la table","prix":790,"valeur":5,"effet":"+5 % de kamas","description":"Il attend que le premier kama tombe."},{"rang":2,"nom":"Épargne de Nowel","prix":4700,"valeur":10,"effet":"+10 % de kamas","description":"Le paquet était à ton nom. Les intérêts aussi."},{"rang":3,"nom":"Dragodinde de fonction","prix":25200,"valeur":15,"effet":"+15 % de kamas","description":"Les frais de Zaap passent désormais en notes de frais."},{"rang":4,"nom":"Secret bancaire brakmarien","prix":117500,"valeur":25,"effet":"+25 % de kamas","description":"Le banquier a mangé le registre.","prixV5":270250},{"rang":5,"nom":"Le coffre part en retraite","prix":350000,"valeur":40,"effet":"+40 % de kamas","description":"Il te laisse les intérêts et garde la clé.","prixV5":927500}],"format":"+@ % de kamas"},{"id":"tot","groupe":1,"nom":"Le fil de ToT","stat":"tot","regle":"Tous les dix clics réussis, des bans supplémentaires sont crédités au tarif de la tenue visée.","paliers":[{"rang":1,"nom":"Tweet de ToT","prix":55,"valeur":5,"effet":"+5 bans tous les 10 clics","description":"Le temps d’écrire le deuxième tweet, le premier est déjà sur le forum."},{"rang":2,"nom":"Je précise ma pensée","prix":490,"valeur":15,"effet":"+15 bans tous les 10 clics","description":"La précision tient en dix-sept messages."},{"rang":3,"nom":"Hors contexte","prix":3200,"valeur":35,"effet":"+35 bans tous les 10 clics","description":"Il manque juste les trois heures de discussion qui précèdent."},{"rang":4,"nom":"Tweet supprimé","prix":21400,"valeur":75,"effet":"+75 bans tous les 10 clics","description":"Trop tard. Astrub avait déjà fait une capture.","prixV5":49220},{"rang":5,"nom":"ToT reprend le clavier","prix":110000,"valeur":150,"effet":"+150 bans tous les 10 clics","description":"Le service com’ vient de poser sa semaine.","prixV5":291500}],"format":"+@ bans tous les 10 clics"},{"id":"annonce","groupe":1,"nom":"Le communiqué officiel","stat":"annonce","regle":"Cette prime augmente la valeur en kamas de chaque ban automatique, en plus du bonus du forum.","paliers":[{"rang":1,"nom":"On vous a entendus","prix":100,"valeur":5,"effet":"+5 % de K auto","description":"Le micro était resté ouvert."},{"rang":2,"nom":"Devblog de 42 pages","prix":790,"valeur":10,"effet":"+10 % de K auto","description":"Les bots ont accepté les conditions avant la fin du chargement."},{"rang":3,"nom":"Live sans le son","prix":4600,"valeur":15,"effet":"+15 % de K auto","description":"La moitié du chat travaille désormais au sous-titrage."},{"rang":4,"nom":"La FAQ sans le Q","prix":26500,"valeur":25,"effet":"+25 % de K auto","description":"Les réponses étaient prêtes avant les questions.","prixV5":60950},{"rang":5,"nom":"Annonce de l’annonce","prix":123000,"valeur":40,"effet":"+40 % de K auto","description":"Réservez votre mardi pour connaître la date du prochain mardi.","prixV5":325950}],"format":"+@ % de K auto"},{"id":"nerf","groupe":1,"nom":"En attendant Temporis","stat":"nerf","regle":"Chaque clic rapporte cette prime multipliée par le numéro de la zone actuelle.","paliers":[{"rang":1,"nom":"Temporis bientôt","prix":85,"valeur":0.25,"effet":"+0.25 K/clic × n° de zone","description":"La date sera communiquée prochainement."},{"rang":2,"nom":"Des nouvelles de Temporis ?","prix":700,"valeur":0.5,"effet":"+0.5 K/clic × n° de zone","description":"847 messages identiques dans le chat du live."},{"rang":3,"nom":"Pas cette année","prix":4600,"valeur":1,"effet":"+1 K/clic × n° de zone","description":"Mais on vous prépare de très belles choses."},{"rang":4,"nom":"Temporis en développement","prix":23900,"valeur":2,"effet":"+2 K/clic × n° de zone","description":"Un stagiaire vient de créer le dossier.","prixV5":54970},{"rang":5,"nom":"Temporis est sorti !","prix":112000,"valeur":4,"effet":"+4 K/clic × n° de zone","description":"Ah non, c’est un serveur privé.","prixV5":296800}],"format":"+@ K/clic × n° de zone"}],"achat":"Chaque amélioration propose cinq rangs. Acheter le rang V débloque la suivante dans sa famille. Les effets des familles se combinent.","seuil":3100000};
 // Les quatre premiers indices gardent la place des anciennes améliorations.
 const {familles,groupes:groupesBoutique}=catalogue;
 const parCode=new Map(familles.map((f,i)=>[f.id,i]));
@@ -1279,7 +1290,7 @@ const incidents=[
 // Compteurs numériques repris par l’import des parties, y compris les records.
 const compteursFlash=Object.fromEntries(incidents.flatMap(([id])=>[['cumul_'+id,0],['record_'+id,0]]));
 const volumesInitiaux={volumeMusique:20,volumeBruitages:30};
-const fresh=()=>({...compteursFlash,succesValides:[],total:0,cash:0,achatsVersion:2,resteClic:0,resteSerie:0,levels:familles.map(()=>0),zone:0,ban:0,boss:0,best:0,auto:0,lifetime:0,seen:territoires.map((_,i)=>!i),carteVersion:versionCarte,accesAnciens:[],avanceTerritoires:0,...volumesInitiaux,mute:false,musiqueCoupee:false});
+const fresh=()=>({...compteursFlash,succesValides:[],total:0,cash:0,achatsVersion:2,resteClic:0,resteSerie:0,levels:familles.map(()=>0),zone:0,ban:0,boss:0,best:0,auto:0,lifetime:0,seen:territoires.map((_,i)=>!i),carteVersion:versionCarte,accesAnciens:[],voyage:0,resteVoyage:0,...volumesInitiaux,mute:false,musiqueCoupee:false});
 // Fusion des serveurs. Seuil local indépendant des seuils de voyage.
 const finSonges=50;
 // Les seuils de cibles et les dépenses du Shop sont cumulatifs. Le meilleur
@@ -2059,7 +2070,7 @@ function voirFusion(numero=Math.min(10,F().n+1),etape=1){
  }
  if(modal.open)close();
  const n=numero-1;
- st={...fresh(),...preferencesSon(vueJoueur.partie),zone:19,total:territoires[19].seuil+12750,cash:85430,auto:891000,ban:n===9?1500:4260,seen:territoires.map(()=>true)};
+ st={...fresh(),...preferencesSon(vueJoueur.partie),zone:19,voyage:territoires[19].seuil,total:territoires[19].seuil+12750,cash:85430,auto:891000,ban:n===9?1500:4260,seen:territoires.map(()=>true)};
  st.lifetime=st.total+(territoires[19].seuil+65000)*n;
  st.corruption=dossier({controles:6,reussis:5,score:15,pic:45});
  const f=F();
@@ -2109,7 +2120,7 @@ function devFusion(){
  const b=action(String(i),()=>{f.n=i;f.monde=i?Math.max(0,f.monde):-1;f.reprise=false;f.offres=[];f.actifs.fill(0);f.suspension=0;f.songes=0;f.primeSongesAncienne=0;f.cibleFinale=0;if(i<5)delete fiche().second;if(!i){f.rangs.fill(0);f.og=0;f.depense=0;f.debutDepense=0}reset();if(i===10)finStudio();else devFusion()},'secondary');
  b.setAttribute('aria-pressed',String(i===f.n));grille.append(b)
  }
- action('Terminer les Songes et tester la fusion',()=>{f.songes=cibleSonges();st.total=Math.max(st.total,territoires[19].seuil);voyager(19);tableauFusion()});
+ action('Terminer les Songes et tester la fusion',()=>{f.songes=cibleSonges();st.voyage=territoires[19].seuil;st.total=Math.max(st.total,st.voyage);voyager(19);tableauFusion()});
  action('+1 000 Ogrines et ouvrir le Shop',()=>{if(!f.n){f.n=1;f.monde=0}f.og+=1000;reset();boutiqueOG()},'secondary');
  action('Tester la faillite',()=>{f.n=9;f.monde=0;f.songes=cibleSonges();confirmerMonde(-1)},'secondary');
  action('Renouveler les trois propositions',()=>{f.offres=[];f.songes=cibleSonges();choisirMonde()},'secondary');
@@ -2446,7 +2457,8 @@ $('help').onclick=()=>{open('Manuel du modo',`<p><b>Vise les Crâ.</b> Chaque bo
 <p><b>Corruption.</b> Ouvre Corruption dans la barre du haut ou clique sur la jauge pour consulter les paliers et signer un pacte. Une offre vaut 10 à 50 s de revenus, jusqu’à 120 s avec les bonus. Le calcul inclut les bans automatiques et un clic de base par seconde, hors effets temporaires. Clique sur l’en-tête du message en bas à gauche pour le replier ou le rouvrir. À 40 %, le marché noir se débloque et les contrôles commencent.</p>
 <p><b>Pactes démoniaques.</b> « Le Monde des 12 000 Crâ » attire plus de bots et accélère leur retour. Avec « Flèche multicompte », un ban manuel peut faire surgir deux copies violettes. Elles donnent 50 % de bans supplémentaires, ne se dédoublent jamais et six au maximum peuvent cohabiter.</p>
 <p><b>Vise la bourse dorée.</b> Avec « La bourse ou le ban », bannir le porteur te rapporte une prime. La bourse passe ensuite au bot suivant. Avec « Colère de Modo », enchaîne les bans à moins de 2,5 secondes d’intervalle pour cumuler jusqu’à cinq crans de bonus en bans et en kamas.</p>
-<p><b>Explore les 20 territoires.</b> Après la première fusion, certains bots esquivent ou résistent au premier clic. La valeur « Par clic » inclut la série et les chances de doubler ou tripler le ban. Les copies, les générations et les victimes collatérales rapportent des bans supplémentaires. Les fractions se cumulent. Les bulles donnent la parole aux bots sans modifier leurs gains.</p>
+<p><b>Explore les 20 territoires.</b> Chaque ban manuel rapporte un point de voyage. La jauge indique le trajet entre deux territoires. Les bans automatiques la font avancer de 10 % par minute au maximum. Ils rapportent toujours autant de kamas et comptent tous au classement.</p>
+<p>Après la première fusion, certains bots esquivent ou résistent au premier clic. La valeur « Par clic » inclut la série et les chances de doubler ou tripler le ban. Les copies, les générations et les victimes collatérales rapportent des bans supplémentaires. Les fractions se cumulent. Les bulles donnent la parole aux bots sans modifier leurs gains.</p>
 ${!sessionDev||vueJoueur?'':"<p><b>Mode dev.</b> Les 20 cartes sont disponibles dans Territoires. Les flèches gauche et droite changent de carte. V ouvre la vue joueur de fin de partie. F ouvre les tests de fusion, du Shop et des nouvelles générations. Tes essais restent sur une copie temporaire.</p>"}
 <p><b>Pause.</b> Appuie sur Échap ou P pour mettre la partie en pause.</p>
 <p><b>Sauvegarde automatique.</b> Ta partie reste dans ce navigateur. Connecte-toi à Discord depuis la barre du haut ou le menu pause pour la retrouver sur un autre appareil et apparaître au classement. Les gains passifs s’arrêtent quand le jeu est en pause ou masqué.</p>
@@ -2533,8 +2545,8 @@ function validerPartie(donnees){
  partie.levels=ancien.levels;
  partie.achatsVersion=ancien.achatsVersion;
  partie.seen=ancien.seen.map(Boolean);
- partie.carteVersion=[3,4,5,versionCarte].includes(ancien.carteVersion)?ancien.carteVersion:2;
- if(partie.carteVersion===versionCarte&&Number.isSafeInteger(ancien.avanceTerritoires))partie.avanceTerritoires=ancien.avanceTerritoires;
+ partie.carteVersion=[3,4,5,6,versionCarte].includes(ancien.carteVersion)?ancien.carteVersion:2;
+ if(partie.carteVersion<versionCarte&&Number.isSafeInteger(ancien.avanceTerritoires))partie.avanceTerritoires=ancien.avanceTerritoires;
  if(partie.seen.length===5)delete partie.carteVersion;
  else if(Array.isArray(ancien.accesAnciens)){
   partie.accesAnciens=territoires.map(t=>t.id).filter(id=>ancien.accesAnciens.includes(id))
@@ -2602,7 +2614,7 @@ function zoneList(){
  const nb=territoires.filter((t,i)=>accessible(i)).length;
  open((sessionDev&&!vueJoueur?'Mode dev':'Territoires')+' · '+nb+' / '+territoires.length,
   '<section class="atlas"><div class="chapitres" role="group" aria-label="Choisir les zones"></div>'+
-  '<div class="etape"><div><b id="chapitre"></b><small id="chapitreSub"></small></div><strong>'+(sessionDev&&!vueJoueur?'Gains temporaires':nums.format(st.total)+' bans')+'</strong></div>'+
+  '<div class="etape"><div><b id="chapitre"></b><small id="chapitreSub"></small></div><strong>'+(sessionDev&&!vueJoueur?'Gains temporaires':nums.format(st.voyage)+' pts de voyage')+'</strong></div>'+
   '<div id="cartes"></div></section>');
 
  const nav=body.querySelector('.chapitres'),cartes=$('cartes');
@@ -2619,12 +2631,12 @@ function zoneList(){
   b.dataset.zone=i;
   if(active)b.setAttribute('aria-current','location');
   const apercu=i===st.zone+1;
-  if(!ok)b.setAttribute('aria-label','Zone '+numeroZone(i)+' verrouillée · '+(apercu?t.nom+' · '+t.groupe+' · '+journalTerritoire(t)+' · ':'')+nums.format(seuilVoyage(i))+' bans requis');
+  if(!ok)b.setAttribute('aria-label','Zone '+numeroZone(i)+' verrouillée · '+(apercu?t.nom+' · '+t.groupe+' · '+journalTerritoire(t)+' · ':'')+nums.format(seuilVoyage(i))+' points de voyage requis');
   const afficher=texte=>(ok||apercu)?texte:brouille(texte);
   b.innerHTML='<div class="photoZone"><canvas aria-hidden="true"></canvas><em>'+numeroZone(i)+'</em>'+(!ok?ico('lock'):'')+'</div>'+
    '<div class="infoZone"><small>'+afficher(t.groupe)+'</small><b>'+afficher(t.nom)+'</b><span>'+afficher(journalTerritoire(t))+'</span></div>'+
    '<div class="accesZone"><small>'+
-   (active?'En patrouille':sessionDev&&!vueJoueur?'Tester':ok?'Voyager':nums.format(seuilVoyage(i))+' bans')+
+   (active?'En patrouille':sessionDev&&!vueJoueur?'Tester':ok?'Voyager':nums.format(seuilVoyage(i))+' pts')+
    (ok?ico(active?'ok':'arrow'):'')+'</small></div>';
   b.onclick=()=>voyager(i);cartes.append(b);return b
  });
@@ -3073,12 +3085,12 @@ $('shopNav').onkeydown=e=>{
 afficheRayon(0);
 
 function gain(n,auto=false,kamas=auto?marche(primeAuto(n)):n){
- const a=st.total;st.total+=n;st.cash=roundKamas(st.cash+kamas);st.lifetime+=n;if(auto)st.auto+=n;
+ const a=st.voyage;avancerVoyage(n,auto);st.total+=n;st.cash=roundKamas(st.cash+kamas);st.lifetime+=n;if(auto)st.auto+=n;
  F().revenus=roundKamas(F().revenus+kamas);
  let note='';
  if(!sessionDev)for(let i=1;i<zones.length;i++){
   const seuil=seuilVoyage(i);
-  if(a<seuil&&st.total>=seuil&&!st.accesAnciens?.includes(territoires[i].id))note=zones[i][0]+' disponible dans Territoires !'
+  if(a<seuil&&st.voyage>=seuil&&!st.accesAnciens?.includes(territoires[i].id))note=zones[i][0]+' disponible dans Territoires !'
  }
  
  if(note){toast(note);log(note);chime()}
@@ -3151,11 +3163,13 @@ function update(){
  }
  if(st.zone===19&&F().n<9){objectifEtages();return}
  $('goal').removeAttribute('title');
- const goal=seuilVoyage(st.zone+1);
- const p=!goal||accessible(st.zone+1)?100:Math.min(100,st.total*100/goal);
+ const goal=seuilVoyage(st.zone+1),depart=seuilVoyage(st.zone);
+ const distance=goal-depart,parcouru=Math.max(0,st.voyage-depart);
+ const p=!goal||accessible(st.zone+1)?100:parcouru*100/distance;
  $('fill').style.width=p+'%';
  $('percent').textContent=!goal?'100 %':p>=100?'Débloqué !':Math.floor(p)+' %';
- $('objective').textContent=!goal?'20 / 20 territoires':st.total<goal&&p===100?'Accès conservé':fmt(Math.min(goal,st.total))+' / '+fmt(goal)+' bans';
+ $('objective').textContent=!goal?'20 / 20 territoires':st.voyage<goal&&p===100?'Accès conservé':fmt(Math.min(distance,parcouru))+' / '+fmt(distance)+' pts';
+ if(goal)$('goal').title='Points de voyage · 1 point par ban manuel · 10 % du trajet par minute maximum en automatique';
  if(st.zone===19){
  if(F().n===10&&!F().reprise){$('goal').querySelector('strong').textContent='Bilan final';$('objective').textContent='Liquidation judiciaire';return}
  const cible=cibleSonges(),n=Math.min(cible,F().songes);$('goal').querySelector('strong').textContent=pretFusion()?'Fusion disponible':'Fusion des serveurs';
@@ -4921,7 +4935,7 @@ function frame(now){
  const dt=Math.min(.054,raw);time+=raw;spawnTimer-=dt;speech-=raw;dtPaint+=raw;
  if(!patrouilleBK){
  if(etapeServices()<80)horlogeFlash();
- psFraction+=passive()*raw;horlogeSupport(raw);
+ psFraction+=productionVoyage(raw);horlogeSupport(raw);
  if(psFraction>=1){
    const n=Math.floor(psFraction);
    // Plafonner le travail par image même sur les parties très avancées.
@@ -5305,7 +5319,7 @@ async function choisirModeBK(mode) {
 // Les objets du moteur ne sont jamais envoyés par le navigateur.
 let patrouilleBK=null, resteBK=0;
 function jouerBK(...event) {
-  const avant=st.total;
+  const avant=st.voyage;
   const r=patrouilleBK.act(event);
   const jeu=patrouilleBK.game;
   if(st!==jeu.partie)Object.assign(jeu.partie,preferencesSon(st));
@@ -5313,8 +5327,8 @@ function jouerBK(...event) {
   psFraction=jeu.psFraction;
   attenteSupport=jeu.attenteSupport;
   envoyerActionBK(event);
-  if(st.total>avant){
-    const t=territoires.find((t,i)=>i&&avant<t.seuil&&st.total>=t.seuil);
+  if(st.voyage>avant){
+    const t=territoires.find(t=>avant<t.seuil&&st.voyage>=t.seuil&&!st.accesAnciens?.includes(t.id));
     if(t){const note=t.nom+' disponible dans Territoires !';log(note);toast(note)}
   }
   return r;
@@ -5609,8 +5623,8 @@ function ouvrirClassement() {
 function accueillirModo(){
  const cle='bankama:masquerAccueil';
  try{if(localStorage.getItem(cle)==='1')return}catch{}
- const voyage=accessible(1)?'Cumule les bans pour voyager du Zaap d’Astrub aux Songes infinis.':
-  'À '+nums.format(seuilVoyage(1))+' bans, direction les Mines d’Astrub !';
+ const voyage=accessible(1)?'Chaque ban manuel rapporte un point de voyage. Les bans automatiques font aussi avancer la jauge, à vitesse limitée.':
+  'Un ban manuel vaut un point de voyage. À '+nums.format(seuilVoyage(1))+' points, direction les Mines d’Astrub !';
  open('Bienvenue sur Ban’Kama !',
   '<div class="accueilModo" aria-hidden="true"><canvas id="decorAccueil"></canvas>'+
   '<canvas id="craAccueil" width="240" height="216"></canvas>'+
@@ -5642,7 +5656,7 @@ async function lancerJeu(){
  if(compteBK.blocage){demarrage.activer();bloquerCompteBK(compteBK.blocage);return}
  if(serveur){
    try {
-     const {createPatrol}=await import('/scripts/bankama-engine.js?v=bffe7cd417');
+     const {createPatrol}=await import('/scripts/bankama-engine.js?v=df66be25c2');
      patrouilleBK=createPatrol(serveur);
      st=serveur.partie;
      reprise=serveur;

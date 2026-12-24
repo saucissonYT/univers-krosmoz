@@ -105,15 +105,62 @@ test("Achats, fractions de bans automatiques, seuil de voyage et succès non cum
   assert.equal(partial.game.partie.auto, 0);
   const paid = play(wire(partial), ["t", 113], ["succes", "ban12"]);
   assert.equal(paid.game.partie.auto, 12);
+  assert.equal(paid.game.partie.voyage, 7);
   assert.deepEqual(gameScores(paid), { succes: 5, bans: 12, fusions: 0, songes: 0 });
   const again = play(paid, ["succes", "ban12"]);
   assert.deepEqual(gameScores(again), gameScores(paid));
-  again.game.partie.total = again.game.partie.lifetime = 349;
+  again.game.partie.voyage = 349;
+  again.game.partie.total = again.game.partie.lifetime = 354;
   reject(again, [["voyage", 1]]);
-  const travel = play(again, ["t", 10], ["voyage", 1]);
+  const travel = play(again, hit(again), ["voyage", 1]);
   assert.equal(travel.game.partie.zone, 1);
   assert.equal(travel.game.partie.seen[1], true);
   reject(travel, [hit(again)]);
+});
+
+test("En AFK, chaque trajet complet prend au moins dix minutes, même sans changer de carte", () => {
+  let state = newGame(42);
+  state.game.partie.levels.fill(25, 1, 4);
+  const attendre = secondes => {
+    for (let t = 0; t < secondes; t += 30) state = wire(play(state, ["t", Math.min(30, secondes - t) * 10]));
+  };
+  attendre(300);
+  const p = state.game.partie;
+  assert.equal(p.voyage, 175);
+  assert.ok(p.auto > 2100);
+  assert.equal(p.cash, p.auto);
+  assert.equal(gameScores(state).bans, p.auto);
+  reject(state, [["voyage", 1]]);
+  attendre(300);
+  assert.equal(state.game.partie.voyage, 350);
+  assert.equal(play(state, ["voyage", 1]).game.partie.zone, 1);
+  attendre(300);
+  assert.equal(state.game.partie.zone, 0);
+  assert.equal(state.game.partie.voyage, 1225);
+  reject(state, [["voyage", 2]]);
+  attendre(300);
+  assert.equal(play(state, ["voyage", 2]).game.partie.zone, 2);
+});
+
+test("Une partie v6 conserve sa progression, ses accès non visités et son décalage de seuils", () => {
+  const state = newGame(42), p = state.game.partie;
+  delete p.voyage;
+  delete p.resteVoyage;
+  Object.assign(p, { carteVersion: 6, total: 73500, lifetime: 73500, avanceTerritoires: -2000, accesAnciens: ["nowel"] });
+  // À mi-chemin du Kolizéum (60 000) à Crocabulia (87 000) après décalage.
+  const client = createPatrol(wire(state.game));
+  const local = importGame(42, { version: 1, partie: wire(p) });
+  for (const partie of [client.game.partie, local.game.partie]) {
+    assert.equal(partie.voyage, 121500);
+    assert.equal(partie.total, 73500);
+    assert.equal(partie.carteVersion, 7);
+  }
+  const reprise = play(state, ["voyage", 8]);
+  assert.equal(reprise.game.partie.voyage, 121500);
+  reject(reprise, [["voyage", 9]]);
+  assert.equal(play(reprise, ["voyage", 12]).game.partie.zone, 12);
+  const actif = play(reprise, hit(reprise));
+  assert.equal(actif.game.partie.voyage - 121500, actif.game.partie.total - 73500);
 });
 
 test("Ticket du support à usage unique et expiration du renfort automatique", () => {
@@ -187,7 +234,7 @@ test("Pots-de-vin, marché noir et contrôle bloquant", () => {
 function songes(n, depense = 0) {
   const state = newGame(42);
   const p = state.game.partie;
-  p.total = p.lifetime = 1650000;
+  p.voyage = p.total = p.lifetime = 3100000;
   p.ban = 120;
   Object.assign(p.fusion, { n, jouees: n, monde: n ? 0 : -1, depense });
   return play(state, ["voyage", 19]);
@@ -217,6 +264,8 @@ test("Songes et première fusion, sans compter les bans passifs ni les multiplic
   assert.equal(gameScores(next).bans, gameScores(capped).bans);
   assert.equal(next.game.partie.zone, 0);
   assert.equal(next.game.partie.total, 0);
+  assert.equal(next.game.partie.voyage, 0);
+  assert.equal(next.game.partie.resteVoyage, 0);
   assert.equal(next.game.partie.fusion.songes, 0);
   assert.ok(next.game.partie.fusion.og >= 100);
   reject(next, [["fusion", offers[0]]]);

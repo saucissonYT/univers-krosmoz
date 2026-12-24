@@ -250,8 +250,8 @@ code = remplacer(code, "async function lancerJeu(){", `
 function accueillirModo(){
  const cle='bankama:masquerAccueil';
  try{if(localStorage.getItem(cle)==='1')return}catch{}
- const voyage=accessible(1)?'Cumule les bans pour voyager du Zaap d’Astrub aux Songes infinis.':
-  'À '+nums.format(seuilVoyage(1))+' bans, direction les Mines d’Astrub !';
+ const voyage=accessible(1)?'Chaque ban manuel rapporte un point de voyage. Les bans automatiques font aussi avancer la jauge, à vitesse limitée.':
+  'Un ban manuel vaut un point de voyage. À '+nums.format(seuilVoyage(1))+' points, direction les Mines d’Astrub !';
  open('Bienvenue sur Ban’Kama !',
   '<div class="accueilModo" aria-hidden="true"><canvas id="decorAccueil"></canvas>'+
   '<canvas id="craAccueil" width="240" height="216"></canvas>'+
@@ -298,6 +298,40 @@ const conflit='Partie modifiée dans un autre onglet. Sauvegarde suspendue ici. 
 code = remplacer(code, "annuler un import ou une remise à zéro", "annuler une remise à zéro");
 code = remplacerBloc(code, "// Une ancienne copie contient un jeu entier.", "function validerPartie(donnees){");
 code = remplacerBloc(code, "function choisirPartie(){", "function paysage(el,i,unit=1.8)");
+
+// La carte, la jauge et le moteur classé utilisent les mêmes distances.
+const seuilsVoyage = [0,350,2100,5700,12500,23000,39000,63000,98000,145000,
+  205000,280000,375000,500000,665000,880000,1180000,1600000,2200000,3100000];
+let territoire = 0;
+code = remplacer(code, "const versionCarte=6;", "const versionCarte=7;");
+code = code.replace(/\bseuil:\d+/g, () => "seuil:" + seuilsVoyage[territoire++]);
+if (territoire !== seuilsVoyage.length) throw Error("Nombre de territoires inattendu");
+code = remplacer(code, '"seuil":1650000', '"seuil":' + seuilsVoyage.at(-1));
+code = remplacerBloc(code, "// Conserver la fraction parcourue", "// Un contrôle explicite",
+  readFileSync("tools/bankama-voyage.js", "utf8") + "\n");
+code = remplacer(code, "etat.total>=seuilVoyage(i,etat)", "etat.voyage>=seuilVoyage(i)");
+code = remplacer(code, "avanceTerritoires:0", "voyage:0,resteVoyage:0");
+code = remplacer(code, "[3,4,5,versionCarte]", "[3,4,5,6,versionCarte]");
+code = remplacer(code, "partie.carteVersion===versionCarte&&Number.isSafeInteger(ancien.avanceTerritoires)",
+  "partie.carteVersion<versionCarte&&Number.isSafeInteger(ancien.avanceTerritoires)");
+code = remplacer(code, "psFraction+=passive()*raw", "psFraction+=productionVoyage(raw)");
+code = remplacer(code, "const a=st.total;st.total+=n;", "const a=st.voyage;avancerVoyage(n,auto);st.total+=n;");
+code = remplacer(code, "a<seuil&&st.total>=seuil", "a<seuil&&st.voyage>=seuil");
+code = remplacer(code, "zone:19,total:territoires[19].seuil", "zone:19,voyage:territoires[19].seuil,total:territoires[19].seuil");
+code = remplacer(code, "st.total=Math.max(st.total,territoires[19].seuil);", "st.voyage=territoires[19].seuil;st.total=Math.max(st.total,st.voyage);");
+code = remplacer(code, "<b>Explore les 20 territoires.</b> Après",
+  "<b>Explore les 20 territoires.</b> Chaque ban manuel rapporte un point de voyage. La jauge indique le trajet entre deux territoires. Les bans automatiques la font avancer de 10 % par minute au maximum. Ils rapportent toujours autant de kamas et comptent tous au classement.</p>\n<p>Après");
+code = remplacer(code, "nums.format(st.total)+' bans'", "nums.format(st.voyage)+' pts de voyage'");
+code = remplacer(code, "nums.format(seuilVoyage(i))+' bans requis'", "nums.format(seuilVoyage(i))+' points de voyage requis'");
+code = remplacer(code, "nums.format(seuilVoyage(i))+' bans'", "nums.format(seuilVoyage(i))+' pts'");
+code = remplacerBloc(code, "const goal=seuilVoyage(st.zone+1);", "if(st.zone===19){", `const goal=seuilVoyage(st.zone+1),depart=seuilVoyage(st.zone);
+ const distance=goal-depart,parcouru=Math.max(0,st.voyage-depart);
+ const p=!goal||accessible(st.zone+1)?100:parcouru*100/distance;
+ $('fill').style.width=p+'%';
+ $('percent').textContent=!goal?'100 %':p>=100?'Débloqué !':Math.floor(p)+' %';
+ $('objective').textContent=!goal?'20 / 20 territoires':st.voyage<goal&&p===100?'Accès conservé':fmt(Math.min(distance,parcouru))+' / '+fmt(distance)+' pts';
+ if(goal)$('goal').title='Points de voyage · 1 point par ban manuel · 10 % du trajet par minute maximum en automatique';
+ `);
 
 const moteur = construireMoteur(code);
 code = connecter(code,hash(moteur));

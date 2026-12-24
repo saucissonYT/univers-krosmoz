@@ -21,6 +21,7 @@ export function createPatrol(snapshot, seed, legacy) {
   /* REGLES */
 
   function gain(n,auto=false,kamas=n) {
+    avancerVoyage(n,auto);
     st.total+=n;st.lifetime+=n;if(auto)st.auto+=n;
     st.cash=roundKamas(st.cash+kamas);
     F().revenus=roundKamas(F().revenus+kamas);
@@ -200,7 +201,7 @@ export function createPatrol(snapshot, seed, legacy) {
         t.actif={id,numero:t.numero};
       }
     }
-    game.psFraction+=passive()*dt;
+    game.psFraction+=productionVoyage(dt);
     const n=Math.floor(game.psFraction+1e-9);
     if(n){
       const extra=noir('double')?Math.floor(n*.1+random()):0;
@@ -326,7 +327,10 @@ export function createPatrol(snapshot, seed, legacy) {
     game.records.fusions=-f.jouees;
     game.anciensSucces=achievements().filter(a=>a.ready||a.done).map(a=>a.id);
   }
-  if(snapshot)st=game.partie;
+  if(snapshot){
+    st=game.partie;
+    if(st.carteVersion!==versionCarte)reprendreVoyage(st);
+  }
   else {
     if(legacy)reprendre(legacy);
     else {st=fresh();initialiserPatrouille()}
