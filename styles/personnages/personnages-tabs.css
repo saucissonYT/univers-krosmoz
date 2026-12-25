@@ -1,11 +1,11 @@
 /*
-  Personnages — personnages & groupes avec tuiles façon bestiaire.
+  Personnages - personnages & groupes avec tuiles façon bestiaire.
   Site développé par phomsay pour zaki. Contact Discord : @phomsay671.
   Dev web : phomsay. Admin : sauci. Recherche et édition : Zaki & B.
 */
 
 /* ==============================
-   TUILLES DE BASCULE — copie fidèle des tuiles Monstres/Boss du bestiaire
+   TUILLES DE BASCULE - copie fidèle des tuiles Monstres/Boss du bestiaire
    ============================== */
 
 .p2-tabs {
@@ -372,12 +372,12 @@ body.characters-index-page.p2-page .character-filters[data-p2-filters][hidden] {
 
 /* Les menus déroulants (Classe / Groupe / Univers) reprennent les styles de la
    page /personnages. display:contents (personnages-index.css) écraserait
-   l'attribut hidden — on le re-force ici. */
+   l'attribut hidden - on le re-force ici. */
 .p2-page .character-filters[hidden] {
   display: none;
 }
 
-/* Filtres groupes (Tous / Dofus / Wakfu) — mêmes boutons que la page /groupes. */
+/* Filtres groupes (Tous / Dofus / Wakfu) - mêmes boutons que la page /groupes. */
 .p2-group-filters {
   display: flex;
   align-items: center;

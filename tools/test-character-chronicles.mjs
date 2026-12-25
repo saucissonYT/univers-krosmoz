@@ -89,7 +89,7 @@ assert.equal(fixture({ missing: 2 }).cards[2].hidden, true);
 const reading = fixture({ search: '?bio=complete&chronique=recit-1' });
 assert.equal(reading.title.textContent, 'Récit 1');
 assert.equal(reading.subtitle.textContent, 'Lou · Kerubim Crépin');
-assert.equal(reading.document.title, 'Récit 1 — Lou | Univers Krosmoz');
+assert.equal(reading.document.title, 'Récit 1 - Lou | Univers Krosmoz');
 assert.equal(reading.bio.content.story, 'recit-1');
 assert.equal(reading.hero.style.backgroundImage, 'url("https://example.test/assets/grand.webp")');
 assert.equal(reading.back.href, '/pages/personnages/lou#chroniques');

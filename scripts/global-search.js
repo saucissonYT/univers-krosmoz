@@ -16,6 +16,7 @@
       title: "Accueil",
       type: "Page",
       href: "",
+      aliases: ["Univers Krosmoz"],
       summary: "Point d'entree vers l'histoire, les personnages, les chronologies et le lexique du Krosmoz.",
       keywords: "univers krosmoz dofus wakfu waven accueil"
     },
@@ -23,6 +24,7 @@
       title: "Personnages",
       type: "Page",
       href: "personnages",
+      aliases: ["Figures du Krosmoz"],
       summary: "Index des personnages et des groupes du Krosmoz avec recherche, filtres et bascule par tuiles.",
       keywords: "yugo adamai tristepin evangelyne ruel nox qilby oropo personnages groupes"
     },
@@ -450,15 +452,76 @@
       title: "Jeux",
       type: "Page",
       href: "jeux",
-      summary: "Index des jeux du site : test de personnage et grand quiz aleatoire du Krosmoz.",
+      summary: "Ban’Kama, les défis de Krosmozdle et le test de personnalité.",
       keywords: "jeux quiz jeu personnage krosmoz questions score"
+    },
+    {
+      title: "Actualités",
+      type: "Média",
+      href: "#actualites",
+      summary: "Dernières actualités sur la page d’accueil.",
+      keywords: "news actualité ankama"
+    },
+    {
+      title: "Vidéos du Krosmoz",
+      type: "Média",
+      href: "pages/explorer-videos",
+      aliases: ["Vidéos"],
+      summary: "Retrouvez les vidéos de Zaki Wakfu.",
+      keywords: "youtube vidéo"
+    },
+    {
+      title: "Chroniques",
+      type: "Page",
+      href: "chroniques",
+      summary: "Rubrique des chroniques du Krosmoz."
+    },
+    {
+      title: "Ban’Kama",
+      type: "Jeu",
+      href: "bankama",
+      aliases: ["Ban’Kama • La patrouille anti-bots"],
+      summary: "La patrouille anti-bots.",
+      keywords: "ban kama bankama"
+    },
+    {
+      title: "Krosmozdle",
+      type: "Jeu",
+      href: "hub-dle",
+      aliases: ["Krosmoz DLE"],
+      summary: "Choisir un défi quotidien parmi les quatre modes de jeu."
+    },
+    {
+      title: "Classique DLE",
+      type: "Jeu",
+      href: "classique-dle",
+      aliases: ["Krosmoz classique", "DLE classique"],
+      summary: "Retrouver le personnage du jour grâce aux indices.",
+      keywords: "krosmozdle"
+    },
+    {
+      title: "Citation DLE",
+      type: "Jeu",
+      href: "citation-dle",
+      aliases: ["DLE citation"],
+      summary: "Identifier le personnage qui prononce la réplique du jour.",
+      keywords: "krosmozdle répliques"
+    },
+    {
+      title: "Splash DLE",
+      type: "Jeu",
+      href: "splash-dle",
+      aliases: ["DLE splash"],
+      summary: "Reconnaître le personnage à partir de son illustration.",
+      keywords: "krosmozdle"
     },
     {
       title: "Quizdle",
       type: "Jeu",
       href: "quiz-dle",
+      aliases: ["Quiz DLE", "DLE quiz"],
       summary: "Quiz quotidien avec une question sur les personnages, l'histoire, les lieux, les objets, les peuples et le lexique.",
-      keywords: "quizdle quiz quotidien question personnages histoire lieux dofus wakfu waven"
+      keywords: "quizdle krosmozdle quiz quotidien question personnages histoire lieux dofus wakfu waven"
     },
     {
       title: "Jeu personnage",
@@ -529,8 +592,8 @@
     "personnages"
   ]);
 
-  const getSearchTerms = (query) => {
-    const terms = normalize(query).split(/\s+/).filter(Boolean);
+  const getSearchTerms = (normalizedQuery) => {
+    const terms = normalizedQuery.split(/\s+/).filter(Boolean);
     if (terms.length <= 1) return terms;
 
     const filteredTerms = terms.filter((term) => !contextualTerms.has(term));
@@ -550,14 +613,56 @@
     searchText: normalize(`${entry.title} ${entry.type} ${entry.summary} ${entry.keywords || ""}`)
   }));
 
+  const videoSection = "pages/explorer-videos";
+  const publicationDate = new Intl.DateTimeFormat("fr-FR", { dateStyle: "medium", timeZone: "Europe/Paris" });
+  const buildPublicationEntries = (items) => {
+    const entries = [];
+    for (const item of items) {
+      if (!item?.title || !item.source) continue;
+      const article = item.kind === "article";
+      const short = item.kind === "short";
+      if (!article && ((!short && item.kind !== "video") || !/^[\w-]{11}$/.test(item.id || ""))) continue;
+      const external = article || Boolean(item.href);
+      if (external && (!/^https:\/\//i.test(item.href) || safeSearchHref(item.href) === "#")) continue;
+      const label = article ? "Actualité" : short ? "Short" : "Vidéo";
+      const type = `${label} - ${item.source}`;
+      const keywords = article ? "article actualités news" : "vidéo youtube";
+      const timestamp = Date.parse(item.date);
+      const date = Number.isFinite(timestamp) ? publicationDate.format(timestamp) : "";
+      entries.push({
+        title: item.title, type,
+        normalizedTitle: normalize(item.title),
+        normalizedSource: normalize(item.source),
+        searchText: normalize([item.title, type, keywords, item.kicker, item.text, date, ...(item.keywords || [])].join(" ")),
+        summary: [date, compactText(item.text)].filter(Boolean).join(" · "),
+        published: timestamp || 0,
+        ...(external ? { href: item.href, external: true } :
+          { href: absoluteHref(videoSection), searchSection: videoSection, videoId: item.id })
+      });
+    }
+    return entries;
+  };
+
   const getStaticSearchEntries = () => {
     if (!Array.isArray(window.KROSMOZ_SEARCH_DATA)) {
       return [];
     }
 
-    return window.KROSMOZ_SEARCH_DATA.map((entry) => ({
+    // La rubrique pilote l'ouverture sur place, le lien reste utilisable dans un autre onglet.
+    const sections = window.KROSMOZ_SEARCH_SECTIONS || [];
+    const cards = sections.flatMap(({ type, href, entries }) => {
+      const [searchSection] = href.split("#");
+      return entries.map(({ title, summary, family, href: entryHref }) => ({
+        title, family, type, href: entryHref || href, searchSection, summary: family ? `Famille · ${family}` : summary
+      }));
+    });
+    const links = window.KROSMOZ_SEARCH_LINKS || [];
+    return [...links, ...window.KROSMOZ_SEARCH_DATA, ...cards].map((entry) => ({
       title: entry.title,
       type: entry.type,
+      searchSection: entry.searchSection,
+      aliases: entry.aliases,
+      family: entry.family,
       href: absoluteHref(entry.href),
       summary: entry.type === "Personnage" ? `Fiche biographique - ${entry.summary || ""}` : entry.summary || "",
       searchText: normalize(`${entry.title} ${entry.type} ${entry.summary || ""} ${entry.keywords || ""}`)
@@ -587,7 +692,7 @@
       }
 
       const script = document.createElement("script");
-      script.src = new URL("data/search/search-data.js?v=128138a417", siteRoot).href;
+      script.src = new URL("data/search/search-data.js?v=83f2f4bd22", siteRoot).href;
       script.dataset.krosmozSearchData = "true";
       script.addEventListener("load", waitForData, { once: true });
       script.addEventListener("error", resolve, { once: true });
@@ -625,7 +730,7 @@
 
   const buildLexiconEntries = async () => {
     const sources = [
-      ["KROSMOZ_LEXICON_ENTRIES", "data/lexique/entries.js?v=89f3752d28"],
+      ["KROSMOZ_LEXICON_ENTRIES", "data/lexique/entries.js?v=c36e9e6147"],
       ["KROSMOZ_CHRONICLE_LEXICON_ENTRIES", "data/lexique/chronicle-entries.js?v=0729daa5ce"]
     ];
     // Une source indisponible ne doit pas masquer les entrées de l'autre.
@@ -672,108 +777,137 @@
         buildLexiconEntries()
       ]).then((groups) => {
         const entries = groups.flatMap((group) => group.status === "fulfilled" ? group.value : []);
-        const seen = new Set();
-        return entries.filter((entry) => {
-
-          const key = `${entry.type}|${entry.title}|${entry.href}`;
-          if (seen.has(key)) return false;
-          seen.add(key);
-          return true;
-        });
+        const index = new Map();
+        for (const entry of entries) {
+          // Une même lecture peut être nommée autrement dans la frise ou le catalogue.
+          const key = entry.type === "Histoire" || entry.type === "Lecture"
+            ? entry.href : `${entry.type}|${entry.title}|${entry.href}|${entry.family || ""}`;
+          const existing = index.get(key);
+          if (existing) {
+            existing.searchText += " " + entry.searchText;
+            if (entry.title !== existing.title || entry.aliases?.length) {
+              existing.aliases = [...(existing.aliases || []), entry.title, ...(entry.aliases || [])];
+            }
+          } else {
+            index.set(key, entry);
+          }
+        }
+        for (const entry of index.values()) {
+          entry.normalizedTitle = normalize(entry.title);
+          if (entry.aliases?.length) {
+            entry.aliases = [...new Set(entry.aliases)].filter(title => title !== entry.title);
+            entry.normalizedAliases = entry.aliases.map(normalize);
+            entry.searchText += " " + entry.normalizedAliases.join(" ");
+          }
+          if (entry.href.endsWith("-biographie")) entry.searchText += " biographie";
+        }
+        return [...index.values()];
       });
     }
     return indexPromise;
   };
 
+  const priorityByType = {
+    Personnage: 24,
+    Région: 23,
+    Groupe: 23,
+    Lexique: 22,
+    Bestiaire: 16,
+    Almanax: 16,
+    Monstre: 16,
+    Artefact: 15,
+    Œuvre: 15,
+    Chronique: 15,
+    Tome: 14,
+    Récit: 14,
+    Lecture: 8,
+    Page: 4,
+    Histoire: 3,
+    Carte: 2,
+    Chronologie: 1
+  };
+
   const scoreEntry = (entry, terms) => {
-    const title = normalize(entry.title);
-    const priorityByType = {
-      Personnage: 24,
-      Lexique: 22,
-      Région: 18,
-      Monstre: 16,
-      Artefact: 15,
-      Groupe: 14,
-      Page: 4,
-      Histoire: 3,
-      Carte: 2,
-      Chronologie: 1
-    };
-    let score = 0;
+    const title = entry.normalizedTitle;
+    const words = title.split(" ");
     const typeRoot = entry.type.split(" - ")[0];
-    score += priorityByType[typeRoot] || 0;
+    let score = priorityByType[typeRoot] || 0;
+    if (entry.href.endsWith("-biographie")) score += terms.includes("biographie") ? 10 : -1;
 
     terms.forEach((term) => {
-      if (title === term) score += typeRoot === "Personnage" ? 160 : 80;
+      if (words.includes(term)) score += 50;
       else if (title.startsWith(term)) score += 45;
       else if (title.includes(term)) score += 25;
-      if (textIncludesTerm(entry.searchText, term)) score += 10;
     });
 
     return score;
   };
 
   const renderResults = (resultsContainer, entries, query) => {
-    const terms = getSearchTerms(query);
+    const normalizedQuery = normalize(query);
+    const terms = getSearchTerms(normalizedQuery);
     if (!terms.length) {
-      setSearchMessage(resultsContainer, "krosmoz-search-empty", "Tapez un personnage, un monstre, un artefact ou un mot du lexique.");
+      setSearchMessage(resultsContainer, "krosmoz-search-empty", "Recherchez une fiche, une œuvre, une vidéo ou une actualité.");
       return;
     }
 
+    // Pour une source comme DOFUS, garder une place pour sa dernière publication
+    // derrière les titres exacts, même si des centaines de fiches la citent.
+    const latestFromSource = entries.find(entry => entry.normalizedSource === normalizedQuery);
     const results = entries
-      .map((entry) => ({ entry, score: scoreEntry(entry, terms) }))
-      .filter((result) => {
-        if (result.score <= 0) return false;
-        const title = normalize(result.entry.title);
-        return terms.every((term) => textIncludesTerm(result.entry.searchText, term) || textIncludesTerm(title, term));
+      .filter(entry => terms.every(term => textIncludesTerm(entry.searchText, term)))
+      .map(entry => {
+        const alias = entry.normalizedAliases?.indexOf(normalizedQuery) ?? -1;
+        const showEvent = alias >= 0 && entry.type === "Histoire";
+        return {
+          entry: showEvent ? { ...entry, title: entry.aliases[alias] } : entry,
+          exact: entry.normalizedTitle === normalizedQuery || alias >= 0,
+          source: entry === latestFromSource,
+          score: scoreEntry(entry, terms)
+        };
       })
-      .sort((a, b) => b.score - a.score || a.entry.title.localeCompare(b.entry.title, "fr"))
+      .sort((a, b) => b.exact - a.exact || b.source - a.source || b.score - a.score
+        || (b.entry.published || 0) - (a.entry.published || 0) || a.entry.title.localeCompare(b.entry.title, "fr"))
       .slice(0, 24)
       .map((result) => result.entry);
 
     if (!results.length) {
-      setSearchMessage(resultsContainer, "krosmoz-search-empty", "Aucun resultat trouve.");
+      setSearchMessage(resultsContainer, "krosmoz-search-empty", "Aucun résultat trouvé.");
       return;
     }
 
-    const grouped = results.reduce((groups, entry) => {
-      const key = entry.type.split(" - ")[0];
-      if (!groups.has(key)) groups.set(key, []);
-      groups.get(key).push(entry);
-      return groups;
-    }, new Map());
+    const links = results.map((entry) => {
+      const link = document.createElement("a");
+      link.className = "krosmoz-search-result";
+      link.href = safeSearchHref(entry.href);
+      if (entry.external) {
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+      }
+      if (entry.searchSection) {
+        link.dataset.searchSection = entry.searchSection;
+        link.dataset.searchTitle = entry.family || entry.title;
+        if (entry.videoId) link.dataset.searchVideoId = entry.videoId;
+        if (entry.family) link.dataset.searchVariety = entry.title;
+      }
 
-    const orderedGroups = Array.from(grouped.entries())
-      .sort(([a], [b]) => Number(a === "Lexique") - Number(b === "Lexique"));
-    const sections = orderedGroups.map(([type, groupEntries]) => {
-      const section = document.createElement("section");
-      section.className = "krosmoz-search-group";
-      section.setAttribute("aria-label", type);
+      const name = document.createElement("strong");
+      name.textContent = entry.title;
+      const section = document.createElement("small");
+      section.textContent = entry.type.replace(" - ", " · ");
+      if (entry.external) section.textContent += " ↗";
+      if (entry.href.endsWith("-biographie")) section.textContent += " · Biographie";
+      link.append(name, section);
 
-      const title = document.createElement("h2");
-      title.className = "krosmoz-search-group-title";
-      title.textContent = type;
-      section.append(title);
-
-      groupEntries.forEach((entry) => {
-        const link = document.createElement("a");
-        link.className = "krosmoz-search-result";
-        link.href = safeSearchHref(entry.href);
-
-        const name = document.createElement("strong");
-        name.textContent = entry.title;
-
+      if (entry.summary) {
         const summary = document.createElement("span");
-        summary.textContent = entry.summary || entry.type;
-
-        link.append(name, summary);
-        section.append(link);
-      });
-
-      return section;
+        summary.textContent = entry.summary;
+        link.append(summary);
+      }
+      return link;
     });
 
-    resultsContainer.replaceChildren(...sections);
+    resultsContainer.replaceChildren(...links);
   };
 
   const mountGlobalSearch = () => {
@@ -814,7 +948,7 @@
     layer.innerHTML = `
       <div class="krosmoz-search-panel">
         <div class="krosmoz-search-head">
-          <input class="krosmoz-search-field" type="search" autocomplete="off" aria-label="Rechercher dans Univers Krosmoz" placeholder="Personnage, monstre, artefact…">
+          <input class="krosmoz-search-field" type="search" autocomplete="off" aria-label="Rechercher dans Univers Krosmoz" placeholder="Fiche, œuvre, vidéo, actualité…">
           <button class="krosmoz-search-close" type="button" aria-label="Fermer la recherche">×</button>
         </div>
         <div class="krosmoz-search-results" aria-live="polite">
@@ -829,26 +963,83 @@
     const close = layer.querySelector(".krosmoz-search-close");
     const resultsContainer = layer.querySelector(".krosmoz-search-results");
     let entries = [];
+    let publications = [];
+    let revision = "";
+    let nextRefresh = 0;
+    let refreshTimer;
+    let refreshing = false;
+    const render = () => renderResults(resultsContainer, entries.concat(publications), input.value);
+
+    // Charger l'historique à l'ouverture, en parallèle de l'encyclopédie.
+    // Une panne de flux ne doit jamais retarder les autres résultats.
+    const refreshPublications = async () => {
+      if (layer.hidden || refreshing || window.location.protocol === "file:") return;
+      window.clearTimeout(refreshTimer);
+      if (Date.now() >= nextRefresh) {
+        refreshing = true;
+        try {
+          const response = await fetch(absoluteHref("api/news-feed"), {
+            headers: { "X-Krosmoz-Publications": revision || "1" },
+            signal: AbortSignal.timeout(10_000)
+          });
+          if (!response.ok) throw new Error("Historique indisponible");
+          const payload = await response.json();
+          if (Array.isArray(payload.items) && payload.revision) {
+            publications = buildPublicationEntries(payload.items);
+            revision = payload.revision;
+            if (!layer.hidden) render();
+          }
+          nextRefresh = Date.now() + (payload.refreshing ? 3000 : 60_000);
+        } catch {
+          nextRefresh = Date.now() + 30_000;
+        } finally {
+          refreshing = false;
+        }
+      }
+      if (!layer.hidden) refreshTimer = window.setTimeout(refreshPublications, nextRefresh - Date.now());
+    };
 
     const openSearch = async () => {
       layer.hidden = false;
       layer.classList.add("is-open");
       document.body.style.overflow = "hidden";
       window.setTimeout(() => input.focus(), 0);
+      refreshPublications();
 
       if (!entries.length) {
         setSearchMessage(resultsContainer, "krosmoz-search-loading", "Chargement de l'index...");
         entries = await loadIndex();
-        renderResults(resultsContainer, entries, input.value);
       }
+      render();
     };
 
     const closeSearch = () => {
+      window.clearTimeout(refreshTimer);
       layer.classList.remove("is-open");
       layer.hidden = true;
       document.body.style.overflow = "";
       toggle.focus();
     };
+
+    resultsContainer.addEventListener("click", (event) => {
+      if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      const link = event.target.closest("a.krosmoz-search-result");
+      if (!link) return;
+      closeSearch();
+      // Un lien vers un autre chapitre de cette page ne recharge pas le document.
+      if (!link.dataset.searchSection) return;
+      const videoId = link.dataset.searchVideoId;
+      const openedHere = window.KROSMOZ.helpers.selectSearchTarget({
+        section: link.dataset.searchSection,
+        title: link.dataset.searchTitle,
+        videoId,
+        variety: link.dataset.searchVariety,
+        hash: link.hash
+      }, () => {
+        if (videoId) link.href = "https://www.youtube.com/watch?v=" + encodeURIComponent(videoId);
+      });
+      if (openedHere) event.preventDefault();
+    });
 
     toggle.addEventListener("click", openSearch);
     close.addEventListener("click", closeSearch);
@@ -856,11 +1047,23 @@
       if (event.target === layer) closeSearch();
     });
 
-    input.addEventListener("input", () => renderResults(resultsContainer, entries, input.value));
+    // Les pages de lecture utilisent Espace, les flèches et la molette pour défiler.
+    // Laisser ces gestes dans la loupe, sauf Échap géré par le document.
+    layer.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape") event.stopPropagation();
+    });
+    for (const gesture of ["wheel", "touchmove"]) {
+      layer.addEventListener(gesture, event => event.stopPropagation(), { passive: true });
+    }
+
+    input.addEventListener("input", render);
     input.addEventListener("keydown", (event) => {
-      if (event.key !== "Enter") return;
+      if (event.key !== "Enter" || event.isComposing) return;
       const firstResult = resultsContainer.querySelector(".krosmoz-search-result");
-      if (firstResult) firstResult.click();
+      if (!firstResult) return;
+      // La fermeture rend le focus au bouton de la loupe. Entrée ne doit pas le réactiver.
+      event.preventDefault();
+      firstResult.click();
     });
 
     document.addEventListener("keydown", (event) => {

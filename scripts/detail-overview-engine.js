@@ -61,7 +61,7 @@
         }
       });
       const cards = Array.from(memberGrid.querySelectorAll(".region-character-card"));
-      // Reconstruire proprement chaque carte — supprime les anciens styles
+      // Reconstruire proprement chaque carte - supprime les anciens styles
       // personnages.css (position:absolute, min-height, etc.) et crée une
       // structure propre : <a> > img + copy, sans <a> imbriqué.
       cards.forEach((card) => {

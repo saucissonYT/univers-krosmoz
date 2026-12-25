@@ -67,7 +67,7 @@ body::before {
 }
 
 /* En-tete partage: géré par common.css (mêmes classes que les autres
-   pages du site) — plus aucune règle header/topbar dupliquée ici. */
+   pages du site) - plus aucune règle header/topbar dupliquée ici. */
 
 /* Filtres d'œuvres: les boutons changent le tableau rendu, sans navigation. */
 .era-nav {

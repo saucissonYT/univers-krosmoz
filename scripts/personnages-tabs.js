@@ -1,5 +1,5 @@
 /*
-  Personnages — bascule personnages / groupes façon bestiaire + recherche par nom.
+  Personnages - bascule personnages / groupes façon bestiaire + recherche par nom.
   Site développé par phomsay pour zaki. Contact Discord : @phomsay671.
   Dev web : phomsay. Admin : sauci. Recherche et édition : Zaki & B.
 */

@@ -124,6 +124,15 @@ assert.equal((await request('/%ZZ')).status, 400);
 for (const path of ["/", "/favicon.ico", "/robots.txt", "/sitemap.xml", "/pages/personnages/yugo", "/result:yugo", "/result/yugo", "/assets/necromonde.webp", "/styles/common.css?v=test", "/scripts/site-common.js", "/data/krosmoz-dle.json", "/data/games/krosmoz-quiz.csv"]) {
   assert.equal((await request(path)).status, 200, path);
 }
+for (const path of ["/bestiaire/crocabulia", "/artefacts/dofus-emeraude"]) {
+  for (const local of [false, true]) assert.equal((await request(path, { local })).status, 200, path);
+}
+for (const path of ["/bestiaire/crocabulia/variante", "/artefacts/Dofus-Emeraude", "/bestiaire/crocabulia.html"]) {
+  assert.equal((await request(path)).status, 404, path);
+}
+const bestiaryBoss = await request("/bestiaire/boss");
+assert.equal(bestiaryBoss.status, 301);
+assert.equal(bestiaryBoss.headers.location, "/bestiaire#boss");
 for (const [route] of cleanRouteFiles) {
   assert.equal((await request(route)).status, 200, route);
 }

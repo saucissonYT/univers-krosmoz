@@ -64,7 +64,9 @@ try {
       assert.equal(getDleWinCount(db, gameKey, before), 1, "Victoire unique sur la veille");
       assert.equal(getDleWinCount(db, gameKey, after), 0, "Aucune victoire déplacée au lendemain");
       await wins.refreshFoundCount();
-      assert.match(found.textContent, /^1 personnes/);
+      assert.match(found.textContent, /^1 personne a déjà trouvé/);
+      wins.setFoundCount(2);
+      assert.match(found.textContent, /^2 personnes ont déjà trouvé/);
       const nextStats = engine.createStats({ prefix: gameKey, statsVersion: "v1", getTargetSlug: () => "djaul" });
       assert.equal(nextStats.storageKey(), gameKey + ":" + after);
       assert.equal(nextStats.loadStats().days[before].won, true);

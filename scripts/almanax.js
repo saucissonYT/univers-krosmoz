@@ -9,6 +9,9 @@
   const monthGrid = document.querySelector('[data-month-grid]');
   const monthPanels = document.querySelector('[data-month-panels]');
   const todayCard = document.querySelector('[data-almanax-today]');
+  let selectedMerydeTitle = '';
+  let selectedMerydeCard = null;
+  let merydeCards = new Map();
 
   if (!monthGrid || !monthPanels) {
     return;
@@ -38,6 +41,35 @@
   };
 
   const escapeHtml = (value) => window.KROSMOZ?.helpers?.escapeHtml?.(value) ?? String(value || '');
+
+  const revealSelectedMeryde = () => {
+    const card = merydeCards.get(selectedMerydeTitle);
+    if (!card) {
+      return;
+    }
+
+    selectedMerydeCard?.classList.remove('is-search-target');
+    selectedMerydeCard?.removeAttribute('tabindex');
+    selectedMerydeCard = card;
+    card.classList.add('is-search-target');
+    card.setAttribute('tabindex', '-1');
+
+    const panel = card.closest('[data-month-panel]');
+    if (panel) {
+      panel.open = true;
+    }
+
+    window.requestAnimationFrame(() => {
+      card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      card.focus({ preventScroll: true });
+    });
+  };
+
+  // La recherche peut sélectionner une Méryde avant la fin du chargement du calendrier.
+  window.KROSMOZ?.helpers?.registerSearchTarget?.('almanax', ({ title } = {}) => {
+    selectedMerydeTitle = String(title || '');
+    revealSelectedMeryde();
+  });
 
   const cleanEnding = (value) => String(value || '').trim().replace(/(?:\.{3}|…)$/, '.');
 
@@ -84,7 +116,7 @@
     const image = String(entry.image || '');
 
     return `
-      <article class="meryde-card">
+      <article class="meryde-card" data-meryde-title="${escapeHtml(entry.meryde)}">
         <img src="${escapeHtml(image)}" alt="" loading="lazy" decoding="async">
         <div>
           <p class="meryde-date">${escapeHtml(dateLabel)}</p>
@@ -174,6 +206,9 @@
       renderTodayMeryde(findTodayMeryde(entries.map(normalizeEntry)));
       monthGrid.innerHTML = months.map((month) => renderMonthCard(month, grouped.get(month.name).length)).join('');
       monthPanels.innerHTML = months.map((month) => renderMonthPanel(month, grouped.get(month.name))).join('');
+      merydeCards = new Map([...monthPanels.querySelectorAll('[data-meryde-title]')]
+        .map((card) => [card.dataset.merydeTitle, card]));
+      revealSelectedMeryde();
 
       monthGrid.addEventListener('click', (event) => {
         const button = event.target.closest('[data-open-month]');

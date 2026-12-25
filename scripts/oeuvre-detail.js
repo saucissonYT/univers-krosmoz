@@ -1,5 +1,5 @@
 /*
-  Hub d'une œuvre du Krosmoz — style des hubs Régions.
+  Hub d'une œuvre du Krosmoz - style des hubs Régions.
   Remplit la page depuis KROSMOZ_WORKS (même source que l'index Œuvres).
   Site développé par phomsay pour zaki. Contact Discord : @phomsay671.
 */

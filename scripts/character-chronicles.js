@@ -78,7 +78,7 @@
       document.querySelector('.history-detail-hero')?.style.setProperty('--hero-image', `url(${JSON.stringify(heroImage)})`);
     }
     document.body.classList.add('character-chronicle-reading');
-    document.title = `${title} — ${characterName} | Univers Krosmoz`;
+    document.title = `${title} - ${characterName} | Univers Krosmoz`;
     document.querySelectorAll('.hero-name, .krosmoz-reading-heading h2, .krosmoz-reading-progress-title')
       .forEach((element) => { element.textContent = title; });
     document.querySelectorAll('.hero-subtitle, .krosmoz-reading-subtitle, .krosmoz-reading-progress-subtitle')

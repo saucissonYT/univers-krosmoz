@@ -50,10 +50,29 @@
 .splash-dle-page.is-splash-found .splash-guess img{width:31px;height:31px;}
 .splash-dle-page.is-splash-found .dle-yesterday-character{padding-top:.08rem;}
 .splash-win-image{width:min(300px,100%);height:180px;object-fit:cover;}
-.splash-dle-page .dle-win-card{width:min(760px,calc(100vw - 1.5rem));max-height:calc(100vh - 1.5rem);display:grid;grid-template-columns:220px minmax(0,1fr);grid-template-areas:"kicker kicker" "image title" "image name" "image attempts" "image stats" "image text" "image countdown" "image actions" "status status";align-items:center;column-gap:1rem;overflow:hidden;padding:1rem;}
+.splash-dle-page .dle-win-modal{
+  grid-template:minmax(0,1fr) / minmax(0,1fr);
+  max-height:100dvh;
+  padding:clamp(6px,2vh,16px);
+}
+.splash-dle-page .dle-win-card{
+  width:min(760px,100%);
+  max-height:100%;
+  display:grid;
+  grid-template-columns:220px minmax(0,1fr);
+  grid-template-areas:"kicker kicker" "image title" "image name" "image attempts" "image stats" "image text" "image countdown" "image actions" "status status";
+  align-items:center;
+  column-gap:1rem;
+  overflow-y:auto;
+  overflow-wrap:anywhere;
+  overscroll-behavior:contain;
+  scrollbar-width:thin;
+  scrollbar-color:#8f7950 transparent;
+  padding:1rem;
+}
 .splash-dle-page .dle-win-icon-close{position:absolute;top:.7rem;right:.7rem;width:32px;height:32px;display:grid;place-items:center;padding:0;border:1px solid rgba(232,201,122,.32);background:rgba(8,9,15,.78);color:#f7e8bd;font:700 1.15rem/1 "Cinzel",serif;cursor:pointer;}
 .splash-dle-page .dle-win-icon-close:hover,.splash-dle-page .dle-win-icon-close:focus-visible{border-color:rgba(232,201,122,.72);background:rgba(232,201,122,.16);outline:none;}
-.splash-dle-page .dle-win-kicker{grid-area:kicker;margin:0 0:.45rem;font-size:.62rem;line-height:1.1;}
+.splash-dle-page .dle-win-kicker{grid-area:kicker;margin:0 2rem .55rem;font-size:.62rem;line-height:1.1;}
 .splash-dle-page .dle-win-image{grid-area:image;width:220px;height:270px;align-self:stretch;}
 .splash-dle-page .dle-win-card h2{grid-area:title;margin:0;font-size:clamp(1.85rem,3.4vw,2.45rem);line-height:.92;}
 .splash-dle-page .dle-win-name{grid-area:name;margin:.14rem 0 0;font-size:.9rem;line-height:1.1;}
@@ -72,10 +91,21 @@
 .splash-dle-page .dle-win-close{min-height:34px;padding:.42rem .62rem;font-size:.58rem;letter-spacing:.08em;}
 .splash-dle-page .dle-win-next{flex:0 1 auto;}
 .splash-dle-page .dle-share-status{grid-area:status;min-height:0;margin:.35rem 0 0;font-size:.78rem;}
+.splash-dle-page .dle-share-status:empty{display:none;}
 .splash-dle-page .dle-share-card-frame{width:min(640px,100%);aspect-ratio:1200/630;margin-inline:auto;}
 .splash-dle-page .dle-share-card-frame img{width:100%;height:100%;aspect-ratio:auto;object-fit:contain;}
 
 @keyframes splash-in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+
+/* Sur ordinateur, les essais occupent aussi la marge gauche. */
+@media(min-width:1180px) and (max-width:1680px){
+  .splash-dle-page .splash-main .dle-mode-nav{
+    position:absolute;
+    grid-column:1 / -1;
+    inset:5rem 0 auto;
+  }
+  .splash-dle-page .dle-mode-arrow{position:absolute;}
+}
 
 @media(min-width:1180px){
   .splash-dle-page .splash-main{
@@ -193,9 +223,57 @@
   .splash-guess strong{font-size:.72rem}
   .splash-guess span{font-size:.58rem}
   .splash-dle-page .dle-win-card{display:block;width:min(460px,100%);padding:clamp(1.1rem,4vw,1.6rem);}
+  .splash-dle-page .dle-win-icon-close{top:.45rem;right:.45rem;}
+  .splash-dle-page .dle-win-kicker{margin-bottom:2rem;}
   .splash-dle-page .dle-win-image{width:min(300px,100%);height:180px;}
   .splash-dle-page .dle-share-panel{width:min(100%,430px);}
+  .splash-dle-page .dle-share-panel h2{font-size:clamp(1.15rem,5.6vw,1.6rem);line-height:1.1;}
   .splash-dle-page .dle-share-card-frame{width:100%;}
+}
+
+@media(max-width:1024px){
+  .splash-dle-page .dle-win-actions > *{min-height:44px;font-size:.67rem;}
+  .splash-dle-page .dle-win-icon-close{width:44px;height:44px;}
+}
+
+@media(max-width:520px){
+  .splash-dle-page .dle-win-stats{grid-template-columns:repeat(6,minmax(0,1fr));}
+  .splash-dle-page .dle-win-stats div{grid-column:span 2;}
+  .splash-dle-page .dle-win-stats div:nth-child(n+4){grid-column:span 3;}
+}
+
+@media(max-width:520px) and (max-height:680px){
+  .splash-dle-page .dle-win-card{padding:1rem .7rem;}
+  .splash-dle-page .dle-win-image{height:clamp(100px,25dvh,160px);width:min(80%,275px);}
+  .splash-dle-page .dle-win-actions{display:grid;grid-template-columns:.94fr 1.16fr 1.08fr;gap:.26rem;}
+  .splash-dle-page .dle-win-actions > *{padding:.4rem .1rem;font-size:clamp(.6rem,2.8vw,.67rem);letter-spacing:.03em;}
+}
+
+/* En paysage, garder l'image à côté des statistiques et des commandes. */
+@media(min-width:521px) and (max-width:1024px) and (max-height:520px){
+  .splash-game{
+    display:grid;
+    grid-template-columns: minmax(0,1.1fr) minmax(0,1fr);
+    column-gap:.85rem;
+    align-items:center;
+  }
+  .splash-dle-page .splash-game .splash-frame{
+    grid-area:1 / 1 / 5 / 2;
+    aspect-ratio:4/3;
+    max-height:65dvh;
+  }
+  .splash-game .dle-search-line{grid-template-columns:1fr;}
+  .splash-dle-page .dle-win-card{
+    display:grid;
+    width:min(760px,100%);
+    grid-template-columns:minmax(0,1fr) minmax(0,2fr);
+    column-gap:.7rem;
+    padding:.7rem;
+  }
+  .splash-dle-page .dle-win-image{width:100%;height:clamp(155px,73dvh,270px);align-self:center;}
+  .splash-dle-page .dle-win-kicker{margin-bottom:.55rem;}
+  .splash-dle-page .dle-win-icon-close{top:.25rem;right:.25rem;}
+  .splash-dle-page .dle-win-actions > *{padding:.35rem .4rem;letter-spacing:.04em;}
 }
 
 @media(prefers-reduced-motion:reduce){

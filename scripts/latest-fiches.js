@@ -13,7 +13,7 @@
     const link = document.createElement("a");
     link.className = `uk-card${featured ? " uk-card--featured" : ""}`;
     link.href = item.url || "#";
-    link.setAttribute("aria-label", `${item.title} — ${item.categoryLabel || "Nouveauté"}`);
+    link.setAttribute("aria-label", `${item.title} - ${item.categoryLabel || "Nouveauté"}`);
     link.style.setProperty("--focus-y", LANDSCAPE_CATEGORIES.has(item.category) ? "50%" : "15%");
 
     const visual = document.createElement("span");

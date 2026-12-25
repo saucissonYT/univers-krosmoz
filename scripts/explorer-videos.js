@@ -6,6 +6,8 @@
 
   const channelId = 'UCBnR9AVNjPflxPSt6dz4ATw';
   const channelUrl = 'https://www.youtube.com/@ZakiWakfu';
+  const enDash = String.fromCodePoint(0x2013);
+  const emDash = String.fromCodePoint(0x2014);
   const escapeHtml = (value) => String(value || '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const formatDate = (iso) => {
     try { return new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(iso)); } catch (e) { return ''; }
@@ -55,7 +57,8 @@
       const url = entry.querySelector('link[rel="alternate"]')?.getAttribute('href') || channelUrl;
       return {
         id: entry.querySelector('yt\\:videoId, videoId')?.textContent || '',
-        title: entry.querySelector('title')?.textContent || 'Vidéo de Zaki Wakfu',
+        title: (entry.querySelector('title')?.textContent || 'Vidéo de Zaki Wakfu')
+          .replaceAll(enDash, '-').replaceAll(emDash, '-'),
         date: entry.querySelector('published')?.textContent || '',
         url,
         // Une playlist Shorts peut aussi renvoyer des liens /watch.
@@ -115,6 +118,14 @@
     document.body.classList.add('explorer-modal-open');
     modal.querySelector('button').focus({ preventScroll: true });
   };
+  // La publication peut avoir quitté la grille ou le flux depuis son archivage.
+  if (modal && modalFrame) {
+    window.KROSMOZ?.helpers?.registerSearchTarget?.('pages/explorer-videos', ({ videoId, title }) => {
+      if (!/^[\w-]{11}$/.test(videoId || '')) return;
+      trigger = document.querySelector('.krosmoz-search-toggle');
+      openModal(videoId, title);
+    });
+  }
   grid.addEventListener('click', (event) => {
     const card = event.target.closest('[data-video-id]');
     if (!card || !card.classList.contains('explorer-tile-video')) return;

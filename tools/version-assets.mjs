@@ -6,6 +6,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSy
 import { dirname, extname, isAbsolute, join, relative, resolve } from "node:path";
 import { versionImages } from "../lib/server/published-images.mjs";
 import { isLocalMapPath, publicDataFiles } from "../lib/server/static-access.mjs";
+import { checkSiteDashes } from "./check-site-dashes.mjs";
 
 const root = process.cwd();
 const dryRun = process.argv.includes("--check");
@@ -109,6 +110,7 @@ try {
   }
   const changes = [...computed].filter(([file, content]) => read(file) !== content);
   if (publish) {
+    checkSiteDashes(computed);
     if (!dryRun) {
       mkdirSync(destination, { recursive: true });
       for (const [file, content] of changes) {

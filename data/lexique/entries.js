@@ -432,7 +432,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/shura": "Shura"
     },
     "sources": [
-      "WAKFU, série animée — Ankama, saisons 1 et 2, épisodes consacrés au Boufbowl."
+      "WAKFU, série animée - Ankama, saisons 1 et 2, épisodes consacrés au Boufbowl."
     ]
   },
   {
@@ -563,7 +563,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Événements",
     "description": "Cataclysme associé aux larmes d’Ogrest, retiré au sommet du mont Zinit après avoir réuni les six Dofus primordiaux. Les eaux submergent une grande partie des terres et bouleversent les civilisations du Monde des Douze. Cette catastrophe marque le passage de l’Ère des Dofus à l’Ère du Wakfu.",
     "sources": [
-      "WAKFU, série animée — Ankama, introduction et épisodes spéciaux « La Quête des six Dofus Éliatropes »."
+      "WAKFU, série animée - Ankama, introduction et épisodes spéciaux « La Quête des six Dofus Éliatropes »."
     ]
   },
   {
@@ -994,7 +994,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Objets",
     "description": "Artefact éliatrope façonné à partir du cœur du Méchasme Orgonax, l’Éliacube peut accumuler et libérer une quantité considérable de Wakfu. Convoité pour cette puissance, il joue un rôle majeur dans le destin de Nox, de Qilby et de Yugo. Son utilisation peut avoir des conséquences dévastatrices.",
     "sources": [
-      "WAKFU, série animée — Ankama, saisons 1 et 2."
+      "WAKFU, série animée - Ankama, saisons 1 et 2."
     ]
   },
   {
@@ -2407,7 +2407,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Peuples",
     "description": "Démon de la Shukrute, un Shushu peut être enfermé dans un objet tout en conservant sa conscience et ses pouvoirs. Il cherche parfois à prendre possession de son porteur. Rubilax, lié à l’épée de Tristepin, est l’un des plus connus, sous l’autorité du roi Rushu.",
     "sources": [
-      "WAKFU, série animée — Ankama, saisons 1 et 2."
+      "WAKFU, série animée - Ankama, saisons 1 et 2."
     ],
     "aliases": [
       "Shushus"
@@ -2695,7 +2695,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Entités",
     "description": "Les dix démons des origines du Krosmoz, parmi lesquels Rushu et Médoroziam. Ils se distinguent des nombreux Shushus apparus par la suite. Leurs rivalités ont marqué l’histoire de la Shukrute ; Rushu a cherché à éliminer ses frères et sœurs pour en devenir le maître.",
     "sources": [
-      "DOFUS : Le Guide du Krosmoz — Fanny Laigle, Bayard Jeunesse.",
+      "DOFUS : Le Guide du Krosmoz - Fanny Laigle, Bayard Jeunesse.",
       "https://www.dofuspourlesnoobs.com/descendre-aux-cendres.html"
     ]
   },
@@ -2738,7 +2738,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Lieux",
     "description": "Espace entièrement blanc et vide, utilisé comme prison pour Qilby. Coupé du reste du monde, il y endure une solitude dont il ne peut s’échapper par ses propres moyens. Cette réclusion occupe une place centrale dans son conflit avec Yugo et dans l’histoire du peuple éliatrope.",
     "sources": [
-      "WAKFU, série animée — Ankama, saison 2, épisodes 25 et 26."
+      "WAKFU, série animée - Ankama, saison 2, épisodes 25 et 26."
     ]
   },
   {
@@ -2779,7 +2779,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Événements",
     "description": "Hiver prolongé provoqué par Djaul après l’assassinat de Solar, premier protecteur de Javian. Privé de son gardien, le mois suivant ne peut mettre fin normalement au règne de Descendre. Le froid et la famine frappent alors le monde, jusqu’à l’intervention de nouveaux protecteurs.",
     "sources": [
-      "DOFUS — Ankama, « Les Larmes de la Déesse », fragments VII et VIII, attribués à Acidrik Fenlapanse."
+      "DOFUS - Ankama, « Les Larmes de la Déesse », fragments VII et VIII, attribués à Acidrik Fenlapanse."
     ]
   },
   {
@@ -2799,8 +2799,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Objets",
     "description": "Neuf masques sacrés liés à Cornu Mollu et confiés à la garde des Zobals. Leurs pouvoirs attisent les convoitises, notamment celle de Kouto Smisse. Maskemane en protège trois après le massacre de son clan. Les réunir peut permettre le retour de la redoutable entité.",
     "sources": [
-      "Maskemane — Ankama Éditions.",
-      "DOFUS, manga — Ankama Éditions, tomes 15 à 17."
+      "Maskemane - Ankama Éditions.",
+      "DOFUS, manga - Ankama Éditions, tomes 15 à 17."
     ]
   },
   {
@@ -3107,7 +3107,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Aleb était le meilleur joueur du Real Boitar. Sa mort à la suite d’un mauvais coup reçu en plein match décourage ses coéquipiers. Ruel Stroud apprend la nouvelle en retrouvant Tolot et ses anciens partenaires à l’Académie du Boufbowl.",
     "links": {
-      "histoire/wakfu-saison-1": "Wakfu — Saison 1",
+      "histoire/wakfu-saison-1": "Wakfu - Saison 1",
       "personnages/ruel-stroud": "Ruel Stroud"
     },
     "sources": [
@@ -3170,7 +3170,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Dans les égouts de Bonta, Ali Grothor impose sa loi aux rats grâce à son armée de Morteloques. Sphincter Cell se dresse contre lui et profite de la perte de ses Lunettes Trois Dés pour retourner la situation en faveur des captifs.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "histoire/dofus-monster-sphincter-cell": "Dofus Monster — Sphincter Cell",
+      "histoire/dofus-monster-sphincter-cell": "Dofus Monster - Sphincter Cell",
       "personnages/padgref-demoel": "Padgref Demoël"
     },
     "sources": [
@@ -3193,9 +3193,9 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Fiancée de Bordegann, Alia lui apporte chaque jour à manger à la source dont il est le gardien. La malédiction qui le frappe lui fait oublier la jeune femme dès qu’elle s’éloigne. Sur l’île des Wabbits, Alia raconte comment un raz-de-marée a détruit leur village et les a jetés sur les rivages de la Cawotte Ensablée.",
     "links": {
       "histoire/wakfu-mmo": "WAKFU",
-      "histoire/wakfu-saison-2": "Wakfu — Saison 2",
-      "histoire/wakfu-oav-livre-1": "Wakfu OAV — Livre 1",
-      "histoire/wakfu-oav-livre-3": "Wakfu OAV — Livre 3",
+      "histoire/wakfu-saison-2": "Wakfu - Saison 2",
+      "histoire/wakfu-oav-livre-1": "Wakfu OAV - Livre 1",
+      "histoire/wakfu-oav-livre-3": "Wakfu OAV - Livre 3",
       "personnages/bordegann": "Bordegann",
       "regions/ile-wabbits": "Île des Wabbits",
       "personnages/wa-wabbit": "Wa Wabbit"
@@ -3300,7 +3300,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Capitaine de la garde royale de Lombrocorp, Ambroise Défouraille fait arrêter Kerubim et ses compagnons, qu’il soupçonne de travailler pour Sphincter Cell. Il découvre ensuite le rôle du conseiller dans l’empoisonnement du roi. Monté sur le trône, Ambroise nomme les aventuriers Grands Chevaliers de la Couronne.",
     "links": {
-      "histoire/kerubim": "DOFUS Heroes — Kerubim",
+      "histoire/kerubim": "DOFUS Heroes - Kerubim",
       "personnages/kerubim-crepin": "Kerubim Crépin"
     },
     "sources": [
@@ -3466,7 +3466,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Anemia est la sœur de Rokko et la bien-aimée de Nomekop. Elle assiste à la chute de son frère pendant la dernière épreuve de l’Écathlon et accuse Nomekop et ses amis de l’avoir assassiné.",
     "links": {
-      "histoire/dofus-monster-nomekop": "Dofus Monster — Nomekop",
+      "histoire/dofus-monster-nomekop": "Dofus Monster - Nomekop",
       "personnages/nomekop": "Nomekop"
     },
     "sources": [
@@ -3507,7 +3507,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Apifaice est un Iop qui veille sur son jeune frère Mufasa. Il a repris la garde de l’épée de leur père pour épargner cette charge à son cadet. Quand il fusionne avec le Shushu de la lame pour abattre un Craqueleur, il perd le contrôle de ses gestes et attaque ceux qu’il voulait défendre.",
     "links": {
-      "histoire/wakfu-les-larmes-de-sang": "Wakfu — Les Larmes de sang",
+      "histoire/wakfu-les-larmes-de-sang": "Wakfu - Les Larmes de sang",
       "groupes/iops": "Les Iops",
       "personnages/silas": "Silas"
     },
@@ -3653,7 +3653,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Arte Smisse a dérobé l’arc d’Évangelyne, mais elle ne parvient pas à le faire fonctionner. Quand elle reconnaît la Crâ à bord d’un dirigeable, elle lance son boomerang contre les cordages de la nacelle. Les voyageurs s’écrasent dans la jungle, où Arte compte bien capturer l’archère.",
     "links": {
-      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "histoire/wakfu-romans": "Wakfu - Les romans",
       "personnages/evangelyne": "Evangelyne"
     },
     "sources": [
@@ -3702,7 +3702,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Cousin d’Aurora, Ashdur se présente à la cour du royaume Sadida comme prétendant à la main d’Amalia Sheran Sharm. Cette perspective de mariage ne séduit guère la princesse.",
     "links": {
-      "histoire/wakfu-saison-3": "Wakfu — Saison 3",
+      "histoire/wakfu-saison-3": "Wakfu - Saison 3",
       "personnages/aurora": "Aurora",
       "personnages/amalia-sheran-sharm": "Amalia Sheran Sharm",
       "regions/royaume-sadida": "Royaume Sadida"
@@ -3833,7 +3833,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Azra est l’une des trois sorcières connues sous le nom de Sœurs Sombres. Avec Kiki et Elvie, elle épouse Goultard. Les trois sœurs trouvent la mort au cours des aventures d’Arty et de ses compagnons.",
     "links": {
-      "histoire/dofus-manga": "Dofus — Manga",
+      "histoire/dofus-manga": "Dofus - Manga",
       "personnages/goultard": "Goultard",
       "personnages/arty": "Arty"
     },
@@ -3856,7 +3856,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Baajah le Chasseur se charge lui-même de l’entraînement de son fils Silas. Le Sacrieur lui porte des coups de plus en plus rudes sans parvenir à éveiller ses pouvoirs. Lorsqu’un loup-garou attaque la famille, Baajah fait rempart de son corps pour protéger Silas.",
     "links": {
-      "histoire/wakfu-les-larmes-de-sang": "Wakfu — Les Larmes de sang",
+      "histoire/wakfu-les-larmes-de-sang": "Wakfu - Les Larmes de sang",
       "groupes/sacrieurs": "Les Sacrieurs",
       "personnages/silas": "Silas"
     },
@@ -3895,7 +3895,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Fils d’Issering le Bricoleur et de Lysse, Babalu grandit auprès des cinq enfants que son père a recueillis après la mort du comte Savergne. Il rentre des champs au moment où ses frères adoptifs viennent de tuer Issering. Devenu guerrier, il se lance à leur poursuite avec son propre fils.",
     "links": {
-      "histoire/dofus-monster-chevalier-noir": "Dofus Monster — Le Chevalier Noir",
+      "histoire/dofus-monster-chevalier-noir": "Dofus Monster - Le Chevalier Noir",
       "groupes/chevaliers-tourmenteurs": "Chevaliers tourmenteurs",
       "personnages/chevalier-tenebres": "Chevalier Ténèbres"
     },
@@ -3941,7 +3941,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Bakstab apprend l’existence du Décapiteur de Soiffard dans la boutique de Kerubim. Avec son complice Bowiknif, il projette de revendre l’arme. Son Korback se charge d’arracher le coffret des mains de Joris.",
     "links": {
-      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus — Aux trésors de Kerubim (romans)",
+      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus - Aux trésors de Kerubim (romans)",
       "personnages/kerubim-crepin": "Kerubim Crépin",
       "personnages/joris-jurgen": "Joris Jurgen"
     },
@@ -3987,7 +3987,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Balthus est le chef des Firefoux de Feudala. Alors que sa santé décline, il attise la méfiance de son fils aîné Boris en lui faisant remarquer que les villageois pourraient préférer Bob pour lui succéder.",
     "links": {
-      "histoire/dofus-monster-firefoux": "Dofus Monster — Firefoux"
+      "histoire/dofus-monster-firefoux": "Dofus Monster - Firefoux"
     },
     "sources": [
       "https://www.actusf.com/detail-d-un-article/firefoux"
@@ -4093,7 +4093,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Bengr accueille Pym Éoliath dans son équipe de gladiateurs à son arrivée dans l’Hormonde. Il lui apprend que, pour espérer quitter ce monde, son équipe doit se hisser au premier rang du Totem Arena.",
     "links": {
-      "histoire/dofus-arena-manga": "DOFUS Arena — Manga",
+      "histoire/dofus-arena-manga": "DOFUS Arena - Manga",
       "personnages/pym-eoliath": "Pym Eoliath",
       "personnages/demon-vi": "Démon VI"
     },
@@ -4263,7 +4263,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Bizu est le familier de Tristepin. Les Bworks de l’île où la Confrérie échoue voient en lui un être divin annoncé par une prophétie. Quand Bizu s’interpose pour protéger son maître face à un Trool, les Bworks reconnaissent le signe qu’ils attendaient et interrompent le combat.",
     "links": {
-      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "histoire/wakfu-romans": "Wakfu - Les romans",
       "personnages/tristepin": "Tristepin de Percedal"
     },
     "sources": [
@@ -4320,7 +4320,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Bob est un jeune Firefoux laissé pour mort par son frère Boris, qui voit en lui un rival pour la succession de leur père. Le fantôme de Bobby lui enseigne le combat. De retour à Feudala, Bob découvre le prix de ces leçons lorsque son maître exige qu’il mène son peuple à la guerre contre les Wabbits.",
     "links": {
-      "histoire/dofus-monster-firefoux": "Dofus Monster — Firefoux"
+      "histoire/dofus-monster-firefoux": "Dofus Monster - Firefoux"
     },
     "sources": [
       "https://www.otakia.com/28360/produit/bd/dofus-monster-tome-4-firefoux-critiqu/"
@@ -4357,7 +4357,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Bobby est le fantôme qui recueille Bob et l’entraîne à combattre son frère Boris. Il intervient en secret dans leur duel pour assurer la victoire de son élève. Il espère ainsi placer à la tête des Firefoux un chef qui acceptera de le venger des Wabbits.",
     "links": {
-      "histoire/dofus-monster-firefoux": "Dofus Monster — Firefoux"
+      "histoire/dofus-monster-firefoux": "Dofus Monster - Firefoux"
     },
     "sources": [
       "https://www.otakia.com/28360/produit/bd/dofus-monster-tome-4-firefoux-critiqu/"
@@ -4407,7 +4407,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Boris, fils aîné de Balthus, veut succéder à son père à la tête des Firefoux de Feudala. Il tente d’écarter son frère Bob, très apprécié des villageois. Les deux frères finissent par s’unir lorsqu’ils découvrent les projets de Bobby.",
     "links": {
-      "histoire/dofus-monster-firefoux": "Dofus Monster — Firefoux"
+      "histoire/dofus-monster-firefoux": "Dofus Monster - Firefoux"
     },
     "sources": [
       "https://www.actusf.com/detail-d-un-article/firefoux"
@@ -4444,7 +4444,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Le Bouffon Rieur fait partie de la bande de criminels qui s’en prend à la famille Justice. Aux côtés du Docteur Kralamour, ses complices cherchent à atteindre le Chevalier Justice en enlevant Junior.",
     "links": {
       "histoire/justice": "Justice",
-      "histoire/wakfu-saison-2": "Wakfu — Saison 2",
+      "histoire/wakfu-saison-2": "Wakfu - Saison 2",
       "personnages/chevalier-justice": "Chevalier Justice"
     },
     "sources": [
@@ -4486,7 +4486,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Bowiknif se trouve dans la boutique de Kerubim lorsque Simone reçoit un télégramme réclamant le Décapiteur de Soiffard. Il s’associe à Bakstab pour voler le coffret et le revendre aux receleurs d’Astrub.",
     "links": {
-      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus — Aux trésors de Kerubim (romans)",
+      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus - Aux trésors de Kerubim (romans)",
       "personnages/kerubim-crepin": "Kerubim Crépin",
       "personnages/simone": "Simone"
     },
@@ -4588,7 +4588,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Bruno est un Firefoux et un ami de Bob. Après avoir surpris les projets de vengeance de Bobby, il libère Boris et rassemble les villageois pour démasquer le fantôme. Réconciliés, les deux frères confient à Bruno la direction de leur peuple.",
     "links": {
-      "histoire/dofus-monster-firefoux": "Dofus Monster — Firefoux"
+      "histoire/dofus-monster-firefoux": "Dofus Monster - Firefoux"
     },
     "sources": [
       "https://www.otakia.com/28360/produit/bd/dofus-monster-tome-4-firefoux-critiqu/"
@@ -4646,7 +4646,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Calben est un joueur du Real Boitar et un ancien coéquipier de Ruel Stroud. Avec Posho, il accueille chaleureusement l’Enutrof à l’Académie du Boufbowl, dix ans après son départ de l’équipe.",
     "links": {
-      "histoire/wakfu-saison-1": "Wakfu — Saison 1",
+      "histoire/wakfu-saison-1": "Wakfu - Saison 1",
       "personnages/ruel-stroud": "Ruel Stroud"
     },
     "sources": [
@@ -4797,7 +4797,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Cassis devait être le témoin du mariage de son meilleur ami Sho Bubu avec Mélo, gouverneure de l’île de Breta. Par jalousie, il enferme les deux fiancés dans des anneaux et prend la place de Mélo. La Confrérie du Tofu doit lui arracher son sceptre pour délivrer les prisonniers.",
     "links": {
-      "histoire/wakfu-saison-2": "Wakfu — Saison 2",
+      "histoire/wakfu-saison-2": "Wakfu - Saison 2",
       "personnages/sho-bubu": "Sho Bubu",
       "personnages/melo": "Mélo"
     },
@@ -4816,7 +4816,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Cerpolet est le grand-père de Percimol. Sous le masque de l’Épouvantail, il tenait autrefois tête aux brigands qui menaçaient les Flaqueux. Il raconte ses exploits à son petit-fils sans lui avouer qu’il en est le héros. Percimol finit par retrouver son masque et son marteau dans une grotte.",
     "links": {
-      "histoire/wakfu-heroes-percimol": "Wakfu Heroes — Percimol",
+      "histoire/wakfu-heroes-percimol": "Wakfu Heroes - Percimol",
       "personnages/percimol": "Percimol"
     },
     "sources": [
@@ -5040,7 +5040,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Chato Smisse O. Laffit est le patriarche de la famille de Roublards qui détient les affaires volées à la Confrérie du Tofu. Après l’intrusion de Yugo et de ses amis à l’anniversaire de sa petite-fille Peti, il comprend qu’ils reviendront chercher le reste de leur équipement.",
     "links": {
-      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "histoire/wakfu-romans": "Wakfu - Les romans",
       "personnages/yugo": "Yugo",
       "groupes/roublards": "Les Roublards"
     },
@@ -5241,7 +5241,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Chouquette est l’assistante du boulanger Ratafouine. Par amour pour son maître, elle sabote le travail de Xav afin de l’empêcher de remporter le concours de Chtibou. Ratafouine découvre la supercherie et lui ordonne de laisser son fils en paix.",
     "links": {
-      "histoire/wakfu-saison-1": "Wakfu — Saison 1",
+      "histoire/wakfu-saison-1": "Wakfu - Saison 1",
       "personnages/xav-le-boulanger": "Xav le Boulanger"
     },
     "sources": [
@@ -5387,7 +5387,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Le comte Savergne enlève des villageois pour les soumettre à ses expériences. Le roi Clustus envoie Issering le Bricoleur mettre fin à ces atrocités. Après avoir tué le comte, Issering découvre ses cinq enfants, Nuage, Feuille, Goutte, Flamme et Ténèbre, et décide de les élever avec son fils Babalu.",
     "links": {
-      "histoire/dofus-monster-chevalier-noir": "Dofus Monster — Le Chevalier Noir",
+      "histoire/dofus-monster-chevalier-noir": "Dofus Monster - Le Chevalier Noir",
       "personnages/chevalier-nuage": "Chevalier Nuage",
       "groupes/chevaliers-tourmenteurs": "Chevaliers tourmenteurs",
       "personnages/chevalier-feuille": "Chevalier Feuille",
@@ -5540,7 +5540,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Daïgoro apprend le Pandawushu auprès de Zatoïshwan, légendaire maître pandawa. Les combattants qui souhaitent se mesurer au disciple le retrouvent sur une petite île au large de Pandala.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "histoire/dofus-monster-zatoishwan": "Dofus Monster — Zatoïshwan",
+      "histoire/dofus-monster-zatoishwan": "Dofus Monster - Zatoïshwan",
       "regions/pandala": "Pandala"
     },
     "sources": [
@@ -5780,7 +5780,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Dida commande la septième compagnie envoyée à la recherche de Brumen Tinctorias. Avec Flake et Luke, elle interroge les clients de l’auberge d’Ombris Urticante. Elle comprend que Tassa Ivy protège le fugitif, mais découvre trop tard que Brumen a empoisonné ses hommes.",
     "links": {
-      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster — Brumen Tinctorias",
+      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster - Brumen Tinctorias",
       "personnages/brumen-tinctorias": "Brumen Tinctorias"
     },
     "sources": [
@@ -6054,7 +6054,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "histoire/dofus-mmo": "DOFUS",
       "regions/cania": "Plaines de Cania",
       "personnages/nomekop": "Nomekop",
-      "histoire/dofus-monster-nomekop": "Dofus Monster — Nomekop",
+      "histoire/dofus-monster-nomekop": "Dofus Monster - Nomekop",
       "groupes/sacrieurs": "Les Sacrieurs",
       "personnages/lethaline-sigisbul": "Léthaline Sigisbul",
       "personnages/minuit": "Minuit"
@@ -6155,7 +6155,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Eladed est l’architecte du labyrinthe que traverse l’aventurier dans Le Fil pourpre, au cours de sa recherche du Dofus Pourpre. Son nom se lit à l’envers comme celui de Dédale.",
     "links": {
-      "histoire/dofus-livres-jeux": "Dofus — Vous êtes maître du récit"
+      "histoire/dofus-livres-jeux": "Dofus - Vous êtes maître du récit"
     },
     "sources": [
       "https://www.otakia.com/61516/produit/les-livres/livres/dofus-tome-2-le-fil-pourpre-critique-test-analyse-anecdotes/"
@@ -6172,7 +6172,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Elina est la mère de Silas. Elle s’interpose lorsque Baajah pousse trop loin l’entraînement de leur fils. Surpris en pleine dispute par un loup-garou, les deux parents perdent la vie en protégeant le jeune Sacrieur.",
     "links": {
-      "histoire/wakfu-les-larmes-de-sang": "Wakfu — Les Larmes de sang",
+      "histoire/wakfu-les-larmes-de-sang": "Wakfu - Les Larmes de sang",
       "personnages/silas": "Silas"
     },
     "sources": [
@@ -6211,7 +6211,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Elvie est l’une des épouses de Goultard. Avec Azra et Kiki, elle forme le trio de sorcières que l’on appelle les Sœurs Sombres. Les trois sœurs partagent le même sort et périssent ensemble.",
     "links": {
-      "histoire/dofus-manga": "Dofus — Manga",
+      "histoire/dofus-manga": "Dofus - Manga",
       "personnages/goultard": "Goultard"
     },
     "sources": [
@@ -6275,7 +6275,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Enias est le jeune homme dont la Sadida Feuille est amoureuse. Lorsqu’il frappe le Chêne Mou de son épée, la colère de l’arbre se retourne contre les villageois. Feuille retrouve Enias parmi les victimes changées en Abraknydes et devient sa gardienne.",
     "links": {
-      "histoire/dofus-monster-chene-mou": "Dofus Monster — Le Chêne Mou",
+      "histoire/dofus-monster-chene-mou": "Dofus Monster - Le Chêne Mou",
       "personnages/chene-mou": "Chêne Mou"
     },
     "sources": [
@@ -6380,7 +6380,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "histoire/dofus-mmo": "DOFUS",
       "regions/cania": "Plaines de Cania",
       "personnages/nomekop": "Nomekop",
-      "histoire/dofus-monster-nomekop": "Dofus Monster — Nomekop",
+      "histoire/dofus-monster-nomekop": "Dofus Monster - Nomekop",
       "groupes/iops": "Les Iops",
       "personnages/lethaline-sigisbul": "Léthaline Sigisbul",
       "personnages/minuit": "Minuit"
@@ -6519,7 +6519,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Ewesson Smisse est le père de Vil Smisse. D’abord boulanger à Bonta, il rejoint les Roublards sous l’influence de son fils. Sa bande tente de dérober à Ulette Tayme l’argent qu’elle vient de gagner au poker, mais Dodge intervient pour la défendre.",
     "links": {
-      "histoire/dofus-manga": "Dofus — Manga",
+      "histoire/dofus-manga": "Dofus - Manga",
       "personnages/vil-smisse": "Vil Smisse",
       "personnages/dodge": "Dodge",
       "groupes/roublards": "Les Roublards"
@@ -6654,7 +6654,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Fedora Stetson achète le coffret du Décapiteur de Soiffard aux enchères des receleurs d’Astrub. Le Roublard surprend Joris en train de le lui reprendre. Apprenant que Kerubim, le sauveur de ses deux tantes, est en danger, il cède le coffret au garçon.",
     "links": {
-      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus — Aux trésors de Kerubim (romans)",
+      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus - Aux trésors de Kerubim (romans)",
       "personnages/joris-jurgen": "Joris Jurgen",
       "personnages/kerubim-crepin": "Kerubim Crépin",
       "groupes/roublards": "Les Roublards"
@@ -6735,7 +6735,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Ami d’enfance de Brumen Tinctorias, Féruor Mithridate raconte à Dida comment le jeune alchimiste soignait déjà de nombreuses maladies. Il se souvient du départ de Brumen pour les Landes de Sidimote après la mort de sa bien-aimée Sacha.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster — Brumen Tinctorias",
+      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster - Brumen Tinctorias",
       "personnages/brumen-tinctorias": "Brumen Tinctorias",
       "regions/landes-sidimote": "Landes de Sidimote"
     },
@@ -6761,7 +6761,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Feuille est une jeune Sadida que le Chêne Mou sauve de la noyade en s’arrachant au sol. Ignorant ce qu’il a fait pour elle, elle le choisit comme arbre à protéger et lui confectionne une poupée ornée du Rubis Fertile. Leur amitié se brise lorsque l’arbre découvre ses sentiments pour Enias.",
     "links": {
-      "histoire/dofus-monster-chene-mou": "Dofus Monster — Le Chêne Mou",
+      "histoire/dofus-monster-chene-mou": "Dofus Monster - Le Chêne Mou",
       "personnages/chene-mou": "Chêne Mou",
       "groupes/sadidas": "Les Sadidas"
     },
@@ -6777,7 +6777,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Flake accompagne Dida et Luke dans la septième compagnie envoyée à la recherche de Brumen Tinctorias. À l’auberge d’Ombris Urticante, les trois soldats interrogent les témoins qui ont croisé la route de l’alchimiste.",
     "links": {
-      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster — Brumen Tinctorias",
+      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster - Brumen Tinctorias",
       "personnages/brumen-tinctorias": "Brumen Tinctorias"
     },
     "sources": [
@@ -6872,7 +6872,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Fuli est un camarade de Pym Eoliath et de Wendy à l’école de Grilembore. Lorsque Pym revient de l’Hormonde et tente de raconter ses aventures à ses amis, Fuli et Wendy ont bien du mal à le croire.",
     "links": {
-      "histoire/dofus-arena-manga": "DOFUS Arena — Manga",
+      "histoire/dofus-arena-manga": "DOFUS Arena - Manga",
       "personnages/pym-eoliath": "Pym Eoliath"
     },
     "sources": [
@@ -6891,7 +6891,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Furye, la sorcière des mers, est la fille de Mériana et de Bethel Akarna. Dans le livre-jeu Les Larmes turquoise, elle enlève sa mère pour la sacrifier et rendre un corps au dragon Bolgrot. Dans DOFUS, Mériana fait réunir les quatre totems des Gardiennes d’Amakna pour délivrer l’âme de sa fille de l’emprise du dragon.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "histoire/dofus-livres-jeux": "Dofus — Vous êtes maître du récit",
+      "histoire/dofus-livres-jeux": "Dofus - Vous êtes maître du récit",
       "personnages/meriana": "Mériana",
       "personnages/bolgrot": "Bolgrot",
       "personnages/bethel-akarna": "Bethel Akarna",
@@ -7012,7 +7012,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "histoire/dofus-mmo": "DOFUS",
       "regions/frigost": "Frigost",
       "regions/ile-minotoror": "Île du Minotoror",
-      "histoire/dofus-livres-jeux": "Dofus — Vous êtes maître du récit"
+      "histoire/dofus-livres-jeux": "Dofus - Vous êtes maître du récit"
     },
     "sources": [
       "https://www.dofuspourlesnoobs.com/le-pouvoir-derriegravere-le-trocircne.html",
@@ -7087,7 +7087,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Ghimgan partage la captivité de Nomekop, d’Eratz et d’Edasse chez les Chafers. Mortellement blessé pendant leur évasion, il est porté sur une civière par ses trois amis. Sur sa tombe, ils se jurent de toujours se protéger les uns les autres.",
     "links": {
-      "histoire/dofus-monster-nomekop": "Dofus Monster — Nomekop",
+      "histoire/dofus-monster-nomekop": "Dofus Monster - Nomekop",
       "personnages/nomekop": "Nomekop",
       "personnages/lethaline-sigisbul": "Léthaline Sigisbul",
       "personnages/minuit": "Minuit"
@@ -7143,7 +7143,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Goldum possède un anneau qui transforme en or tout ce qu’il touche. Après le naufrage de son navire sous le poids du métal, cet Enutrof vit seul sur une île peuplée de statues. Il épargne Ruel pour avoir enfin quelqu’un à qui raconter ce qui est arrivé à son équipage.",
     "links": {
-      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "histoire/wakfu-romans": "Wakfu - Les romans",
       "personnages/ruel-stroud": "Ruel Stroud"
     },
     "sources": [
@@ -7159,7 +7159,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Grand Corps Petit est un chanteur qui participe à la Barde Academy, le concours organisé par Phil Harmonic à l’Auberge du Chaos. Ruel Stroud y enquête sur une série de vols de voix parmi les artistes.",
     "links": {
-      "histoire/wakfu-saison-2": "Wakfu — Saison 2",
+      "histoire/wakfu-saison-2": "Wakfu - Saison 2",
       "personnages/ruel-stroud": "Ruel Stroud"
     },
     "sources": [
@@ -7255,7 +7255,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Gregretine est la poupée préférée du Sadida Swen Flowa. Égarée après un combat contre les soldats de Brâkmar, elle est recueillie par Bruménie. En la rapportant à son maître, les deux Eniripsas rencontrent le gardien des fleurs qu’ils recherchent.",
     "links": {
-      "histoire/dofus-les-mains-eniripsa": "Dofus Quest — Les Mains d’Eniripsa",
+      "histoire/dofus-les-mains-eniripsa": "Dofus Quest - Les Mains d’Eniripsa",
       "personnages/brumenie": "Bruménie",
       "personnages/elexter": "Elexter",
       "personnages/swen-flowa": "Swen Flowa"
@@ -7550,7 +7550,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Hans dirige une troupe de théâtre itinérante dont un membre disparaît à chaque étape. Sa femme Perrotine est la première à manquer à l’appel. Resté seul avec son fils Hansen, Hans confie ses inquiétudes à Yugo puis participe au sauvetage d’Amalia.",
     "links": {
-      "histoire/wakfu-la-serie-bd": "Wakfu — La série BD",
+      "histoire/wakfu-la-serie-bd": "Wakfu - La série BD",
       "personnages/yugo": "Yugo",
       "personnages/amalia-sheran-sharm": "Amalia Sheran Sharm"
     },
@@ -7571,7 +7571,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Hansen est le fils de Hans et de Perrotine. Il reste avec son père au sein de la troupe itinérante lorsque sa mère disparaît, peu avant que d’autres artistes ne connaissent le même sort.",
     "links": {
-      "histoire/wakfu-la-serie-bd": "Wakfu — La série BD"
+      "histoire/wakfu-la-serie-bd": "Wakfu - La série BD"
     },
     "sources": [
       "https://www.otakia.com/56366/produit/bd/wakfu-tome-5-le-theatre-maudit-critique-analyse-resume-anecdotes/"
@@ -7630,7 +7630,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Hector est le Craqueleur qui garde la maison de Don Groléone. Ali Grothor réussit à le vaincre en prenant la demeure d’assaut, mais perd ses précieuses Lunettes Trois Dés au cours de l’affrontement.",
     "links": {
-      "histoire/dofus-monster-sphincter-cell": "Dofus Monster — Sphincter Cell"
+      "histoire/dofus-monster-sphincter-cell": "Dofus Monster - Sphincter Cell"
     },
     "sources": [
       "https://www.otakia.com/56305/produit/bd/dofus-monster-tome-10-sphincter-cell-critique-analyse-test-resume/"
@@ -7778,7 +7778,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Homar Chérif réduit Ulette Tayme en esclavage après l’avoir gagnée au jeu face à Dodge. Il organise une course de Dragokart à laquelle l’Écaflip participe avec Vald pour tenter de la libérer. Lors de la réception qui suit, Homar empoisonne ses invités et accuse Dodge du meurtre d’Ulette et de Vald.",
     "links": {
-      "histoire/dofus-manga": "Dofus — Manga",
+      "histoire/dofus-manga": "Dofus - Manga",
       "personnages/dodge": "Dodge",
       "personnages/ignemikhal": "Ignemikhal"
     },
@@ -8284,7 +8284,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Le juge Rouflaquette siège au tribunal de Brâkmar lors du procès de Kriss la Krass. Pour sauver le Boufbowleur, Yugo propose de régler l’affaire sur le terrain, face à la meilleure équipe de la cité.",
     "links": {
-      "histoire/wakfu-saison-2": "Wakfu — Saison 2",
+      "histoire/wakfu-saison-2": "Wakfu - Saison 2",
       "personnages/kriss-la-krass": "Kriss la Krass",
       "personnages/yugo": "Yugo"
     },
@@ -8341,8 +8341,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Justice Senior porte le titre de Chevalier Justice avant de le transmettre à son fils. Longtemps accaparé par ses missions, il entreprend de former Junior après que celui-ci l’a sauvé du Docteur Kralamour. Il est aussi le gardien d’Anathar, le Shushu emprisonné dans sa cape.",
     "links": {
       "histoire/justice": "Justice",
-      "histoire/wakfu-saison-2": "Wakfu — Saison 2",
-      "histoire/wakfu-manga": "Wakfu — Manga",
+      "histoire/wakfu-saison-2": "Wakfu - Saison 2",
+      "histoire/wakfu-manga": "Wakfu - Manga",
       "personnages/chevalier-justice": "Chevalier Justice",
       "personnages/anathar": "Anathar"
     },
@@ -8382,7 +8382,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Kamaroti est un ténor qui participe à la Barde Academy, le concours de chant organisé par Phil Harmonic. Victime du Voleur de Voix, il se retrouve affublé d’une voix enfantine qui n’a plus rien de celle que connaît son public.",
     "links": {
-      "histoire/wakfu-saison-2": "Wakfu — Saison 2"
+      "histoire/wakfu-saison-2": "Wakfu - Saison 2"
     },
     "sources": [
       "https://www.otakia.com/36505/produit/serie-tv/serie-tv-danimation/wakfu-s2-episode-14-ep-41-le-voleur-de-voix-resume-anecdotes/"
@@ -8439,7 +8439,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Kaponor est un marin de Tenoklok. Moon lui dérobe les clefs de sa cage et profite de l’occasion pour s’évader.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "histoire/dofus-monster-moon": "Dofus Monster — Moon",
+      "histoire/dofus-monster-moon": "Dofus Monster - Moon",
       "regions/ile-moon": "Île de Moon",
       "personnages/moon": "Moon"
     },
@@ -8462,7 +8462,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Humilié à chaque concours d’armes de Krapahupat, Karail tente de reproduire les masques magiques qu’il a découverts dans la montagne. Il meurt sans avoir réussi à en fabriquer un seul. Ses trois fils reprennent ses recherches, et le plus jeune, Razad, parvient à créer les masques que portent les Zobals.",
     "links": {
-      "histoire/dofus-manga": "Dofus — Manga",
+      "histoire/dofus-manga": "Dofus - Manga",
       "groupes/zobals": "Les Zobals"
     },
     "sources": [
@@ -8546,7 +8546,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Kerosho est un Shushu dont le souffle de feu pourrait alimenter la locomotive des Chevaliers Justice. Pour obtenir son aide, il faut d’abord le vaincre dans l’arène. Tristepin cède sa place à Adamaï, et le Shushu se réjouit de pouvoir enfin se mesurer à un dragon.",
     "links": {
-      "histoire/wakfu-manga": "Wakfu — Manga",
+      "histoire/wakfu-manga": "Wakfu - Manga",
       "personnages/tristepin": "Tristepin de Percedal",
       "personnages/adamai": "Adamaï",
       "personnages/jiva": "Jiva"
@@ -8623,7 +8623,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Kiki est une sorcière et l’une des trois Sœurs Sombres. Elle partage avec ses sœurs Azra et Elvie la vie de Goultard. Toutes trois sont tuées au cours des aventures du guerrier et de ses compagnons.",
     "links": {
-      "histoire/dofus-manga": "Dofus — Manga",
+      "histoire/dofus-manga": "Dofus - Manga",
       "personnages/goultard": "Goultard"
     },
     "sources": [
@@ -8663,7 +8663,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Fille de Riga, le chef de Quézaquo, Kira se méfie du marchand qui vend de l’eau au village depuis la disparition des Gélutins. Avec l’aide de Yugo, elle remonte la piste de Robber Smisse. Capturée avec Amalia, elle découvre comment le Roublard exploite les créatures disparues.",
     "links": {
-      "histoire/wakfu-la-serie-bd": "Wakfu — La série BD",
+      "histoire/wakfu-la-serie-bd": "Wakfu - La série BD",
       "personnages/yugo": "Yugo",
       "personnages/amalia-sheran-sharm": "Amalia Sheran Sharm",
       "personnages/robber-smisse": "Robber Smisse"
@@ -8930,7 +8930,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Lady Glagla est une chanteuse blonde qui se produit à la Barde Academy. Comme ses concurrents, elle doit affronter la menace du Voleur de Voix, décidé à saboter le concours de Phil Harmonic.",
     "links": {
-      "histoire/wakfu-saison-2": "Wakfu — Saison 2"
+      "histoire/wakfu-saison-2": "Wakfu - Saison 2"
     },
     "sources": [
       "https://www.otakia.com/36505/produit/serie-tv/serie-tv-danimation/wakfu-s2-episode-14-ep-41-le-voleur-de-voix-resume-anecdotes/"
@@ -9017,7 +9017,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Lamitijaine est une Crâ que Kerubim arrête alors qu’il assure la garde de Port Alamouche. Son compagnon, le pirate Bash Squale, exige sa libération. Tous deux profitent de la confusion du combat pour s’enfuir.",
     "links": {
-      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus — Aux trésors de Kerubim (romans)",
+      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus - Aux trésors de Kerubim (romans)",
       "personnages/kerubim-crepin": "Kerubim Crépin",
       "groupes/cras": "Les Crâs"
     },
@@ -9467,7 +9467,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Loutonis est une soigneuse capable de ramener les morts à la vie. Elle rejoint Jeanjean, Pedili et le chien fantôme à la recherche de l’île de Lorose. Parmi ses compagnons de route figurent aussi un Sacrieur qui a peur du sang et un Enutrof qui prône le partage des richesses.",
     "links": {
-      "histoire/wakfu-ile-de-lorose": "Wakfu Nébuleuse — L’Île de Lorose",
+      "histoire/wakfu-ile-de-lorose": "Wakfu Nébuleuse - L’Île de Lorose",
       "personnages/jeanjean": "Jeanjean",
       "personnages/pedili": "Pedili"
     },
@@ -9507,7 +9507,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Luke est l’un des soldats de la septième compagnie envoyée sur les traces de Brumen Tinctorias. Il accompagne Dida et Flake à l’auberge d’Ombris Urticante, où les témoignages des clients leur révèlent le passé du fugitif.",
     "links": {
-      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster — Brumen Tinctorias",
+      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster - Brumen Tinctorias",
       "personnages/brumen-tinctorias": "Brumen Tinctorias"
     },
     "sources": [
@@ -9522,7 +9522,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Après l’inondation du terrier des Wabbits, Lulé est choisi pour guider les survivants vers de nouvelles terres. La prophétie lui promet le titre de Wa Wabbit. Un rival qui en connaît les étapes l’assassine avant son couronnement et s’empare de la panoplie royale.",
     "links": {
-      "histoire/dofus-monster-wa-wabbit": "Dofus Monster — Wa Wabbit",
+      "histoire/dofus-monster-wa-wabbit": "Dofus Monster - Wa Wabbit",
       "personnages/wa-wabbit": "Wa Wabbit"
     },
     "sources": [
@@ -9558,7 +9558,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Lysse est l’épouse d’Issering le Bricoleur et la mère de Babalu. Elle accueille sous son toit les cinq enfants du comte Savergne. Avant de mourir, elle adresse ses derniers mots à son mari et à Babalu, laissant ses fils adoptifs se croire rejetés.",
     "links": {
-      "histoire/dofus-monster-chevalier-noir": "Dofus Monster — Le Chevalier Noir",
+      "histoire/dofus-monster-chevalier-noir": "Dofus Monster - Le Chevalier Noir",
       "groupes/chevaliers-tourmenteurs": "Chevaliers tourmenteurs",
       "personnages/chevalier-tenebres": "Chevalier Ténèbres"
     },
@@ -9880,7 +9880,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Écho confie au fantôme de Malec la tâche de guider Ogrest vers les six Dofus Primordiaux. Muni d’un carnet pour orienter leurs recherches, Malec voyage aux côtés de celui qu’il croit responsable de sa mort. Les souvenirs de l’ogre s’accordent mal avec les récits des massacres qu’on lui attribue.",
     "links": {
-      "histoire/ogrest-episodes-36-a-43": "Ogrest — Épisodes 36 à 43",
+      "histoire/ogrest-episodes-36-a-43": "Ogrest - Épisodes 36 à 43",
       "personnages/ogrest": "Ogrest"
     },
     "sources": [
@@ -9985,7 +9985,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Marie Jean est un chanteur sadida qui interprète du reggae. À la Barde Academy, il partage l’affiche avec des artistes aussi différents que le ténor Kamaroti et le chanteur de metal Pandallica.",
     "links": {
-      "histoire/wakfu-saison-2": "Wakfu — Saison 2"
+      "histoire/wakfu-saison-2": "Wakfu - Saison 2"
     },
     "sources": [
       "https://www.otakia.com/36505/produit/serie-tv/serie-tv-danimation/wakfu-s2-episode-14-ep-41-le-voleur-de-voix-resume-anecdotes/"
@@ -10297,7 +10297,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Messer Smisse organise la vente aux enchères du Havre-Sac volé à Ruel pour attirer la Confrérie du Tofu dans un piège. Il reconnaît les aventuriers sous leurs déguisements et neutralise les pouvoirs de Yugo à l’aide d’une bague, privant le groupe de son moyen de fuite habituel.",
     "links": {
-      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "histoire/wakfu-romans": "Wakfu - Les romans",
       "personnages/ruel-stroud": "Ruel Stroud",
       "groupes/roublards": "Les Roublards",
       "personnages/yugo": "Yugo"
@@ -10591,7 +10591,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Mufasa est un jeune Iop qui se lie d’amitié avec Silas en défendant Naïma. Il veut venger ses parents, tués par un monstre. Lorsque le Shushu de l’épée familiale prend possession de son frère Apifaice, Mufasa croit reconnaître la créature qu’il traque et se jette sur elle.",
     "links": {
-      "histoire/wakfu-les-larmes-de-sang": "Wakfu — Les Larmes de sang",
+      "histoire/wakfu-les-larmes-de-sang": "Wakfu - Les Larmes de sang",
       "groupes/iops": "Les Iops",
       "personnages/naima": "Naïma",
       "personnages/silas": "Silas"
@@ -10956,7 +10956,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Nubila est une métamorphe qui se fait passer pour une naufragée afin de monter à bord du navire de Yugo. Elle prend les traits de Ruel pour détourner le bateau. Le pirate Skwal Bator retient son frère Pleydo en otage et l’oblige à lui livrer des équipages entiers.",
     "links": {
-      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "histoire/wakfu-romans": "Wakfu - Les romans",
       "personnages/yugo": "Yugo",
       "personnages/ruel-stroud": "Ruel Stroud"
     },
@@ -11181,7 +11181,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Oskar Khas est le fantôme d’un voleur mort dans un piège. Il erre près du rocher du Phénix, à Incarnam, sans parvenir à se réincarner. Dans Les Vents d’émeraude, il aide une recrue de la milice des Kerubims à tenir tête au Dark Vlad pendant que Mériana prépare son invocation. Dans Le Fil pourpre, il peut même combattre aux côtés de son compagnon.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "histoire/dofus-livres-jeux": "Dofus — Vous êtes maître du récit",
+      "histoire/dofus-livres-jeux": "Dofus - Vous êtes maître du récit",
       "regions/incarnam": "Incarnam",
       "personnages/dark-vlad": "Dark Vlad",
       "personnages/meriana": "Mériana",
@@ -11234,7 +11234,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Ossa Tur est un dresseur Osamodas qui sait hypnotiser les animaux. Kerubim découvre que son fouet agit aussi sur les humains lorsque le dompteur force le guichetier d’une banque à lui remettre l’argent de la caisse. Ossa Tur cache ensuite le butin dans la roulotte de Lou pour la faire accuser.",
     "links": {
-      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus — Aux trésors de Kerubim (romans)",
+      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus - Aux trésors de Kerubim (romans)",
       "personnages/kerubim-crepin": "Kerubim Crépin",
       "groupes/osamodas": "Les Osamodas"
     },
@@ -11337,7 +11337,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Pandallica est un chanteur de heavy metal reconnaissable au maquillage qui couvre son visage. Il monte sur scène à la Barde Academy, le concours de chant où Ruel enquête sur de mystérieux vols de voix.",
     "links": {
-      "histoire/wakfu-saison-2": "Wakfu — Saison 2",
+      "histoire/wakfu-saison-2": "Wakfu - Saison 2",
       "personnages/ruel-stroud": "Ruel Stroud"
     },
     "sources": [
@@ -11380,7 +11380,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Pandélé Hoécour indique à Kerubim et à Indie comment maîtriser les Kanaïs qui envahissent Astrub. Il les envoie chercher au musée l’Appeau Long, une flûte magique dont Ossa Tur s’est autrefois servi pour envoûter des rats.",
     "links": {
-      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus — Aux trésors de Kerubim (romans)",
+      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus - Aux trésors de Kerubim (romans)",
       "personnages/kerubim-crepin": "Kerubim Crépin"
     },
     "sources": [
@@ -11672,7 +11672,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Perrotine est la première artiste à disparaître de la troupe de théâtre dirigée par son mari Hans. À Bonta, elle a acheté un masque de Zobal censé stimuler son imagination. Sous son emprise, elle perd sa personnalité et enlève à son tour ses compagnons de scène.",
     "links": {
-      "histoire/wakfu-la-serie-bd": "Wakfu — La série BD"
+      "histoire/wakfu-la-serie-bd": "Wakfu - La série BD"
     },
     "sources": [
       "https://www.otakia.com/56366/produit/bd/wakfu-tome-5-le-theatre-maudit-critique-analyse-resume-anecdotes/"
@@ -11704,7 +11704,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Peti est la petite-fille de Chato Smisse O. Laffit. Pour entrer au château des Roublards, Yugo et ses compagnons se font engager comme artistes à sa fête d’anniversaire. Amalia profite du spectacle pour retrouver sa poupée.",
     "links": {
-      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "histoire/wakfu-romans": "Wakfu - Les romans",
       "personnages/yugo": "Yugo",
       "personnages/amalia-sheran-sharm": "Amalia Sheran Sharm"
     },
@@ -11779,8 +11779,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Pili est un Sacrieur et le frère de Lupa. Lorsque leur famille tente de quitter le château du comte Harebourg à Frigost, il s’interpose entre le Xélor et sa sœur. Il meurt en la protégeant. Lupa crève un œil au comte avant de fuir avec les survivants.",
     "links": {
-      "histoire/ogrest-episodes-25-a-35": "Ogrest — Épisodes 25 à 35",
-      "histoire/ogrest-episodes-36-a-43": "Ogrest — Épisodes 36 à 43",
+      "histoire/ogrest-episodes-25-a-35": "Ogrest - Épisodes 25 à 35",
+      "histoire/ogrest-episodes-36-a-43": "Ogrest - Épisodes 36 à 43",
       "personnages/lupa": "Lupa",
       "regions/frigost": "Frigost",
       "personnages/comte-harebourg": "Comte Harebourg",
@@ -11847,7 +11847,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Pleydo partage avec sa sœur Nubila le pouvoir de changer d’apparence. Le pirate Skwal Bator le garde en otage pour contraindre la jeune femme à lui livrer des navires. Libéré par Yugo, Pleydo prend la forme d’un Trool et sème la panique parmi les pirates.",
     "links": {
-      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "histoire/wakfu-romans": "Wakfu - Les romans",
       "personnages/yugo": "Yugo"
     },
     "sources": [
@@ -11883,7 +11883,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Porkassa accueille Kerubim dans sa famille, puis l’aide à échapper aux Porkass en lui procurant une Dragodinde. Lorsque l’Écaflip réclame sa récompense, elle lui apprend qu’au village la bouse de Bouftou séchée tient lieu de monnaie.",
     "links": {
-      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus — Aux trésors de Kerubim (romans)",
+      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus - Aux trésors de Kerubim (romans)",
       "personnages/kerubim-crepin": "Kerubim Crépin"
     },
     "sources": [
@@ -11901,7 +11901,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Porképic est le petit frère de Porkassa. Il a laissé tomber son canard en jouet dans le puits sacré du village. Personne n’a le droit d’y descendre, et ses larmes poussent Kerubim à chercher un moyen de récupérer le jouet.",
     "links": {
-      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus — Aux trésors de Kerubim (romans)",
+      "histoire/dofus-aux-tresors-kerubim-romans": "Dofus - Aux trésors de Kerubim (romans)",
       "personnages/kerubim-crepin": "Kerubim Crépin"
     },
     "sources": [
@@ -11916,7 +11916,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Posho faisait partie du Real Boitar à l’époque où Ruel Stroud jouait encore au Boufbowl. À l’inverse de leur capitaine Tolot, Posho et Calben se réjouissent de retrouver leur ancien coéquipier à l’Académie.",
     "links": {
-      "histoire/wakfu-saison-1": "Wakfu — Saison 1",
+      "histoire/wakfu-saison-1": "Wakfu - Saison 1",
       "personnages/ruel-stroud": "Ruel Stroud"
     },
     "sources": [
@@ -12174,9 +12174,9 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "À Bonta, Ramona propose à Ogrest de le conduire à Frigost s’il accepte de s’entraîner sous sa direction. Elle y présente son champion à la Fratrie des Oubliés. Le casque qu’elle lui prépare plus tard altère sa perception des combats au point qu’il ignore les ravages qu’il cause.",
     "links": {
-      "histoire/ogrest-episodes-9-a-24": "Ogrest — Épisodes 9 à 24",
-      "histoire/ogrest-episodes-25-a-35": "Ogrest — Épisodes 25 à 35",
-      "histoire/ogrest-episodes-36-a-43": "Ogrest — Épisodes 36 à 43",
+      "histoire/ogrest-episodes-9-a-24": "Ogrest - Épisodes 9 à 24",
+      "histoire/ogrest-episodes-25-a-35": "Ogrest - Épisodes 25 à 35",
+      "histoire/ogrest-episodes-36-a-43": "Ogrest - Épisodes 36 à 43",
       "personnages/ogrest": "Ogrest",
       "groupes/fratrie-des-oublies": "La Fratrie des Oubliés"
     },
@@ -12211,7 +12211,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Ratafouine, père de Xav, remporte depuis des années le concours de pain de Chtibou. Lorsque le travail de son fils est saboté, Xav le soupçonne de vouloir écarter un rival. Ratafouine découvre que son assistante Chouquette a agi par amour pour lui et lui ordonne de cesser ses attaques.",
     "links": {
-      "histoire/wakfu-saison-1": "Wakfu — Saison 1",
+      "histoire/wakfu-saison-1": "Wakfu - Saison 1",
       "personnages/xav-le-boulanger": "Xav le Boulanger"
     },
     "sources": [
@@ -12419,7 +12419,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Riga est le chef du village de Quézaquo et le père de Kira. Malgré la pénurie qui sévit depuis la disparition des Gélutins, il offre à boire à la Confrérie du Tofu. Les habitants dépendent désormais de l’eau vendue par les Roublards de Robber Smisse.",
     "links": {
-      "histoire/wakfu-la-serie-bd": "Wakfu — La série BD",
+      "histoire/wakfu-la-serie-bd": "Wakfu - La série BD",
       "personnages/robber-smisse": "Robber Smisse"
     },
     "sources": [
@@ -12574,7 +12574,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Rokko est le frère d’Anemia et le rival de Nomekop à l’Écathlon. Alors que les deux Écaflips s’affrontent sur une passerelle, le poison versé dans la boisson de Nomekop fait effet. Eratz intervient pour empêcher Rokko d’achever son adversaire et le précipite dans le vide.",
     "links": {
-      "histoire/dofus-monster-nomekop": "Dofus Monster — Nomekop",
+      "histoire/dofus-monster-nomekop": "Dofus Monster - Nomekop",
       "personnages/nomekop": "Nomekop",
       "groupes/ecaflips": "Les Ecaflips"
     },
@@ -12708,7 +12708,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Sacha est une jeune Iop dont Brumen Tinctorias est amoureux. Envoyée en première ligne avec d’autres recrues par le général Rish Claymore, elle meurt au combat. Brumen quitte alors les siens pour chercher dans les landes de Sidimote la Manolia, une fleur qui rendrait la vie aux morts.",
     "links": {
-      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster — Brumen Tinctorias",
+      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster - Brumen Tinctorias",
       "personnages/brumen-tinctorias": "Brumen Tinctorias",
       "groupes/iops": "Les Iops",
       "regions/landes-sidimote": "Landes de Sidimote"
@@ -12889,7 +12889,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Shanon Stone est une diva que Ruel Stroud interroge pendant son enquête sur les vols de voix. Elle fait partie des artistes réunis à Macheville pour la Barde Academy, aux côtés de Kamaroti et de Lady Glagla.",
     "links": {
-      "histoire/wakfu-saison-2": "Wakfu — Saison 2",
+      "histoire/wakfu-saison-2": "Wakfu - Saison 2",
       "personnages/ruel-stroud": "Ruel Stroud"
     },
     "sources": [
@@ -12926,7 +12926,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Banni par les Fécas de son village, Shilactived devient le chef des Dredloks. Pour se venger, il invente le culte de Gingerbrède. Ses pâtisseries engraissent les villageois que les Dredloks attirent ensuite dans leurs galeries pour les dévorer.",
     "links": {
-      "histoire/wakfu-romans": "Wakfu — Les romans"
+      "histoire/wakfu-romans": "Wakfu - Les romans"
     },
     "sources": [
       "https://www.otakia.com/66741/produit/les-livres/livres/roman-wakfu-tome-8-ile-de-gingerbrede-critique-analyse-test-resume/",
@@ -12944,7 +12944,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Shildofdrime est le seul villageois assez lourd pour faire basculer la balance lors de la pesée rituelle de Gingerbrède. Persuadé d’avoir gagné le privilège de servir son dieu, il descend sous terre, où Yugo le sauve de la marmite des Dredloks.",
     "links": {
-      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "histoire/wakfu-romans": "Wakfu - Les romans",
       "personnages/yugo": "Yugo"
     },
     "sources": [
@@ -12992,7 +12992,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Shwarz Smisse s’empare de Rubilax lorsque sa famille dérobe les affaires de la Confrérie du Tofu. Tristepin tente de lui reprendre son arme à la fête de Peti. Lors d’un autre affrontement, Rubilax retient lui-même le bras du Roublard au moment où il s’apprête à frapper Tristepin.",
     "links": {
-      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "histoire/wakfu-romans": "Wakfu - Les romans",
       "personnages/rubilax": "Rubilax",
       "personnages/tristepin": "Tristepin de Percedal",
       "groupes/roublards": "Les Roublards"
@@ -13072,7 +13072,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Skwal Bator est un chef pirate qui retient Pleydo en otage. Sous la menace, Nubila, la sœur du prisonnier, utilise ses dons de métamorphe pour détourner les navires. Les compagnons de Yugo retournent le piège contre le pirate en soulevant les captifs de son bateau-prison.",
     "links": {
-      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "histoire/wakfu-romans": "Wakfu - Les romans",
       "personnages/yugo": "Yugo"
     },
     "sources": [
@@ -13125,7 +13125,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Sonian a fondé une école de Roublards, le Sonian Smisse Institut. Appelé à la rescousse par les Smisse, il leur apporte une potion d’invisibilité. La famille peut ainsi tendre une embuscade aux compagnons de Tristepin venus reprendre Rubilax à Shwarz.",
     "links": {
-      "histoire/wakfu-romans": "Wakfu — Les romans",
+      "histoire/wakfu-romans": "Wakfu - Les romans",
       "personnages/tristepin": "Tristepin de Percedal",
       "personnages/rubilax": "Rubilax",
       "groupes/roublards": "Les Roublards"
@@ -13377,7 +13377,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Tassa Ivy se lie d’amitié avec Brumen Tinctorias après que l’alchimiste a rendu la vie à son Chacha. À l’auberge, elle prend sa défense devant Dida et lui raconte combien Brumen reste marqué par la mort de Sacha.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster — Brumen Tinctorias",
+      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster - Brumen Tinctorias",
       "personnages/brumen-tinctorias": "Brumen Tinctorias"
     },
     "sources": [
@@ -13444,7 +13444,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Tenoklok est un capitaine pirate qui impose sa volonté à ses marins à grands coups de marteau. À bord de son navire, Moon et les autres singes de sa tribu sont enfermés dans une cage. Moon dérobe les clés au marin Kaponor, s’évade et s’empare du marteau magique du capitaine.",
     "links": {
-      "histoire/dofus-monster-moon": "Dofus Monster — Moon",
+      "histoire/dofus-monster-moon": "Dofus Monster - Moon",
       "personnages/moon": "Moon",
       "regions/ile-moon": "Île de Moon"
     },
@@ -13587,7 +13587,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Tolot est le capitaine du Real Boitar. Il reproche à Ruel Stroud d’avoir abandonné son équipe dix ans plus tôt pour devenir chasseur de primes. Depuis la mort d’Aleb, il a perdu tout espoir de victoire. Ruel lui propose de revenir sur le terrain avec Yugo et Tristepin.",
     "links": {
-      "histoire/wakfu-saison-1": "Wakfu — Saison 1",
+      "histoire/wakfu-saison-1": "Wakfu - Saison 1",
       "personnages/ruel-stroud": "Ruel Stroud",
       "personnages/yugo": "Yugo",
       "personnages/tristepin": "Tristepin de Percedal"
@@ -13680,7 +13680,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Ulette Tayme rencontre Dodge autour d’une partie de poker dont elle remporte la mise. L’Écaflip la défend contre les Roublards d’Ewesson Smisse et devient son compagnon. Son goût du jeu finit pourtant par les séparer lorsque, au terme d’une partie perdue par Dodge, Homar Chérif réduit Ulette en esclavage.",
     "links": {
-      "histoire/dofus-manga": "Dofus — Manga",
+      "histoire/dofus-manga": "Dofus - Manga",
       "personnages/dodge": "Dodge"
     },
     "sources": [
@@ -14053,7 +14053,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Wendy étudie à l’école de magie de Grilembore avec Fuli et Pym Éoliath, qui est amoureux d’elle. Sur l’ordre de Minuit, Léthaline enlève Wendy pour obliger Pym à la suivre dans l’Hormonde. Pour espérer retrouver son amie, le jeune Sacrieur doit se faire une place dans l’Arena.",
     "links": {
-      "histoire/dofus-arena-manga": "DOFUS Arena — Manga",
+      "histoire/dofus-arena-manga": "DOFUS Arena - Manga",
       "personnages/pym-eoliath": "Pym Eoliath",
       "personnages/lethaline-sigisbul": "Léthaline Sigisbul",
       "personnages/minuit": "Minuit"
@@ -14259,7 +14259,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Yzua partage pendant deux ans la captivité de Brumen Tinctorias chez les Maciens. Les deux hommes s’évadent ensemble, puis se séparent lorsque Brumen entreprend de se venger. Yzua raconte leur histoire à Dida dans une auberge.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster — Brumen Tinctorias",
+      "histoire/dofus-monster-brumen-tinctorias": "Dofus Monster - Brumen Tinctorias",
       "personnages/brumen-tinctorias": "Brumen Tinctorias"
     },
     "sources": [
@@ -14305,8 +14305,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "links": {
       "histoire/dofus-mmo": "DOFUS",
       "regions/pandala": "Pandala",
-      "histoire/dofus-monster-zatoishwan": "Dofus Monster — Zatoïshwan",
-      "histoire/ogrest-episodes-36-a-43": "Ogrest — Épisodes 36 à 43",
+      "histoire/dofus-monster-zatoishwan": "Dofus Monster - Zatoïshwan",
+      "histoire/ogrest-episodes-36-a-43": "Ogrest - Épisodes 36 à 43",
       "groupes/pandawas": "Les Pandawas"
     },
     "sources": [
@@ -14420,7 +14420,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Maître Bolet raconte à Jeanjean et à ses compagnons l’histoire de Lorose, une île dont on a perdu la trace depuis l’âge des Dofus. Son récit pousse le Iop, Pedili et le chien fantôme à partir à sa recherche.",
     "links": {
-      "histoire/wakfu-ile-de-lorose": "Wakfu Nébuleuse — L’Île de Lorose"
+      "histoire/wakfu-ile-de-lorose": "Wakfu Nébuleuse - L’Île de Lorose"
     },
     "sources": [
       "https://www.bdtheque.com/series/10536/l-ile-de-lorose",
@@ -14451,7 +14451,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Strig est la chouette qui accompagne Mériana. Toutes deux prêtent leur aide à la recrue des Kerubims partie sur les traces du Dark Vlad et du Dofus Émeraude.",
     "links": {
-      "histoire/dofus-livres-jeux": "Dofus — Vous êtes maître du récit"
+      "histoire/dofus-livres-jeux": "Dofus - Vous êtes maître du récit"
     },
     "sources": [
       "https://www.otakia.com/55114/produit/les-livres/livres/dofus-tome-1-les-vents-d-emeraudes-critique-test-analyse-anecdotes/"
@@ -14465,7 +14465,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Ober Smisse commande l’un des dirigeables qui attaquent le navire de la Confrérie du Tofu. Passionné de taxidermie, il réserve un triste sort au petit Az. Les flèches glacées d’Évangelyne l’obligent à se poser sur une île, où Yugo et ses compagnons lui reprennent le Tofu et s’emparent de son appareil.",
     "links": {
-      "histoire/wakfu-romans": "Wakfu — Les romans"
+      "histoire/wakfu-romans": "Wakfu - Les romans"
     },
     "sources": [
       "https://www.otakia.com/50620/produit/les-livres/livres/bayard-roman-wakfu-tome-1-attaque-surprise-critique-test-analyse-resume/",
@@ -14480,7 +14480,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Missiz Smisse organise avec Messer une vente aux enchères sur l’île Flottante. Parmi les lots figure le Havre-Sac volé à Ruel. Les deux Roublards comptent sur l’attachement de l’Enutrof à son bien pour faire tomber toute la Confrérie dans leur piège.",
     "links": {
-      "histoire/wakfu-romans": "Wakfu — Les romans"
+      "histoire/wakfu-romans": "Wakfu - Les romans"
     },
     "sources": [
       "https://www.mollat.com/livres/1021822/christophe-lambert-wakfu-vol-3-l-affaire-est-dans-le-sac",

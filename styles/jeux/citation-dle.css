@@ -239,14 +239,29 @@ body.citation-dle-page::before {
   opacity: 1;
 }
 
+.citation-dle-page .dle-win-modal,
+.citation-dle-page .dle-share-modal {
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  max-height: 100dvh;
+}
+
+.citation-dle-page .dle-win-card,
+.citation-dle-page .dle-share-panel {
+  min-width: 0;
+  max-height: 100%;
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #8f7950 transparent;
+}
+
 .citation-dle-page .dle-win-card {
-  width: min(620px, calc(100vw - 2rem));
+  width: min(620px, 100%);
 }
 
 .citation-dle-page .dle-share-panel {
   width: min(760px, calc(100% - 1rem));
-  max-height: calc(100vh - 1rem);
-  overflow: hidden;
   padding: clamp(.85rem, 2vw, 1.15rem);
 }
 
@@ -274,15 +289,17 @@ body.citation-dle-page::before {
 }
 
 .citation-dle-page .dle-share-actions {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: .5rem;
+  grid-template-columns: minmax(0, 1fr);
   margin-top: .7rem;
 }
 
 .citation-dle-page .dle-share-actions button {
-  min-height: 38px;
+  min-height: 44px;
   padding: .55rem .65rem;
-  font-size: .62rem;
+  font-size: .72rem;
+  border-color: rgba(46, 207, 176, .5);
+  background: rgba(46, 207, 176, .1);
+  color: #9ef4de;
 }
 
 .citation-dle-page .dle-share-modal-status {
@@ -322,12 +339,30 @@ body.citation-dle-page::before {
   margin-top: 1rem;
 }
 
-@media (min-width: 1025px) {
-  html:has(body.citation-dle-page.is-citation-found),
-  body.citation-dle-page.is-citation-found {
-    overflow-y: hidden;
+/* Garder la réplique, le lecteur et les actions ensemble sur les écrans courts. */
+@media (min-width: 1025px) and (max-height: 950px) {
+  .citation-dle-page .dle-win-card { width: min(660px, 100%); padding: 1.1rem 1.65rem; }
+  .citation-dle-page .dle-win-kicker { margin: .25rem 2rem .7rem; }
+  .citation-dle-page .dle-win-image {
+    display: block;
+    margin-inline: auto;
+    width: clamp(78px, 13vh, 120px);
+    height: auto;
+    aspect-ratio: 1;
   }
+  .citation-dle-page .dle-win-card h2 { margin-top: .55rem; font-size: 2rem; line-height: 1.1; }
+  .citation-dle-page :is(.dle-win-name, .dle-win-attempts) { line-height: 1.25; margin-top: .35rem; }
+  .citation-dle-page .dle-win-stats { margin-top: .7rem; }
+  .citation-dle-page .dle-win-stats div { padding: .4rem .25rem; }
+  .citation-win-quote { margin: .75rem 0 .4rem; line-height: 1.25; text-wrap: balance; }
+  .citation-win-source { margin-bottom: .6rem; }
+  .citation-win-audio { display: block; height: 42px; }
+  .citation-dle-page .dle-win-text { margin: .7rem 0; font-size: 1rem; line-height: 1.25; }
+  .citation-dle-page .dle-next-countdown { margin: .65rem 0 .85rem; }
+  .citation-dle-page .dle-share-status:empty { display: none; }
+}
 
+@media (min-width: 1025px) {
   .citation-dle-page .dle-main {
     width: min(1040px, calc(100% - 2rem));
     padding-top: clamp(.45rem, 1.4vh, 1.15rem);
@@ -502,8 +537,6 @@ body.citation-dle-page::before {
 
   .citation-guesses {
     gap: .35rem;
-    max-height: 68px;
-    overflow: hidden;
   }
 
   .citation-guess {
@@ -661,18 +694,17 @@ body.citation-dle-page::before {
 
 @media (max-width: 1024px) {
   .citation-dle-page .dle-win-modal {
-    align-items: start;
     padding: .65rem;
-    overflow-y: auto;
   }
 
   .citation-dle-page .dle-win-card {
     width: min(560px, 100%);
-    max-height: calc(100dvh - 1.3rem);
-    overflow-y: auto;
-    margin: auto 0;
     padding-top: 3.2rem;
     padding-bottom: 1rem;
+  }
+
+  .citation-dle-page .dle-share-status:empty {
+    display: none;
   }
 
   .citation-dle-page .dle-win-close {
@@ -766,17 +798,7 @@ body.citation-dle-page::before {
 
   .citation-dle-page .dle-share-panel h2 {
     margin-bottom: .55rem;
-    font-size: clamp(1.55rem, 8vw, 2.1rem);
-  }
-
-  .citation-dle-page .dle-share-actions {
-    grid-template-columns: 1fr;
-    gap: .45rem;
-    margin-top: .6rem;
-  }
-
-  .citation-dle-page .dle-share-actions button {
-    min-height: 36px;
+    font-size: clamp(1.1rem, 5.7vw, 1.65rem);
   }
 
   .citation-dle-page .dle-win-modal {
@@ -784,12 +806,11 @@ body.citation-dle-page::before {
   }
 
   .citation-dle-page .dle-win-card {
-    max-height: calc(100dvh - 1rem);
-    padding: 2.85rem .85rem .85rem;
+    padding: 1.15rem .85rem .85rem;
   }
 
   .citation-dle-page .dle-win-kicker {
-    margin-bottom: .5rem;
+    margin: 0 2.65rem 1rem;
     font-size: .56rem;
   }
 
@@ -808,7 +829,15 @@ body.citation-dle-page::before {
   }
 
   .citation-dle-page .dle-win-stats {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .citation-dle-page .dle-win-stats div {
+    grid-column: span 2;
+  }
+
+  .citation-dle-page .dle-win-stats div:nth-child(n+4) {
+    grid-column: span 3;
   }
 
   .citation-win-quote {
@@ -856,4 +885,100 @@ body.citation-dle-page::before {
   .citation-mark--close {
     inset: auto .55rem -2.2rem auto;
   }
+}
+
+/* Rassembler le portrait et le nom sur les téléphones courts. */
+@media (max-width: 519px) and (max-height: 780px) {
+  .citation-dle-page .dle-win-card {
+    display: grid;
+    grid-template-columns: clamp(68px, 22vw, 94px) minmax(0, 1fr);
+    column-gap: .65rem;
+    align-items: center;
+    padding: 1rem .75rem .6rem;
+  }
+
+  .citation-dle-page .dle-win-card > :not(.dle-win-icon-close) { grid-column: 1 / -1; }
+  .citation-dle-page .dle-win-card .dle-win-image {
+    grid-area: 2 / 1 / 5 / 2;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .citation-dle-page .dle-win-card :is(h2, .dle-win-name, .dle-win-attempts) {
+    grid-column: 2;
+    margin: 0;
+    line-height: 1.15;
+  }
+
+  .citation-dle-page .dle-win-stats div { padding-block: .24rem; }
+  .citation-dle-page .dle-win-text { margin: .4rem 0; font-size: .88rem; }
+  .citation-dle-page .dle-next-countdown { margin: .15rem 0 .45rem; }
+}
+
+@media (max-width: 720px) and (max-height: 780px) {
+  .citation-dle-page .dle-win-actions {
+    display: grid;
+    grid-template-columns: .94fr 1.16fr 1.08fr;
+    gap: .25rem;
+  }
+
+  .citation-dle-page .dle-win-actions > * {
+    padding: .4rem .1rem;
+    font-size: clamp(.6rem, 2.8vw, .72rem);
+    letter-spacing: .03em;
+  }
+}
+
+@media (min-width: 520px) and (max-width: 1024px) and (max-height: 520px) {
+  .citation-card { padding: .8rem 1.2rem; }
+  .citation-card h2 { margin-bottom: .35rem; }
+  .citation-card blockquote { font-size: clamp(1.05rem, 2.25vw, 1.25rem); }
+  .citation-tools { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-top: .6rem; }
+  .citation-clue-button { width: 100%; padding: .5rem; }
+  .citation-dle-page .dle-search { margin-top: .7rem; }
+  .citation-dle-page .dle-search-line { grid-template-columns: minmax(0, 1fr) auto; }
+  .citation-dle-page .dle-win-modal { padding: .3rem .5rem; }
+
+  .citation-dle-page .dle-win-card {
+    display: grid;
+    grid-template-columns: clamp(10rem, 25vw, 13rem) minmax(0, 1fr);
+    grid-template-areas:
+      "kicker    quote"
+      "portrait  quote"
+      "portrait  source"
+      "portrait  audio"
+      "title     stats"
+      "name      stats"
+      "attempts  stats"
+      "countdown message"
+      "actions   actions";
+    align-items: center;
+    column-gap: .75rem;
+    width: min(100%, 850px);
+    padding: clamp(.4rem, 2dvh, .65rem) .85rem;
+  }
+
+  .citation-dle-page .dle-win-card .dle-win-kicker { grid-area: kicker; margin: 0 0 .45rem; font-size: .56rem; }
+  .citation-dle-page .dle-win-card .dle-win-image {
+    grid-area: portrait;
+    justify-self: center;
+    width: clamp(76px, 23dvh, 108px);
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .citation-dle-page .dle-win-card h2 { grid-area: title; margin: .35rem 0 0; font-size: 1.4rem; line-height: 1.05; }
+  .citation-dle-page .dle-win-card .dle-win-name { grid-area: name; margin: .15rem 0 0; font-size: .8rem; line-height: 1.15; }
+  .citation-dle-page .dle-win-card .dle-win-attempts { grid-area: attempts; margin: .15rem 0 0; font-size: .67rem; line-height: 1.15; }
+  .citation-dle-page .dle-win-card .dle-win-stats { grid-area: stats; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: .25rem 0; }
+  .citation-dle-page .dle-win-stats div:nth-child(n) { grid-column: auto; padding-block: .25rem; }
+  .citation-dle-page .dle-win-card .citation-win-quote { grid-area: quote; margin: 0 2.6rem .35rem 0; font-size: clamp(.88rem, 1.9vw, 1rem); }
+  .citation-dle-page .dle-win-card .citation-win-source { grid-area: source; font-size: .6rem; }
+  .citation-dle-page .dle-win-card .citation-win-audio { grid-area: audio; min-width: 0; height: 36px; }
+  .citation-dle-page .dle-win-card .dle-win-text { grid-area: message; margin: .2rem 0; font-size: .89rem; }
+  .citation-dle-page .dle-win-card .dle-next-countdown { grid-area: countdown; margin: .2rem 0; }
+  .citation-dle-page .dle-next-countdown span { font-size: .54rem; }
+  .citation-dle-page .dle-next-countdown strong { font-size: .9rem; }
+  .citation-dle-page .dle-win-card .dle-win-actions { grid-area: actions; margin-top: .25rem; }
 }

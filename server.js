@@ -20,6 +20,9 @@ import {
   handleDleWins,
   handleYouTubeFeed,
   handleYouTubeThumb,
+  loadStoredYouTubePublications,
+  refreshYouTubePublications,
+  subscribeYouTubePublications,
   handlePageLikeCounts,
   handlePageLikes,
   handleTrendingGet,
@@ -38,7 +41,9 @@ import { rejectUnsafeApiWrite } from "./lib/server/api-request.mjs";
 import { logger } from "./lib/server/logger.mjs";
 import { initializeLatestFiches } from "./lib/server/latest-fiches.mjs";
 import { handleHomeMeryde } from "./lib/server/home-meryde.mjs";
-import { handleNewsFeed, handleNewsImage } from "./lib/server/news-feed.mjs";
+import { createNewsFeedLoader, handleNewsFeed, handleNewsImage, newsCacheDirectory } from "./lib/server/news-feed.mjs";
+import { createPublicationArchive } from "./lib/server/publication-archive.mjs";
+import { characterPublications } from "./lib/server/youtube-publications.mjs";
 import { handleClassicCatalog } from "./lib/server/classic-catalog.mjs";
 import { handleClassicSession } from "./lib/server/classic-session.mjs";
 import { createBankamaApi } from "./lib/server/bankama-api.mjs";
@@ -50,8 +55,38 @@ import { characterChoices, readCharacterFiches } from "./lib/server/character-fi
 
 await initializeRequiredDatabase({ getDatabase, closeDatabase, logger });
 await initializeLegacyContentTransition(await getDatabase());
-const latestFiches = await initializeLatestFiches({ root, database: await getDatabase() });
+const characterVideos = [];
+const latestFiches = await initializeLatestFiches({
+  root, database: await getDatabase(),
+  onCharacter: (html, name) => characterVideos.push(...characterPublications(html, name))
+});
 const handleBankama = createBankamaApi({ db: await getDatabase(), engine: bankamaEngine });
+
+const publications = createPublicationArchive(await getDatabase(), characterVideos);
+function savePublications(items, backup = false) {
+  try {
+    publications.record(items, backup);
+  } catch (error) {
+    logger.warn("Enregistrement des publications impossible.", { error });
+  }
+}
+savePublications(await loadStoredYouTubePublications(), true);
+const unsubscribeVideos = subscribeYouTubePublications(savePublications);
+const loadNews = createNewsFeedLoader({ cacheDirectory: newsCacheDirectory, onPublications: savePublications });
+// Même sans visite de l'accueil, relever les flux à la cadence de leur cache.
+let refreshing = false;
+let feedTimer;
+let isShuttingDown = false;
+async function refreshPublications() {
+  refreshing = true;
+  await Promise.allSettled([loadNews(), refreshYouTubePublications()]);
+  refreshing = false;
+  if (!isShuttingDown) {
+    feedTimer = setTimeout(refreshPublications, 5 * 60_000);
+    feedTimer.unref();
+  }
+}
+refreshPublications();
 
 const server = createServer(async (request, response) => {
   try {
@@ -141,12 +176,19 @@ const server = createServer(async (request, response) => {
     }
 
     if ((request.method === "GET" || request.method === "HEAD") && /^\/api\/news-images\/[a-f0-9]{64}\.webp$/.test(url.pathname)) {
-      await handleNewsImage(request, response, url);
+      await handleNewsImage(request, response, url, loadNews);
       return;
     }
 
     if (request.method === "GET" && url.pathname === "/api/news-feed") {
-      await handleNewsFeed(request, response);
+      // Même URL que l'accueil, mais la loupe demande l'historique sans images.
+      const revision = request.headers["x-krosmoz-publications"];
+      if (revision) {
+        const archive = publications.list(revision);
+        await sendJson(response, 200, { ...archive, refreshing });
+      } else {
+        await handleNewsFeed(request, response, loadNews);
+      }
       return;
     }
 
@@ -187,14 +229,14 @@ const server = createServer(async (request, response) => {
   }
 });
 
-let isShuttingDown = false;
-
 function shutdown(signal) {
   if (isShuttingDown) {
     return;
   }
 
   isShuttingDown = true;
+  clearTimeout(feedTimer);
+  unsubscribeVideos();
   logger.info("Arrêt demandé, fermeture du serveur en cours.", { signal });
 
   const forceExitTimeout = setTimeout(() => {

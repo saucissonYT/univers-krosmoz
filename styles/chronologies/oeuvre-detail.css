@@ -1,5 +1,5 @@
 /*
-  Hub d'une œuvre du Krosmoz — style calqué sur les hubs Régions.
+  Hub d'une œuvre du Krosmoz - style calqué sur les hubs Régions.
   Site développé par phomsay pour zaki. Contact Discord : @phomsay671.
 */
 
@@ -81,7 +81,7 @@ body.oeuvre-detail-page .region-suggestion-card:focus-visible img {
   transform: none;
 }
 
-/* Personnages de l'oeuvre — cartes circulaires (style related-card des fiches personnages). */
+/* Personnages de l'oeuvre - cartes circulaires (style related-card des fiches personnages). */
 body.oeuvre-detail-page .oeuvre-characters-section {
   grid-column: 1 / -1;
   width: min(780px, 100%);

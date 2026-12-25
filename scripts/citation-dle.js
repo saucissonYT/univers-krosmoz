@@ -39,7 +39,7 @@ const winClose = document.querySelector("#dle-win-close");
 const shareModal = document.querySelector("#dle-share-modal");
 const closeShareButtons = document.querySelectorAll("[data-close-dle-share]");
 const generatedShareImage = document.querySelector("#dle-generated-share-image");
-const downloadShareCardButton = document.querySelector("#dle-download-share-card");
+const nativeShareButton = document.querySelector("#dle-native-share");
 const shareModalStatus = document.querySelector("#dle-share-modal-status");
 
 let questions = [];
@@ -133,6 +133,16 @@ const snapshotTarget = (snapshot) => snapshot && typeof snapshot === "object"
   && String(snapshot.quote || "").trim() && /^\/assets\/audio\//.test(snapshot.audio || "")
   ? snapshot : null;
 
+const fetchCitation = day =>
+  fetch(`/api/content-dle-target?game=citation&day=${encodeURIComponent(day)}`, { cache: "no-store" });
+
+async function readCitation(response, day) {
+  const data = await response.json();
+  const dailyTarget = snapshotTarget(data.target);
+  if (!data.ok || data.day !== day || !dailyTarget) throw new Error("Réponse du défi quotidien invalide.");
+  return dailyTarget;
+}
+
 const targetForToday = async () => {
   const saved = readSavedState();
   if (unreadableSavedState) throw new Error("La sauvegarde précédente est illisible et a été conservée.");
@@ -147,7 +157,7 @@ const targetForToday = async () => {
 
   let response;
   try {
-    response = await fetch(`/api/content-dle-target?game=citation&day=${encodeURIComponent(sessionDay)}`, { cache: "no-store" });
+    response = await fetchCitation(sessionDay);
   } catch {
     messageEl.textContent = "Serveur indisponible : défi calculé localement, susceptible de différer d’un catalogue ancien.";
     return questionForDay(dayKey());
@@ -157,10 +167,7 @@ const targetForToday = async () => {
     return questionForDay(dayKey());
   }
   if (!response.ok) throw new Error(`Fournisseur quotidien indisponible (HTTP ${response.status}).`);
-  const data = await response.json();
-  const dailyTarget = snapshotTarget(data.target);
-  if (!data.ok || data.day !== sessionDay || !dailyTarget) throw new Error("Réponse du défi quotidien invalide.");
-  return dailyTarget;
+  return readCitation(response, sessionDay);
 };
 
 const mediaLabel = (question) => {
@@ -183,14 +190,14 @@ const characterLink = (slug) => {
   return fromSearch?.href || `/pages/personnages/${slug}`;
 };
 
-const characterName = (slug) => {
+const characterName = ({ slug, character: fallback }) => {
   const fromSearch = characters.find((character) => character.slug === slug);
-  return fromSearch?.name || target?.character || slug;
+  return fromSearch?.name || fallback || slug;
 };
 
 const targetCharacter = () => ({
   slug: target.slug,
-  name: characterName(target.slug),
+  name: characterName(target),
   href: characterLink(target.slug),
   image: portraitForSlug(target.slug)
 });
@@ -372,14 +379,20 @@ function renderQuestion() {
   updateClueAvailability();
 }
 
-function renderYesterdayCharacter() {
-  if (!yesterdayCharacterLink || !questions.length) return;
-  const yesterdayKey = previousDayKey(dayKey());
-  const statsData = stats.loadStats();
-  const yesterday = questionByStoredTarget(statsData.days?.[yesterdayKey]) || questionForDay(yesterdayKey);
+async function renderYesterdayCharacter() {
+  if (!yesterdayCharacterLink) return;
+  const yesterdayKey = previousDayKey(sessionDay);
+  let yesterday;
+  try {
+    const response = await fetchCitation(yesterdayKey);
+    if (response.ok) yesterday = await readCitation(response, yesterdayKey);
+  } catch {
+    // Hors ligne ou réponse invalide, conserver le secours local sans bloquer la partie.
+  }
+  yesterday ??= questionByStoredTarget(stats.loadStats().days?.[yesterdayKey]) || questionForDay(yesterdayKey);
   if (!yesterday) return;
 
-  yesterdayCharacterLink.textContent = yesterday.character || characterName(yesterday.slug);
+  yesterdayCharacterLink.textContent = characterName(yesterday);
   yesterdayCharacterLink.href = characterLink(yesterday.slug);
 }
 
@@ -510,6 +523,7 @@ function finishGame(won) {
 }
 
 function showWin(character = targetCharacter(), statsData = stats.computedStats()) {
+  questionAudio.pause();
   win.show(() => {
     winKicker.textContent = "Personnage trouvé";
     winImage.src = character.image;
@@ -526,95 +540,63 @@ function showWin(character = targetCharacter(), statsData = stats.computedStats(
   });
 }
 
-function closeWin() {
-  win.close();
-}
-
-const shareText = () => [
-  `Citation DLE ${dayKey()}`,
-  target ? `Personnage trouvé : ${targetCharacter().name}` : "",
-  `Tentatives : ${guessedSlugs.size}`,
-  "",
-  `"${target?.quote || ""}"`,
-  "",
-  window.location.href.split("#")[0]
-].join("\n");
-
+// Seuls le numéro du défi, les tentatives et les aides demandées figurent sur la carte.
 async function createShareCard() {
-  if (document.fonts?.ready) {
-    await document.fonts.ready;
-  }
+  const [logo, background] = await Promise.all([
+    engine.canvas.loadShareImage("../../assets/logo-krosmoz.webp").catch(() => null),
+    engine.canvas.loadShareImage("../../assets/jeux/assets-dle/citation-bilbyza.webp").catch(() => null),
+    document.fonts?.ready
+  ]);
 
   const canvas = document.createElement("canvas");
   canvas.width = 1200;
   canvas.height = 630;
   const context = canvas.getContext("2d");
-  const character = targetCharacter();
-  const logo = await engine.canvas.loadShareImage("../../assets/logo-krosmoz.webp").catch(() => null);
-  const background = await engine.canvas.loadShareImage("../../assets/jeux/assets-dle/krosmoz-dle-background.webp").catch(() => null);
-  const characterImage = await engine.canvas.loadShareImage(character.image).catch(() => null);
+  context.fillStyle = "#07070e";
+  context.fillRect(0, 0, canvas.width, canvas.height);
+  if (background) engine.canvas.drawCoverImage(context, background, 280, 0, 920, canvas.height);
 
-  if (background) {
-    engine.canvas.drawCoverImage(context, background, 0, 0, canvas.width, canvas.height);
-  } else {
-    context.fillStyle = "#07070e";
-    context.fillRect(0, 0, canvas.width, canvas.height);
-  }
-
-  context.fillStyle = "rgba(3,4,8,0.78)";
+  const gradient = context.createLinearGradient(0, 0, canvas.width, 0);
+  gradient.addColorStop(0, "#080811");
+  gradient.addColorStop(.4, "#0b151dfc");
+  gradient.addColorStop(.71, "#08081170");
+  gradient.addColorStop(1, "#08081188");
+  context.fillStyle = gradient;
   context.fillRect(0, 0, canvas.width, canvas.height);
 
-  engine.canvas.roundedPath(context, 54, 54, 1092, 522, 18);
-  const gradient = context.createLinearGradient(54, 54, 1146, 576);
-  gradient.addColorStop(0, "#080811");
-  gradient.addColorStop(0.55, "#0c1517");
-  gradient.addColorStop(1, "#12100b");
-  context.fillStyle = gradient;
-  context.fill();
-  context.strokeStyle = "rgba(232,201,122,0.42)";
+  engine.canvas.roundedPath(context, 54, 42, 1092, 546, 18);
+  context.strokeStyle = "rgba(232,201,122,.62)";
   context.lineWidth = 2;
   context.stroke();
 
   context.fillStyle = "#e8c97a";
-  context.font = "700 23px Cinzel, Georgia, serif";
-  context.fillText("FICHE DE RÉSULTAT", 94, 112);
+  context.font = "700 22px Cinzel, Georgia, serif";
+  context.fillText(`KROSMOZDLE #${engine.challengeNumber(sessionDay)}`, 96, 114);
 
   context.fillStyle = "#fff7df";
-  context.font = "700 68px Cinzel Decorative, Cinzel, Georgia, serif";
-  context.fillText("CITATION DLE", 94, 185);
+  context.font = "700 66px Cinzel Decorative, Cinzel, Georgia, serif";
+  context.fillText("CITATION DLE", 96, 205);
 
   context.fillStyle = "#2ecfb0";
-  context.font = "700 24px Cinzel, Georgia, serif";
-  context.fillText(`TROUVÉ EN ${guessedSlugs.size} TENTATIVE${guessedSlugs.size > 1 ? "S" : ""}`, 94, 224);
+  context.font = "700 30px Cinzel, Georgia, serif";
+  context.fillText(`TROUVÉ EN ${guessedSlugs.size} TENTATIVE${guessedSlugs.size > 1 ? "S" : ""}`, 96, 264);
 
-  context.save();
-  engine.canvas.roundedPath(context, 94, 264, 250, 250, 12);
-  context.clip();
-  if (characterImage) {
-    engine.canvas.drawCoverImage(context, characterImage, 94, 264, 250, 250);
-  } else {
-    context.fillStyle = "rgba(255,247,223,0.055)";
-    context.fillRect(94, 264, 250, 250);
-  }
-  context.restore();
-  context.strokeStyle = "rgba(232,201,122,0.52)";
-  engine.canvas.roundedPath(context, 94, 264, 250, 250, 12);
-  context.stroke();
-
-  context.fillStyle = "#fff7df";
-  context.font = "700 42px Cinzel Decorative, Cinzel, Georgia, serif";
-  context.fillText(character.name.toUpperCase(), 390, 306);
-
-  context.fillStyle = "rgba(245,234,216,0.78)";
-  context.font = "28px IM Fell English, Georgia, serif";
-  const lines = engine.canvas.getCanvasTextLines(context, `“${target.quote}”`, 680, 4);
-  lines.forEach((line, index) => {
-    context.fillText(line, 390, 370 + index * 38);
+  const clues = [["INDICE MÉDIA", hintUsed], ["INDICE AUDIO", audioUsed]];
+  clues.forEach(([label, used], index) => {
+    const y = 357 + index * 82;
+    engine.canvas.roundedPath(context, 96, y - 43, 560, 68, 9);
+    context.fillStyle = "rgba(3,4,8,.64)";
+    context.fill();
+    context.strokeStyle = "rgba(232,201,122,.32)";
+    context.stroke();
+    context.font = "700 23px Cinzel, Georgia, serif";
+    context.fillStyle = "#fff7df";
+    context.fillText(label, 121, y);
+    context.textAlign = "right";
+    context.fillStyle = used ? "#e8c97a" : "#9ef4de";
+    context.fillText(used ? "UTILISÉ" : "NON UTILISÉ", 631, y);
+    context.textAlign = "left";
   });
-
-  context.fillStyle = "#e8c97a";
-  context.font = "700 18px Cinzel, Georgia, serif";
-  context.fillText(sourceText(target).toUpperCase(), 390, 542, 680);
 
   const siteLabel = "univers-krosmoz.fr";
   context.font = "700 21px Cinzel, Georgia, serif";
@@ -637,22 +619,24 @@ async function createShareCard() {
 
 const share = engine.createShareModal({
   createShareCard,
-  shareText,
-  downloadName: () => `citation-dle-${dayKey()}.png`,
+  shareImageOnly: true,
   elements: {
     shareModal,
     shareModalStatus,
     generatedShareImage,
     shareStatus,
-    downloadShareCardButton,
+    nativeShareButton,
     closeShareButtons
   }
 });
-const win = engine.createWinModal({ winModal, winClose, countdown, share });
+const win = engine.createWinModal({
+  winModal, winClose, countdown, share,
+  onClose: () => winAudio.pause()
+});
 
-winShare?.addEventListener("click", async () => {
-  await share.copyShareText();
-  await share.openShareModal();
+winShare?.addEventListener("click", () => {
+  winAudio.pause();
+  share.openShareModal();
 });
 resultButton?.addEventListener("click", () => {
   if (target) showWin(targetCharacter(), latestWinStats || stats.computedStats());

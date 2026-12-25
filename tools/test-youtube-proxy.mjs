@@ -28,7 +28,7 @@ async function renderVideoFeed(feeds) {
   const entries = format => feeds[format].map(({ id, isShort, date }) => ({
     querySelector(selector) {
       if (selector.startsWith("link")) return { getAttribute: () => `https://www.youtube.com/${isShort ? "shorts/" : "watch?v="}${id}` };
-      return { textContent: selector === "title" ? `Vidéo ${id}` : selector === "published" ? date : id };
+      return { textContent: selector === "title" ? `Vidéo ${String.fromCodePoint(0x2013, 0x2014)} ${id}` : selector === "published" ? date : id };
     }
   }));
   vm.runInNewContext(videoScript, {
@@ -44,6 +44,8 @@ async function renderVideoFeed(feeds) {
     }
   });
   await new Promise(setImmediate);
+  assert.doesNotMatch(grid.innerHTML, /[\u2013\u2014]/);
+  if (grid.innerHTML.includes('data-video-id=')) assert.match(grid.innerHTML, /data-video-title="Vidéo -- /);
   return {
     ids: [...grid.innerHTML.matchAll(/data-video-id="([^"]+)"/g)].map((match) => match[1]),
     featured: (grid.innerHTML.match(/explorer-tile-featured/g) || []).length,
@@ -147,4 +149,4 @@ try {
   fs.rmSync(directory, { recursive: true, force: true });
 }
 
-console.log("YouTube vérifié — deux vidéos, quatre Shorts, tri, doublons, cache, replis et limites de taille.");
+console.log("YouTube vérifié - deux vidéos, quatre Shorts, tri, doublons, cache, replis et limites de taille.");

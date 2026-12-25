@@ -1640,7 +1640,7 @@ body.works-showcase-page .krosmoz-contribution-link * {
   opacity: 0.82;
 }
 
-/* Tuiles de catégorie — mêmes dimensions que les tuiles de la page Régions. */
+/* Tuiles de catégorie - mêmes dimensions que les tuiles de la page Régions. */
 @media (max-width: 720px) {
   .oeuvres-tabs {
     grid-template-columns: repeat(6, minmax(0, 51px));
@@ -1679,7 +1679,7 @@ body.works-showcase-page .krosmoz-contribution-link * {
   letter-spacing: 0.06em;
 }
 
-/* Filtre de recherche des œuvres — même présentation que Bestiaire / Personnages. */
+/* Filtre de recherche des œuvres - même présentation que Bestiaire / Personnages. */
 .works-filter-band {
   position: relative;
   z-index: 18;

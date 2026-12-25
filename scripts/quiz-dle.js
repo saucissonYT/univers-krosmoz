@@ -101,20 +101,29 @@
     dolmanax: "Voir le Dolmanax",
     "dofus-des-veilleurs": "Voir le Dofus des Veilleurs",
     "dofus-tachete": "Voir le Dofus Tacheté",
-    "dofus-des-glaces": "Voir le Dofus des Glaces"
+    "dofus-des-glaces": "Voir le Dofus des Glaces",
+    "un-kama": "Voir la fiche du kama",
+    "dofus-cawotte": "Voir le Dofus Cawotte",
+    dokoko: "Voir le Dokoko",
+    "marteau-de-moon": "Voir le Marteau de Moon",
+    "dofus-argente": "Voir le Dofus Argenté",
+    crocobur: "Voir Crocobur"
   };
 
   const sourceLabel = (href) => {
     const value = String(href || "");
-    const hash = value.includes("#") ? decodeURIComponent(value.split("#").pop()).toLowerCase().replace(/-title$/, "") : "";
-    if (value.includes("/artefacts/") && artifactSourceLabels[hash]) return artifactSourceLabels[hash];
+    if (value.includes("/artefacts/")) {
+      const slug = value.includes("#")
+        ? decodeURIComponent(value.split("#").pop()).toLowerCase().replace(/-title$/, "")
+        : value.split("?")[0].split("/").pop();
+      return artifactSourceLabels[slug] || "Voir les artefacts";
+    }
     if (value.includes("/almanax/")) return "Voir l’Almanax";
     if (value.includes("/personnages/")) return "Voir la fiche du personnage";
     if (value.includes("/regions/")) return "Voir la région";
     if (value.includes("/groupes/")) return "Voir le groupe";
     if (value.includes("/chronologies/")) return "Voir la chronologie";
     if (value.includes("/histoire/")) return "Voir l'histoire";
-    if (value.includes("/artefacts/")) return "Voir les artefacts";
     if (value.includes("/bestiaire/")) return "Voir la fiche du bestiaire";
     if (value.includes("/lexique/")) return "Voir le lexique";
     return "Voir la source";
@@ -128,8 +137,16 @@
       anchor.removeAttribute("href");
       return;
     }
-    anchor.href = normalized;
-    anchor.textContent = sourceLabel(normalized);
+    // Raccorder les anciennes ancres de sauvegarde aux URL des fiches actuelles.
+    const [page, fragment] = normalized.split("#");
+    const [path, query] = page.split("?");
+    const slug = fragment?.replace(/^item-/, "").replace(/-title$/, "");
+    const catalog = path === "/pages/artefacts/artefacts" || path === "/artefacts";
+    const url = catalog && slug && Object.hasOwn(artifactSourceLabels, slug)
+      ? `/artefacts/${slug}${query ? "?" + query : ""}`
+      : normalized;
+    anchor.href = url;
+    anchor.textContent = sourceLabel(url);
     anchor.hidden = false;
   };
 
@@ -433,7 +450,7 @@
     const number = window.KROSMOZ.dleEngine.challengeNumber(dayKey);
     const statuses = quizStatuses();
     return [
-      `KrosmozDLE #${number} — Quiz`,
+      `KrosmozDLE #${number} - Quiz`,
       `Facile : ${statuses.facile}`,
       `Moyen : ${statuses.moyen}`,
       `Difficile : ${statuses.difficile}`,

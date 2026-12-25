@@ -44,14 +44,14 @@
   };
 
   /* ------------------------------------------------------------ */
-  /*  Variante showcase (.trend-*) — page /tendances.              */
+  /*  Variante showcase (.trend-*) - page /tendances.              */
   /* ------------------------------------------------------------ */
 
   const createCard = (item, featured) => {
     const link = document.createElement("a");
     link.className = featured ? "trend-card trend-card--featured" : "trend-card";
     link.href = item.url || "#";
-    link.setAttribute("aria-label", `${item.title} — ${item.categoryLabel || ""}`);
+    link.setAttribute("aria-label", `${item.title} - ${item.categoryLabel || ""}`);
 
     const media = document.createElement("span");
     media.className = "trend-card-media";
@@ -124,7 +124,7 @@
   };
 
   /* ------------------------------------------------------------ */
-  /*  Variante accueil (.uk-*) — bloc "TENDANCES".                 */
+  /*  Variante accueil (.uk-*) - bloc "TENDANCES".                 */
   /* ------------------------------------------------------------ */
 
   const visuals = window.KROSMOZ?.helpers?.createImageLoader?.();
@@ -133,7 +133,7 @@
     const link = document.createElement("a");
     link.className = `uk-card${featured ? " uk-card--featured" : ""}`;
     link.href = item.url || "#";
-    link.setAttribute("aria-label", `${item.title} — ${item.categoryLabel || ""}`);
+    link.setAttribute("aria-label", `${item.title} - ${item.categoryLabel || ""}`);
     link.style.setProperty("--focus-y", LANDSCAPE_CATEGORIES.has(item.category) ? "50%" : "15%");
 
     const visual = document.createElement("span");

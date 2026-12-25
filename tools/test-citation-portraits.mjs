@@ -39,7 +39,7 @@ function assertImageExists(image, name) {
 }
 for (const character of characters) assertImageExists(character.image, character.name);
 
-// Le même résolveur sert aux résultats, à la victoire et à l'image de partage.
+// Les portraits servent aux propositions et à la victoire. La carte de partage reste anonyme.
 const questions = JSON.parse(fs.readFileSync("data/repliques/repliques.json", "utf8"));
 for (const slug of new Set(questions.map(question => question.slug))) {
   assert.ok(characters.some(character => character.slug === slug), `Cible introuvable : ${slug}`);

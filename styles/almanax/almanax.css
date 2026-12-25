@@ -647,6 +647,15 @@ body.almanax-page::after {
   padding: 0.9rem;
   border: 1px solid rgba(232,201,122,0.14);
   background: rgba(8,9,17,0.7);
+  transition: border-color 0.28s ease, box-shadow 0.28s ease, background 0.28s ease;
+}
+
+.meryde-card.is-search-target {
+  border-color: rgba(255,243,189,0.82);
+  background: rgba(35,29,12,0.78);
+  box-shadow: 0 0 0 2px rgba(232,201,122,0.2), 0 0 28px rgba(232,201,122,0.28);
+  outline: 2px solid rgba(255,243,189,0.86);
+  outline-offset: 3px;
 }
 
 .meryde-card img {

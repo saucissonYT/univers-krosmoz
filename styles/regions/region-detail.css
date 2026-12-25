@@ -780,7 +780,7 @@ body.region-overview-page .region-character-card img {
   transform: none !important;
 }
 
-/* Character ring wrapper — centres le hover overlay sur l'image */
+/* Character ring wrapper - centres le hover overlay sur l'image */
 body.region-overview-page .region-character-card .character-card-ring {
   position: relative;
   display: block;
@@ -938,7 +938,7 @@ body.region-overview-page .region-suggestions-grid, body.region-biography-page .
   margin: 0 auto;
 }
 
-/* Desktop : 4 suggestions visibles (2×2) — pas de masquage */
+/* Desktop : 4 suggestions visibles (2×2) - pas de masquage */
 
 /* Tablette : 3 suggestions max (2 col × 2 rows, 4e masquée) */
 @media (max-width: 900px) {
@@ -1512,7 +1512,7 @@ body.group-biography-page .work-related-card-copy span {
   }
 }
 
-/* --- work-cross-era-panel (cartes rectangulaires) — strictement identique aux pages œuvres --- */
+/* --- work-cross-era-panel (cartes rectangulaires) - strictement identique aux pages œuvres --- */
 body.region-biography-page .work-cross-era-panel,
 body.group-biography-page .work-cross-era-panel {
   grid-column: 1 / -1;

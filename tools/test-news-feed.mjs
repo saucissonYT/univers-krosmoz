@@ -8,12 +8,15 @@ import { createNewsFeedLoader, parseNewsFeed, newsFeedUrl, newsSources } from ".
 import { getSecurityHeaders } from "../lib/server/http.mjs";
 
 const now = Date.parse("2026-12-04T12:00:00Z");
+const emDash = String.fromCodePoint(0x2014);
 const item = ({ id = "1", title = "Welsh &amp; Shedar", date = "2026-11-23", link = `https://www.jeuxonline.info/actualite/${id}/serie`, image = "https://jolstatic.fr/image.jpg" } = {}) =>
   `<item><title>${title}</title><link>${link}</link><pubDate>${date}</pubDate><description><![CDATA[<p>Un épisode inédit, à découvrir.</p>]]></description><enclosure url="${image}" /></item>`;
 const rss = (...items) => `<rss version="2.0"><channel>${items.join("")}</channel></rss>`;
-const xml = rss(item(), item({ id: "2", date: "2026-12-01", title: "La série d&#039;Ankama" }));
+const xml = rss(item(), item({ id: "2", date: "2026-12-01", title: `La série d&#039;Ankama ${emDash} &mdash; &#8212; &#x2014;` }));
 const parsed = parseNewsFeed(xml, now);
-assert.equal(parsed[0].title, "La série d'Ankama");
+assert.equal(parsed[0].title, "La série d'Ankama - - - -");
+const enDashTitle = `La série ${String.fromCodePoint(0x2013)} &ndash; &#8211; &#x2013;`;
+assert.equal(parseNewsFeed(rss(item({ title: enDashTitle })), now)[0].title, "La série - - - -");
 assert.equal(parsed[1].title, "Welsh & Shedar");
 assert.equal(parsed[0].text, "Un épisode inédit, à découvrir.");
 assert.equal(parseNewsFeed(rss(item(), item()), now).length, 1);

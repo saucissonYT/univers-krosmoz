@@ -13,6 +13,7 @@ const suggestionsEl = $("#suggestions");
 const messageEl = $("#dle-message");
 const imageEl = $("#splash-image");
 const levelEl = $("#splash-level");
+const splashHint = $("#splash-hint");
 const guessesEl = $("#splash-guesses");
 const foundCountEl = $("#dle-found-count");
 const yesterdayLink = $("#dle-yesterday-character");
@@ -192,6 +193,7 @@ function sendWin() {
 }
 
 function setSplashImage(step) {
+  splashHint.hidden = step === SPLASH_LEVEL_COUNT - 1;
   imageEl.classList.remove("is-loaded");
   const reveal = () => imageEl.classList.add("is-loaded");
   imageEl.addEventListener("load", reveal, { once: true });
@@ -205,6 +207,7 @@ function updateZoom(forcedStep = null) {
     : Math.max(0, Math.min(SPLASH_LEVEL_COUNT - 1, forcedStep));
   setSplashImage(step);
   levelEl.textContent = `Zoom ${step + 1} / ${SPLASH_LEVEL_COUNT}`;
+  return step;
 }
 
 function saveState(won = false) {
@@ -314,7 +317,7 @@ function submitGuess() {
   selectedSlug = null;
   searchInput.value = "";
   suggestionsEl.classList.remove("open");
-  updateZoom();
+  const step = updateZoom();
 
   if (correct) {
     messageEl.textContent = `Trouvé ! Le personnage du jour était ${targetCharacter.nom}.`;
@@ -327,7 +330,9 @@ function submitGuess() {
     sendWin();
     showWin(statsData);
   } else {
-    messageEl.textContent = "Raté — l'image vient de dézoomer un peu.";
+    messageEl.textContent = step === SPLASH_LEVEL_COUNT - 1
+      ? "Raté ! L’image est déjà entièrement révélée."
+      : "Raté - l'image vient de dézoomer un peu.";
     saveState(false);
   }
 }
@@ -381,17 +386,20 @@ async function init() {
       ? savedState.targetSnapshot
       : splashes.find(splash => splash.id === savedState?.splashId && getCharacter(splash.characterSlug));
     if (savedState?.splashId && !savedTarget) throw new Error("L’illustration de la partie commencée est absente. La sauvegarde est conservée.");
-    let serverTarget = null;
-    let serverYesterday = null;
-    try {
-      const fetchTarget = async day => {
+    // Une coupure sur la requête d’hier ne doit pas annuler le défi du jour.
+    const fetchTarget = async day => {
+      try {
         const response = await fetch(`/api/content-dle-target?game=splash&day=${encodeURIComponent(day)}`, { cache: "no-store" });
         if (!response.ok) return null;
         const data = await response.json();
-        return data.ok ? data.target : null;
-      };
-      [serverTarget, serverYesterday] = await Promise.all([fetchTarget(dayKey()), fetchTarget(previousDayKey(dayKey()))]);
-    } catch { /* Hébergement statique : calendrier déterministe existant. */ }
+        return data.ok && data.day === day ? data.target : null;
+      } catch {
+        return null;
+      }
+    };
+    const yesterdayKey = previousDayKey(dayKey());
+    const yesterdayRequest = fetchTarget(yesterdayKey);
+    const serverTarget = await fetchTarget(dayKey());
     const preservedTarget = !savedState?.targetSnapshot && savedTarget?.id === serverTarget?.id ? serverTarget : savedTarget;
     target = preservedTarget || serverTarget || engine.selectDailyItem(playable, dayKey(), {
       namespace: DLE_GAME_KEY,
@@ -402,13 +410,15 @@ async function init() {
 
     setSplashImage(0);
 
-    const yesterday = serverYesterday || engine.selectDailyItem(playable, previousDayKey(dayKey()), {
-      namespace: DLE_GAME_KEY,
-      getId: (splash) => splash.id || splash.characterSlug
+    yesterdayRequest.then(serverYesterday => {
+      const yesterday = serverYesterday || engine.selectDailyItem(playable, yesterdayKey, {
+        namespace: DLE_GAME_KEY,
+        getId: (splash) => splash.id || splash.characterSlug
+      });
+      const yesterdayCharacter = getCharacter(yesterday?.characterSlug);
+      yesterdayLink.textContent = yesterdayCharacter?.nom || "--";
+      yesterdayLink.href = yesterdayCharacter?.lien || "#";
     });
-    const yesterdayCharacter = getCharacter(yesterday?.characterSlug);
-    yesterdayLink.textContent = yesterdayCharacter?.nom || "--";
-    yesterdayLink.href = yesterdayCharacter?.lien || "#";
 
     refreshFoundCount();
     share.bind();

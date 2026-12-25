@@ -37,7 +37,8 @@ const share = modal(); const shareClose = new Element("button"); share.panel.app
 const context = { document, window: { KROSMOZ: { helpers: {} } }, URL: { createObjectURL: () => "blob:test", revokeObjectURL() {} } };
 vm.runInNewContext(await readFile(new URL("../scripts/dle-engine.js", import.meta.url), "utf8"), context);
 const engine = context.window.KROSMOZ.dleEngine;
-const win = engine.createWinModal({ winModal: result.wrapper, winClose: first });
+let closed = 0;
+const win = engine.createWinModal({ winModal: result.wrapper, winClose: first, onClose: () => { closed++; } });
 let finishImage;
 const sharing = engine.createShareModal({ createShareCard: () => new Promise((resolve) => { finishImage = resolve; }), elements: { shareModal: share.wrapper, closeShareButtons: [] } });
 function key(value, shiftKey = false) {
@@ -55,9 +56,34 @@ assert.equal(document.activeElement, shareClose); assert.equal(result.wrapper.in
 key("Tab"); assert.equal(document.activeElement, shareClose);
 assert.equal(key("Escape").stopped, true); assert.equal(share.wrapper.hidden, true);
 assert.equal(result.wrapper.hidden, false); assert.equal(document.activeElement, last);
+assert.equal(closed, 0, "Fermer le partage ne ferme pas la victoire");
 finishImage({}); await opening; assert.equal(document.activeElement, last, "Une génération tardive ne reprend pas le focus");
 key("Escape"); assert.equal(document.activeElement, trigger); assert.equal(main.inert, false); assert.equal(alreadyInert.inert, true);
+assert.equal(closed, 1, "Échap déclenche aussi l’arrêt du lecteur de victoire");
 assert.equal(listeners.get("keydown").size, 0); assert.equal(listeners.get("focusin").size, 0);
+
+// Le partage par image doit fonctionner sans fournisseur de texte.
+const copies = [];
+context.navigator = { clipboard: { write: async items => copies.push(...items) } };
+context.ClipboardItem = class { constructor(data) { this.data = data; } };
+const png = { type: "image/png" };
+const status = {};
+const preview = engine.createShareModal({
+  createShareCard: async () => png,
+  shareImageOnly: true,
+  elements: { shareModal: share.wrapper, shareModalStatus: status }
+});
+await preview.openShareModal();
+assert.equal(copies.length, 0, "L’aperçu n’écrit rien dans le presse-papiers");
+assert.equal(await preview.nativeShare(), true);
+assert.equal(copies.length, 1);
+assert.equal(copies[0].data["image/png"], png);
+preview.closeShareModal();
+await preview.openShareModal();
+assert.equal(status.textContent, "Fiche prête.");
+assert.equal(copies.length, 1);
+preview.closeShareModal();
+
 const empty = modal(); const dialog = engine.createDialog(empty.wrapper, "empty");
 dialog.open(); assert.equal(document.activeElement, empty.panel); key("Tab"); assert.equal(document.activeElement, empty.panel);
 dialog.close(); assert.equal(empty.panel.getAttribute("tabindex"), null);

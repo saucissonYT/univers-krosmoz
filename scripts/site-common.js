@@ -284,7 +284,45 @@
     return characterIndex;
   };
 
+  // La sélection ne sert qu'au prochain affichage de la rubrique dans cet onglet.
+  const searchSelectionKey = "krosmoz:search-selection";
+  let searchPage;
+  const registerSearchTarget = (section, open) => {
+    searchPage = { section, open };
+    let selection;
+    try {
+      const saved = window.sessionStorage.getItem(searchSelectionKey);
+      if (!saved) return;
+      window.sessionStorage.removeItem(searchSelectionKey);
+      selection = JSON.parse(saved);
+    } catch {
+      return;
+    }
+    if (selection?.section === section && selection.hash === window.location.hash
+      && selection.expires > Date.now() && typeof selection.title === "string") {
+      open(selection);
+    }
+  };
+
+  const selectSearchTarget = (selection, onStorageError) => {
+    if (searchPage?.section === selection.section) {
+      searchPage.open(selection);
+      return true;
+    }
+    try {
+      window.sessionStorage.setItem(searchSelectionKey, JSON.stringify({
+        ...selection, expires: Date.now() + 60000
+      }));
+    } catch {
+      // Sans stockage, conserver le lien de rubrique ou utiliser le lien du fournisseur.
+      onStorageError?.();
+    }
+    return false;
+  };
+
   window.KROSMOZ.helpers = {
+    registerSearchTarget,
+    selectSearchTarget,
     loadCharacterIndex,
     createImageLoader,
     splitSentences: sharedSplitSentences,

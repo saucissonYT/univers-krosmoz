@@ -1,6 +1,6 @@
 /*
   Bascule HISTOIRE ⇄ ŒUVRES dans la même page, avec la transition cascade du
-  site (damier d'hexagones qui couvre puis se dissout) — exactement comme les
+  site (damier d'hexagones qui couvre puis se dissout) - exactement comme les
   onglets des index Personnages / Régions / Œuvres.
 
   Les deux frises coexistent dans la page (conteneurs #timeline et

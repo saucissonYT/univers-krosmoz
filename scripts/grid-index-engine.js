@@ -28,8 +28,8 @@
       matchesFilter: (card, filter, query) => filter === cfg.filterAllValue || cfg.getCardFilterTokens(card).includes(filter),
       getSearchHaystack: (card) => cfg.getCardName(card),
       sortInitialKey: (card) => Number(card.dataset.originalOrder),
-      buildGrid: null,          // (cards) => void — prépare le DOM (sections, données)
-      redistribute: null,       // (cards) => void — répartit les cartes dans le DOM
+      buildGrid: null,          // (cards) => void - prépare le DOM (sections, données)
+      redistribute: null,       // (cards) => void - répartit les cartes dans le DOM
       onSearchChange: null,     // (query, visibleCount) => void
       ...config
     };

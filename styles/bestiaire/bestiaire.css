@@ -794,6 +794,7 @@ body.bestiary-index-page .back-to-top:focus-visible::after {
   cursor: pointer;
   isolation: isolate;
   text-align: left;
+  text-decoration: none;
 }
 
 .bestiary-hunter-item::before {
@@ -5140,6 +5141,14 @@ a.bestiary-era-badge {
   background: rgba(8, 9, 14, 0.38);
 }
 
+.bestiary-variety-item.is-search-target {
+  border-color: rgba(255, 243, 189, 0.9);
+  background: rgba(66, 51, 15, 0.58);
+  box-shadow: 0 0 0 2px rgba(232, 201, 122, 0.22), 0 0 22px rgba(232, 201, 122, 0.32);
+  outline: 2px solid rgba(255, 243, 189, 0.9);
+  outline-offset: 3px;
+}
+
 .bestiary-variety-item img {
   width: 100%;
   max-width: 96px;
@@ -5357,7 +5366,7 @@ a.bestiary-era-badge {
    bloc min-width:921px qui définit --desktop-bestiary-track-size) sont
    écrivent display:grid / width / margin / grid-column en `!important`
    APRÈS l'ancien bloc de recherche. Pour les battre à armes égales, le
-   mode recherche doit employer `!important` lui aussi — et être placé
+   mode recherche doit employer `!important` lui aussi - et être placé
    en fin de fichier pour gagner le dernier mot.
    ===================================================================== */
 

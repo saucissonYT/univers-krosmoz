@@ -4488,6 +4488,7 @@
   };
 
   window.KROSMOZ.bestiaryEngine({
+    searchSection: "bestiaire",
     modes: ["monsters", "boss", "familiers"],
     getInitialMode: (hunter) => (hunter?.dataset.bestiaryMode === "boss" ? "boss" : "monsters"),
     initialModeData: (allPages, initialMode) => [{ mode: initialMode, pages: allPages }],

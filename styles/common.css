@@ -651,18 +651,6 @@ header[data-site-header] {
   text-align: center;
 }
 
-.krosmoz-search-group {
-  padding: 0.45rem 0.35rem 0.25rem;
-}
-
-.krosmoz-search-group-title {
-  padding: 0.4rem 0.5rem;
-  color: var(--gold-light, #e8c97a);
-  font: 700 0.72rem/1.2 'Cinzel', serif;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
 .krosmoz-search-result {
   display: block;
   padding: 0.82rem 0.9rem;
@@ -680,10 +668,17 @@ header[data-site-header] {
 }
 
 .krosmoz-search-result strong {
-  display: block;
   color: #fff7df;
   font: 700 0.92rem/1.25 'Cinzel', serif;
   letter-spacing: 0;
+}
+
+.krosmoz-search-result small {
+  display: inline-block;
+  margin-inline-start: 0.6rem;
+  color: var(--gold-light, #e8c97a);
+  font-size: 0.85rem;
+  line-height: 1.35;
 }
 
 .krosmoz-search-result span {

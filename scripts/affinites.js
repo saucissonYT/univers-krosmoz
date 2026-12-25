@@ -2235,7 +2235,7 @@ function createAffinityRelations() {
     siblings([eliatrope, eliatropeDragons[index]], "Jumeau ou jumelle du même Dofus");
   });
 
-  // Tout comprendre sur les Dofus Primordiaux, Ankama Animations, 1:17–2:09.
+  // Tout comprendre sur les Dofus Primordiaux, Ankama Animations, 1:17-2:09.
   parent("GRAND DRAGON", PRIMORDIAL_DRAGONS, "Père", "Dragons primordiaux du Monde des Douze");
   parent("GRAND DRAGON", ["ROTALSTRÖM"], "Père", "Dragons primordiaux du Nécromonde");
   siblings([...PRIMORDIAL_DRAGONS, "ROTALSTRÖM"], "Frères du côté paternel");
@@ -2743,7 +2743,7 @@ function createAffinityRelations() {
   couple("ISSERING", "LYSSE", "Époux");
   relationship("enemies", "ISSERING", "Comte vaincu", "COMTE SAVERNE", "Adversaire envoyé par Clustus");
 
-  // Manga DOFUS, éditions doubles t. 2, 4, 9–12 et figurine Arty (Ankama Shop).
+  // Manga DOFUS, éditions doubles t. 2, 4, 9-12 et figurine Arty (Ankama Shop).
   // https://www.ankama-shop.com/fr/49-mangas-dofus
   familyRelation("CRAIL", "Petit-fils de cœur", "ARTY", "Grand-père de cœur");
   relationship("enemies", "MANY", "Victime", "CRAIL", "Meurtrier");
@@ -2776,7 +2776,7 @@ function createAffinityRelations() {
   relationship("enemies", "MINUIT", "Personne traquée", "PYM EOLIATH", "Poursuivante");
   relationship("enemies", "MINUIT", "Personne enlevée", "WENDY", "Ravisseuse");
 
-  // Remington intégrale, p. 4–5, et synopsis des éditions Ankama.
+  // Remington intégrale, p. 4-5, et synopsis des éditions Ankama.
   // La filiation de Grany et sa transformation viennent du récit du site.
   // https://www.ankama-shop.com/upload/visio/9791033570400_Remington_Integrale.pdf
   parent("KOUTO SMISSE", ["REMINGTON SMISSE", "GRANY SMISSE"], "Père");
@@ -2823,7 +2823,7 @@ function createAffinityRelations() {
   parent("GALANTHE", ["QUARTZ", "AIGUILLE", "PULSAR"], "Mère");
   siblings(["QUARTZ", "AIGUILLE", "PULSAR"], "Fratrie");
 
-  // Manga WAKFU t. 2–5 et La Grande Vague t. 2–3 (Ankama Éditions).
+  // Manga WAKFU t. 2-5 et La Grande Vague t. 2-3 (Ankama Éditions).
   // https://www.ankama-shop.com/upload/visio/9791033505402_WAKFU_Manga_05.pdf
   ["CHIBI", "GROUGALORAGRAN"].forEach((hostage) => {
     relationship("enemies", "JIVA", "Captif", hostage, "Ravisseuse");
@@ -2834,7 +2834,7 @@ function createAffinityRelations() {
   relationship("enemies", "GROUGALORASALAR", "Personne empoisonnée", "YUGO", "Auteur de son empoisonnement");
   relationship("enemies", "GROUGALORASALAR", "Opposition après l’empoisonnement de Yugo", "AMALIA SHERAN SHARM");
 
-  // Ogrest t. 2–4 et WAKFU TCG, Bonta & Brâkmar, carte 131.
+  // Ogrest t. 2-4 et WAKFU TCG, Bonta & Brâkmar, carte 131.
   relationship("couples", "OGREST", "Bien-aimée", "DATHURA", "Amoureux de Dathura");
   relationship("friends", "OTOMAÏ", "Proximité et médiation auprès d’Ogrest", "DATHURA");
   relationship("friends", "OGREST", "Accompagnement de circonstance", "MALEC");

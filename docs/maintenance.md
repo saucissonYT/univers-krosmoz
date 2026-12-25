@@ -12,6 +12,20 @@ Les cartes des dernières fiches de l’accueil utilisent des miniatures WebP et
 
 Pour régénérer les miniatures existantes, exécuter `python tools/generate-card-images.py` avec Pillow disponible, puis `npm run version:assets`. Les variantes sont générées dans `assets/card-thumbnails/`, avec une empreinte de leur source dans le nom. `sources.json` conserve leur provenance pour les générations suivantes ; `data/card-images.js` fournit les tailles à l’accueil. Le fichier historique `data/latest-fiches.js` reste une source pour cet outil de miniatures, mais ne pilote plus les nouveautés. Les nouvelles cartes utilisent automatiquement leur image Open Graph originale si aucune miniature n'est disponible.
 
+## Historique des vidéos et des actualités
+
+Au démarrage, le serveur reprend les liens YouTube des cartes Médias et des sources des fiches personnages, ainsi que les sauvegardes locales des flux. Plusieurs citations de la même vidéo donnent un seul résultat, recherchable par les différents libellés et les noms des personnages. Pour un lien portant uniquement un numéro d’épisode, placer le nom de la série dans une balise `<cite>` avant le lien, dans le même élément de liste.
+
+L’attribut `title` du lien permet de préciser un titre complet. Si YouTube refuse la lecture intégrée d’une vidéo, ajouter `data-youtube-external` au lien de la fiche pour ouvrir directement sa page d’origine depuis la loupe.
+
+Le serveur relève les cinq sources d’actualités et les listes YouTube toutes les cinq minutes, même sans visite de l’accueil. Les critères éditoriaux des flux sont conservés. La limite de cinq actualités ne s’applique qu’à l’accueil.
+
+La table SQLite `search_publications` conserve les titres, résumés, sources, dates et liens ou identifiants YouTube sans limite de durée. Sauvegarder la base située dans `KROSMOZ_DATABASE_DIR` avec les autres données du site. Les vidéos et les articles complets restent chez leurs éditeurs. Une publication retirée par son auteur peut donc devenir indisponible.
+
+La loupe demande le catalogue via `GET /api/news-feed` avec l’en-tête `X-Krosmoz-Publications`. Elle transmet la dernière version reçue pour éviter de recharger un catalogue inchangé. Les mots saisis restent dans le navigateur. Les contrôles de recherche et de persistance sont inclus dans `npm run check:search`.
+
+## Vérifications avant publication
+
 Avant une publication, les contrôles principaux sont :
 
 - `npm run test:api-abuse` pour vérifier les limites des écritures, les usages humains et le plafonnement mémoire sans démarrer de serveur ;

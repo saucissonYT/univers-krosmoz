@@ -38,11 +38,11 @@ const works = [
     linkLabel: 'Fiche',
     preview: 'Cinq récits autour de Goultard : sa naissance, sa famille, les arènes de l’Hormonde, Dark Vlad et sa rencontre avec Tristepin.',
     timelinePlacements: [
-      { before: 'goultard-le-barbare', era: 'primitif', date: 'Ère primitive', title: 'Goultard Bazar — Le Divin Enfant', fragment: 'le-divin-enfant', preview: 'La naissance de Goultard et la visite du dieu Iop à Cabotine.' },
-      { before: 'goultard-le-barbare', era: 'primitif', date: 'Ère primitive', title: 'Goultard Bazar — Laisse pas traîner tes fils', fragment: 'laisse-pas-trainer-tes-fils', preview: 'La dernière veillée des enfants de Goultard, avant le drame raconté dans Goultard le Barbare.' },
-      { after: 'dofus-arena-manga', era: 'dofus', date: 'Âge des Dofus', title: 'Goultard Bazar — La Théorie du K.-O.', fragment: 'la-theorie-du-ko', preview: 'Goultard affronte les combattants de l’Hormonde.' },
-      { after: 'dofus-monster-zatoishwan', era: 'dofus', date: 'Âge des Dofus', title: 'Goultard Bazar — Mauvais plan', fragment: 'mauvais-plan', preview: 'Dark Vlad cherche à quitter son labyrinthe.' },
-      { before: 'wakfu-saison-1', era: 'wakfu', date: 'Ère du Wakfu', title: 'Goultard Bazar — Goultard Z', fragment: 'goultard-z', preview: 'Goultard rencontre Tristepin dans un récit humoristique.' }
+      { before: 'goultard-le-barbare', era: 'primitif', date: 'Ère primitive', title: 'Goultard Bazar - Le Divin Enfant', fragment: 'le-divin-enfant', preview: 'La naissance de Goultard et la visite du dieu Iop à Cabotine.' },
+      { before: 'goultard-le-barbare', era: 'primitif', date: 'Ère primitive', title: 'Goultard Bazar - Laisse pas traîner tes fils', fragment: 'laisse-pas-trainer-tes-fils', preview: 'La dernière veillée des enfants de Goultard, avant le drame raconté dans Goultard le Barbare.' },
+      { after: 'dofus-arena-manga', era: 'dofus', date: 'Âge des Dofus', title: 'Goultard Bazar - La Théorie du K.-O.', fragment: 'la-theorie-du-ko', preview: 'Goultard affronte les combattants de l’Hormonde.' },
+      { after: 'dofus-monster-zatoishwan', era: 'dofus', date: 'Âge des Dofus', title: 'Goultard Bazar - Mauvais plan', fragment: 'mauvais-plan', preview: 'Dark Vlad cherche à quitter son labyrinthe.' },
+      { before: 'wakfu-saison-1', era: 'wakfu', date: 'Ère du Wakfu', title: 'Goultard Bazar - Goultard Z', fragment: 'goultard-z', preview: 'Goultard rencontre Tristepin dans un récit humoristique.' }
     ]
   },
   {
@@ -116,7 +116,7 @@ const works = [
   {
     era: 'dofus',
     date: 'Premiers récits Dofus',
-    title: 'DOFUS Heroes — Kerubim',
+    title: 'DOFUS Heroes - Kerubim',
     type: 'Webtoon',
     href: '../histoire/kerubim',
     image: '../../assets/oeuvres/kerubim.webp',
@@ -175,7 +175,7 @@ const works = [
   {
     era: 'dofus',
     date: 'Âge des Dofus',
-    title: 'DOFUS Arena — Jeu',
+    title: 'DOFUS Arena - Jeu',
     type: 'Game',
     linkType: 'webtoon',
     href: '../histoire/dofus-arena',
@@ -187,7 +187,7 @@ const works = [
   {
     era: 'dofus',
     date: 'Âge des Dofus',
-    title: 'DOFUS Arena — Manga',
+    title: 'DOFUS Arena - Manga',
     type: 'Manga',
     href: '../histoire/dofus-arena-manga',
     image: '../../assets/oeuvres/mangas/dofus-arena-manga-couverture.jpg',
@@ -279,7 +279,7 @@ const works = [
   {
     era: "dofus",
     date: "Âge des Dofus",
-    title: "Dofus Quest — Les Mains d’Eniripsa",
+    title: "Dofus Quest - Les Mains d’Eniripsa",
     type: "BD",
     href: "../histoire/dofus-les-mains-eniripsa",
     image: "../../assets/oeuvres/livres/dofus-les-mains-eniripsa.webp",
@@ -307,7 +307,7 @@ const works = [
   {
     era: "dofus",
     date: "Aux trésors de Kerubim",
-    title: "Dofus — Aux trésors de Kerubim (romans)",
+    title: "Dofus - Aux trésors de Kerubim (romans)",
     type: "Roman",
     href: "../histoire/dofus-aux-tresors-kerubim-romans",
     image: "../../assets/oeuvres/livres/dofus-aux-tresors-kerubim-romans.webp",
@@ -315,7 +315,7 @@ const works = [
     linkLabel: "Fiche",
     preview: "À Astrub, Joris écoute les exploits de son Papycha avant de partir lui-même à l’aventure avec Simone.",
     extent: "5 romans",
-    years: "2014–2015",
+    years: "2014-2015",
     category: "romans",
     keywords: "Christophe Lambert, avec la participation de Tot Le Ciel sur la tête Une étoile pour le shérif Panique à Astrub ! Le Décapiteur de Soiffard Tous en piste !",
     characters: ["kerubim-crepin", "joris-jurgen", "simone", "lou", "tortue-brutale", "kanigroo", "crocosec", "indie-delagrandaventure"],
@@ -359,7 +359,7 @@ const works = [
   {
     era: "dofus",
     date: "Âge des Dofus",
-    title: "Dofus — Vous êtes maître du récit",
+    title: "Dofus - Vous êtes maître du récit",
     type: "Livre-jeu",
     href: "../histoire/dofus-livres-jeux",
     image: "../../assets/oeuvres/livres/dofus-livres-jeux.webp",
@@ -367,7 +367,7 @@ const works = [
     linkLabel: "Fiche",
     preview: "À vous de choisir votre classe et de partir sur les traces des six Dofus primordiaux avec Mériana.",
     extent: "6 livres-jeux",
-    years: "2013–2019",
+    years: "2013-2019",
     category: "romans",
     keywords: "livres jeux livres dont vous êtes le héros LDVELH Halden (Bruno Martin), avec la participation de Tot Les Vents d’émeraude Le Fil pourpre Les Larmes turquoise La Pyramide ocre De cendre et d’ivoire La Lune d’ébène",
     characters: ["meriana", "dark-vlad", "goultard", "kerubim-crepin", "dragon-cochon", "chene-mou", "aguabrial", "otomai", "prosperus-elementor", "terrakourial", "dardondakal"],
@@ -518,7 +518,7 @@ const works = [
   {
     era: "wakfu",
     date: "Avant la saison 1",
-    title: "Wakfu Heroes — Percimol",
+    title: "Wakfu Heroes - Percimol",
     type: "BD",
     href: "../histoire/wakfu-heroes-percimol",
     image: "../../assets/oeuvres/livres/wakfu-heroes-percimol.webp",
@@ -570,7 +570,7 @@ const works = [
   {
     era: "wakfu",
     date: "Ère du Wakfu",
-    title: "Wakfu — Les Larmes de sang",
+    title: "Wakfu - Les Larmes de sang",
     type: "BD",
     href: "../histoire/wakfu-les-larmes-de-sang",
     image: "../../assets/oeuvres/livres/wakfu-les-larmes-de-sang.webp",
@@ -578,7 +578,7 @@ const works = [
     linkLabel: "Fiche",
     preview: "Silas, un jeune Sacrieur, apprend à maîtriser la magie du sang pour protéger Naïma.",
     extent: "2 tomes",
-    years: "2009–2011",
+    years: "2009-2011",
     category: "bd",
     keywords: "Grégory Charlet Silas Naïma",
     characters: ["silas", "naima", "infectious", "deesse-sacrieur", "nox", "nausea"],
@@ -587,7 +587,7 @@ const works = [
   {
     era: "wakfu",
     date: "Ère du Wakfu",
-    title: "Wakfu Nébuleuse — L’Île de Lorose",
+    title: "Wakfu Nébuleuse - L’Île de Lorose",
     type: "BD",
     href: "../histoire/wakfu-ile-de-lorose",
     image: "../../assets/oeuvres/livres/wakfu-ile-de-lorose.webp",
@@ -655,7 +655,7 @@ const works = [
   {
     era: "wakfu",
     date: "Avant l’épisode 1",
-    title: "Les Chroniques de Wakfu — Maille à partir",
+    title: "Les Chroniques de Wakfu - Maille à partir",
     type: "BD",
     href: "../histoire/les-chroniques-de-wakfu",
     image: "../../assets/oeuvres/livres/les-chroniques-de-wakfu.webp",
@@ -684,7 +684,7 @@ const works = [
   {
     era: "wakfu",
     date: "Saison 1",
-    title: "Wakfu — Les romans",
+    title: "Wakfu - Les romans",
     type: "Roman",
     href: "../histoire/wakfu-romans",
     image: "../../assets/oeuvres/livres/wakfu-romans.webp",
@@ -692,7 +692,7 @@ const works = [
     linkLabel: "Fiche",
     preview: "Des Roublards en dirigeable dévalisent la Confrérie du Tofu pendant la traversée vers l’île d’Oma.",
     extent: "9 romans",
-    years: "2013–2015",
+    years: "2013-2015",
     category: "romans",
     keywords: "Christophe Lambert, avec la participation de Tot L’Attaque surprise Le Repaire des Roublards L’Affaire est dans le sac L’Eau et la Glace Danger dans la jungle Réunion de famille Les Naufrageurs L’Île de Gingerbrède Le Spectre aux doigts d’or",
     characters: ["yugo", "gruffon", "tristepin", "evangelyne", "ruel-stroud", "amalia-sheran-sharm", "rubilax", "az", "nox"],
@@ -745,7 +745,7 @@ const works = [
   {
     era: "wakfu",
     date: "Saisons 1 et 2",
-    title: "Wakfu — La série BD",
+    title: "Wakfu - La série BD",
     type: "BD",
     href: "../histoire/wakfu-la-serie-bd",
     image: "../../assets/oeuvres/livres/wakfu-la-serie-bd.webp",
@@ -753,9 +753,9 @@ const works = [
     linkLabel: "Fiche",
     preview: "De Shak Shaka au Théâtre maudit, la Confrérie du Tofu vit trois aventures entre les épisodes de Wakfu.",
     extent: "5 tomes",
-    years: "2011–2013",
+    years: "2011-2013",
     category: "bd",
-    keywords: "Isabelle Bauthian, Wuye Changjie, Kahel, Mig, Saturax, Laurent Bramardi et Tom Gobart Les Kamas de la soif — Partie 1 Les Kamas de la soif — Partie 2 Shak Shaka — Partie 1 Shak Shaka — Partie 2 Le Théâtre maudit",
+    keywords: "Isabelle Bauthian, Wuye Changjie, Kahel, Mig, Saturax, Laurent Bramardi et Tom Gobart Les Kamas de la soif - Partie 1 Les Kamas de la soif - Partie 2 Shak Shaka - Partie 1 Shak Shaka - Partie 2 Le Théâtre maudit",
     characters: ["yugo", "ruel-stroud", "tristepin", "evangelyne", "amalia-sheran-sharm", "rubilax", "az", "gruffon", "shak-shaka", "pashups", "robber-smisse"],
     details: ["Shak Shaka se déroule pendant la saison 1 de Wakfu. Les Kamas de la soif et Le Théâtre maudit se situent pendant la saison 2."],
     showDate: true,
@@ -763,7 +763,7 @@ const works = [
       {
         after: "wakfu-saison-1",
         date: "Saison 1",
-        title: "Wakfu — Shak Shaka",
+        title: "Wakfu - Shak Shaka",
         fragment: "shak-shaka",
           image: "../../assets/oeuvres/livres/wakfu-shak-shaka.webp",
         keywords: "Wakfu La série BD",
@@ -772,7 +772,7 @@ const works = [
       {
         after: "wakfu-saison-2",
         date: "Saison 2",
-        title: "Wakfu — Les Kamas de la soif",
+        title: "Wakfu - Les Kamas de la soif",
         fragment: "les-kamas-de-la-soif",
         keywords: "Wakfu La série BD",
         preview: "Dans le désert, Yugo et ses amis cherchent les Gélutins qui approvisionnaient une station thermale en eau."
@@ -780,7 +780,7 @@ const works = [
       {
         before: "wakfu-manga",
         date: "Saison 2",
-        title: "Wakfu — Le Théâtre maudit",
+        title: "Wakfu - Le Théâtre maudit",
         fragment: "le-theatre-maudit",
           image: "../../assets/oeuvres/livres/wakfu-le-theatre-maudit.webp",
         keywords: "Wakfu La série BD",

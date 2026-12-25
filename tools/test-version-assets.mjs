@@ -69,6 +69,37 @@ try {
   assert.notEqual(first[0], second[0], "Le changement doit remonter du CSS au HTML");
   assert.notEqual(first[1], second[1], "Les portraits calculés changent de version");
   assert.deepEqual(await publish(), second);
+  await mkdir(join(fixture, "pages"), { recursive: true });
+  await mkdir(join(fixture, "data/chroniques/recherches"), { recursive: true });
+  const enDash = String.fromCodePoint(0x2013);
+  const emDash = String.fromCodePoint(0x2014);
+  const publicationSnapshot = async () => [
+    await get("output/publication/index.html"),
+    await get("output/publication/manifest.json")
+  ];
+  const beforeRejections = await publicationSnapshot();
+  await put("index.html", (await get("index.html")) + "\n<p>Nouvelle version - à publier</p>");
+  const expectDashRejection = async (file, content) => {
+    await put(file, "\n" + content);
+    const rejected = run("--publish");
+    assert.equal(rejected.status, 1, rejected.stderr);
+    assert.ok(rejected.stderr.includes(file + ":2"), rejected.stderr);
+    assert.match(rejected.stderr, /tiret simple/i);
+    assert.deepEqual(await publicationSnapshot(), beforeRejections, "Une publication refusée doit rester sans effet");
+  };
+  for (const dash of [enDash, "&ndash;", "&mdash;", "&#8211;", "&#8212;", "&#x2013;", "&#x2014;"]) {
+    await expectDashRejection("pages/test-tirets.html", `<p>${dash}</p>`);
+  }
+  await put("pages/test-tirets.html", "<p>-</p>\n");
+  await expectDashRejection("data/krosmoz-dle.json", JSON.stringify([{ label: emDash }]));
+  await put("data/krosmoz-dle.json", JSON.stringify([{ label: "-" }]));
+  await expectDashRejection("scripts/test-tirets.js", 'const dash = "\\u2013";');
+  await put("scripts/test-tirets.js", 'const dash = "-";\n');
+  await expectDashRejection("styles/test-tirets.css", 'main::before { content: "\\2014 "; }');
+  await put("styles/test-tirets.css", 'main::before { content: "-"; }\n');
+  await put("data/chroniques/recherches/notes.html", `<p>${enDash}</p>\n`);
+  assert.equal(run("--publish").status, 0, "Les documents internes de recherche ne doivent pas bloquer le déploiement");
+  assert.match(await get("output/publication/index.html"), /Nouvelle version - à publier/);
   await put("scripts/nested/child.mjs", 'import "../a.js";\n');
   const cycleBefore = await snapshot();
   const cycle = run();

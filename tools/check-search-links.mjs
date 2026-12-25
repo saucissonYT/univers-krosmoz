@@ -11,6 +11,20 @@ const match = source.match(/window\.KROSMOZ_SEARCH_DATA\s*=\s*(\[[\s\S]*\])\s*;/
 assert.ok(match, "Catalogue de recherche introuvable");
 const entries = JSON.parse(match[1]);
 assert.ok(Array.isArray(entries) && entries.length > 0, "Index de recherche vide ou invalide");
+const sections = source.match(/window\.KROSMOZ_SEARCH_SECTIONS\s*=\s*(\[[\s\S]*?\])\s*;/);
+assert.ok(sections, "Rubriques de recherche introuvables");
+const links = source.match(/window\.KROSMOZ_SEARCH_LINKS\s*=\s*(\[[\s\S]*?\])\s*;/);
+assert.ok(links, "Liens directs de recherche introuvables");
+entries.push(...JSON.parse(links[1]));
+const destinations = new Set(entries.map(entry => entry.href));
+for (const { type, href, entries: cards } of JSON.parse(sections[1])) {
+  for (const card of cards) {
+    const target = card.href || href;
+    if (destinations.has(target)) continue;
+    destinations.add(target);
+    entries.push({ title: card.title || type, href: target });
+  }
+}
 async function request(url) {
   const req = { url, method: "HEAD", headers: { host: "univers-krosmoz.fr" }, socket: { remoteAddress: "203.0.113.42" } };
   const res = new Writable({ write(chunk, encoding, callback) { callback(); } });

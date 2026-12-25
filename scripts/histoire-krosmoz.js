@@ -84,11 +84,11 @@ if (eventPicker && eventOptions) {
       link.href = '#' + title.id;
       const eventTitle = title.textContent.trim();
       const date = section.dataset.storyDate;
-      link.dataset.label = (date || era) + ' — ' + eventTitle;
+      link.dataset.label = (date || era) + ' - ' + eventTitle;
       if (date) {
         const period = document.createElement('span');
         period.className = 'story-event-period';
-        period.textContent = date + ' — ';
+        period.textContent = date + ' - ';
         link.append(period);
       }
       link.append(eventTitle);

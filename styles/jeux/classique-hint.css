@@ -118,6 +118,27 @@
   }
 }
 
+/* En paysage, garder l'indice à côté de la saisie. */
+@media (min-width: 520px) and (max-width: 1024px) and (max-height: 520px) {
+  .classique-dle-page .dle-intro {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: .85rem;
+  }
+
+  .classique-dle-page .dle-intro > * { grid-column: 1 / -1; }
+  .classique-dle-page .dle-intro .classic-hint-section { grid-column: 1; }
+  .classique-dle-page .classic-hint-box { padding: .6rem; }
+  .classique-dle-page .classic-hint-box p { font-size: clamp(1rem, 2.2vw, 1.15rem); line-height: 1.2; }
+  .classique-dle-page .classic-hint-section:not([hidden]) + .dle-search {
+    grid-column: 2;
+    margin-top: .55rem;
+  }
+  .classique-dle-page .dle-search-line { position: relative; grid-template-columns: minmax(0, 1fr) auto; }
+  .classique-dle-page .dle-search-input { position: static; }
+  .classique-dle-page #guess-button { min-width: 0; padding-inline: .75rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .classique-dle-page .classic-hint-button {
     transition: none;

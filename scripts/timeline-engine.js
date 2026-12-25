@@ -10,11 +10,11 @@
 
   // Moteur partagé des frises chronologiques (chronologie-historique et
   // chronologie des œuvres) : sections d'ère, alternance gauche/droite,
-  // filtres par ère, fond synchronisé au scroll — paramétré via la config.
+  // filtres par ère, fond synchronisé au scroll - paramétré via la config.
   window.KROSMOZ.timelineEngine = (config) => {
     // Note : la révélation d'arrivée de la cascade est gérée inline dans le
     // HTML des deux pages (#timeline-arrival) pour exister dès le premier
-    // paint — voir la fin de la transition dans chronologie-historique.html.
+    // paint - voir la fin de la transition dans chronologie-historique.html.
     const cfg = {
       containerId: "",
       data: [],
@@ -267,7 +267,7 @@
 
       setupTimelineCursor(tl, visibleEras);
 
-      // NOTE — La bascule HISTOIRE ⇄ ŒUVRES est gérée par
+      // NOTE - La bascule HISTOIRE ⇄ ŒUVRES est gérée par
       // scripts/chronologies-mode.js (changement de mode dans la même page,
       // derrière la cascade du site), via un écouteur délégué sur
       // .timeline-tile. Le moteur ne fait que construire les tuiles.
@@ -290,7 +290,7 @@
     // La barre de scroll native est masquée : à sa place, une ligne
     // pointillée segmentée par ère (couleurs de chaque âge) court sous la
     // frise, et le personnage (assets/chronologie/curseur.webp) sert de
-    // poignée. On peut le saisir — ou cliquer sur la barre — pour se
+    // poignée. On peut le saisir - ou cliquer sur la barre - pour se
     // déplacer dans la chronologie.
     function setupTimelineCursor(tl, visibleEras) {
       const scroll = tl.querySelector(".timeline-scroll");
@@ -422,7 +422,7 @@
         updateEraBg();
       };
 
-      // Saisir le personnage — ou cliquer n'importe où sur la barre —
+      // Saisir le personnage - ou cliquer n'importe où sur la barre -
       // déplace la frise : le curseur suit le pointeur.
       let dragging = false;
       const barRect = () => bar.getBoundingClientRect();

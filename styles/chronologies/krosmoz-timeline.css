@@ -1,5 +1,5 @@
 /* ──────────────────────────────────────────────────────────
-   Krosmoz Timeline – frise horizontale à cartes images
+   Krosmoz Timeline - frise horizontale à cartes images
    Les cartes (portrait) s'explorent de gauche à droite.
    ────────────────────────────────────────────────────────── */
 
@@ -89,7 +89,7 @@ body {
 }
 
 /* FOND D'ÈRE : le bandeau change d'ambiance selon l'ère de la position
-   courante — crois-fondu entre les images des quatre ères (comme sur
+   courante - crois-fondu entre les images des quatre ères (comme sur
    l'ancienne chronologie verticale). */
 
 .timeline-era-bg {
@@ -133,7 +133,7 @@ body {
 }
 
 
-/* HEADER — même présentation que les titres Œuvres / Personnages / Régions */
+/* HEADER - même présentation que les titres Œuvres / Personnages / Régions */
 
 .timeline-header {
   width: min(1400px, calc(100% - 80px));
@@ -247,7 +247,7 @@ body {
 }
 
 
-/* TUILES HEXAGONALES (HISTOIRE / ŒUVRES) — sous le titre, dans le style
+/* TUILES HEXAGONALES (HISTOIRE / ŒUVRES) - sous le titre, dans le style
    des onglets Animation / Jeux / Webtoon de l'index Œuvres. */
 
 .timeline-tiles {
@@ -455,7 +455,7 @@ body {
   outline: none;
 }
 
-/* BANDEAU DE RECHERCHE — même modèle que les bandeaux des index
+/* BANDEAU DE RECHERCHE - même modèle que les bandeaux des index
    Œuvres / Régions / Personnages (.works-filter-band). */
 
 .timeline-filter-band {
@@ -883,7 +883,7 @@ a.timeline-content:focus-visible {
 /* Queues en fondu : le pointillé reste pleinement visible sur toute la
    barre, et se prolonge seulement au-delà (hors de la barre) en fondu
    jusqu'à sa disparition. On masque les queues avec un dégradé de la
-   couleur de fond — pas de mask-image (var() non résolu dans les masques
+   couleur de fond - pas de mask-image (var() non résolu dans les masques
    rendait la ligne invisible). */
 .timeline-scrollbar::before,
 .timeline-scrollbar::after {
@@ -1233,7 +1233,7 @@ a.timeline-content:focus-visible {
 }
 
 /* Scrollbar de page masquée : la scrollbar native est peinte par le
-   navigateur au-dessus de tout contenu — elle créait une bande vide à droite
+   navigateur au-dessus de tout contenu - elle créait une bande vide à droite
    pendant la transition cascade. En la masquant, la couverture couvre
    l'écran bord à bord ; le défilement reste possible (molette, clavier,
    glisser). La frise masque déjà sa propre scrollbar horizontale. Ciblée
@@ -1260,7 +1260,7 @@ body::-webkit-scrollbar {
   }
 }
 
-/* BAS DE PAGE — sur les deux chronologies, on garde directement les mentions légales. */
+/* BAS DE PAGE - sur les deux chronologies, on garde directement les mentions légales. */
 body[data-chronologie-mode] .krosmoz-page-actions,
 body[data-chronologie-mode] .krosmoz-page-share,
 body[data-chronologie-mode] .krosmoz-contribution-link {

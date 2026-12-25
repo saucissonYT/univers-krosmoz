@@ -630,9 +630,12 @@ http://www.univers-krosmoz.fr/* https://univers-krosmoz.fr/:splat 301!
 /pages/personnages/captain-amakna /pages/personnages/captain-amakna.html 200
 /pages/jeux/quiz-krosmoz /pages/jeux/quiz-krosmoz.html 200
 /artefacts /pages/artefacts/artefacts.html 200
+/artefacts/:slug /pages/artefacts/artefacts.html 200
 /pages/artefacts /artefacts 301
 /pages/artefacts/artefacts /artefacts 301
 /bestiaire /pages/bestiaire/bestiaire.html 200
+/bestiaire/boss /bestiaire#boss 301
+/bestiaire/:slug /pages/bestiaire/bestiaire.html 200
 /bestiaire.html /bestiaire 301
 /pages/bestiaire /bestiaire 301
 /pages/bestiaire/bestiaire /bestiaire 301

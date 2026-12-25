@@ -1894,7 +1894,7 @@ function generiqueFinal(){
   '<div class="motDeFin"><div class="ornementFin" aria-hidden="true">'+icon('award')+'</div>'+
   '<h2>Félicitations !</h2><p>Vous avez éradiqué l’intégralité des bots du Monde des Douze.</p>'+
   '<p>Ceux-ci représentaient malheureusement <strong>99,98 %</strong> de nos abonnements.</p>'+
-  '<div class="sceauFin"><strong>ANKAMA</strong> <span>—</span> Liquidation judiciaire</div></div>');
+  '<div class="sceauFin"><strong>ANKAMA</strong> <span>-</span> Liquidation judiciaire</div></div>');
  body.querySelector('.sceauFin strong').textContent=nomStudio(st.entreprise);
  modal.classList.add('epilogue');synchroniserAudio();
  $('close').hidden=true;
@@ -2620,7 +2620,7 @@ function zoneList(){
  const nav=body.querySelector('.chapitres'),cartes=$('cartes');
  const boutons=chapitres.map(([titre],k)=>{
   const b=document.createElement('button');b.type='button';
-  b.textContent=numeroZone(k*4)+'–'+numeroZone(k*4+3);b.title=territoires.slice(k*4,k*4+4).some((_,j)=>accessible(k*4+j))?titre:'Chapitre verrouillé';
+  b.textContent=numeroZone(k*4)+'-'+numeroZone(k*4+3);b.title=territoires.slice(k*4,k*4+4).some((_,j)=>accessible(k*4+j))?titre:'Chapitre verrouillé';
   b.setAttribute('aria-label','Zones '+(k*4+1)+' à '+(k*4+4)+' · '+b.title);
   b.onclick=()=>affiche(k);nav.append(b);return b
  });
@@ -4156,7 +4156,7 @@ function ouvrirFlash(plan){
  evenement={id,duree,fin:time+duree,score:0};dernierFlash=id;
  infoFlash.hidden=false;infoFlash.firstElementChild.textContent=titre;
  infoFlash.querySelector('div').textContent=texte;
- log(titre+' — '+texte);
+ log(titre+' - '+texte);
  if(id==='fuite')for(const a of bots)fuir(a);
  if(id==='or'){orCree=0;prochainOr=time}
  spawnTimer=0;afficherFlash();placerFlash()

@@ -49,7 +49,7 @@
   },
   {
     "slug": "kerubim",
-    "title": "DOFUS Heroes — Kerubim",
+    "title": "DOFUS Heroes - Kerubim",
     "description": "Kerubim Crépin infiltre Lombrocorp pour une mission périlleuse, mettant à l'épreuve son expérience d'aventurier légendaire d'Astrub.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/kerubim.webp"
   },
@@ -79,13 +79,13 @@
   },
   {
     "slug": "dofus-arena",
-    "title": "DOFUS Arena — Jeu",
+    "title": "DOFUS Arena - Jeu",
     "description": "L'histoire des Démons des Heures, de l'Hormonde et des arènes intemporelles.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/webtoons/dofus-arena.webp"
   },
   {
     "slug": "dofus-arena-manga",
-    "title": "DOFUS Arena — Manga",
+    "title": "DOFUS Arena - Manga",
     "description": "Pym part à la recherche de Wendy, enlevée par Minuit. Dans l’Hormonde, il devient entraîneur d’une équipe de gladiateurs.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/mangas/dofus-arena-manga-couverture.jpg"
   },
@@ -133,7 +133,7 @@
   },
   {
     "slug": "dofus-les-mains-eniripsa",
-    "title": "Dofus Quest — Les Mains d’Eniripsa",
+    "title": "Dofus Quest - Les Mains d’Eniripsa",
     "description": "Deux guérisseurs cherchent les fleurs de Dzibi, sous les yeux de la déesse Eniripsa et de Rushu.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/livres/dofus-les-mains-eniripsa.webp"
   },
@@ -145,7 +145,7 @@
   },
   {
     "slug": "dofus-aux-tresors-kerubim-romans",
-    "title": "Dofus — Aux trésors de Kerubim (romans)",
+    "title": "Dofus - Aux trésors de Kerubim (romans)",
     "description": "À Astrub, Joris écoute les exploits de son Papycha avant de partir lui-même à l’aventure avec Simone.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/livres/dofus-aux-tresors-kerubim-romans.webp"
   },
@@ -169,7 +169,7 @@
   },
   {
     "slug": "dofus-livres-jeux",
-    "title": "Dofus — Vous êtes maître du récit",
+    "title": "Dofus - Vous êtes maître du récit",
     "description": "À vous de choisir votre classe et de partir sur les traces des six Dofus primordiaux avec Mériana.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/livres/dofus-livres-jeux.webp"
   },
@@ -247,7 +247,7 @@
   },
   {
     "slug": "wakfu-heroes-percimol",
-    "title": "Wakfu Heroes — Percimol",
+    "title": "Wakfu Heroes - Percimol",
     "description": "Armé de son marteau, Percimol se dresse contre les Taures qui pillent le village des Flaqueux.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/livres/wakfu-heroes-percimol.webp"
   },
@@ -271,13 +271,13 @@
   },
   {
     "slug": "wakfu-les-larmes-de-sang",
-    "title": "Wakfu — Les Larmes de sang",
+    "title": "Wakfu - Les Larmes de sang",
     "description": "Silas, un jeune Sacrieur, apprend à maîtriser la magie du sang pour protéger Naïma.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/livres/wakfu-les-larmes-de-sang.webp"
   },
   {
     "slug": "wakfu-ile-de-lorose",
-    "title": "Wakfu Nébuleuse — L’Île de Lorose",
+    "title": "Wakfu Nébuleuse - L’Île de Lorose",
     "description": "Un Iop, une Sadida et un chien fantôme cherchent une île effacée des cartes depuis l’âge des Dofus.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/livres/wakfu-ile-de-lorose.webp"
   },
@@ -307,7 +307,7 @@
   },
   {
     "slug": "les-chroniques-de-wakfu",
-    "title": "Les Chroniques de Wakfu — Maille à partir",
+    "title": "Les Chroniques de Wakfu - Maille à partir",
     "description": "Six récits suivent un kama de poche en poche, de la boutique d’un marchand au chemin où commence la série Wakfu.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/livres/les-chroniques-de-wakfu.webp"
   },
@@ -319,7 +319,7 @@
   },
   {
     "slug": "wakfu-romans",
-    "title": "Wakfu — Les romans",
+    "title": "Wakfu - Les romans",
     "description": "Des Roublards en dirigeable dévalisent la Confrérie du Tofu pendant la traversée vers l’île d’Oma.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/livres/wakfu-romans.webp"
   },
@@ -349,7 +349,7 @@
   },
   {
     "slug": "wakfu-la-serie-bd",
-    "title": "Wakfu — La série BD",
+    "title": "Wakfu - La série BD",
     "description": "De Shak Shaka au Théâtre maudit, la Confrérie du Tofu vit trois aventures entre les épisodes de Wakfu.",
     "image": "https://univers-krosmoz.fr/assets/oeuvres/livres/wakfu-la-serie-bd.webp"
   },

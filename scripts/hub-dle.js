@@ -3,7 +3,8 @@
 
   const helpers = window.KROSMOZ?.helpers;
   const engine = window.KROSMOZ?.dleEngine;
-  const day = helpers?.dayKey ? helpers.dayKey() : new Date().toISOString().slice(0, 10);
+  const currentDay = () => helpers?.dayKey ? helpers.dayKey() : new Date().toISOString().slice(0, 10);
+  let day = currentDay();
   const readJson = (key) => { try { return JSON.parse(globalThis.KROSMOZ.safeStorage.getItem(key) || "null"); } catch { return null; } };
 
   const gameState = {
@@ -23,7 +24,7 @@
       const stats = readJson("citation-dle:fr:stats:v1");
       const complete = Boolean(state?.finished || state?.won || stats?.days?.[day]?.won);
       const guesses = Array.isArray(state?.guessedSlugs) ? state.guessedSlugs : [];
-      return { complete, attempts: guesses.length };
+      return { complete, attempts: guesses.length || stats?.days?.[day]?.attempts || 0 };
     },
     splash() {
       const state = readJson(`krosmoz-dle:splash:fr:${day}`);
@@ -57,21 +58,42 @@
     if (shareSection) shareSection.hidden = !Object.values(states).every(state => state.complete);
   };
   refreshResults();
-  // Le bouton Retour peut restaurer le hub sans réexécuter ce script.
-  window.addEventListener("pageshow", event => {
-    if (event.persisted) refreshResults();
-  });
   if (!engine) return;
 
+  const help = engine.createDialog(document.querySelector("[data-howto-modal]"), "howto-open");
+  document.querySelectorAll("[data-howto-open]").forEach(button => button.addEventListener("click", help.open));
+  document.querySelectorAll("[data-howto-close]").forEach(button => button.addEventListener("click", help.close));
+
   const modal = document.querySelector("[data-dle-global-share-modal]");
+  const dialog = engine.createDialog(modal, "dle-hub-share-open");
   const image = document.querySelector("[data-dle-global-share-image]");
   const status = document.querySelector("[data-dle-global-share-status]");
   const openButton = document.querySelector("[data-dle-global-share-open]");
   const closeButtons = document.querySelectorAll("[data-dle-global-share-close]");
   const nativeButton = document.querySelector("[data-dle-global-native]");
-  const number = engine.challengeNumber(day);
-  let blob = null;
-  let objectUrl = "";
+  // La carte existe dès le début du rendu, même si le PNG n'est pas encore prêt.
+  let shareCard = null;
+
+  // Le hub peut être resté ouvert dans un autre onglet ou restauré par le bouton Retour.
+  const syncResults = () => {
+    const previousDay = day;
+    const previous = shareCard && JSON.stringify(states);
+    day = currentDay();
+    refreshResults();
+    if (shareCard && (previousDay !== day || previous !== JSON.stringify(states))) {
+      dialog.close();
+      if (shareCard.url) URL.revokeObjectURL(shareCard.url);
+      shareCard = null;
+      image?.removeAttribute("src");
+      image?.classList.remove("is-ready");
+      status.textContent = "";
+    }
+  };
+  window.addEventListener("pageshow", event => { if (event.persisted) syncResults(); });
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) syncResults(); });
+  window.addEventListener("storage", event => {
+    if (!event.key || /^(krosmoz-dle:|citation-dle:|univers-krosmoz:quiz-dle:)/.test(event.key)) syncResults();
+  });
 
   const loadClassicGrid = async () => {
     const { guesses, targetSlug, snapshots, targetSnapshot } = states.classique;
@@ -98,7 +120,13 @@
   };
 
   const createCard = async () => {
-    if (blob) return blob; if (document.fonts?.ready) await document.fonts.ready; const canvas = document.createElement("canvas"); canvas.width = 1200; canvas.height = 630; const ctx = canvas.getContext("2d"); const classicGrid = await loadClassicGrid();
+    const number = engine.challengeNumber(day);
+    if (document.fonts?.ready) await document.fonts.ready;
+    const canvas = document.createElement("canvas");
+    canvas.width = 1200;
+    canvas.height = 630;
+    const ctx = canvas.getContext("2d");
+    const classicGrid = await loadClassicGrid();
     const background = await engine.canvas.loadShareImage("/assets/jeux/dle.webp").catch(() => null); ctx.fillStyle = "#07070e"; ctx.fillRect(0, 0, canvas.width, canvas.height); if (background) engine.canvas.drawCoverImage(ctx, background, 0, 0, canvas.width, canvas.height); ctx.fillStyle = "rgba(3,4,8,.87)"; ctx.fillRect(0, 0, canvas.width, canvas.height);
     engine.canvas.roundedPath(ctx, 54, 42, 1092, 546, 18); ctx.fillStyle = "rgba(7,8,14,.78)"; ctx.fill(); ctx.strokeStyle = "rgba(232,201,122,.58)"; ctx.lineWidth = 2; ctx.stroke();
     ctx.fillStyle = "#e8c97a"; ctx.font = "700 19px Cinzel, Georgia, serif"; ctx.fillText(`KROSMOZDLE #${number}`, 94, 92);
@@ -112,39 +140,62 @@
     engine.canvas.roundedPath(ctx, 620, 214, 480, 302, 14); ctx.fillStyle = "rgba(2,3,7,.30)"; ctx.fill(); ctx.strokeStyle = "rgba(232,201,122,.18)"; ctx.stroke(); ctx.fillStyle = "#e8c97a"; ctx.font = "700 16px Cinzel, Georgia, serif"; ctx.fillText("QUIZ", 660, 258);
     [["FACILE", states.quiz.statuses.facile], ["MOYEN", states.quiz.statuses.moyen], ["DIFFICILE", states.quiz.statuses.difficile]].forEach(([label,value],i) => { const y=326+i*66; ctx.fillStyle="rgba(245,234,216,.62)"; ctx.font="700 15px Cinzel, Georgia, serif"; ctx.fillText(label, 660, y); ctx.fillStyle=value==="Réussi"?"#2ecfb0":value==="Raté"?"#c96870":"rgba(245,234,216,.50)"; ctx.font="700 20px Cinzel, Georgia, serif"; ctx.fillText(value.toUpperCase(), 870, y); });
     ctx.fillStyle = "#e8c97a"; ctx.font = "700 18px Cinzel, Georgia, serif"; ctx.fillText("univers-krosmoz.fr", 660, 490);
-    blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/png", .95)); if (objectUrl) URL.revokeObjectURL(objectUrl); objectUrl = URL.createObjectURL(blob); if (image) { image.classList.remove("is-ready"); image.src = objectUrl; try { if (image.decode) await image.decode(); } catch {} image.classList.add("is-ready"); } return blob;
+    return new Promise(resolve => canvas.toBlob(resolve, "image/png"));
   };
 
   const copyImage = async () => {
-    const card = await createCard();
-    if (!card || !navigator.clipboard?.write || typeof ClipboardItem !== "function") {
+    syncResults();
+    const card = shareCard;
+    if (!card?.blob) return false;
+    if (!navigator.clipboard?.write || typeof ClipboardItem !== "function") {
       status.textContent = "Copie d'image indisponible sur ce navigateur.";
       return false;
     }
     try {
       await navigator.clipboard.write([
-        new ClipboardItem({ [card.type || "image/png"]: card })
+        new ClipboardItem({ [card.blob.type || "image/png"]: card.blob })
       ]);
-      status.textContent = "Image copiée dans le presse-papiers.";
+      if (shareCard === card) status.textContent = "Image copiée dans le presse-papiers.";
       return true;
     } catch {
-      status.textContent = "Impossible de copier l'image.";
+      if (shareCard === card) status.textContent = "Impossible de copier l'image.";
       return false;
     }
   };
   const open = async () => {
+    syncResults();
     if (!shareSection || shareSection.hidden) return;
+    if (shareCard) {
+      if (shareCard.blob) {
+        status.textContent = "";
+        dialog.open();
+      }
+      return;
+    }
+    const card = { blob: null, url: "" };
+    shareCard = card;
     status.textContent = "Préparation du résultat…";
-    const card = await createCard();
-    if (!card) { status.textContent = "Le résultat n’a pas pu être généré."; return; }
-    modal.hidden = false;
-    document.body.classList.add("dle-hub-share-open");
+    const blob = await createCard().catch(() => null);
+    if (shareCard !== card) return;
+    if (!blob) {
+      shareCard = null;
+      status.textContent = "Le résultat n’a pas pu être généré.";
+      return;
+    }
+    if (image) {
+      card.url = URL.createObjectURL(blob);
+      image.src = card.url;
+      try { await image.decode?.(); } catch { /* L'image peut encore être affichée. */ }
+    }
+    syncResults();
+    if (shareCard !== card) return;
+    card.blob = blob;
+    image?.classList.add("is-ready");
     status.textContent = "";
-    modal.querySelector("button")?.focus();
+    dialog.open();
   };
-  const close = () => { modal.hidden = true; document.body.classList.remove("dle-hub-share-open"); };
-  openButton?.addEventListener("click", open); closeButtons.forEach((button) => button.addEventListener("click", close));
+  openButton?.addEventListener("click", open);
+  closeButtons.forEach(button => button.addEventListener("click", dialog.close));
   nativeButton?.addEventListener("click", copyImage);
-  document.addEventListener("keydown", (event) => { if (event.key === "Escape" && modal && !modal.hidden) close(); });
 
 })();

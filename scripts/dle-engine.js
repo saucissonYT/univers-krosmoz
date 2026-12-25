@@ -311,7 +311,8 @@
       const formattedCount = Number.isFinite(count)
         ? new Intl.NumberFormat("fr-FR").format(Math.max(0, count))
         : "--";
-      foundCountEl.textContent = `${formattedCount} personnes ont déjà trouvé pour ce défi !`;
+      const subject = count === 1 ? "personne a" : "personnes ont";
+      foundCountEl.textContent = `${formattedCount} ${subject} déjà trouvé pour ce défi !`;
     };
 
     const refreshFoundCount = async () => {
@@ -569,7 +570,7 @@
       branch = branch.parentElement;
     }
   };
-  const dialogControls = (element) => [...element.querySelectorAll('a[href], button, input, select, textarea, [tabindex], [contenteditable="true"]')]
+  const dialogControls = (element) => [...element.querySelectorAll('a[href], button, input, select, textarea, audio[controls], [tabindex], [contenteditable="true"]')]
     .filter((item) => item.tabIndex >= 0 && !item.matches(":disabled") && !item.closest("[hidden], [inert]") && item.getClientRects().length);
   const focusDialog = (entry) => {
     const target = dialogControls(entry.element)[0];
@@ -662,6 +663,7 @@
     const reset = () => {
       if (generatedShareUrl) {
         URL.revokeObjectURL(generatedShareUrl);
+        generatedShareImage?.removeAttribute("src");
       }
       generatedShareBlob = null;
       generatedShareUrl = "";
@@ -687,7 +689,10 @@
     const openShareModal = async () => {
       if (!shareModal) return;
       dialog.open();
-      setStatus("Création de la fiche...");
+      if (generatedShareBlob && generatedShareUrl) {
+        setStatus("Fiche prête.");
+        return;
+      }
       await ensureShareCard();
     };
 
@@ -731,7 +736,6 @@
     };
 
     const nativeShare = async () => {
-      const text = shareText();
       const blob = await ensureShareCard();
 
       if (shareImageOnly) {
@@ -740,7 +744,7 @@
             await navigator.clipboard.write([
               new ClipboardItem({ [blob.type || "image/png"]: blob })
             ]);
-            setStatus("Image copiée dans le presse-papier.");
+            setStatus("Image copiée !");
             return true;
           } catch {
             setStatus("Impossible de copier l'image.");
@@ -753,6 +757,7 @@
       }
 
       if (navigator.share) {
+        const text = shareText();
         if (blob && typeof File === "function") {
           const file = new File([blob], downloadName(), { type: blob.type || "image/png" });
           const imageShareData = {
@@ -813,8 +818,11 @@
     };
   };
 
-  const createWinModal = ({ winModal, winClose, winCloseButtons, countdown, share }) => {
-    const dialog = createDialog(winModal, "dle-modal-open", () => countdown?.stop());
+  const createWinModal = ({ winModal, winClose, winCloseButtons, countdown, share, onClose }) => {
+    const dialog = createDialog(winModal, "dle-modal-open", () => {
+      countdown?.stop();
+      onClose?.();
+    });
     const closeButtons =
       winCloseButtons && winCloseButtons.length ? [...winCloseButtons] : [winClose].filter(Boolean);
 

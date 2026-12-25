@@ -85,7 +85,7 @@
   }
 
   /* En-tete partage: géré par common.css (mêmes classes que les autres
-     pages du site) — plus aucune règle header/topbar dupliquée ici. */
+     pages du site) - plus aucune règle header/topbar dupliquée ici. */
 
   /* Filtres d'ère: le script lit data-filter puis reconstruit la timeline. */
 .era-nav {
@@ -829,7 +829,7 @@
   .legend-dot-wakfu { background: var(--wakfu-teal); }
   .legend-dot-waven { background: var(--waven-blue); }
 
-  /* ERA BACKGROUNDS — global fixed layers */
+  /* ERA BACKGROUNDS - global fixed layers */
   .era-bg { position: relative; }
   .era-bg > * { position: relative; z-index: 1; }
 

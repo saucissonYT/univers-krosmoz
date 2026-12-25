@@ -80,6 +80,12 @@
 
     const initialMode = cfg.getInitialMode(hunter);
     let selectedMode = initialMode;
+    const collectionPath = new URL(document.baseURI).pathname;
+    const collectionTitle = document.title;
+    const canonical = document.querySelector('link[rel="canonical"]');
+    const collectionCanonical = canonical?.href;
+    const entryPath = (entry) => `${collectionPath}/${entry.urlSlug}`;
+    let displayedUrl = "";
 
     const hunterClose = hunterDetail ? document.createElement("button") : null;
     if (hunterClose) {
@@ -205,6 +211,8 @@
       const builtEntries = pageNodes.map((page, index) => {
         const heading = page.querySelector("h2");
         const title = heading?.textContent?.trim() || `Fiche ${index + 1}`;
+        const anchor = heading?.id || "";
+        const slug = getEntrySlug(title);
         const kicker = page.querySelector(".bestiary-kicker")?.textContent?.trim() || "";
         const image = page.querySelector(".bestiary-illustration img");
         const paragraphs = Array.from(page.querySelectorAll(".bestiary-scroll p"))
@@ -222,8 +230,10 @@
           paragraphs,
           compactParagraphs: getOnePageParagraphs(paragraphs),
           popupParagraphs: getPopupParagraphs(paragraphs),
-          slug: getEntrySlug(title),
-          anchor: heading?.id || "",
+          slug,
+          anchor,
+          // Les identifiants restent stables si le libellé ou l'ordre des fiches change.
+          urlSlug: anchor.replace(/^item-/, "").replace(/-title$/, "") || slug,
           mode,
           titleSearch: normalize(title),
           search: normalize(`${title} ${kicker} ${page.textContent || ""}`),
@@ -284,16 +294,20 @@
       return built;
     };
 
-    const syncModeUrl = (mode) => {
-      if (!window.history?.replaceState) return;
-      const nextUrl = `${window.location.pathname}${window.location.search}${cfg.urlHash(mode)}`;
-      const currentUrl = `${window.location.pathname}${window.location.search}${window.location.hash}`;
-      if (currentUrl !== nextUrl) {
-        window.history.replaceState(null, "", nextUrl);
+    const syncUrl = (path, hash = "", push = false) => {
+      const nextUrl = `${path}${window.location.search}${hash}`;
+      if (push) {
+        window.history.pushState({ bestiaryPopup: true }, "", nextUrl);
+      } else if (nextUrl !== window.location.pathname + window.location.search + window.location.hash) {
+        window.history.replaceState(window.history.state, "", nextUrl);
       }
+      displayedUrl = window.location.href;
     };
 
+    const syncModeUrl = (mode) => syncUrl(collectionPath, cfg.urlHash(mode));
+
     const setActiveModeTab = () => {
+      hunter?.setAttribute("data-bestiary-mode", selectedMode);
       modeOptionLinks.forEach((link) => {
         const mode = cfg.getModeFromLink(link);
         const isActive = mode === selectedMode;
@@ -332,7 +346,6 @@
       spreadStart = 0;
       focusedSide = "left";
       hunterIndexPage = 0;
-      hunter?.setAttribute("data-bestiary-mode", selectedMode);
       if (cfg.modeLabels) {
         const labels = cfg.modeLabels[selectedMode];
         if (hunterList) hunterList.setAttribute("aria-label", labels.list);
@@ -359,7 +372,7 @@
       hunterList?.querySelectorAll(".bestiary-hunter-item").forEach((item) => {
         const isActive = Number(item.dataset.index) === index && (item.dataset.mode || selectedMode) === mode;
         item.classList.toggle("active", isActive);
-        item.setAttribute("aria-pressed", String(isActive));
+        item.setAttribute("aria-current", String(isActive));
       });
     };
 
@@ -480,9 +493,10 @@
       tileImages.clear();
       hunterList.replaceChildren();
       visibleEntries.forEach((entry, position) => {
-        const item = document.createElement("button");
+        const item = document.createElement("a");
         item.className = "bestiary-hunter-item";
-        item.type = "button";
+        item.href = entryPath(entry);
+        item.setAttribute("aria-haspopup", "dialog");
         item.dataset.index = String(entry.index);
         item.dataset.mode = entry.mode || selectedMode;
 
@@ -648,14 +662,20 @@
       if (options.restoreFocus) popupVarietiesOpen?.focus({ preventScroll: true });
     };
 
-    const openVarietiesView = () => {
+    const openVarietiesView = (selectedName = "") => {
       if (!popupVarieties || !popupCard || !currentVarieties) return;
       if (popupVarietiesTitle) popupVarietiesTitle.textContent = currentVarieties.title;
+      let selectedItem = null;
       if (popupVarietiesGrid) {
         popupVarietiesGrid.replaceChildren();
         currentVarieties.items.forEach((item) => {
           const itemElement = document.createElement("li");
           itemElement.className = "bestiary-variety-item";
+          if (item.name === selectedName) {
+            itemElement.classList.add("is-search-target");
+            itemElement.tabIndex = -1;
+            selectedItem = itemElement;
+          }
           const image = document.createElement("img");
           image.src = item.image;
           image.alt = item.name;
@@ -670,11 +690,23 @@
       popupCard.classList.add("is-varieties-open");
       popupVarieties.hidden = false;
       popupVarieties.removeAttribute("aria-hidden");
-      popupVarietiesBack?.focus();
+      if (selectedItem) {
+        requestAnimationFrame(() => {
+          selectedItem.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "nearest" });
+          selectedItem.focus({ preventScroll: true });
+        });
+      } else {
+        popupVarietiesBack?.focus();
+      }
     };
 
-    const openBestiaryPopup = (entry) => {
+    const openBestiaryPopup = (entry, { fromGrid = false } = {}) => {
       if (!popup || !entry) return;
+      // Une seule étape dans l'historique pour la fenêtre, même après feuilletage.
+      if (fromGrid) syncModeUrl(entry.mode);
+      syncUrl(entryPath(entry), "", fromGrid);
+      document.title = `${entry.title} | ${collectionTitle}`;
+      if (canonical) canonical.href = new URL(entryPath(entry), collectionCanonical).href;
       if (popup.hidden && document.activeElement instanceof Element && !popup.contains(document.activeElement)) {
         focusedElementBeforePopup = document.activeElement;
       }
@@ -761,6 +793,8 @@
 
     const closeBestiaryPopup = () => {
       if (!popup || popup.hidden) return;
+      document.title = collectionTitle;
+      if (canonical) canonical.href = collectionCanonical;
       closeVarietiesView();
       popup.hidden = true;
       popup.setAttribute("aria-hidden", "true");
@@ -773,10 +807,18 @@
       focusedElementBeforePopup = null;
     };
 
+    const dismissBestiaryPopup = () => {
+      if (!popup || popup.hidden) return;
+      closeBestiaryPopup();
+      // Un lien direct n'a pas forcément de grille dans l'historique de l'onglet.
+      if (window.history.state?.bestiaryPopup) window.history.back();
+      else syncModeUrl(selectedMode);
+    };
+
     popupCloseButtons.forEach((button) => {
       button.addEventListener("click", (event) => {
         event.stopPropagation();
-        closeBestiaryPopup();
+        dismissBestiaryPopup();
       });
     });
 
@@ -784,7 +826,7 @@
       if (event.target !== popupBackdrop) return;
       const openedAt = Number(popup?.dataset.openedAt || 0);
       if (Date.now() - openedAt < 400) return;
-      closeBestiaryPopup();
+      dismissBestiaryPopup();
     });
 
     popupVarietiesOpen?.addEventListener("click", (event) => {
@@ -1091,7 +1133,7 @@
 
         let targetUrl;
         try {
-          targetUrl = new URL(link.getAttribute("href"), window.location.href);
+          targetUrl = new URL(link.href);
         } catch {
           return;
         }
@@ -1233,89 +1275,73 @@
       }
     });
 
-    const openEntryBySlug = async (slug) => {
-      const targetSlug = normalize(slug).replace(/\s+/g, "-");
-      if (!targetSlug) return;
-
-      const findEntry = (mode) => {
-        const modeData = modeEntries.get(mode);
-        return modeData?.entries?.find((entry) => entry.slug === targetSlug || entry.anchor === slug) || null;
-      };
-
-      let entry = findEntry(selectedMode);
-      let entryMode = selectedMode;
-
-      if (!entry) {
-        for (const mode of cfg.modes || []) {
-          if (mode === selectedMode) continue;
-          let candidate = findEntry(mode);
-          if (!candidate) {
-            try {
-              await loadModeData(mode);
-              candidate = findEntry(mode);
-            } catch {
-              candidate = null;
-            }
-          }
-          if (candidate) {
-            entry = candidate;
-            entryMode = mode;
-            break;
-          }
-        }
+    const findEntry = async (matches) => {
+      for (const mode of cfg.modes) {
+        const data = modeEntries.get(mode) || await loadModeData(mode).catch(() => null);
+        const entry = data?.entries.find(matches);
+        if (entry) return entry;
       }
-
-      if (!entry) return;
-
-      if (entryMode !== selectedMode) {
-        applyModeEntries(entryMode, { syncUrl: false });
-      }
-
-      updateHunterDetail(entry.index, { mode: entryMode, side: entry.index % 2 === 0 ? "left" : "right" });
-      openBestiaryPopup(entry);
     };
 
-    const initialHashMode = cfg.modeFromHash ? cfg.modeFromHash(window.location.hash) : "";
-
-    if (initialHashMode && initialHashMode !== selectedMode) {
-      loadModeData(initialHashMode)
-        .then(() => applyModeEntries(initialHashMode, { syncUrl: true }))
-        .catch(() => {
-          populateFilterMenu();
-          populateHunterList();
-          setActiveModeTab();
-        });
-    } else {
-      populateFilterMenu();
-      populateHunterList();
-      setActiveModeTab();
-    }
-    setupTabTransition();
-
-    const initialSlug = (() => {
-      const hash = window.location.hash || "";
-      if (!hash || initialHashMode) return "";
-      return decodeURIComponent(hash.slice(1)).trim();
-    })();
-    if (initialSlug) openEntryBySlug(initialSlug);
-
-    window.addEventListener("hashchange", () => {
-      const hash = window.location.hash || "";
-      const hashMode = cfg.modeFromHash ? cfg.modeFromHash(hash) : "";
-
+    const restoreLocation = async () => {
+      const { href, pathname, hash } = window.location;
+      // Une navigation dans l'historique peut déclencher popstate puis hashchange.
+      if (displayedUrl === href) return;
+      displayedUrl = href;
       closeBestiaryPopup();
 
-      if (hashMode) {
-        if (hashMode === selectedMode) return;
-        loadModeData(hashMode)
-          .then(() => applyModeEntries(hashMode, { syncUrl: false }))
-          .catch(() => {});
-        return;
+      const pathSlug = pathname.startsWith(`${collectionPath}/`) ? pathname.slice(collectionPath.length + 1) : "";
+      const hashMode = cfg.modeFromHash(hash);
+      const mode = hashMode || cfg.modes[0];
+      if (pathSlug || (hash && !hashMode)) {
+        let slug;
+        try {
+          slug = decodeURIComponent(pathSlug || hash.slice(1)).trim();
+        } catch {
+          slug = "";
+        }
+        const titleSlug = !pathSlug && getEntrySlug(slug);
+        const entry = slug && await findEntry((item) => item.urlSlug === slug
+          || (!pathSlug && (item.slug === titleSlug || item.anchor === slug)));
+        if (window.location.href !== href) return;
+        if (entry) {
+          if (entry.mode !== selectedMode) applyModeEntries(entry.mode);
+          updateHunterDetail(entry.index);
+          openBestiaryPopup(entry);
+          return;
+        }
+        if (!pathSlug) return;
       }
 
-      const slug = decodeURIComponent(hash.slice(1)).trim();
-      if (slug) openEntryBySlug(slug);
-    });
+      if (mode !== selectedMode) {
+        const data = await loadModeData(mode).catch(() => null);
+        if (!data || window.location.href !== href) return;
+        applyModeEntries(mode);
+      }
+      if (pathSlug) syncModeUrl(mode);
+    };
+
+    populateFilterMenu();
+    populateHunterList();
+    setActiveModeTab();
+    setupTabTransition();
+    const initialLocation = restoreLocation();
+    if (cfg.searchSection) {
+      window.KROSMOZ.helpers.registerSearchTarget(cfg.searchSection, async ({ title, variety }) => {
+        // Depuis une autre page, l'URL a déjà ouvert la fiche. Seule la variété reste à afficher.
+        await initialLocation;
+        if (popup?.hidden || entries[selectedHunterIndex]?.title !== title) {
+          const entry = await findEntry(item => item.title === title);
+          if (!entry) return;
+          if (entry.mode !== selectedMode || filteredEntries || searchInput?.value) applyModeEntries(entry.mode);
+          updateHunterDetail(entry.index);
+          openBestiaryPopup(entry, { fromGrid: true });
+        }
+        if (variety) openVarietiesView(variety);
+      });
+    }
+    window.addEventListener("popstate", restoreLocation);
+    window.addEventListener("hashchange", restoreLocation);
 
     if (filterToggle && filter) {
       filterToggle.addEventListener("click", (event) => {
@@ -1351,12 +1377,13 @@
 
     hunterList?.addEventListener("click", (event) => {
       const item = event.target.closest(".bestiary-hunter-item");
-      if (!item) return;
+      if (!item || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
       const itemCenter = item.getBoundingClientRect().left + item.getBoundingClientRect().width / 2;
       const side = itemCenter > window.innerWidth / 2 ? "left" : "right";
       closeHunterDetail();
       updateHunterDetail(Number(item.dataset.index || 0), { mode: item.dataset.mode, side });
-      openBestiaryPopup(entries[selectedHunterIndex]);
+      openBestiaryPopup(entries[selectedHunterIndex], { fromGrid: true });
     });
 
     hunterClose?.addEventListener("click", closeHunterDetail);
@@ -1400,7 +1427,7 @@
         if (popupVarieties && !popupVarieties.hidden) {
           closeVarietiesView({ restoreFocus: true });
         } else {
-          closeBestiaryPopup();
+          dismissBestiaryPopup();
           closeHunterDetail();
           closeFilterMenu();
         }

@@ -1,5 +1,5 @@
 /*
-  Œuvres — onglets du catalogue avec fiches style personnages.
+  Œuvres - onglets du catalogue avec fiches style personnages.
   Site développé par phomsay pour zaki. Contact Discord : @phomsay671.
 */
 

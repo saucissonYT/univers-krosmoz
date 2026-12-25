@@ -94,7 +94,7 @@ body::before {
   text-align: center;
 }
 
-/* L'eyebrow est supprimé du HTML — gardé pour compatibilité. */
+/* L'eyebrow est supprimé du HTML - gardé pour compatibilité. */
 .history-eyebrow {
   display: none;
 }
@@ -128,7 +128,7 @@ body::before {
   text-shadow: 0 8px 22px rgba(0, 0, 0, 0.9);
 }
 
-/* Ancien lead — conservé pour les pages non migrées. */
+/* Ancien lead - conservé pour les pages non migrées. */
 .history-detail-lead {
   max-width: 980px;
   margin-top: 1.2rem;
@@ -658,7 +658,7 @@ body::before {
   margin: 0 auto;
 }
 
-/* Desktop : 4 suggestions visibles (2×2) — pas de masquage */
+/* Desktop : 4 suggestions visibles (2×2) - pas de masquage */
 
 .work-cross-era-card {
   display: grid;
@@ -1829,7 +1829,7 @@ body.history-immersive-page .history-detail-main > .krosmoz-contribution-link {
 
 /* ===== Styles de page extraits des <style> inline (2026-08-22) ===== */
 
-/* Liens du panneau de détail — partagés entre les pages histoire */
+/* Liens du panneau de détail - partagés entre les pages histoire */
 body.history-work-page .history-detail-panel p a:not(.history-back-link),
 body.bestiale-page .history-detail-panel p a:not(.history-back-link),
 body.cire-momore-page .history-detail-panel p a:not(.history-back-link),
@@ -1933,7 +1933,7 @@ body.waven-jeu-page .history-detail-panel p a:not(.history-back-link):focus-visi
   text-decoration-color: rgba(232,201,122,0.62);
 }
 
-/* Position du héros — propre à chaque page */
+/* Position du héros - propre à chaque page */
 body.dofus-livres-jeux-page .history-detail-hero::before {
   background-position: 36% 30%;
 }
