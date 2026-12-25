@@ -465,7 +465,7 @@
     {
       title: "Vidéos du Krosmoz",
       type: "Média",
-      href: "pages/explorer-videos",
+      href: "#videos",
       aliases: ["Vidéos"],
       summary: "Retrouvez les vidéos de Zaki Wakfu.",
       keywords: "youtube vidéo"
@@ -549,12 +549,6 @@
   const normalize = (value) => window.KROSMOZ?.helpers?.normalizeSearch?.(value) ?? String(value || "");
 
   const absoluteHref = (href) => new URL(href, siteRoot).href;
-  const compactText = (text, maxLength = 170) => {
-    const compact = (text || "").replace(/\s+/g, " ").trim();
-    if (compact.length <= maxLength) return compact;
-    return `${compact.slice(0, maxLength).trim()}...`;
-  };
-
   const setSearchMessage = (resultsContainer, className, text) => {
     resultsContainer.replaceChildren();
     const message = document.createElement("p");
@@ -613,7 +607,7 @@
     searchText: normalize(`${entry.title} ${entry.type} ${entry.summary} ${entry.keywords || ""}`)
   }));
 
-  const videoSection = "pages/explorer-videos";
+  const videoSection = "#videos";
   const publicationDate = new Intl.DateTimeFormat("fr-FR", { dateStyle: "medium", timeZone: "Europe/Paris" });
   const buildPublicationEntries = (items) => {
     const entries = [];
@@ -634,7 +628,9 @@
         normalizedTitle: normalize(item.title),
         normalizedSource: normalize(item.source),
         searchText: normalize([item.title, type, keywords, item.kicker, item.text, date, ...(item.keywords || [])].join(" ")),
-        summary: [date, compactText(item.text)].filter(Boolean).join(" · "),
+        summary: [date, item.text].filter(Boolean).join(" · "),
+        excerpts: [item.kicker],
+        keywords: [keywords, ...(item.keywords || [])].join(" "),
         published: timestamp || 0,
         ...(external ? { href: item.href, external: true } :
           { href: absoluteHref(videoSection), searchSection: videoSection, videoId: item.id })
@@ -662,6 +658,7 @@
       type: entry.type,
       searchSection: entry.searchSection,
       aliases: entry.aliases,
+      keywords: entry.keywords,
       family: entry.family,
       href: absoluteHref(entry.href),
       summary: entry.type === "Personnage" ? `Fiche biographique - ${entry.summary || ""}` : entry.summary || "",
@@ -713,6 +710,8 @@
         type: "Personnage",
         href: absoluteHref(`pages/personnages/${card.href}`),
         summary,
+        keywords: card.keywords,
+        excerpts: [card.subtitle, summary],
         searchText: normalize(`${card.name} ${card.role} ${groups} ${universes} ${card.keywords}`)
       };
     });
@@ -722,6 +721,7 @@
       type: "Groupe",
       href: absoluteHref(`pages/groupes/${card.href}`),
       summary: card.subtitle,
+      keywords: card.keywords,
       searchText: normalize(`${card.name} ${card.subtitle} ${card.keywords || ""} ${card.universe || ""}`)
     }));
 
@@ -761,7 +761,9 @@
         title,
         type: `Lexique - ${category}`,
         href: absoluteHref(`pages/lexique?q=${encodeURIComponent(title)}#${id}`),
-        summary: compactText(description),
+        summary: description,
+        otherNames: entry.aliases,
+        linkedTitles: Object.values(entry.links || {}),
         searchText: normalize([title, ...(entry.aliases || []), category, description, ...Object.values(entry.links || {})].join(" "))
       };
     });
@@ -785,6 +787,8 @@
           const existing = index.get(key);
           if (existing) {
             existing.searchText += " " + entry.searchText;
+            if (entry.keywords) existing.keywords = [existing.keywords, entry.keywords].join(" ");
+            existing.excerpts = [...(existing.excerpts || []), ...(entry.excerpts || [entry.summary])];
             if (entry.title !== existing.title || entry.aliases?.length) {
               existing.aliases = [...(existing.aliases || []), entry.title, ...(entry.aliases || [])];
             }
@@ -843,6 +847,57 @@
     return score;
   };
 
+  // Choisir le passage qui explique le résultat avant de raccourcir la description.
+  const focusedExcerpt = (entry, terms) => {
+    let text = entry.summary || "";
+    let best = 0;
+    for (const candidate of [text, ...(entry.excerpts || [])]) {
+      if (!candidate || candidate === entry.title) continue;
+      const normalized = normalize(candidate);
+      const hits = terms.filter(term => normalized.includes(term)).length;
+      if (hits > best) {
+        text = candidate;
+        best = hits;
+        if (hits === terms.length) break;
+      }
+    }
+
+    text = text.replace(/\s+/g, " ").trim();
+    const limit = 170;
+    if (text.length <= limit) return text;
+    const normalized = normalize(text);
+    const focus = Math.max(...terms.map(term => normalized.indexOf(term)));
+    if (focus < limit - 25) return text.slice(0, limit).trimEnd() + "…";
+    const start = text.lastIndexOf(" ", focus - 55) + 1;
+    return (start ? "…" : "") + text.slice(start, start + limit).trimEnd() + (start + limit < text.length ? "…" : "");
+  };
+
+  const resultSummary = (entry, terms, section = entry.type) => {
+    const excerpt = focusedExcerpt(entry, terms);
+    const visible = normalize(`${entry.title} ${section} ${excerpt}`);
+    let missing = terms.filter(term => !visible.includes(term));
+    if (!missing.length) return excerpt;
+
+    const parts = [excerpt];
+    for (const [label, values] of [["Autre nom", entry.otherNames || entry.aliases], ["Fiche liée", entry.linkedTitles]]) {
+      for (const value of values || []) {
+        const normalized = normalize(value);
+        if (!missing.some(term => normalized.includes(term))) continue;
+        parts.push(label, value);
+        missing = missing.filter(term => !normalized.includes(term));
+        if (!missing.length) return parts.filter(Boolean).join(" · ");
+      }
+    }
+
+    // Les termes peuvent venir de passages différents. Conserver en priorité
+    // l'orthographe originale, y compris les apostrophes et traits d'union.
+    const words = [entry.summary, ...(entry.excerpts || []), entry.keywords, entry.searchText]
+      .filter(Boolean).join(" ").split(/[\s|]+/);
+    const matches = new Set(missing.map(term => words.find(word => normalize(word).includes(term))).filter(Boolean));
+    if (matches.size) parts.push(matches.size === 1 ? "Mot-clé" : "Mots-clés", ...matches);
+    return parts.filter(Boolean).join(" · ");
+  };
+
   const renderResults = (resultsContainer, entries, query) => {
     const normalizedQuery = normalize(query);
     const terms = getSearchTerms(normalizedQuery);
@@ -899,9 +954,11 @@
       if (entry.href.endsWith("-biographie")) section.textContent += " · Biographie";
       link.append(name, section);
 
-      if (entry.summary) {
+      const matchedTerms = terms.map(term => entry.searchText.includes(term) ? term : term.slice(0, -1));
+      const excerpt = resultSummary(entry, matchedTerms, section.textContent);
+      if (excerpt) {
         const summary = document.createElement("span");
-        summary.textContent = entry.summary;
+        window.KROSMOZ.helpers.highlightSearch(summary, excerpt, matchedTerms);
         link.append(summary);
       }
       return link;

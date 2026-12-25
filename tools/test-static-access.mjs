@@ -56,6 +56,8 @@ for (const path of ["/krosmoz-fighting","/krosmoz-fighting.html","/jeux/krosmoz-
 }
 for (const [path, destination] of [
   ["/explorer", "/"], ["/pages/explorer", "/"], ["/pages/explorer.html?category=videos", "/#videos"],
+  ["/pages/explorer-videos", "/#videos"], ["/pages/explorer-videos.html", "/#videos"],
+  ["/pages/explorer/videos/newest", "/#videos"], ["/pages/explorer/videos/newest.html", "/#videos"],
   ["/pages/explorer?category=actualites", "/#actualites"], ["/explorer?category=jeux", "/jeux"],
   ["/explorer?category=actualites", "/#actualites"], ["/actualites", "/#actualites"],
   ["/actualites/", "/#actualites"], ["/actualites.html", "/#actualites"],

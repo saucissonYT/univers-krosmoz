@@ -120,7 +120,7 @@
   };
   // La publication peut avoir quitté la grille ou le flux depuis son archivage.
   if (modal && modalFrame) {
-    window.KROSMOZ?.helpers?.registerSearchTarget?.('pages/explorer-videos', ({ videoId, title }) => {
+    window.KROSMOZ?.helpers?.registerSearchTarget?.('#videos', ({ videoId, title }) => {
       if (!/^[\w-]{11}$/.test(videoId || '')) return;
       trigger = document.querySelector('.krosmoz-search-toggle');
       openModal(videoId, title);

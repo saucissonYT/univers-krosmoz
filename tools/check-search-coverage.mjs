@@ -68,11 +68,12 @@ export function checkSearchCoverage(entries, search) {
     }
   }
   for (const [title, href] of [
-    ["Actualités", "#actualites"], ["Vidéos", "pages/explorer-videos"],
+    ["Actualités", "#actualites"], ["Vidéos", "#videos"],
     ["Krosmozdle", "hub-dle"], ["Ban’Kama", "bankama"], ["Classique DLE", "classique-dle"],
     ["Citation DLE", "citation-dle"], ["Splash DLE", "splash-dle"], ["Quiz DLE", "quiz-dle"],
     ["Figures du Krosmoz", "personnages"], ["Univers Krosmoz", "/"]
   ]) check(title, href);
   assert(read("index.html").includes('id="actualites"'), "Section Actualités absente");
+  assert(read("index.html").includes('id="videos"'), "Section Vidéos absente");
   console.log(`Couverture vérifiée pour ${pages.size} destinations publiques, ${events.length} événements, ${readings.length} lectures et passages, ${gallery.length} illustrations.`);
 }

@@ -72,7 +72,7 @@ function setup({ preloaded = false, fail = false } = {}) {
   );
   const local = vm.runInContext(
     extract(lexicon, '  const normalizeSearch =', '  const renderEntries =')
-    + '({ slugifyLexiconEntry, buildSearchText, resolveEntryId, redirectFormerCharacter });', context
+    + '({ slugifyLexiconEntry, buildSearchText, lexiconDescription, resolveEntryId, redirectFormerCharacter });', context
   );
   return { ...api, ...local, scripts, context };
 }
@@ -92,11 +92,16 @@ for (const preloaded of [false, true]) {
     assert.equal(url.hash.slice(1), entry.id || api.slugifyLexiconEntry(entry.title));
     assert(result.searchText.includes(normalizeSearch(entry.description)), entry.title);
     assert(api.buildSearchText(entry).includes(normalizeSearch(entry.title)), entry.title);
+    assert.equal(api.lexiconDescription(entry, ''), entry.description || '');
     for (const label of Object.values(entry.links || {})) {
       assert(result.searchText.includes(normalizeSearch(label)), label);
       assert(api.buildSearchText(entry).includes(normalizeSearch(label)), label);
     }
     for (const alias of entry.aliases || []) {
+      const query = normalizeSearch(alias);
+      if (!normalizeSearch(entry.title).includes(query)) {
+        assert(normalizeSearch(api.lexiconDescription(entry, query)).includes(query), alias);
+      }
       assert(result.searchText.includes(normalizeSearch(alias)), alias);
       assert(api.buildSearchText(entry).includes(normalizeSearch(alias)), alias);
       assert.equal(api.resolveEntryId(alias), entry.id || api.slugifyLexiconEntry(entry.title), alias);

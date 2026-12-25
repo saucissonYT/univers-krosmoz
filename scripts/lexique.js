@@ -86,6 +86,14 @@
     ...Object.values(entry.links || {})
   ].join(" "));
 
+  const lexiconDescription = (entry, query) => {
+    const text = entry.description || "";
+    if (!query || !entry.aliases?.length || normalizeSearch(entry.title).includes(query)
+      || normalizeSearch(text).includes(query)) return text;
+    const alias = entry.aliases.find(name => normalizeSearch(name).includes(query));
+    return alias ? [text, "Autre nom", alias].filter(Boolean).join(" · ") : text;
+  };
+
   const renderEntries = () => {
     if (!list) {
       return;
@@ -178,7 +186,10 @@
     const add = (href, text, title) => {
       const link = document.createElement("a");
       link.href = href;
-      link.textContent = text;
+      // Garder le texte et les marques dans un même bloc du lien flex.
+      const label = document.createElement("span");
+      label.textContent = text;
+      link.append(label);
       link.title = title + text;
       links.append(link);
     };
@@ -211,6 +222,16 @@
       const matchesSearch = !query || entry.dataset.search.includes(query);
       const matchesPage = !selectedLabel || Object.hasOwn(entriesById.get(entry.id).links || {}, linkedPage);
       entry.hidden = !(matchesPage && matchesFilter && matchesSearch);
+      if (!entry.hidden) {
+        const { highlightSearch } = window.KROSMOZ.helpers;
+        const description = entry.querySelector("p");
+        if (description && (query || description.childElementCount)) {
+          highlightSearch(description, lexiconDescription(entriesById.get(entry.id), query), [query]);
+        }
+        for (const label of entry.querySelectorAll(".lexicon-links a > span")) {
+          if (query || label.childElementCount) highlightSearch(label, label.textContent, [query]);
+        }
+      }
     });
 
     letters.forEach((letter) => {

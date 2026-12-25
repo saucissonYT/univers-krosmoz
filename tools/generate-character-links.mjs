@@ -1,5 +1,5 @@
 // node tools/generate-character-links.mjs [--check]
-// Rejouer après modification des cartes, de la navigation ou des portraits du SVG.
+// Rejouer après modification des cartes, des sous-titres des fiches, de la navigation ou des portraits du SVG.
 import { readFile, writeFile } from "node:fs/promises";
 
 const file = path => new URL("../" + path, import.meta.url);
@@ -52,6 +52,11 @@ function readCards(section) {
 }
 
 const relatedCharacters = readCards("personnages");
+for (const card of relatedCharacters) {
+  const page = await readFile(file(`pages/personnages/${card.href}.html`), "utf8");
+  const subtitle = page.match(/<p class="hero-subtitle">([\s\S]*?)<\/p>/)?.[1];
+  if (subtitle) card.subtitle = decode(subtitle.replace(/<[^>]+>/g, "")).trim();
+}
 const groupCards = readCards("groupes");
 const affinityPortraits = [];
 for (const [, group] of tree.matchAll(/<g(?:\s[^>]*)?>(.*?)<\/g>/gs)) {

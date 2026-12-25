@@ -234,6 +234,45 @@
     .replace(/\s+/g, " ")
     .trim();
 
+  // Les indices de recherche ignorent les accents et les apostrophes.
+  // Retrouver les caractères d'origine pour ne pas altérer le texte affiché.
+  const highlightSearch = (element, value, terms) => {
+    const text = value.trim();
+    const normalized = sharedNormalizeSearch(text);
+    const ranges = [];
+    for (const term of new Set(terms)) {
+      if (!term) continue;
+      let start = normalized.indexOf(term);
+      while (start !== -1) {
+        ranges.push([start, start + term.length]);
+        start = normalized.indexOf(term, start + term.length);
+      }
+    }
+    if (!ranges.length) {
+      if (element.childElementCount || element.textContent !== value) element.textContent = value;
+      return;
+    }
+
+    const chars = Array.from(text.matchAll(/\s+|[^’'\u0300-\u036f][\u0300-\u036f]*/g));
+    const parts = [];
+    let cursor = 0;
+    for (const [start, end] of ranges.sort((a, b) => a[0] - b[0] || b[1] - a[1])) {
+      const first = chars[start];
+      const last = chars[end - 1];
+      if (!first || !last) continue;
+      const stop = last.index + last[0].length;
+      if (stop <= cursor) continue;
+      if (first.index > cursor) parts.push(text.slice(cursor, first.index));
+      const mark = document.createElement("mark");
+      mark.className = "search-match";
+      mark.textContent = text.slice(Math.max(first.index, cursor), stop);
+      parts.push(mark);
+      cursor = stop;
+    }
+    if (cursor < text.length) parts.push(text.slice(cursor));
+    element.replaceChildren(...parts);
+  };
+
   // Limiter les longues grilles à la zone visible et aux prochaines lignes.
   // Un observateur par liste permet de libérer les anciennes cartes au filtrage.
   const createImageLoader = (assign = (image, url) => { image.src = url; }) => {
@@ -333,7 +372,8 @@
     indexForKey: sharedIndexForKey,
     escapeHtml: sharedEscapeHtml,
     normalize: sharedNormalize,
-    normalizeSearch: sharedNormalizeSearch
+    normalizeSearch: sharedNormalizeSearch,
+    highlightSearch
   };
   const relativeFromPage = (sitePath) => {
     const target = new URL(sitePath, rootUrl);

@@ -8,26 +8,34 @@ import { checkSearchCoverage } from "./check-search-coverage.mjs";
 const read = path => readFileSync(new URL("../" + path, import.meta.url), "utf8");
 const common = read("scripts/site-common.js");
 const helperSource = common.slice(common.indexOf("  const sharedNormalize ="), common.indexOf("  window.KROSMOZ.helpers ="));
+const document = {
+  createElement(tag) {
+    return {
+      tag, dataset: {}, children: [],
+      get childElementCount() { return this.children.filter(node => typeof node !== "string").length; },
+      get textContent() { return this.children.map(node => typeof node === "string" ? node : node.textContent).join(""); },
+      set textContent(text) { this.children = [text]; },
+      append(...nodes) { this.children.push(...nodes); },
+      replaceChildren(...nodes) { this.children = nodes; }
+    };
+  }
+};
 const helpersForPage = (sessionStorage, hash = "") => vm.runInNewContext(
-  helperSource + "({ normalizeSearch: sharedNormalizeSearch, selectSearchTarget, registerSearchTarget });",
-  { window: { sessionStorage, location: { hash } } }
+  helperSource + "({ normalizeSearch: sharedNormalizeSearch, highlightSearch, selectSearchTarget, registerSearchTarget });",
+  { document, window: { sessionStorage, location: { hash } } }
 );
-const { normalizeSearch } = helpersForPage();
+const { normalizeSearch, highlightSearch } = helpersForPage();
 const root = "https://example.test/";
 const context = vm.createContext({
   URL,
   window: {
     location: { href: root },
     KROSMOZ: { helpers: {
-      normalizeSearch,
+      normalizeSearch, highlightSearch,
       loadCharacterIndex: async () => JSON.parse(read("data/personnages/character-links.json"))
     } }
   },
-  document: {
-    createElement(tag) {
-      return { tag, dataset: {}, children: [], append(...nodes) { this.children.push(...nodes); } };
-    }
-  }
+  document
 });
 for (const path of ["data/search/search-data.js", "data/lexique/entries.js", "data/lexique/chronicle-entries.js"]) {
   vm.runInContext(read(path), context);
@@ -36,7 +44,7 @@ for (const path of ["data/search/search-data.js", "data/lexique/entries.js", "da
 // Exercer le rendu de la loupe avec les vrais catalogues, sans démarrer le site.
 const script = read("scripts/global-search.js");
 const api = vm.runInContext(script.slice(0, script.indexOf("  const mountGlobalSearch ="))
-  + "return { loadIndex, renderResults, buildPublicationEntries }; }());", context);
+  + "return { loadIndex, renderResults, buildPublicationEntries, resultSummary }; }());", context);
 const entries = await api.loadIndex();
 function search(query) {
   const container = { replaceChildren(...nodes) { this.children = nodes; }, append(node) { this.children.push(node); } };
@@ -49,7 +57,8 @@ function search(query) {
       section: link.dataset.searchSection, title: link.dataset.searchTitle,
       hash: new URL(link.href).hash, variety: link.dataset.searchVariety, videoId: link.dataset.searchVideoId
     };
-    return { title: text("strong"), section: text("small"), href: link.href, summary: text("span"), target,
+    const marks = link.children.find(node => node.tag === "span")?.children.filter(node => node.tag === "mark").map(node => node.textContent) || [];
+    return { title: text("strong"), section: text("small"), href: link.href, summary: text("span"), marks, target,
       newTab: link.target === "_blank" && link.rel === "noopener noreferrer" };
   });
 }
@@ -72,6 +81,54 @@ for (const [query, title, section, path] of [
   assert.equal(first.href, root + path, query);
   console.log(`${query} → ${first.title} (${first.section})`);
 }
+
+const partial = search("dofus emer");
+const dragon = partial.find(result => result.title === "Aerafal");
+assert.equal(dragon.summary, "Dragon lié au Dofus Émeraude");
+assert.deepEqual(dragon.marks, ["Dofus", "Émer"]);
+assert.deepEqual(partial[0].marks.slice(0, 2), ["Dofus", "Émer"]);
+assert.deepEqual(search("Dofus Émeraude").find(result => result.title === "Aerafal").marks, ["Dofus", "Émeraude"]);
+assert.ok(partial.find(result => result.title === "Shedar Sheran Sharm").marks.includes("Émer"), "Correspondance dans les mots-clés");
+assert.match(search("auguste").find(result => result.title === "August").summary, /Autre nom · Auguste/);
+assert.match(partial.find(result => result.title === "Aconit").summary, /Fiche liée · DOFUS/);
+
+// Vérifier les correspondances invisibles dans la présentation par défaut,
+// indépendamment de la limite de 24 résultats de la loupe.
+let checked = 0;
+for (const entry of entries) {
+  const visible = normalizeSearch([entry.title, entry.type, entry.summary].join(" "));
+  const hidden = [...new Set(entry.searchText.split(/[^\p{L}\p{M}\p{N}-]+/u)
+    .filter(term => term.length >= 3 && !visible.includes(term)))];
+  for (const term of hidden) {
+    const span = document.createElement("span");
+    highlightSearch(span, api.resultSummary(entry, [term]), [term]);
+    assert.ok(span.children.some(node => node.tag === "mark" && normalizeSearch(node.textContent) === term),
+      `${entry.title} - correspondance masquée pour ${term}`);
+    checked++;
+  }
+  if (hidden.length > 1) {
+    const terms = [hidden[0], hidden.at(-1)];
+    const summary = normalizeSearch(api.resultSummary(entry, terms));
+    assert.ok(terms.every(term => summary.includes(term)), `${entry.title} - ${terms.join(" ")}`);
+  }
+}
+console.log(`${checked} correspondances vérifiées sur un catalogue de ${entries.length} entrées.`);
+
+const description = document.createElement("p");
+const original = "L’île de l’Émeraude et <em>Émeraude</em>";
+highlightSearch(description, original, ["lile", "emer"]);
+assert.equal(description.textContent, original);
+assert.deepEqual(description.children.filter(node => node.tag).map(node => node.textContent), ["L’île", "Émer", "Émer"]);
+highlightSearch(description, description.textContent, [""]);
+assert.equal(description.childElementCount, 0);
+assert.equal(description.textContent, original);
+
+const longText = "Un passage très long. ".repeat(14) + "Le mot introuvableailleurs est à la fin.";
+entries.push({ title: "Extrait", type: "Page", href: root, summary: longText, normalizedTitle: "extrait", searchText: normalizeSearch(longText) });
+const [excerpt] = search("introuvableailleurs");
+assert.deepEqual(excerpt.marks, ["introuvableailleurs"]);
+assert.ok(excerpt.summary.startsWith("…"));
+entries.pop();
 
 const milivar = search("Milivar").filter(result => result.title === "Milivar");
 assert.equal(milivar.length, 1);
@@ -163,9 +220,9 @@ console.log(`${varieties.length} variétés retrouvées avec leur famille, en na
 checkSearchCoverage(entries, search);
 
 // Exercer le vrai lecteur avec une grille vide. Ces vidéos ne sont plus dans le flux.
-function videoPage(home) {
-  const helpers = helpersForPage(session);
-  const grid = { classList: { contains: () => home }, addEventListener() {}, setAttribute() {} };
+function videoPage(hash = "") {
+  const helpers = helpersForPage(session, hash);
+  const grid = { classList: { contains: name => name === "explorer-grid-videos" }, addEventListener() {}, setAttribute() {} };
   const frame = {};
   const modal = { hidden: true, querySelector: () => ({ focus() {} }), addEventListener() {} };
   const elements = { "[data-explorer-videos-grid]": grid, "[data-video-modal]": modal, "[data-video-modal-frame]": frame };
@@ -178,7 +235,7 @@ function videoPage(home) {
 }
 function checkPublications(publications) {
   entries.push(...api.buildPublicationEntries(publications));
-  const onHome = videoPage(true);
+  const onHome = videoPage();
   for (const item of publications) {
     const matches = search(item.title);
     if (item.kind === "article" || item.href) {
@@ -186,10 +243,10 @@ function checkPublications(publications) {
       continue;
     }
     const link = matches.find(link => link.target?.videoId === item.id);
-    assert.equal(link?.href, root + "pages/explorer-videos", item.title);
+    assert.equal(link?.href, root + "#videos", item.title);
     assert.ok(link.section.startsWith(item.kind === "short" ? "Short" : "Vidéo"));
     assert.equal(helpersForPage(session).selectSearchTarget(link.target), false);
-    const page = videoPage(false);
+    const page = videoPage(link.target.hash);
     const verify = ({ frame, modal }) => {
       assert.equal(modal.hidden, false);
       assert.ok(frame.innerHTML.includes("https://www.youtube.com/embed/" + item.id + "?"), item.title);
@@ -202,7 +259,7 @@ function checkPublications(publications) {
       verify(current);
     }
     assert.equal(storage.size, 0);
-    assert.equal(videoPage(false).modal.hidden, true, "Pas de réouverture au rechargement");
+    assert.equal(videoPage(link.target.hash).modal.hidden, true, "Pas de réouverture au rechargement");
   }
 }
 const publications = [

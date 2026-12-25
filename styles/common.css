@@ -689,6 +689,12 @@ header[data-site-header] {
   line-height: 1.35;
 }
 
+mark.search-match {
+  color: #70efe4;
+  background-color: rgba(32, 205, 194, 0.14);
+  border-radius: 0.15em;
+}
+
 @media (max-width: 1024px) {
   .site-topbar {
     flex-wrap: wrap;
