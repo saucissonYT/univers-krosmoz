@@ -74,7 +74,8 @@ for (const make of [
 
 // Vérifier le branchement dans le véritable dispatcher, sans réseau ni base.
 const source = await readFile(new URL("../server.js", import.meta.url), "utf8");
-const dispatcher = source.slice(source.indexOf("const server = createServer"), source.indexOf("let isShuttingDown"));
+const dispatcher = source.match(/^const server = createServer\([\s\S]*?^}\);/m)?.[0];
+assert.ok(dispatcher, "Gestionnaire HTTP introuvable dans server.js");
 time = 0;
 let called = 0;
 let callback;
