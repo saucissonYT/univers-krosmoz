@@ -118,6 +118,31 @@
   const initPageMode = () => { linkInfoFilters(); initBackToTop(); initCharacterBiographyMode(); createCharacterIndexBackLink(); initBiographyScrollIndicator(); initBiographyScrollFade(); };
   const initRelatedContent = () => { updateHeroNavigation(); createRelatedPanel(); createCrossGroupPanel(); };
   const load = async () => {
+    document.querySelectorAll('.character-media-grid').forEach((grid, index) => {
+      const cards = Array.from(grid.querySelectorAll('.character-media-card'));
+      if (cards.length < 2) return;
+      const date = (card) => card.querySelector('time[datetime]')?.dateTime || '';
+      cards.sort((a, b) => date(b).localeCompare(date(a)));
+      const extraCards = cards.splice(3);
+      grid.replaceChildren(...cards);
+      if (!extraCards.length) return;
+
+      grid.id ||= `medias-grid-${index}`;
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'character-chronicles-more';
+      button.setAttribute('aria-controls', grid.id);
+      button.setAttribute('aria-expanded', 'false');
+      button.textContent = 'Voir plus de vidéos';
+      button.addEventListener('click', () => {
+        const expanded = button.getAttribute('aria-expanded') === 'true';
+        if (expanded) extraCards.forEach((card) => card.remove());
+        else grid.append(...extraCards);
+        button.setAttribute('aria-expanded', String(!expanded));
+        button.textContent = expanded ? 'Voir plus de vidéos' : 'Voir moins de vidéos';
+      });
+      grid.after(button);
+    });
     initPageMode();
     relatedImages = window.KROSMOZ.helpers.createImageLoader();
     try {

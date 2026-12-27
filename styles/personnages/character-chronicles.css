@@ -162,6 +162,14 @@
   }
 }
 
+.character-media > div:has(> .character-media-card):not(:has(> :nth-child(3))) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  margin-inline: auto;
+}
+
 .character-media-card img {
   position: absolute;
   inset: 0;
@@ -347,6 +355,11 @@
   letter-spacing: 0.06em;
   text-transform: uppercase;
   cursor: pointer;
+}
+
+.character-media > .character-chronicles-more {
+  display: block;
+  margin-inline: auto;
 }
 
 .character-chronicles-more:hover {
