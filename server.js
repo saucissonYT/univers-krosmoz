@@ -9,6 +9,7 @@ import { createServer } from "node:http";
 import { host, port, root } from "./lib/server/config.mjs";
 import { sendJson } from "./lib/server/http.mjs";
 import { redirectWwwToCanonicalHost } from "./lib/server/redirects.mjs";
+import { createShortLinks } from "./lib/server/short-links.mjs";
 import { serveStatic, sendErrorPage } from "./lib/server/static.mjs";
 import {
   handleSplashDleCatalog,
@@ -56,10 +57,13 @@ import { characterChoices, readCharacterFiches } from "./lib/server/character-fi
 await initializeRequiredDatabase({ getDatabase, closeDatabase, logger });
 await initializeLegacyContentTransition(await getDatabase());
 const characterVideos = [];
+const shortLinks = createShortLinks();
 const latestFiches = await initializeLatestFiches({
   root, database: await getDatabase(),
+  onPage: shortLinks.addPage,
   onCharacter: (html, name) => characterVideos.push(...characterPublications(html, name))
 });
+shortLinks.initialize();
 const handleBankama = createBankamaApi({ db: await getDatabase(), engine: bankamaEngine });
 
 const publications = createPublicationArchive(await getDatabase(), characterVideos);
@@ -208,7 +212,7 @@ const server = createServer(async (request, response) => {
     }
 
     if (request.method === "GET" || request.method === "HEAD") {
-      await serveStatic(request, response);
+      await serveStatic(request, response, shortLinks);
       return;
     }
 

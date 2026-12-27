@@ -9,7 +9,7 @@
   const monthGrid = document.querySelector('[data-month-grid]');
   const monthPanels = document.querySelector('[data-month-panels]');
   const todayCard = document.querySelector('[data-almanax-today]');
-  let selectedMerydeTitle = '';
+  let selectedMerydeTitle = new URLSearchParams(window.location.search).get('meryde') || '';
   let selectedMerydeCard = null;
   let merydeCards = new Map();
 
