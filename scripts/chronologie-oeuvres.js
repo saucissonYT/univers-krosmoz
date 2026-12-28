@@ -909,7 +909,7 @@ const works = [
     href: '../histoire/waven-jeu',
     image: '../../assets/oeuvres/waven-jeu.webp',
     linkLabel: 'Fiche',
-    preview: 'Le RPG tactique WAVEN œuvre une nouvelle ère maritime du Monde des Douze.',
+    preview: 'Le RPG tactique WAVEN ouvre une nouvelle ère maritime dans le Monde des Douze.',
     details: ['Fiche dédiée au jeu Waven.'],
     major: true
   },
