@@ -65,7 +65,7 @@ window.KROSMOZ.detailOverviewEngine({
     { slug: 'milieu-du-boufbowl', name: 'Milieu du Boufbowl', image: '../personnages/cartes/kriss-la-krass.webp' },
     { slug: 'trepamorts', name: 'Les Trépamorts', image: '../personnages/cartes/solar.webp' },
   ],
-  shuffleSuggestions: false,
+  shuffleSuggestions: true,
   suggestionsTitle: "Explorer d'autres groupes",
   suggestionsId: "group-suggestions-title",
   indexHref: "/personnages#groupes",
