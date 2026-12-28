@@ -693,6 +693,17 @@ body.citation-dle-page::before {
 }
 
 @media (max-width: 1024px) {
+  /* La liste prend sa place après Valider et repousse le pied de page. */
+  .citation-dle-page .dle-search-input {
+    display: contents;
+  }
+
+  .citation-dle-page .dle-suggestions {
+    position: static;
+    grid-column: 1 / -1;
+    order: 1;
+  }
+
   .citation-dle-page .dle-win-modal {
     padding: .65rem;
   }
