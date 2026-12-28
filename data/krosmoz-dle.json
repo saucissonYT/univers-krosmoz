@@ -13997,5 +13997,72 @@
     "hint": "Pour lui prendre le commandement, mieux vaut avoir du coffre.",
     "hintStatus": "a_verifier",
     "availableFrom": ""
+  },
+  {
+    "slug": "soeurs-bellaphones",
+    "nom": "Sœurs Bellaphones",
+    "image": "/assets/personnages/soeurs-bellaphones.webp",
+    "lien": "/pages/personnages/soeurs-bellaphones",
+    "sexe": "Femme",
+    "classe": "BELLAPHONE",
+    "groupe": [
+      "Les Bellaphones"
+    ],
+    "groupLinks": [
+      {
+        "name": "Les Bellaphones",
+        "href": "/pages/groupes/bellaphones"
+      }
+    ],
+    "apparitions": [
+      "Wakfu (Jeux)",
+      "Wakfu la série"
+    ],
+    "appearanceLinks": [
+      {
+        "name": "Wakfu (Jeux)",
+        "href": "/pages/histoire/wakfu-mmo"
+      },
+      {
+        "name": "Wakfu la série",
+        "href": "/pages/histoire/wakfu-saison-2"
+      }
+    ],
+    "region": [],
+    "status": "a_verifier",
+    "hint": "",
+    "hintStatus": "a_verifier",
+    "availableFrom": ""
+  },
+  {
+    "slug": "tiama",
+    "nom": "Tiama",
+    "image": "/assets/personnages/tiama.webp",
+    "lien": "/pages/personnages/tiama",
+    "sexe": "Femme",
+    "classe": "BELLAPHONE",
+    "groupe": [
+      "Les Bellaphones"
+    ],
+    "groupLinks": [
+      {
+        "name": "Les Bellaphones",
+        "href": "/pages/groupes/bellaphones"
+      }
+    ],
+    "apparitions": [
+      "Dofus (Jeux)"
+    ],
+    "appearanceLinks": [
+      {
+        "name": "Dofus (Jeux)",
+        "href": "/pages/histoire/dofus-mmo"
+      }
+    ],
+    "region": [],
+    "status": "a_verifier",
+    "hint": "",
+    "hintStatus": "a_verifier",
+    "availableFrom": ""
   }
 ]

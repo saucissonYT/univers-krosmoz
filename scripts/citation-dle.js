@@ -100,6 +100,8 @@ const PORTRAIT_FILES = {
   "canelle-sheran-sharm": "canelle-sheran-sharm.webp",
   "zabel-sheran-sharm": "zabel-sheran-sharm.webp",
   "marmiton": "marmiton.png",
+  "soeurs-bellaphones": "soeurs-bellaphones.webp",
+  "tiama": "tiama.webp",
   "soeurs-grimalkine": "soeurs-grimalkine.png?v=a6aa0c8fbf",
   "djaul": "cartes/djaul-2026.webp"
 };
