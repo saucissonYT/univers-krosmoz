@@ -3555,6 +3555,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Aleb était le meilleur joueur du Real Boitar. Sa mort à la suite d’un mauvais coup reçu en plein match décourage ses coéquipiers. Ruel Stroud apprend la nouvelle en retrouvant Tolot et ses anciens partenaires à l’Académie du Boufbowl.",
     "links": {
+      "groupes/milieu-du-boufbowl": "Milieu du Boufbowl",
       "histoire/wakfu-saison-1": "Wakfu - Saison 1",
       "personnages/ruel-stroud": "Ruel Stroud"
     },
@@ -5124,6 +5125,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Calben est un joueur du Real Boitar et un ancien coéquipier de Ruel Stroud. Avec Posho, il accueille chaleureusement l’Enutrof à l’Académie du Boufbowl, dix ans après son départ de l’équipe.",
     "links": {
+      "groupes/milieu-du-boufbowl": "Milieu du Boufbowl",
       "histoire/wakfu-saison-1": "Wakfu - Saison 1",
       "personnages/ruel-stroud": "Ruel Stroud"
     },
@@ -5608,6 +5610,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Meccanox dirige les Grouilleux de l’île des Brumes au service de Nox. Les conditions de travail qu’il leur impose poussent Julpi à organiser une révolte. Quand Meccanox comprend que le nouvel auxiliaire qu’il a recruté en a après son maître, il tente de l’éliminer.",
     "links": {
+      "groupes/armee-de-nox": "Armée de Nox",
       "histoire/wakfu-mmo": "WAKFU",
       "regions/ile-des-brumes": "Île des Brumes",
       "personnages/nox": "Nox"
@@ -7286,6 +7289,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Le Flaqueux Blanc est un habitant de la montagne des Flaqueux, à Sufokia. Après l’avoir défendu contre un Taure, ses protecteurs le retrouvent de nuit au village, où certains Flaqueux souhaitent regagner la terre de leurs ancêtres en Amakna.",
     "links": {
+      "groupes/flaqueux": "Les Flaqueux",
       "histoire/wakfu-mmo": "WAKFU",
       "regions/sufokia": "Sufokia"
     },
@@ -8653,6 +8657,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Archéologue bontarien, Jenry Hones Jr. cherche dans les ruines de l’Ancienne Bonta un exemplaire du Codex Boufbowlium. Sa lecture le met sur la piste de la coupe de Khan Karkass, qui renferme l’un des trois orichalques du temple d’Oktapodas. Il reprend ses fouilles dans la savane astrale de l’île des Brumes.",
     "links": {
+      "groupes/bontariens": "Les Bontariens",
       "histoire/wakfu-mmo": "WAKFU",
       "regions/bonta": "Bonta",
       "regions/ile-des-brumes": "Île des Brumes",
@@ -9314,6 +9319,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Kralaman était un chef de guerre brâkmarien avant de fusionner avec un symbiote Kralamour. Un Marcheur a découvert le point faible de ses redoutables ventouses et l’a arrêté à l’aide de savon liquide. Le super-vilain a rejoint les prisonniers d’Alkatrool.",
     "links": {
+      "groupes/brakmariens": "Les Brâkmariens",
       "histoire/wakfu-mmo": "WAKFU"
     },
     "references": [
@@ -12477,6 +12483,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Posho faisait partie du Real Boitar à l’époque où Ruel Stroud jouait encore au Boufbowl. À l’inverse de leur capitaine Tolot, Posho et Calben se réjouissent de retrouver leur ancien coéquipier à l’Académie.",
     "links": {
+      "groupes/milieu-du-boufbowl": "Milieu du Boufbowl",
       "histoire/wakfu-saison-1": "Wakfu - Saison 1",
       "personnages/ruel-stroud": "Ruel Stroud"
     },
@@ -12900,6 +12907,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Renémille Lebbocq est un archaologue brâkmarien et le rival de Jenry Hones Jr. À la recherche du troisième orichalque du temple d’Oktapodas, il aide à infiltrer l’usine de Sidimote. Il va jusqu’à distraire lui-même l’un des gardes pour dégager le passage.",
     "links": {
+      "groupes/brakmariens": "Les Brâkmariens",
       "histoire/wakfu-mmo": "WAKFU",
       "regions/brakmar": "Brâkmar"
     },
@@ -12995,6 +13003,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Milicien de Bonta et ami d’Amayiro, Rimaraf fait de l’ombre à Danathor. L’intendant propose à une recrue de lui livrer un blopisier empoisonné. Si elle accepte, Amayiro la charge ensuite d’enquêter sur le meurtre qu’elle vient de commettre.",
     "links": {
+      "groupes/armee-de-bonta": "Armée de Bonta",
       "histoire/dofus-mmo": "DOFUS",
       "regions/bonta": "Bonta",
       "personnages/amayiro": "Amayiro",
@@ -14206,6 +14215,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Personnage",
     "description": "Tolot est le capitaine du Real Boitar. Il reproche à Ruel Stroud d’avoir abandonné son équipe dix ans plus tôt pour devenir chasseur de primes. Depuis la mort d’Aleb, il a perdu tout espoir de victoire. Ruel lui propose de revenir sur le terrain avec Yugo et Tristepin.",
     "links": {
+      "groupes/milieu-du-boufbowl": "Milieu du Boufbowl",
       "histoire/wakfu-saison-1": "Wakfu - Saison 1",
       "personnages/ruel-stroud": "Ruel Stroud",
       "personnages/yugo": "Yugo",

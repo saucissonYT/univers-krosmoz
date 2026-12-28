@@ -342,7 +342,11 @@
     if (!redirectFormerCharacter()) scrollToTargetEntry();
   });
   if (window.location.hash) {
-    // Les polices modifient la hauteur des rangées qui précèdent l’ancre.
-    window.addEventListener("load", () => document.fonts.ready.then(scrollToTargetEntry), { once: true });
+    // Laisser le navigateur terminer son défilement natif vers l’ancre avant
+    // de centrer la notice avec les dimensions définitives des polices.
+    window.addEventListener("load", async () => {
+      await document.fonts.ready;
+      requestAnimationFrame(() => requestAnimationFrame(scrollToTargetEntry));
+    }, { once: true });
   }
 }());

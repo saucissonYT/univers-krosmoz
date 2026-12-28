@@ -95,8 +95,9 @@ try {
   for (const [slug, original] of preserved) assert.equal(read(`pages/personnages/${slug}.html`), original, `Cas réservé intact : ${slug}`);
   assert.match(read('pages/personnages/major-qiu.html'), /groupes\/veilleurs/, 'Ne pas trancher le groupe incertain de Qiu');
   assert.match(read('pages/personnages/adamai.html'), /Ancienne appartenance/);
-  assert.match(read('pages/personnages/bethel-akarna.html'), /\/personnages\?group=trepamorts/);
-  assert.doesNotMatch(read('pages/personnages/bethel-akarna.html'), /href="\.\.\/groupes\/trepamorts"/);
+  assert.match(read('pages/personnages/bethel-akarna.html'), /href="\.\.\/groupes\/trepamorts"/);
+  assert.doesNotMatch(read('pages/personnages/bethel-akarna.html'), /\/personnages\?group=trepamorts/);
+  assert.match(read('pages/personnages/mandhal.html'), /\/personnages\?group=bande-de-taures/);
   assert.equal(read(travelers).match(/<img[^>]*alt="Major Qiu"[^>]*>/)?.[0], memberPortrait, 'Préserver le portrait et sa version');
   assert.equal(read(travelers).match(/<ul class="group-lexicon-members"[\s\S]*?<\/ul>/)?.[0], lexiconMembers, 'Préserver les membres du lexique');
   assert.equal((read(travelers).match(/<a class="character-card[^"]*" href="\.\.\/personnages\/echo"/g) || []).length, 1);
@@ -151,8 +152,15 @@ try {
   assert.deepEqual(labelsBySlug.get('monsieur-m'), ['Les Brâkmariens', 'Milieu du Boufbowl']);
   for (const slug of ['khan-karkass', 'ruel-stroud']) assert.ok(membersByGroup.get('milieu-du-boufbowl').has(slug));
   assert.deepEqual(labelsBySlug.get('prince-de-brakmar'), ['Les Srams', 'Les Brâkmariens']);
-  for (const slug of ['bechamel', 'marmiton', 'welsh-sheran-sharm', 'mou']) {
+  for (const slug of ['bechamel', 'marmiton', 'welsh-sheran-sharm', 'mou', 'chabichou']) {
     assert.ok(membersByGroup.get('habitants-de-brassica').has(slug));
+  }
+  assert.ok(membersByGroup.get('armee-de-nox').has('igole'));
+  assert.ok(membersByGroup.get('compagnons-de-kerubim').has('kerubim-crepin'));
+  assert.ok(!membersByGroup.get('brak-n-black').has('tendynite'));
+  for (const id of ['milieu-du-boufbowl', 'armee-de-nox', 'armee-de-bonta', 'compagnons-de-kerubim', 'brak-n-black', 'trepamorts']) {
+    assert.ok(read(indexFile).includes('href="/pages/groupes/' + id + '"'), id);
+    assert.ok(read('pages/groupes/' + id + '-biographie.html').includes('href="' + id + '"'), id);
   }
   assert.equal(related.find(row => row.href === 'ekmo').classLabel, 'Inconnu');
   assert.doesNotMatch(read('pages/personnages/ekmo.html'), /sacrieur/i);

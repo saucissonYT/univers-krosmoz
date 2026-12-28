@@ -14,8 +14,9 @@ export const confirmedGroupMembers = {
   'ordre-du-coeur-vaillant': ['menalt', 'katar'],
   gardiens: ['arty', 'goultard', 'dodge', 'vil-smisse', 'kerubim-crepin'],
   'fratrie-des-oublies': ['adamai', 'dathura', 'lacrima', 'raval', 'atone', 'bouillon', 'volkaragnar'],
-  'brak-n-black': ['maude'],
-  'armee-de-nox': ['nox', 'razortemps'],
+  'brak-n-black': ['maude', 'actator'],
+  'armee-de-nox': ['nox', 'razortemps', 'deserboss', 'pantins-de-nox', 'igole'],
+  'compagnons-de-kerubim': ['kerubim-crepin', 'crocosec', 'kanigroo', 'tortue-brutale'],
   'famille-sheran-sharm': ['yugo', 'groukakoss'],
   roublards: ['raval'],
   monstres: ['mandhal', 'manitou-zoth'],
@@ -23,10 +24,11 @@ export const confirmedGroupMembers = {
   'voyageurs-dimensionnels': ['echo', 'major-qiu'],
   'armee-morts-croises': ['cornu-mollu', 'djaul', 'brumaire', 'katar', 'lethaline-sigisbul'],
   flaqueux: ['aureal', 'chinopet', 'jackapal', 'percimol'],
-  'milieu-du-boufbowl': ['atilah-stroud', 'ekmo', 'shura', 'jackapal', 'kriss-la-krass', 'actator', 'maude', 'monsieur-m', 'khan-karkass', 'ruel-stroud'],
+  'milieu-du-boufbowl': ['atilah-stroud', 'ekmo', 'shura', 'jackapal', 'kriss-la-krass', 'actator', 'maude', 'monsieur-m', 'khan-karkass', 'ruel-stroud', 'jactance-alamogorda', 'tendynite', 'blitz', 'kara', 'tess'],
   brakmariens: ['prince-de-brakmar', 'julith-abigor', 'kriss-la-krass', 'maude'],
   bontariens: ['kerubim-crepin', 'noir-jack', 'ejipe', 'ush-galesh'],
-  'habitants-de-brassica': ['bechamel', 'marmiton', 'welsh-sheran-sharm', 'mou'],
+  'habitants-de-brassica': ['bechamel', 'marmiton', 'welsh-sheran-sharm', 'mou', 'chabichou'],
+  'magik-riktus': ['riglesse'],
 };
 
 // Une relation avec une organisation ou une apparition ne vaut pas adhésion.
@@ -52,6 +54,7 @@ export const confirmedGroupLabels = {
   'fratrie-des-oublies': 'La Fratrie des Oubliés',
   'brak-n-black': 'Brak’n’Black',
   'armee-de-nox': 'Armée de Nox',
+  'compagnons-de-kerubim': 'Compagnons de Kerubim',
   'famille-sheran-sharm': 'Famille Sheran Sharm',
   roublards: 'Les Roublards',
   monstres: 'Les Monstres',
@@ -63,6 +66,7 @@ export const confirmedGroupLabels = {
   brakmariens: 'Les Brâkmariens',
   bontariens: 'Les Bontariens',
   'habitants-de-brassica': 'Habitants de Brassica',
+  'magik-riktus': 'Magik Riktus',
 };
 
 export const confirmedGroupsFor = slug => Object.entries(confirmedGroupMembers)
@@ -88,6 +92,7 @@ export function historicalGroupNote(slug, id) {
   if (id === 'ordre-du-coeur-vaillant' && slug === 'katar') return 'Ancien membre, avant sa possession';
   if (id === 'brak-n-black' && slug === 'maude') return 'Capitaine masquée';
   if (id === 'armee-de-nox' && slug === 'nox') return 'Chef de l’armée';
+  if (id === 'armee-de-nox' && slug === 'igole') return 'Auxiliaire de Nox chargé de poursuivre Yugo et Adamaï';
   if (id === 'armee-de-nox' && slug === 'razortemps') return 'Machine de guerre conçue par Nox';
   if (id === 'famille-sheran-sharm' && slug === 'yugo') return 'Époux d’Amalia';
   if (id === 'famille-sheran-sharm' && slug === 'groukakoss') return 'Épouse de Clustus';
@@ -181,6 +186,8 @@ export function applyConfirmedGroups(root, { check = false } = {}) {
       if (!grid.test(html)) throw new Error(`Grille des membres absente : ${file}`);
       const markup = additions.map(r => {
         const candidates = [`assets/personnages/membres/${r.slug}.webp`, `assets/personnages/cartes/${r.slug}.webp`, `assets/personnages/${r.slug}-portrait-hd.webp`];
+        const portrait = attr(r.card.match(/<img\b[^>]*>/)?.[0] || '', 'src').split('?')[0];
+        if (portrait.startsWith('../../assets/personnages/')) candidates.push(portrait.slice(6));
         const image = candidates.find(p => fs.existsSync(path.join(root, p)));
         if (!image) throw new Error(`Portrait absent : ${r.slug}`);
         const cls = attr(r.card, 'data-class'), universe = attr(r.card, 'data-universe');

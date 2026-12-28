@@ -3348,9 +3348,9 @@ window.KROSMOZ_SEARCH_DATA = [
   },
 {"title":"Blair","type":"Personnage","href":"pages/personnages/blair","summary":"Blair, ancienne apprentie du Maître Corbac, est une chasseuse de démons liée aux Trépasseurs dans DOFUS Touch.","keywords":"Blair Maître Corbac Trépasseurs apprentie chasseuse démons Dofus Touch"},
 {"title":"Les Trépasseurs","type":"Groupe","href":"pages/groupes/trepasseurs","summary":"Les Trépasseurs guident les âmes vers Externam au service de Thanatena. Découvrez le Maître Corbac, Blair, Karon et Itspi.","keywords":"Trépasseurs Maître Corbac Blair Karon Itspi Thanatena Externam âmes"},
-{"title":"Tortue Brutale","type":"Personnage","href":"pages/personnages/tortue-brutale","summary":"Tortue Brutale, expert en explosifs, accompagne Kerubim Crépin, Crocosec et Kanigroo dans leurs aventures.","keywords":"Tortue Brutale Kerubim Crocosec Kanigroo Kanigrou Tortue Brutale Dofus Aux trésors de Kerubim"},
-{"title":"Kanigroo","type":"Personnage","href":"pages/personnages/kanigroo","summary":"Kanigroo, pisteur et compagnon de Kerubim Crépin, met son flair et sa force au service de ses amis dans Aux trésors de Kerubim.","keywords":"Kanigroo Kerubim Crocosec Kanigroo Kanigrou Tortue Brutale Dofus Aux trésors de Kerubim"},
-{"title":"Crocosec","type":"Personnage","href":"pages/personnages/crocosec","summary":"Crocosec, compagnon de Kerubim Crépin, est un maître du déguisement dont les trahisons bouleversent les aventures du groupe.","keywords":"Crocosec Kerubim Crocosec Kanigroo Kanigrou Tortue Brutale Dofus Aux trésors de Kerubim"},
+{"title":"Tortue Brutale","type":"Personnage","href":"pages/personnages/tortue-brutale","summary":"Tortue Brutale, expert en explosifs, accompagne Kerubim Crépin, Crocosec et Kanigroo dans leurs aventures.","keywords":"Tortue Brutale Kerubim Crocosec Kanigroo Kanigrou Tortue Brutale Dofus Aux trésors de Kerubim Compagnons de Kerubim"},
+{"title":"Kanigroo","type":"Personnage","href":"pages/personnages/kanigroo","summary":"Kanigroo, pisteur et compagnon de Kerubim Crépin, met son flair et sa force au service de ses amis dans Aux trésors de Kerubim.","keywords":"Kanigroo Kerubim Crocosec Kanigroo Kanigrou Tortue Brutale Dofus Aux trésors de Kerubim Compagnons de Kerubim"},
+{"title":"Crocosec","type":"Personnage","href":"pages/personnages/crocosec","summary":"Crocosec, compagnon de Kerubim Crépin, est un maître du déguisement dont les trahisons bouleversent les aventures du groupe.","keywords":"Crocosec Kerubim Crocosec Kanigroo Kanigrou Tortue Brutale Dofus Aux trésors de Kerubim Compagnons de Kerubim"},
 {"title":"Mélo","type":"Personnage","href":"pages/personnages/melo","summary":"Mélo, gouverneure de l’île de Breta et épouse de Sho Bubu, apparaît dans Le Silence des Anneaux, un épisode de Wakfu.","keywords":"Mélo Melo Écaflip Breta Cassis Le Silence des Anneaux Wakfu"},
 {"title":"Sho Bubu","type":"Personnage","href":"pages/personnages/sho-bubu","summary":"Sho Bubu, époux de Mélo, est libéré de son anneau dans Le Silence des Anneaux, un épisode de Wakfu.","keywords":"Sho Bubu Sho-Bubu Shu Bubu Sho Boubou Écaflip Breta Cassis Le Silence des Anneaux Wakfu"},
 {"title":"Maître Nabur","type":"Personnage","href":"pages/personnages/maitre-nabur","summary":"Découvrez Maître Nabur, maître de Kerubim, Indie et Crail, de son enseignement des arts du combat à sa dernière quête pour retrouver sa famille.","keywords":"Nabur maître Kerubim Indie Crail ceinture Ding-Dong Nabura Dulcinea Una"},
@@ -3363,9 +3363,9 @@ window.KROSMOZ_SEARCH_DATA = [
 {"title":"Capucine","type":"Personnage","href":"pages/personnages/capucine","summary":"Capucine est une Bellaphone liée à Dardondakal, le Dragon Ivoire. Envoyée par celui-ci, elle possède des pouvoirs de guérison dans Welsh & Shedar.","keywords":"Capucine Bellaphone Dardondakal Dragon Ivoire guérisseuse guérison Source Welsh Shedar"},
 {"title":"Chabichou","type":"Personnage","href":"pages/personnages/chabichou","summary":"Chabichou, fromager de Brassica, fournit Mama Coquillette et la courtise avant l’attaque du village par Asalar dans Welsh & Shedar.","keywords":"Chabichou Fromager de Brassica Habitants de Brassica Welsh Shedar"},
 {"title":"Grivas","type":"Personnage","href":"pages/personnages/grivas","summary":"Grivas, général fidèle à Zabel Sheran Sharm, célèbre les conquêtes de la reine de Bonta et d’Amakna dans Welsh & Shedar.","keywords":"Grivas Général au service de Zabel Armée de Bonta Welsh Shedar"},
-{"title":"Kara","type":"Personnage","href":"pages/personnages/kara","summary":"Kara, fille de Khan Karkass et de Bakara, partage la passion du Boufbowl de ses sœurs Blitz et Tess dans Welsh & Shedar.","keywords":"Kara Blitz Tess Kara Khan Karkass Bakara boufbowl Welsh Shedar"},
-{"title":"Tess","type":"Personnage","href":"pages/personnages/tess","summary":"Tess, fille de Khan Karkass et de Bakara, pratique le Boufbowl avec ses sœurs Blitz et Kara dans Welsh & Shedar.","keywords":"Tess Blitz Tess Kara Khan Karkass Bakara boufbowl Welsh Shedar"},
-{"title":"Blitz","type":"Personnage","href":"pages/personnages/blitz","summary":"Blitz, fille de Khan Karkass et de Bakara, partage avec ses sœurs Tess et Kara la passion du Boufbowl dans Welsh & Shedar.","keywords":"Blitz Blitz Tess Kara Khan Karkass Bakara boufbowl Welsh Shedar"},
+{"title":"Kara","type":"Personnage","href":"pages/personnages/kara","summary":"Kara, fille de Khan Karkass et de Bakara, partage la passion du Boufbowl de ses sœurs Blitz et Tess dans Welsh & Shedar.","keywords":"Kara Blitz Tess Kara Khan Karkass Bakara boufbowl Welsh Shedar Milieu du Boufbowl"},
+{"title":"Tess","type":"Personnage","href":"pages/personnages/tess","summary":"Tess, fille de Khan Karkass et de Bakara, pratique le Boufbowl avec ses sœurs Blitz et Kara dans Welsh & Shedar.","keywords":"Tess Blitz Tess Kara Khan Karkass Bakara boufbowl Welsh Shedar Milieu du Boufbowl"},
+{"title":"Blitz","type":"Personnage","href":"pages/personnages/blitz","summary":"Blitz, fille de Khan Karkass et de Bakara, partage avec ses sœurs Tess et Kara la passion du Boufbowl dans Welsh & Shedar.","keywords":"Blitz Blitz Tess Kara Khan Karkass Bakara boufbowl Welsh Shedar Milieu du Boufbowl"},
 {"title":"Actator","type":"Personnage","href":"pages/personnages/actator","summary":"Actator, puissant Pandawa des Brak’n’Black, affronte Kriss la Krass et ses alliés dans le tournoi de Boufbowl de Brâkmar.","keywords":"Actator La massue de Brâkmar Aktator massue Brakmar Maude Kriss Boufbowl Pandawa Brak’n’Black Les Pandawas Wakfu Milieu du Boufbowl"},
 {"title":"Deserboss","type":"Personnage","href":"pages/personnages/deserboss","summary":"Deserboss est le Sadida corrompu qui prépare l’invasion du royaume Sadida pour Nox, grâce à ses poupées et à un portail végétal.","keywords":"Deserboss Le Sadida corrompu de Nox Déserboss Déserbos Deserbos Nox royaume Sadida arbre vie SADIDA Armée de Nox Les Sadidas Wakfu"},
 {"title":"Jactance Alamogorda","type":"Personnage","href":"pages/personnages/jactance-alamogorda","summary":"Jactance Alamogorda commente le Boufbowl à Bonta puis à Brâkmar, où il retrouve son frère Tendynite et intervient en faveur de Kriss la Krass.","keywords":"Jactance Alamogorda La voix du Boufbowl Jactance commentateur Bonta Brakmar Tendynite Kriss Inconnu Milieu du Boufbowl Wakfu"},
@@ -4850,7 +4850,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/igole",
     "summary": "Découvrez Igole, personnage du Krosmoz : Chienchien de Nox, classe, groupe, univers et biographie.",
-    "keywords": "Igole igole Igole Fiche personnage"
+    "keywords": "Igole igole Igole Fiche personnage Les Monstres Armée de Nox"
   },
   {
     "title": "Île aux Moines",
@@ -5179,7 +5179,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/kerubim-crepin",
     "summary": "Découvrez Kerubim Crépin, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Kerubim Crépin kerubim crepin Kerubim Crépin Fiche personnage Les Ecaflips Les Gardiens Les Bontariens"
+    "keywords": "Kerubim Crépin kerubim crepin Kerubim Crépin Fiche personnage Les Ecaflips Les Gardiens Les Bontariens Compagnons de Kerubim"
   },
   {
     "title": "Khan Karkass",
@@ -5334,6 +5334,90 @@ window.KROSMOZ_SEARCH_DATA = [
     "href": "pages/groupes/ordre-du-coeur-vaillant-biographie",
     "summary": "Biographie complète de l'Ordre du Cœur Vaillant, ancienne chevalerie de Ménalt liée aux temples des dieux et à l'Aurore Pourpre.",
     "keywords": "L'Ordre du Cœur Vaillant ordre du coeur vaillant biographie L'Ordre du Cœur Vaillant"
+  },
+  {
+    "title": "Armée de Bonta",
+    "type": "Groupe",
+    "href": "pages/groupes/armee-de-bonta",
+    "summary": "Les forces de Bonta réunissent soldats, miliciens et officiers chargés de défendre la cité blanche.",
+    "keywords": "Armée de Bonta Défense de la cité blanche amayiro grivas Commandant Imagiro Rimaraf"
+  },
+  {
+    "title": "Armée de Bonta",
+    "type": "Groupe",
+    "href": "pages/groupes/armee-de-bonta-biographie",
+    "summary": "De la garde de Zabel aux missions de la milice d’Amayiro, les troupes de Bonta agissent dans la cité comme au-delà de ses remparts.",
+    "keywords": "Armée de Bonta Défense de la cité blanche amayiro grivas Commandant Imagiro Rimaraf biographie"
+  },
+  {
+    "title": "Armée de Nox",
+    "type": "Groupe",
+    "href": "pages/groupes/armee-de-nox",
+    "summary": "Nox rassemble des machines, des combattants momifiés et des auxiliaires pour s’emparer du Wakfu de l’Arbre de Vie.",
+    "keywords": "Armée de Nox Machines et serviteurs du Xélor deserboss pantins de nox nox razortemps Chef Meccanox Igole"
+  },
+  {
+    "title": "Armée de Nox",
+    "type": "Groupe",
+    "href": "pages/groupes/armee-de-nox-biographie",
+    "summary": "Pour faire remonter le temps, Nox a besoin d’une immense quantité de Wakfu. Le Xélor tourne ses machines vers le royaume Sadida, où se dresse l’Arbre de Vie.",
+    "keywords": "Armée de Nox Machines et serviteurs du Xélor deserboss pantins de nox nox razortemps Chef Meccanox Igole biographie"
+  },
+  {
+    "title": "Brak’n’Black",
+    "type": "Groupe",
+    "href": "pages/groupes/brak-n-black",
+    "summary": "Les Brak’n’Black sont une équipe de Boufbowl de Brâkmar menée par le mystérieux Boufbowler Masqué.",
+    "keywords": "Brak’n’Black Boufbowl de Brâkmar actator maude"
+  },
+  {
+    "title": "Brak’n’Black",
+    "type": "Groupe",
+    "href": "pages/groupes/brak-n-black-biographie",
+    "summary": "Sous son armure de Boufbowler Masqué, Maude mène les Brak’n’Black dans les arènes de Brâkmar. À ses côtés joue le Pandawa Actator, surnommé la « massue de Brâkmar ».",
+    "keywords": "Brak’n’Black Boufbowl de Brâkmar actator maude biographie"
+  },
+  {
+    "title": "Compagnons de Kerubim",
+    "type": "Groupe",
+    "href": "pages/groupes/compagnons-de-kerubim",
+    "summary": "Kerubim Crépin partage ses aventures avec Crocosec, Kanigroo et Tortue Brutale, trois compagnons aux talents complémentaires.",
+    "keywords": "Compagnons de Kerubim Aventuriers d’Astrub crocosec kanigroo tortue brutale Kerubim Crépin"
+  },
+  {
+    "title": "Compagnons de Kerubim",
+    "type": "Groupe",
+    "href": "pages/groupes/compagnons-de-kerubim-biographie",
+    "summary": "Kerubim Crépin s’entoure de trois complices pour ses expéditions. Parmi les histoires qu’il raconte à Joris, certaines commencent par une piste à suivre et finissent devant un tribunal.",
+    "keywords": "Compagnons de Kerubim Aventuriers d’Astrub crocosec kanigroo tortue brutale Kerubim Crépin biographie"
+  },
+  {
+    "title": "Milieu du Boufbowl",
+    "type": "Groupe",
+    "href": "pages/groupes/milieu-du-boufbowl",
+    "summary": "Joueurs, capitaines et commentateurs font vivre le Boufbowl dans les stades d’Astrub, de Bonta et de Brâkmar.",
+    "keywords": "Milieu du Boufbowl Joueurs et commentateurs actator atilah stroud ekmo jackapal jactance alamogorda khan karkass kriss la krass maude monsieur m ruel stroud shura tendynite blitz tess kara Aleb (Real Boitar) Calben Posho Tolot Choupata"
+  },
+  {
+    "title": "Milieu du Boufbowl",
+    "type": "Groupe",
+    "href": "pages/groupes/milieu-du-boufbowl-biographie",
+    "summary": "Au Boufbowl, deux équipes se disputent une boufballe qu’il faut porter dans le camp adverse. Le public suit autant les exploits des joueurs que les rivalités entre les cités.",
+    "keywords": "Milieu du Boufbowl Joueurs et commentateurs actator atilah stroud ekmo jackapal jactance alamogorda khan karkass kriss la krass maude monsieur m ruel stroud shura tendynite blitz tess kara Aleb (Real Boitar) Calben Posho Tolot Choupata biographie"
+  },
+  {
+    "title": "Les Trépamorts",
+    "type": "Groupe",
+    "href": "pages/groupes/trepamorts",
+    "summary": "Les Trépamorts sont des revenants divisés en deux armées, les Calcinés de Solar et les Submergés de Bethel Akarna.",
+    "keywords": "Les Trépamorts Calcinés et Submergés bethel akarna solar"
+  },
+  {
+    "title": "Les Trépamorts",
+    "type": "Groupe",
+    "href": "pages/groupes/trepamorts-biographie",
+    "summary": "Le feu et l’eau ont laissé leur empreinte sur les deux armées de Trépamorts. Dans les Marches Magmatiques se rassemblent les Calcinés. Au fond des eaux de Frigost, les Submergés hantent les Épaves Silencieuses.",
+    "keywords": "Les Trépamorts Calcinés et Submergés bethel akarna solar biographie"
   },
   {
     "title": "Ordre du Cul Botté",

@@ -118,6 +118,12 @@
     { slug: 'poupees-de-sadida', name: 'Les Poupées de Sadida', image: '../../assets/groupes/cartes/poupees-de-sadida.webp' },
     { slug: 'ordre-du-coeur-vaillant', name: "L'Ordre du Cœur Vaillant", image: '../../assets/groupes/cartes/ordre-du-coeur-vaillant.webp' },
     { slug: 'ordre-du-cul-botte', name: 'Ordre du Cul Botté', image: '../../assets/personnages/cartes/hogmeiser.webp' },
+    { slug: 'armee-de-bonta', name: 'Armée de Bonta', image: '../../assets/personnages/cartes/amayiro.webp' },
+    { slug: 'armee-de-nox', name: 'Armée de Nox', image: '../../assets/personnages/cartes/nox.webp' },
+    { slug: 'brak-n-black', name: 'Brak’n’Black', image: '../../assets/personnages/cartes/maude.webp' },
+    { slug: 'compagnons-de-kerubim', name: 'Compagnons de Kerubim', image: '../../assets/personnages/cartes/kerubim-crepin.webp' },
+    { slug: 'milieu-du-boufbowl', name: 'Milieu du Boufbowl', image: '../../assets/personnages/cartes/kriss-la-krass.webp' },
+    { slug: 'trepamorts', name: 'Les Trépamorts', image: '../../assets/personnages/cartes/solar.webp' },
   ];
 
   // group-biography-page en premier car les pages groupe ont aussi region-biography-page

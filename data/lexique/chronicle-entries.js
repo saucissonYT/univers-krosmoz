@@ -7,6 +7,9 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "category": "personnages",
     "type": "Personnage",
     "description": "Choupata est un joueur de Boufbowl de l’équipe d’Astrub, admiré par Joris. Ses actions sur le terrain enthousiasment le garçon, qui rêve de suivre son exemple. Kerubim lui offre un jour un ballon dédicacé par ce champion pour se faire pardonner une promesse mal tenue.",
+    "links": {
+      "groupes/milieu-du-boufbowl": "Milieu du Boufbowl"
+    },
     "sources": [
       "https://archive.org/download/episode-1-subtitles/Subtitles/Episode%2048%20-%20Subtitles.srt"
     ]
@@ -514,6 +517,9 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "category": "personnages",
     "type": "Personnage",
     "description": "Bontarienne qui enquête sur les projets de Brâkmar à Gisgoul. Elle fait surveiller les recherches concernant Goultard et organise la riposte contre Léthaline Sigisbul, avec l’aide d’un aventurier et de l’espionne Hata Marie.",
+    "links": {
+      "groupes/bontariens": "Les Bontariens"
+    },
     "sources": [
       "https://www.dofuspourlesnoobs.com/laisse-pas-trainer-tes-fils.html"
     ]
@@ -525,6 +531,9 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "category": "personnages",
     "type": "Personnage",
     "description": "Espionne bontarienne envoyée enquêter sur les projets brâkmariens autour de Goultard. Capturée par des Bworks, elle transmet après sa libération les informations qui conduisent au tombeau de Cabotine et aux manœuvres de Léthaline Sigisbul.",
+    "links": {
+      "groupes/bontariens": "Les Bontariens"
+    },
     "sources": [
       "https://www.dofuspourlesnoobs.com/laisse-pas-trainer-tes-fils.html"
     ]
@@ -659,6 +668,9 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "category": "personnages",
     "type": "Personnage",
     "description": "Bontarien et ami d’Amayiro, Trev Pelsantery est emprisonné pour trahison après la découverte de documents confidentiels dans son sac. Amayiro soupçonne un piège et fait enquêter pour le défendre. Dans DOFUS, son sort au procès dépend des réponses de l’aventurier.",
+    "links": {
+      "groupes/bontariens": "Les Bontariens"
+    },
     "sources": [
       "https://www.dofuspourlesnoobs.com/un-coupable-ideal.html",
       "https://www.dofuspourlesnoobs.com/sram-d-egoutant.html"
@@ -671,6 +683,9 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "category": "personnages",
     "type": "Personnage",
     "description": "Bontarien participant à l’enquête sur Trev Pelsantery, Ture Inge examine les indices et relève les incohérences d’un témoignage. Il est aussi chargé de faire parler le Sram Gnerah après son arrestation. Il aide ainsi Amayiro à préparer la défense de son ami.",
+    "links": {
+      "groupes/bontariens": "Les Bontariens"
+    },
     "sources": [
       "https://www.dofuspourlesnoobs.com/de-droles-de-temoins.html",
       "https://www.dofuspourlesnoobs.com/sram-d-egoutant.html"
@@ -717,6 +732,9 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "category": "personnages",
     "type": "Personnage",
     "description": "Bontarienne rencontrée à la taverne Alakarte, S’maid accuse Trev Pelsantery après avoir, selon elle, surpris une conversation suspecte. Son témoignage fait partie des éléments examinés par l’aventurier chargé de l’enquête. Sa fiabilité peut être contestée lors du procès de Trev.",
+    "links": {
+      "groupes/bontariens": "Les Bontariens"
+    },
     "sources": [
       "https://www.dofuspourlesnoobs.com/de-droles-de-temoins.html",
       "https://www.dofuspourlesnoobs.com/sram-d-egoutant.html"
@@ -729,6 +747,9 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "category": "personnages",
     "type": "Personnage",
     "description": "Bontarien que les agents d’Oto Mustam rencontrent à Pandala, Xephirès apprécie les bijoux et les objets exotiques. Il refuse d’abord de collaborer avec Brâkmar, puis accepte de changer de camp en échange d’un joyau fabriqué spécialement pour le convaincre.",
+    "links": {
+      "groupes/bontariens": "Les Bontariens"
+    },
     "sources": [
       "https://www.dofuspourlesnoobs.com/rencontre-du-premier-type.html",
       "https://www.dofuspourlesnoobs.com/le-moment-de-veacuteriteacute.html"
@@ -753,6 +774,9 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "category": "personnages",
     "type": "Personnage",
     "description": "Bontarien renommé et oncle de Sabine, le Captain Starky possède un cristal de Kain Dharyn convoité par Oto Mustam. Lorsque sa nièce est enlevée, il tente de la faire délivrer. Il finit par apporter lui-même le cristal exigé pour sa liberté.",
+    "links": {
+      "groupes/bontariens": "Les Bontariens"
+    },
     "sources": [
       "https://www.dofuspourlesnoobs.com/le-cristal-de-kain-dharyn.html"
     ]
@@ -884,6 +908,9 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "category": "personnages",
     "type": "Personnage",
     "description": "Malicia Misère est une Brâkmarienne que l’on rencontre à la taverne de la Misère. Lors d’une manœuvre organisée par Domen contre les ordres de la cité, elle relaie auprès de sa clientèle une rumeur mensongère apportée par un aventurier.",
+    "links": {
+      "groupes/brakmariens": "Les Brâkmariens"
+    },
     "sources": [
       "https://www.dofuspourlesnoobs.com/maicirctre-chanteur.html"
     ]
@@ -1847,6 +1874,9 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "category": "personnages",
     "type": "Personnage",
     "description": "Forgelance du Serment rencontrée dans le sanctuaire d’Albuera. Elle rassemble les porteurs des sept lances pour sauver Heimër, la Lance Originelle. Lorsque l’aventurier entre dans la conscience de l’arme, elle et ses compagnons lui transmettent leur puissance pour repousser l’Avatar du Reliquaire.",
+    "links": {
+      "groupes/forgelances": "Les Forgelances"
+    },
     "sources": [
       "https://www.dofuspourlesnoobs.com/une-derniere-volonte.html"
     ]
@@ -1946,6 +1976,10 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "category": "personnages",
     "type": "Personnage",
     "description": "Officier bontarien envoyé par Amayiro près du village d’Amakna. Après la destruction d’une patrouille, il mène un assaut contre un camp brâkmarien. La faiblesse des recrues et l’absence d’Oto Mustam lui font cependant douter de la portée de cette victoire.",
+    "links": {
+      "groupes/armee-de-bonta": "Armée de Bonta",
+      "groupes/bontariens": "Les Bontariens"
+    },
     "sources": [
       "https://www.dofuspourlesnoobs.com/ingerence-en-amakna.html"
     ]
@@ -2409,6 +2443,9 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "category": "personnages",
     "type": "Personnage",
     "description": "Forgelance emprisonné, porteur de Sigel.",
+    "links": {
+      "groupes/forgelances": "Les Forgelances"
+    },
     "sources": [
       "https://www.dofuspourlesnoobs.com/par-l-heritage-qui-vous-lie.html"
     ]
@@ -2420,6 +2457,9 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "category": "personnages",
     "type": "Personnage",
     "description": "Forgelance de Bonta, porteur d’Elding.",
+    "links": {
+      "groupes/forgelances": "Les Forgelances"
+    },
     "sources": [
       "https://www.dofuspourlesnoobs.com/par-l-heritage-qui-vous-lie.html"
     ]

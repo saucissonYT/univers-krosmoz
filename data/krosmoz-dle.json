@@ -13,8 +13,16 @@
     ],
     "groupLinks": [
       {
+        "name": "Brak’n’Black",
+        "href": "/pages/groupes/brak-n-black"
+      },
+      {
         "name": "Les Pandawas",
         "href": "/pages/groupes/pandawas"
+      },
+      {
+        "name": "Milieu du Boufbowl",
+        "href": "/pages/groupes/milieu-du-boufbowl"
       }
     ],
     "region": [
@@ -439,6 +447,10 @@
       {
         "name": "Les Bontariens",
         "href": "/pages/groupes/bontariens"
+      },
+      {
+        "name": "Armée de Bonta",
+        "href": "/pages/groupes/armee-de-bonta"
       }
     ],
     "region": [
@@ -1210,6 +1222,10 @@
       {
         "name": "Les Osamodas",
         "href": "/pages/groupes/osamodas"
+      },
+      {
+        "name": "Les Trépamorts",
+        "href": "/pages/groupes/trepamorts"
       }
     ],
     "region": [
@@ -3965,6 +3981,10 @@
     ],
     "groupLinks": [
       {
+        "name": "Armée de Nox",
+        "href": "/pages/groupes/armee-de-nox"
+      },
+      {
         "name": "Les Sadidas",
         "href": "/pages/groupes/sadidas"
       }
@@ -6386,12 +6406,17 @@
     "sexe": "Homme",
     "classe": "MONSTRE",
     "groupe": [
-      "Les Monstres"
+      "Les Monstres",
+      "Armée de Nox"
     ],
     "groupLinks": [
       {
         "name": "Les Monstres",
         "href": "/pages/groupes/monstres"
+      },
+      {
+        "name": "Armée de Nox",
+        "href": "/pages/groupes/armee-de-nox"
       }
     ],
     "region": [
@@ -6542,7 +6567,12 @@
     "groupe": [
       "Milieu du Boufbowl"
     ],
-    "groupLinks": [],
+    "groupLinks": [
+      {
+        "name": "Milieu du Boufbowl",
+        "href": "/pages/groupes/milieu-du-boufbowl"
+      }
+    ],
     "region": [
       "Bonta",
       "Brâkmar"
@@ -7033,7 +7063,8 @@
     "groupe": [
       "Les Ecaflips",
       "Les Gardiens",
-      "Les Bontariens"
+      "Les Bontariens",
+      "Compagnons de Kerubim"
     ],
     "groupLinks": [
       {
@@ -7047,6 +7078,10 @@
       {
         "name": "Les Bontariens",
         "href": "/pages/groupes/bontariens"
+      },
+      {
+        "name": "Compagnons de Kerubim",
+        "href": "/pages/groupes/compagnons-de-kerubim"
       }
     ],
     "region": [
@@ -7113,6 +7148,10 @@
       {
         "name": "Les Iops",
         "href": "/pages/groupes/iops"
+      },
+      {
+        "name": "Milieu du Boufbowl",
+        "href": "/pages/groupes/milieu-du-boufbowl"
       }
     ],
     "region": [
@@ -7322,6 +7361,10 @@
       {
         "name": "Les Sacrieurs",
         "href": "/pages/groupes/sacrieurs"
+      },
+      {
+        "name": "Milieu du Boufbowl",
+        "href": "/pages/groupes/milieu-du-boufbowl"
       },
       {
         "name": "Les Brâkmariens",
@@ -7603,7 +7646,12 @@
     "groupe": [
       "Armée de Nox"
     ],
-    "groupLinks": [],
+    "groupLinks": [
+      {
+        "name": "Armée de Nox",
+        "href": "/pages/groupes/armee-de-nox"
+      }
+    ],
     "region": [],
     "apparitions": [
       "Wakfu (Jeux)",
@@ -8373,6 +8421,14 @@
         "href": "/pages/groupes/srams"
       },
       {
+        "name": "Brak’n’Black",
+        "href": "/pages/groupes/brak-n-black"
+      },
+      {
+        "name": "Milieu du Boufbowl",
+        "href": "/pages/groupes/milieu-du-boufbowl"
+      },
+      {
         "name": "Les Brâkmariens",
         "href": "/pages/groupes/brakmariens"
       }
@@ -8825,6 +8881,10 @@
       {
         "name": "Les Brâkmariens",
         "href": "/pages/groupes/brakmariens"
+      },
+      {
+        "name": "Milieu du Boufbowl",
+        "href": "/pages/groupes/milieu-du-boufbowl"
       }
     ],
     "region": [
@@ -9288,6 +9348,10 @@
       {
         "name": "Les Xélors",
         "href": "/pages/groupes/xelors"
+      },
+      {
+        "name": "Armée de Nox",
+        "href": "/pages/groupes/armee-de-nox"
       }
     ],
     "region": [
@@ -10598,7 +10662,12 @@
     "groupe": [
       "Armée de Nox"
     ],
-    "groupLinks": [],
+    "groupLinks": [
+      {
+        "name": "Armée de Nox",
+        "href": "/pages/groupes/armee-de-nox"
+      }
+    ],
     "region": [],
     "apparitions": [
       "Wakfu (Jeux)",
@@ -11072,6 +11141,10 @@
       {
         "name": "Les Enutrofs",
         "href": "/pages/groupes/enutrofs"
+      },
+      {
+        "name": "Milieu du Boufbowl",
+        "href": "/pages/groupes/milieu-du-boufbowl"
       }
     ],
     "region": [
@@ -11695,6 +11768,10 @@
       {
         "name": "Les Gardiens des Mois",
         "href": "/pages/groupes/gardiens-des-mois"
+      },
+      {
+        "name": "Les Trépamorts",
+        "href": "/pages/groupes/trepamorts"
       }
     ],
     "region": [
@@ -11908,7 +11985,12 @@
     "groupe": [
       "Milieu du Boufbowl"
     ],
-    "groupLinks": [],
+    "groupLinks": [
+      {
+        "name": "Milieu du Boufbowl",
+        "href": "/pages/groupes/milieu-du-boufbowl"
+      }
+    ],
     "region": [
       "Brâkmar"
     ],
@@ -12933,7 +13015,12 @@
     "groupe": [
       "Milieu du Boufbowl"
     ],
-    "groupLinks": [],
+    "groupLinks": [
+      {
+        "name": "Milieu du Boufbowl",
+        "href": "/pages/groupes/milieu-du-boufbowl"
+      }
+    ],
     "region": [],
     "apparitions": [
       "Welsh & Shedar"
@@ -13020,7 +13107,12 @@
     "groupe": [
       "Compagnons de Kerubim"
     ],
-    "groupLinks": [],
+    "groupLinks": [
+      {
+        "name": "Compagnons de Kerubim",
+        "href": "/pages/groupes/compagnons-de-kerubim"
+      }
+    ],
     "region": [
       "Astrub"
     ],
@@ -13086,7 +13178,12 @@
     "groupe": [
       "Armée de Bonta"
     ],
-    "groupLinks": [],
+    "groupLinks": [
+      {
+        "name": "Armée de Bonta",
+        "href": "/pages/groupes/armee-de-bonta"
+      }
+    ],
     "region": [
       "Bonta"
     ],
@@ -13114,7 +13211,12 @@
     "groupe": [
       "Compagnons de Kerubim"
     ],
-    "groupLinks": [],
+    "groupLinks": [
+      {
+        "name": "Compagnons de Kerubim",
+        "href": "/pages/groupes/compagnons-de-kerubim"
+      }
+    ],
     "region": [
       "Astrub"
     ],
@@ -13147,7 +13249,12 @@
     "groupe": [
       "Milieu du Boufbowl"
     ],
-    "groupLinks": [],
+    "groupLinks": [
+      {
+        "name": "Milieu du Boufbowl",
+        "href": "/pages/groupes/milieu-du-boufbowl"
+      }
+    ],
     "region": [],
     "apparitions": [
       "Welsh & Shedar"
@@ -13454,7 +13561,12 @@
     "groupe": [
       "Milieu du Boufbowl"
     ],
-    "groupLinks": [],
+    "groupLinks": [
+      {
+        "name": "Milieu du Boufbowl",
+        "href": "/pages/groupes/milieu-du-boufbowl"
+      }
+    ],
     "region": [],
     "apparitions": [
       "Welsh & Shedar"
@@ -13480,7 +13592,12 @@
     "groupe": [
       "Compagnons de Kerubim"
     ],
-    "groupLinks": [],
+    "groupLinks": [
+      {
+        "name": "Compagnons de Kerubim",
+        "href": "/pages/groupes/compagnons-de-kerubim"
+      }
+    ],
     "region": [
       "Astrub"
     ],
@@ -13518,6 +13635,10 @@
       {
         "name": "Les Enutrofs",
         "href": "/pages/groupes/enutrofs"
+      },
+      {
+        "name": "Milieu du Boufbowl",
+        "href": "/pages/groupes/milieu-du-boufbowl"
       }
     ],
     "apparitions": [
@@ -13638,7 +13759,12 @@
     "groupe": [
       "Milieu du Boufbowl"
     ],
-    "groupLinks": [],
+    "groupLinks": [
+      {
+        "name": "Milieu du Boufbowl",
+        "href": "/pages/groupes/milieu-du-boufbowl"
+      }
+    ],
     "apparitions": [
       "Wakfu (Livres)"
     ],
@@ -13731,6 +13857,10 @@
       {
         "name": "Les Flaqueux",
         "href": "/pages/groupes/flaqueux"
+      },
+      {
+        "name": "Milieu du Boufbowl",
+        "href": "/pages/groupes/milieu-du-boufbowl"
       }
     ],
     "apparitions": [
@@ -13937,7 +14067,12 @@
     "groupe": [
       "Milieu du Boufbowl"
     ],
-    "groupLinks": [],
+    "groupLinks": [
+      {
+        "name": "Milieu du Boufbowl",
+        "href": "/pages/groupes/milieu-du-boufbowl"
+      }
+    ],
     "apparitions": [
       "Wakfu (Livres)"
     ],
