@@ -788,12 +788,25 @@ body.dle-body .krosmoz-about-link:focus-visible {
     transform: translateX(3px) scale(1.08);
   }
 
-  .dle-intro h1 {
+  body.dle-body .dle-intro h1 {
     font-size: clamp(2rem, 10vw, 3rem);
   }
 
   .dle-search-line {
     grid-template-columns: 1fr;
+  }
+
+  .classique-dle-page .dle-search-line {
+    position: relative;
+  }
+
+  .classique-dle-page .dle-search-input {
+    position: static;
+  }
+
+  .classique-found-today strong,
+  .quiz-dle-found {
+    text-wrap: balance;
   }
 
   .dle-search button {
@@ -1026,22 +1039,20 @@ body.dle-body .krosmoz-about-link:focus-visible {
   }
 }
 
-@media (min-width: 761px) and (max-width: 1024px) and (min-height: 521px) and (hover: none) {
-  .classique-dle-page .dle-mode-nav {
-    position: static;
-    display: flex;
-    justify-content: space-between;
-    width: 220px;
-    margin: 1rem auto 0;
-  }
-
-  .classique-dle-page .dle-mode-arrow {
-    position: static;
-    transform: none;
-  }
+/* Même rangée de flèches sous les descriptions, même sur deux lignes. */
+@media (max-width: 760px) and (min-height: 521px), (max-width: 519px) {
+  body.splash-dle-page .splash-main { padding-top: .45rem; }
+  body.quiz-dle-page .dle-back { margin-bottom: .65rem; }
+  .dle-body .dle-description { min-height: 3.75rem; }
+  .dle-mode-nav { margin-top: .25rem; }
 }
 
 @media (min-width: 761px) and (max-width: 1024px) and (hover: none) {
+  .dle-mode-nav {
+    width: min(760px, 100%);
+    margin-inline: auto;
+  }
+
   .classique-dle-page .dle-head span {
     min-height: 2rem;
     font-size: .68rem;
@@ -1659,7 +1670,11 @@ body.dle-share-modal-open {
   body:is(.citation-dle-page, .splash-dle-page) .dle-back { margin-bottom: .2rem; }
   body.dle-body .dle-intro h1 { margin-top: 0; font-size: clamp(1.75rem, 4vw, 2.1rem); }
   body.dle-body .dle-description { margin-top: .3rem; line-height: 1.2; }
-  .dle-body .dle-mode-nav { top: 3.2rem; }
+  .dle-body .dle-mode-nav {
+    top: 3.2rem;
+    width: min(760px, 100vw - 2rem);
+    margin-inline: auto;
+  }
 
   body:is(.citation-dle-page, .splash-dle-page, .quiz-dle-page) .dle-share-modal {
     padding: .5rem;
@@ -1704,9 +1719,8 @@ body.dle-share-modal-open {
 @media (min-width: 520px) and (max-width: 760px) and (max-height: 520px) {
   .dle-body .dle-mode-nav {
     position: absolute;
-    inset: 1.5rem 0 auto;
-    width: 100%;
-    margin: 0;
+    inset: 1.25rem 0 auto;
+    margin-block: 0;
     pointer-events: none;
   }
 

@@ -2,7 +2,7 @@ const DATA_URL = "../../data/krosmoz-dle.json";
 const TARGET_URL = "/api/dle-target";
 const CATALOG_URL = "/api/classique-catalog";
 const SESSION_URL = "/api/classique-session";
-const HINT_UNLOCK_ERRORS = 5;
+const HINT_UNLOCK_ATTEMPTS = 5;
 const UNKNOWN = "Inconnu";
 const STORAGE_PREFIX = "krosmoz-dle:fr";
 const DLE_GAME_KEY = "classique";
@@ -12,7 +12,6 @@ const RESULT_ICONS = {
 };
 
 const searchInput = document.querySelector("#character-search");
-const searchLine = document.querySelector(".dle-search-line");
 const guessButton = document.querySelector("#guess-button");
 const suggestionsEl = document.querySelector("#suggestions");
 const guessesEl = document.querySelector("#guesses");
@@ -54,7 +53,8 @@ const shareModalStatus = document.querySelector("#dle-share-modal-status");
 let characters = [];
 let target = null;
 let selectedSlug = null;
-let guessedSlugs = new Set();
+const guessedSlugs = new Set();
+let pendingReveals = 0;
 let latestWinCharacter = null;
 let latestWinStats = null;
 let hintUsed = false;
@@ -94,15 +94,14 @@ const targetStorageKey = () => `${storageKey()}:target`;
 const validSnapshot = (character) => character && typeof character === "object"
   && /^[a-z0-9-]{1,80}$/.test(character.slug || "") && typeof character.nom === "string" && character.nom.trim()
   ? normalizeEntry({ ...character }) : null;
-const wrongAttemptCount = () => [...guessedSlugs].filter(slug => slug !== target?.slug).length;
 const hasHint = () => target?.hintStatus === "actif" && typeof target.hint === "string" && target.hint.trim();
-function updateHintAvailability() {
+function updateHintAvailability(requested = false) {
   if (!hintButton) return;
-  const errors = wrongAttemptCount();
-  const solved = guessedSlugs.has(target?.slug);
+  // La cible est sauvegardée dès la validation, mais annoncée au dernier retournement.
+  const solved = Boolean(latestWinCharacter);
   const available = Boolean(hasHint());
-  const revealed = available && (hintUsed || solved);
-  const locked = errors < HINT_UNLOCK_ERRORS;
+  const revealed = available && (hintUsed || requested || solved);
+  const locked = guessedSlugs.size < HINT_UNLOCK_ATTEMPTS;
 
   if (hintSection) hintSection.hidden = solved && !revealed;
   if (hintTools) hintTools.hidden = revealed || solved;
@@ -111,23 +110,23 @@ function updateHintAvailability() {
   if (hintLabel) hintLabel.textContent = available ? "Afficher l’indice" : "Indice indisponible";
   if (hintCounter) {
     hintCounter.hidden = !available;
-    hintCounter.textContent = `${Math.min(errors, HINT_UNLOCK_ERRORS)}/${HINT_UNLOCK_ERRORS}`;
+    hintCounter.textContent = `${Math.min(guessedSlugs.size, HINT_UNLOCK_ATTEMPTS)}/${HINT_UNLOCK_ATTEMPTS}`;
   }
   if (hintHelp) hintHelp.hidden = !available;
   if (hintText) hintText.textContent = revealed ? target.hint : "";
   if (hintBox) hintBox.hidden = !revealed;
 }
 function revealHint() {
-  if (hintTools.inert) return;
-  if (!hasHint() || hintUsed || guessedSlugs.has(target?.slug) || wrongAttemptCount() < HINT_UNLOCK_ERRORS) return;
-  hintUsed = true;
-  updateHintAvailability();
+  if (hintButton.disabled || !hasHint() || guessedSlugs.size < HINT_UNLOCK_ATTEMPTS) return;
+  // Un clic pendant la révélation gagnante ne change plus les statistiques acquises.
+  if (!guessedSlugs.has(target.slug)) {
+    hintUsed = true;
+    stats.recordPlayed();
+    saveState();
+  }
+  updateHintAvailability(true);
   hintBox?.focus({ preventScroll: true });
-  stats.recordPlayed();
-  saveState();
 }
-
-const asArray = (value) => Array.isArray(value) ? value : [value].filter(Boolean);
 
 const { normalizeEntry } = engine.classic;
 const displayGroups = (groups) => groups.length ? groups.join(", ") : "Aucun groupe";
@@ -200,28 +199,6 @@ function makeCell(text, status) {
   const cell = document.createElement("div");
   cell.className = `dle-cell ${status}`;
   cell.textContent = text;
-  return cell;
-}
-
-function makeGroupCell(character, status) {
-  const cell = makeCell("", status);
-  const groups = asArray(character.groupe).filter(Boolean);
-  if (!groups.length) { cell.textContent = displayGroups(groups); return cell; }
-  const content = document.createElement('span');
-  content.className='classic-group-values';
-  for (const [index,name] of groups.entries()) {
-    if (index) content.append(document.createTextNode(", "));
-    const group = (character.groupLinks || []).find(entry => normalize(entry.name) === normalize(name));
-    const groupHref = typeof group?.href === "string" && /^\/pages\/groupes\/[a-z0-9-]+(?:\.html)?(?:#[^\s]*)?$/.test(group.href) ? group.href : null;
-    const ficheHref = typeof character.lien === "string" && /^\/pages\/personnages\/[a-z0-9-]+(?:\.html)?$/.test(character.lien) ? character.lien : null;
-    if (groupHref || ficheHref) {
-      const link = document.createElement("a"); link.textContent = name; link.href = groupHref || ficheHref;
-      link.className = "classic-group-link"; link.target = "_blank"; link.rel = "noopener";
-      link.title = groupHref ? `Voir le groupe ${name}` : "Voir le groupe dans la fiche du personnage";
-      content.append(link);
-    } else content.append(document.createTextNode(name));
-  }
-  cell.append(content);
   return cell;
 }
 
@@ -516,7 +493,7 @@ const enableResultButton = (character, statsData) => {
 };
 
 function renderGuess(character, persist = true) {
-  if (!target || guessedSlugs.has(character.slug)) return;
+  if (!target || guessedSlugs.has(target.slug) || guessedSlugs.has(character.slug)) return;
   if (character.slug === target.slug) character = target;
 
   guessedSlugs.add(character.slug);
@@ -548,7 +525,7 @@ function renderGuess(character, persist = true) {
   const statuses = guessStatuses(character);
   row.appendChild(withRevealDelay(makeCell(displayValue(character.sexe), statuses[0]), 0));
   row.appendChild(withRevealDelay(makeCell(displayValue(character.classe), statuses[1]), 0.5));
-  row.appendChild(withRevealDelay(makeGroupCell(character, statuses[2]), 1));
+  row.appendChild(withRevealDelay(makeCell(displayGroups(character.groupe), statuses[2]), 1));
   row.appendChild(withRevealDelay(makeCell(displayValue(character.region), statuses[3]), 1.5));
   row.appendChild(withRevealDelay(makeCell(displayValue(character.apparitions), statuses[4]), 2));
   const resultCell = withRevealDelay(makeResultCell(character.slug === target.slug), 2.5);
@@ -562,11 +539,9 @@ function renderGuess(character, persist = true) {
   if (persist) saveState();
   messageEl.textContent = "";
 
-  // Enregistrer tout de suite, mais garder le même affichage pour un échec et
-  // une victoire jusqu'au retournement de la dernière case.
+  updateHintAvailability();
   const won = character.slug === target.slug;
   const flip = persist && resultCell.getAnimations().find(animation => animation.animationName === "dle-cell-flip");
-  // Une animation annulée (réduction des mouvements) libère aussi la saisie.
   const revealFinished = flip && flip.finished.catch(() => {});
   let statsData;
   if (won) {
@@ -575,8 +550,9 @@ function renderGuess(character, persist = true) {
   }
 
   const publishResult = () => {
-    updateHintAvailability();
     if (!won) return;
+    selectedSlug = null;
+    searchInput.value = "";
     searchInput.disabled = true;
     guessButton.disabled = true;
     suggestionsEl.classList.remove("open");
@@ -586,25 +562,21 @@ function renderGuess(character, persist = true) {
     targetLink.textContent = target.nom;
     messageEl.append(targetLink, ".");
     enableResultButton(character, statsData);
+    updateHintAvailability();
     showWin(character, statsData);
   };
 
   // Reprise d'une partie ou animations réduites.
   if (!revealFinished) return publishResult();
-  const wasTyping = document.activeElement === searchInput;
+  // Les lignes se retournent en parallèle, sans verrouiller la recherche ni l’indice.
+  pendingReveals++;
   guessesEl.setAttribute("aria-busy", "true");
   row.setAttribute("aria-hidden", "true");
-  searchLine.inert = true;
-  hintTools.inert = true;
   return revealFinished.then(() => {
-    searchLine.inert = false;
-    hintTools.inert = false;
     row.removeAttribute("aria-hidden");
-    guessesEl.removeAttribute("aria-busy");
+    pendingReveals--;
+    if (!pendingReveals) guessesEl.removeAttribute("aria-busy");
     publishResult();
-    if (!won && wasTyping && document.activeElement === document.body && window.matchMedia("(pointer: fine)").matches) {
-      searchInput.focus({ preventScroll: true });
-    }
   });
 }
 
@@ -771,8 +743,8 @@ async function resolveDailyTarget(candidate) {
 }
 
 function submitGuess() {
-  if (searchLine.inert) return;
   if (!target || guessedSlugs.has(target.slug)) return;
+  if (pendingReveals && !normalize(searchInput.value)) return;
   const character = engine.resolveCharacterInput(guessableCharacters(), searchInput.value, selectedSlug);
 
   if (!character) {
@@ -789,6 +761,7 @@ function submitGuess() {
   selectedSlug = null;
   searchInput.value = "";
   suggestionsEl.classList.remove("open");
+  if (!searchInput.disabled) searchInput.focus({ preventScroll: true });
 }
 
 async function init() {

@@ -5,11 +5,16 @@ import vm from 'node:vm';
 const read = file => fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8');
 const catalog = JSON.parse(read('data/krosmoz-dle.json'));
 const noop = () => {};
-const flip = Promise.withResolvers();
+const flips = [];
+const victories = [];
 const element = () => ({
   children: [], style: { setProperty: noop }, addEventListener: noop,
   setAttribute: noop, removeAttribute: noop, classList: { remove: noop },
-  getAnimations: () => [{ animationName: 'dle-cell-flip', finished: flip.promise }],
+  getAnimations() {
+    const flip = Promise.withResolvers();
+    flips.push(flip);
+    return [{ animationName: 'dle-cell-flip', finished: flip.promise }];
+  },
   append(...items) { this.children.push(...items); },
   appendChild(item) { this.children.push(item); },
   prepend(item) { this.children.unshift(item); }
@@ -21,7 +26,7 @@ const KROSMOZ = {
   dleEngine: {
     normalize: s => s.normalize('NFD').replace(/\p{M}/gu, '').trim().toLowerCase(),
     selectDailyItem: rows => rows[0], createCountdown: () => ({ start: noop }),
-    createWins: () => ({ refreshFoundCount: noop, sendWin: noop }),
+    createWins: () => ({ refreshFoundCount: noop, sendWin: (_, attempts) => victories.push(attempts) }),
     createWinModal: () => ({ bind: noop, show: fill => fill() }), createShareModal: () => ({ bind: noop })
   }
 };
@@ -97,24 +102,34 @@ for (const [entry, expected] of [
 const hint = run('hintButton');
 const guessBySlug = slug => run('characters').find(c => c.slug === slug);
 renderGuess(guessBySlug('cleophee'), false);
-assert.equal(run('wrongAttemptCount()'), 3, 'Un doublon ne débloque pas l’indice');
-for (const slug of ['yugo', 'nox']) {
-  assert.ok(hint.disabled);
-  renderGuess(guessBySlug(slug), false);
-}
-assert.equal(run('wrongAttemptCount()'), 5);
+assert.equal(run('hintCounter.textContent'), '3/5', 'Un doublon ne débloque pas l’indice');
+renderGuess(guessBySlug('yugo'), false);
+assert.ok(hint.disabled);
+const fifth = renderGuess(guessBySlug('nox'));
+assert.equal(run('hintCounter.textContent'), '5/5');
 assert.equal(hint.disabled, false);
+assert.ok(!run('hintTools.inert'));
+assert.equal(board.children[0].children[3].textContent, displayGroups(guessBySlug('nox').groupe));
 
-// Indice débloqué mais jamais demandé. Aucun signe de victoire avant la dernière case.
+// Le sixième essai gagne avant la fin du cinquième. Le septième est ignoré.
 const result = renderGuess(target);
+run('searchInput').value = guessBySlug('qilby').nom;
+run('submitGuess()');
+assert.equal(board.children.length, 6);
+assert.deepEqual(victories, [6]);
+assert.equal(run('hintCounter.textContent'), '5/5');
+flips[0].resolve();
+await fifth;
 assert.equal(run('hintBox.hidden'), true);
 assert.equal(run('latestWinCharacter'), null);
 assert.ok(!run('guessButton.disabled'));
-flip.resolve();
+assert.equal(run('searchInput.value'), guessBySlug('qilby').nom);
+flips[1].resolve();
 await result;
 assert.equal(run('hintUsed'), false);
 assert.equal(run('hintBox.hidden || winClue.hidden'), false);
 assert.equal(run('hintText.textContent'), target.hint);
 assert.equal(run('winClueText.textContent'), target.hint);
 assert.equal(run('guessButton.disabled && searchInput.disabled'), true);
-console.log('DLE : sauvegarde, classes, affiliations, couleurs, partage et indice à cinq erreurs distinctes validés.');
+assert.equal(run('winAttempts.textContent'), '6 tentatives');
+console.log('DLE : affiliations, couleurs, partage, indice et animations simultanées validés.');

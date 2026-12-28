@@ -30,7 +30,7 @@
 
 <link rel="stylesheet" href="../../styles/common.css?v=f31148bb14">
 <link rel="stylesheet" href="../../styles/legal-notice.css?v=4757412bf5">
-<link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=5bf28ce35d">
+<link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=490def0346">
 <link rel="stylesheet" href="../../styles/jeux/citation-dle.css?v=6cc17344ab">
 
 <script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"WebApplication","name":"Citation DLE | Univers Krosmoz","headline":"Citation DLE | Univers Krosmoz","description":"Devinez le personnage mystère du jour à partir d'une citation du Krosmoz. Retrouvez les repères clés dans l’encyclopédie Univers Krosmoz.","url":"https://univers-krosmoz.fr/citation-dle","image":"https://univers-krosmoz.fr/assets/jeux/dle.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"},"publisher":{"@type":"Organization","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}}}</script>
@@ -50,6 +50,15 @@
     <p class="dle-description">
       Devinez le personnage mystère du jour à partir d'une citation du Krosmoz.
     </p>
+
+    <nav class="dle-mode-nav" aria-label="Navigation entre les modes DLE">
+      <a class="dle-mode-arrow dle-mode-arrow-prev" href="/classique-dle" aria-label="DLE précédent" title="DLE précédent">
+        <span>DLE précédent</span>
+      </a>
+      <a class="dle-mode-arrow dle-mode-arrow-next" href="/splash-dle" aria-label="DLE suivant" title="DLE suivant">
+        <span>DLE suivant</span>
+      </a>
+    </nav>
 
     <div class="dle-found-today citation-found-today" aria-live="polite">
       <strong id="dle-found-count">-- personnes ont déjà trouvé aujourd'hui !</strong>
@@ -95,15 +104,6 @@
       <p id="dle-message" class="dle-message" aria-live="polite"></p>
     </div>
   </section>
-
-  <nav class="dle-mode-nav" aria-label="Navigation entre les modes DLE">
-    <a class="dle-mode-arrow dle-mode-arrow-prev" href="/classique-dle" aria-label="DLE précédent" title="DLE précédent">
-      <span>DLE précédent</span>
-    </a>
-    <a class="dle-mode-arrow dle-mode-arrow-next" href="/splash-dle" aria-label="DLE suivant" title="DLE suivant">
-      <span>DLE suivant</span>
-    </a>
-  </nav>
 
   <div class="dle-result-button-wrap">
     <button id="dle-result-button" class="dle-result-button" type="button" hidden>Résultat</button>

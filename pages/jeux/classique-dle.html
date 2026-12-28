@@ -27,12 +27,12 @@
 
 <link rel="stylesheet" href="../../styles/common.css?v=f31148bb14">
 <link rel="stylesheet" href="../../styles/legal-notice.css?v=4757412bf5">
-<link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=5bf28ce35d">
+<link rel="stylesheet" href="../../styles/jeux/krosmoz-dle.css?v=490def0346">
 <script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"WebApplication","name":"Krosmoz classique | Univers Krosmoz","headline":"Krosmoz classique | Univers Krosmoz","description":"Devinez le personnage mystère du jour à l'aide de ses caractéristiques. Retrouvez les repères clés dans l’encyclopédie Univers Krosmoz.","url":"https://univers-krosmoz.fr/classique-dle","image":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"},"publisher":{"@type":"Organization","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/","logo":{"@type":"ImageObject","url":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp"}}}</script>
 <script src="../../scripts/cascade-transition.js?v=60e8feb33b" defer></script>
 <script src="../../scripts/site-common.js?v=06ec02e3c2" defer></script>
 <script src="../../scripts/dle-mode-transition.js?v=62c17758dd" defer></script>
-<link rel="stylesheet" href="../../styles/jeux/classique-hint.css?v=d17ee3140e">
+<link rel="stylesheet" href="../../styles/jeux/classique-hint.css?v=8b72cbf8bf">
 </head>
 
 <body class="dle-body classique-dle-page">
@@ -46,6 +46,15 @@
       Devinez le personnage mystère du jour à l'aide de ses caractéristiques.
     </p>
 
+    <nav class="dle-mode-nav" aria-label="Navigation entre les modes DLE">
+      <a class="dle-mode-arrow dle-mode-arrow-prev" href="/quiz-dle" aria-label="DLE précédent" title="DLE précédent">
+        <span>DLE précédent</span>
+      </a>
+      <a class="dle-mode-arrow dle-mode-arrow-next" href="/citation-dle" aria-label="DLE suivant" title="DLE suivant">
+        <span>DLE suivant</span>
+      </a>
+    </nav>
+
     <div class="dle-found-today classique-found-today" aria-live="polite">
       <strong id="dle-found-count">-- personnes ont déjà trouvé aujourd'hui !</strong>
     </div>
@@ -56,7 +65,7 @@
           <span id="classic-hint-label">Afficher l’indice</span>
           <strong id="classic-hint-counter">0/5</strong>
         </button>
-        <p id="classic-hint-help" class="classic-hint-help">Après 5 mauvaises propositions différentes.</p>
+        <p id="classic-hint-help" class="classic-hint-help">Après 5 propositions différentes.</p>
       </div>
       <div id="classic-hint-box" class="classic-hint-box" tabindex="-1" aria-labelledby="classic-hint-title" aria-describedby="classic-hint-text" hidden>
         <span class="classic-hint-mark classic-hint-mark--open" aria-hidden="true">“</span>
@@ -78,15 +87,6 @@
       <p id="dle-message" class="dle-message" aria-live="polite"></p>
     </div>
   </section>
-
-  <nav class="dle-mode-nav" aria-label="Navigation entre les modes DLE">
-    <a class="dle-mode-arrow dle-mode-arrow-prev" href="/quiz-dle" aria-label="DLE précédent" title="DLE précédent">
-      <span>DLE précédent</span>
-    </a>
-    <a class="dle-mode-arrow dle-mode-arrow-next" href="/citation-dle" aria-label="DLE suivant" title="DLE suivant">
-      <span>DLE suivant</span>
-    </a>
-  </nav>
 
   <div class="dle-result-button-wrap">
     <button id="dle-result-button" class="dle-result-button" type="button" hidden>Résultat</button>
@@ -194,7 +194,7 @@
 </div>
 <script src="../../scripts/safe-storage.js?v=60f0a9d6bc" defer></script>
 <script src="../../scripts/dle-engine.js?v=339044af28" defer></script>
-<script type="module" src="../../scripts/krosmoz-dle.js?v=289b125ca4"></script>
+<script type="module" src="../../scripts/krosmoz-dle.js?v=239fad815a"></script>
 <script src="../../scripts/legal-notice.js?v=2af015b0f4"></script>
 </body>
 </html>
