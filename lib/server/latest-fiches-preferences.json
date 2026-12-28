@@ -1,5 +1,7 @@
 {
   "excludedUrls": [
+    "/pages/regions/ile-des-bellaphones-biographie",
+    "/pages/regions/la-source-biographie",
     "/pages/groupes/flaqueux",
     "/pages/groupes/flaqueux-biographie",
     "/pages/histoire/boufbowl",
