@@ -19,7 +19,7 @@
 .splash-search .dle-search button,
 .splash-search input,
 .splash-search button{height:42px;}
-.splash-dle-page .dle-suggestions{top:auto;bottom:calc(100% + 1px);max-height:260px;box-shadow:0 -24px 62px rgba(0,0,0,.48);}
+.splash-dle-page .dle-suggestions{max-height:260px;box-shadow:none;}
 .splash-dle-page .dle-suggestion{grid-template-columns:minmax(0,1fr);padding:.42rem .65rem;}
 .splash-results-panel{width:min(490px,100%);margin:.18rem auto 0;}
 .splash-attempts{width:min(490px,100%);margin:.45rem auto 0;}
@@ -232,8 +232,6 @@
 }
 
 @media(max-width:1024px){
-  .splash-search .dle-search-input{display:contents;}
-  .splash-dle-page .dle-suggestions{position:static;grid-column:1 / -1;order:1;box-shadow:none;}
   .splash-dle-page .dle-win-actions > *{min-height:44px;font-size:.67rem;}
   .splash-dle-page .dle-win-icon-close{width:44px;height:44px;}
 }

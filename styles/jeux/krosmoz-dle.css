@@ -278,8 +278,7 @@ body.dle-body .krosmoz-about-link:focus-visible {
 }
 
 .dle-search-input {
-  position: relative;
-  min-width: 0;
+  display: contents;
 }
 
 .dle-search input {
@@ -464,11 +463,9 @@ body.dle-body .krosmoz-about-link:focus-visible {
 }
 
 .dle-suggestions {
-  position: absolute;
-  z-index: 50;
-  top: 100%;
-  left: 0;
-  right: 0;
+  /* Réserver une ligne sous le champ et le bouton Valider. */
+  grid-column: 1 / -1;
+  order: 1;
   display: none;
   max-height: 320px;
   overflow-y: auto;
@@ -750,18 +747,6 @@ body.dle-body .krosmoz-about-link:focus-visible {
   .dle-mode-arrow { position: absolute; }
 }
 
-@media (max-width: 1024px) {
-  .classique-dle-page .dle-search-input {
-    display: contents;
-  }
-
-  .classique-dle-page .dle-suggestions {
-    position: static;
-    grid-column: 1 / -1;
-    order: 1;
-  }
-}
-
 @media (max-width: 760px) {
   .dle-main {
     width: min(100% - 1rem, 1180px);
@@ -806,14 +791,6 @@ body.dle-body .krosmoz-about-link:focus-visible {
 
   .dle-search-line {
     grid-template-columns: 1fr;
-  }
-
-  .citation-dle-page .dle-search-line {
-    position: relative;
-  }
-
-  .citation-dle-page .dle-search-input {
-    position: static;
   }
 
   .classique-found-today strong,
