@@ -4416,7 +4416,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/ejipe",
     "summary": "SRAM - Gardiens - Dofus",
-    "keywords": "Ejipe ejipe sram gardiens sram des souterrains de bonta"
+    "keywords": "Ejipe ejipe sram gardiens sram des souterrains de bonta Les Gardiens Les Srams Les Bontariens"
   },
   {
     "title": "Elaine & Encre Noire",
@@ -5095,7 +5095,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/julith-abigor",
     "summary": "Découvrez Julith Abigor, personnage du Krosmoz : Bouchère de Brâkmar, classe, groupe, univers et biographie.",
-    "keywords": "Julith Abigor julith abigor Julith Abigor Fiche personnage"
+    "keywords": "Julith Abigor julith abigor Julith Abigor Fiche personnage Les Huppermages Les Brâkmariens"
   },
   {
     "title": "Justice",
@@ -5179,7 +5179,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/kerubim-crepin",
     "summary": "Découvrez Kerubim Crépin, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Kerubim Crépin kerubim crepin Kerubim Crépin Fiche personnage Les Ecaflips Les Gardiens"
+    "keywords": "Kerubim Crépin kerubim crepin Kerubim Crépin Fiche personnage Les Ecaflips Les Gardiens Les Bontariens"
   },
   {
     "title": "Khan Karkass",
@@ -5228,7 +5228,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/kriss-la-krass",
     "summary": "Découvrez Kriss la Krass, personnage du Krosmoz : Le plus grand Boufbowler brâkmarien, classe, groupe, univers et biographie.",
-    "keywords": "Kriss la Krass kriss la krass Kriss la Krass Fiche personnage Les Sacrieurs Milieu du Boufbowl"
+    "keywords": "Kriss la Krass kriss la krass Kriss la Krass Fiche personnage Les Sacrieurs Milieu du Boufbowl Les Brâkmariens"
   },
   {
     "title": "Krosmoz",
@@ -6264,7 +6264,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/maude",
     "summary": "Découvrez Maude, personnage du Krosmoz : Boufbowleuse masquée, classe, groupe, univers et biographie.",
-    "keywords": "Maude maude Maude Fiche personnage Les Srams Brak’n’Black Milieu du Boufbowl"
+    "keywords": "Maude maude Maude Fiche personnage Les Srams Brak’n’Black Milieu du Boufbowl Les Brâkmariens"
   },
   {
     "title": "Médoroziam",
@@ -6495,7 +6495,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/noir-jack",
     "summary": "ENIRIPSA - Gardiens - Dofus",
-    "keywords": "Noir Jack noir jack eniripsa gardiens maitre eniripsa de bonta"
+    "keywords": "Noir Jack noir jack eniripsa gardiens maitre eniripsa de bonta Les Gardiens Les Eniripsas Les Bontariens"
   },
   {
     "title": "Nomekop",
@@ -7265,7 +7265,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/ush-galesh",
     "summary": "Découvrez Ush Galesh, joueur invétéré, dans l’univers Dofus et Wakfu.",
-    "keywords": "Ush Galesh ush galesh Ush Galesh Fiche personnage"
+    "keywords": "Ush Galesh ush galesh Ush Galesh Fiche personnage La Fratrie des Oubliés Les Ecaflips Les Bontariens"
   },
   {
     "title": "Vampyro",

@@ -22,7 +22,8 @@ export const confirmedGroupMembers = {
   'armee-morts-croises': ['cornu-mollu', 'djaul', 'brumaire', 'katar', 'lethaline-sigisbul'],
   flaqueux: ['aureal', 'chinopet', 'jackapal', 'percimol'],
   'milieu-du-boufbowl': ['atilah-stroud', 'ekmo', 'shura', 'jackapal', 'kriss-la-krass', 'actator', 'maude', 'monsieur-m', 'khan-karkass', 'ruel-stroud'],
-  brakmariens: ['prince-de-brakmar'],
+  brakmariens: ['prince-de-brakmar', 'julith-abigor', 'kriss-la-krass', 'maude'],
+  bontariens: ['kerubim-crepin', 'noir-jack', 'ejipe', 'ush-galesh'],
   'habitants-de-brassica': ['bechamel', 'marmiton', 'welsh-sheran-sharm', 'mou'],
 };
 
@@ -56,6 +57,7 @@ export const confirmedGroupLabels = {
   flaqueux: 'Les Flaqueux',
   'milieu-du-boufbowl': 'Milieu du Boufbowl',
   brakmariens: 'Les Brâkmariens',
+  bontariens: 'Les Bontariens',
   'habitants-de-brassica': 'Habitants de Brassica',
 };
 
