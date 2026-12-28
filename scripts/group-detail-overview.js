@@ -57,6 +57,7 @@ window.KROSMOZ.detailOverviewEngine({
     { slug: 'multiman', name: 'Les Multiman', image: 'cartes/multiman-418932-carte.webp' },
     { slug: 'poupees-de-sadida', name: 'Les Poupées de Sadida', image: 'cartes/poupees-de-sadida.webp' },
     { slug: 'ordre-du-coeur-vaillant', name: "L'Ordre du Cœur Vaillant", image: 'cartes/ordre-du-coeur-vaillant.webp' },
+    { slug: 'ordre-du-cul-botte', name: 'Ordre du Cul Botté', image: '../personnages/cartes/hogmeiser.webp' },
   ],
   shuffleSuggestions: false,
   suggestionsTitle: "Explorer d'autres groupes",

@@ -3506,7 +3506,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/amayiro",
     "summary": "Découvrez Amayiro, chef de la milice bontarienne, défenseur de Bonta et rival historique d'Oto Mustam.",
-    "keywords": "Amayiro amayiro Amayiro Fiche personnage"
+    "keywords": "Amayiro amayiro Amayiro Fiche personnage Les Bontariens Armée de Bonta"
   },
   {
     "title": "Anathar",
@@ -3793,7 +3793,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/bowisse",
     "summary": "Inconnue - Figurants - Dofus",
-    "keywords": "Bowisse Grand Maître de l'Ordre du Cul Botté Inconnue Figurants Dofus Découvrez Bowisse, célèbre cordonnier d'Amakna devenu Grand Maître de l'Ordre du Cul Botté, gardien des bottes du Dark Vlad."
+    "keywords": "Bowisse Grand Maître de l'Ordre du Cul Botté Inconnue Figurants Dofus Découvrez Bowisse, célèbre cordonnier d'Amakna devenu Grand Maître de l'Ordre du Cul Botté, gardien des bottes du Dark Vlad. Les Amaknéens"
   },
   {
     "title": "Brâkmar",
@@ -4801,7 +4801,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/hogmeiser",
     "summary": "Inconnue - Figurants - Dofus",
-    "keywords": "Hogmeiser Fondateur de l'Ordre du Cul Botté Inconnue Figurants Dofus Découvrez Hogmeiser, célèbre cordonnier d'Amakna fondateur de l'Ordre du Cul Botté, à la recherche des fragments de la Quadraforce."
+    "keywords": "Hogmeiser Fondateur de l'Ordre du Cul Botté Inconnue Figurants Dofus Découvrez Hogmeiser, célèbre cordonnier d'Amakna fondateur de l'Ordre du Cul Botté, à la recherche des fragments de la Quadraforce. Les Amaknéens"
   },
   {
     "title": "Hormonde",
@@ -5200,7 +5200,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/klime",
     "summary": "Découvrez Klime, maître cordonnier devenu gardien du salon privé du château du Comte Harebourg sur Frigost dans l'univers de Dofus.",
-    "keywords": "Klime klime Klime Fiche personnage"
+    "keywords": "Klime klime Klime Fiche personnage Les Frigostiens Ordre du Cul Botté"
   },
   {
     "title": "Kolizéum",
@@ -5334,6 +5334,20 @@ window.KROSMOZ_SEARCH_DATA = [
     "href": "pages/groupes/ordre-du-coeur-vaillant-biographie",
     "summary": "Biographie complète de l'Ordre du Cœur Vaillant, ancienne chevalerie de Ménalt liée aux temples des dieux et à l'Aurore Pourpre.",
     "keywords": "L'Ordre du Cœur Vaillant ordre du coeur vaillant biographie L'Ordre du Cœur Vaillant"
+  },
+  {
+    "title": "Ordre du Cul Botté",
+    "type": "Groupe",
+    "href": "pages/groupes/ordre-du-cul-botte",
+    "summary": "Hogmeiser fonde l’Ordre du Cul Botté avec trois autres cordonniers, Bowisse, Klime et Arthur Luthuthu.",
+    "keywords": "cordonniers Hogmeiser Bowisse Klime Arthur Luthuthu Brise Quadramentale DOFUS"
+  },
+  {
+    "title": "Ordre du Cul Botté",
+    "type": "Groupe",
+    "href": "pages/groupes/ordre-du-cul-botte-biographie",
+    "summary": "Les recherches de l’Ordre du Cul Botté sur la Brise Quadramentale et la rupture de Klime avec ses compagnons.",
+    "keywords": "cordonniers Hogmeiser Bowisse Klime Arthur Luthuthu Brise Quadramentale DOFUS biographie"
   },
   {
     "title": "La Confrérie du Tofu",

@@ -117,6 +117,7 @@
     { slug: 'multiman', name: 'Les Multiman', image: '../../assets/groupes/cartes/multiman-418932-carte.webp' },
     { slug: 'poupees-de-sadida', name: 'Les Poupées de Sadida', image: '../../assets/groupes/cartes/poupees-de-sadida.webp' },
     { slug: 'ordre-du-coeur-vaillant', name: "L'Ordre du Cœur Vaillant", image: '../../assets/groupes/cartes/ordre-du-coeur-vaillant.webp' },
+    { slug: 'ordre-du-cul-botte', name: 'Ordre du Cul Botté', image: '../../assets/personnages/cartes/hogmeiser.webp' },
   ];
 
   // group-biography-page en premier car les pages groupe ont aussi region-biography-page

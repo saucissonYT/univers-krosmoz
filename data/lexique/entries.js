@@ -7,6 +7,22 @@
 
 window.KROSMOZ_LEXICON_ENTRIES = [
   {
+    "id": "arthur-luthuthu",
+    "letter": "A",
+    "title": "Arthur Luthuthu",
+    "aliases": ["Luthuthu"],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Arthur Luthuthu est l’un des quatre premiers cordonniers de l’Ordre du Cul Botté. Hogmeiser le recrute en même temps que Bowisse et Klime. Des années plus tard, Arthur retrouve Klime à Frigost, où ce dernier vit sous le nom d’Emilk. Les deux anciens compagnons s’affrontent dans la boutique et Klime tue Arthur. C’est alors que Klime révèle à son épouse sa véritable identité et lui raconte l’histoire de leur confrérie.",
+    "links": {
+      "groupes/ordre-du-cul-botte": "Ordre du Cul Botté",
+      "personnages/hogmeiser": "Hogmeiser",
+      "personnages/bowisse": "Bowisse",
+      "personnages/klime": "Klime"
+    },
+    "sources": ["https://rpdofus.wordpress.com/livres-douziens/klime-et-chatiments/"]
+  },
+  {
     "id": "august",
     "letter": "A",
     "title": "August",

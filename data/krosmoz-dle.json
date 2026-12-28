@@ -432,7 +432,8 @@
     "sexe": "Homme",
     "classe": "Inconnu",
     "groupe": [
-      "Les Bontariens"
+      "Les Bontariens",
+      "Armée de Bonta"
     ],
     "groupLinks": [
       {
@@ -1445,12 +1446,17 @@
     "sexe": "Homme",
     "classe": "Inconnu",
     "groupe": [
-      "Les Amaknéens"
+      "Les Amaknéens",
+      "Ordre du Cul Botté"
     ],
     "groupLinks": [
       {
         "name": "Les Amaknéens",
         "href": "/pages/groupes/amakneens"
+      },
+      {
+        "name": "Ordre du Cul Botté",
+        "href": "/pages/groupes/ordre-du-cul-botte"
       }
     ],
     "region": [
@@ -6201,12 +6207,17 @@
     "sexe": "Homme",
     "classe": "Inconnu",
     "groupe": [
-      "Les Amaknéens"
+      "Les Amaknéens",
+      "Ordre du Cul Botté"
     ],
     "groupLinks": [
       {
         "name": "Les Amaknéens",
         "href": "/pages/groupes/amakneens"
+      },
+      {
+        "name": "Ordre du Cul Botté",
+        "href": "/pages/groupes/ordre-du-cul-botte"
       }
     ],
     "region": [
@@ -7188,12 +7199,17 @@
     "sexe": "Homme",
     "classe": "Inconnu",
     "groupe": [
-      "Les Frigostiens"
+      "Les Frigostiens",
+      "Ordre du Cul Botté"
     ],
     "groupLinks": [
       {
         "name": "Les Frigostiens",
         "href": "/pages/groupes/frigostiens"
+      },
+      {
+        "name": "Ordre du Cul Botté",
+        "href": "/pages/groupes/ordre-du-cul-botte"
       }
     ],
     "region": [

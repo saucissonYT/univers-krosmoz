@@ -1501,7 +1501,7 @@
   const mountLexiconShortcut = async (summary, page) => {
     if (!summary) return;
     try {
-      const { default: counts } = await import("./lexicon-linked-pages.js?v=a6467a7cc1");
+      const { default: counts } = await import("./lexicon-linked-pages.js?v=26d01fbde3");
       const count = counts[page];
       if (!count) return;
       const url = new URL("pages/lexique", rootUrl);
