@@ -254,9 +254,17 @@ for (const { file, kind } of targets) {
   const rel = path.relative(ROOT, file).split(path.sep).join("/");
 
   // Pour les JS : bases de résolution des fragments + noms de téléchargement à ignorer.
+  const overviewBases = kind === "js" ? detectDirectorySegmentBases(text) : [];
   const fragmentBases = kind === "js"
-    ? [...(FRAGMENT_BASES[rel] || []), ...detectDirectorySegmentBases(text)]
+    ? [...(FRAGMENT_BASES[rel] || []), ...overviewBases]
     : [];
+  // detailOverviewEngine préfixe aussi les images qui remontent vers un dossier voisin.
+  const relativeImages = new Set();
+  if (overviewBases.length) {
+    for (const match of text.matchAll(/\bimage\s*:\s*["'`](\.\.?\/[^"'`]+)["'`]/g)) {
+      relativeImages.add(match[1]);
+    }
+  }
   const downloadNames = kind === "js" ? extractDownloadNames(text) : new Set();
 
   for (const ref of refs) {
@@ -269,7 +277,7 @@ for (const { file, kind } of targets) {
     if (kind === "js" && downloadNames.has(cleanRef(ref))) continue;
 
     // Fragments JS : résolus uniquement si le script a une base connue.
-    if (kind === "js" && !isFullPathLike(ref)) {
+    if (kind === "js" && (!isFullPathLike(ref) || relativeImages.has(ref))) {
       if (fragmentBases.length === 0) continue;
       checkedRefs++;
       if (!resolveFragment(ref, fragmentBases)) {
