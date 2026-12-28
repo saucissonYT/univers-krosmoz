@@ -796,11 +796,13 @@ body.dle-body .krosmoz-about-link:focus-visible {
     grid-template-columns: 1fr;
   }
 
-  .classique-dle-page .dle-search-line {
+  .classique-dle-page .dle-search-line,
+  .citation-dle-page .dle-search-line {
     position: relative;
   }
 
-  .classique-dle-page .dle-search-input {
+  .classique-dle-page .dle-search-input,
+  .citation-dle-page .dle-search-input {
     position: static;
   }
 
