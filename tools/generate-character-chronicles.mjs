@@ -113,7 +113,12 @@ export function buildPublication(root = defaultRoot) {
     for (const id of story.participants) if (!people[id]) throw Error(`Participant inconnu : ${id}`);
     const storyFile = resolve(root, 'data/chroniques', story.story);
     if (!storyFile.startsWith(resolve(root, 'data/chroniques/recits') + sep)) throw Error('Chemin de récit invalide');
-    for (const asset of [story.image, story.hero]) {
+    const assets = [story.image, story.hero];
+    for (const [id, illustration] of Object.entries(story.illustrationsByCharacter || {})) {
+      if (!story.participants.includes(id) || !illustration.alt?.trim()) throw Error(`Illustration invalide pour ${id} dans ${story.slug}`);
+      assets.push(illustration.image, illustration.hero);
+    }
+    for (const asset of assets) {
       if (!asset.startsWith('/assets/') || asset.includes('..') || !existsSync(resolve(root, '.' + asset))) throw Error(`Illustration absente : ${asset}`);
     }
     const original = readFileSync(storyFile, 'utf8').trim();
@@ -145,7 +150,15 @@ export function buildPublication(root = defaultRoot) {
     let html = read(file);
     const newline = html.includes('\r\n') ? '\r\n' : '\n';
     const characterName = html.match(/<h1 class="hero-name">([^<]+)<\/h1>/)?.[1] || people[id]?.name || id;
-    const selected = isWork ? workStories : chronicles.filter(story => story.participants.includes(id) && story.work?.slug !== groupedWorkSlug).sort(compareChronicles);
+    const selected = isWork ? workStories : chronicles
+      .filter(story => story.participants.includes(id) && story.work?.slug !== groupedWorkSlug)
+      .sort(compareChronicles)
+      .map(story => {
+        const illustration = story.illustrationsByCharacter?.[id];
+        if (!illustration) return story;
+        const { image, hero, alt } = illustration;
+        return { ...story, image, hero, alt };
+      });
     const relocated = isWork ? [] : workStories.filter(story => story.participants.includes(id));
     const pageStories = isWork ? new Map([...stories].map(([slug, text]) => [slug,
       text.replace(/href="([a-z0-9-]+)([?#][^"]*)?"/g, 'href="../personnages/$1$2"')
@@ -179,6 +192,8 @@ export function buildPublication(root = defaultRoot) {
     letter: (person.lexicon.title || person.name).normalize('NFD').replace(/[\u0300-\u036f]/g, '').charAt(0).toUpperCase(),
     category: 'personnages', type: 'Personnage', description: person.lexicon.description,
     ...(person.lexicon.image ? { image: person.lexicon.image } : {}),
+    ...(person.lexicon.links ? { links: person.lexicon.links } : {}),
+    ...(person.lexicon.related ? { related: person.lexicon.related } : {}),
     sources: person.lexicon.sources || [],
   }));
   const lexiconFile = 'data/lexique/chronicle-entries.js';

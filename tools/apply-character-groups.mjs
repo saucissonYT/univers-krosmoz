@@ -33,7 +33,6 @@ const labels = {
   "ordre-du-coeur-vaillant": "L’Ordre du Cœur Vaillant",
   bellaphones: "Les Bellaphones",
   bontariens: "Les Bontariens",
-  brakmariens: "Les Brakmariens",
   "cavaliers-eliocalypse": "Les 4 Cavaliers de l'Éliocalypse",
   cras: "Les Crâs",
   demons: "Les Démons",

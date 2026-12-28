@@ -8,6 +8,18 @@
 
 
 (function () {
+  function useThumbnailFallback(image) {
+    const fallback = image.dataset.thumbnailFallback;
+    if (!fallback) return;
+    delete image.dataset.thumbnailFallback;
+    image.src = fallback;
+  }
+
+  document.querySelectorAll('img[data-thumbnail-fallback]').forEach(image => {
+    if (image.complete && !image.naturalWidth) useThumbnailFallback(image);
+    else image.addEventListener('error', () => useThumbnailFallback(image), { once: true });
+  });
+
   let relatedImages;
   const characters = [];
   const relatedCharacters = [];

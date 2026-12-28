@@ -3756,6 +3756,81 @@
         {"name":"Seripoth l'Ennemi","image":"/assets/bestiaire/varietes/dofus-1056.webp"}
       ]
     },
+    hominideux: {
+      title: "Les Hominideux de la Tripisylve",
+      items: [
+        { name: "Drilldicule", image: "/assets/bestiaire/varietes/wakfu-5921.webp" },
+        { name: "Gorrible", image: "/assets/bestiaire/varietes/wakfu-5919.webp" },
+        { name: "Bonopabo", image: "/assets/bestiaire/varietes/wakfu-5920.webp" },
+        { name: "Tamarin Dodouss", image: "/assets/bestiaire/varietes/wakfu-5923.webp" },
+        { name: "Houtant l'orangé", image: "/assets/bestiaire/varietes/wakfu-5924.webp" }
+      ]
+    },
+    "verts-de-vase": {
+      title: "Les Verts de vase de la Tourbière hanchantée",
+      items: [
+        { name: "Abrâle d'eau", image: "/assets/bestiaire/varietes/wakfu-5925.webp" },
+        { name: "Gelotus", image: "/assets/bestiaire/varietes/wakfu-5927.webp" },
+        { name: "Kappalgue", image: "/assets/bestiaire/varietes/wakfu-5934.webp" },
+        { name: "Saulitaire", image: "/assets/bestiaire/varietes/wakfu-5926.webp" },
+        { name: "D'eau râle exploratrice", image: "/assets/bestiaire/varietes/wakfu-5929.webp" },
+        { name: "Involucre", image: "/assets/bestiaire/varietes/wakfu-5930.webp" }
+      ]
+    },
+    charbosaures: {
+      title: "Les Charbosaures des Écailles Pourpres",
+      items: [
+        { name: "Ignécaille", image: "/assets/bestiaire/varietes/ignecaille.webp" },
+        { name: "Flammècheur", image: "/assets/bestiaire/varietes/flammecheur.webp" },
+        { name: "Lézardent", image: "/assets/bestiaire/varietes/lezardent.webp" },
+        { name: "Volcroqueur", image: "/assets/bestiaire/varietes/volcroqueur.webp" }
+      ]
+    },
+    zephyvernes: {
+      title: "Les Zéphyvernes du Mont Émeraude",
+      items: [
+        { name: "Lézarélé", image: "/assets/bestiaire/varietes/lezarele.webp" },
+        { name: "Dodonte", image: "/assets/bestiaire/varietes/dodonte.webp" },
+        { name: "Tornagon", image: "/assets/bestiaire/varietes/tornagon.webp" },
+        { name: "Plumosaure", image: "/assets/bestiaire/varietes/plumosaure.webp" }
+      ]
+    },
+    mandragons: {
+      title: "Les Mandragons du Jardin Ocre",
+      items: [
+        { name: "Troncaille", image: "/assets/bestiaire/varietes/troncaille.webp" },
+        { name: "Dracinaire", image: "/assets/bestiaire/varietes/dracinaire.webp" },
+        { name: "Coniféroce", image: "/assets/bestiaire/varietes/coniferoce.webp" },
+        { name: "Scorbois", image: "/assets/bestiaire/varietes/scorbois.webp" }
+      ]
+    },
+    ombrames: {
+      title: "Les Ombrâmes de la Nécropole Ébène",
+      items: [
+        { name: "Sépulkrâne", image: "/assets/bestiaire/varietes/sepulkrane.webp" },
+        { name: "Kâméléombre", image: "/assets/bestiaire/varietes/kameleombre.webp" },
+        { name: "Ékocâtrix", image: "/assets/bestiaire/varietes/ekocatrix.webp" },
+        { name: "Drâkéron", image: "/assets/bestiaire/varietes/drakeron.webp" }
+      ]
+    },
+    prismantiques: {
+      title: "Les Prismantiques de la Tour d'Ivoire",
+      items: [
+        { name: "Nacréléon", image: "/assets/bestiaire/varietes/nacreleon.webp" },
+        { name: "Albâtrix", image: "/assets/bestiaire/varietes/albatrix.webp" },
+        { name: "Tortivoire", image: "/assets/bestiaire/varietes/tortivoire.webp" },
+        { name: "Marbragon", image: "/assets/bestiaire/varietes/marbragon.webp" }
+      ]
+    },
+    thalassydres: {
+      title: "Les Thalassydres des Profondeurs Turquoise",
+      items: [
+        { name: "Murhaine", image: "/assets/bestiaire/varietes/murhaine.webp" },
+        { name: "Scorpioche", image: "/assets/bestiaire/varietes/scorpioche.webp" },
+        { name: "Reptikal", image: "/assets/bestiaire/varietes/reptikal.webp" },
+        { name: "Dralamet", image: "/assets/bestiaire/varietes/dralamet.webp" }
+      ]
+    },
     abyssaux: {
       title: "Les Abyssaux du Gouffre du Gigalodon",
       items: [
@@ -4362,6 +4437,7 @@
         {"name":"Aboub","image":"/assets/bestiaire/varietes/dofus-2384.webp"},
         {"name":"Amlub","image":"/assets/bestiaire/varietes/dofus-2391.webp"},
         {"name":"Codem","image":"/assets/bestiaire/varietes/dofus-2433.webp"},
+        {"name":"Dopeul Bellaphone","image":"/assets/bestiaire/varietes/dopeul-bellaphone.webp"},
         {"name":"Gink","image":"/assets/bestiaire/varietes/dofus-2493.webp"},
         {"name":"Kirevam","image":"/assets/bestiaire/varietes/dofus-2508.webp"},
         {"name":"Let Emoliug","image":"/assets/bestiaire/varietes/dofus-2525.webp"},
@@ -4514,7 +4590,8 @@
     },
     gridLabel: "Retour à la grille du bestiaire",
     natureFallback: "Créature du Monde des Douze",
-    entryExtra: ({ page, mode }) => ({
+    entryExtra: ({ page, image, mode }) => ({
+      thumbnailSrc: image?.getAttribute("srcset")?.match(/(\S+)\s+640w\b/)?.[1],
       era: page.dataset.bestiaryEra || "dofus",
       location: getEntryLocation(page),
       family: page.dataset.bestiaryFamily || ""

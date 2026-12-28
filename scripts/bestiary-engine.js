@@ -237,7 +237,7 @@
           mode,
           titleSearch: normalize(title),
           search: normalize(`${title} ${kicker} ${page.textContent || ""}`),
-          ...(cfg.entryExtra ? cfg.entryExtra({ page, mode, title, kicker }) : {})
+          ...(cfg.entryExtra ? cfg.entryExtra({ page, image, mode, title, kicker }) : {})
         };
       }).sort((a, b) => a.title.localeCompare(b.title, "fr", { sensitivity: "base" }));
 
@@ -327,7 +327,7 @@
       const tileEntries = modeData.entries.filter((entry) => !entry.isFallbackImage);
       if (!tileEntries.length) return;
       const randomEntry = tileEntries[Math.floor(Math.random() * tileEntries.length)];
-      imageLayer.style.setProperty("--bestiary-tab-image", `url("${randomEntry.imageSrc}")`);
+      imageLayer.style.setProperty("--bestiary-tab-image", `url("${randomEntry.thumbnailSrc || randomEntry.imageSrc}")`);
     };
 
     const applyRandomModeTabImages = () => {
@@ -516,11 +516,16 @@
         if (entry.isFallbackImage) image.classList.add("is-not-found");
         image.alt = "";
         image.decoding = "async";
-        image.addEventListener("error", () => {
+        image.addEventListener("error", function handleImageError() {
+          if (entry.thumbnailSrc && image.getAttribute("src") === entry.thumbnailSrc) {
+            image.src = entry.imageSrc;
+            return;
+          }
+          image.removeEventListener("error", handleImageError);
           image.classList.add("is-not-found");
           image.src = "/assets/artefacts/notfound.webp";
-        }, { once: true });
-        tileImages.load(image, entry.imageSrc, position < 6);
+        });
+        tileImages.load(image, entry.thumbnailSrc || entry.imageSrc, position < 6);
         medallion.appendChild(image);
 
         const copy = document.createElement("span");

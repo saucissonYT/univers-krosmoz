@@ -317,7 +317,7 @@ body::before {
   content: '';
   position: absolute;
   left: 50%;
-  width: min(560px, 112%);
+  width: min(560px, 112%, 100vw - 2rem);
   height: 1px;
   transform: translateX(-50%);
   background:

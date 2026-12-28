@@ -166,6 +166,14 @@
           ]
         },
         {
+          "category": "wakfu-games",
+          "href": "../histoire/wakfu-mmo",
+          "evidence": [
+            "L’esprit d’Aerafal se trouve au sanctuaire céleste de l’île des Bellaphones et confie les épreuves de lignée Émeraude.",
+            "https://wak-lab.com/GuideLigneesBellaphone.dc"
+          ]
+        },
+        {
           "category": "wakfu-books",
           "href": "../histoire/wakfu-manga",
           "evidence": [
@@ -3464,6 +3472,14 @@
                 "https://www.fnac.com/a10539950/Dofus-De-cendre-et-d-ivoire-Tome-05-Dofus-Vous-etes-maitre-du-recit-Halden"
               ]
             }
+          ]
+        },
+        {
+          "category": "wakfu-games",
+          "href": "../histoire/wakfu-mmo",
+          "evidence": [
+            "L’esprit de Dardondakal se trouve au sanctuaire céleste de l’île des Bellaphones et confie les épreuves de lignée Ivoire.",
+            "https://wak-lab.com/GuideLigneesBellaphone.dc"
           ]
         },
         {
@@ -7726,6 +7742,14 @@
           "evidence": [
             "data/sources/source-character-index.json — Dofus, manga, Ankama Éditions",
             "https://www.otakia.com/26710/produit/manga/dofus-manga/"
+          ]
+        },
+        {
+          "category": "wakfu-games",
+          "href": "../histoire/wakfu-mmo",
+          "evidence": [
+            "L’esprit de Grougalorasalar se trouve au sanctuaire céleste de l’île des Bellaphones et confie les épreuves de lignée Ébène.",
+            "https://wak-lab.com/GuideLigneesBellaphone.dc"
           ]
         },
         {
@@ -14982,6 +15006,38 @@
         "reservationsFromWorkbook": "Sexe biologique non établi ; pronoms masculins ne suffisent pas à déterminer nature de créature alchimique."
       }
     },
+    "soeurs-bellaphones": {
+      "appearances": [
+        {
+          "category": "wakfu-games",
+          "href": "../histoire/wakfu-mmo",
+          "evidence": [
+            "https://wak-lab.com/quete-ile-des-bellaphones-prologue.dc"
+          ]
+        },
+        {
+          "category": "wakfu-series",
+          "href": "../histoire/wakfu-saison-2",
+          "evidence": [
+            "https://www.otakia.com/39222/produit/serie-tv/serie-tv-danimation/wakfu-saison-2-episode-21-ep-48-ile-des-bellaphones-resume-anecdotes/"
+          ]
+        }
+      ],
+      "sex": "Femme",
+      "sexEvidence": [
+        "https://wak-lab.com/quete-ile-des-bellaphones-prologue.dc",
+        "https://www.otakia.com/39222/produit/serie-tv/serie-tv-danimation/wakfu-saison-2-episode-21-ep-48-ile-des-bellaphones-resume-anecdotes/"
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "comparison": "Rencontre des trois sœurs dans le prologue de l’île et dans l’épisode 21 de la saison 2 de WAKFU.",
+        "proposedAppearances": "Wakfu (Jeux)\nWakfu la série",
+        "sources": [
+          "https://wak-lab.com/quete-ile-des-bellaphones-prologue.dc",
+          "https://www.otakia.com/39222/produit/serie-tv/serie-tv-danimation/wakfu-saison-2-episode-21-ep-48-ile-des-bellaphones-resume-anecdotes/"
+        ]
+      }
+    },
     "soeurs-grimalkine": {
       "appearances": [
         {
@@ -15475,6 +15531,32 @@
           "https://www.dofuspourlesnoobs.com/l-almanax-du-mage-ax.html"
         ],
         "reservationsFromWorkbook": "Contrôler l’exhaustivité des trois critères avant validation."
+      }
+    },
+    "tiama": {
+      "appearances": [
+        {
+          "category": "dofus-games",
+          "href": "../histoire/dofus-mmo",
+          "evidence": [
+            "https://www.dofuspourlesnoobs.com/la-memoire-de-l-eau.html",
+            "https://www.dofuspourlesnoobs.com/le-nouveau-gardien.html"
+          ]
+        }
+      ],
+      "sex": "Femme",
+      "sexEvidence": [
+        "https://www.dofuspourlesnoobs.com/la-memoire-de-l-eau.html",
+        "https://www.dofuspourlesnoobs.com/le-nouveau-gardien.html"
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "comparison": "Rencontre de Tiama et dénouement des quêtes de la Source dans DOFUS 3.8.",
+        "proposedAppearances": "Dofus (Jeux)",
+        "sources": [
+          "https://www.dofuspourlesnoobs.com/la-memoire-de-l-eau.html",
+          "https://www.dofuspourlesnoobs.com/le-nouveau-gardien.html"
+        ]
       }
     },
     "toross-mordal": {

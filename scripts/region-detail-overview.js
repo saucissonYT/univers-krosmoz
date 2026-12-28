@@ -54,6 +54,8 @@ window.KROSMOZ.detailOverviewEngine({
     { slug: 'astrub', name: 'Astrub', image: 'astrub/astrub.webp' },
     { slug: 'brassica', name: 'Brassica', image: 'brassica/brassica.png' },
     { slug: 'mer-dasse', name: "Mer d'Asse", image: 'mer-dasse/mer-dasse.webp' },
+    { slug: 'la-source', name: 'La Source', image: 'la-source/la-source.webp' },
+    { slug: 'ile-des-bellaphones', name: 'Île des Bellaphones', image: 'ile-des-bellaphones/ile-des-bellaphones.webp' },
     { slug: 'ile-des-brumes', name: 'Île des Brumes', image: 'ile-des-brumes/ile-des-brumes.webp' },
     { slug: 'ile-de-rok', name: 'Île de Rok', image: 'ile-de-rok/ile-de-rok.webp' },
     { slug: 'ile-wabbits', name: 'Île des Wabbits', image: 'ile-wabbits/ile-wabbits.webp' },

@@ -63,7 +63,7 @@
     "atilah-stroud", "brumenie", "chinopet", "ekmo", "elexter", "infectious",
     "jackapal", "jeanjean", "naima", "pashups", "pedili", "robber-smisse",
     "shak-shaka", "shura", "silas", "swen-flowa", "major-qiu", "chene-mou",
-    "corbeau-noir", "dragon-cochon", "moon", "nogord-l-ezarale", "roi-nidas", "wa-wabbit"
+    "corbeau-noir", "dragon-cochon", "moon", "nogord-l-ezarale", "roi-nidas", "wa-wabbit", "tiama"
   ].map(slug => [targetKey(slug), slug]));
   formerCharacters.set(targetKey("Nogord l'Ézarélé"), "nogord-l-ezarale");
   formerCharacters.set(targetKey("Atilah"), "atilah-stroud");
@@ -138,7 +138,27 @@
       description.textContent = entry.description || "";
 
       head.append(type, title);
-      article.append(head, description);
+      article.append(head);
+      if (entry.image && entry.imageCaption) {
+        const preview = document.createElement("a");
+        preview.className = "lexicon-illustration";
+        preview.href = new URL(".." + entry.image, pages).href;
+        preview.target = "_blank";
+        preview.rel = "noopener";
+        preview.title = "Ouvrir l’illustration dans un nouvel onglet";
+
+        const image = document.createElement("img");
+        image.loading = "lazy";
+        image.decoding = "async";
+        image.alt = "";
+        image.src = preview.href;
+
+        const caption = document.createElement("span");
+        caption.textContent = entry.imageCaption;
+        preview.append(image, caption);
+        article.append(preview);
+      }
+      article.append(description);
       appendLinks(article, entry);
       fragment.append(article);
     });

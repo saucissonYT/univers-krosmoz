@@ -1,5 +1,27 @@
 window.KROSMOZ_WAKFU_ARTEFACT_ITEMS = [
   {
+    name: "Miroir de Calip",
+    type: "b",
+    lore: [
+      "Le Miroir de Calip est une amulette de l’Île des Bellaphones qui porte le nom d’un aventurier et archiviste de renom.",
+      "Dans tout le Monde des Douze, on connaissait Calip pour l’étendue de son savoir. Ceux qui l’avaient rencontré se souvenaient aussi de sa sollicitude. L’archiviste prenait volontiers le temps de s’enquérir du sort des aventuriers en difficulté.",
+      "Le miroir serti entre deux ailes dorées ne produit aucune lumière. Il renvoie avec une fidélité parfaite celle qu’il reçoit. Un seul reflet lui échappe, le sien.",
+      "La fusion de **100 fragments du Miroir de Calip** reconstitue cette relique de niveau 65. L’exploit associé permet d’obtenir son aura et le titre de **Fonceur hypersonique**."
+    ],
+    imageUrls: ["https://static.ankama.com/wakfu/portal/game/item/115/12033554.png"]
+  },
+  {
+    name: "Ceintush",
+    type: "b",
+    lore: [
+      "La Ceintush est une ceinture de l’Île des Bellaphones qui peut infléchir le destin de l’aventurier qui la porte.",
+      "Le premier prodige de cette relique se manifeste dès qu’on la boucle. Quelle que soit la taille de son propriétaire, elle lui va toujours à la perfection.",
+      "Sa magie s’étend jusqu’au lien entre les causes et leurs effets. Quand un funeste sort guette un aventurier, la Ceintush peut modifier l’enchaînement des événements qui l’y conduisent. Au quotidien, son influence se reconnaît au sourire de son porteur, à son amabilité et à la justesse de ses conseils.",
+      "Il faut réunir et fusionner **100 fragments de Ceintush** pour former cette relique de niveau 65. L’exploit associé confère l’aura de la Ceintush et le titre de **Providentiel**."
+    ],
+    imageUrls: ["https://static.ankama.com/wakfu/portal/game/item/115/13333524.png"]
+  },
+  {
     name: "Gelano",
     type: "b",
     lore: "Anneau iconique de WAKFU et relique de niveau 65, le Gelano reprend l’un des équipements les plus célèbres du Krosmoz. Dans WAKFU, il est associé aux contenus de Bilbiza et aux Gelées, et conserve son statut d’objet immédiatement reconnaissable par les joueurs.",

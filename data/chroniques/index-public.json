@@ -474,6 +474,102 @@
     "href": "/pages/personnages/joris-jurgen?bio=complete&chronique=les-souvenirs-de-tiama"
   },
   {
+    "title": "Le feu de Guira",
+    "source": "DOFUS, La fureur de la protectrice",
+    "image": "/assets/personnages/chroniques/le-feu-de-guira.webp",
+    "href": "/pages/personnages/joris-jurgen?bio=complete&chronique=le-feu-de-guira"
+  },
+  {
+    "title": "Les six pensées d’Elil",
+    "source": "DOFUS, Un vent de liberté",
+    "image": "/assets/personnages/chroniques/les-six-pensees-delil.webp",
+    "href": "/pages/personnages/joris-jurgen?bio=complete&chronique=les-six-pensees-delil"
+  },
+  {
+    "title": "Le médaillon du Champion",
+    "source": "DOFUS, En quête de ses racines",
+    "image": "/assets/personnages/chroniques/le-medaillon-du-champion.webp",
+    "href": "/pages/personnages/joris-jurgen?bio=complete&chronique=le-medaillon-du-champion"
+  },
+  {
+    "title": "Six fleurs pour les morts",
+    "source": "DOFUS, Les fleurs du mal",
+    "image": "/assets/personnages/chroniques/six-fleurs-pour-les-morts.webp",
+    "href": "/pages/personnages/joris-jurgen?bio=complete&chronique=six-fleurs-pour-les-morts"
+  },
+  {
+    "title": "La mélodie d’Utu",
+    "source": "DOFUS, La justice est aveugle",
+    "image": "/assets/personnages/chroniques/la-melodie-dutu.webp",
+    "href": "/pages/personnages/joris-jurgen?bio=complete&chronique=la-melodie-dutu"
+  },
+  {
+    "title": "Les trois fresques de Tiama",
+    "source": "DOFUS, La mémoire de l’eau",
+    "image": "/assets/personnages/chroniques/les-trois-fresques-de-tiama.webp",
+    "href": "/pages/personnages/joris-jurgen?bio=complete&chronique=les-trois-fresques-de-tiama"
+  },
+  {
+    "title": "L’œuf aux six couleurs",
+    "source": "DOFUS, Le nouveau gardien",
+    "image": "/assets/personnages/chroniques/loeuf-aux-six-couleurs.webp",
+    "href": "/pages/personnages/joris-jurgen?bio=complete&chronique=loeuf-aux-six-couleurs"
+  },
+  {
+    "title": "Le livre des six dragons",
+    "source": "DOFUS, Dévotion aux dragons primordiaux",
+    "image": "/assets/personnages/chroniques/le-livre-des-six-dragons.webp",
+    "href": "/pages/personnages/dardondakal?bio=complete&chronique=le-livre-des-six-dragons"
+  },
+  {
+    "title": "Les quatre missions de Patt",
+    "source": "DOFUS, Patt patrouille",
+    "image": "/assets/personnages/chroniques/les-quatre-missions-de-patt.webp",
+    "href": "/pages/personnages/dardondakal?bio=complete&chronique=les-quatre-missions-de-patt"
+  },
+  {
+    "title": "Les leçons de Guira",
+    "source": "DOFUS, Chasse au Dopeul Bellaphone",
+    "image": "/assets/personnages/chroniques/les-lecons-de-guira.webp",
+    "href": "/pages/personnages/dardondakal?bio=complete&chronique=les-lecons-de-guira"
+  },
+  {
+    "title": "Les charrettes du grand pont",
+    "source": "DOFUS, Histoire de Zabelle, chapitre 7 - Une terre, une reine",
+    "image": "/assets/personnages/chroniques/les-charrettes-du-grand-pont.webp",
+    "href": "/pages/personnages/zabel-sheran-sharm?bio=complete&chronique=les-charrettes-du-grand-pont"
+  },
+  {
+    "title": "Le refuge des Chachas noirs",
+    "source": "DOFUS, Histoire de Zabelle, chapitre 8 - La peste soit des chachas noirs !",
+    "image": "/assets/personnages/chroniques/le-refuge-des-chachas-noirs.webp",
+    "href": "/pages/personnages/zabel-sheran-sharm?bio=complete&chronique=le-refuge-des-chachas-noirs"
+  },
+  {
+    "title": "Le chevalier et le lac de lumière",
+    "source": "DOFUS, Histoire de Zabelle, chapitre 9 - D’ombre et de lumière",
+    "image": "/assets/personnages/chroniques/le-chevalier-et-le-lac-de-lumiere.webp",
+    "href": "/pages/personnages/zabel-sheran-sharm?bio=complete&chronique=le-chevalier-et-le-lac-de-lumiere"
+  },
+  {
+    "title": "Le chant des trois sœurs",
+    "source": "WAKFU, Île des Bellaphones - Prologue",
+    "image": "/assets/personnages/chroniques/le-chant-des-trois-soeurs.webp",
+    "href": "/pages/personnages/soeurs-bellaphones?bio=complete&chronique=le-chant-des-trois-soeurs"
+  },
+  {
+    "title": "Un câlin pour le Krala",
+    "source": "WAKFU, Ancien sentier",
+    "image": "/assets/personnages/chroniques/un-calin-pour-le-krala.webp",
+    "href": "/pages/personnages/soeurs-bellaphones?bio=complete&chronique=un-calin-pour-le-krala"
+  },
+  {
+    "title": "La plume et les six esprits",
+    "source": "WAKFU, Les secrets des Bellaphones",
+    "image": "/assets/personnages/chroniques/la-plume-et-les-six-esprits.webp",
+    "href": "/pages/personnages/soeurs-bellaphones?bio=complete&chronique=la-plume-et-les-six-esprits"
+  },
+  {
     "title": "Un refuge dans le rêve",
     "source": "DOFUS, La bête au bois dormant",
     "image": "/assets/personnages/TERRAKOURIAL.webp",

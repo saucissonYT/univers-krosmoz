@@ -51,8 +51,310 @@ function craTints(surface,indices,colors,buffer){
  }
  surface.getContext('2d').putImageData(buffer,0,0)
 }
+// Les gestes des quatre métiers réutilisent le visage et les vêtements du marcheur.
+const modelesRecolte={2:[4918,4920,4921],3:[660,664],4:[650,651,654],5:[1018]};
+let gestesMinage;
+async function chargerMinage(niveau){
+ const {default:gestes}=await import('/scripts/bankama-gestes.js?v=171cd63434');
+ gestesMinage??={...gestes};
+ preparerSonsRecolte();
+ const images={};
+ const chargements=niveau===2?[]:modelesRecolte[niveau].map(async id=>{
+  const image=sourceImage(gestes.recoltes[id].src);
+  await image.decode();
+  images[id]=image
+ });
+ await Promise.all([...chargements,...(niveau===2?['pioche','filons']:['outils']).map(async cle=>{
+  if(typeof gestesMinage[cle]!=='string')return;
+  const image=sourceImage(gestes[cle]);
+  await image.decode();
+  gestesMinage[cle]=image
+ })]);
+ return images
+}
+function outilMinage(c,name){
+ const [id,alpha]=name.split('_');
+ const [x,y,w,h,dx,dy,largeur,hauteur]=gestesMinage.tools[id];
+ c.globalAlpha*=Number(alpha)/255;
+ c.drawImage(largeur?gestesMinage.outils:gestesMinage.pioche,x,y,w,h,dx,dy,largeur||w,hauteur||h)
+}
+function libererFilon(a){
+ const w=a.walk;
+ if(!w?.filon)return;
+ w.filon.reserve=false;
+ w.filon=null;
+ w.frappe=null
+}
+
+// Images de contact des outils. Le pêcheur lance sa ligne une seule fois.
+const travauxBK={
+ p:{cycle:18,elan:9,duree:72,impact:63},
+ f:{cycle:24,elan:12,duree:72,impact:60},
+ h:{cycle:20,elan:10,duree:80,impact:70},
+ a:{cycle:58,elan:0,duree:144,impact:137}
+};
+function gesteRecolte(w){
+ const outil=w.filon.outil,profil=travauxBK[outil];
+ const i=Math.floor(w.frappe*30);
+ if(reduce)return [outil,outil==='a'?0:profil.elan-1];
+ if(outil==='a')return i<28?['l',i]:['a',(i-28)%58];
+ return [outil,(i+profil.elan)%profil.cycle]
+}
+// Une seule banque locale de bruitages, avec les variantes de chaque geste.
+let sonsRecolte,decodageRecolte;
+const sonsActifs=new Set(),prochainSon={};
+function preparerSonsRecolte(){
+ if(!gestesMinage||!audio||decodageRecolte||st.mute||!st.volumeBruitages)return;
+ decodageRecolte=fetch(gestesMinage.audio.src).then(rep=>{
+  if(!rep.ok)throw Error('Banque de bruitages indisponible');
+  return rep.arrayBuffer()
+ }).then(buf=>audio.decodeAudioData(buf)).then(buf=>{sonsRecolte=buf})
+ .catch(err=>console.warn('Bruitages des métiers indisponibles',err))
+}
+function couperRecolte(){
+ for(const source of sonsActifs)source.stop();
+ sonsActifs.clear()
+}
+function bruitRecolte(id,volume,groupe,delai){
+ if(!audio||audio.state!=='running'||paused||document.hidden||st.mute||!st.volumeBruitages)return;
+ if(!sonsRecolte){preparerSonsRecolte();return}
+ const t=audio.currentTime;
+ if(t<prochainSon[groupe]||sonsActifs.size>=7)return;
+ const clips=gestesMinage.audio.sons[id];
+ const [debut,duree]=clips[Math.floor(Math.random()*clips.length)];
+ const source=audio.createBufferSource(),gain=audio.createGain();
+ source.buffer=sonsRecolte;
+ gain.gain.value=volume;
+ source.connect(gain);gain.connect(sortieAudio('volumeBruitages'));
+ source.onended=()=>sonsActifs.delete(source);
+ source.start(t,debut,duree);
+ sonsActifs.add(source);
+ prochainSon[groupe]=t+delai
+}
+function pasRecolte(a,avant){
+ // Ne sonoriser qu'un pas à la fois, même quand la carte est pleine.
+ if(!gestesMinage||Math.floor(avant*2)===Math.floor(a.phase*2))return;
+ bruitRecolte(a.running?'course':'pas',.055,'pas',a.running?.23:.33)
+}
+function sonTravail(outil,avant,i,profil){
+ if(outil==='a'){
+  if(avant<7&&i>=7)bruitRecolte('l',.23,'outil',.35);
+  if(avant<115&&i>=115)bruitRecolte('a',.19,'outil',.35)
+ }else{
+  const elan=profil.elan-(outil==='f'?4:outil==='p'?2:1);
+  if(Math.floor((avant-elan)/profil.cycle)!==Math.floor((i-elan)/profil.cycle))
+   bruitRecolte(outil,.23,'outil',.23)
+ }
+ if(avant<profil.impact&&i>=profil.impact)
+  bruitRecolte(({p:'terre',f:'ble',h:'bois',a:'eau'})[outil],.19,'ressource',.34)
+}
+function creerMine(calque,niveau=2,camera){
+ // Deux filons partagent le dessin 4920. La case d'origine identifie
+ // le filon même quand le cadrage impose une autre case d'approche.
+ const filons=[];
+ const outil=({2:'p',3:'f',4:'h',5:'a'})[niveau];
+ const modeles=modelesRecolte[niveau];
+ function installer(item,statique,images={}){
+  const ligne=modeles.indexOf(item.gfx);
+  if(ligne<0)return;
+  if(outil!=='p'){
+   const modele=gestesMinage.recoltes[item.gfx];
+   const position=modele.poses[item.x+'/'+item.z];
+   // Les branches du premier plan masquent trois troncs et leurs souches.
+   const devant=outil==='h'&&[1,7,8].includes(item.index);
+   const z=devant?item.z+1202:item.z;
+   if(devant)statique.canvas.style.zIndex=Math.round(z);
+   filons.push({outil,modele,position,image:images[item.gfx],canvas:statique.canvas,
+    x:position[0],y:item.z,z,reserve:false,epuise:null,derniereCoupe:-Infinity});
+   return
+  }
+  const id=ligne===0?284:ligne===2?432:item.x<700?350:338;
+  const ctx=calque(item.x-6,item.z-104,112,144,item.z);
+  ctx.canvas.dataset.filon=id;
+  statique.clearRect(0,0,item.w,item.h);
+  const f={outil,ctx,id,ligne,x:item.x+item.w/2,y:item.z+2,reserve:false,epuise:null};
+  filons.push(f);
+  dessiner(f,0)
+ }
+ function dessiner(f,i){
+  const frame=gestesMinage.indices[f.ligne*105+i];
+  if(f.frame===frame)return;
+  const c=f.ctx;
+  c.clearRect(0,0,112,144);
+  c.drawImage(gestesMinage.filons,frame%16*112,Math.floor(frame/16)*144,112,144,0,0,112,144);
+  f.frame=frame
+ }
+ // Le décor de base reste visible tant que la ressource est disponible.
+ // Le calque agrandi laisse passer la cime de l'arbre pendant sa chute.
+ function imageRecolte(f,etat,i){
+  const {modele,position}=f;
+  const frame=modele.clips[etat][i];
+  if(f.frame===frame)return;
+  const [x,sens,teinte]=position,[g,h,W,H]=modele.cadre;
+  if(!f.ctx)f.ctx=calque(x+(sens>0?g:-g-W),f.y+h,W,H,f.z);
+  const c=f.ctx;
+  const [u,v,w,h0,dx,dy]=modele.frames[frame];
+  const rect=[u,v,w,h0,dx-g,dy-h,w,h0];
+  c.clearRect(0,0,W,H);
+  c.save();
+  if(sens<0){c.translate(W,0);c.scale(-1,1)}
+  c.drawImage(f.image,...rect);
+  if(teinte!=='#ffffff'){
+   c.globalCompositeOperation='multiply';
+   c.fillStyle=teinte;c.fillRect(dx-g,dy-h,w,h0);
+   c.globalCompositeOperation='destination-in';
+   c.drawImage(f.image,...rect)
+  }
+  c.restore();
+  f.canvas.style.visibility='hidden';
+  f.frame=frame
+ }
+ function restaurer(f){
+  if(f.frame==null)return;
+  f.ctx.clearRect(0,0,f.ctx.canvas.width,f.ctx.canvas.height);
+  f.canvas.style.visibility='';
+  f.frame=null
+ }
+ function actualiserPlante(f){
+  if(f.epuise==null){
+   if(!f.reserve)restaurer(f);
+   return
+  }
+  const {clips,fps}=f.modele,age=time-f.epuise;
+  const chute=Math.floor(age*fps),retour=clips[4].length+Math.floor((age-f.delai)*fps);
+  if(retour>=clips[4].length){
+   restaurer(f);f.epuise=null
+  }else if(!reduce&&retour>=0)imageRecolte(f,4,retour);
+  else if(!reduce&&chute<clips[2].length)imageRecolte(f,2,chute);
+  else imageRecolte(f,3,0)
+ }
+ // 24 images/s : plein, vibration (15), chute (38), vide, retour (50).
+ function actualiser(){
+  for(const f of filons){
+   if(f.canvas){actualiserPlante(f);continue}
+   if(f.epuise==null){
+    if(!f.reserve)dessiner(f,0);
+    continue
+   }
+   const age=time-f.epuise;
+   const retour=50+Math.floor((age-f.delai)*24);
+   if(retour>=50){f.epuise=null;dessiner(f,0)}
+   else if(reduce)dessiner(f,54);
+   else if(retour>=0)dessiner(f,55+retour);
+   else dessiner(f,Math.min(54,16+Math.floor(age*24)))
+  }
+ }
+ // Les cases praticables changent avec la caméra. Rester sur la berge
+ // pour la pêche et devant le tronc pour que le Crâ reste visible.
+ function choisirPoste(f,allowed,cells){
+  if(f.grille===allowed)return;
+  f.grille=allowed;f.caseId=null;
+  const peche=outil==='a';
+  if(f.x<camera.left||f.x>camera.left+camera.width||f.y<camera.top||f.y>camera.top+camera.height)return;
+  if(outil==='p'){
+   const secours={338:[325],350:[351],432:[417,403]};
+   const p=[f.id,...(secours[f.id]||[])].map(id=>cells.get(id)).find(p=>allowed.has(p));
+   if(p){f.caseId=p.id;f.dir=p.x<f.x?1:-1}
+   return
+  }
+  if(!peche){
+   // Sur une vue large, se rapprocher de la ressource sans sortir du cadre.
+   f.pied=Math.min(camera.top+camera.height-20,f.y+46,Math.max(f.y+16,camera.top+130))
+  }
+  // La canne atteint aussi les bancs au large, depuis une case de la berge.
+  let meilleur=outil==='h'?155:185;
+  for(const p of allowed){
+   if(p.exit||peche&&p.cache>35)continue;
+   const dx=Math.abs(f.x-p.x),dy=p.y-f.y;
+   if(peche?(dy>=-10||dx<74):dx<15)continue;
+   const score=Math.hypot(dx-(peche?150:70),1.25*(peche?dy+65:p.y-f.pied));
+   if(score>=meilleur)continue;
+   meilleur=score;f.caseId=p.id;f.dir=p.x<f.x?1:-1
+  }
+ }
+ function reserver(w,cells,allowed,distance,trajet){
+  if(w.exiting||evenement?.id==='fuite')return;
+  let choix,meilleur=360;
+  for(const f of filons){
+   if(f.reserve||f.epuise!=null)continue;
+   choisirPoste(f,allowed,cells);
+   const p=cells.get(f.caseId);
+   if(!allowed.has(p)||p===w.node||p.area!==w.node.area)continue;
+   const d=distance(w.node,p);
+   if(f.canvas){
+    if(d>650||choix&&(f.derniereCoupe>choix.derniereCoupe||
+     f.derniereCoupe===choix.derniereCoupe&&d>=meilleur))continue
+   }else if(d>=meilleur)continue;
+   // Sur mobile, les deux filons centraux peuvent se travailler du même côté.
+   if(outil==='p'&&filons.some(b=>b.reserve&&b.dir===f.dir&&distance(b,f)<105))continue;
+   if(f.canvas&&filons.some(b=>b.reserve&&distance(p,cells.get(b.caseId))<105))continue;
+   choix=f;meilleur=d
+  }
+  if(!choix)return;
+  const route=trajet(cells.get(choix.caseId));
+  if(!route)return;
+  choix.reserve=true;
+  w.filon=choix;
+  return route
+ }
+ // Le point de contact de la pioche est à 57 % de la taille du bot.
+ // Prolonger la marche entre la grille et le pied du filon, puis en revenir.
+ function rejoindre(a,dt,echelle){
+  const w=a.walk,f=w.filon;
+  const taille=a.sz/echelle;
+  const x=outil==='a'?w.node.x:f.x-f.dir*Math.min(75,.57*taille);
+  const y=outil==='a'?w.node.y:f.pied??f.y;
+  const avance=Math.min(1,dt*w.speed/Math.max(.01,Math.hypot(x-w.x,2*(y-w.y))));
+  w.x+=(x-w.x)*avance;w.y+=(y-w.y)*avance;
+  if(avance<1){
+   a.phase=(a.phase+dt*w.speed*echelle/a.sz)%1;
+   return
+  }
+  w.frappe=0;
+  a.b.dataset.gait=({p:'minage',a:'peche',h:'bucheronnage',f:'fauchage'})[outil]
+ }
+ function commencer(a){
+  const w=a.walk;
+  w.x=w.node.x;w.y=w.node.y;w.progress=0;
+  a.running=false;
+  a.dir=w.filon.dir;
+  a.b.dataset.facing=(outil==='a'?'S':'N')+(a.dir>0?'E':'W');
+  a.b.dataset.gait='marche'
+ }
+ function frapper(a,dt){
+  const w=a.walk,f=w.filon;
+  const avant=w.frappe*30;
+  w.frappe+=dt;
+  const profil=travauxBK[outil],i=w.frappe*30;
+  if(evenement?.id!=='fuite'){
+   sonTravail(outil,avant,i,profil);
+   if(i>=profil.impact&&f.epuise==null){
+    f.epuise=time;
+    if(f.canvas)f.derniereCoupe=time;
+    // Nouveau délai à chaque récolte, animation de retour comprise.
+    f.delai=7+Math.random()*8
+   }
+   if(i<profil.duree){
+    if(!reduce&&f.epuise==null&&i>=profil.elan){
+     if(outil==='p')dessiner(f,1+Math.floor((w.frappe-.3)*24)%15);
+     else{
+      const {fps,clips}=f.modele;
+      const frame=Math.floor((i-profil.elan)*fps/30)%clips[1].length;
+      imageRecolte(f,1,frame)
+     }
+    }
+    pose(a);
+    return true
+   }
+  }
+  return false
+ }
+ return {installer,actualiser,reserver,commencer,rejoindre,frapper}
+}
+
 function drawCra(c,assets,cloth,kit,colors,clip,frame,equipmentParts=null,face=0){
- const list=assets.frames[clip][frame];
+ const mouvement=assets.frames[clip]?assets:gestesMinage;
+ const list=mouvement.frames[clip][frame];
  function stamp(name,slot){
   const piece=equipmentParts?.[slot];
   if(piece?.native!=null){
@@ -72,9 +374,10 @@ function drawCra(c,assets,cloth,kit,colors,clip,frame,equipmentParts=null,face=0
   c.drawImage(assets.parts[name]?cloth:kit,x,y,w,h,dx,dy,w/k,h/k)
  }
  for(let j=0;j<list.length;j+=7){
-  const name=assets.table[list[j]];
+  const name=mouvement.table[list[j]];
   c.save();c.transform(list[j+1]/1000,list[j+2]/1000,list[j+3]/1000,list[j+4]/1000,list[j+5]/20,list[j+6]/20);
-  if(name.startsWith('Tete_')){
+  if(name[0]==='@')outilMinage(c,name);
+  else if(name.startsWith('Tete_')){
    const dir=+name.slice(-1);
    const mount=assets.heads[face].mount[dir];
    const hat=equipmentParts?.[0];
@@ -276,11 +579,13 @@ async function prepareCra(zone){
  craData.standard=[[105,105,105],[250,184,132],[255,141,34],[120,146,52],[118,85,33],[143,81,39],[255,184,18]];
  craData.model=dye(craData.standard)
 }
-function paintModel(cv,cloth,palette,facing,running,index,outfits,face=0){
- const id=viewId[facing], key=(running?'r':'w')+id;
- const ctx=cv.getContext('2d'), scale=cv.width/320;
+function paintModel(cv,cloth,palette,facing,running,index,outfits,face=0,minage=false){
+ const id=viewId[facing], key=(minage||(running?'r':'w'))+id;
+ const canne=minage==='l'||minage==='a';
+ const ctx=cv.getContext('2d'), scale=cv.width/(canne?800:320);
  ctx.resetTransform();ctx.clearRect(0,0,cv.width,cv.height);ctx.imageSmoothingEnabled=true;
- ctx.setTransform(mirrorView.has(facing)?-scale:scale,0,0,scale,cv.width/2,228*scale);
+ ctx.setTransform(mirrorView.has(facing)?-scale:scale,0,0,scale,cv.width/2,(canne?425:228)*scale);
+ if(minage)ctx.scale(.86,.86);
  drawCra(ctx,craData,cloth,craData.fixedImage,palette,key,index,outfits[id>=5?1:0],face)
 }
 // Même réserve au départ et pendant les temps libres de la patrouille.
@@ -322,18 +627,28 @@ function dressTarget(a){
 }
 function resolutionBot(a){
  // Deux fois la taille du bouton pour les capes et les coiffes qui dépassent.
- const largeur=Math.min(400,Math.max(112,Math.ceil(a.sz*2*Math.max(devicePixelRatio,1.12)/8)*8));
+ const largeur=(a.canne?2.5:1)*Math.min(400,Math.max(112,Math.ceil(a.sz*2*Math.max(devicePixelRatio,1.12)/8)*8));
  if(a.canvas.width===largeur)return;
  a.canvas.width=largeur;a.canvas.height=Math.round(largeur*.82);a.drawn=''
 }
 function pose(a){
- const facing=a.b.dataset.facing,number=reduce?4:Math.floor(a.phase*16)%16;
- const key=facing+Number(a.running)+'/'+number+'/'+a.face;
+ const facing=a.b.dataset.facing;
+ const [minage,number]=a.walk?.frappe!=null?gesteRecolte(a.walk):[false,reduce?4:Math.floor(a.phase*16)%16];
+ const canne=minage==='l'||minage==='a';
+ if(canne!==!!a.canne){
+  a.canne=canne;
+  const origine=canne?'-75%':'',taille=canne?'250%':'';
+  Object.assign(a.canvas.style,{left:origine,top:origine,width:taille,height:taille});
+  resolutionBot(a)
+ }
+ a.geste=minage;
+ const key=facing+(minage||Number(a.running))+'/'+number+'/'+a.face;
  if(a.drawn===key)return;
- paintModel(a.canvas,a.sheet,a.colors,facing,a.running,number,a.wear,a.face);
+ paintModel(a.canvas,a.sheet,a.colors,facing,a.running,number,a.wear,a.face,minage);
  a.sondeValide=false;a.poseIndex=number;a.drawn=key
 }
 function recycle(a){
+ libererFilon(a);
  sondesProches.delete(a);
  // Les deux copies gardent la planche du premier bot jusqu'à leur départ.
  if(!a.sheet)return;
@@ -2243,6 +2558,7 @@ function canalCarte(volume,cle){
 }
 const musiqueCarte=canalCarte(.32,'volumeMusique');
 function synchroniserAudio(){
+ if(st.mute||paused||document.hidden||!st.volumeBruitages)couperRecolte();
  if(!audioAutorise)return;
  const musique=musiquesTerritoires[st.zone];
  const finale=etapeFinale(),silence=F().epilogue||finale>=80;
@@ -2286,7 +2602,7 @@ function open(title,html,controle=false){
  $('close').hidden=controle;
  if(controle)modal.setAttribute('closedby','none');else modal.removeAttribute('closedby');
  
- $('dt').textContent=title;body.innerHTML=html;paused=true;$('scene').classList.add('paused');
+ $('dt').textContent=title;body.innerHTML=html;paused=true;$('scene').classList.add('paused');couperRecolte();
  if(st.entreprise){
   const entete=body.querySelector('.fusionHead>div,#tempsPause');
   if(entete){
@@ -3186,7 +3502,7 @@ let bots=[],particles=[],W=0,H=0,serial=0,dtPaint=0;
 // Coordonnées de la grille décalée d'Astrub. Un pas de 43 px dans la
 // profondeur se projette sur 21,5 px à l'écran. Toutes les distances de
 // marche et les orientations sont calculées AVANT cette projection.
-function astrubPaths(map,camera,screenX,screenY){
+function astrubPaths(map,camera,screenX,screenY,mine=null){
  const terrain=!!map.level;
  // Un octet par case, un bit par direction. Calculés sur les calques du décor
  // et toutes les images animées par .tools/cartes/passages.cjs.
@@ -3232,8 +3548,26 @@ function astrubPaths(map,camera,screenX,screenY){
    if(commandes.some(([g,d,bas])=>x>g-.55*taille&&x<d+.55*taille&&y<bas+1.4*taille))continue;
    visibles.add(p)
   }
+  const passagesMetier=map.level===2?[
+   [325,339,338,351,350],[360,388,403,417,432]
+  ]:map.level===3?[
+   // Entrées des deux champs et sentier vers les bottes de paille.
+   [240,226,211,183,155],[226,225,197,169],[226,239,253,266],[226,198,184],
+   [388,389,361,333,305,292],[361,362,334,306],[362,349],
+   [290,276,263,249,250,237,223,209],[249,264,278,293]
+  ]:map.level===4?[
+   [424,437,451,450,463,491],[424,452,480,508],[480,481],[495,523,538],
+   [151,152,138],[207,208,194,166]
+  ]:[];
   for(const p of visibles){
-   const bits=mask.charCodeAt(p.id);
+   let bits=mask.charCodeAt(p.id);
+   for(const chemin of passagesMetier){
+    const k=chemin.indexOf(p.id);
+    if(k<0)continue;
+    for(const e of voisins.get(p)){
+     if(e.to.id===chemin[k-1]||e.to.id===chemin[k+1])bits|=1<<dirs.findIndex(d=>d[2]===e.facing)
+    }
+   }
    edges.set(p,voisins.get(p).filter(e=>visibles.has(e.to)&&(bits&(1<<dirs.findIndex(d=>d[2]===e.facing)))))
   }
   // Chaque secteur relié reçoit ses propres marcheurs. Ne jamais demander
@@ -3261,9 +3595,11 @@ function astrubPaths(map,camera,screenX,screenY){
   for(const a of bots){
    if(a===dernier?.a)continue;
    const w=a.walk;if(!w)continue;
+   if(w.frappe!=null&&allowed.has(w.node))continue;
    if(!allowed.has(w.node)||!edges.get(w.node).includes(w.route[0])){
     begin(a,closest(places,w))
    }else if(!w.route.every(e=>edges.get(e.from).includes(e))){
+    libererFilon(a);
     w.route.length=1;w.exiting=false;a.b.style.opacity=''
    }
   }
@@ -3374,7 +3710,7 @@ function astrubPaths(map,camera,screenX,screenY){
   if(!crowd(w.route[0]))return;
   const avoid=new Set(edges.get(w.node).filter(e=>e===w.route[0]||crowd(e)).map(e=>e.to));
   const detour=path(w.node,w.route.at(-1).to,others,w.speed,avoid);
-  if(detour)w.route=detour
+  if(detour&&(!w.filon||detour.length<w.route.length))w.route=detour
  }
  function plan(a){
   const w=a.walk,others=bots.filter(b=>b!==a&&b.walk).map(b=>b.walk);
@@ -3403,7 +3739,8 @@ function astrubPaths(map,camera,screenX,screenY){
   a.running=!reduce&&(fuite||Math.random()<.42);
   a.b.dataset.gait=a.running?'course':'marche';
   w.speed=(reduce?(terrain?57:61):a.running?235:109)*w.pace;
-  w.route=path(w.node,goal,others,w.speed);
+  w.route=mine?.reserver(w,cells,allowed,distance,p=>path(w.node,p,others,w.speed))
+   ||path(w.node,goal,others,w.speed);
   w.progress=0
  }
  function orient(a){
@@ -3413,6 +3750,7 @@ function astrubPaths(map,camera,screenX,screenY){
   a.dir=Math.sign(e.to.x-e.from.x)||a.dir;
  }
  function begin(a,start){
+  libererFilon(a);
   a.b.style.opacity='';
   if(!places.length)return;
   const node=start||(terrain?point(a.x,a.depth):closest(places,{x:camera.left+a.x*camera.width,y:camera.top+a.depth*camera.height}));
@@ -3432,23 +3770,41 @@ function astrubPaths(map,camera,screenX,screenY){
  }
  function advance(a,dt){
   const w=a.walk;
+  const phaseAvant=a.phase;
+  if(w.filon&&!w.route.length){
+   if(w.frappe==null&&evenement?.id!=='fuite'){
+    mine.rejoindre(a,dt,camera.scale);pasRecolte(a,phaseAvant);pose(a);sync(a);return
+   }
+   if(w.frappe!=null&&mine.frapper(a,dt))return;
+   libererFilon(a);
+   w.depart={x:w.x,y:w.y};
+   plan(a);orient(a)
+  }
   const travel=dt*w.speed;
   w.progress+=travel;
   let e=w.route[0];
   if(w.progress>=e.length){
    const surplus=w.progress-e.length;
+   w.depart=null;
    w.node=e.to;w.node.lastVisit=++sequence;w.route.shift();
    if(!w.route.length){
     if(w.exiting){remove(a);return}
+    if(w.filon){mine.commencer(a);pose(a);sync(a);return}
     plan(a)
+   }else if(mine&&!w.filon&&!w.exiting){
+    // Un filon peut être devenu disponible depuis le départ du bot.
+    const suite=mine.reserver(w,cells,allowed,distance,p=>path(w.node,p,[],w.speed));
+    if(suite)w.route=suite
    }
    w.progress=surplus;orient(a);e=w.route[0]
   }
   const t=w.progress/e.length;
-  w.x=e.from.x+(e.to.x-e.from.x)*t;w.y=e.from.y+(e.to.y-e.from.y)*t;
+  const depart=w.depart||e.from;
+  w.x=depart.x+(e.to.x-depart.x)*t;w.y=depart.y+(e.to.y-depart.y)*t;
   if(w.exiting&&w.route.length===1&&!reduce)a.b.style.opacity=Math.min(1,(1-t)*2.8);
   const stride=(a.running ? 1.63 : e.from.r===e.to.r ? 0.63 : 0.78)*tailleBase()/camera.scale;
   a.phase=(a.phase+travel/stride)%1;
+  if(mine)pasRecolte(a,phaseAvant);
   pose(a);sync(a)
  }
  function tailleBase(){return Math.min(182*camera.scale,Math.max(W<540?44:53,118*camera.scale))}
@@ -3897,6 +4253,7 @@ const cartes=(()=>{
  }
  function install(){
   active=null;
+  couperRecolte();
   field.classList.toggle('monde',!!st.zone);
   field.dataset.pret='0';
   if(!st.zone){
@@ -3906,7 +4263,8 @@ const cartes=(()=>{
   const m=banque[st.zone-1];
   field.dataset.mapId=String(m.id);
   const camera={scale:1},screenX=x=>(x-camera.left)*camera.scale,screenY=y=>(y-camera.top)*camera.scale;
-  const paths=astrubPaths(m,camera,screenX,screenY);
+  const mine=m.level>=2&&m.level<=5?creerMine(calque,m.level,camera):null;
+  const paths=astrubPaths(m,camera,screenX,screenY,mine);
   const lumiere=makeCanvas(1,1),objets=[],plans=[];
   lumiere.className='refletsCarte';lumiere.setAttribute('aria-hidden','true');
   field.append(lumiere);
@@ -3928,6 +4286,8 @@ const cartes=(()=>{
    camera.scale=Math.max(W/m.w,H/m.h);
    camera.width=W/camera.scale;camera.height=H/camera.scale;
    camera.left=m.x+(m.w-camera.width)/2;camera.top=m.y+(m.h-camera.height)/2;
+   // Garder les deux filons centraux dans le cadre sur les écrans étroits.
+   if(m.level===2)camera.left=Math.min(camera.left,Math.max(690,974-camera.width/2));
    fond.width=Math.max(1100,Math.ceil(camera.width));fond.height=Math.ceil(fond.width*H/W);
    peindre();
    for(const p of plans)position(p);
@@ -3950,7 +4310,8 @@ const cartes=(()=>{
     const v=bits.charCodeAt(j)|bits.charCodeAt(j+1)<<8|bits.charCodeAt(j+2)<<16|bits.charCodeAt(j+3)<<24;
     c.fillRect(2*((v&1023)-left),2*((v>>10&1023)-top),2*(v>>>20),2)
    }
-   c.globalCompositeOperation='source-in';c.drawImage(source,-dx,-dy)
+   c.globalCompositeOperation='source-in';c.drawImage(source,-dx,-dy);
+   if(m.level===2&&z===1202)c.clearRect(68-dx,408-dy,282,150)
   }
   function animer(o,t){
    const {fiche:f,ctx:c,image,w,h}=o;
@@ -3970,6 +4331,7 @@ const cartes=(()=>{
    o.frame=frame
   }
   function light(force=false){
+   mine?.actualiser();
    if(!force&&(reduce||time-dernier<1/30))return;
    dernier=time;
    const c=lumiere.getContext('2d');
@@ -3982,12 +4344,17 @@ const cartes=(()=>{
    if(active!==voyage)return;
    source=images[0];peindre();
    for(const p of m.plans)profondeur(p);
+   const gisements=[];
    for(const item of m.objets){
     const {index,x,y,w,h,z}=item,fiche=m.sprites[index];
     const o={...item,fiche,ctx:calque(x,y,w,h,z),image:images[1+index],reprise:time+Math.random()*(item.max||0)};
     animer(o,time);
+    if(mine)gisements.push(o);
     if(fiche.count>1)objets.push(o)
    }
+   if(mine)chargerMinage(m.level).then(images=>{
+    if(active===voyage)for(const o of gisements)mine.installer(o,o.ctx,images)
+   }).catch(err=>console.error('Récolte indisponible',err));
    field.dataset.pret='1'
   }).catch(err=>{
    if(active===voyage){console.error(err);log('Chargement incomplet du décor de '+territoire().nom+'.')}
@@ -4024,7 +4391,9 @@ function place(a){
  let y=H*a.depth;
  a.y=y;
  a.b.style.transform=`translate3d(${(W*a.x-a.sz*.5).toFixed(2)}px,${(y-1.046*a.sz).toFixed(2)}px,0)`;
- const profondeur=Math.round(a.walk?.y??y);
+ const arbre=a.walk?.filon;
+ const profondeur=arbre?.outil==='h'&&!a.walk.route.length
+  ?Math.round(arbre.z)+1:Math.round(a.walk?.y??y);
  if(a.z!==profondeur){a.z=profondeur;a.b.style.zIndex=profondeur}
  if(a===porteur)placerBourse(a)
 }
@@ -4164,6 +4533,8 @@ function ouvrirFlash(plan){
 function fuir(a){
  const w=a.walk;
  w.legs=0;
+ if(!w.route.length)return;
+ libererFilon(a);
  if(!w.exiting)w.route.length=1
 }
 function afficherFlash(){
@@ -4203,11 +4574,17 @@ function compensation(a,somme,lotBK){
  j.title='Compensaton +'+fmtKamas(somme)+' K';j.setAttribute('aria-label',j.title)};j.ajouter(0);
  j.style.left=Math.max(7,Math.min(93,a.x*100))+'%';
  j.style.top=Math.max(22,Math.min(70,a.depth*100-5))+'%';
- j.onclick=()=>{
+ function ramasser(){
   if(paused||modal.open||!jetons.delete(j))return;
   if(patrouilleBK){j.remove();gainFlottant(a,jouerBK('lot',lotBK));update();return}
   progresFlash();j.remove();st.cash=roundKamas(st.cash+somme);gainFlottant(a,somme);update()
+ }
+ j.onpointerdown=e=>{
+  if(e.button!==0)return;
+  e.preventDefault();
+  ramasser()
  };
+ j.onclick=e=>{if(e.detail===0)ramasser()};
  $('scene').append(j);jetons.add(j)
 }
 function cours(){
@@ -4398,7 +4775,7 @@ function silhouette(a){
  }
  if(!a.sondeValide){
   if(cv.width!==a.canvas.width){cv.width=a.canvas.width;cv.height=a.canvas.height}
-  paintModel(cv,craData.silhouette,craData.standard,a.b.dataset.facing,a.running,a.poseIndex,a.wear,a.face);
+  paintModel(cv,craData.silhouette,craData.standard,a.b.dataset.facing,a.running,a.poseIndex,a.wear,a.face,a.geste);
   a.sondeValide=true
  }
  return cv

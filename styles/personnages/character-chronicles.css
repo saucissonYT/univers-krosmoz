@@ -411,6 +411,18 @@ body.character-chronicle-reading .bio-text > h2:first-child {
   .character-chronicle-item { flex-basis: calc((100% - var(--chroniques-gap)) / 2); }
 }
 
+@media (max-width: 560px) {
+  body.character-chronicle-reading .related-panel .related-list {
+    flex-wrap: wrap;
+    gap: 1.5rem 1rem;
+  }
+
+  body.character-chronicle-reading .related-panel .related-card {
+    width: calc(50% - 0.5rem);
+    max-width: 164px;
+  }
+}
+
 @media (max-width: 380px) {
   .character-chronicle-item { flex-basis: 100%; }
   .character-chronicles-title span::before,

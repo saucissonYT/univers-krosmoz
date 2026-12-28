@@ -73,6 +73,19 @@ assert.equal(statusFor(groupValues(['Les Iops, Les Sadidas']), target.groupe, tr
 assert.equal(statusFor([...target.groupe].reverse(), target.groupe, true), 'correct');
 // Même cinquième case dans la grille et le récapitulatif, y compris pour les anciennes parties.
 const classic = KROSMOZ.dleEngine.classic;
+const { matchesCharacterSearch, resolveCharacterInput } = KROSMOZ.dleEngine;
+const monsieur = catalog.find(c => c.slug === 'monsieur-m');
+for (const person of [monsieur, { slug: monsieur.slug, name: monsieur.nom }]) {
+  for (const query of ['mary', 'marylin', 'maryline']) assert.ok(matchesCharacterSearch(person, query));
+  assert.equal(resolveCharacterInput([person], '  MARYLINE '), person);
+  assert.equal(resolveCharacterInput([person], 'Monsieur M'), person);
+  for (const partial of ['Mary', 'Marylin', 'Mister M']) assert.ok(!resolveCharacterInput([person], partial));
+}
+assert.deepEqual(catalog.filter(c => matchesCharacterSearch(c, 'mary')), [monsieur]);
+assert.ok(!resolveCharacterInput(catalog.filter(c => c !== monsieur), 'Maryline'));
+for (const slug of ['maude', 'kriss-la-krass', 'khan-karkass', 'ruel-stroud']) {
+  assert.equal(classic.guessStatuses(catalog.find(c => c.slug === slug), monsieur)[2], 'partial', slug);
+}
 const example = classic.normalizeEntry({ apparitions: ['Wakfu', 'Waven'] });
 for (const [entry, expected] of [
   [{ apparitions: ['Dofus'], univers: ['Wakfu'] }, 'wrong'],

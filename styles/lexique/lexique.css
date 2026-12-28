@@ -372,6 +372,33 @@ body::after {
   text-transform: uppercase;
 }
 
+.lexicon-illustration {
+  display: grid;
+  justify-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.85rem;
+  color: rgba(232,201,122,0.88);
+  font-size: 0.9rem;
+  font-style: italic;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+  cursor: zoom-in;
+}
+
+.lexicon-illustration img {
+  width: 100%;
+  min-width: 0;
+  height: 10rem;
+  object-fit: scale-down;
+}
+
+.lexicon-illustration:hover,
+.lexicon-illustration:focus-visible {
+  color: var(--gold-light);
+  text-decoration: underline;
+}
+
 .lexicon-entry p {
   max-width: none;
   color: rgba(246,242,231,0.78);

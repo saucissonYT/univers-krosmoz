@@ -191,6 +191,14 @@ window.KROSMOZ_SEARCH_SECTIONS = [
     {"title":"Zarbivores","summary":"Osavora","href":"bestiaire/famille-zarbivores"},
     {"title":"Zoths","summary":"Île d'Otomaï","href":"bestiaire/famille-zoths"},
     {"title":"Abyssaux","summary":"Créatures du Gouffre du Gigalodon","href":"bestiaire/abyssaux"},
+    {"title":"Hominideux","summary":"Les singes de la Tripisylve","href":"bestiaire/hominideux"},
+    {"title":"Verts de vase","summary":"Les habitants de la Tourbière hanchantée","href":"bestiaire/verts-de-vase"},
+    {"title":"Charbosaures","summary":"Les dragons de braise des Écailles Pourpres","href":"bestiaire/charbosaures"},
+    {"title":"Zéphyvernes","summary":"Les maîtres des vents du Mont Émeraude","href":"bestiaire/zephyvernes"},
+    {"title":"Mandragons","summary":"Les dragons du Jardin Ocre","href":"bestiaire/mandragons"},
+    {"title":"Ombrâmes","summary":"Les ombres de la Nécropole Ébène","href":"bestiaire/ombrames"},
+    {"title":"Prismantiques","summary":"Les statues vivantes de la Tour d’Ivoire","href":"bestiaire/prismantiques"},
+    {"title":"Thalassydres","summary":"Les dragons des Profondeurs Turquoise","href":"bestiaire/thalassydres"},
     {"title":"Gélikans","summary":"Voleur des ports de Frigost","href":"bestiaire/gelikans"},
     {"title":"Flaqueux","summary":"Les silhouettes de la montagne","href":"bestiaire/famille-flaqueux"},
     {"title":"Smares","summary":"Les habitants de la Caverne Smarrante","href":"bestiaire/famille-smares"},
@@ -317,6 +325,7 @@ window.KROSMOZ_SEARCH_SECTIONS = [
     {"title":"Fraktale","summary":"La reine des Chemins d’Hier","href":"bestiaire/boss-fraktale"},
     {"title":"Fuji Givrefoux Nourricière","summary":"La matriarche de la Crevasse Perge","href":"bestiaire/boss-fuji-givrefoux-nourriciere"},
     {"title":"Gelées Royales","summary":"Les souveraines de la Gelaxième Dimension","href":"bestiaire/boss-gelees-royales"},
+    {"title":"Gigalodon","summary":"Le prédateur du Gouffre du Gigalodon","href":"bestiaire/boss-gigalodon"},
     {"title":"Halouine","summary":"Le maître du potager maudit","href":"bestiaire/boss-halouine"},
     {"title":"Hanshi","summary":"Le maître du Vent et de l’honneur","href":"bestiaire/boss-hanshi"},
     {"title":"Haute Truche","summary":"L’oiseau qui a expulsé ses gardiens","href":"bestiaire/boss-haute-truche"},
@@ -393,6 +402,15 @@ window.KROSMOZ_SEARCH_SECTIONS = [
     {"title":"Koko le Nutt","summary":"Le gardien des Tropikes","href":"bestiaire/boss-koko-le-nutt"},
     {"title":"Sir Comte Flex","summary":"Le gardien du complexe Steamer","href":"bestiaire/boss-sir-comte-flex"},
     {"title":"Bombyxolite endoptérygote","summary":"La larve de la Ruche-mère","href":"bestiaire/boss-bombyxolite-endopterygote"},
+    {"title":"Khaang","summary":"Le gardien des lianes de la Tripisylve","href":"bestiaire/boss-khaang"},
+    {"title":"Volubilis","summary":"La Bellaphone de la Tourbière hanchantée","href":"bestiaire/boss-volubilis"},
+    {"title":"Colère de la Protectrice","summary":"Le golem pourpre de l’Arène Vitrifiée","href":"bestiaire/boss-colere-de-la-protectrice"},
+    {"title":"Mélancolie de la Vagabonde","summary":"Le golem émeraude de la Cachette du Vent Voyageur","href":"bestiaire/boss-melancolie-de-la-vagabonde"},
+    {"title":"Fardeau de l'Historienne","summary":"Le golem ocre des Archives d’Écorce","href":"bestiaire/boss-fardeau-de-lhistorienne"},
+    {"title":"Amertume de la Psychopompe","summary":"Le golem ébène du Puits des Ombrâmes","href":"bestiaire/boss-amertume-de-la-psychopompe"},
+    {"title":"Déni de la Juge","summary":"Le golem ivoire de l’Ordalie des Justes","href":"bestiaire/boss-deni-de-la-juge"},
+    {"title":"Tiama","summary":"La doyenne des Bellaphones aux Échos Hiératiques","href":"bestiaire/boss-tiama"},
+    {"title":"Zuhul le Gardien","summary":"Le Titan du Pinacle du Temple des Bellaphones","href":"bestiaire/boss-zuhul-le-gardien"},
     {"title":"Chef du Clan","summary":"Chef du donjon des Bworks","href":"bestiaire/boss-waven-chef-du-clan"},
     {"title":"Empereur Guéméné","summary":"Le souverain des Cochons","href":"bestiaire/boss-waven-empereur-guemene"},
     {"title":"Roi Écorché","summary":"Le souverain du bateau Vampyre","href":"bestiaire/boss-waven-roi-ecorche"},
@@ -536,6 +554,7 @@ window.KROSMOZ_SEARCH_SECTIONS = [
     {"title":"Dehluge","summary":"Montilier de l’âge des Dofus","href":"bestiaire/dehluge"},
     {"title":"Dragouf","summary":"Montilier de l’âge des Dofus","href":"bestiaire/dragouf"},
     {"title":"Gowelan","summary":"Montilier de l’âge des Dofus","href":"bestiaire/gowelan"},
+    {"title":"Groffin","summary":"Montilier de l’âge des Dofus","href":"bestiaire/groffin"},
     {"title":"Hurledent","summary":"Montilier de l’âge des Dofus","href":"bestiaire/hurledent"},
     {"title":"Kobrapid","summary":"Montilier de l’âge des Dofus","href":"bestiaire/kobrapid"},
     {"title":"Koliphant de Lexandre","summary":"Montilier de l’âge des Dofus","href":"bestiaire/koliphant-de-lexandre"},
@@ -558,6 +577,7 @@ window.KROSMOZ_SEARCH_SECTIONS = [
     {"title":"Crocodaille (familier)","summary":"Familier de l’âge des Dofus","href":"bestiaire/crocodaille-familier"},
     {"title":"Givrefoux (familier)","summary":"Familier de l’âge des Dofus","href":"bestiaire/givrefoux-familier"},
     {"title":"Wabbit (familier)","summary":"Familier de l’âge des Dofus","href":"bestiaire/wabbit-familier"},
+    {"title":"Dragodinde Bellaphone","summary":"Monture de course","href":"bestiaire/dragodinde-bellaphone"},
     {"title":"Muldo","summary":"Monture de Sufokia","href":"bestiaire/muldo"},
     {"title":"Volkorne","summary":"Monture d’élevage","href":"bestiaire/volkorne"}
   ]},
@@ -967,6 +987,7 @@ window.KROSMOZ_SEARCH_SECTIONS = [
     {"title":"Aboub","family":"Dopeul","href":"bestiaire/dopeul"},
     {"title":"Amlub","family":"Dopeul","href":"bestiaire/dopeul"},
     {"title":"Codem","family":"Dopeul","href":"bestiaire/dopeul"},
+    {"title":"Dopeul Bellaphone","family":"Dopeul","href":"bestiaire/dopeul"},
     {"title":"Gink","family":"Dopeul","href":"bestiaire/dopeul"},
     {"title":"Kirevam","family":"Dopeul","href":"bestiaire/dopeul"},
     {"title":"Let Emoliug","family":"Dopeul","href":"bestiaire/dopeul"},
@@ -1797,6 +1818,41 @@ window.KROSMOZ_SEARCH_SECTIONS = [
     {"title":"Calarmure","family":"Abyssaux","href":"bestiaire/abyssaux"},
     {"title":"Écaillon","family":"Abyssaux","href":"bestiaire/abyssaux"},
     {"title":"Krak'Haine","family":"Abyssaux","href":"bestiaire/abyssaux"},
+    {"title":"Drilldicule","family":"Hominideux","href":"bestiaire/hominideux"},
+    {"title":"Gorrible","family":"Hominideux","href":"bestiaire/hominideux"},
+    {"title":"Bonopabo","family":"Hominideux","href":"bestiaire/hominideux"},
+    {"title":"Tamarin Dodouss","family":"Hominideux","href":"bestiaire/hominideux"},
+    {"title":"Houtant l'orangé","family":"Hominideux","href":"bestiaire/hominideux"},
+    {"title":"Abrâle d'eau","family":"Verts de vase","href":"bestiaire/verts-de-vase"},
+    {"title":"Gelotus","family":"Verts de vase","href":"bestiaire/verts-de-vase"},
+    {"title":"Kappalgue","family":"Verts de vase","href":"bestiaire/verts-de-vase"},
+    {"title":"Saulitaire","family":"Verts de vase","href":"bestiaire/verts-de-vase"},
+    {"title":"D'eau râle exploratrice","family":"Verts de vase","href":"bestiaire/verts-de-vase"},
+    {"title":"Involucre","family":"Verts de vase","href":"bestiaire/verts-de-vase"},
+    {"title":"Ignécaille","family":"Charbosaures","href":"bestiaire/charbosaures"},
+    {"title":"Flammècheur","family":"Charbosaures","href":"bestiaire/charbosaures"},
+    {"title":"Lézardent","family":"Charbosaures","href":"bestiaire/charbosaures"},
+    {"title":"Volcroqueur","family":"Charbosaures","href":"bestiaire/charbosaures"},
+    {"title":"Lézarélé","family":"Zéphyvernes","href":"bestiaire/zephyvernes"},
+    {"title":"Dodonte","family":"Zéphyvernes","href":"bestiaire/zephyvernes"},
+    {"title":"Tornagon","family":"Zéphyvernes","href":"bestiaire/zephyvernes"},
+    {"title":"Plumosaure","family":"Zéphyvernes","href":"bestiaire/zephyvernes"},
+    {"title":"Troncaille","family":"Mandragons","href":"bestiaire/mandragons"},
+    {"title":"Dracinaire","family":"Mandragons","href":"bestiaire/mandragons"},
+    {"title":"Coniféroce","family":"Mandragons","href":"bestiaire/mandragons"},
+    {"title":"Scorbois","family":"Mandragons","href":"bestiaire/mandragons"},
+    {"title":"Sépulkrâne","family":"Ombrâmes","href":"bestiaire/ombrames"},
+    {"title":"Kâméléombre","family":"Ombrâmes","href":"bestiaire/ombrames"},
+    {"title":"Ékocâtrix","family":"Ombrâmes","href":"bestiaire/ombrames"},
+    {"title":"Drâkéron","family":"Ombrâmes","href":"bestiaire/ombrames"},
+    {"title":"Nacréléon","family":"Prismantiques","href":"bestiaire/prismantiques"},
+    {"title":"Albâtrix","family":"Prismantiques","href":"bestiaire/prismantiques"},
+    {"title":"Tortivoire","family":"Prismantiques","href":"bestiaire/prismantiques"},
+    {"title":"Marbragon","family":"Prismantiques","href":"bestiaire/prismantiques"},
+    {"title":"Murhaine","family":"Thalassydres","href":"bestiaire/thalassydres"},
+    {"title":"Scorpioche","family":"Thalassydres","href":"bestiaire/thalassydres"},
+    {"title":"Reptikal","family":"Thalassydres","href":"bestiaire/thalassydres"},
+    {"title":"Dralamet","family":"Thalassydres","href":"bestiaire/thalassydres"},
     {"title":"Chef Flaqueux","family":"Flaqueux","href":"bestiaire/famille-flaqueux"},
     {"title":"Guerrier Flaqueux","family":"Flaqueux","href":"bestiaire/famille-flaqueux"},
     {"title":"Mama Flaqueuse","family":"Flaqueux","href":"bestiaire/famille-flaqueux"},
@@ -2311,12 +2367,12 @@ window.KROSMOZ_SEARCH_LINKS = [
   {"title":"La Claymomore","type":"Artefact - Objet","href":"artefacts/claymomore","summary":"La Claymomore est l’arme du terrible Cire Momore."},
   {"title":"Razielle","type":"Artefact - Objet","href":"artefacts/razielle","summary":"Cette épée a été bénie par les larmes de l’ange Raziel."},
   {"title":"L’Épée de la Reine des Voleurs","type":"Artefact - Objet","href":"artefacts/epee-reine-des-voleurs","summary":"Cette épée vivante appartient à la Reine des Voleurs, souveraine de Srambad."},
-  {"title":"Le Dofus Émeraude","type":"Artefact - Relique","href":"artefacts/dofus-emeraude","summary":"Le Dofus Émeraude est l’un des six Dofus primordiaux uniques du Krosmoz."},
-  {"title":"Le Dofus Ébène","type":"Artefact - Relique","href":"artefacts/dofus-ebene","summary":"Le Dofus Ébène est l’un des six Dofus primordiaux uniques du Krosmoz."},
-  {"title":"Le Dofus Ocre","type":"Artefact - Relique","href":"artefacts/dofus-ocre","summary":"Le Dofus Ocre est l’un des six Dofus primordiaux uniques du Krosmoz."},
-  {"title":"Le Dofus Pourpre","type":"Artefact - Relique","href":"artefacts/dofus-pourpre","summary":"Le Dofus Pourpre est l’un des six Dofus primordiaux uniques du Krosmoz."},
-  {"title":"Le Dofus Turquoise","type":"Artefact - Relique","href":"artefacts/dofus-turquoise","summary":"Le Dofus Turquoise est l’un des six Dofus primordiaux uniques du Krosmoz."},
-  {"title":"Le Dofus Ivoire","type":"Artefact - Relique","href":"artefacts/dofus-ivoire","summary":"Le Dofus Ivoire est l’un des six Dofus primordiaux uniques du Krosmoz."},
+  {"title":"Le Dofus Émeraude","type":"Artefact - Relique","href":"artefacts/dofus-emeraude","summary":"Le Dofus Émeraude est l’un des six Dofus primordiaux du Krosmoz."},
+  {"title":"Le Dofus Ébène","type":"Artefact - Relique","href":"artefacts/dofus-ebene","summary":"Le Dofus Ébène est l’un des six Dofus primordiaux du Krosmoz."},
+  {"title":"Le Dofus Ocre","type":"Artefact - Relique","href":"artefacts/dofus-ocre","summary":"Le Dofus Ocre est l’un des six Dofus primordiaux du Krosmoz."},
+  {"title":"Le Dofus Pourpre","type":"Artefact - Relique","href":"artefacts/dofus-pourpre","summary":"Le Dofus Pourpre est l’un des six Dofus primordiaux du Krosmoz."},
+  {"title":"Le Dofus Turquoise","type":"Artefact - Relique","href":"artefacts/dofus-turquoise","summary":"Le Dofus Turquoise est l’un des six Dofus primordiaux du Krosmoz."},
+  {"title":"Le Dofus Ivoire","type":"Artefact - Relique","href":"artefacts/dofus-ivoire","summary":"Le Dofus Ivoire est l’un des six Dofus primordiaux du Krosmoz."},
   {"title":"Le Dofus des Veilleurs","type":"Artefact - Relique","href":"artefacts/dofus-des-veilleurs","summary":"Dofus, le toucher ravive les souvenirs."},
   {"title":"Le Dokoko","type":"Artefact - Relique","href":"artefacts/dokoko","summary":"Le Dokoko est un faux Dofus issu de l’Île de Moon."},
   {"title":"Le Dofus des Glaces","type":"Artefact - Relique","href":"artefacts/dofus-des-glaces","summary":"Le Dofus des Glaces est un Dofus secondaire associé au froid et au temps, traditionnellement rattaché à Aguabrial sans être confondu avec le véritable Dofus Turquoise pr…"},
@@ -2328,6 +2384,7 @@ window.KROSMOZ_SEARCH_LINKS = [
   {"title":"Le Dorigami","type":"Artefact - Relique","href":"artefacts/dorigami","summary":"Le Dorigami, également connu sous le nom de Dofus de papier, est un Dofus issu du dragon Imagiro."},
   {"title":"Le Dofus Vulbis","type":"Artefact - Relique","href":"artefacts/dofus-vulbis","summary":"Le Dofus Vulbis est un Dofus pondu par la dragonne Tylezia à une époque reculée où les hommes vivaient encore dans le Village Primordial et élevaient des Dragœufs."},
   {"title":"Le Dofus Forgelave","type":"Artefact - Relique","href":"artefacts/dofus-forgelave","summary":"Le Dofus Forgelave est un authentique œuf de dragon connu pour la chaleur intense qu’il dégage en permanence."},
+  {"title":"Le Dofus de la Source","type":"Artefact - Relique","href":"artefacts/dofus-de-la-source","summary":"Le Dofus de la Source se reconnaît aux six couleurs de sa coquille."},
   {"title":"Dofus Abyssal","type":"Artefact - Relique","href":"artefacts/dofus-abyssal","summary":"Le Dofus Abyssal est un Dofus lié aux profondeurs marines de Sufokia."},
   {"title":"Dofus Nébuleux","type":"Artefact - Relique","href":"artefacts/dofus-nebuleux","summary":"Le Dofus Nébuleux est au centre d’une longue série de quêtes liées aux Dimensions Divines."},
   {"title":"Dofus Kaliptus","type":"Artefact - Relique","href":"artefacts/dofus-kaliptus","summary":"Le Dofus Kaliptus est un faux Dofus associé historiquement à Skeunk et à son repaire."},
@@ -2399,6 +2456,8 @@ window.KROSMOZ_SEARCH_LINKS = [
   {"title":"Dofus du Cauchemar","type":"Artefact - Relique","href":"artefacts/dofus-du-cauchemar","summary":"Le Dofus du Cauchemar est un Dofus associé aux récits développés autour des rêves, des cauchemars et des puissances qui agissent dans ces espaces."},
   {"title":"Bouclier du Captain Amakna","type":"Artefact - Objet","href":"artefacts/bouclier-du-captain-amakna","summary":"Le Bouclier du Captain Amakna est associé à Captain Amakna, héros masqué et défenseur emblématique d’Amakna."},
   {"title":"Un Kama","type":"Artefact - Objet","href":"artefacts/un-kama","summary":"Le Kama est la principale monnaie utilisée dans le Monde des Douze."},
+  {"title":"Miroir de Calip","type":"Artefact - Objet","href":"artefacts/miroir-de-calip","summary":"Le Miroir de Calip est une amulette de l’Île des Bellaphones qui porte le nom d’un aventurier et archiviste de renom."},
+  {"title":"Ceintush","type":"Artefact - Objet","href":"artefacts/ceintush","summary":"La Ceintush est une ceinture de l’Île des Bellaphones qui peut infléchir le destin de l’aventurier qui la porte."},
   {"title":"Perruque de Goultard","type":"Artefact - Objet","href":"artefacts/perruque-de-goultard","summary":"Cette relique reprend directement l’apparence de Goultard et renvoie au plus célèbre des Iops."},
   {"title":"Insigne des Mérydes","type":"Artefact - Objet","href":"artefacts/insigne-des-merydes","summary":"L’Insigne des Mérydes est directement lié aux Mérydes et au Bibliotemple."},
   {"title":"Armure du Disciple d’Otomaï","type":"Artefact - Objet","href":"artefacts/armure-du-disciple-d-otomai","summary":"Cette armure est associée aux quêtes de chasse du Disciple d’Otomaï."},
@@ -2492,7 +2551,7 @@ window.KROSMOZ_SEARCH_LINKS = [
   {"title":"Wakfu - Saison 4","type":"Œuvre","href":"pages/chronologies/oeuvre-detail?work=wakfu-saison-4","summary":"L'Ingloriom est en ruines, les dieux ont disparu, et les Nécromes menacent de consumer tout le Wakfu du Monde des Douze."},
   {"title":"Wakfu - Saison 5","type":"Œuvre","href":"pages/chronologies/oeuvre-detail?work=wakfu-saison-5","summary":"Yugo, Amalia et la Confrérie du Tofu affrontent le Comte Harebourg dans une ultime épreuve au cœur du Royaume Sadida."},
   {"title":"Wakfu - La Grande Vague","type":"Œuvre","href":"pages/chronologies/oeuvre-detail?work=wakfu-la-grande-vague","summary":"Yugo et Amalia, désormais souverains, doivent faire face à Grougalorasalar et à la puissance démesurée des Dofus."},
-  {"title":"Waven","type":"Œuvre","href":"pages/chronologies/oeuvre-detail?work=waven-jeu","summary":"Le RPG tactique WAVEN œuvre une nouvelle ère maritime du Monde des Douze."},
+  {"title":"Waven","type":"Œuvre","href":"pages/chronologies/oeuvre-detail?work=waven-jeu","summary":"Le RPG tactique WAVEN ouvre une nouvelle ère maritime dans le Monde des Douze."},
   {"title":"Savara","type":"Œuvre","href":"pages/chronologies/oeuvre-detail?work=savara","summary":"Jeu rogue-lite d'arènes orchestré par le Dieu Iop dans les profondeurs d'Iopabagar."},
   {"title":"Lance Dur","type":"Œuvre","href":"pages/chronologies/oeuvre-detail?work=lancedur","summary":"L'ultime aventure de Lance Dur, vieux héros marqué par Ereboria."},
   {"title":"Bestiale","type":"Œuvre","href":"pages/chronologies/oeuvre-detail?work=bestiale","summary":"Yrehn protège l'Élante, joyau d'une île oubliée, face à la convoitise de Karn."},
@@ -2575,6 +2634,22 @@ window.KROSMOZ_SEARCH_LINKS = [
   {"title":"Le passage vers la Source","type":"Chronique","href":"pages/personnages/joris-jurgen?bio=complete&chronique=le-passage-vers-la-source","summary":"DOFUS, Retour aux Sources"},
   {"title":"Les ruines de la Source","type":"Chronique","href":"pages/personnages/joris-jurgen?bio=complete&chronique=les-ruines-de-la-source","summary":"DOFUS, Open Source"},
   {"title":"Les souvenirs de Tiama","type":"Chronique","href":"pages/personnages/joris-jurgen?bio=complete&chronique=les-souvenirs-de-tiama","summary":"DOFUS, La Bellaphone endormie"},
+  {"title":"Le feu de Guira","type":"Chronique","href":"pages/personnages/joris-jurgen?bio=complete&chronique=le-feu-de-guira","summary":"DOFUS, La fureur de la protectrice"},
+  {"title":"Les six pensées d’Elil","type":"Chronique","href":"pages/personnages/joris-jurgen?bio=complete&chronique=les-six-pensees-delil","summary":"DOFUS, Un vent de liberté"},
+  {"title":"Le médaillon du Champion","type":"Chronique","href":"pages/personnages/joris-jurgen?bio=complete&chronique=le-medaillon-du-champion","summary":"DOFUS, En quête de ses racines"},
+  {"title":"Six fleurs pour les morts","type":"Chronique","href":"pages/personnages/joris-jurgen?bio=complete&chronique=six-fleurs-pour-les-morts","summary":"DOFUS, Les fleurs du mal"},
+  {"title":"La mélodie d’Utu","type":"Chronique","href":"pages/personnages/joris-jurgen?bio=complete&chronique=la-melodie-dutu","summary":"DOFUS, La justice est aveugle"},
+  {"title":"Les trois fresques de Tiama","type":"Chronique","href":"pages/personnages/joris-jurgen?bio=complete&chronique=les-trois-fresques-de-tiama","summary":"DOFUS, La mémoire de l’eau"},
+  {"title":"L’œuf aux six couleurs","type":"Chronique","href":"pages/personnages/joris-jurgen?bio=complete&chronique=loeuf-aux-six-couleurs","summary":"DOFUS, Le nouveau gardien"},
+  {"title":"Le livre des six dragons","type":"Chronique","href":"pages/personnages/dardondakal?bio=complete&chronique=le-livre-des-six-dragons","summary":"DOFUS, Dévotion aux dragons primordiaux"},
+  {"title":"Les quatre missions de Patt","type":"Chronique","href":"pages/personnages/dardondakal?bio=complete&chronique=les-quatre-missions-de-patt","summary":"DOFUS, Patt patrouille"},
+  {"title":"Les leçons de Guira","type":"Chronique","href":"pages/personnages/dardondakal?bio=complete&chronique=les-lecons-de-guira","summary":"DOFUS, Chasse au Dopeul Bellaphone"},
+  {"title":"Les charrettes du grand pont","type":"Chronique","href":"pages/personnages/zabel-sheran-sharm?bio=complete&chronique=les-charrettes-du-grand-pont","summary":"DOFUS, Histoire de Zabelle, chapitre 7 - Une terre, une reine"},
+  {"title":"Le refuge des Chachas noirs","type":"Chronique","href":"pages/personnages/zabel-sheran-sharm?bio=complete&chronique=le-refuge-des-chachas-noirs","summary":"DOFUS, Histoire de Zabelle, chapitre 8 - La peste soit des chachas noirs !"},
+  {"title":"Le chevalier et le lac de lumière","type":"Chronique","href":"pages/personnages/zabel-sheran-sharm?bio=complete&chronique=le-chevalier-et-le-lac-de-lumiere","summary":"DOFUS, Histoire de Zabelle, chapitre 9 - D’ombre et de lumière"},
+  {"title":"Le chant des trois sœurs","type":"Chronique","href":"pages/personnages/soeurs-bellaphones?bio=complete&chronique=le-chant-des-trois-soeurs","summary":"WAKFU, Île des Bellaphones - Prologue"},
+  {"title":"Un câlin pour le Krala","type":"Chronique","href":"pages/personnages/soeurs-bellaphones?bio=complete&chronique=un-calin-pour-le-krala","summary":"WAKFU, Ancien sentier"},
+  {"title":"La plume et les six esprits","type":"Chronique","href":"pages/personnages/soeurs-bellaphones?bio=complete&chronique=la-plume-et-les-six-esprits","summary":"WAKFU, Les secrets des Bellaphones"},
   {"title":"Un refuge dans le rêve","type":"Chronique","href":"pages/personnages/terrakourial?bio=complete&chronique=un-refuge-dans-le-reve","summary":"DOFUS, La bête au bois dormant"},
   {"title":"Le faux Gein","type":"Chronique","href":"pages/personnages/gein?bio=complete&chronique=le-faux-gein","summary":"DOFUS, S’emparer des commandes"},
   {"title":"Le prix du silence","type":"Chronique","href":"pages/personnages/gein?bio=complete&chronique=le-prix-du-silence","summary":"DOFUS, Secret de fabrication"},
@@ -2605,7 +2680,7 @@ window.KROSMOZ_SEARCH_LINKS = [
   {"title":"Bannissement de la Grande Déesse","type":"Histoire","href":"pages/histoire/histoire-bannissement-grande-deesse","summary":"Découvrez le bannissement de la Grande Déesse Eliatrope, sa condamnation par les Dieux, sa captivité dans le Nécromonde et ses conséquences.","aliases":["Bannissement de la Grande Déesse Eliatrope"]},
   {"title":"Bestiale","type":"Histoire","href":"pages/histoire/histoire-bestiale","summary":"Découvrez Bestiale : Yrehn, gardienne de la dernière Élante, affronte le chasseur Karn et sa propre sœur Nimoda, prête à sacrifier la créature pour sauver son fils."},
   {"title":"Bolgrot, premier détenteur des 6 Dofus","type":"Histoire","href":"pages/histoire/histoire-bolgrot-premier-detenteur-6-dofus","summary":"Découvrez Bolgrot, premier être connu à avoir réuni les six Dofus Primordiaux, et le combat fatal contre Rykke Errel en l’an 130.","aliases":["Naissance de Bolgrot","Chute de Bolgrot"]},
-  {"title":"Chaos d'Ogrest","type":"Histoire","href":"pages/histoire/histoire-chaos-ogrest","summary":"Découvrez le Chaos d’Ogrest, cataclysme de l’an 789 provoqué par la réunion des six Dofus Primordiaux et les larmes d’Ogrest au sommet du Zinit.","aliases":["Le Chaos d'Ogrest","Ogrest réunit les six Dofus Primordiaux"]},
+  {"title":"Chaos d'Ogrest","type":"Histoire","href":"pages/histoire/histoire-chaos-ogrest","summary":"En 789, Ogrest terrasse les Bellaphones et réunit les six Dofus Primordiaux. Du sommet du Mont Zinit, ses larmes engloutissent les terres du Monde des Douze.","aliases":["Le Chaos d'Ogrest","Ogrest réunit les six Dofus Primordiaux"]},
   {"title":"Le Cornu Mollu","type":"Histoire","href":"pages/histoire/histoire-cornu-mollu","summary":"Découvrez l'histoire du Cornu Mollu, le Rejeton Divin né de l'union interdite entre Iop et Lacrima, vaincu par les Gardiens des six Dofus Primordiaux."},
   {"title":"Djaul & Frigost","type":"Histoire","href":"pages/histoire/histoire-djaul-condamne-frigost-au-gel","summary":"Découvrez comment la Clepsydre du Comte Harebourg, alimentée par le Dofus des Glaces, provoqua la colère de Djaul et plongea Frigost dans l’hiver.","aliases":["Djaul et Frigost"]},
   {"title":"L'Ère du Waven","type":"Histoire","href":"pages/histoire/histoire-ere-du-waven","summary":"Découvrez l’Ère du Waven, période postérieure au chaos d’Ogrest où les peuples du Krosmoz survivent entre fragments, archipels et nouveaux conflits.","aliases":["Ère de Waven"]},
@@ -2613,7 +2688,7 @@ window.KROSMOZ_SEARCH_LINKS = [
   {"title":"Incarnam & Externam","type":"Histoire","href":"pages/histoire/histoire-incarnam-externam","summary":"Découvrez Incarnam et Externam, les deux seuils du cycle des âmes dans le Krosmoz, entre incarnation, mort, Wakfu et Stasis.","aliases":["Incarnam et Externam"]},
   {"title":"Histoire du Krosmoz","type":"Histoire","href":"pages/histoire/histoire-krosmoz","summary":"Lisez l'histoire du Krosmoz, de l'âge primitif aux ères de Dofus, Wakfu et Waven.","aliases":["L'histoire du Krosmoz"]},
   {"title":"La Grande Vague","type":"Histoire","href":"pages/histoire/histoire-la-grande-vague","summary":"Découvrez la Grande Vague, le cataclysme qui engloutit une nouvelle partie du Monde des Douze et ouvre la voie à l’Ère de Waven.","aliases":["La Grande Vague, le cataclysme"]},
-  {"title":"La Source","type":"Histoire","href":"pages/histoire/histoire-la-source","summary":"Découvrez La Source, lieu où les Dieux réunissent les six Dofus Primordiaux pour rendre la vie au futur Monde des Douze.","aliases":["La Source, renaissance du futur Monde des Douze"]},
+  {"title":"La Source","type":"Histoire","href":"pages/histoire/histoire-la-source","summary":"La Source voit renaître le Monde des Douze et s’éveiller les premières Bellaphones. Bien après le déluge de Tiama, les dragons désignent un nouveau gardien.","aliases":["La Source, renaissance du futur Monde des Douze"]},
   {"title":"Lance Dur","type":"Histoire","href":"pages/histoire/histoire-lancedur","summary":"Découvrez Lance Dur : l'ultime aventure de Lance Dur, vieux héros qui reprend sa lance pour sauver sa petite-fille et affronter une dernière fois Cire Momore."},
   {"title":"Le monde des 10 devient le monde des 12","type":"Histoire","href":"pages/histoire/histoire-monde-des-10-devient-monde-des-12","summary":"Découvrez comment le Monde des Dix devient le Monde des Douze avec l’ascension de Sacrieur puis de Pandawa au Panthéon de l’Inglorium.","aliases":["Sacrieur rejoint l'Inglorium","Pandawa rejoint l'Inglorium"]},
   {"title":"Le Nécromonde","type":"Histoire","href":"pages/histoire/histoire-necromonde","summary":"Découvrez le Nécromonde, planète mourante vidée de son Wakfu, royaume de Toross Mordal et prison de la Grande Déesse Eliatrope.","aliases":["Naissance du Nécromonde"]},
@@ -2625,9 +2700,9 @@ window.KROSMOZ_SEARCH_LINKS = [
   {"title":"Le retour du Comte Harebourg et l'Eliacube","type":"Histoire","href":"pages/histoire/histoire-retour-comte-harebourg-eliacube","summary":"Découvrez le retour du Comte Harebourg, sa fusion avec l’Eliacube, la montée en puissance de Frigost et la menace pesant sur Yugo et Amalia.","aliases":["Retour du Comte Harebourg, saison 5"]},
   {"title":"Retour des Eliatropes","type":"Histoire","href":"pages/histoire/histoire-retour-des-eliatropes","summary":"Découvrez le retour des Eliatropes durant l’Ère du Wakfu, de la réincarnation de Yugo et Adamaï à la découverte d’Emrub.","aliases":["Retour des Eliatropes, saison 1","Retour des Eliatropes, saison 2"]},
   {"title":"La Seconde Danse","type":"Histoire","href":"pages/histoire/histoire-seconde-danse-naissance-eliatropes","summary":"Découvrez la Seconde Danse, l’union de la Grande Déesse Eliatrope et du Grand Dragon ayant donné naissance aux six Dofus Eliatropes.","aliases":["La Seconde Danse : Naissance des Eliatropes","Seconde Danse, naissance des Eliatropes"]},
-  {"title":"Les Amaknéens","type":"Groupe","href":"pages/groupes/amakneens-biographie","summary":"Biographie des Amaknéens, habitants d’Amakna et héritiers de ses terres fertiles et de ses traditions rurales."},
+  {"title":"Les Amaknéens","type":"Groupe","href":"pages/groupes/amakneens-biographie","summary":"Histoire des Amaknéens, de leurs traditions rurales à l’exode provoqué par la pestemort sous le règne de Zabelle et aux bouleversements du Chaos d’Ogrest."},
   {"title":"Bestiale","type":"Groupe","href":"pages/groupes/bestiale-biographie","summary":"Biographie de Bestiale, l'histoire de Yrehn, Nimoda, Karn et de l’Élante dans le Monde d’Après."},
-  {"title":"Dragons Primordiaux","type":"Groupe","href":"pages/groupes/dragons-primordiaux-biographie","summary":"Origine des Dragons Primordiaux : les Dofus créés par le Grand Dragon, ses enfants du Monde des Douze, Rotalström et ses potentiels frères du Nécromonde."},
+  {"title":"Dragons Primordiaux","type":"Groupe","href":"pages/groupes/dragons-primordiaux-biographie","summary":"De la naissance des six lignées bellaphones au choix du gardien de la Source, les Dragons Primordiaux lient leur destin à celui du Monde des Douze."},
   {"title":"Famille Percedal","type":"Groupe","href":"pages/groupes/famille-percedal-biographie","summary":"Biographie de la famille Percedal et de ses héritiers."},
   {"title":"Famille Sheran Sharm","type":"Groupe","href":"pages/groupes/famille-sheran-sharm-biographie","summary":"Biographie de la famille Sheran Sharm, dynastie royale du Royaume Sadida."},
   {"title":"Les Frigostiens","type":"Groupe","href":"pages/groupes/frigostiens-biographie","summary":"Biographie des Frigostiens, habitants de Frigost marqués par le froid éternel et l’isolement."},
@@ -2986,27 +3061,29 @@ window.KROSMOZ_SEARCH_LINKS = [
   {"title":"Bilbyza","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Fbilbyza%2Fbilbyza.webp","summary":"Région · Bilbyza","keywords":"image illustration"},
   {"title":"Bonta","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Fbonta%2Fbonta.webp","summary":"Région · Bonta","keywords":"image illustration"},
   {"title":"Brâkmar","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Fbrakmar%2Fbrakmar.webp","summary":"Région · Brâkmar","keywords":"image illustration"},
-  {"title":"Brâkmar - Arene","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Fbrakmar%2Fbrakmar-arene.webp","summary":"Région · Brâkmar - Arene","keywords":"image illustration"},
+  {"title":"Brâkmar - Arène","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Fbrakmar%2Fbrakmar-arene.webp","summary":"Région · Brâkmar - Arène","keywords":"image illustration"},
   {"title":"Brâkmar - Rues","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Fbrakmar%2Fbrakmar-rues.webp","summary":"Région · Brâkmar - Rues","keywords":"image illustration"},
   {"title":"Crocuzko","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Fcrocuzko%2Fcrocuzko.webp","summary":"Région · Crocuzko","keywords":"image illustration"},
   {"title":"Dimension Obscure","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Fdimension-obscure%2Fdimension-obscure.webp","summary":"Région · Dimension Obscure","keywords":"image illustration"},
   {"title":"Domaine Sauvage","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Fdomaine-sauvage%2Fdomaine-sauvage.webp","summary":"Région · Domaine Sauvage","keywords":"image illustration"},
-  {"title":"Ecaflipus","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Fecaflipus%2Fecaflipus.webp","summary":"Région · Ecaflipus","keywords":"image illustration"},
+  {"title":"Écaflipus","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Fecaflipus%2Fecaflipus.webp","summary":"Région · Écaflipus","keywords":"image illustration"},
   {"title":"Enutrosor","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Fenutrosor%2Fenutrosor.webp","summary":"Région · Enutrosor","keywords":"image illustration"},
   {"title":"Ereboria","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Fereboria%2Fereboria.webp","summary":"Région · Ereboria","keywords":"image illustration"},
-  {"title":"Ether","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Fether%2Fether.webp","summary":"Région · Ether","keywords":"image illustration"},
+  {"title":"Éther","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Fether%2Fether.webp","summary":"Région · Éther","keywords":"image illustration"},
   {"title":"Externam","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Fexternam%2Fexternam.webp","summary":"Région · Externam","keywords":"image illustration"},
   {"title":"Foire du Trool","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Ffoire-du-trool%2Ffoire-du-trool.webp","summary":"Région · Foire du Trool","keywords":"image illustration"},
   {"title":"Frigost","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Ffrigost%2Ffrigost.webp","summary":"Région · Frigost","keywords":"image illustration"},
-  {"title":"Frigost - Chateau du Comte Harebourg","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Ffrigost%2Fsous-zone%2Fchateau-du-comte-harebourg.webp","summary":"Région · Frigost - Chateau du Comte Harebourg","keywords":"image illustration"},
+  {"title":"Frigost - Château du Comte Harebourg","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Ffrigost%2Fsous-zone%2Fchateau-du-comte-harebourg.webp","summary":"Région · Frigost - Château du Comte Harebourg","keywords":"image illustration"},
   {"title":"Frigost - la Bourgade","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Ffrigost%2Fsous-zone%2Fla-bourgade.webp","summary":"Région · Frigost - la Bourgade","keywords":"image illustration"},
-  {"title":"Frigost - Sakai","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Ffrigost%2Fsous-zone%2Fsakai.webp","summary":"Région · Frigost - Sakai","keywords":"image illustration"},
+  {"title":"Frigost - Sakaï","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Ffrigost%2Fsous-zone%2Fsakai.webp","summary":"Région · Frigost - Sakaï","keywords":"image illustration"},
   {"title":"Frigost - Village Enseveli","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Ffrigost%2Fsous-zone%2Fvillage-enseveli.webp","summary":"Région · Frigost - Village Enseveli","keywords":"image illustration"},
   {"title":"Hormonde","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Fhormonde%2Fhormonde.webp","summary":"Région · Hormonde","keywords":"image illustration"},
   {"title":"Île aux Moines","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2File-aux-moines%2File-aux-moines.webp","summary":"Région · Île aux Moines","keywords":"image illustration"},
-  {"title":"Ile de Moon","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2File-de-moon.webp","summary":"Région · Ile de Moon","keywords":"image illustration"},
+  {"title":"Île de Moon","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2File-de-moon.webp","summary":"Région · Île de Moon","keywords":"image illustration"},
   {"title":"Île de Nowel","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2File-nowel%2File-nowel.webp","summary":"Région · Île de Nowel","keywords":"image illustration"},
   {"title":"Île de Rok","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2File-de-rok%2File-de-rok.webp","summary":"Région · Île de Rok","keywords":"image illustration"},
+  {"title":"La Source","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2Fla-source%2Fla-source.webp","summary":"Région · La Source","keywords":"image illustration"},
+  {"title":"Île des Bellaphones","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2File-des-bellaphones%2File-des-bellaphones.webp","summary":"Région · Île des Bellaphones","keywords":"image illustration"},
   {"title":"Île des Brumes","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2File-des-brumes%2File-des-brumes.webp","summary":"Région · Île des Brumes","keywords":"image illustration"},
   {"title":"Île des Wabbits","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2File-wabbits%2File-wabbits.webp","summary":"Région · Île des Wabbits","keywords":"image illustration"},
   {"title":"Île d'Otomaï","type":"Galerie - Bannière","href":"pages/media/galerie?image=assets%2Fregions%2File-otomai%2File-otomai.webp","summary":"Région · Île d'Otomaï","keywords":"image illustration"},
@@ -3300,16 +3377,17 @@ window.KROSMOZ_SEARCH_DATA = [
 {"title":"Tendynite","type":"Personnage","href":"pages/personnages/tendynite","summary":"Tendynite commente les matchs de Boufbowl de Brâkmar aux côtés de son frère Jactance Alamogorda.","keywords":"Tendynite Le commentateur de Brâkmar Tendynite Jactance Alamogorda commentateur Boufbowl Brakmar Non précisée Milieu du Boufbowl Wakfu"},
 {"title":"Les Pantins de Nox","type":"Personnage","href":"pages/personnages/pantins-de-nox","summary":"Marama, Frisco et Tartufo sont les trois pantins de Nox : un Féca, un Crâ et un Sacrieur dont les techniques se complètent au combat.","keywords":"Les Pantins de Nox Marama, Frisco et Tartufo Marama Frisco Tartufo momies Nox Grougaloragran Feca Cra Sacrieur Féca · Crâ · Sacrieur Armée de Nox Wakfu"},
 {"title":"Gonard","type":"Personnage","href":"pages/personnages/gonard","summary":"Gonard, génie absorbant de Wakfu, dévore les kamas de Ruel Stroud. Les pièces en chocolat de Xav permettent de le vaincre.","keywords":"Gonard génie absorbant héraut cambrioleur or kamas chocolat Ruel Stroud Yugo Xav le Boulanger Wakfu Le sac de Ruel Les Monstres"},
-{"title": "Béchamel", "type": "Personnage", "href": "pages/personnages/bechamel", "summary": "Béchamel, surnommée Bécha par Welsh, est son amie d’enfance à Brassica. Réfugiée après le passage des troupes de Zabel, elle décide de le soutenir.", "keywords": "Béchamel Marchande de Brassica et amie de Welsh Welsh Shedar Bécha Becha Bechamel écaflip"},
+{"title": "Béchamel", "type": "Personnage", "href": "pages/personnages/bechamel", "summary": "Béchamel, surnommée Bécha par Welsh, est son amie d’enfance à Brassica. Réfugiée après le passage des troupes de Zabel, elle décide de le soutenir.", "keywords": "Béchamel Marchande de Brassica et amie de Welsh Welsh Shedar Bécha Becha Bechamel écaflip Les Ecaflips Habitants de Brassica"},
 {"title": "Shedar Sheran Sharm", "type": "Personnage", "href": "pages/personnages/shedar-sheran-sharm", "summary": "Shedar Sheran Sharm, fils de Zabel et prince de Bonta, reçoit une vision de Dardondakal avant de poursuivre son cousin Welsh avec Sipho.", "keywords": "Shedar Sheran Sharm Prince de Bonta Welsh Shedar Zabel Sipho Dofus Émeraude"},
-{"title": "Welsh Sheran Sharm", "type": "Personnage", "href": "pages/personnages/welsh-sheran-sharm", "summary": "Welsh Sheran Sharm, fils de Canelle et d’Annette, grandit auprès de Marmiton à Brassica avant de découvrir son héritage et la menace de sa tante Zabel.", "keywords": "Welsh Sheran Sharm héritier Bonta Canelle Annette Marmiton Brassica Mou Dofus Ivoire"},
+{"title": "Welsh Sheran Sharm", "type": "Personnage", "href": "pages/personnages/welsh-sheran-sharm", "summary": "Welsh Sheran Sharm, fils de Canelle et d’Annette, grandit auprès de Marmiton à Brassica avant de découvrir son héritage et la menace de sa tante Zabel.", "keywords": "Welsh Sheran Sharm héritier Bonta Canelle Annette Marmiton Brassica Mou Dofus Ivoire Famille Sheran Sharm Habitants de Brassica"},
 {"title": "Annette Sheran Sharm", "type": "Personnage", "href": "pages/personnages/annette-sheran-sharm", "summary": "Annette Sheran Sharm, Bellaphone, reine de Bonta et épouse de Canelle, confie leur fils Welsh à Joris avant de mourir dans Welsh & Shedar.", "keywords": "Annette Anette Sheran Sharm Bellaphone reine Bonta épouse Canelle mère Welsh Joris"},
 {"title": "Barak Zar", "type": "Personnage", "href": "pages/personnages/barak-zar", "summary": "Barak Zar, souverain Ouginak et demi-dieu, est le gardien du Dofus Pourpre que Zabel Sheran Sharm lui arrache dans Welsh & Shedar.", "keywords": "Barak Zar Ouginak demi-dieu gardien Dofus Pourpre Welsh Shedar Zabel Grivas"},
 {"title": "Brassica", "type": "Région", "href": "pages/regions/brassica", "summary": "Brassica, village rural du Monde des Douze, est le foyer de Welsh, Marmiton et Mou. Son marché et son histoire sont liés aux luttes pour le trône de Bonta.", "keywords": "Brassica village Monde des Douze Welsh Shedar Marmiton Mou marché Grimalkine Zabelle"},
-{"title": "Mou", "type": "Personnage", "href": "pages/personnages/mou", "summary": "Mou est le chacha de Welsh, élevé à Brassica auprès de Marmiton. Gourmand et facétieux, il veille sur le garçon depuis sa naissance dans Welsh & Shedar.", "keywords": "Mou chacha chat Welsh Shedar Marmiton Brassica Asalar Les Ecaflips"},
+{"title": "Mou", "type": "Personnage", "href": "pages/personnages/mou", "summary": "Mou est le chacha de Welsh, élevé à Brassica auprès de Marmiton. Gourmand et facétieux, il veille sur le garçon depuis sa naissance dans Welsh & Shedar.", "keywords": "Mou chacha chat Welsh Shedar Marmiton Brassica Asalar Les Ecaflips Habitants de Brassica"},
 {"title": "Canelle Sheran Sharm", "type": "Personnage", "href": "pages/personnages/canelle-sheran-sharm", "summary": "Canelle Sheran Sharm, Huppermage, roi de Bonta et gardien du Dofus Ivoire, est le frère jumeau de Zabel, l’époux d’Annette et le père de Welsh.", "keywords": "Canelle Sheran Sharm Huppermage famille roi Bonta Dofus Ivoire Annette Welsh Zabel"},
-{"title": "Zabel Sheran Sharm", "type": "Personnage", "href": "pages/personnages/zabel-sheran-sharm", "summary": "Zabel Sheran Sharm, Huppermage et Reine Noire de Welsh & Shedar, est la gardienne du Dofus Ébène, la sœur de Canelle et la mère du prince Shedar.", "keywords": "Zabel Zabelle Sheran Sharm Huppermage famille Reine Noire Canelle Shedar Welsh Dofus Ébène Asalar"},
-{"title": "Marmiton", "type": "Personnage", "href": "pages/personnages/marmiton", "summary": "Marmiton, Iop et cuisinière de Brassica, a élevé Welsh comme son fils. Elle affronte Asalar pour le protéger dans Welsh & Shedar.", "keywords": "Marmiton cuisinière Brassica Welsh Shedar iop générale mère adoptive"},
+{"title": "Zabel Sheran Sharm", "type": "Personnage", "href": "pages/personnages/zabel-sheran-sharm", "summary": "Zabel Sheran Sharm, dite Zabelle, règne sur Bonta et Amakna. Gardienne du Dofus Ébène, la Reine Noire élève son neveu Shedar et redoute le retour de Welsh.", "keywords": "Zabel Zabelle Sheran Sharm Huppermage famille Reine Noire Canelle Shedar Welsh Dofus Ébène Asalar Titevile pestemort Bonta Amakna"},
+{"title": "Marmiton", "type": "Personnage", "href": "pages/personnages/marmiton", "summary": "Marmiton, Iop et cuisinière de Brassica, a élevé Welsh comme son fils. Elle affronte Asalar pour le protéger dans Welsh & Shedar.", "keywords": "Marmiton cuisinière Brassica Welsh Shedar iop générale mère adoptive Les Iops Habitants de Brassica"},
+  {"title": "Sœurs Bellaphones", "type": "Personnage", "href": "pages/personnages/soeurs-bellaphones", "summary": "Églantine, Hellébore et Ipomée envoûtent les voyageurs sur l’Île des Bellaphones. Leur chant prend au piège jusqu’aux membres de la Confrérie du Tofu.", "keywords": "Sœurs Soeurs Bellaphones Églantine Hellébore Ipomée Eglantine Hellebore Ipomee Île des Bellaphones harpe chant Hominideux Volubilis Confrérie du Tofu Wakfu (Jeux) Wakfu la série"},
   {"title": "Sœurs Grimalkine", "type": "Personnage", "href": "pages/personnages/soeurs-grimalkine", "summary": "Deux puissantes Huppermages, anciennes gardes du corps du roi de Bonta, usurpatrices des trônes de Bonta et d’Amakna et membres de la Fratrie des Oubliés.", "keywords": "soeurs sœurs grimalkine huppermage fratrie des oublies bonta amakna jahash julith zabel canelle turquoise pourpre"},
   {
     "title": "À propos du site",
@@ -3406,15 +3484,15 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Amakna",
     "type": "Région",
     "href": "pages/regions/amakna",
-    "summary": "Amakna est l'une des grandes terres historiques du Monde des Douze. Ses plaines, ses forêts et son château en font un territoire central, lié autant aux récits royaux qu'aux premières aventures des héros du Krosmoz.",
-    "keywords": "Amakna amakna Amakna Personnages de la région déesse feca déesse de la protection feca dieu wakfu la série, dofus FÉCA Dieu Wakfu la série||Dofus ogrest porteur des dofus primordiaux ogre ennemis dofus, wakfu la série OGRE Ennemis Dofus||Wakfu la série yugo cœur de la confrérie eliatrope confrérie du tofu, eliatrope primordial wakfu la série ELIATROPE Confrérie du Tofu||Eliatrope primordial Wakfu la série alibert pere adoptif de yugo enutrof héros wakfu la série ENUTROF Héros Wakfu la série"
+    "summary": "Amakna, cœur agricole du Monde des Douze, est connue pour ses plaines et ses élevages de Bouftous. La pestemort y provoque un exode au milieu des années 420.",
+    "keywords": "Amakna amakna Amakna Personnages de la région déesse feca déesse de la protection feca dieu wakfu la série, dofus FÉCA Dieu Wakfu la série||Dofus ogrest porteur des dofus primordiaux ogre ennemis dofus, wakfu la série OGRE Ennemis Dofus||Wakfu la série yugo cœur de la confrérie eliatrope confrérie du tofu, eliatrope primordial wakfu la série ELIATROPE Confrérie du Tofu||Eliatrope primordial Wakfu la série alibert pere adoptif de yugo enutrof héros wakfu la série ENUTROF Héros Wakfu la série pestemort Zabelle exode villages Bouftous"
   },
   {
     "title": "Amakna",
     "type": "Région",
     "href": "pages/regions/amakna-biographie",
-    "summary": "Amakna est l'une des grandes terres historiques du Monde des Douze. Ses plaines, ses forêts et son château en font un territoire central, lié autant aux récits royaux qu'aux premières aventures des héros du Krosmoz.",
-    "keywords": "Amakna amakna biographie Amakna"
+    "summary": "Des villages d’Amakna frappés par la pestemort au règne d’Allister, puis à la reconstruction du pays après le Chaos d’Ogrest.",
+    "keywords": "Amakna amakna biographie Amakna Amakna Zabelle Titevile pestemort Chachas noirs cimetières exode Bonta"
   },
   {
     "title": "Amalia Sheran Sharm",
@@ -3686,15 +3764,15 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Bonta",
     "type": "Région",
     "href": "pages/regions/bonta",
-    "summary": "Bonta, surnommée la Cité Lumineuse, est l’une des plus grandes puissances du Monde des Douze et l’éternelle rivale de Brâkmar. Fondée en l’an 25 sous l’impulsion des protecteurs Jiva, Pouchecot et Ménalt afin de contrer...",
-    "keywords": "Bonta bonta Bonta Personnages de la région dieu xelor dieu du temps xelor dieu wakfu la série, dofus XÉLOR Dieu Wakfu la série||Dofus dark vlad la face sombre de goultard iop fratrie, demi-dieu dofus, wakfu la série Iop Fratrie||Demi-dieu Dofus||Wakfu la série jahash jurgen pere de joris huppermage héros, mythe & légende dofus, dofus le film Huppermage Héros||Mythe & légende Dofus||Dofus le film jiva protectrice de javian gardien des mois bontarien protecteur wakfu la série, dofus Gardien des mois Bontarien||Protecteur Wakfu la série||Dofus ilyzaelle championne de jiva sentinelle d externam forgelance bontarien dofus Forgelance Bontarien Dofus"
+    "summary": "Bonta, la cité blanche des plaines de Cania, est la rivale de Brâkmar. Sous le règne de Zabelle, les marchands se pressent sur son grand pont.",
+    "keywords": "Bonta bonta Bonta Personnages de la région dieu xelor dieu du temps xelor dieu wakfu la série, dofus XÉLOR Dieu Wakfu la série||Dofus dark vlad la face sombre de goultard iop fratrie, demi-dieu dofus, wakfu la série Iop Fratrie||Demi-dieu Dofus||Wakfu la série jahash jurgen pere de joris huppermage héros, mythe & légende dofus, dofus le film Huppermage Héros||Mythe & légende Dofus||Dofus le film jiva protectrice de javian gardien des mois bontarien protecteur wakfu la série, dofus Gardien des mois Bontarien||Protecteur Wakfu la série||Dofus ilyzaelle championne de jiva sentinelle d externam forgelance bontarien dofus Forgelance Bontarien Dofus Zabelle Zabel Sheran Sharm commerce grand pont Plaines Rocheuses kobalte"
   },
   {
     "title": "Bonta",
     "type": "Région",
     "href": "pages/regions/bonta-biographie",
-    "summary": "Bonta, surnommée la Cité Lumineuse, est l’une des plus grandes puissances du Monde des Douze et l’éternelle rivale de Brâkmar. Fondée en l’an 25 sous l’impulsion des protecteurs Jiva, Pouchecot et Ménalt afin de contrer...",
-    "keywords": "Bonta bonta biographie Bonta"
+    "summary": "L’histoire de Bonta va de la rivalité avec Brâkmar à la prospérité sous Zabelle, qui ferme les frontières du royaume face à la pestemort.",
+    "keywords": "Bonta bonta biographie Bonta Zabel Sheran Sharm Titevile Zabelle récoltes 420 424 kobalte pestemort Amakna"
   },
   {
     "title": "Bordegann",
@@ -4845,6 +4923,34 @@ window.KROSMOZ_SEARCH_DATA = [
     "keywords": "Île de Rok ile de rok biographie Île de Rok"
   },
   {
+    "title": "La Source",
+    "type": "Région",
+    "href": "pages/regions/la-source",
+    "summary": "Au cœur de la Source, six rivières de Wakfu rejoignent le Lac Originel. Les ruines de l’île racontent l’histoire des Bellaphones et de leur gardien, Zuhul.",
+    "keywords": "la source île des dragons lac originel temple des Bellaphones Tiama Zuhul Dofus"
+  },
+  {
+    "title": "La Source",
+    "type": "Région",
+    "href": "pages/regions/la-source-biographie",
+    "summary": "Du Lac Originel aux Profondeurs Turquoise, découvrez les six territoires de la Source, le temple des Bellaphones et le rôle des cinq barrages.",
+    "keywords": "la source île des dragons lac originel temple des Bellaphones Tiama Zuhul Dofus biographie"
+  },
+  {
+    "title": "Île des Bellaphones",
+    "type": "Région",
+    "href": "pages/regions/ile-des-bellaphones",
+    "summary": "Au large de Havreport, l’Île des Bellaphones abrite la Tripisylve, la Tourbière hanchantée et un sanctuaire caché au-dessus des nuages.",
+    "keywords": "île des bellaphones ile des bellaphones WAKFU Tripisylve Khaang Tourbière hanchantée Volubilis Havreport sanctuaire céleste"
+  },
+  {
+    "title": "Île des Bellaphones",
+    "type": "Région",
+    "href": "pages/regions/ile-des-bellaphones-biographie",
+    "summary": "Du port de Sufokia au sanctuaire céleste, suivez le chemin de Volubilis et découvrez les trois sœurs qui ont ensorcelé la Confrérie du Tofu.",
+    "keywords": "île des bellaphones ile des bellaphones WAKFU Tripisylve Khaang Tourbière hanchantée Volubilis Havreport sanctuaire céleste biographie"
+  },
+  {
     "title": "Île des Brumes",
     "type": "Région",
     "href": "pages/regions/ile-des-brumes",
@@ -5080,7 +5186,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/khan-karkass",
     "summary": "Découvrez Khan Karkass, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Khan Karkass khan karkass Khan Karkass Fiche personnage"
+    "keywords": "Khan Karkass khan karkass Khan Karkass Fiche personnage Les Iops Milieu du Boufbowl"
   },
   {
     "title": "Khelebragon",
@@ -5142,8 +5248,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "L'Âge des Dofus",
     "type": "Histoire",
     "href": "pages/histoire/histoire-age-des-dofus",
-    "summary": "Suivez les grands événements du Krosmoz à travers Âge des Dofus.",
-    "keywords": "L'Âge des Dofus histoire age des dofus L'Âge des Dofus Repère"
+    "summary": "L’Âge des Dofus voit naître les premières lignées bellaphones à la Source et les grandes nations du Monde des Douze, avant le Chaos d’Ogrest.",
+    "keywords": "L'Âge des Dofus histoire age des dofus L'Âge des Dofus La Source Sari de Tiama Dragons Primordiaux Bellaphones lignées Bonta Amakna Ogrest"
   },
   {
     "title": "L’Armée des Morts-Croisés",
@@ -5170,8 +5276,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "L'Ère du Wakfu",
     "type": "Histoire",
     "href": "pages/histoire/histoire-ere-du-wakfu",
-    "summary": "Suivez les grands événements du Krosmoz à travers Ère du Wakfu.",
-    "keywords": "L'Ère du Wakfu histoire ere du wakfu L'Ère du Wakfu Repère"
+    "summary": "À l’Ère du Wakfu, les peuples du Monde des Douze rebâtissent leurs nations sur des archipels. En 977, une nouvelle génération de Bellaphones s’éveille.",
+    "keywords": "L'Ère du Wakfu histoire ere du wakfu L'Ère du Wakfu Chaos Ogrest 977 Bellaphones Dragons Primordiaux sanctuaire céleste Confrérie du Tofu 988"
   },
   {
     "title": "L'Ère du Waven",
@@ -5359,8 +5465,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "La Source",
     "type": "Histoire",
     "href": "pages/histoire/histoire-la-source",
-    "summary": "Découvrez La Source, lieu où les Dieux réunissent les six Dofus Primordiaux pour rendre la vie au futur Monde des Douze.",
-    "keywords": "La Source histoire la source Âge des Dofus Dofus Primordiaux Osamodas Monde des Douze Wakfu renaissance planète morte Repère"
+    "summary": "La Source voit renaître le Monde des Douze et s’éveiller les premières Bellaphones. Bien après le déluge de Tiama, les dragons désignent un nouveau gardien.",
+    "keywords": "La Source histoire la source Âge des Dofus Dofus Primordiaux Osamodas Monde des Douze Wakfu renaissance planète morte Lac Originel Bellaphones Tiama Dixiens Aguabrial Zuhul déluge Joris nouveau gardien"
   },
   {
     "title": "Lacrima",
@@ -5408,8 +5514,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Le Chaos d'Ogrest",
     "type": "Histoire",
     "href": "pages/histoire/histoire-chaos-ogrest",
-    "summary": "Découvrez le Chaos d’Ogrest, cataclysme de l’an 789 provoqué par la réunion des six Dofus Primordiaux et les larmes d’Ogrest au sommet du Zinit.",
-    "keywords": "Le Chaos d'Ogrest histoire chaos ogrest Ogrest Dathura Dofus Primordiaux Mont Zinit an 789 Ère du Wakfu cataclysme eaux Fratrie des Oubliés Repère"
+    "summary": "En 789, Ogrest terrasse les Bellaphones et réunit les six Dofus Primordiaux. Du sommet du Mont Zinit, ses larmes engloutissent les terres du Monde des Douze.",
+    "keywords": "Le Chaos d'Ogrest histoire chaos ogrest Ogrest Dathura Dofus Primordiaux Mont Zinit an 789 Ère du Wakfu cataclysme eaux Fratrie des Oubliés Bellaphones Dragons Primordiaux six lignées sanctuaire céleste"
   },
   {
     "title": "Le Corbeau Noir",
@@ -6255,22 +6361,22 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Monde des Douze",
     "type": "Région",
     "href": "pages/regions/monde-des-douze",
-    "summary": "Le Monde des Douze est la planète centrale du Krosmoz, foyer de peuples, royaumes, héros, dragons et conflits divins.",
-    "keywords": "Monde des Douze monde des douze Monde des Douze Personnages de la région ogrest porteur des dofus primordiaux ogre ennemis dofus, wakfu la série OGRE Ennemis Dofus||Wakfu la série"
+    "summary": "Sur le Monde des Douze, des peuples et des royaumes ont prospéré grâce au Wakfu libéré par les six Dofus Primordiaux réunis à la Source.",
+    "keywords": "Monde des Douze monde des douze Monde des Douze Personnages de la région ogrest porteur des dofus primordiaux ogre ennemis dofus, wakfu la série OGRE Ennemis Dofus||Wakfu la série La Source Lac Originel Dofus Primordiaux dragons Wakfu"
   },
   {
     "title": "Monde des Douze",
     "type": "Région",
     "href": "pages/regions/monde-des-douze-biographie",
-    "summary": "Le Monde des Douze est la planète centrale du Krosmoz, foyer de peuples, royaumes, héros, dragons et conflits divins.",
-    "keywords": "Monde des Douze monde des douze biographie Monde des Douze"
+    "summary": "Qui a réuni les six Dofus à la Source ? Deux traditions racontent comment les dieux et les dragons ont contribué à la renaissance du Monde des Douze.",
+    "keywords": "Monde des Douze monde des douze biographie Monde des Douze Monde des Dix Source Sari de Tiama Krosmoz Corner Dragons Primordiaux Bellaphones"
   },
   {
     "title": "Monsieur M",
     "type": "Personnage",
     "href": "pages/personnages/monsieur-m",
     "summary": "Découvrez Monsieur M, personnage du Krosmoz : On l'appelle Maryline, classe, groupe, univers et biographie.",
-    "keywords": "Monsieur M monsieur m Monsieur M Fiche personnage"
+    "keywords": "Monsieur M monsieur m Monsieur M Fiche personnage Les Brâkmariens Milieu du Boufbowl"
   },
   {
     "title": "Mont Zinit",
@@ -6346,7 +6452,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Nécromonde",
     "type": "Région",
     "href": "pages/regions/necromonde-biographie",
-    "summary": "Découvrez le Nécromonde, planète mourante vidée de son Wakfu, royaume de Toross Mordal et prison de la Grande Déesse Eliatrope.",
+    "summary": "Toross Mordal réunit les six Dofus de sa planète et provoque la disparition du Wakfu. Des millénaires plus tard, la Grande Déesse Eliatrope y est bannie.",
     "keywords": "Nécromonde necromonde biographie Nécromonde"
   },
   {
@@ -6423,8 +6529,8 @@ window.KROSMOZ_SEARCH_DATA = [
     "title": "Ogrest",
     "type": "Personnage",
     "href": "pages/personnages/ogrest",
-    "summary": "Découvrez Ogrest, l'ogre lié au Chaos d'Ogrest, aux Dofus Primordiaux, à Dathura et au Mont Zinit dans le Krosmoz.",
-    "keywords": "Ogrest ogrest Ogrest Fiche personnage"
+    "summary": "De sa naissance auprès d’Otomaï au combat du Mont Zinit, Ogrest réunit les six Dofus, terrasse les Bellaphones et plonge le Monde des Douze dans le Chaos.",
+    "keywords": "Ogrest Otomaï Dathura Mont Zinit Bellaphones Dragons Primordiaux 977"
   },
   {
     "title": "Ogrest la Légende",
@@ -6669,7 +6775,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/prince-de-brakmar",
     "summary": "Découvrez Prince de Brâkmar, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Prince de Brâkmar prince de brâkmar Prince de Brâkmar Fiche personnage"
+    "keywords": "Prince de Brâkmar prince de brâkmar Prince de Brâkmar Fiche personnage Les Srams Les Brâkmariens"
   },
   {
     "title": "Prosperus Elementor",
@@ -6886,7 +6992,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Personnage",
     "href": "pages/personnages/ruel-stroud",
     "summary": "Découvrez Ruel Stroud, personnage du Krosmoz : biographie, rôle, groupe, univers et liens avec l'histoire de Dofus, Wakfu et Waven.",
-    "keywords": "Ruel Stroud ruel stroud Ruel Stroud Fiche personnage"
+    "keywords": "Ruel Stroud ruel stroud Ruel Stroud Fiche personnage La Confrérie du Tofu Les Enutrofs Milieu du Boufbowl"
   },
   {
     "title": "Rushu",
@@ -7097,6 +7203,13 @@ window.KROSMOZ_SEARCH_DATA = [
     "href": "pages/personnages/theodoran-ax",
     "summary": "Enutrof - Figurants - Dofus",
     "keywords": "Théodoran Ax Maître du Bibliotemple Enutrof Figurants Dofus Découvrez Théodoran Ax, Enutrof maître du Bibliotemple, gardien du culte des Mérydes et de l'œuvre de son frère le Mage Ax."
+  },
+  {
+    "title": "Tiama",
+    "type": "Personnage",
+    "href": "pages/personnages/tiama",
+    "summary": "Première des Bellaphones, Tiama veille sur le Lac Originel. Après la mort d’Aguabrial, elle crée le Titan Zuhul pour se venger des Dixiens.",
+    "keywords": "Tiama Bellaphone doyenne lignée Turquoise Lac Originel Aguabrial Source Dixiens Zuhul Échos Hiératiques Dofus (Jeux)"
   },
   {
     "title": "Toross Mordal",

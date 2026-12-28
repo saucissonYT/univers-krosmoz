@@ -70,6 +70,8 @@
         "astrub",
         "brassica",
         "mer-dasse",
+        "la-source",
+        "ile-des-bellaphones",
         "ile-des-brumes",
         "ile-de-rok",
         "ile-wabbits",

@@ -21,7 +21,9 @@ export const confirmedGroupMembers = {
   'voyageurs-dimensionnels': ['echo', 'major-qiu'],
   'armee-morts-croises': ['cornu-mollu', 'djaul', 'brumaire', 'katar', 'lethaline-sigisbul'],
   flaqueux: ['aureal', 'chinopet', 'jackapal', 'percimol'],
-  'milieu-du-boufbowl': ['atilah-stroud', 'ekmo', 'shura', 'jackapal', 'kriss-la-krass', 'actator', 'maude'],
+  'milieu-du-boufbowl': ['atilah-stroud', 'ekmo', 'shura', 'jackapal', 'kriss-la-krass', 'actator', 'maude', 'monsieur-m', 'khan-karkass', 'ruel-stroud'],
+  brakmariens: ['prince-de-brakmar'],
+  'habitants-de-brassica': ['bechamel', 'marmiton', 'welsh-sheran-sharm', 'mou'],
 };
 
 // Une relation avec une organisation ou une apparition ne vaut pas adhésion.
@@ -53,6 +55,8 @@ export const confirmedGroupLabels = {
   'armee-morts-croises': 'L’Armée des Morts-Croisés',
   flaqueux: 'Les Flaqueux',
   'milieu-du-boufbowl': 'Milieu du Boufbowl',
+  brakmariens: 'Les Brâkmariens',
+  'habitants-de-brassica': 'Habitants de Brassica',
 };
 
 export const confirmedGroupsFor = slug => Object.entries(confirmedGroupMembers)

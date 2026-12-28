@@ -1638,7 +1638,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "regions"
     },
     {
-        "name":  "Brâkmar - Arene",
+        "name":  "Brâkmar - Arène",
         "href":  "brakmar",
         "slug":  "brakmar-arene",
         "path":  "assets/regions/brakmar/brakmar-arene.webp",
@@ -1673,7 +1673,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "regions"
     },
     {
-        "name":  "Ecaflipus",
+        "name":  "Écaflipus",
         "href":  "ecaflipus",
         "slug":  "ecaflipus",
         "path":  "assets/regions/ecaflipus/ecaflipus.webp",
@@ -1694,7 +1694,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "regions"
     },
     {
-        "name":  "Ether",
+        "name":  "Éther",
         "href":  "ether",
         "slug":  "ether",
         "path":  "assets/regions/ether/ether.webp",
@@ -1722,7 +1722,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "regions"
     },
     {
-        "name":  "Frigost - Chateau du Comte Harebourg",
+        "name":  "Frigost - Château du Comte Harebourg",
         "href":  "frigost",
         "slug":  "chateau-du-comte-harebourg",
         "path":  "assets/regions/frigost/sous-zone/chateau-du-comte-harebourg.webp",
@@ -1736,7 +1736,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "regions"
     },
     {
-        "name":  "Frigost - Sakai",
+        "name":  "Frigost - Sakaï",
         "href":  "frigost",
         "slug":  "sakai",
         "path":  "assets/regions/frigost/sous-zone/sakai.webp",
@@ -1764,7 +1764,7 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "category":  "regions"
     },
     {
-        "name":  "Ile de Moon",
+        "name":  "Île de Moon",
         "href":  "regions",
         "slug":  "ile-de-moon",
         "path":  "assets/regions/ile-de-moon.webp",
@@ -1789,6 +1789,20 @@ window.KROSMOZ_GALLERY_IMAGES = [
         "href":  "ile-de-rok",
         "slug":  "ile-de-rok",
         "path":  "assets/regions/ile-de-rok/ile-de-rok.webp",
+        "category":  "regions"
+    },
+    {
+        "name":  "La Source",
+        "href":  "la-source",
+        "slug":  "la-source",
+        "path":  "assets/regions/la-source/la-source.webp",
+        "category":  "regions"
+    },
+    {
+        "name":  "Île des Bellaphones",
+        "href":  "ile-des-bellaphones",
+        "slug":  "ile-des-bellaphones",
+        "path":  "assets/regions/ile-des-bellaphones/ile-des-bellaphones.webp",
         "category":  "regions"
     },
     {

@@ -130,6 +130,7 @@
     ],
     "apparitions": [
       "Dofus (Jeux)",
+      "Wakfu (Jeux)",
       "Wakfu (Livres)",
       "Wakfu la série"
     ],
@@ -137,6 +138,10 @@
       {
         "name": "Dofus (Jeux)",
         "href": "/pages/histoire/dofus-mmo"
+      },
+      {
+        "name": "Wakfu (Jeux)",
+        "href": "/pages/histoire/wakfu-mmo"
       },
       {
         "name": "Wakfu (Livres)",
@@ -1072,7 +1077,8 @@
     "sexe": "Femme",
     "classe": "ÉCAFLIP",
     "groupe": [
-      "Les Ecaflips"
+      "Les Ecaflips",
+      "Habitants de Brassica"
     ],
     "groupLinks": [
       {
@@ -2759,6 +2765,7 @@
     "apparitions": [
       "Dofus (Jeux)",
       "Dofus (Livres)",
+      "Wakfu (Jeux)",
       "Wakfu (Livres)",
       "Wakfu la série",
       "Dofus le film",
@@ -2772,6 +2779,10 @@
       {
         "name": "Dofus (Livres)",
         "href": "/pages/histoire/dofus-manga"
+      },
+      {
+        "name": "Wakfu (Jeux)",
+        "href": "/pages/histoire/wakfu-mmo"
       },
       {
         "name": "Wakfu (Livres)",
@@ -5791,6 +5802,7 @@
     "apparitions": [
       "Dofus (Jeux)",
       "Dofus (Livres)",
+      "Wakfu (Jeux)",
       "Wakfu (Livres)",
       "Wakfu la série",
       "Dofus le film",
@@ -5804,6 +5816,10 @@
       {
         "name": "Dofus (Livres)",
         "href": "/pages/histoire/dofus-manga"
+      },
+      {
+        "name": "Wakfu (Jeux)",
+        "href": "/pages/histoire/wakfu-mmo"
       },
       {
         "name": "Wakfu (Livres)",
@@ -7064,7 +7080,8 @@
     "sexe": "Homme",
     "classe": "IOP",
     "groupe": [
-      "Les Iops"
+      "Les Iops",
+      "Milieu du Boufbowl"
     ],
     "groupLinks": [
       {
@@ -8193,7 +8210,8 @@
     "sexe": "Femme",
     "classe": "IOP",
     "groupe": [
-      "Les Iops"
+      "Les Iops",
+      "Habitants de Brassica"
     ],
     "groupLinks": [
       {
@@ -8759,7 +8777,8 @@
     "sexe": "Homme",
     "classe": "Inconnu",
     "groupe": [
-      "Les Brâkmariens"
+      "Les Brâkmariens",
+      "Milieu du Boufbowl"
     ],
     "groupLinks": [
       {
@@ -8845,7 +8864,8 @@
     "sexe": "Homme",
     "classe": "ÉCAFLIP",
     "groupe": [
-      "Les Ecaflips"
+      "Les Ecaflips",
+      "Habitants de Brassica"
     ],
     "groupLinks": [
       {
@@ -10170,12 +10190,17 @@
     "sexe": "Homme",
     "classe": "SRAM",
     "groupe": [
-      "Les Srams"
+      "Les Srams",
+      "Les Brâkmariens"
     ],
     "groupLinks": [
       {
         "name": "Les Srams",
         "href": "/pages/groupes/srams"
+      },
+      {
+        "name": "Les Brâkmariens",
+        "href": "/pages/groupes/brakmariens"
       }
     ],
     "region": [
@@ -10990,7 +11015,8 @@
     "classe": "ENUTROF",
     "groupe": [
       "La Confrérie du Tofu",
-      "Les Enutrofs"
+      "Les Enutrofs",
+      "Milieu du Boufbowl"
     ],
     "groupLinks": [
       {
@@ -12569,7 +12595,8 @@
     "sexe": "Homme",
     "classe": "Inconnu",
     "groupe": [
-      "Famille Sheran Sharm"
+      "Famille Sheran Sharm",
+      "Habitants de Brassica"
     ],
     "groupLinks": [
       {

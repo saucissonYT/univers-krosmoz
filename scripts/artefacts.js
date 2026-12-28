@@ -177,7 +177,8 @@
       getModeFromLink: (link) => link.dataset.artifactMode || "reliques",
       gridLabel: "Retour a la grille des artefacts",
       natureFallback: "Artefact du Krosmoz",
-      entryExtra: ({ page }) => ({
+      entryExtra: ({ page, image }) => ({
+        thumbnailSrc: image?.getAttribute("srcset")?.match(/(\S+)\s+640w\b/)?.[1],
         category: page.dataset.artifactCategory === "objets" ? "Objet" : "Relique"
       }),
       popup: {

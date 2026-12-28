@@ -49,6 +49,8 @@
     { slug: 'astrub', name: 'Astrub', image: '../../assets/regions/astrub/astrub.webp' },
     { slug: 'brassica', name: 'Brassica', image: '../../assets/regions/brassica/brassica.png' },
     { slug: 'mer-dasse', name: "Mer d'Asse", image: '../../assets/regions/mer-dasse/mer-dasse.webp' },
+    { slug: 'la-source', name: 'La Source', image: '../../assets/regions/la-source/la-source.webp' },
+    { slug: 'ile-des-bellaphones', name: 'Île des Bellaphones', image: '../../assets/regions/ile-des-bellaphones/ile-des-bellaphones.webp' },
     { slug: 'ile-des-brumes', name: 'Île des Brumes', image: '../../assets/regions/ile-des-brumes/ile-des-brumes.webp' },
     { slug: 'ile-de-rok', name: 'Île de Rok', image: '../../assets/regions/ile-de-rok/ile-de-rok.webp' },
     { slug: 'ile-wabbits', name: 'Île des Wabbits', image: '../../assets/regions/ile-wabbits/ile-wabbits.webp' },

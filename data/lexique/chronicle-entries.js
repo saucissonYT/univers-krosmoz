@@ -845,9 +845,25 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "letter": "Z",
     "category": "personnages",
     "type": "Personnage",
-    "description": "Zabelle est une reine d’Amakna, gardienne du Dofus Ébène et sœur de Cannelle. D’abord appréciée pour avoir ramené l’ordre et aidé son peuple, elle étend également son pouvoir à Sufokia. Elle est liée au dragon Grougalorasalar.",
+    "description": "Zabel Sheran Sharm, dite Zabelle, est la sœur de Cannelle et la gardienne du Dofus Ébène. D’abord appréciée pour avoir rétabli l’ordre en Amakna, elle règne aussi sur Bonta et, un temps, sur Sufokia. Aux chapitres 7 à 9 de l’Histoire de Zabelle, Titevile évoque la prospérité de Bonta, la fermeture de ses frontières face à la pestemort et la légende d’un lac aux eaux guérisseuses, baigné par le Feu Blanc. Il ne trouve aucune preuve impliquant la reine ou son dragon Grougalorasalar dans l’épidémie.",
+    "links": {
+      "personnages/zabel-sheran-sharm": "Zabel Sheran Sharm",
+      "personnages/grougalorasalar": "Grougalorasalar",
+      "regions/amakna": "Amakna",
+      "regions/bonta": "Bonta",
+      "histoire/dofus-mmo": "DOFUS"
+    },
+    "related": [
+      "titevile",
+      "pestemort",
+      "dofus-ebene",
+      "cannelle"
+    ],
     "sources": [
-      "https://www.dofuspourlesnoobs.com/deux-dofus-pour-trois-royaumes.html"
+      "https://www.dofuspourlesnoobs.com/deux-dofus-pour-trois-royaumes.html",
+      "https://api.dofusdb.fr/documents/780",
+      "https://api.dofusdb.fr/documents/781",
+      "https://api.dofusdb.fr/documents/782"
     ]
   },
   {
@@ -1504,22 +1520,14 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "letter": "A",
     "category": "personnages",
     "type": "Personnage",
-    "description": "Gardien du temple Xélor, en relation avec Joris. Lorsque celui-ci cherche un passage vers la Source, il sollicite Amine pour obtenir l’aide de Xélors capables de construire un portail et d’en préparer la traversée.",
+    "description": "Gardien du temple Xélor, Amine est le contact de Joris Jurgen lorsque l’élu des Dofus cherche à gagner la Source. Joris lui demande de réunir des Xélors capables d’établir un portail stable. Quatre colonnes imprégnées des Lumières de la Source servent de points d’ancrage à la traversée.",
+    "links": {
+      "personnages/joris-jurgen": "Joris Jurgen",
+      "histoire/histoire-la-source": "La Source"
+    },
     "sources": [
       "https://www.dofuspourlesnoobs.com/saison-ivoire.html",
       "https://www.dofuserie.com/saison-ivoire-lumieres-de-la-source/"
-    ]
-  },
-  {
-    "id": "tiama",
-    "title": "Tiama",
-    "letter": "T",
-    "category": "personnages",
-    "type": "Personnage",
-    "description": "Première des Bellaphones, chargée par Aguabrial de protéger le lac sacré de la Source. Elle accueille l’élu des Dofus dans son temple et lui montre les souvenirs de ses cinq sœurs. Joris s’interroge toutefois sur la version des événements qu’elle leur présente.",
-    "sources": [
-      "https://www.dofuspourlesnoobs.com/open-source.html",
-      "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html"
     ]
   },
   {
@@ -1528,9 +1536,22 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "letter": "G",
     "category": "personnages",
     "type": "Personnage",
-    "description": "Bellaphone de la lignée Pourpre et sœur de Tiama. Cette guerrière défendait la Source contre les créatures qui la menaçaient. Dans les souvenirs montrés par Tiama, elle apparaît au milieu de flammes devenues incontrôlables, dont l’aventurier ne parvient pas à la libérer.",
+    "description": "Guira la Protectrice est la deuxième Bellaphone à sortir du Lac Originel et la première de la lignée Pourpre d’Ignemikhal. Tiama, jusque-là seule, lui apprend tout ce qu’elle sait. Les deux sœurs se réconcilient toujours, jusqu’au jour où Guira repousse le Gigalodon par un brasier qui fait fondre le sable et la roche de la Source. Tiama ne le lui pardonnera jamais. Guira donne sa vie avec ses quatre cadettes pour arrêter Zuhul. À la chute du premier barrage, elle confie à l’élu des Dofus le souvenir de leur brouille.",
+    "links": {
+      "groupes/bellaphones": "Les Bellaphones",
+      "histoire/histoire-la-source": "La Source",
+      "personnages/ignemikhal": "Ignemikhal",
+      "regions/la-source": "La Source (région)",
+      "personnages/tiama": "Tiama"
+    },
+    "related": [
+      "zuhul-le-gardien"
+    ],
     "sources": [
-      "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html"
+      "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html",
+      "https://www.dofuspourlesnoobs.com/la-fureur-de-la-protectrice.html",
+      "https://www.dofuspourlesnoobs.com/la-justice-est-aveugle.html",
+      "https://www.dofuspourlesnoobs.com/la-memoire-de-l-eau.html"
     ]
   },
   {
@@ -1539,9 +1560,22 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "letter": "E",
     "category": "personnages",
     "type": "Personnage",
-    "description": "Bellaphone de la lignée Émeraude, sœur de Tiama et voyageuse attirée par le monde des Dixiens. Elle rapportait des objets de ses explorations. Dans les visions de Tiama, ses souvenirs la retiennent captive ; une fois ses liens défaits, son apparition se dissipe dans le vent.",
+    "description": "Elil la Vagabonde, première Bellaphone de la lignée Émeraude, étouffe à la Source où Tiama voudrait la garder. En compagnie d’Aerafal, elle découvre le Monde des Dix. Le chef d’un groupe de Dixiens lui demande de les guider auprès des Dofus pour un pèlerinage. Une fois sur l’île, les hommes sortent leurs armes et tuent Aguabrial. Elil se sacrifie ensuite avec ses sœurs pour arrêter Zuhul. Ses pensées demeurent éparpillées sur le Mont Émeraude, et son esprit apparaît à l’élu quand le deuxième barrage cède.",
+    "links": {
+      "groupes/bellaphones": "Les Bellaphones",
+      "histoire/histoire-la-source": "La Source",
+      "personnages/aerafal": "Aerafal",
+      "regions/la-source": "La Source (région)",
+      "personnages/tiama": "Tiama"
+    },
+    "related": [
+      "la-source"
+    ],
     "sources": [
-      "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html"
+      "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html",
+      "https://www.dofuspourlesnoobs.com/un-vent-de-liberte.html",
+      "https://www.dofuspourlesnoobs.com/la-justice-est-aveugle.html",
+      "https://www.dofuspourlesnoobs.com/la-memoire-de-l-eau.html"
     ]
   },
   {
@@ -1550,9 +1584,22 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "letter": "N",
     "category": "personnages",
     "type": "Personnage",
-    "description": "Bellaphone de la lignée Ocre, bâtisseuse et gardienne de l’histoire de son peuple dans sa bibliothèque. Très attachée à sa sœur Elil, elle suscite la méfiance de Tiama. L’un des souvenirs de cette dernière la montre protégeant un berceau dissimulé auprès d’un palétuvier.",
+    "description": "Ninma l’Historienne, de la lignée Ocre de Terrakourial, dessine les palais de la Source et donne aux Bellaphones une écriture pour conserver leur histoire. Elle garde secrète sa liaison avec un Dixien. Pour lui arracher le secret de la création d’un Titan, Tiama menace l’enfant né de cette union. Ninma se sacrifie avec ses sœurs pour arrêter Zuhul. Lorsque le troisième barrage cède, son esprit parvient à prononcer un seul nom, celui de son descendant Ninartu.",
+    "links": {
+      "groupes/bellaphones": "Les Bellaphones",
+      "histoire/histoire-la-source": "La Source",
+      "personnages/terrakourial": "Terrakourial",
+      "regions/la-source": "La Source (région)",
+      "personnages/tiama": "Tiama"
+    },
+    "related": [
+      "la-source"
+    ],
     "sources": [
-      "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html"
+      "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html",
+      "https://www.dofuspourlesnoobs.com/en-quete-de-ses-racines.html",
+      "https://www.dofuspourlesnoobs.com/la-justice-est-aveugle.html",
+      "https://www.dofuspourlesnoobs.com/la-memoire-de-l-eau.html"
     ]
   },
   {
@@ -1561,9 +1608,23 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "letter": "E",
     "category": "personnages",
     "type": "Personnage",
-    "description": "Bellaphone de la lignée Ébène et jumelle d’Utu, née pendant une nuit sans lune. Elle guide les âmes vers l’au-delà. Solitaire, elle reste difficile à comprendre pour Tiama, qui évoque cette sœur avec méfiance lorsqu’elle raconte le passé de la Source.",
+    "description": "Eresh la Psychopompe, jumelle d’Utu et première de la lignée Ébène de Grougalorasalar, guide les âmes vers leur prochaine incarnation à la Nécropole Ébène. Elle protège la Source en secret, quitte à agir seule. Tiama l’accuse d’avoir corrompu Zuhul. Selon Eresh, c’est au contraire Tiama qui a empoisonné le cœur du Titan en brisant le sceptre d’ébène de la Psychopompe. Après avoir tenté d’entraver Zuhul, Eresh rallie Utu à sa cause et donne sa vie avec ses sœurs pour le priver de son énergie.",
+    "links": {
+      "groupes/bellaphones": "Les Bellaphones",
+      "histoire/histoire-la-source": "La Source",
+      "personnages/grougalorasalar": "Grougalorasalar",
+      "regions/la-source": "La Source (région)",
+      "personnages/tiama": "Tiama"
+    },
+    "related": [
+      "utu",
+      "la-source"
+    ],
     "sources": [
-      "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html"
+      "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html",
+      "https://www.dofuspourlesnoobs.com/les-fleurs-du-mal.html",
+      "https://www.dofuspourlesnoobs.com/la-justice-est-aveugle.html",
+      "https://www.dofuspourlesnoobs.com/la-memoire-de-l-eau.html"
     ]
   },
   {
@@ -1572,9 +1633,21 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "letter": "U",
     "category": "personnages",
     "type": "Personnage",
-    "description": "Bellaphone de la lignée Ivoire et jumelle d’Eresh, née à la lumière du premier jour. Tiama la considère comme sa fille et souffre particulièrement de ce qu’elle décrit comme sa trahison. Dans ses visions, Utu affronte son aînée avec les autres sœurs.",
+    "description": "Utu la Juge est la première Bellaphone de la lignée Ivoire de Dardondakal. Tiama, qui l’a élevée comme sa fille, garde le souvenir de sa voix et de sa lyre. Quand sa jumelle Eresh lui révèle que Tiama veut se servir de Zuhul pour venger Aguabrial, Utu peine à la croire. Elle finit par prendre les armes contre celle qui l’a élevée et se sacrifie avec ses sœurs. À la chute du cinquième barrage, son esprit avertit l’élu que Tiama l’a manipulé. La doyenne contrôle à nouveau le Titan.",
+    "links": {
+      "groupes/bellaphones": "Les Bellaphones",
+      "histoire/histoire-la-source": "La Source",
+      "personnages/dardondakal": "Dardondakal",
+      "regions/la-source": "La Source (région)",
+      "personnages/tiama": "Tiama"
+    },
+    "related": [
+      "la-source"
+    ],
     "sources": [
-      "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html"
+      "https://www.dofuspourlesnoobs.com/la-bellaphone-endormie.html",
+      "https://www.dofuspourlesnoobs.com/la-justice-est-aveugle.html",
+      "https://www.dofuspourlesnoobs.com/la-memoire-de-l-eau.html"
     ]
   },
   {

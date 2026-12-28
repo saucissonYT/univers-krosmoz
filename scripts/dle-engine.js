@@ -16,6 +16,21 @@
   const normalize = (value = "") =>
     window.KROSMOZ?.helpers?.normalizeSearch?.(value) ?? String(value);
 
+  // Les alias servent uniquement à la saisie. Chaque essai garde le slug de la fiche.
+  const searchAliases = new Map([["monsieur-m", normalize("Maryline")]]);
+  const searchName = character => normalize(character.nom ?? character.name);
+  const matchesCharacterSearch = (character, query) =>
+    searchName(character).includes(query) || !!searchAliases.get(character.slug)?.includes(query);
+
+  const resolveCharacterInput = (choices, input, selectedSlug) => {
+    const typed = normalize(input);
+    if (!typed) return null;
+    const selected = selectedSlug && choices.find(character => character.slug === selectedSlug);
+    if (selected && searchName(selected) === typed) return selected;
+    return choices.find(character => searchName(character) === typed)
+      ?? choices.find(character => searchAliases.get(character.slug) === typed);
+  };
+
   // Les illustrations de groupe restent sur les fiches et dans les énigmes Splash.
   const individualPortraits = new Map([
     ["bellodana", "/assets/personnages/cartes/crops/d/bellodana.webp"],
@@ -857,6 +872,8 @@
 
   window.KROSMOZ.dleEngine = {
     normalize,
+    matchesCharacterSearch,
+    resolveCharacterInput,
     portraitForCharacter,
     classic,
     nextParisMidnight,

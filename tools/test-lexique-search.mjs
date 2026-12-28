@@ -67,8 +67,8 @@ function setup({ preloaded = false, fail = false } = {}) {
     }
   });
   const api = vm.runInContext(
-    extract(source, '  const normalize =', '  const mountGlobalSearch =')
-    + '({ buildLexiconEntries, loadIndex });', context
+    extract(source, '  const normalizeText =', '  const mountGlobalSearch =')
+    + '({ buildLexiconEntries, loadIndex, normalize });', context
   );
   const local = vm.runInContext(
     extract(lexicon, '  const normalizeSearch =', '  const renderEntries =')
@@ -90,11 +90,11 @@ for (const preloaded of [false, true]) {
     assert.equal(url.pathname, '/krosmoz/pages/lexique');
     assert.equal(url.searchParams.get('q'), entry.title);
     assert.equal(url.hash.slice(1), entry.id || api.slugifyLexiconEntry(entry.title));
-    assert(result.searchText.includes(normalizeSearch(entry.description)), entry.title);
+    assert(result.searchText.includes(api.normalize(entry.description)), entry.title);
     assert(api.buildSearchText(entry).includes(normalizeSearch(entry.title)), entry.title);
     assert.equal(api.lexiconDescription(entry, ''), entry.description || '');
     for (const label of Object.values(entry.links || {})) {
-      assert(result.searchText.includes(normalizeSearch(label)), label);
+      assert(result.searchText.includes(api.normalize(label)), label);
       assert(api.buildSearchText(entry).includes(normalizeSearch(label)), label);
     }
     for (const alias of entry.aliases || []) {
@@ -102,7 +102,7 @@ for (const preloaded of [false, true]) {
       if (!normalizeSearch(entry.title).includes(query)) {
         assert(normalizeSearch(api.lexiconDescription(entry, query)).includes(query), alias);
       }
-      assert(result.searchText.includes(normalizeSearch(alias)), alias);
+      assert(result.searchText.includes(api.normalize(alias)), alias);
       assert(api.buildSearchText(entry).includes(normalizeSearch(alias)), alias);
       assert.equal(api.resolveEntryId(alias), entry.id || api.slugifyLexiconEntry(entry.title), alias);
     }

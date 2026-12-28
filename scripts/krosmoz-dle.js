@@ -159,7 +159,7 @@ function renderSuggestions(query) {
 
   const matches = guessableCharacters()
     .filter((character) => !guessedSlugs.has(character.slug))
-    .filter((character) => normalize(character.nom).includes(q))
+    .filter((character) => engine.matchesCharacterSearch(character, q))
     .slice(0, 8);
 
   suggestionsEl.innerHTML = "";
@@ -772,16 +772,8 @@ async function resolveDailyTarget(candidate) {
 
 function submitGuess() {
   if (searchLine.inert) return;
-  const typed = normalize(searchInput.value);
   if (!target || guessedSlugs.has(target.slug)) return;
-  const choices = guessableCharacters();
-  let character = selectedSlug
-    ? choices.find((c) => c.slug === selectedSlug)
-    : null;
-
-  if (!character || normalize(character.nom) !== typed) {
-    character = choices.find((c) => normalize(c.nom) === typed);
-  }
+  const character = engine.resolveCharacterInput(guessableCharacters(), searchInput.value, selectedSlug);
 
   if (!character) {
     messageEl.textContent = "Choisis un personnage dans la liste.";

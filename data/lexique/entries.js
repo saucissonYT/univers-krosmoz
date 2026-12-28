@@ -317,9 +317,26 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "letter": "B",
     "title": "Bellaphones",
     "image": "/assets/groupes/bellaphones.webp",
-    "category": "monstres",
-    "type": "Monstres",
-    "description": "Créatures musicales originaires de l’univers de Wakfu, utilisant le son et les vibrations comme principal moyen d’expression et de défense. Leur comportement étrange et leurs chants envoûtants peuvent perturber aussi bien les voyageurs que les créatures alentours. Derrière leur apparence atypique se cache une espèce profondément liée à l’harmonie et aux émotions."
+    "category": "peuples",
+    "type": "Peuples",
+    "description": "Les Bellaphones sont un peuple de la Source reconnaissable à son chant. Ces petites créatures aquatiques se métamorphosent au contact des éclats de coquilles des Dofus primordiaux, parfois à l’appel d’un dragon. Chacune des six lignées hérite des pouvoirs d’un dragon, mais certains Bellaphones peuvent se lier aux six. Après la défaite de leurs aînés face à Ogrest, une nouvelle génération s’éveille en 977 pour libérer les dragons.",
+    "links": {
+      "groupes/bellaphones": "Les Bellaphones",
+      "histoire/histoire-la-source": "La Source",
+      "groupes/dragons-primordiaux": "Dragons Primordiaux",
+      "personnages/tiama": "Tiama"
+    },
+    "related": [
+      "dofus-primordiaux",
+      "dame-du-lac",
+      "volubilis"
+    ],
+    "sources": [
+      "https://api.dofusdb.fr/documents/787",
+      "https://api.dofusdb.fr/items/34753",
+      "https://steamcommunity.com/app/215080/announcements?l=french",
+      "https://wakfu.wiki.gg/wiki/Bellaphone_Island_(questline)"
+    ]
   },
   {
     "letter": "B",
@@ -756,12 +773,51 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "D",
+    "title": "Dixiens",
+    "aliases": [
+      "Dixien"
+    ],
+    "image": "/assets/lexique/dixiens.webp",
+    "imageCaption": "Les Dixiens face à Aguabrial sur une fresque des Profondeurs Turquoise.",
+    "imageSource": "https://www.dofuspourlesnoobs.com/uploads/1/3/0/1/13010384/17esc50_orig.jpg",
+    "category": "peuples",
+    "type": "Peuples",
+    "description": "Habitants du Monde des Dix et ancêtres des Douziens. Un groupe de Dixiens se fit passer pour des pèlerins auprès d’Elil, qui les conduisit à la Source. Sur l’île, ils sortirent leurs armes et tuèrent Aguabrial, venu défendre les Bellaphones. Les deux peuples partagent aussi des liens de parenté. Ninma eut un enfant avec un Dixien.",
+    "links": {
+      "histoire/histoire-la-source": "La Source",
+      "groupes/bellaphones": "Les Bellaphones",
+      "personnages/aguabrial": "Aguabrial"
+    },
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/un-vent-de-liberte.html",
+      "https://www.dofuspourlesnoobs.com/en-quete-de-ses-racines.html",
+      "https://www.dofuspourlesnoobs.com/la-memoire-de-l-eau.html"
+    ],
+    "related": [
+      "douzien",
+      "la-source",
+      "elil",
+      "ninma",
+      "ninartu"
+    ]
+  },
+  {
+    "letter": "D",
     "title": "Dofus",
     "category": "objets",
     "type": "Objets",
-    "description": "Œuf de dragon chargé de magie, un Dofus transmet une partie de sa puissance à celui qui le porte. Il en existe plusieurs familles, dont les six Dofus primordiaux et les Dofus éliatropes. Certaines reliques portent aussi ce nom sans être de véritables œufs draconiques.",
+    "description": "Œuf de dragon chargé de magie, un Dofus transmet une partie de sa puissance à celui qui le porte. Il en existe plusieurs familles, dont les Dofus primordiaux et les Dofus éliatropes. Toutes les reliques qui portent ce nom ne sont pas pondues par un dragon. Pour créer le Dofus de la Source, l’aventurier choisi par les six dragons réunit six fragments de coquille dans les eaux du Lac Originel.",
     "sources": [
-      "https://www.dofuspourlesnoobs.com/les-dofus.html"
+      "https://www.dofuspourlesnoobs.com/les-dofus.html",
+      "https://www.dofuspourlesnoobs.com/le-nouveau-gardien.html",
+      "https://api.dofusdb.fr/items/34577"
+    ],
+    "links": {
+      "histoire/histoire-la-source": "La Source"
+    },
+    "related": [
+      "dofus-primordiaux",
+      "dofus-eliatropes"
     ]
   },
   {
@@ -779,6 +835,33 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "objets",
     "type": "Objets",
     "description": "Le Dofus Cawotte est une fausse relique créée par le Wa Wabbit afin d’attirer les aventuriers dans son royaume."
+  },
+  {
+    "letter": "D",
+    "title": "Dofus de la Source",
+    "image": "/assets/artefacts/reliques/dofus-de-la-source.webp",
+    "imageCaption": "La coquille aux six couleurs du Dofus de la Source.",
+    "category": "objets",
+    "type": "Objets",
+    "description": "Après la défaite de Tiama, le nouveau gardien de la Source plonge dans le Lac Originel un éclat de chacun des six Dofus primordiaux à la demande d’Aerafal. Un œuf aux six couleurs en émerge. Dans DOFUS, ce Dofus de niveau 40 récompense le succès « Le héraut des siècles ». Il accorde 5 % d’expérience supplémentaire hors des arènes. Une fois par combat, sous 50 % de vie, son porteur gagne 30 % de résistances pendant deux tours.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "histoire/histoire-la-source": "La Source",
+      "groupes/dragons-primordiaux": "Dragons Primordiaux",
+      "personnages/aerafal": "Aerafal",
+      "personnages/tiama": "Tiama"
+    },
+    "sources": [
+      "https://api.dofusdb.fr/items/34577",
+      "https://www.dofuspourlesnoobs.com/le-nouveau-gardien.html",
+      "https://www.dofuspourlesnoobs.com/le-heraut-des-siecles.html",
+      "https://www.dofuspourlesnoobs.com/quetes-du-dofus-de-la-source.html"
+    ],
+    "related": [
+      "dofus",
+      "dofus-primordiaux",
+      "la-source"
+    ]
   },
   {
     "letter": "D",
@@ -801,7 +884,20 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/artefacts/reliques/dofus-ebene.webp",
     "category": "objets",
     "type": "Objets",
-    "description": "Le Dofus Ébène est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon noir Grougalorasalar, il fait partie des six œufs rassemblés dans la Source afin de rendre la vie possible sur le futur Monde des Douze."
+    "description": "Grougalorasalar, le dragon noir, est né du Dofus Ébène et le garde comme son bien le plus précieux. À la Source, Eresh, première Bellaphone de sa lignée, guidait les âmes vers leur prochaine incarnation. Un fragment de la coquille du Dofus forme le cœur du golem d’Eresh, au fond du Puits des Ombrâmes.",
+    "links": {
+      "personnages/grougalorasalar": "Grougalorasalar",
+      "histoire/histoire-la-source": "La Source"
+    },
+    "related": [
+      "dofus-primordiaux",
+      "eresh"
+    ],
+    "sources": [
+      "https://api.dofusdb.fr/items/7114",
+      "https://www.dofuspourlesnoobs.com/les-fleurs-du-mal.html",
+      "https://api.dofusdb.fr/items/34978"
+    ]
   },
   {
     "letter": "D",
@@ -809,7 +905,20 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/artefacts/reliques/dofus-emeraude.webp",
     "category": "objets",
     "type": "Objets",
-    "description": "Le Dofus Émeraude est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon Aerafal, il appartient aux six œufs rassemblés dans la Source afin de rendre la vie possible sur le futur Monde des Douze."
+    "description": "Aerafal, le dragon des vents, est né du Dofus Émeraude. À la Source, un fragment de sa coquille sacrée anime le golem d’Elil la Vagabonde, la Bellaphone qui parcourait le monde avec Aerafal. Le cœur de ce golem permet de briser le deuxième barrage.",
+    "links": {
+      "personnages/aerafal": "Aerafal",
+      "histoire/histoire-la-source": "La Source"
+    },
+    "related": [
+      "dofus-primordiaux",
+      "elil"
+    ],
+    "sources": [
+      "https://api.dofusdb.fr/items/737",
+      "https://www.dofuspourlesnoobs.com/un-vent-de-liberte.html",
+      "https://api.dofusdb.fr/items/34976"
+    ]
   },
   {
     "letter": "D",
@@ -825,7 +934,21 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/artefacts/reliques/dofus-ivoire.webp",
     "category": "objets",
     "type": "Objets",
-    "description": "Le Dofus Ivoire est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon blanc Dardondakal, il fait partie des six œufs rassemblés dans la Source afin de permettre au futur Monde des Douze d’accueillir la vie."
+    "description": "Au temple des Bellaphones, le livre « Les Dragons Primordiaux » rapporte que les six dragons sont nés des Dofus. Dardondakal le Sage, le dragon blanc, est issu du Dofus Ivoire. Chaque matin, il polit la coquille de son souffle, ce qui lui donne son éclat. À la Source, un fragment de cette coquille anime le golem d’Utu la Juge dans l’Ordalie des Justes.",
+    "links": {
+      "personnages/dardondakal": "Dardondakal",
+      "histoire/histoire-la-source": "La Source"
+    },
+    "related": [
+      "dofus-primordiaux",
+      "utu"
+    ],
+    "sources": [
+      "https://api.dofusdb.fr/items/7115",
+      "https://api.dofusdb.fr/documents/789",
+      "https://www.dofuspourlesnoobs.com/la-justice-est-aveugle.html",
+      "https://api.dofusdb.fr/items/34979"
+    ]
   },
   {
     "letter": "D",
@@ -833,7 +956,21 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/artefacts/reliques/dofus-ocre.webp",
     "category": "objets",
     "type": "Objets",
-    "description": "Le Dofus Ocre est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon Terrakourial, il appartient aux six œufs entreposés dans la Source pour terraformer le futur Monde des Douze."
+    "description": "Le Dofus Ocre a donné naissance à Terrakourial, le dragon des forêts. Dans les Archives d’Écorce de la Source, le golem de Ninma l’Historienne porte en guise de cœur un fragment de cette coquille. Auprès d’une stèle, ce cœur éveille les souvenirs de Ninartu, un descendant de l’Historienne.",
+    "links": {
+      "personnages/terrakourial": "Terrakourial",
+      "histoire/histoire-la-source": "La Source"
+    },
+    "related": [
+      "dofus-primordiaux",
+      "ninma",
+      "ninartu"
+    ],
+    "sources": [
+      "https://api.dofusdb.fr/items/7754",
+      "https://www.dofuspourlesnoobs.com/en-quete-de-ses-racines.html",
+      "https://api.dofusdb.fr/items/34977"
+    ]
   },
   {
     "letter": "D",
@@ -841,7 +978,20 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/artefacts/reliques/dofus-pourpre.webp",
     "category": "objets",
     "type": "Objets",
-    "description": "Le Dofus Pourpre est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon Ignemikhal, il fait partie des six œufs dont le Wakfu fut rassemblé dans la Source afin de permettre au monde de renaître."
+    "description": "Le Dofus Pourpre est l’un des six Dofus primordiaux. Ignemikhal, dragon du feu, en est sorti. Sa coquille conserve une odeur de soufre et de brûlé. À la Source, un de ses éclats sert de cœur au golem de Guira la Protectrice, première Bellaphone de la lignée Pourpre.",
+    "links": {
+      "personnages/ignemikhal": "Ignemikhal",
+      "histoire/histoire-la-source": "La Source"
+    },
+    "related": [
+      "dofus-primordiaux",
+      "guira"
+    ],
+    "sources": [
+      "https://api.dofusdb.fr/items/694",
+      "https://www.dofuspourlesnoobs.com/la-fureur-de-la-protectrice.html",
+      "https://api.dofusdb.fr/items/34975"
+    ]
   },
   {
     "letter": "D",
@@ -857,7 +1007,21 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/artefacts/reliques/dofus-turquoise.webp",
     "category": "objets",
     "type": "Objets",
-    "description": "Le Dofus Turquoise est l’un des six Dofus primordiaux uniques du Krosmoz. Lié au dragon Aguabrial, il appartient aux six œufs dont l’énergie fut utilisée dans la Source afin de rendre le futur Monde des Douze habitable."
+    "description": "Le Dofus Turquoise a donné naissance à Aguabrial, le dragon de l’eau. Sur l’ordre du dragon, le golem turquoise du temple de la Source cède sans combattre le fragment de coquille qui lui sert de cœur. Uni à l’énergie des cinq sœurs de Tiama, ce cœur ouvre le passage vers les Profondeurs Turquoise.",
+    "links": {
+      "personnages/aguabrial": "Aguabrial",
+      "histoire/histoire-la-source": "La Source",
+      "personnages/tiama": "Tiama"
+    },
+    "related": [
+      "dofus-primordiaux",
+      "dame-du-lac"
+    ],
+    "sources": [
+      "https://api.dofusdb.fr/items/739",
+      "https://www.dofuspourlesnoobs.com/la-memoire-de-l-eau.html",
+      "https://api.dofusdb.fr/items/34980"
+    ]
   },
   {
     "letter": "D",
@@ -905,7 +1069,17 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/bestiaire/monstres/dopeul.webp",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Créatures magiques prenant l’apparence et les capacités des différentes classes du Monde des Douze. Utilisés comme gardiens et partenaires d’entraînement dans les temples de classes, ils permettent aux aventuriers d’affronter une représentation des pouvoirs de chaque disciple divin."
+    "description": "Créature magique capable d’imiter l’apparence et les techniques d’un combattant. Les Dopeuls des temples servent de gardiens et de partenaires d’entraînement aux disciples des Douze. À la Source, Mirédo Peule a étudié les fresques du temple pour apprendre à ses Dopeuls à combattre comme les Bellaphones, qui tiennent leurs dons des dragons.",
+    "links": {
+      "groupes/bellaphones": "Les Bellaphones",
+      "histoire/histoire-la-source": "La Source"
+    },
+    "related": [
+      "bellaphones"
+    ],
+    "sources": [
+      "https://www.dofuspourlesnoobs.com/chasse-au-dopeul-bellaphone.html"
+    ]
   },
   {
     "letter": "D",
@@ -952,7 +1126,48 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/groupes/dragons.webp",
     "category": "entites",
     "type": "Entités",
-    "description": "Les dragons comptent parmi les créatures les plus anciennes et les plus puissantes du Krosmoz. Leur histoire remonte aux origines mêmes de l'univers, lorsque le Grand Dragon, incarnation du Feu Noir ou de la Stasis, s'unit à la Grande Déesse Eliatrope."
+    "description": "Les dragons comptent parmi les êtres les plus anciens du Krosmoz. Leur histoire remonte à l’union du Grand Dragon, incarnation du Feu Noir ou de la Stasis, et de la Grande Déesse Eliatrope. Les six Dragons Primordiaux, éclos chacun d’un Dofus, sont les pères spirituels des Bellaphones. Chacun veille sur une lignée de ce peuple de la Source.",
+    "links": {
+      "groupes/dragons-primordiaux": "Dragons Primordiaux",
+      "groupes/bellaphones": "Les Bellaphones"
+    },
+    "related": [
+      "dofus-primordiaux",
+      "bellaphones"
+    ],
+    "sources": [
+      "https://api.dofusdb.fr/documents/789",
+      "https://api.dofusdb.fr/documents/787"
+    ]
+  },
+  {
+    "letter": "D",
+    "title": "Dragons Primordiaux",
+    "aliases": [
+      "Dragon primordial"
+    ],
+    "image": "/assets/groupes/dragons-primordiaux.png",
+    "imageCaption": "Les six Dragons Primordiaux.",
+    "category": "entites",
+    "type": "Entités",
+    "description": "Aerafal, Aguabrial, Ignemikhal, Terrakourial, Dardondakal et Grougalorasalar sont les six dragons nés des Dofus primordiaux. Le Wakfu de leurs œufs a rendu le Monde des Douze habitable. À la Source, les Bellaphones les vénèrent comme leurs pères spirituels. Chacun de ces dragons transmet ses dons à une lignée.",
+    "links": {
+      "groupes/dragons-primordiaux": "Dragons Primordiaux",
+      "groupes/bellaphones": "Les Bellaphones",
+      "histoire/histoire-la-source": "La Source"
+    },
+    "sources": [
+      "https://api.dofusdb.fr/documents/789",
+      "https://api.dofusdb.fr/documents/787",
+      "https://api.dofusdb.fr/items/34753",
+      "/pages/histoire/histoire-la-source"
+    ],
+    "related": [
+      "dragons",
+      "dofus-primordiaux",
+      "dofus-de-la-source",
+      "bellaphones"
+    ]
   },
   {
     "letter": "E",
@@ -1399,6 +1614,33 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "I",
+    "title": "Île des Bellaphones",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Depuis le port de Sufokia, un bateau mène à cette île où Églantine, Hellébore et Ipomée ensorcellent les voyageurs. Les Hominideux peuplent la Tripisylve et les Verts de vase habitent la Tourbière hanchantée. Avec l’aide de Volubilis, l’aventurier explore une épave sous-marine puis gagne un sanctuaire céleste dont la fresque raconte l’origine des Bellaphones.",
+    "links": {
+      "histoire/wakfu-mmo": "WAKFU",
+      "groupes/bellaphones": "Les Bellaphones",
+      "regions/sufokia": "Sufokia",
+      "regions/ile-des-bellaphones": "Île des Bellaphones"
+    },
+    "sources": [
+      "https://wakfulabs.com/dungeons/donjon-hominideux/",
+      "https://wakfulabs.com/dungeons/donjon-verts-de-vase/",
+      "https://wakfulabs.com/quests/les-secrets-des-bellaphones/",
+      "https://wakfu.wiki.gg/wiki/Bellaphone_Island_(questline)"
+    ],
+    "related": [
+      "bellaphones",
+      "eglantine",
+      "hellebore",
+      "ipomee",
+      "volubilis",
+      "sufokia"
+    ]
+  },
+  {
+    "letter": "I",
     "title": "Île des Brumes",
     "image": "/assets/regions/ile-des-brumes/ile-des-brumes.webp",
     "category": "lieux",
@@ -1561,6 +1803,62 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "lieux",
     "type": "Lieux",
     "description": "Principal refuge des voyageurs arrivant sur le continent gelé de Frigost. Dirigée par Cantile, la cité résiste à la malédiction de Djaul, aux menaces du Comte Harebourg et au Rube, tout en restant un centre vital grâce à ses artisans, sa milice et le Port de Givre reliant l’île au reste du Monde des Douze."
+  },
+  {
+    "letter": "L",
+    "title": "Lac Originel",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Au cœur de la Source, six rivières de Wakfu liquide déposent dans le Lac Originel des éclats de coquille des Dofus primordiaux. À leur contact, de petites créatures aquatiques se métamorphosent en Bellaphones. Tiama, la première à quitter les eaux, reçoit d’Aguabrial la garde du lac. Bien plus tard, l’élu des Dofus y plonge un éclat de chacun des six œufs. Le Dofus de la Source émerge alors des eaux.",
+    "links": {
+      "regions/la-source": "La Source (région)",
+      "histoire/histoire-la-source": "La Source",
+      "personnages/tiama": "Tiama",
+      "personnages/aguabrial": "Aguabrial",
+      "groupes/bellaphones": "Les Bellaphones"
+    },
+    "sources": [
+      "https://api.dofusdb.fr/items/34753",
+      "https://api.dofusdb.fr/items/34577",
+      "https://www.dofuspourlesnoobs.com/le-nouveau-gardien.html"
+    ],
+    "related": [
+      "la-source",
+      "dofus-de-la-source",
+      "dofus-primordiaux",
+      "bellaphones",
+      "dame-du-lac",
+      "pitaya"
+    ]
+  },
+  {
+    "letter": "L",
+    "title": "La Source",
+    "aliases": [
+      "Source"
+    ],
+    "image": "/assets/histoire/illustrations/la-source.webp",
+    "imageCaption": "Les six Dofus primordiaux réunis à la Source.",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Île en forme d’œuf brisé que les Dragons Primordiaux ont créée en déposant leurs Dofus sur le Monde des Dix. Six rivières de Wakfu liquide y transportent des éclats de coquille jusqu’au Lac Originel. C’est dans ses eaux que s’éveillent les Bellaphones. Les cinq sœurs de Tiama ont donné leur vie pour retenir ces eaux et priver le Titan Zuhul de son énergie.",
+    "links": {
+      "histoire/histoire-la-source": "La Source",
+      "groupes/bellaphones": "Les Bellaphones",
+      "personnages/joris-jurgen": "Joris Jurgen",
+      "regions/la-source": "La Source (région)",
+      "personnages/tiama": "Tiama"
+    },
+    "sources": [
+      "https://api.dofusdb.fr/items/34753",
+      "https://api.dofusdb.fr/documents/787",
+      "https://www.dofuspourlesnoobs.com/la-justice-est-aveugle.html"
+    ],
+    "related": [
+      "bellaphones",
+      "dragons-primordiaux",
+      "zuhul-le-gardien"
+    ]
   },
   {
     "letter": "L",
@@ -2019,6 +2317,32 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "P",
+    "title": "Pestemort",
+    "category": "événements",
+    "type": "Événements",
+    "description": "Épidémie qui ravage Amakna au milieu des années 420. La fièvre et les quintes de toux sanglantes poussent les habitants à fuir tandis que Zabelle ferme les frontières de Bonta. Les chachas noirs, que la maladie épargne, sont pourchassés dans l’espoir de trouver un remède. Certains trouvent refuge dans les cimetières.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/amakna": "Amakna",
+      "regions/bonta": "Bonta",
+      "personnages/zabel-sheran-sharm": "Zabel Sheran Sharm"
+    },
+    "sources": [
+      "https://api.dofusdb.fr/documents/781"
+    ],
+    "related": [
+      "amakna",
+      "bonta",
+      "chacha",
+      "zabelle",
+      "titevile"
+    ],
+    "references": [
+      "DOFUS · Histoire de Zabelle, chapitre 8"
+    ]
+  },
+  {
+    "letter": "P",
     "title": "Phorreur",
     "category": "monstres",
     "type": "Monstres",
@@ -2147,6 +2471,33 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Protozorreur est le gardien du Ventre de la Baleine sur Frigost. Il est considéré comme le chef des Krobes, d'étranges macro-organismes ayant contamine la baleine Kidibom avant de se répandre dans la région du Roc des Salbatroces."
+  },
+  {
+    "letter": "P",
+    "title": "Puits des Âmes",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Dans la Nécropole Ébène, sur l’île de la Source, Eresh la Psychopompe guidait les défunts vers le Puits des Âmes. En y plongeant, les âmes franchissent le voile qui les sépare de leur prochaine incarnation. Des résidus d’Ombrâmes s’accumulent au fond du puits. Pour en rouvrir l’accès, les esprits de six Bellaphones unissent les feux de leurs lignées. Bédicée brise la barrière d’un coup de poing enflammé.",
+    "links": {
+      "regions/la-source": "La Source (région)",
+      "groupes/bellaphones": "Les Bellaphones",
+      "histoire/dofus-mmo": "DOFUS"
+    },
+    "sources": [
+      "https://api.dofusdb.fr/npc-messages/71704",
+      "https://api.dofusdb.fr/items/34881",
+      "https://www.dofuspourlesnoobs.com/les-fleurs-du-mal.html"
+    ],
+    "related": [
+      "eresh",
+      "la-source",
+      "bedicee",
+      "nadehuena",
+      "pitaya",
+      "aconit",
+      "lallaru",
+      "rinabu"
+    ]
   },
   {
     "letter": "P",
@@ -2337,11 +2688,11 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "S",
-    "title": "Scarabosse Dore",
+    "title": "Scarabosse Doré",
     "image": "/assets/bestiaire/boss/scarabosse-dore.webp",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Le Scarabosse Dore est le redoutable gardien du donjon des Scarafeuilles. Dominant ses semblables par sa taille et sa puissance, il veille sur les profondeurs du repaire avec une vigilance qui decourage les aventuriers les moins téméraires."
+    "description": "Le Scarabosse Doré est le redoutable gardien du donjon des Scarafeuilles. Dominant ses semblables par sa taille et sa puissance, il veille sur les profondeurs du repaire avec une vigilance qui décourage les aventuriers les moins téméraires."
   },
   {
     "letter": "S",
@@ -2390,6 +2741,30 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "monstres",
     "type": "Monstres",
     "description": "Le Shogun Tofugawa est le gardien de la tombe qui porte son nom, mais également l'un des nombreux esprits condamnés à errer sur l'île de Grobe."
+  },
+  {
+    "letter": "S",
+    "title": "Sanctuaire céleste",
+    "category": "lieux",
+    "type": "Lieux",
+    "description": "Le Sanctuaire céleste domine l’Île des Bellaphones, au-dessus des nuages. Là où le sentier s’arrête au bord de la falaise, Volubilis donne à l’aventurier la forme d’un aigle pour qu’il puisse le rejoindre. Une fresque y retrace les origines des Bellaphones. Les esprits des six Dragons Primordiaux y accueillent les héritiers de leurs lignées et leur proposent chacun trois épreuves.",
+    "links": {
+      "regions/ile-des-bellaphones": "Île des Bellaphones",
+      "groupes/bellaphones": "Les Bellaphones",
+      "groupes/dragons-primordiaux": "Dragons Primordiaux",
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "sources": [
+      "https://wakfulabs.com/quests/les-secrets-des-bellaphones/",
+      "https://wak-lab.com/GuideIleBellaphones.dc"
+    ],
+    "related": [
+      "ile-des-bellaphones",
+      "volubilis",
+      "bellaphones",
+      "dragons-primordiaux",
+      "bellaura"
+    ]
   },
   {
     "letter": "S",
@@ -2704,11 +3079,19 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Dofus primordiaux",
     "category": "objets",
     "type": "Objets",
-    "description": "Les six œufs draconiques nommés Émeraude, Pourpre, Turquoise, Ocre, Ivoire et Ébène. Leur puissance et leur harmonie sont liées au destin du Monde des Douze. Les réunir confère un pouvoir exceptionnel, ce qui en fait l’objet de nombreuses convoitises, notamment celle d’Ogrest.",
+    "description": "Les six œufs dont sont issus les Dragons Primordiaux portent les noms d’Émeraude, de Pourpre, de Turquoise, d’Ocre, d’Ivoire et d’Ébène. Selon le récit du sari de Tiama, les dragons ont créé la Source en déposant leurs Dofus sur le Monde des Dix. Six rivières de Wakfu y transportent les éclats de leurs coquilles jusqu’au Lac Originel. L’harmonie des six Dofus, qu’Ogrest parviendra à réunir, contribue à l’équilibre du Monde des Douze.",
     "sources": [
       "https://www.dofuspourlesnoobs.com/les-dofus.html",
-      "https://www.dofuspourlesnoobs.com/au-detour-d-un-reve-perdu.html"
-    ]
+      "https://www.dofuspourlesnoobs.com/au-detour-d-un-reve-perdu.html",
+      "https://api.dofusdb.fr/documents/789",
+      "https://api.dofusdb.fr/documents/787",
+      "https://api.dofusdb.fr/items/34753"
+    ],
+    "links": {
+      "groupes/dragons-primordiaux": "Dragons Primordiaux",
+      "histoire/histoire-la-source": "La Source",
+      "personnages/tiama": "Tiama"
+    }
   },
   {
     "letter": "D",
@@ -2739,6 +3122,51 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Espace entièrement blanc et vide, utilisé comme prison pour Qilby. Coupé du reste du monde, il y endure une solitude dont il ne peut s’échapper par ses propres moyens. Cette réclusion occupe une place centrale dans son conflit avec Yugo et dans l’histoire du peuple éliatrope.",
     "sources": [
       "WAKFU, série animée - Ankama, saison 2, épisodes 25 et 26."
+    ]
+  },
+  {
+    "letter": "B",
+    "title": "Bellaura",
+    "category": "energies",
+    "type": "Énergies",
+    "description": "La Bellaura est une aura qui suit les déplacements du Bellaphone pendant son tour de combat. Ses effets dépendent de la lignée draconique choisie. Lorsqu’elle se déclenche, elle touche tous les combattants présents dans son cercle, alliés comme adversaires. Le Bellaphone peut la transmettre à un autre combattant ou même la dédoubler.",
+    "links": {
+      "groupes/bellaphones": "Les Bellaphones",
+      "groupes/dragons-primordiaux": "Dragons Primordiaux",
+      "histoire/wakfu-mmo": "WAKFU"
+    },
+    "sources": [
+      "https://steamcommunity.com/games/215080/announcements/detail/677389771217044924?l=french"
+    ],
+    "related": [
+      "bellaphones",
+      "dragons-primordiaux",
+      "dofus-primordiaux"
+    ]
+  },
+  {
+    "letter": "F",
+    "title": "Feu Blanc",
+    "aliases": [
+      "Feu Blanc de la Sagesse et de la Vie Primordiale"
+    ],
+    "category": "energies",
+    "type": "Énergies",
+    "description": "Les Huppermages appellent Feu Blanc le Wakfu, énergie créatrice qu’ils associent à la vie. Ils veillent à son équilibre avec le Feu Noir, nom qu’ils donnent à la Stasis. Une légende rapportée par Titevile évoque un lac baigné de Feu Blanc dont les eaux guériraient les blessures les plus graves. Les récits le situent au pied des Montagnes des Koalaks ou dans les plaines orientales de Cania. Rien ne permet de l’identifier au Lac Originel.",
+    "links": {
+      "groupes/huppermages": "Les Huppermages",
+      "regions/montagnes-koalaks": "Montagnes des Koalaks",
+      "regions/cania": "Plaines de Cania",
+      "histoire/dofus-mmo": "DOFUS"
+    },
+    "sources": [
+      "https://api.dofusdb.fr/documents/782"
+    ],
+    "related": [
+      "wakfu",
+      "stasis",
+      "zabelle",
+      "lac-originel"
     ]
   },
   {
@@ -2931,17 +3359,20 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "letter": "A",
     "title": "Aconit",
     "aliases": [
-      "Esprit d’Aconit"
+      "Esprit d’Aconit",
+      "Aconit, l’herboriste"
     ],
     "category": "personnages",
     "type": "Personnage",
-    "description": "Aconit appartient à la lignée Émeraude des Bellaphones. Dans la nécropole de la Source, son esprit répond à l’offrande d’un chrysanthème immaculé, puis disparaît dans un rire espiègle quand on lui demande de l’aide pour atteindre le puits des âmes.",
+    "description": "Herboriste de la lignée Émeraude, Aconit parcourait le monde en quête de plantes à ajouter à sa collection. À la Nécropole Ébène, un chrysanthème immaculé fait apparaître son esprit. Elle disparaît dans un rire espiègle quand l’aventurier lui demande de l’aider à atteindre le Puits des Âmes.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "groupes/bellaphones": "Les Bellaphones"
+      "groupes/bellaphones": "Les Bellaphones",
+      "histoire/histoire-la-source": "La Source"
     },
     "sources": [
-      "https://lemondedesdouze.fr/quetes/guide.php?slug=les-fleurs-du-mal"
+      "https://lemondedesdouze.fr/quetes/guide.php?slug=les-fleurs-du-mal",
+      "https://api.dofusdb.fr/documents/809"
     ],
     "references": [
       "DOFUS · PNJ 8126",
@@ -2949,7 +3380,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     ],
     "related": [
       "bedicee",
-      "rinabu"
+      "rinabu",
+      "elil"
     ]
   },
   {
@@ -4064,17 +4496,20 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "letter": "B",
     "title": "Bédicée",
     "aliases": [
-      "Esprit de Bédicée"
+      "Esprit de Bédicée",
+      "Bédicée l’indomptable"
     ],
     "category": "personnages",
     "type": "Personnage",
-    "description": "Une offrande de coquelicot immaculé fait apparaître l’esprit de Bédicée, Bellaphone de la lignée Pourpre. Au puits des âmes, son poing enveloppé de flammes porte le coup qui brise la barrière.",
+    "description": "Bédicée l’indomptable appartenait à la lignée Pourpre des Bellaphones. Son épitaphe évoque la fougue avec laquelle elle rendait courage aux siens. Dans la Nécropole Ébène, un coquelicot immaculé rappelle son esprit. Au Puits des Âmes, son poing enveloppé de flammes brise la barrière.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "groupes/bellaphones": "Les Bellaphones"
+      "groupes/bellaphones": "Les Bellaphones",
+      "histoire/histoire-la-source": "La Source"
     },
     "sources": [
-      "https://lemondedesdouze.fr/quetes/guide.php?slug=les-fleurs-du-mal"
+      "https://lemondedesdouze.fr/quetes/guide.php?slug=les-fleurs-du-mal",
+      "https://api.dofusdb.fr/documents/806"
     ],
     "references": [
       "DOFUS · PNJ 8121",
@@ -4082,7 +4517,34 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     ],
     "related": [
       "lallaru",
-      "nadehuena"
+      "nadehuena",
+      "guira"
+    ]
+  },
+  {
+    "id": "bellawn",
+    "letter": "B",
+    "title": "Bellawn",
+    "aliases": [
+      "Bellawn l’anti-bella"
+    ],
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "À la Nécropole Ébène de la Source, l’épitaphe de Bellawn raconte la croisade de ce Bellaphone contre les mots contenant « Bella ». Ses camarades lui rappelaient en vain que ces syllabes faisaient partie de leur héritage. Par une ironie du sort, son propre nom commençait par les cinq lettres qu’il voulait bannir.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "groupes/bellaphones": "Les Bellaphones",
+      "histoire/histoire-la-source": "La Source"
+    },
+    "sources": [
+      "https://api.dofusdb.fr/documents/804"
+    ],
+    "references": [
+      "DOFUS · Bellawn l’anti-bella, document 804"
+    ],
+    "related": [
+      "bellaphones",
+      "la-source"
     ]
   },
   {
@@ -5297,10 +5759,12 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Cirle Drawde",
     "category": "personnages",
     "type": "Personnage",
-    "description": "À l’atelier des alchimistes d’Astrub, Cirle Drawde veut impressionner Nibé Lulle avec une potion de sa fabrication. Il lui manque cinq fleurs violettes qu’il faut cueillir et rapporter avant qu’elles ne se fanent.",
+    "description": "À l’atelier des alchimistes d’Astrub, Cirle Drawde espère impressionner Nibé Lulle avec une potion de sa fabrication. Il lui manque cinq fleurs violettes qui se fanent à peine cueillies. Le Bellaphone envoyé par Patt les garde fraîches grâce aux dons de la lignée de Terrakourial.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "regions/astrub": "Astrub"
+      "regions/astrub": "Astrub",
+      "groupes/bellaphones": "Les Bellaphones",
+      "personnages/terrakourial": "Terrakourial"
     },
     "sources": [
       "https://www.dofuspourlesnoobs.com/patt-patrouille.html"
@@ -5591,14 +6055,18 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Dame du Lac",
     "category": "personnages",
     "type": "Personnage",
-    "description": "À la Source, la Dame du Lac annonce que les Bellaphones sont de nouveau nombreux à voir le jour. Elle invite les nouveaux venus à découvrir les Dragons Primordiaux dans le livre que le temple leur consacre.",
+    "description": "Née d’un éclat de coquille turquoise à la demande de Dardondakal, la Dame du Lac accueille les jeunes Bellaphones à la Source. Le dragon blanc lui a confié le soin de les guider hors des voies traditionnelles. À ceux qui veulent connaître les six Dragons Primordiaux, elle conseille de consulter le livre du temple.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
       "groupes/bellaphones": "Les Bellaphones",
-      "groupes/dragons-primordiaux": "Dragons Primordiaux"
+      "groupes/dragons-primordiaux": "Dragons Primordiaux",
+      "histoire/histoire-la-source": "La Source",
+      "personnages/dardondakal": "Dardondakal"
     },
     "sources": [
-      "https://www.dofuspourlesnoobs.com/devotion-aux-dragons-primordiaux.html"
+      "https://www.dofuspourlesnoobs.com/devotion-aux-dragons-primordiaux.html",
+      "https://api.dofusdb.fr/npc-messages/71457",
+      "https://api.dofusdb.fr/documents/789"
     ],
     "references": [
       "DOFUS · PNJ 8043",
@@ -6133,10 +6601,12 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Églantine",
     "category": "personnages",
     "type": "Personnage",
-    "description": "Églantine est la musicienne des trois sœurs Bellaphones. Elle accompagne son chant à la harpe pour envoûter leurs visiteurs. Retenue sur l’île, elle rêve de rencontrer d’autres musiciens.",
+    "description": "Des trois sœurs de l’Île des Bellaphones, Églantine est la musicienne. Elle accompagne son chant à la harpe. Pendant qu’elle joue, Ipomée et Hellébore envoûtent les voyageurs. Les sœurs les changent en Hominideux et se nourrissent de leur Wakfu. Retenue sur l’île, Églantine rêve de rencontrer d’autres musiciens.",
     "links": {
       "histoire/wakfu-mmo": "WAKFU",
-      "groupes/bellaphones": "Les Bellaphones"
+      "groupes/bellaphones": "Les Bellaphones",
+      "regions/ile-des-bellaphones": "Île des Bellaphones",
+      "personnages/soeurs-bellaphones": "Sœurs Bellaphones"
     },
     "references": [
       "WAKFU · content.75.7515, content.75.7471, content.75.7481, content.7.5937, content.159.7466"
@@ -6145,6 +6615,11 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "hellebore",
       "ipomee",
       "volubilis"
+    ],
+    "sources": [
+      "https://wakfu.wiki.gg/wiki/Bellaphone_Island_(questline)",
+      "https://wakfulabs.com/quests/les-secrets-des-bellaphones/",
+      "https://wak-lab.com/quete-ile-des-bellaphones-prologue.dc"
     ]
   },
   {
@@ -7645,10 +8120,12 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Hellébore",
     "category": "personnages",
     "type": "Personnage",
-    "description": "Hellébore est l’une des trois sœurs Bellaphones. Pendant qu’Églantine joue de la harpe et qu’Ipomée captive leur visiteur du regard, Hellébore l’attire doucement à elle jusqu’à ce qu’il perde connaissance.",
+    "description": "Sur l’Île des Bellaphones, Hellébore attire les visiteurs à elle au son de la harpe d’Églantine, tandis qu’Ipomée capte leur regard. Quand ils perdent connaissance, les trois sœurs les transforment en Hominideux. Elles se nourrissent du Wakfu de leurs captifs et les envoient prendre d’autres voyageurs au piège.",
     "links": {
       "histoire/wakfu-mmo": "WAKFU",
-      "groupes/bellaphones": "Les Bellaphones"
+      "groupes/bellaphones": "Les Bellaphones",
+      "regions/ile-des-bellaphones": "Île des Bellaphones",
+      "personnages/soeurs-bellaphones": "Sœurs Bellaphones"
     },
     "references": [
       "WAKFU · content.75.7482, content.75.7470, content.75.7504, content.7.5938, content.159.7468"
@@ -7656,6 +8133,11 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "related": [
       "ipomee",
       "volubilis"
+    ],
+    "sources": [
+      "https://wakfu.wiki.gg/wiki/Bellaphone_Island_(questline)",
+      "https://wakfulabs.com/quests/les-secrets-des-bellaphones/",
+      "https://wak-lab.com/quete-ile-des-bellaphones-prologue.dc"
     ]
   },
   {
@@ -7940,16 +8422,23 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Ipomée",
     "category": "personnages",
     "type": "Personnage",
-    "description": "Ipomée est l’une des trois sœurs Bellaphones. Lorsqu’un visiteur tente de se relever, elle le retient et plonge son regard dans le sien tandis qu’Églantine joue de la harpe.",
+    "description": "Sur l’Île des Bellaphones, quand un voyageur tente de se relever, Ipomée le retient et plonge son regard dans le sien. La harpe d’Églantine et le geste d’Hellébore achèvent de l’ensorceler. Changé en Hominideux, il livre aux sœurs de nouvelles victimes dont elles absorbent le Wakfu.",
     "links": {
       "histoire/wakfu-mmo": "WAKFU",
-      "groupes/bellaphones": "Les Bellaphones"
+      "groupes/bellaphones": "Les Bellaphones",
+      "regions/ile-des-bellaphones": "Île des Bellaphones",
+      "personnages/soeurs-bellaphones": "Sœurs Bellaphones"
     },
     "references": [
       "WAKFU · content.75.7472, content.75.7469, content.75.7481, content.7.5939, content.159.7467"
     ],
     "related": [
       "volubilis"
+    ],
+    "sources": [
+      "https://wakfu.wiki.gg/wiki/Bellaphone_Island_(questline)",
+      "https://wakfulabs.com/quests/les-secrets-des-bellaphones/",
+      "https://wak-lab.com/quete-ile-des-bellaphones-prologue.dc"
     ]
   },
   {
@@ -8989,24 +9478,28 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "letter": "L",
     "title": "Lallaru",
     "aliases": [
-      "Esprit de Lallaru"
+      "Esprit de Lallaru",
+      "Lallaru, le porte-chagrin"
     ],
     "category": "personnages",
     "type": "Personnage",
-    "description": "Une tulipe immaculée attire l’esprit de Lallaru, Bellaphone de la lignée Ébène. Alertée par la multiplication des Ombrâmes dans la nécropole de la Source, elle rejoint le puits des âmes pour aider à en forcer l’accès.",
+    "description": "Lallaru, « le porte-chagrin », pleurait les défunts de la Source avec une sincérité qui émouvait toute l’assemblée. Une tulipe immaculée rappelle l’esprit de cette Bellaphone de la lignée Ébène. La multiplication des Ombrâmes pousse Lallaru à rejoindre le Puits des Âmes pour en libérer l’accès.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "groupes/bellaphones": "Les Bellaphones"
+      "groupes/bellaphones": "Les Bellaphones",
+      "histoire/histoire-la-source": "La Source"
     },
     "sources": [
-      "https://lemondedesdouze.fr/quetes/guide.php?slug=les-fleurs-du-mal"
+      "https://lemondedesdouze.fr/quetes/guide.php?slug=les-fleurs-du-mal",
+      "https://api.dofusdb.fr/documents/807"
     ],
     "references": [
       "DOFUS · PNJ 8122",
       "Texte FR 1234409, 1234410, 1234910…"
     ],
     "related": [
-      "nadehuena"
+      "nadehuena",
+      "eresh"
     ]
   },
   {
@@ -9290,10 +9783,12 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Lisa Midas",
     "category": "personnages",
     "type": "Personnage",
-    "description": "Près d’Astrub, le Tofu de Lisa Midas s’est réfugié dans un grenier malgré son vertige. Lisa appelle à l’aide quand des Bêbêtes incendiaires lui barrent le passage et menacent de mettre le feu à la grange.",
+    "description": "Dans les champs d’Astrub, Lisa Midas appelle à l’aide pour son Tofu. Malgré son vertige, il s’est réfugié dans le grenier d’une grange que des Bêbêtes incendiaires menacent d’embraser. Le Bellaphone envoyé par Patt fait appel aux pouvoirs d’Aguabrial pour écarter le danger.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "regions/astrub": "Astrub"
+      "regions/astrub": "Astrub",
+      "groupes/bellaphones": "Les Bellaphones",
+      "personnages/aguabrial": "Aguabrial"
     },
     "sources": [
       "https://www.dofuspourlesnoobs.com/patt-patrouille.html"
@@ -10456,6 +10951,32 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     ]
   },
   {
+    "id": "miredo-peule",
+    "letter": "M",
+    "title": "Mirédo Peule",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Dans le sous-sol du temple des Bellaphones, à la Source, Mirédo Peule organise les entraînements contre les Dopeuls. En étudiant les fresques, il a retrouvé les techniques de combat que Guira, première de la lignée d’Ignemikhal, enseignait aux premiers Bellaphones. Il en a transmis les rudiments aux Dopeuls qu’il a capturés.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "groupes/bellaphones": "Les Bellaphones",
+      "histoire/histoire-la-source": "La Source"
+    },
+    "sources": [
+      "https://api.dofusdb.fr/npc-messages/60663",
+      "https://www.dofuspourlesnoobs.com/chasse-au-dopeul-bellaphone.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 8044",
+      "Texte FR 1228378, 1202133, 1202135"
+    ],
+    "related": [
+      "dopeul",
+      "guira",
+      "bellaphones"
+    ]
+  },
+  {
     "id": "module",
     "letter": "M",
     "title": "Mod’Ule",
@@ -10628,21 +11149,27 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "letter": "N",
     "title": "Nadehuena",
     "aliases": [
-      "Esprit de Nadehuena"
+      "Esprit de Nadehuena",
+      "Nadehuena, la tisseuse de mots"
     ],
     "category": "personnages",
     "type": "Personnage",
-    "description": "Nadehuena est une Bellaphone de la lignée Ivoire. Une offrande d’asphodèle immaculé fait apparaître son esprit dans la nécropole de la Source. Elle explique alors comment unir plusieurs feux pour ouvrir le puits des âmes.",
+    "description": "Nadehuena, dite « la tisseuse de mots », était une poète de la lignée Ivoire très proche de ses sœurs de la lignée Ocre. Dans la Nécropole Ébène, son esprit répond à l’offrande d’un asphodèle immaculé. Elle explique aux autres Bellaphones comment unir leurs feux pour ouvrir le Puits des Âmes.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "groupes/bellaphones": "Les Bellaphones"
+      "groupes/bellaphones": "Les Bellaphones",
+      "histoire/histoire-la-source": "La Source"
     },
     "sources": [
-      "https://lemondedesdouze.fr/quetes/guide.php?slug=les-fleurs-du-mal"
+      "https://lemondedesdouze.fr/quetes/guide.php?slug=les-fleurs-du-mal",
+      "https://api.dofusdb.fr/documents/808"
     ],
     "references": [
       "DOFUS · PNJ 8123",
       "Texte FR 1234377, 1234378, 1234919…"
+    ],
+    "related": [
+      "utu"
     ]
   },
   {
@@ -10765,14 +11292,17 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Nibé Lulle",
     "category": "personnages",
     "type": "Personnage",
-    "description": "À l’atelier des alchimistes d’Astrub, Nibé Lulle renseigne les voyageurs sur le sérum contre la Pandrista. C’est aussi à lui que Cirle Drawde espère faire la démonstration de ses talents d’alchimiste.",
+    "description": "Alchimiste d’Astrub, Nibé Lulle renseigne les voyageurs sur le sérum contre la Pandrista. C’est aussi à lui que Cirle Drawde veut présenter sa nouvelle potion. Pour en réunir les ingrédients, Cirle s’en remet à un Bellaphone capable de préserver les fleurs les plus fragiles grâce à Terrakourial.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "regions/astrub": "Astrub"
+      "regions/astrub": "Astrub",
+      "groupes/bellaphones": "Les Bellaphones",
+      "personnages/terrakourial": "Terrakourial"
     },
     "sources": [
       "https://www.dofuspourlesnoobs.com/le-reveil-de-pandala.html",
-      "https://krosmoz.fandom.com/fr/wiki/Nib%C3%A9_Lulle"
+      "https://krosmoz.fandom.com/fr/wiki/Nib%C3%A9_Lulle",
+      "https://www.dofuspourlesnoobs.com/patt-patrouille.html"
     ],
     "references": [
       "DOFUS · PNJ 4344",
@@ -10842,13 +11372,19 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     ],
     "category": "personnages",
     "type": "Personnage",
-    "description": "Ancien Champion des dragons, Ninartu étudie les inscriptions des Bellaphones à la Source. Au contact d’une pierre noire des Archives d’Écorce, il retrouve son nom et découvre qu’il descend de Ninma.",
+    "description": "Le Champion nostalgique tente de déchiffrer l’écriture des Bellaphones aux Archives d’Écorce. L’aventurier lui présente la Pierre de Sourcette, une stèle bilingue. L’énergie du cœur du golem ocre réveille les souvenirs de l’ancien Champion des dragons. Une voix lui révèle son nom, Ninartu. Quand l’esprit de Ninma prononce à son tour ce nom, l’aventurier comprend que le Champion descend de l’Historienne. Au temple, il prend sa défense devant Tiama, qui reproche à Ninma d’avoir aimé un Dixien.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "groupes/dragons-primordiaux": "Dragons Primordiaux"
+      "groupes/dragons-primordiaux": "Dragons Primordiaux",
+      "groupes/bellaphones": "Les Bellaphones",
+      "histoire/histoire-la-source": "La Source",
+      "regions/la-source": "La Source (région)",
+      "personnages/tiama": "Tiama"
     },
     "sources": [
-      "https://www.dofuspourlesnoobs.com/en-quete-de-ses-racines.html"
+      "https://www.dofuspourlesnoobs.com/en-quete-de-ses-racines.html",
+      "https://api.dofusdb.fr/items/34977",
+      "https://api.dofusdb.fr/items/34646"
     ],
     "references": [
       "DOFUS · PNJ 8100, 8120",
@@ -11453,13 +11989,17 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Patt",
     "category": "personnages",
     "type": "Personnage",
-    "description": "Patt sert à la milice d’Astrub. Alors qu’une patrouille l’attend dans les Calanques, il confie quatre autres missions à une recrue bellaphone, dont le sauvetage d’un Tofu et la recherche de Philippe Hette, égaré dans les égouts.",
+    "description": "Milicien d’Astrub, Patt est un Bellaphone capable de se lier à chacun des six Dragons Primordiaux. Appelé à patrouiller dans les Calanques, il confie quatre missions à un autre Bellaphone. Du grenier de Lisa Midas au cimetière où l’attend Stella, sa recrue devra faire appel aux pouvoirs des six lignées.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "regions/astrub": "Astrub"
+      "regions/astrub": "Astrub",
+      "groupes/bellaphones": "Les Bellaphones",
+      "groupes/dragons-primordiaux": "Dragons Primordiaux"
     },
     "sources": [
-      "https://www.dofuspourlesnoobs.com/patt-patrouille.html"
+      "https://www.dofuspourlesnoobs.com/patt-patrouille.html",
+      "https://api.dofusdb.fr/npc-messages/60827",
+      "https://api.dofusdb.fr/npc-messages/60828"
     ],
     "references": [
       "DOFUS · PNJ 8080",
@@ -11757,11 +12297,12 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Philippe Hette",
     "category": "personnages",
     "type": "Personnage",
-    "description": "Pour prouver son courage, Philippe Hette suit ses amis les yeux bandés dans les égouts d’Astrub. Abandonné dans l’obscurité, il doit son retour à la lumière d’un Bellaphone de la lignée de Dardondakal.",
+    "description": "Pour prouver son courage, Philippe Hette suit ses amis les yeux bandés dans les égouts d’Astrub. Ils l’y abandonnent dans le noir. À la demande du milicien Patt, un Bellaphone fait appel à la lumière de Dardondakal pour le rassurer et le guider jusqu’à l’échelle qui mène à la surface.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
       "regions/astrub": "Astrub",
-      "personnages/dardondakal": "Dardondakal"
+      "personnages/dardondakal": "Dardondakal",
+      "groupes/bellaphones": "Les Bellaphones"
     },
     "sources": [
       "https://www.dofuspourlesnoobs.com/patt-patrouille.html"
@@ -11795,17 +12336,21 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "letter": "P",
     "title": "Pitaya",
     "aliases": [
-      "Esprit de Pitaya"
+      "Esprit de Pitaya",
+      "Pitaya, la veilleuse de nuit"
     ],
     "category": "personnages",
     "type": "Personnage",
-    "description": "Pitaya appartenait à la lignée Turquoise des Bellaphones. Son esprit se manifeste à la faveur d’une offrande de myosotis immaculé et conseille d’associer les feux Ébène et Ivoire pour accéder au puits des âmes.",
+    "description": "Pitaya, la veilleuse de nuit de la lignée Turquoise, surveillait les eaux du lac et accueillait les jeunes Bellaphones que leurs cauchemars empêchaient de dormir. Son esprit répond à l’offrande d’un myosotis immaculé. Elle conseille d’unir les feux Ébène et Ivoire pour accéder au Puits des Âmes.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "groupes/bellaphones": "Les Bellaphones"
+      "groupes/bellaphones": "Les Bellaphones",
+      "histoire/histoire-la-source": "La Source",
+      "personnages/tiama": "Tiama"
     },
     "sources": [
-      "https://lemondedesdouze.fr/quetes/guide.php?slug=les-fleurs-du-mal"
+      "https://lemondedesdouze.fr/quetes/guide.php?slug=les-fleurs-du-mal",
+      "https://api.dofusdb.fr/documents/811"
     ],
     "references": [
       "DOFUS · PNJ 8125",
@@ -12452,24 +12997,28 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "letter": "R",
     "title": "Rinabu",
     "aliases": [
-      "Esprit de Rinabu"
+      "Esprit de Rinabu",
+      "Rinabu, l’astronome"
     ],
     "category": "personnages",
     "type": "Personnage",
-    "description": "L’esprit de Rinabu, Bellaphone de la lignée Ocre, apparaît dans la nécropole de la Source lorsqu’on lui offre un cempasúchil immaculé. Elle suggère de faire appel à la lignée Pourpre pour briser la barrière du puits des âmes.",
+    "description": "Astronome de la lignée Ocre, Rinabu savait prédire la course des astres. Dans la Nécropole Ébène, son esprit apparaît à qui lui offre un cempasúchil immaculé. Pour briser la barrière du Puits des Âmes, elle recommande de faire appel à une Bellaphone de la lignée Pourpre.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "groupes/bellaphones": "Les Bellaphones"
+      "groupes/bellaphones": "Les Bellaphones",
+      "histoire/histoire-la-source": "La Source"
     },
     "sources": [
-      "https://lemondedesdouze.fr/quetes/guide.php?slug=les-fleurs-du-mal"
+      "https://lemondedesdouze.fr/quetes/guide.php?slug=les-fleurs-du-mal",
+      "https://api.dofusdb.fr/documents/810"
     ],
     "references": [
       "DOFUS · PNJ 8124",
       "Texte FR 1234441, 1234442, 1234443…"
     ],
     "related": [
-      "bedicee"
+      "bedicee",
+      "ninma"
     ]
   },
   {
@@ -12504,10 +13053,13 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     ],
     "category": "personnages",
     "type": "Personnage",
-    "description": "Rocky est le Chienchien de Stella. Son fantôme reparaît au cimetière d’Astrub et réclame un morceau de viande caramélisée. Il le destine à sa maîtresse pour la remercier de tout ce qu’elle a fait pour lui.",
+    "description": "Chienchien de Stella, Rocky revient sous forme de fantôme grâce à un Bellaphone lié à Grougalorasalar. Il réclame un morceau de la viande que le boucher Saketsu réserve à ses meilleurs clients. Avec la discrétion d’Aerafal puis le feu d’Ignemikhal, le Bellaphone la dérobe et la caramélise. Rocky réserve ce morceau à sa maîtresse pour la remercier de ses soins.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "regions/astrub": "Astrub"
+      "regions/astrub": "Astrub",
+      "groupes/bellaphones": "Les Bellaphones",
+      "personnages/aerafal": "Aerafal",
+      "personnages/ignemikhal": "Ignemikhal"
     },
     "sources": [
       "https://www.dofuspourlesnoobs.com/patt-patrouille.html"
@@ -12719,6 +13271,33 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "related": [
       "tassa-ivy",
       "rish-claymore"
+    ]
+  },
+  {
+    "id": "saketsu",
+    "letter": "S",
+    "title": "Saketsu",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Boucher sacrieur d’Astrub, Saketsu remercie chaque matin les créatures qui ont donné leur vie pour nourrir ses clients. Il réserve sa viande suprême à ses habitués. Le fantôme de Rocky en réclame pourtant un morceau pour Stella. Un Bellaphone se lie alors à Aerafal pour le dérober, puis à Ignemikhal pour le caraméliser.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "regions/astrub": "Astrub"
+    },
+    "sources": [
+      "https://api.dofusdb.fr/npc-messages/30821",
+      "https://api.dofusdb.fr/npc-messages/60865",
+      "https://www.dofuspourlesnoobs.com/patt-patrouille.html"
+    ],
+    "references": [
+      "DOFUS · PNJ 4347",
+      "Texte FR 750653, 1205915, 1227824"
+    ],
+    "related": [
+      "rocky",
+      "stella",
+      "patt",
+      "sacrieur"
     ]
   },
   {
@@ -13210,11 +13789,12 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Stella",
     "category": "personnages",
     "type": "Personnage",
-    "description": "Au cimetière d’Astrub, Stella demande à un Bellaphone de la lignée de Grougalorasalar de l’aider à retrouver le fantôme de Rocky, son Chienchien disparu depuis plusieurs mois.",
+    "description": "Au cimetière d’Astrub, Stella prie sur la tombe de Rocky avec un Bellaphone de la lignée de Grougalorasalar. Le fantôme de son Chienchien apparaît et réclame de la viande. Quand Stella comprend que Rocky voulait lui en faire cadeau, elle lui propose de la partager.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
       "regions/astrub": "Astrub",
-      "personnages/grougalorasalar": "Grougalorasalar"
+      "personnages/grougalorasalar": "Grougalorasalar",
+      "groupes/bellaphones": "Les Bellaphones"
     },
     "sources": [
       "https://www.dofuspourlesnoobs.com/patt-patrouille.html"
@@ -13558,6 +14138,29 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     ],
     "references": [
       "WAKFU · content.7.3917"
+    ]
+  },
+  {
+    "id": "titevile",
+    "letter": "T",
+    "title": "Titevile",
+    "category": "personnages",
+    "type": "Personnage",
+    "description": "Titevile signe l’Histoire de Zabelle, un récit qui mêle archives et légendes. Les chapitres consacrés à la prospérité de Bonta et à la pestemort en Amakna témoignent de sa méfiance envers la reine. Titevile reconnaît toutefois n’avoir trouvé aucune preuve de la responsabilité de Zabelle ou de son dragon dans l’épidémie.",
+    "links": {
+      "histoire/dofus-mmo": "DOFUS",
+      "personnages/zabel-sheran-sharm": "Zabel Sheran Sharm"
+    },
+    "sources": [
+      "https://api.dofusdb.fr/documents/780",
+      "https://api.dofusdb.fr/documents/781",
+      "https://api.dofusdb.fr/documents/782"
+    ],
+    "references": [
+      "DOFUS · Histoire de Zabelle, chapitres 7 à 9"
+    ],
+    "related": [
+      "zabelle"
     ]
   },
   {
@@ -13929,13 +14532,21 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Volubilis",
     "category": "personnages",
     "type": "Personnage",
-    "description": "Un mystérieux pouvoir retient Volubilis sur l’île des Bellaphones. Bien qu’elle soit elle-même une Bellaphone, elle s’oppose aux trois sœurs qui ensorcellent les visiteurs. Elle offre à son allié un nénufar protecteur et lui demande de retrouver l’accès à un temple caché.",
+    "description": "Retenue sur l’Île des Bellaphones par un pouvoir mystérieux, Volubilis libère un aventurier changé en Hominideux par Églantine, Hellébore et Ipomée. Elle lui confie un nénufar qui le protège de leurs sorts, puis l’affronte pour le mettre à l’épreuve dans le donjon des Verts de vase. Les Bell’œufs qui y éclosent lui donnent de nouveaux alliés. Volubilis aide ensuite l’aventurier à prendre la forme d’un Krala pour fouiller une épave, puis celle d’un aigle pour rejoindre le sanctuaire céleste.",
     "links": {
       "histoire/wakfu-mmo": "WAKFU",
-      "groupes/bellaphones": "Les Bellaphones"
+      "groupes/bellaphones": "Les Bellaphones",
+      "regions/ile-des-bellaphones": "Île des Bellaphones",
+      "personnages/soeurs-bellaphones": "Sœurs Bellaphones"
     },
     "references": [
       "WAKFU · content.75.7488, content.75.7492, content.75.7493, content.64.11789, content.7.5928, content.48.446"
+    ],
+    "sources": [
+      "https://wakfu.wiki.gg/wiki/Bellaphone_Island_(questline)",
+      "https://wakfulabs.com/quests/les-secrets-des-bellaphones/",
+      "https://wakfulabs.com/dungeons/donjon-verts-de-vase/",
+      "https://wak-lab.com/quete-ile-des-bellaphones-prologue.dc"
     ]
   },
   {
@@ -14396,20 +15007,31 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     ],
     "category": "personnages",
     "type": "Personnage",
-    "description": "Zuhul est le Titan chargé de garder la Source. Pour priver le gardien de son énergie, les sœurs de Tiama ont sacrifié leur vie en érigeant cinq barrages. Leur destruction permet à Tiama de reprendre le contrôle de Zuhul.",
+    "description": "Grâce au savoir de Ninma, Tiama crée le Titan Zuhul pour défendre la Source. Les cinq sœurs de la doyenne sacrifient leur vie pour retenir les eaux qui alimentent Zuhul. Joris et l’élu des Dofus l’affrontent cinq fois en croyant le purifier. En détruisant les barrages, ils rendent à Tiama le contrôle du Titan. Grougalorasalar reconnaît dans le feu noir qui l’a corrompu la marque d’un dragon, sans pouvoir dire lequel.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "groupes/dragons-primordiaux": "Dragons Primordiaux"
+      "groupes/dragons-primordiaux": "Dragons Primordiaux",
+      "histoire/histoire-la-source": "La Source",
+      "personnages/joris-jurgen": "Joris Jurgen",
+      "groupes/bellaphones": "Les Bellaphones",
+      "personnages/grougalorasalar": "Grougalorasalar",
+      "personnages/tiama": "Tiama"
     },
     "sources": [
-      "https://www.dofuspourlesnoobs.com/la-justice-est-aveugle.html"
+      "https://www.dofuspourlesnoobs.com/la-justice-est-aveugle.html",
+      "https://www.dofuspourlesnoobs.com/en-quete-de-ses-racines.html",
+      "https://www.dofuspourlesnoobs.com/les-fleurs-du-mal.html",
+      "https://api.dofusdb.fr/npc-messages/71652",
+      "https://api.dofusdb.fr/npc-messages/71653"
     ],
     "references": [
       "DOFUS · PNJ 8093",
       "Texte FR 1231751, 1234564"
     ],
     "related": [
-      "tiama"
+      "eresh",
+      "ninma",
+      "utu"
     ]
   },
   {

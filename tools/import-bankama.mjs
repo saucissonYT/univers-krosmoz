@@ -6,6 +6,7 @@ import { Script } from "node:vm";
 import { repartirTenues } from "./bankama-atlas.mjs";
 import { construireMoteur } from "./bankama-rules.mjs";
 import { connecter } from "./bankama-connect.mjs";
+import { integrerMinage } from "./bankama-minage.mjs";
 
 const source = readFileSync(process.argv[2] || "D:/banhammer/index.html", "utf8").replace(/\r\n?/g, "\n");
 const dossier = "assets/jeux/bankama";
@@ -335,6 +336,7 @@ code = remplacerBloc(code, "const goal=seuilVoyage(st.zone+1);", "if(st.zone===1
 
 const moteur = construireMoteur(code);
 code = connecter(code,hash(moteur));
+code = integrerMinage(code);
 
 // Conserver le curseur natif, y compris dans les boîtes de dialogue.
 html = remplacerBloc(html, "/* Le losange reste sur le pixel", "/* Les pactes laissent la silhouette");

@@ -105,7 +105,6 @@
     },
     {
       label: "Autres",
-      href: "lexique",
       match: ["/lexique", "/pages/lexique", "/pages/media/galerie", "/jeux", "/pages/media/arbre-affinites"],
       items: [
         { label: "Lexique", href: "lexique" },
@@ -243,9 +242,9 @@
   // Retrouver les caractères d'origine pour ne pas altérer le texte affiché.
   const highlightSearch = (element, value, terms) => {
     const text = value.trim();
-    const normalized = sharedNormalizeSearch(text);
+    const normalized = sharedNormalizeSearch(text).replace(/œ/g, "oe");
     const ranges = [];
-    for (const term of new Set(terms)) {
+    for (const term of new Set(terms.map(value => value.replace(/œ/g, "oe")))) {
       if (!term) continue;
       let start = normalized.indexOf(term);
       while (start !== -1) {
@@ -258,7 +257,12 @@
       return;
     }
 
-    const chars = Array.from(text.matchAll(/\s+|[^’'\u0300-\u036f][\u0300-\u036f]*/g));
+    const chars = [];
+    for (const match of text.matchAll(/\s+|[^’'\u0300-\u036f][\u0300-\u036f]*/g)) {
+      chars.push(match);
+      // Les deux positions de « oe » désignent le même caractère affiché.
+      if (/^[œŒ]/.test(match[0])) chars.push(match);
+    }
     const parts = [];
     let cursor = 0;
     for (const [start, end] of ranges.sort((a, b) => a[0] - b[0] || b[1] - a[1])) {
@@ -612,9 +616,13 @@
   const renderNavItem = (entry) => {
     if (entry.items) {
       const active = isActive(entry) ? " active" : "";
+      const label = `${entry.label} <span class="nav-caret" aria-hidden="true">&#9662;</span>`;
+      const trigger = entry.href
+        ? `<a class="nav-link${active}" href="${relativeFromPage(entry.href)}">${label}</a>`
+        : `<button type="button" class="nav-link${active}">${label}</button>`;
       return `
       <div class="nav-item nav-dropdown">
-        <a class="nav-link${active}" href="${relativeFromPage(entry.href)}">${entry.label} <span class="nav-caret" aria-hidden="true">&#9662;</span></a>
+        ${trigger}
         <div class="nav-menu">
           ${entry.items.map((item) => `<a class="nav-menu-item" href="${relativeFromPage(item.href)}">${item.label}</a>`).join("")}
         </div>
@@ -703,7 +711,12 @@
 
     });
 
-    mountAnalytics();
+    // Les chroniques fixent leur titre sur document avant que l’événement ne remonte à window.
+    if (new URLSearchParams(location.search).has("chronique") && document.readyState !== "complete") {
+      window.addEventListener("DOMContentLoaded", mountAnalytics, { once: true });
+    } else {
+      mountAnalytics();
+    }
   };
 
   const mountAnalytics = () => {
@@ -1488,7 +1501,7 @@
   const mountLexiconShortcut = async (summary, page) => {
     if (!summary) return;
     try {
-      const { default: counts } = await import("./lexicon-linked-pages.js?v=77649f5bc2");
+      const { default: counts } = await import("./lexicon-linked-pages.js?v=a6467a7cc1");
       const count = counts[page];
       if (!count) return;
       const url = new URL("pages/lexique", rootUrl);

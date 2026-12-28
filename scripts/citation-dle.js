@@ -273,7 +273,7 @@ function renderSuggestions(query) {
 
   const matches = characters
     .filter((character) => !guessedSlugs.has(character.slug))
-    .filter((character) => normalize(character.name).includes(q))
+    .filter((character) => engine.matchesCharacterSearch(character, q))
     .slice(0, 8);
 
   suggestionsEl.innerHTML = "";
@@ -462,14 +462,7 @@ function loadState() {
 function submitGuess() {
   if (finished) return;
 
-  const typed = normalize(searchInput.value);
-  let character = selectedSlug
-    ? characters.find((item) => item.slug === selectedSlug)
-    : null;
-
-  if (!character || normalize(character.name) !== typed) {
-    character = characters.find((item) => normalize(item.name) === typed);
-  }
+  const character = engine.resolveCharacterInput(characters, searchInput.value, selectedSlug);
 
   if (!character) {
     messageEl.textContent = "Choisis un personnage dans la liste.";

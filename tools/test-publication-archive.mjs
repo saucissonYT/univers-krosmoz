@@ -79,6 +79,7 @@ try {
   for (const card of references) {
     const row = catalog.find(item => item.id === card.id);
     assert.equal(row.kind, card.kind);
+    assert.ok(row.text.includes(card.character), card.title);
     if (card.href) assert.equal(row.href, card.href);
     const names = [row.title, ...row.keywords];
     assert.ok(names.includes(card.character));
@@ -86,6 +87,11 @@ try {
     if (card.citation && !/^\d+$/.test(card.citation)) assert.ok(names.includes(card.citation));
   }
   const [sample] = references;
+  const signature = "Ici, on explore le Krosmoz sous toutes ses formes : WAKFU, DOFUS";
+  seeded.record([{ ...video, id: "XqQK_nrCcms", kind: "short", text: signature }]);
+  assert.match(seeded.list().items.find(item => item.id === "XqQK_nrCcms").text, /Elaine/);
+  seeded.record([{ ...video, id: "XqQK_nrCcms", kind: "short", text: "Le récit d’Elaine. " + signature }]);
+  assert.equal(seeded.list().items.find(item => item.id === "XqQK_nrCcms").text, "Le récit d’Elaine.");
   seeded.record([{ ...sample, source: "Zaki Wakfu", title: "Titre complet" }], true);
   const merged = seeded.list().items.find(item => item.id === sample.id);
   assert.equal(merged.title, "Titre complet");

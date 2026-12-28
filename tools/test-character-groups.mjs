@@ -54,7 +54,7 @@ try {
   const travelers = 'pages/groupes/voyageurs-dimensionnels.html';
   write(travelers, read(travelers).replace(/<a class="character-card[^>]*href="\.\.\/personnages\/echo"[^>]*>[\s\S]*?<\/a>/, ''));
 
-  const uncertain = ['pandora', 'major-qiu', 'jiva', 'bilby', 'mylaise', 'bordegann', 'galanthe', 'roi-beldarion', 'mou', 'rotalstrom'];
+  const uncertain = ['pandora', 'major-qiu', 'jiva', 'bilby', 'mylaise', 'bordegann', 'galanthe', 'roi-beldarion', 'rotalstrom'];
   const preserved = new Map(uncertain.map(slug => [slug, read(`pages/personnages/${slug}.html`)]));
   const memberPortrait = read(travelers).match(/<img[^>]*alt="Major Qiu"[^>]*>/)?.[0];
   const lexiconMembers = read(travelers).match(/<ul class="group-lexicon-members"[\s\S]*?<\/ul>/)?.[0];
@@ -76,7 +76,15 @@ try {
     for (const group of confirmedGroupsFor(slug)) assert.ok(groups.includes(group), `${slug} : ${group}`);
     assert.equal(new Set(groups).size, groups.length, `Pas de doublon : ${slug}`);
     const fiche = read(`pages/personnages/${slug}.html`);
-    for (const label of labels) assert.ok(fiche.includes(`>${label}</a>`), `${slug} : ${label}`);
+    const field = fiche.match(/info-label">Groupe<\/div>\s*<div class="info-value">([\s\S]*?)<\/div>/)[1];
+    const links = [...field.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>/g)];
+    assert.equal(links.length, groups.length, slug);
+    for (const [i, id] of groups.entries()) {
+      const href = fs.existsSync(path.join(fixture, 'pages/groupes', id + '.html'))
+        ? '../groupes/' + id : '/personnages?group=' + id;
+      assert.equal(links[i][1], href, slug);
+      assert.equal(links[i][2].localeCompare(labels[i], 'fr', { sensitivity: 'base' }), 0, slug);
+    }
     const row = dle.find(row => row.slug === slug);
     if (row) assert.deepEqual(row.groupe, labels);
     const linked = related.find(row => row.href === slug);
@@ -140,6 +148,12 @@ try {
   assert.deepEqual(labelsBySlug.get('shak-shaka'), []);
   assert.deepEqual(labelsBySlug.get('manitou-zoth'), ['Les Monstres']);
   assert.deepEqual(labelsBySlug.get('ekmo'), ['Milieu du Boufbowl']);
+  assert.deepEqual(labelsBySlug.get('monsieur-m'), ['Les Brâkmariens', 'Milieu du Boufbowl']);
+  for (const slug of ['khan-karkass', 'ruel-stroud']) assert.ok(membersByGroup.get('milieu-du-boufbowl').has(slug));
+  assert.deepEqual(labelsBySlug.get('prince-de-brakmar'), ['Les Srams', 'Les Brâkmariens']);
+  for (const slug of ['bechamel', 'marmiton', 'welsh-sheran-sharm', 'mou']) {
+    assert.ok(membersByGroup.get('habitants-de-brassica').has(slug));
+  }
   assert.equal(related.find(row => row.href === 'ekmo').classLabel, 'Inconnu');
   assert.doesNotMatch(read('pages/personnages/ekmo.html'), /sacrieur/i);
   assert.doesNotMatch(context.window.KROSMOZ_SEARCH_DATA.find(row => row.href.endsWith('/ekmo')).keywords, /sacrieur/i);
@@ -184,6 +198,7 @@ try {
   execFileSync(process.execPath, [path.join(root, 'tools/build-krosmoz-dle-data.mjs')], { cwd: fixture });
   const rebuilt = JSON.parse(read('data/krosmoz-dle.json'));
   for (const catalog of [dle, rebuilt]) {
+    assert.ok(catalog.find(row => row.slug === 'prince-de-brakmar').groupLinks.some(link => link.href === '/pages/groupes/brakmariens'));
     for (const slug of membersByGroup.get('flaqueux')) {
       assert.ok(catalog.find(row => row.slug === slug).groupLinks.some(link => link.href === '/pages/groupes/flaqueux'));
     }
