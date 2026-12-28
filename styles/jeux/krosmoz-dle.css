@@ -750,6 +750,18 @@ body.dle-body .krosmoz-about-link:focus-visible {
   .dle-mode-arrow { position: absolute; }
 }
 
+@media (max-width: 1024px) {
+  .classique-dle-page .dle-search-input {
+    display: contents;
+  }
+
+  .classique-dle-page .dle-suggestions {
+    position: static;
+    grid-column: 1 / -1;
+    order: 1;
+  }
+}
+
 @media (max-width: 760px) {
   .dle-main {
     width: min(100% - 1rem, 1180px);
@@ -796,12 +808,10 @@ body.dle-body .krosmoz-about-link:focus-visible {
     grid-template-columns: 1fr;
   }
 
-  .classique-dle-page .dle-search-line,
   .citation-dle-page .dle-search-line {
     position: relative;
   }
 
-  .classique-dle-page .dle-search-input,
   .citation-dle-page .dle-search-input {
     position: static;
   }
