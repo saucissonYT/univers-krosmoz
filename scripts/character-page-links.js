@@ -50,7 +50,8 @@
   const createCrossGroupPanel = () => {
     const main = document.querySelector('.character-main');
     const bio = document.querySelector('.bio-panel');
-    if (!main || !bio || biographyMode() || main.querySelector('.character-cross-group-panel')) return;
+    if (!main || !bio || main.querySelector('.character-cross-group-panel')) return;
+    if (biographyMode() && new URLSearchParams(location.search).has('chronique')) return;
 
     const groups = getCurrentGroups();
     const file = currentHref().replace(/\.html$/, '');
@@ -63,7 +64,8 @@
         !(character.groups || []).some(group => normalizeValue(group) === displayedGroup)
       );
     }
-    const picks = shuffleCharacters(candidates).slice(0, 4);
+    const related = new Set([...main.querySelectorAll('.related-card')].map(link => link.getAttribute('href')));
+    const picks = shuffleCharacters(candidates.filter(character => !related.has(character.href))).slice(0, 4);
     if (!picks.length) return;
 
     const panel = document.createElement('section'); panel.className = 'character-cross-group-panel'; panel.setAttribute('aria-label', 'Explorer d’autres héros'); const title = document.createElement('h2'); title.className = 'character-cross-group-title'; title.textContent = 'Explorer d’autres héros'; const list = document.createElement('div'); list.className = 'character-cross-group-list'; picks.forEach((character) => { const link = document.createElement('a'); link.className = 'character-cross-group-card'; link.href = character.href; const image = document.createElement('img'); image.alt = ''; image.decoding = 'async'; relatedImages.load(image, character.image); const copy = document.createElement('span'); copy.className = 'character-cross-group-copy'; const name = document.createElement('strong'); name.textContent = character.name; const classLabel = document.createElement('span'); classLabel.textContent = character.classLabel || 'Personnage'; copy.append(name, classLabel); link.append(image, copy); list.appendChild(link); }); panel.append(title, list); main.appendChild(panel); };

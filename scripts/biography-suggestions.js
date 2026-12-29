@@ -190,11 +190,15 @@
   }
 
   function createCrossPanel(main, items, currentSlug, cfg) {
+    const related = new Set([...main.querySelectorAll('.work-related-card')].map(link => link.getAttribute('href')));
     const candidates = items
-      .filter((item) => item.slug !== currentSlug)
-      .sort(() => Math.random() - 0.5)
-      .slice(0, 4);
-    if (candidates.length < 1) return;
+      .filter((item) => item.slug !== currentSlug && !related.has(item.slug));
+    const picks = [];
+    while (picks.length < 4 && candidates.length) {
+      const index = Math.floor(Math.random() * candidates.length);
+      picks.push(candidates.splice(index, 1)[0]);
+    }
+    if (!picks.length) return;
 
     const section = document.createElement('section');
     section.className = 'work-cross-era-panel';
@@ -207,7 +211,7 @@
     const list = document.createElement('div');
     list.className = 'work-cross-era-list';
 
-    candidates.forEach((item) => {
+    picks.forEach((item) => {
       const link = document.createElement('a');
       link.className = 'work-cross-era-card';
       link.href = item.slug;

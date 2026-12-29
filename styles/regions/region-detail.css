@@ -1597,42 +1597,33 @@ body.group-biography-page .work-cross-era-copy span {
   text-transform: uppercase;
 }
 
-/* Limites responsive cross-era : identique aux pages œuvres */
-body.region-biography-page .work-cross-era-card:nth-child(n+3),
-body.group-biography-page .work-cross-era-card:nth-child(n+3) {
-  display: none;
-}
-
-@media (min-width: 641px) and (max-width: 900px) {
-  body.region-biography-page .work-cross-era-card:nth-child(-n+3),
-  body.group-biography-page .work-cross-era-card:nth-child(-n+3) {
-    display: grid;
-  }
-  body.region-biography-page .work-cross-era-card:nth-child(n+4),
-  body.group-biography-page .work-cross-era-card:nth-child(n+4) {
-    display: none;
-  }
-}
-
-@media (min-width: 901px) {
-  body.region-biography-page .work-cross-era-card:nth-child(-n+4),
-  body.group-biography-page .work-cross-era-card:nth-child(-n+4) {
-    display: grid;
-  }
-}
-
 @media (max-width: 640px) {
-  body.region-biography-page .work-cross-era-list,
-  body.group-biography-page .work-cross-era-list {
-    grid-template-columns: 1fr;
-    max-width: 420px;
+  body:is(.region-biography-page, .group-biography-page) .work-cross-era-list {
+    gap: 0.75rem;
   }
-  body.region-biography-page .work-cross-era-card:nth-child(-n+2),
-  body.group-biography-page .work-cross-era-card:nth-child(-n+2) {
-    display: grid;
+
+  body:is(.region-biography-page, .group-biography-page) .work-cross-era-card {
+    position: relative;
+    display: block;
+    aspect-ratio: 1;
+    border-radius: 0;
   }
-  body.region-biography-page .work-cross-era-card:nth-child(n+3),
-  body.group-biography-page .work-cross-era-card:nth-child(n+3) {
-    display: none;
+
+  body:is(.region-biography-page, .group-biography-page) .work-cross-era-card img {
+    width: 100%;
+    height: 100%;
+  }
+
+  body:is(.region-biography-page, .group-biography-page) .work-cross-era-copy {
+    position: absolute;
+    inset: auto 0 0;
+    padding: 1rem 0.35rem 0.55rem;
+    background: linear-gradient(transparent, rgba(5, 5, 10, 0.95));
+    text-align: center;
+  }
+
+  body:is(.region-biography-page, .group-biography-page) .work-cross-era-copy strong {
+    font-size: clamp(0.7rem, 3vw, 0.82rem);
+    letter-spacing: 0.03em;
   }
 }

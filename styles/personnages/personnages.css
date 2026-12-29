@@ -2997,14 +2997,18 @@ body.character-overview-page .info-value a {
   text-underline-offset: inherit;
 }
 
-body.character-overview-page .character-cross-group-panel {
+body.character-biography-page:not(.character-chronicle-reading) .related-panel {
+  top: auto;
+}
+
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-panel {
   grid-column: 1 / -1;
   width: min(1120px, 100%);
   margin: clamp(2.4rem, 4vw, 3.4rem) auto 0;
   text-align: center;
 }
 
-body.character-overview-page .character-cross-group-title {
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-title {
   display: grid;
   grid-template-columns: minmax(1.5em, 1fr) auto minmax(1.5em, 1fr);
   align-items: center;
@@ -3018,8 +3022,8 @@ body.character-overview-page .character-cross-group-title {
   text-transform: uppercase;
 }
 
-body.character-overview-page .character-cross-group-title::before,
-body.character-overview-page .character-cross-group-title::after {
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-title::before,
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-title::after {
   content: '';
   height: 1.5em;
   background:
@@ -3028,11 +3032,11 @@ body.character-overview-page .character-cross-group-title::after {
   filter: drop-shadow(0 0 5px #36d6db40);
 }
 
-body.character-overview-page .character-cross-group-title::after {
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-title::after {
   transform: scaleX(-1);
 }
 
-body.character-overview-page .character-cross-group-list {
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(1.2rem, 3vw, 2.2rem);
@@ -3044,7 +3048,7 @@ body.character-overview-page :is(.character-cross-group-card, .character-chronic
   box-shadow: none;
 }
 
-body.character-overview-page .character-cross-group-card {
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-card {
   position: relative;
   display: block;
   aspect-ratio: 16 / 9;
@@ -3057,7 +3061,7 @@ body.character-overview-page .character-cross-group-card {
   transition: border-color 0.24s ease, transform 0.24s ease;
 }
 
-body.character-overview-page .character-cross-group-card img {
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-card img {
   display: block;
   width: 100%;
   height: 100%;
@@ -3068,7 +3072,7 @@ body.character-overview-page .character-cross-group-card img {
   transition: filter 0.28s ease, transform 0.28s ease;
 }
 
-body.character-overview-page .character-cross-group-card::before {
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-card::before {
   content: '';
   position: absolute;
   inset: 0;
@@ -3080,7 +3084,7 @@ body.character-overview-page .character-cross-group-card::before {
   transition: background 0.24s ease;
 }
 
-body.character-overview-page .character-cross-group-card::after {
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-card::after {
   content: 'Explorer';
   position: absolute;
   inset: 0;
@@ -3100,7 +3104,7 @@ body.character-overview-page .character-cross-group-card::after {
   pointer-events: none;
 }
 
-body.character-overview-page .character-cross-group-copy {
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-copy {
   position: absolute;
   left: 0;
   right: 0;
@@ -3115,7 +3119,7 @@ body.character-overview-page .character-cross-group-copy {
   transition: opacity 0.2s ease, transform 0.22s ease;
 }
 
-body.character-overview-page .character-cross-group-copy strong {
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-copy strong {
   color: var(--gold);
   font-family: 'Cinzel', serif;
   font-size: clamp(0.82rem, 1vw, 1rem);
@@ -3125,7 +3129,7 @@ body.character-overview-page .character-cross-group-copy strong {
   text-transform: uppercase;
 }
 
-body.character-overview-page .character-cross-group-copy span {
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-copy span {
   color: rgba(255,247,223,0.82);
   font-family: 'Cinzel', serif;
   font-size: clamp(0.62rem, 0.8vw, 0.74rem);
@@ -3134,37 +3138,37 @@ body.character-overview-page .character-cross-group-copy span {
   text-transform: uppercase;
 }
 
-body.character-overview-page .character-cross-group-card:is(:hover, :focus-visible),
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-card:is(:hover, :focus-visible),
 body.character-overview-page .character-chronicle-card:is(:hover, :focus-visible) .character-chronicle-media {
   border-color: rgba(255,226,150,0.86);
   box-shadow: none;
 }
 
-body.character-overview-page .character-cross-group-card:hover,
-body.character-overview-page .character-cross-group-card:focus-visible {
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-card:hover,
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-card:focus-visible {
   outline: none;
   transform: translateY(-8px) scale(1.035);
 }
 
-body.character-overview-page .character-cross-group-card:hover img,
-body.character-overview-page .character-cross-group-card:focus-visible img {
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-card:hover img,
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-card:focus-visible img {
   filter: saturate(1.08) contrast(1.07);
   transform: scale(1.09);
 }
 
-body.character-overview-page .character-cross-group-card:hover::before,
-body.character-overview-page .character-cross-group-card:focus-visible::before {
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-card:hover::before,
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-card:focus-visible::before {
   background: rgba(0,0,0,0.58);
 }
 
-body.character-overview-page .character-cross-group-card:hover::after,
-body.character-overview-page .character-cross-group-card:focus-visible::after {
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-card:hover::after,
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-card:focus-visible::after {
   opacity: 1;
   transform: scale(1);
 }
 
-body.character-overview-page .character-cross-group-card:hover .character-cross-group-copy,
-body.character-overview-page .character-cross-group-card:focus-visible .character-cross-group-copy {
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-card:hover .character-cross-group-copy,
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-card:focus-visible .character-cross-group-copy {
   opacity: 0.28;
   transform: translateY(0.35rem);
 }
@@ -3237,7 +3241,7 @@ body.character-overview-page .character-affinity-summary::after {
     padding: 1.35rem;
   }
 
-  body.character-overview-page .character-cross-group-panel {
+  body:is(.character-overview-page, .character-biography-page) .character-cross-group-panel {
     grid-column: 1;
     width: 100%;
     margin-top: clamp(2.2rem, 5vw, 3.4rem);
@@ -3245,20 +3249,40 @@ body.character-overview-page .character-affinity-summary::after {
 }
 
 @media (max-width: 640px) {
+  body.character-biography-page:not(.character-chronicle-reading) .character-main > .related-panel {
+    --related-avatar-size: min(124px, 24vw);
+    --related-hover-size: calc(var(--related-avatar-size) + 12px);
+  }
+
+  body.character-biography-page:not(.character-chronicle-reading) .related-list {
+    gap: 0.75rem;
+  }
+
+  body.character-biography-page:not(.character-chronicle-reading) .related-card {
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+
+  body.character-biography-page:not(.character-chronicle-reading) .related-card-copy {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
   body.character-overview-page .character-main > .related-panel .related-list {
     grid-template-columns: 1fr;
     gap: 1.35rem;
   }
 
-  body.character-overview-page .character-cross-group-list {
+  body:is(.character-overview-page, .character-biography-page) .character-cross-group-list {
     gap: 0.75rem;
   }
 
-  body.character-overview-page .character-cross-group-card {
+  body:is(.character-overview-page, .character-biography-page) .character-cross-group-card {
     aspect-ratio: 1;
   }
 
-  body.character-overview-page .character-cross-group-copy {
+  body:is(.character-overview-page, .character-biography-page) .character-cross-group-copy {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.2rem;
     padding: 0.55rem 0.35rem;
@@ -3266,12 +3290,12 @@ body.character-overview-page .character-affinity-summary::after {
     text-align: center;
   }
 
-  body.character-overview-page .character-cross-group-copy strong {
+  body:is(.character-overview-page, .character-biography-page) .character-cross-group-copy strong {
     font-size: clamp(0.7rem, 3vw, 0.82rem);
     letter-spacing: 0.03em;
   }
 
-  body.character-overview-page .character-cross-group-copy span {
+  body:is(.character-overview-page, .character-biography-page) .character-cross-group-copy span {
     letter-spacing: 0.04em;
   }
 }
@@ -3854,12 +3878,12 @@ body.character-overview-page .character-affinity-summary::after {
   display: none !important;
 }
 
-body.character-overview-page .character-cross-group-title::before,
-body.character-overview-page .character-cross-group-title::after {
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-title::before,
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-title::after {
   display: block !important;
 }
 
-body.character-overview-page .character-cross-group-copy {
+body:is(.character-overview-page, .character-biography-page) .character-cross-group-copy {
   border-top: 0 !important;
 }
 
