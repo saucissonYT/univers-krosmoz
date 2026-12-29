@@ -5312,21 +5312,21 @@ a.bestiary-era-badge {
   }
 }
 
-/* Réserver une rangée aux flèches sous la fiche du bestiaire. */
+/* Réserver une rangée aux flèches sous les fiches du bestiaire et des artefacts. */
 @media (max-width: 920px) {
-  .bestiary-hunter-popup:not(.bestiary-hunter-popup--artefact) {
+  .bestiary-hunter-popup {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     align-content: center;
     gap: 0.5rem 1rem;
     padding: 0.6rem 0.6rem max(0.6rem, env(safe-area-inset-bottom));
   }
 
-  .bestiary-hunter-popup:not(.bestiary-hunter-popup--artefact) .bestiary-hunter-popup-card {
+  .bestiary-hunter-popup .bestiary-hunter-popup-card {
     grid-area: 1 / 1 / 2 / -1;
     max-height: min(720px, calc(100dvh - 5rem - env(safe-area-inset-bottom)));
   }
 
-  .bestiary-hunter-popup:not(.bestiary-hunter-popup--artefact) .bestiary-hunter-popup-nav {
+  .bestiary-hunter-popup .bestiary-hunter-popup-nav {
     position: static;
     grid-row: 2;
     transform: none;
@@ -5338,15 +5338,15 @@ a.bestiary-era-badge {
     border-radius: 0.5rem;
   }
 
-  .bestiary-hunter-popup:not(.bestiary-hunter-popup--artefact) .bestiary-hunter-popup-nav:focus-visible {
+  .bestiary-hunter-popup .bestiary-hunter-popup-nav:focus-visible {
     outline: 2px solid currentColor;
   }
 
-  .bestiary-hunter-popup:not(.bestiary-hunter-popup--artefact) .bestiary-hunter-popup-nav-prev {
+  .bestiary-hunter-popup .bestiary-hunter-popup-nav-prev {
     justify-self: end;
   }
 
-  .bestiary-hunter-popup:not(.bestiary-hunter-popup--artefact) .bestiary-hunter-popup-nav-next {
+  .bestiary-hunter-popup .bestiary-hunter-popup-nav-next {
     justify-self: start;
   }
 }
