@@ -70,6 +70,26 @@ body.oeuvre-detail-page .region-biography-link {
   margin-top: 1.8rem;
 }
 
+.oeuvre-related-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.5rem;
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.oeuvre-related-links strong {
+  flex-basis: 100%;
+  font-family: 'Cinzel', serif;
+  color: var(--gold-light);
+}
+
+.oeuvre-related-links a {
+  color: #fff7df;
+  text-underline-offset: 0.25em;
+}
+
 /* Conserve les proportions des visuels horizontaux comme des couvertures. */
 body.oeuvre-detail-page .region-suggestion-card img {
   object-fit: contain;

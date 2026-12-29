@@ -728,26 +728,25 @@ body::before {
   line-height: 1.25;
 }
 
-@media (max-width: 900px) {
-  /* Tablette : 3 suggestions max (2 col × 2 rows, 4e masquée) */
-  .work-cross-era-card:nth-child(n+4) {
-    display: none;
-  }
-}
-
 @media (max-width: 640px) {
-  /* Mobile : 2 suggestions max (1 col × 2 rows, 3e et 4e masquées) */
   .work-cross-era-list {
-    grid-template-columns: 1fr;
-    max-width: 420px;
+    gap: 0.65rem;
   }
 
-  .work-cross-era-card:nth-child(-n+2) {
-    display: grid;
+  .work-cross-era-card {
+    display: block;
   }
 
-  .work-cross-era-card:nth-child(n+3) {
-    display: none;
+  .work-cross-era-card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .work-cross-era-copy {
+    padding: 0.6rem;
+    overflow-wrap: anywhere;
+    text-align: center;
   }
 }
 

@@ -64,6 +64,22 @@
     { title: 'Waven', href: 'waven-jeu', image: '../../assets/oeuvres/waven-jeu.webp', type: 'MMO', era: 'waven' },
     { title: 'Lance Dur', href: 'lancedur', image: '../../assets/oeuvres/lancedur.webp', type: 'Série / film', era: 'waven' },
     { title: 'Bestiale', href: 'bestiale', image: '../../assets/oeuvres/bestiale.webp', type: 'Série / film', era: 'waven' },
+    { title: "Ogrest - Épisodes 1 à 8", href: 'ogrest-episodes-1-a-8', image: '../../assets/oeuvres/webtoons/ogrest-tome-1.webp', type: 'Webtoon', era: 'dofus' },
+    { title: "Dofus Monster - Zatoïshwan", href: 'dofus-monster-zatoishwan', image: '../../assets/oeuvres/webtoons/dofus-monster-zatoishwan.webp', type: 'Webtoon', era: 'dofus' },
+    { title: "Dofus Monster - Brumen Tinctorias", href: 'dofus-monster-brumen-tinctorias', image: '../../assets/oeuvres/dofus-monster-brumen-tinctorias.webp', type: 'Webtoon', era: 'dofus' },
+    { title: "Dofus Monster - Firefoux", href: 'dofus-monster-firefoux', image: '../../assets/oeuvres/webtoons/dofus-monster-firefoux.webp', type: 'Webtoon', era: 'dofus' },
+    { title: "Dofus - Manga", href: 'dofus-manga', image: '../../assets/oeuvres/dofus-manga-showcase.webp', type: 'Manga', era: 'dofus' },
+    { title: "Dofus", href: 'dofus-mmo', image: '../../assets/oeuvres/dofus-mmo-showcase.webp', type: 'Game', era: 'dofus' },
+    { title: "La BD officielle du film DOFUS - Julith & Jahash 1/2", href: 'julith-jahash-bd', image: '../../assets/oeuvres/webtoons/dofus-bd-julith-jahash.webp', type: 'Webtoon', era: 'dofus' },
+    { title: "Ogrest - Épisodes 9 à 24", href: 'ogrest-episodes-9-a-24', image: '../../assets/oeuvres/webtoons/ogrest-tome-2.webp', type: 'Webtoon', era: 'dofus' },
+    { title: "Ogrest - Épisodes 25 à 35", href: 'ogrest-episodes-25-a-35', image: '../../assets/oeuvres/webtoons/ogrest-tome-3.webp', type: 'Webtoon', era: 'dofus' },
+    { title: "Ogrest - Épisodes 36 à 43", href: 'ogrest-episodes-36-a-43', image: '../../assets/oeuvres/webtoons/ogrest-tome-4.webp', type: 'Webtoon', era: 'wakfu' },
+    { title: "Ogrest - Épisodes 44 à 52", href: 'ogrest-episodes-44-a-52', image: '../../assets/oeuvres/webtoons/ogrest-tome-5.webp', type: 'Webtoon', era: 'wakfu' },
+    { title: "Wakfu", href: 'wakfu-mmo', image: '../../assets/oeuvres/wakfu-mmo-showcase.webp', type: 'Game', era: 'wakfu' },
+    { title: "Wakfu les Gardiens", href: 'wakfu-gardiens-1', image: '../../assets/oeuvres/webtoons/wakfu-les-gardiens.webp', type: 'Game', era: 'wakfu' },
+    { title: "Wakfu - Manga", href: 'wakfu-manga', image: '../../assets/oeuvres/wakfu-manga-showcase.webp', type: 'Manga', era: 'wakfu' },
+    { title: "Wakfu les Gardiens 2", href: 'wakfu-gardiens-2', image: '../../assets/oeuvres/webtoons/wakfu-les-gardiens-2.webp', type: 'Game', era: 'wakfu' },
+    { title: "Savara", href: 'savara', image: '../../assets/oeuvres/savara-showcase.webp', type: 'Game', era: 'waven' },
   ];
 
   const eraLabels = {
@@ -143,14 +159,17 @@
     const current = works.find((work) => work.href.toLowerCase() === currentHref());
     if (!current) return;
 
-    const candidates = works.filter((work) => work.href !== current.href && work.era !== current.era);
-    if (candidates.length < 2) return;
-
-    const shuffled = candidates
-      .map((item) => ({ item, seed: Math.random() }))
-      .sort((a, b) => a.seed - b.seed)
-      .map(({ item }) => item);
-    const picks = shuffled.slice(0, 4);
+    const related = new Set([...main.querySelectorAll('.work-related-card')].map(link => link.getAttribute('href')));
+    const usedImages = new Set(works.filter(work => work === current || related.has(work.href)).map(work => work.image));
+    const candidates = works.filter(work => work.era !== current.era && !related.has(work.href) && work.image);
+    const picks = [];
+    while (candidates.length && picks.length < 4) {
+      const [work] = candidates.splice(Math.floor(Math.random() * candidates.length), 1);
+      if (usedImages.has(work.image)) continue;
+      usedImages.add(work.image);
+      picks.push(work);
+    }
+    if (!picks.length) return;
 
     const panel = document.createElement('section');
     panel.className = 'work-cross-era-panel';

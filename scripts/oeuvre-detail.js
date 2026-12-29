@@ -195,9 +195,7 @@
       summary.appendChild(pageLike);
     }
 
-    // Suggestions : Explorer d'autres œuvres (2 autres, aléatoires, avec image si possible)
-    const others = works.filter((item) => item.slug !== slug && item.image);
-    const suggestionsPool = others.length >= 2 ? others : works.filter((item) => item.slug !== slug);
+    // Garder les liens éditoriaux à part pour laisser les quatre cartes au tirage.
     const relatedWorks = {
       'dofus-aux-tresors-kerubim': ['dofus-aux-tresors-kerubim-romans', 'kerubim'],
       'dofus-aux-tresors-kerubim-romans': ['dofus-aux-tresors-kerubim', 'kerubim'],
@@ -206,13 +204,35 @@
       'wakfu-romans': ['wakfu-saison-1', 'wakfu-la-serie-bd'],
       'wakfu-la-serie-bd': ['wakfu-saison-1', 'wakfu-saison-2']
     };
-    const shuffled = suggestionsPool
-      .map((item) => ({ item, seed: Math.random() - (relatedWorks[slug]?.includes(item.slug) ? 1 : 0) }))
-      .sort((a, b) => a.seed - b.seed)
-      .map(({ item }) => item)
-      .slice(0, 2);
+    const related = works.filter(item => relatedWorks[slug]?.includes(item.slug));
+    if (related.length) {
+      const links = document.createElement('nav');
+      links.className = 'oeuvre-related-links';
+      links.setAttribute('aria-label', 'Œuvres apparentées');
+      const label = document.createElement('strong');
+      label.textContent = 'Œuvres apparentées';
+      links.append(label);
+      for (const item of related) {
+        const link = document.createElement('a');
+        link.href = item.catalogueHref;
+        link.textContent = item.title;
+        links.append(link);
+      }
+      panel.append(links);
+    }
 
-    if (shuffled.length) {
+    const illustration = item => SUGGESTION_IMAGES[item.slug] || item.heroImage || item.image;
+    const usedImages = new Set([work, ...related].map(illustration));
+    const pool = works.filter(item => item.slug !== slug && !related.includes(item) && illustration(item));
+    const picks = [];
+    while (pool.length && picks.length < 4) {
+      const [item] = pool.splice(Math.floor(Math.random() * pool.length), 1);
+      if (usedImages.has(illustration(item))) continue;
+      usedImages.add(illustration(item));
+      picks.push(item);
+    }
+
+    if (picks.length) {
       const suggestions = document.createElement('section');
       suggestions.className = 'character-cross-group-panel region-suggestions-section';
       suggestions.setAttribute('aria-labelledby', 'oeuvre-suggestions-title');
@@ -222,12 +242,12 @@
       `;
 
       const suggestionsGrid = suggestions.querySelector('.region-suggestions-grid');
-      shuffled.forEach((item) => {
+      picks.forEach((item) => {
         const link = document.createElement('a');
         link.className = 'character-cross-group-card region-suggestion-card';
         link.href = item.catalogueHref;
         link.innerHTML = `
-          <img src="${escapeHtml(SUGGESTION_IMAGES[item.slug] || item.heroImage || item.image || '../../assets/oeuvres/oeuvres-bg.jpg')}" alt="" loading="lazy" decoding="async">
+          <img src="${escapeHtml(illustration(item))}" alt="" loading="lazy" decoding="async">
           <span class="character-cross-group-copy">
             <strong>${escapeHtml(item.title || '')}</strong>
           </span>
