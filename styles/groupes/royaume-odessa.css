@@ -1,0 +1,60 @@
+.region-hero.odessa::before {
+  background-size: cover;
+  background-position: 51% 42%;
+  inset-inline-end: 44%;
+}
+
+.odessa-duel {
+  position: absolute;
+  inset: 0 0 0 44%;
+  background: #e2bd78;
+  clip-path: polygon(20% 0, 100% 0, 100% 100%, 0 100%);
+  opacity: var(--region-bio-image-opacity, 1);
+}
+
+.odessa-duel::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 2px;
+  background: url("../../assets/personnages/cartes/crocro.webp") 52% 100% / auto 131% no-repeat;
+  clip-path: inherit;
+}
+
+@media (min-aspect-ratio: 5/2) {
+  .odessa-duel::before {
+    background-size: cover;
+  }
+}
+
+body.group-detail-page .region-hero.odessa::after {
+  background:
+    linear-gradient(180deg, #08081044, #08081024 34%, #080810e8 88%, #080810),
+    linear-gradient(90deg, #08081099, transparent 26% 74%, #08081099);
+}
+
+.p2-page .group-card[href$="/royaume-odessa"] img:first-child {
+  height: 55%;
+  object-position: 51% 42%;
+}
+
+.p2-page .group-card[href$="/royaume-odessa"] img + img {
+  top: 33%;
+  height: 55%;
+  object-position: 54% 60%;
+  clip-path: polygon(0 22%, 100% 0, 100% 100%, 0 100%);
+}
+
+@media (max-width: 720px) {
+  .p2-page .group-card[href$="/royaume-odessa"] img {
+    grid-row: 1;
+  }
+
+  .p2-page .group-card[href$="/royaume-odessa"] img:first-child {
+    object-position: 76% center;
+  }
+
+  .p2-page .group-card[href$="/royaume-odessa"] img + img {
+    object-position: 15% center;
+    clip-path: polygon(58% 0, 100% 0, 100% 100%, 42% 100%);
+  }
+}

@@ -3261,8 +3261,8 @@ window.KROSMOZ_SEARCH_LINKS = [
 window.KROSMOZ_SEARCH_DATA = [
 {"title":"Silas","type":"Personnage","href":"pages/personnages/silas","summary":"Silas est le fils de Baajah et d’Elina.","keywords":"Silas silas Gardien de Naïma Sacrieur Les Sacrieurs Wakfu - Les Larmes de sang Wakfu (Livres)"},
 {"title":"Naïma","type":"Personnage","href":"pages/personnages/naima","summary":"Naïma vit seule à l’écart d’un village dont les habitants se méfient d’elle.","keywords":"Naïma naima Sœur d’Infectious Shushu Les Shushus Wakfu - Les Larmes de sang Wakfu (Livres)"},
-{"title":"Iz","type":"Personnage","href":"pages/personnages/iz","summary":"Iz règne sur l’archipel d’Odessa depuis trois siècles. Parmi les champions qui lui disputent le trône se trouve sa fille Crocro.","keywords":"Iz Roi Iz Odessa Roi d’Odessa Crocro Croco Wakfu saison 5 Harebourg"},
-{"title":"Crocro","type":"Personnage","href":"pages/personnages/crocro","summary":"Crocro, fille du roi Iz, représente l’île de Gore Gona dans l’arène d’Odessa. Elle y défie son père pour le trône.","keywords":"Crocro Croco Gore Gona Odessa Championne de Gore Gona Iz Wakfu saison 5 Harebourg"},
+{"title":"Iz","type":"Personnage","href":"pages/personnages/iz","summary":"Iz règne sur l’archipel d’Odessa depuis trois siècles. Parmi les champions qui lui disputent le trône se trouve sa fille Crocro.","keywords":"Iz Roi Iz Odessa Roi d’Odessa Crocro Croco Wakfu saison 5 Harebourg Royaume d’Odessa"},
+{"title":"Crocro","type":"Personnage","href":"pages/personnages/crocro","summary":"Crocro, fille du roi Iz, représente l’île de Gore Gona dans l’arène d’Odessa. Elle y défie son père pour le trône.","keywords":"Crocro Croco Gore Gona Odessa Championne de Gore Gona Iz Wakfu saison 5 Harebourg Royaume d’Odessa"},
 {"title":"Infectious","type":"Personnage","href":"pages/personnages/infectious","summary":"Infectious appartient à une fratrie de cinq Shushus chargés d’ouvrir un passage aux armées de Rushu.","keywords":"Infectious infectious Frère de Naïma Shushu Les Shushus Wakfu - Les Larmes de sang Wakfu (Livres)"},
 {"title":"Jeanjean","type":"Personnage","href":"pages/personnages/jeanjean","summary":"Jeanjean est un Iop de haute taille qui parcourt le Monde des Douze avec une épée gigantesque.","keywords":"Jeanjean jeanjean Voyageur en quête de Lorose Iop Les Iops Wakfu Nébuleuse - L’Île de Lorose Wakfu (Livres)"},
 {"title":"Pedili","type":"Personnage","href":"pages/personnages/pedili","summary":"Pedili est la Sadida qui accompagne Jeanjean dans sa quête de l’île de Lorose.","keywords":"Pedili pedili Voyageuse en quête de Lorose Sadida Les Sadidas Wakfu Nébuleuse - L’Île de Lorose Wakfu (Livres)"},
@@ -6127,6 +6127,20 @@ window.KROSMOZ_SEARCH_DATA = [
     "href": "pages/groupes/roublards-biographie",
     "summary": "Biographie complète des Roublards, clan de criminels, stratèges et artificiers fondé par Raval puis lié à Sram et à la famille Smisse.",
     "keywords": "Les Roublards roublards biographie Les Roublards"
+  },
+  {
+    "title": "Royaume d’Odessa",
+    "type": "Groupe",
+    "href": "pages/groupes/royaume-odessa",
+    "summary": "Iz règne sur l’archipel d’Odessa. Chaque année, les champions des îles l’affrontent dans l’arène pour lui disputer le trône.",
+    "keywords": "royaume-odessa royaume odessa iz crocro croco gore gona arène wakfu saison 5"
+  },
+  {
+    "title": "Royaume d’Odessa",
+    "type": "Groupe",
+    "href": "pages/groupes/royaume-odessa-biographie",
+    "summary": "À Odessa, le trône se gagne dans l’arène. Après trois siècles de règne, Iz voit sa fille Crocro se dresser contre lui sous les couleurs de Gore Gona.",
+    "keywords": "royaume-odessa royaume odessa iz crocro croco gore gona arène wakfu saison 5 biographie"
   },
   {
     "title": "Les Sacrieurs",

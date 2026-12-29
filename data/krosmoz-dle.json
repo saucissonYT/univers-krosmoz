@@ -14250,5 +14250,67 @@
     "hint": "",
     "hintStatus": "a_verifier",
     "availableFrom": ""
+  },
+  {
+    "slug": "crocro",
+    "nom": "Crocro",
+    "image": "/assets/personnages/cartes/crocro.webp",
+    "lien": "/pages/personnages/crocro",
+    "sexe": "Femme",
+    "classe": "Inconnu",
+    "groupe": [
+      "Royaume d’Odessa"
+    ],
+    "groupLinks": [
+      {
+        "name": "Royaume d’Odessa",
+        "href": "/pages/groupes/royaume-odessa"
+      }
+    ],
+    "apparitions": [
+      "Wakfu la série"
+    ],
+    "appearanceLinks": [
+      {
+        "name": "Wakfu la série",
+        "href": "/pages/histoire/wakfu-saison-5"
+      }
+    ],
+    "region": [],
+    "status": "a_verifier",
+    "hint": "",
+    "hintStatus": "a_verifier",
+    "availableFrom": ""
+  },
+  {
+    "slug": "iz",
+    "nom": "Iz",
+    "image": "/assets/personnages/cartes/iz.webp",
+    "lien": "/pages/personnages/iz",
+    "sexe": "Homme",
+    "classe": "Inconnu",
+    "groupe": [
+      "Royaume d’Odessa"
+    ],
+    "groupLinks": [
+      {
+        "name": "Royaume d’Odessa",
+        "href": "/pages/groupes/royaume-odessa"
+      }
+    ],
+    "apparitions": [
+      "Wakfu la série"
+    ],
+    "appearanceLinks": [
+      {
+        "name": "Wakfu la série",
+        "href": "/pages/histoire/wakfu-saison-5"
+      }
+    ],
+    "region": [],
+    "status": "a_verifier",
+    "hint": "",
+    "hintStatus": "a_verifier",
+    "availableFrom": ""
   }
 ]

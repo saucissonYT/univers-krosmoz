@@ -106,6 +106,7 @@
     { slug: 'mechasmes', name: 'Les Méchasmes', image: '../../assets/groupes/cartes/mechasmes.webp' },
     { slug: 'necromes', name: 'Les Nécromes', image: '../../assets/groupes/cartes/necromes.webp' },
     { slug: 'roublards', name: 'Les Roublards', image: '../../assets/groupes/cartes/roublards.webp' },
+    { slug: 'royaume-odessa', name: 'Royaume d’Odessa', image: '../../assets/personnages/cartes/iz.webp' },
     { slug: 'sacrieurs', name: 'Les Sacrieurs', image: '../../assets/groupes/cartes/sacrieurs.webp' },
     { slug: 'sadidas', name: 'Les Sadidas', image: '../../assets/groupes/cartes/sadidas.webp' },
     { slug: 'shushus', name: 'Les Shushus', image: '../../assets/groupes/cartes/shushus.webp' },

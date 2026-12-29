@@ -46,6 +46,7 @@ window.KROSMOZ.detailOverviewEngine({
     { slug: 'mechasmes', name: 'Les Méchasmes', image: 'cartes/mechasmes.webp' },
     { slug: 'necromes', name: 'Les Nécromes', image: 'cartes/necromes.webp' },
     { slug: 'roublards', name: 'Les Roublards', image: 'cartes/roublards.webp' },
+    { slug: 'royaume-odessa', name: 'Royaume d’Odessa', image: '../personnages/cartes/iz.webp' },
     { slug: 'sacrieurs', name: 'Les Sacrieurs', image: 'cartes/sacrieurs.webp' },
     { slug: 'sadidas', name: 'Les Sadidas', image: 'cartes/sadidas.webp' },
     { slug: 'shushus', name: 'Les Shushus', image: 'cartes/shushus.webp' },
