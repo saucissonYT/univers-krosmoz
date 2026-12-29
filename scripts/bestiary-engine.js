@@ -705,6 +705,44 @@
       }
     };
 
+    const appendSuggestions = (entry) => {
+      const pool = modeEntries.get(entry.mode).entries.filter(item => item.imageSrc);
+      const seen = new Set([entry.urlSlug]);
+      const images = new Set([entry.imageSrc]);
+      const section = document.createElement("section");
+      section.className = "bestiary-suggestions";
+      const heading = document.createElement("h3");
+      heading.textContent = "Explorer le bestiaire";
+      const grid = document.createElement("div");
+      grid.className = "bestiary-suggestions-grid";
+      while (pool.length && grid.childElementCount < 4) {
+        const [item] = pool.splice(Math.floor(Math.random() * pool.length), 1);
+        if (seen.has(item.urlSlug) || images.has(item.imageSrc)) continue;
+        seen.add(item.urlSlug);
+        images.add(item.imageSrc);
+        const link = document.createElement("a");
+        link.href = entryPath(item);
+        const image = document.createElement("img");
+        image.alt = "";
+        image.loading = "lazy";
+        image.decoding = "async";
+        image.src = item.imageSrc;
+        const label = document.createElement("span");
+        label.textContent = item.title;
+        link.append(image, label);
+        link.addEventListener("click", event => {
+          if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          updateHunterDetail(item.index, { mode: item.mode });
+          openBestiaryPopup(item);
+        });
+        grid.append(link);
+      }
+      if (!grid.childElementCount) return;
+      section.append(heading, grid);
+      popupSummary.append(section);
+    };
+
     const openBestiaryPopup = (entry, { fromGrid = false } = {}) => {
       if (!popup || !entry) return;
       // Une seule étape dans l'historique pour la fenêtre, même après feuilletage.
@@ -783,6 +821,11 @@
           paragraph.textContent = text;
           popupSummary.appendChild(paragraph);
         });
+        if (cfg.popup.suggestions) {
+          appendSuggestions(entry);
+          popupSummary.scrollTop = 0;
+          popupCard.scrollTop = 0;
+        }
       }
       popup.hidden = false;
       popup.removeAttribute("aria-hidden");
