@@ -348,6 +348,36 @@ body.characters-index-page .character-card[href$="/nileza"] img {
   object-position: 72% center;
 }
 
+/* Lotie et Mica partagent la même scène. */
+body.characters-index-page .portrait-lotie img {
+  object-position: 55% center;
+  scale: 1.48;
+}
+
+body.characters-index-page .portrait-mica img {
+  object-position: 27% center;
+  transform-origin: center 5%;
+  scale: 1.23;
+}
+
+@media (max-width: 720px) {
+  body.characters-index-page .character-card :is(.portrait-lotie, .portrait-mica) {
+    overflow: hidden;
+  }
+
+  body.characters-index-page .portrait-lotie img {
+    object-position: 58% center;
+    transform-origin: center 32%;
+    scale: 2.45;
+  }
+
+  body.characters-index-page .portrait-mica img {
+    object-position: 15% center;
+    transform-origin: center 4%;
+    scale: 2.12;
+  }
+}
+
 body.characters-index-page .character-card:hover img,
 body.characters-index-page .character-card:focus-visible img {
   filter: grayscale(0.72) saturate(0.42) contrast(1.18) brightness(0.62);

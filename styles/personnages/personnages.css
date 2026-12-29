@@ -4177,10 +4177,19 @@ body.character-kouto-smisse .character-hero-bg {
   background-position: 50% center;
   transform: scale(1);
 }
+body.character-lotie .character-hero-bg,
+body.character-mica .character-hero-bg {
+  /* Scène d'origine en pleine hauteur, centrée sur le visage de la fiche. */
+  left: 50%;
+  right: auto;
+  height: 100%;
+  aspect-ratio: 1672 / 941;
+  background-image: url('../../assets/personnages/cartes/mica.webp');
+  background-repeat: no-repeat;
+  mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+}
 body.character-lotie .character-hero-bg {
-  background-image: url('../../assets/personnages/cartes/lotie.webp');
-  background-position: 50% center;
-  transform: scale(1);
+  transform: translateX(-53.5%);
 }
 body.character-major-qiu .character-hero-bg {
   background-image: url('../../assets/personnages/cartes/major-qiu.webp');
@@ -4188,9 +4197,53 @@ body.character-major-qiu .character-hero-bg {
   transform: scale(1);
 }
 body.character-mica .character-hero-bg {
-  background-image: url('../../assets/personnages/cartes/mica.webp');
-  background-position: 50% center;
-  transform: scale(1);
+  transform: translateX(-36%);
+}
+
+/* En fenêtre basse, garder le nom, le sous-titre et l’emblème dans la bannière. */
+@media (max-height: 640px) {
+  body:is(.character-lotie, .character-mica) .character-hero {
+    min-height: max(20rem, 70vh);
+  }
+
+  body:is(.character-lotie, .character-mica) .character-hero-content {
+    align-self: end;
+    padding: 0 0 2rem;
+    transform: none;
+  }
+
+  body:is(.character-lotie, .character-mica) .hero-name {
+    font-size: clamp(2rem, 5vw, 3rem);
+  }
+
+  body:is(.character-lotie, .character-mica) .hero-subtitle {
+    margin-top: .5rem;
+  }
+
+  body:is(.character-lotie, .character-mica) .hero-rule {
+    margin-top: 1.25rem;
+  }
+}
+
+/* La photo commune est affichée dans les médaillons des deux personnages.
+   Le rayon du masque compense le zoom pour garder la taille des voisins. */
+body :is(.related-card[href="lotie"], .region-character-card[href$="/lotie"]) {
+  --kipik-x: 58%;
+  --kipik-y: 42%;
+  --kipik-zoom: 2.5;
+}
+body :is(.related-card[href="mica"], .region-character-card[href$="/mica"]) {
+  --kipik-x: 17%;
+  --kipik-y: 28%;
+  --kipik-zoom: 2.1;
+}
+body .character-main > .related-panel .related-card:is([href="lotie"], [href="mica"]) img,
+body.group-overview-page .region-character-card:is([href$="/lotie"], [href$="/mica"]) img {
+  object-position: var(--kipik-x) center;
+  transform-origin: center var(--kipik-y);
+  scale: var(--kipik-zoom);
+  translate: 0 calc(50% - var(--kipik-y));
+  clip-path: circle(calc(50% / var(--kipik-zoom)) at 50% var(--kipik-y));
 }
 body.character-minuit .character-hero-bg {
   background-image: url('../../assets/personnages/cartes/minuit.webp');
