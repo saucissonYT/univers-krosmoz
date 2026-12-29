@@ -4894,53 +4894,6 @@ a.bestiary-era-badge {
   margin-bottom: 0;
 }
 
-.bestiary-suggestions {
-  margin-top: 1.25rem;
-  padding-top: 1rem;
-  border-top: 1px solid rgba(205, 170, 95, 0.35);
-  text-align: center;
-}
-
-.bestiary-suggestions h3 {
-  margin: 0 0 0.9rem;
-  font: 600 0.95rem/1.35 "Cinzel", Georgia, serif;
-  letter-spacing: 0.07em;
-  color: #e7c780;
-}
-
-.bestiary-suggestions-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.65rem;
-}
-
-.bestiary-suggestions-grid a {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.55rem 0.35rem;
-  border: 1px solid rgba(205, 170, 95, 0.32);
-  border-radius: 6px;
-  background: radial-gradient(ellipse at 50% 35%, #213342, #0b111c);
-  color: #f2e6d0;
-  font: 600 0.92rem/1.2 "Crimson Text", Georgia, serif;
-  overflow-wrap: anywhere;
-  text-decoration: none;
-}
-
-.bestiary-suggestions-grid a:hover,
-.bestiary-suggestions-grid a:focus-visible {
-  border-color: #e7c780;
-  color: #e7c780;
-}
-
-.bestiary-suggestions-grid img {
-  width: 100%;
-  height: 5rem;
-  object-fit: contain;
-}
-
 .bestiary-hunter-popup-panel {
   grid-area: panel;
   min-width: 0;

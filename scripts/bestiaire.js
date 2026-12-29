@@ -4636,7 +4636,6 @@
         getFor: (entry) => FAMILY_VARIETIES[entry.family]?.items || null
       },
       panelTitle: (entry) => ({ boss: "Fiche boss", familiers: "Fiche compagnon" })[entry.mode] || "Fiche monstre",
-      suggestions: true,
       fitSummary: false
     },
     search: {
