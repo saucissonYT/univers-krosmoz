@@ -396,36 +396,6 @@ body.group-biography-page .region-detail-panel > .back-link {
   }
 }
 
-/* Les fiches de groupes conservent leurs quatre suggestions sur petit écran. */
-@media (max-width: 900px) {
-  body.group-detail-page .region-suggestions-grid .region-suggestion-card {
-    display: block;
-  }
-}
-
-@media (max-width: 640px) {
-  body.group-detail-page .region-suggestions-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.75rem;
-  }
-
-  body.group-detail-page .region-suggestions-grid .region-suggestion-card {
-    aspect-ratio: 1;
-  }
-
-  body.group-detail-page .region-suggestion-card .character-cross-group-copy,
-  body.group-detail-page .region-suggestion-card .character-cross-group-copy strong {
-    font-size: clamp(0.7rem, 3vw, 0.82rem);
-    letter-spacing: 0.03em;
-    overflow-wrap: anywhere;
-  }
-
-  body.group-detail-page .region-suggestion-card .character-cross-group-copy {
-    padding: 0.55rem 0.35rem;
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-
 @media (max-width: 420px) {
   body.groupes-index-page .group-tools {
     grid-template-columns: 1fr;

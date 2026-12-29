@@ -84,7 +84,7 @@ window.KROSMOZ.detailOverviewEngine({
   shuffleSuggestions: true,
   suggestionsTitle: "Explorer d'autres régions",
   suggestionsId: "region-suggestions-title",
-  suggestionsLimit: 2,
+  suggestionsLimit: 4,
   indexHref: "regions",
   indexLabel: "Retour à l'index des regions"
 });
