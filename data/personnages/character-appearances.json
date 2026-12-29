@@ -17192,6 +17192,60 @@
           "https://dofusdb.com/objets/baton-du-manitou-zoth"
         ]
       }
+    },
+    "iz": {
+      "appearances": [
+        {
+          "category": "wakfu-series",
+          "href": "../histoire/wakfu-saison-5",
+          "evidence": [
+            "Wakfu, saison 5 - Synopsis et extrait présenté à Annecy.",
+            "https://www.krozmotion.com/fr/2025/02/wakfu-tout-ce-quil-faut-savoir-sur-lattendue-saison-5-date-diffusion-financement/",
+            "https://www.youtube.com/watch?v=DqWi82DimnU"
+          ]
+        }
+      ],
+      "sex": "Homme",
+      "sexEvidence": [
+        "Le synopsis présente Iz comme le roi d’Odessa et le père de Crocro.",
+        "https://www.krozmotion.com/fr/2025/02/wakfu-tout-ce-quil-faut-savoir-sur-lattendue-saison-5-date-diffusion-financement/"
+      ],
+      "review": {
+        "date": "2026-12-29",
+        "comparison": "Synopsis de la saison 5 et description de l’extrait présenté à Annecy. Aucune classe précisée.",
+        "proposedAppearances": "Wakfu la série",
+        "sources": [
+          "https://www.krozmotion.com/fr/2025/02/wakfu-tout-ce-quil-faut-savoir-sur-lattendue-saison-5-date-diffusion-financement/",
+          "https://www.youtube.com/watch?v=DqWi82DimnU"
+        ]
+      }
+    },
+    "crocro": {
+      "appearances": [
+        {
+          "category": "wakfu-series",
+          "href": "../histoire/wakfu-saison-5",
+          "evidence": [
+            "Wakfu, saison 5 - Synopsis et extrait présenté à Annecy.",
+            "https://www.krozmotion.com/fr/2025/02/wakfu-tout-ce-quil-faut-savoir-sur-lattendue-saison-5-date-diffusion-financement/",
+            "https://www.youtube.com/watch?v=DqWi82DimnU"
+          ]
+        }
+      ],
+      "sex": "Femme",
+      "sexEvidence": [
+        "Le synopsis désigne Crocro comme la fille d’Iz. Elle représente Gore Gona dans l’arène.",
+        "https://www.krozmotion.com/fr/2025/02/wakfu-tout-ce-quil-faut-savoir-sur-lattendue-saison-5-date-diffusion-financement/"
+      ],
+      "review": {
+        "date": "2026-12-29",
+        "comparison": "Synopsis de la saison 5 et description de l’extrait présenté à Annecy. Aucune classe précisée.",
+        "proposedAppearances": "Wakfu la série",
+        "sources": [
+          "https://www.krozmotion.com/fr/2025/02/wakfu-tout-ce-quil-faut-savoir-sur-lattendue-saison-5-date-diffusion-financement/",
+          "https://www.youtube.com/watch?v=DqWi82DimnU"
+        ]
+      }
     }
   },
   "retentionPolicy": "Ne pas retirer une apparition existante pour le seul motif qu’aucune preuve individuelle n’a été retrouvée. Documenter le doute ; corriger uniquement sur un élément positif et précis."

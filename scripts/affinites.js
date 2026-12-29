@@ -2679,6 +2679,8 @@ function createAffinityRelations() {
 
   enemy("CIRE MOMORE", ["AGARD", "BISTE", "CADENCE", "CHAILLE", "MOUCHE", "ADAMAÏ"]);
 
+  familyRelation("IZ", "Fille", "CROCRO", "Père");
+
   familyRelation("ROI OSAMODAS", "Fille", "AURORA", "Père");
   familyRelation("ROI OSAMODAS", "Beau-fils", "ARMANT SHERAN SHARM", "Beau-père");
   replaceEnemies("ROI OSAMODAS", ["TOROSS MORDAL", "ROTALSTROM", "YUGO", "AMALIA SHERAN SHARM"]);
