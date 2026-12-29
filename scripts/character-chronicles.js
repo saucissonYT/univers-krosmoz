@@ -5,6 +5,56 @@
  * Les cartes portent data-participants ; leur image peut fournir data-hero-src.
  */
 (() => {
+  async function suggestChronicles(article, currentSlug) {
+    let catalogue;
+    try {
+      const response = await fetch('/data/chroniques/index-public.json');
+      if (!response.ok) return;
+      catalogue = await response.json();
+    } catch {
+      return; // La lecture reste disponible même si le catalogue est inaccessible.
+    }
+
+    const stories = catalogue.filter(item => item.image && item.title && item.href).map(item => ({
+      ...item,
+      slug: new URL(item.href, document.baseURI).searchParams.get('chronique'),
+      illustration: new URL(item.image, document.baseURI).pathname
+    }));
+    // Un même récit peut être lu depuis plusieurs fiches, et plusieurs récits partager une image.
+    const slugs = new Set([currentSlug]);
+    const images = new Set(stories.filter(item => item.slug === currentSlug).map(item => item.illustration));
+    const grid = document.createElement('div');
+    grid.className = 'chronicle-suggestions-grid';
+    while (stories.length && grid.childElementCount < 4) {
+      const [item] = stories.splice(Math.floor(Math.random() * stories.length), 1);
+      if (!item.slug || slugs.has(item.slug) || images.has(item.illustration)) continue;
+      slugs.add(item.slug);
+      images.add(item.illustration);
+
+      const link = document.createElement('a');
+      link.href = item.href;
+      const image = document.createElement('img');
+      image.src = item.image;
+      image.alt = '';
+      image.loading = 'lazy';
+      image.decoding = 'async';
+      const title = document.createElement('strong');
+      title.textContent = item.title;
+      link.append(image, title);
+      grid.append(link);
+    }
+    if (!grid.childElementCount) return;
+    const panel = document.createElement('section');
+    panel.className = 'chronicle-suggestions';
+    const heading = document.createElement('h2');
+    heading.className = 'character-chronicles-title';
+    heading.id = 'chronicle-suggestions-title';
+    heading.textContent = 'Explorer d’autres chroniques';
+    panel.setAttribute('aria-labelledby', heading.id);
+    panel.append(heading, grid);
+    article.after(panel);
+  }
+
   const init = () => {
     const section = document.querySelector('.character-chronicles');
     if (!section) return;
@@ -97,6 +147,8 @@
       backLink.href = `${window.location.pathname}#${section.id || 'chroniques'}`;
       backLink.textContent = `Retour aux chroniques de ${characterName}`;
     }
+    const article = document.querySelector('.character-main > .bio-panel, .history-detail-main > .history-detail-panel');
+    if (article) suggestChronicles(article, params.get('chronique'));
   };
 
   // Le mode biographie doit avoir initialisé le titre et le lien de retour.
