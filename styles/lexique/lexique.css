@@ -1014,23 +1014,3 @@ body::after {
   opacity: 0.42 !important;
   transform: translate(-50%, -18%) rotate(45deg) scale(0.72) !important;
 }
-
-@media (max-width: 820px) {
-  .back-to-top {
-    right: 0;
-    width: 2rem !important;
-    height: 3rem !important;
-  }
-
-  .back-to-top:hover,
-  .back-to-top:focus-visible {
-    transform: none !important;
-  }
-
-  .back-to-top::before,
-  .back-to-top::after {
-    width: 14px !important;
-    height: 14px !important;
-    border-width: 3px 0 0 3px !important;
-  }
-}

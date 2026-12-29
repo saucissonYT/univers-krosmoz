@@ -1052,6 +1052,66 @@ mark.search-match {
   outline: none;
 }
 
+@media (max-width: 820px) {
+  /* Garder le bouton et sa zone tactile dans la marge de lecture. */
+  body button.back-to-top {
+    right: 0 !important;
+    width: 2rem !important;
+    height: 3rem !important;
+  }
+
+  body button.back-to-top:is(:hover, :focus-visible) {
+    transform: none !important;
+  }
+
+  body button.back-to-top::before,
+  body button.back-to-top::after {
+    width: 14px !important;
+    height: 14px !important;
+    border-width: 3px 0 0 3px !important;
+  }
+
+  body:has(.back-to-top) :is(.krosmoz-legal-text, .story-legal-notice p) {
+    max-width: min(760px, 100vw - 4rem);
+    margin-inline: auto;
+  }
+
+  body.history-immersive-page:has(.back-to-top) .history-detail-main {
+    padding-inline: 2rem;
+  }
+
+  body.story-reading-page .story-chapter {
+    width: calc(100% - 4rem);
+    grid-template-columns: minmax(0, 1fr);
+    overflow-wrap: anywhere;
+  }
+
+  body.about-page .about-section {
+    padding-inline: 0.5rem;
+  }
+
+  body.about-page .about-section-heading,
+  body.almanax-page .almanax-main p,
+  body.almanax-page :is(.almanax-guardian-callout, .almanax-meryde-callout) strong,
+  body:has(.back-to-top) .character-cross-group-list,
+  body.history-immersive-page .history-detail-hero .hero-subtitle {
+    max-width: calc(100vw - 4rem);
+    margin-inline: auto;
+  }
+
+  body.almanax-page .meryde-card {
+    padding-right: 1.5rem;
+  }
+
+  body:has(.back-to-top) .p2-grid .character-card > .popularity-heart-badge {
+    right: 2rem;
+  }
+
+  body:has(.back-to-top) .p2-grid .work-card > .popularity-heart-badge {
+    margin-right: 1.625rem;
+  }
+}
+
 .site-navigation-peek {
   display: block;
 }
