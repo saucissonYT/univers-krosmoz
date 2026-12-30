@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="../../assets/fonts/fonts.css?v=d8d2f91872">
 <link rel="stylesheet" href="../../styles/common.css?v=d3fdad9a2a">
 <link rel="stylesheet" href="../../styles/legal-notice.css?v=4757412bf5">
-    <link rel="stylesheet" href="../../styles/jeux/test-personnalite.css?v=2879e8ff29">
+    <link rel="stylesheet" href="../../styles/jeux/test-personnalite.css?v=f134363355">
 <script type="application/ld+json" data-seo="univers-krosmoz">{"@context":"https://schema.org","@type":"WebPage","name":"Jeu personnage | Univers Krosmoz","headline":"Jeu personnage | Univers Krosmoz","description":"Choisissez vos réactions dans le Krosmoz et découvrez le personnage que vous incarnez le plus.","url":"https://univers-krosmoz.fr/pages/jeux/jeu-personnage","image":"https://univers-krosmoz.fr/assets/logo-krosmoz.webp","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Univers Krosmoz","url":"https://univers-krosmoz.fr/"}}</script>
 <script src="../../scripts/site-common.js?v=4e2e3b9ad7" defer></script>
 </head>
@@ -33,8 +33,10 @@
 <header data-site-header></header>
 
 <main class="personality-main">
-  <a class="personality-back" href="/jeux">← Retour aux jeux</a>
-  <button class="personality-howto" type="button" data-howto-open>Comment jouer</button>
+  <div class="personality-toolbar">
+    <a class="personality-back" href="/jeux">← Retour aux jeux</a>
+    <button class="personality-howto" type="button" data-howto-open>Comment jouer</button>
+  </div>
   <section class="personality-hero" aria-labelledby="personality-title">
     <p class="personality-kicker">Jeu du Krosmoz</p>
     <h1 id="personality-title">Quel personnage incarnez-vous ?</h1>
@@ -56,7 +58,7 @@
     </div>
     <article class="question-card">
       <p class="question-kicker" data-question-kicker></p>
-      <h2 data-question-title></h2>
+      <h2 data-question-title tabindex="-1"></h2>
       <div class="answer-grid" data-answer-grid></div>
     </article>
   </section>
@@ -103,9 +105,9 @@
   </section>
 </div>
 
-<section class="howto-modal" data-howto-modal hidden aria-label="Comment jouer ?">
+<dialog class="howto-modal" data-howto-modal aria-labelledby="howto-title">
   <div class="howto-backdrop" data-howto-close></div>
-  <div class="howto-panel" role="dialog" aria-modal="true" aria-labelledby="howto-title">
+  <div class="howto-panel">
     <button class="howto-close" type="button" data-howto-close aria-label="Fermer">×</button>
     <p class="personality-kicker">Règles du jeu</p>
     <h2 id="howto-title">Comment jouer ?</h2>
@@ -141,9 +143,9 @@
     </div>
     <button class="howto-done" type="button" data-howto-close>Compris !</button>
   </div>
-</section>
+</dialog>
 
-<script src="../../scripts/test-personnalite.js?v=6ccd9406a6"></script>
+<script src="../../scripts/test-personnalite.js?v=aadd08ea27"></script>
 <script src="../../scripts/legal-notice.js?v=93abc059b2"></script>
 <!-- Site développé par phomsay pour zaki. Contact Discord : @phomsay671. Dev web : phomsay. Admin : sauci. Recherche et édition : Zaki & B. -->
 </body>

@@ -1703,6 +1703,8 @@ function renderQuestion() {
   progressBar.style.width = `${(questionIndex / activeQuestions.length) * 100}%`;
   questionKicker.textContent = question.kicker;
   questionTitle.textContent = question.title;
+  questionTitle.closest('.question-card').scrollTop = 0;
+  questionTitle.focus({ preventScroll: true });
   if (previousQuestionButton) {
     previousQuestionButton.disabled = questionIndex === 0;
   }
@@ -1732,6 +1734,7 @@ function openPersonalityModal() {
 
 function closePersonalityModal() {
   document.body.classList.remove('personality-modal-open');
+  startButton.focus({ preventScroll: true });
 }
 
 function renderResult(winner, close, shouldUpdateUrl = true) {
@@ -2391,23 +2394,13 @@ function renderResultFromRoute() {
 }
 
 function openHowto() {
-  if (!howtoModal) {
-    return;
-  }
-  howtoModal.hidden = false;
+  howtoModal.showModal();
   document.body.classList.add('howto-open');
 }
 
-function closeHowto() {
-  if (!howtoModal) {
-    return;
-  }
-  howtoModal.hidden = true;
-  document.body.classList.remove('howto-open');
-}
-
 howtoOpenButtons.forEach((button) => button.addEventListener('click', openHowto));
-howtoCloseButtons.forEach((button) => button.addEventListener('click', closeHowto));
+howtoCloseButtons.forEach((button) => button.addEventListener('click', () => howtoModal.close()));
+howtoModal.addEventListener('close', () => document.body.classList.remove('howto-open'));
 
 startButton.addEventListener('click', startTest);
 resetButtons.forEach((button) => button.addEventListener('click', resetTest));
@@ -2420,9 +2413,6 @@ shareImageCopyButton.addEventListener('click', shareResultImage);
 document.addEventListener('keydown', (event) => {
   if (event.key !== 'Escape') {
     return;
-  }
-  if (howtoModal && !howtoModal.hidden) {
-    closeHowto();
   }
   if (shareModal && !shareModal.hidden) {
     closeShareModal();
