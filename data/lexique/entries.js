@@ -400,7 +400,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/bestiaire/monstres/blero.webp",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Les Bléros étaient autrefois de simples animaux vivant sur l'île de Frigost. Comme de nombreuses espèces adaptées au climat rigoureux de l'île, ils passaient une partie de l'annee en hibernation afin de survivre aux périodes les plus froides."
+    "description": "Les Bléros étaient autrefois de simples animaux vivant sur l'île de Frigost. Comme de nombreuses espèces adaptées au climat rigoureux de l'île, ils passaient une partie de l'année en hibernation afin de survivre aux périodes les plus froides."
   },
   {
     "letter": "B",
@@ -514,7 +514,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/bestiaire/monstres/brikolereux.webp",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Les Brikolereux sont des automates de bois créés par Sylargh durant les travaux de construction de la Clepsydre du Comte Harebourg. Dotes d'une remarquable ingéniosité mécanique, ils furent conçus pour assister les artisans mobilises sur ce gigantesque chantier."
+    "description": "Les Brikolereux sont des automates de bois créés par Sylargh durant les travaux de construction de la Clepsydre du Comte Harebourg. Dotés d'une remarquable ingéniosité mécanique, ils furent conçus pour assister les artisans mobilisés sur ce gigantesque chantier."
   },
   {
     "letter": "B",
@@ -1111,7 +1111,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/bestiaire/monstres/dostrogo.webp",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Le Dostrogo est un oiseau appartenant à la famille des dodus et originaire de la Jungle Interdite de l'île de Moon. Cette espèce rare évolue au coeur de l'une des régions les plus sauvages et les plus mystérieuses de l'île, loin des zones frequentees par les aventuriers."
+    "description": "Le Dostrogo est un oiseau appartenant à la famille des dodus et originaire de la Jungle Interdite de l'île de Moon. Cette espèce rare évolue au cœur de l'une des régions les plus sauvages et les plus mystérieuses de l'île, loin des zones fréquentées par les aventuriers."
   },
   {
     "letter": "D",
@@ -1406,7 +1406,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/bestiaire/monstres/fricocheres.webp",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Les Fricochères sont des créatures vivant dans la forêt des Pins Perdus sur l'île de Frigost. Cousins des Sanglaciers, ils occupent les étendues enneigees de cette région hostile où ils ont développé une culture guerrière particulièrement marquée."
+    "description": "Les Fricochères sont des créatures vivant dans la forêt des Pins Perdus sur l'île de Frigost. Cousins des Sanglaciers, ils occupent les étendues enneigées de cette région hostile où ils ont développé une culture guerrière particulièrement marquée."
   },
   {
     "letter": "F",
@@ -1532,7 +1532,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/bestiaire/boss/gourlo-le-terrible.webp",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Gourlo le Terrible est un bwork devenu célèbre pour avoir pris le contrôle de l'Arche d'Otomaï à la suite d'une mutinerie menee par des pirates."
+    "description": "Gourlo le Terrible est un bwork devenu célèbre pour avoir pris le contrôle de l'Arche d'Otomaï à la suite d'une mutinerie menée par des pirates."
   },
   {
     "letter": "G",
@@ -1953,7 +1953,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/bestiaire/boss/mantiscore.webp",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Le Mantiscore est le gardien du Cimetière des Mastodontes, une immense necropole de Saharach où reposent les ossements de créatures gigantesques. Guerrier redouté, il règne sur ces terres desolees avec un tempérament aussi tranchant que les armés qu'il manie."
+    "description": "Le Mantiscore est le gardien du Cimetière des Mastodontes, une immense nécropole de Saharach où reposent les ossements de créatures gigantesques. Guerrier redouté, il règne sur ces terres désolées avec un tempérament aussi tranchant que les armes qu'il manie."
   },
   {
     "letter": "M",
@@ -2137,7 +2137,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/bestiaire/monstres/necrotique.webp",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Les Nécrotiques sont d'étranges insectes géants originaires des catacombes de Srambad. Adaptés aux profondeurs obscures de la dimension du dieu Sram, ils prosperent dans les galeries souterraines et les lieux où la mort est omnipresente."
+    "description": "Les Nécrotiques sont d'étranges insectes géants originaires des catacombes de Srambad. Adaptés aux profondeurs obscures de la dimension du dieu Sram, ils prospèrent dans les galeries souterraines et les lieux où la mort est omniprésente."
   },
   {
     "letter": "N",
@@ -2447,7 +2447,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/bestiaire/monstres/porcos.webp",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Les Porcos sont des cochons réputés pour leur mauvais caractère et leur agressivité. Présents principalement au sud d'Amakna, ils forment un peuple singulier dont les origines sont entourees de légendes."
+    "description": "Les Porcos sont des cochons réputés pour leur mauvais caractère et leur agressivité. Présents principalement au sud d'Amakna, ils forment un peuple singulier dont les origines sont entourées de légendes."
   },
   {
     "letter": "P",
@@ -2486,7 +2486,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/bestiaire/boss/protozorreur.webp",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Le Protozorreur est le gardien du Ventre de la Baleine sur Frigost. Il est considéré comme le chef des Krobes, d'étranges macro-organismes ayant contamine la baleine Kidibom avant de se répandre dans la région du Roc des Salbatroces."
+    "description": "Le Protozorreur est le gardien du Ventre de la Baleine sur Frigost. Il est considéré comme le chef des Krobes, d'étranges macro-organismes ayant contaminé la baleine Kidibom avant de se répandre dans la région du Roc des Salbatroces."
   },
   {
     "letter": "P",
@@ -2597,7 +2597,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/bestiaire/boss/dazak.webp",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Le roi Dazak est le gardien de la Brasserie de Dazak et l'un des plus eminents représentants du clan Martegel, l'un des clans les plus prestigieux parmi les Nimbos."
+    "description": "Le roi Dazak est le gardien de la Brasserie de Dazak et l'un des plus éminents représentants du clan Martegel, l'un des clans les plus prestigieux parmi les Nimbos."
   },
   {
     "letter": "R",

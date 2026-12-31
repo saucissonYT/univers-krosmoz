@@ -5519,7 +5519,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Groupe",
     "href": "pages/groupes/guilde-allister",
     "summary": "La Guilde d’Allister est considérée comme la première guilde connue du Monde des Douze.",
-    "keywords": "La Guilde d’Allister guilde allister Groupe du Krosmoz La Guilde d’Allister est considérée comme la première guilde connue du Monde des Douze. Elle voit le jour en Amakna au début du VIe siècle, alors que la région subit depuis plusieurs années la domination du démon Uk’Not’Allag. Celui-ci a envahi la province en l’an 505 et réduit une grande partie de sa population en esclavage afin de lui faire rechercher les six Dofus disparus."
+    "keywords": "La Guilde d’Allister guilde allister Les libérateurs d’Amakna La Guilde d’Allister est considérée comme la première guilde connue du Monde des Douze. Elle voit le jour en Amakna au début du VIe siècle, alors que la région subit depuis plusieurs années la domination du démon Uk’Not’Allag. Celui-ci a envahi la province en l’an 505 et réduit une grande partie de sa population en esclavage afin de lui faire rechercher les six Dofus disparus."
   },
   {
     "title": "La Guilde d’Allister",
@@ -5750,7 +5750,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Groupe",
     "href": "pages/groupes/demons-heures",
     "summary": "Les Démons des Heures sont vingt-quatre Shushus autrefois placés sous l’autorité de Rushu.",
-    "keywords": "Les Démons des Heures demons heures Groupe du Krosmoz Les Démons des Heures sont vingt-quatre Shushus autrefois placés sous l’autorité de Rushu. Lassés de la tyrannie qui régnait en Shukrute, ils acceptèrent de quitter leur monde lorsque Xélor leur proposa de rejoindre son service. Le Grand Chronomaître cherchait alors des gardiens capables de superviser les vingt-quatre heures de la journée. Chacun des démons reçut donc une heure particulière ainsi qu’une liberté exceptionnelle durant la période qui lui était attribuée."
+    "keywords": "Les Démons des Heures demons heures Un Shushu pour chaque heure Les Démons des Heures sont vingt-quatre Shushus autrefois placés sous l’autorité de Rushu. Lassés de la tyrannie qui régnait en Shukrute, ils acceptèrent de quitter leur monde lorsque Xélor leur proposa de rejoindre son service. Le Grand Chronomaître cherchait alors des gardiens capables de superviser les vingt-quatre heures de la journée. Chacun des démons reçut donc une heure particulière ainsi qu’une liberté exceptionnelle durant la période qui lui était attribuée."
   },
   {
     "title": "Les Démons des Heures",
@@ -5785,7 +5785,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Groupe",
     "href": "pages/groupes/disciples-otomai",
     "summary": "Les Disciples d’Otomaï sont une faction de savants, d’alchimistes et de chercheurs apparue dans un Monde des Douze profondément bouleversé par...",
-    "keywords": "Les Disciples d’Otomaï disciples otomai Groupe du Krosmoz Les Disciples d’Otomaï sont une faction de savants, d’alchimistes et de chercheurs apparue dans un Monde des Douze profondément bouleversé par le Chaos d’Ogrest. Ils se réclament de l’héritage intellectuel d’Otomaï, considéré comme l’un des plus grands alchimistes de l’histoire, mais ne forment pas nécessairement un ordre directement dirigé par lui. Ce qu’ils admirent avant tout chez le demi-dieu Féca est sa manière d’étudier le vivant, le Wakfu et les phénomènes magiques par l’expérience plutôt que par la superstition."
+    "keywords": "Les Disciples d’Otomaï disciples otomai Savants, alchimistes et chercheurs Les Disciples d’Otomaï sont une faction de savants, d’alchimistes et de chercheurs apparue dans un Monde des Douze profondément bouleversé par le Chaos d’Ogrest. Ils se réclament de l’héritage intellectuel d’Otomaï, considéré comme l’un des plus grands alchimistes de l’histoire, mais ne forment pas nécessairement un ordre directement dirigé par lui. Ce qu’ils admirent avant tout chez le demi-dieu Féca est sa manière d’étudier le vivant, le Wakfu et les phénomènes magiques par l’expérience plutôt que par la superstition."
   },
   {
     "title": "Les Disciples d’Otomaï",
@@ -5939,7 +5939,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Groupe",
     "href": "pages/groupes/gardiens",
     "summary": "Les Gardiens sont une organisation secrète née à Bonta afin de protéger le Monde des Douze des objets et des créatures dont la puissance pouva...",
-    "keywords": "Les Gardiens gardiens Groupe du Krosmoz Les Gardiens sont une organisation secrète née à Bonta afin de protéger le Monde des Douze des objets et des créatures dont la puissance pouvait menacer son équilibre. Leur mission ne consistait pas à accumuler ces trésors pour le compte de la cité blanche, mais à les retrouver avant ceux qui souhaiteraient s’en servir. L’organisation était divisée en plusieurs groupes, certains chargés de récupérer les armes et artefacts dangereux, d’autres de surveiller des créatures particulières, tandis qu’une équipe se consacrait plus spécifiquement à la recherche et à la protection des Dofus."
+    "keywords": "Les Gardiens gardiens Organisation secrète de Bonta Les Gardiens sont une organisation secrète née à Bonta afin de protéger le Monde des Douze des objets et des créatures dont la puissance pouvait menacer son équilibre. Leur mission ne consistait pas à accumuler ces trésors pour le compte de la cité blanche, mais à les retrouver avant ceux qui souhaiteraient s’en servir. L’organisation était divisée en plusieurs groupes, certains chargés de récupérer les armes et artefacts dangereux, d’autres de surveiller des créatures particulières, tandis qu’une équipe se consacrait plus spécifiquement à la recherche et à la protection des Dofus."
   },
   {
     "title": "Les Gardiens",
@@ -6219,7 +6219,7 @@ window.KROSMOZ_SEARCH_DATA = [
     "type": "Groupe",
     "href": "pages/groupes/veilleurs",
     "summary": "Les Veilleurs sont un ordre au service du Dieu Xélor chargé de protéger le Kontinuum, l’ensemble formé par le cours du temps, les différentes...",
-    "keywords": "Les Veilleurs veilleurs Groupe du Krosmoz Les Veilleurs sont un ordre au service du Dieu Xélor chargé de protéger le Kontinuum, l’ensemble formé par le cours du temps, les différentes époques et les réalités qui composent l’histoire du Krosmoz. Contrairement aux simples disciples de Xélor, ils ne se contentent pas de manipuler les secondes ou de ralentir leurs adversaires. Leur mission les oblige à voyager à travers le temps et les dimensions afin d’observer les événements qui façonnent l’Histoire et d’empêcher que des anomalies ne viennent bouleverser son déroulement. Ils ne cherchent donc pas nécessairement à modifier les événements tragiques qu’ils rencontrent, mais à préserver la cohérence d’une chronologie dont la moindre altération pourrait avoir des conséquences imprévisibles."
+    "keywords": "Les Veilleurs veilleurs Protecteurs du Kontinuum Les Veilleurs sont un ordre au service du Dieu Xélor chargé de protéger le Kontinuum, l’ensemble formé par le cours du temps, les différentes époques et les réalités qui composent l’histoire du Krosmoz. Contrairement aux simples disciples de Xélor, ils ne se contentent pas de manipuler les secondes ou de ralentir leurs adversaires. Leur mission les oblige à voyager à travers le temps et les dimensions afin d’observer les événements qui façonnent l’Histoire et d’empêcher que des anomalies ne viennent bouleverser son déroulement. Ils ne cherchent donc pas nécessairement à modifier les événements tragiques qu’ils rencontrent, mais à préserver la cohérence d’une chronologie dont la moindre altération pourrait avoir des conséquences imprévisibles."
   },
   {
     "title": "Les Veilleurs",

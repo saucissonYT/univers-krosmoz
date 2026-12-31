@@ -5486,3 +5486,13 @@ body.artefacts-page {
   max-height: 50%;
   object-fit: contain;
 }
+
+/* Réserver la place du bouton de fermeture à côté du sous-titre. */
+@media (max-width: 600px) {
+  .bestiary-index-page [data-bestiary-hunter-popup-kicker] {
+    box-sizing: border-box;
+    width: 100%;
+    padding-right: 36px;
+    text-wrap: balance;
+  }
+}

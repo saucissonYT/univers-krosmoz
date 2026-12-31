@@ -2064,3 +2064,30 @@ body.waven-jeu-page .history-detail-hero::before {
 body.welsh-shedar-page .history-detail-hero::before {
   background-position: center 22%;
 }
+
+@media (max-width: 600px) {
+  .reconstruction-page .history-detail-hero .hero-name {
+    font-size: clamp(22px, 7vw, 34px) !important;
+    letter-spacing: 0 !important;
+    line-height: 1.13 !important;
+  }
+
+  .wakfu-la-grande-vague-page .history-detail-hero::before {
+    background-position: 31% center !important;
+  }
+
+  .wakfu-la-grande-vague-page .history-detail-hero-content {
+    isolation: isolate;
+    position: relative;
+    text-shadow: 0 2px 6px black !important;
+  }
+
+  .wakfu-la-grande-vague-page .history-detail-hero-content::before {
+    content: "";
+    position: absolute;
+    inset: -85px -80px -72px;
+    background: linear-gradient(180deg, transparent, rgba(9,8,19,.76) 34%, rgba(9,8,19,.82) 70%, transparent);
+    pointer-events: none;
+    z-index: -1;
+  }
+}

@@ -1194,7 +1194,7 @@
       }
 
       const script = document.createElement("script");
-      script.src = new URL("data/search/search-data.js?v=a6adcae640", siteRoot).href;
+      script.src = new URL("data/search/search-data.js?v=e097cdd85c", siteRoot).href;
       script.dataset.krosmozSearchData = "true";
       script.addEventListener("load", waitForData, { once: true });
       script.addEventListener("error", resolve, { once: true });
@@ -1234,7 +1234,7 @@
 
   const buildLexiconEntries = async () => {
     const sources = [
-      ["KROSMOZ_LEXICON_ENTRIES", "data/lexique/entries.js?v=47f29f9065"],
+      ["KROSMOZ_LEXICON_ENTRIES", "data/lexique/entries.js?v=98f58ab3d5"],
       ["KROSMOZ_CHRONICLE_LEXICON_ENTRIES", "data/lexique/chronicle-entries.js?v=0965137c27"]
     ];
     // Une source indisponible ne doit pas masquer les entrées de l'autre.

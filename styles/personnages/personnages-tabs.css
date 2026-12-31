@@ -661,3 +661,32 @@ body.characters-index-page.p2-page .p2-grid[hidden],
 body.characters-index-page.p2-page [data-p2-grid][hidden] {
   display: none !important;
 }
+
+/* Catalogue compact sur téléphone. La carte entière reste un lien. */
+@media (max-width: 600px) {
+  body.characters-index-page.p2-page a.character-card::after {
+    content: "›" !important;
+    font: normal 27px/1 Georgia, serif !important;
+    width: 39px !important;
+    padding: 0 !important;
+    text-align: center;
+    align-self: center;
+  }
+
+  body.characters-index-page.p2-page a.character-card .character-card-copy {
+    padding-inline: 11px 3px !important;
+  }
+
+  body.characters-index-page.p2-page a.character-card .character-card-copy strong {
+    font-size: clamp(14px, 4.1vw, 17px) !important;
+    letter-spacing: .045em !important;
+  }
+
+  body.characters-index-page.p2-page a.character-card .popularity-heart-badge {
+    right: 6px !important;
+  }
+
+  body.characters-index-page.p2-page a[href$="/indie-delagrandaventure"] img {
+    object-position: center top !important;
+  }
+}

@@ -1766,6 +1766,7 @@ const AFFINITY_PORTRAIT_PATHS = {
   "BELLODANA": "assets/affinites/portraits/bellodana.webp",
   "BROUCE BOULGOURE": "assets/affinites/emblemes/brouce-boulgoure.svg",
   "CABOTINE": "assets/affinites/portraits/cabotine.webp",
+  "ANNETTE SHERAN SHARM": "assets/personnages/annette-sheran-sharm.webp",
   "CANNELLE": "assets/affinites/emblemes/cannelle.svg",
   "CENDRE MYSTIGRIZE": "assets/affinites/portraits/cendre-mystigrize.webp",
   "COMTE SAVERNE": "assets/affinites/emblemes/comte-saverne.svg",
@@ -2870,6 +2871,10 @@ function createAffinityRelations() {
   familyRelation("YREHN", "Neveu", "ORBIN", "Tante");
   relationship("enemies", "NIMODA", "Tentative de sacrifice", "ÉLANTE", "Menace de sacrifice");
 
+  familyRelation("ALLISTER", "Frère", "FALLANSTER", "Frère");
+  couple("MÉLO", "SHO BUBU", "Époux");
+  relationship("friends", "NOIR JACK", "Ancienne élève", "LILY", "Ancien maître");
+
   // Welsh & Shedar, fiches de la coproduction et collection Ankama.
   // https://welshandshedar-anime.com/#character
   // https://www.ankama-shop.com/fr/1573-welsh-shedar
@@ -2877,6 +2882,8 @@ function createAffinityRelations() {
   // Révélations de Welsh & Shedar, épisodes 9 à 12 (transcriptions Subtitle Cat).
   parent("ZABELLE SHERAN SHARM", ["SHEDAR"], "Tante et mère adoptive", "Neveu élevé comme son fils");
   parent("CANNELLE", ["WELSH", "SHEDAR"], "Père");
+  parent("ANNETTE SHERAN SHARM", ["WELSH", "SHEDAR"], "Mère");
+  couple("ANNETTE SHERAN SHARM", "CANNELLE", "Époux");
   familyRelation("WELSH", "Frère cadet", "SHEDAR", "Frère aîné");
   familyRelation("ZABELLE SHERAN SHARM", "Frère", "CANNELLE", "Sœur");
   relationship("friends", "WELSH", "Amie d’enfance", "BÉCHAMEL", "Ami d’enfance");

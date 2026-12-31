@@ -4540,6 +4540,26 @@ body:is(.character-overview-page, .character-biography-page) .character-affinity
   }
 }
 
+/* Bannières des fiches en portrait sur les petits écrans. */
+@media (max-width: 600px) {
+  body.character-pin .character-hero-bg { background-position: 2% 50% !important; }
+  body.character-indie-delagrandaventure .character-hero-bg { background-position: 91% 50% !important; }
+  body.character-simone .character-hero-bg { background-position: 78% 50% !important; }
+  body.character-atcham .character-hero-bg { background-position: 11% 50% !important; }
+  body.character-glip .character-hero-bg { background-position: 77% 50% !important; }
+  body.character-swen-flowa .character-hero-bg { background-position: 43% 50% !important; }
+  body.character-maimane .character-hero-bg { background-position: 29% 50% !important; }
+  body.character-deesse-feca .character-hero-bg { background-position: 68% 50% !important; }
+
+  body.character-indie-delagrandaventure .character-hero .hero-name,
+  body.character-grougaloragran .character-hero .hero-name,
+  body.character-grougalorasalar .character-hero .hero-name {
+    font-size: clamp(20px, 7vw, 31px) !important;
+    letter-spacing: 0 !important;
+    line-height: 1.08 !important;
+  }
+}
+
 /* Noms longs sur les écrans de moins de 360 px. */
 @media (max-width: 359px) {
   body.character-croulaklakoss .character-hero .hero-name,

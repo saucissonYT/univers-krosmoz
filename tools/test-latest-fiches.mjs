@@ -116,6 +116,32 @@ try {
   assert.deepEqual((await scan(new Date("2026-12-24T10:00:00Z"))).map(item => item.url),
     ["/pages/personnages/apres-mise-a-jour", ...sheranSharm.slice(0, 4)], "La sélection évolue à la publication suivante");
 
+  // Les fiches courtes et leurs récits peuvent être publiés au même instant.
+  // Un personnage distinct peut avoir la même illustration que son groupe.
+  const odessa = "/pages/groupes/royaume-odessa";
+  const region = "/pages/regions/archipel";
+  const iz = "/pages/personnages/iz";
+  const solo = "/pages/groupes/sans-resume-biographie";
+  for (const directory of ["groupes", "regions"]) await mkdir(join(root, "pages", directory));
+  for (const url of [odessa, region, iz, solo, odessa + "-biographie", region + "-biographie"]) {
+    const title = url.startsWith(odessa) ? "Royaume d’Odessa" : url.split("/").at(-1);
+    await writeFile(join(root, url + ".html"), `<h1>${title}</h1><meta property="og:image" content="/assets/iz.webp">`);
+  }
+  const dated = new Date("2026-12-25T10:00:00Z");
+  const latest = date => initializeLatestFiches({ root, database, baseline, preferences: {}, now: date });
+  const selection = await latest(dated);
+  assert.deepEqual(selection.map(item => item.url), [
+    odessa, solo, iz, region, "/pages/personnages/apres-mise-a-jour"
+  ], "Garder les résumés, la biographie seule et le personnage, puis compléter les cinq places");
+
+  // Un récit retiré des nouveautés reste daté et accessible dans le catalogue.
+  const bio = odessa + "-biographie";
+  assert.ok((await scanLatestFiches(root)).some(item => item.url === bio));
+  await rm(join(root, odessa + ".html"));
+  const withoutSummary = await latest(new Date("2026-12-26T10:00:00Z"));
+  assert.equal(withoutSummary.find(item => item.url === bio)?.addedAt, dated.toISOString(),
+    "La biographie redevient éligible avec sa date de publication initiale");
+
   // Exécuter le script navigateur réel sans serveur ni navigateur.
   const source = await readFile(new URL("../scripts/latest-fiches.js", import.meta.url), "utf8");
   const element = () => ({
