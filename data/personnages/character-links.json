@@ -39,7 +39,7 @@
     {"name":"Bump","href":"bump"},
     {"name":"Béchamel","href":"bechamel"},
     {"name":"Cadence","href":"cadence"},
-    {"name":"Canelle Sheran Sharm","href":"canelle-sheran-sharm"},
+    {"name":"Cannelle Sheran Sharm","href":"canelle-sheran-sharm"},
     {"name":"Captain Amakna","href":"captain-amakna"},
     {"name":"Capucine","href":"capucine"},
     {"name":"Chabichou","href":"chabichou"},
@@ -304,7 +304,7 @@
     {"name":"Yrehn","href":"yrehn"},
     {"name":"Yugo","href":"yugo"},
     {"name":"Yôpo","href":"yopo"},
-    {"name":"Zabel Sheran Sharm","href":"zabel-sheran-sharm"},
+    {"name":"Zabelle Sheran Sharm","href":"zabel-sheran-sharm"},
     {"name":"Élante","href":"elante"}
   ],
   "relatedCharacters": [
@@ -639,8 +639,8 @@
     {"name":"Yôpo","href":"yopo","image":"../../assets/personnages/cartes/yopo.webp","classLabel":"SADIDA","groups":["Les Poupées de Sadida","Les Sadidas"],"role":"SADIDA","keywords":"yôpo yopo conteuse cinquieme poupee divine sadida gargoylone poupées de sadida dofus","universeLabel":"Dofus (Jeux)","subtitle":"Conteuse des Poupées Divines"},
     {"name":"Yrehn","href":"yrehn","image":"../../assets/personnages/cartes/yrehn.webp","classLabel":"OSAMODAS","groups":["Les Osamodas"],"role":"OSAMODAS","keywords":"yrehn gardienne de l’élante osamodas héros waven, bestiale","universeLabel":"Bestiale","subtitle":"Gardienne de l’Élante"},
     {"name":"Yugo","href":"yugo","image":"../../assets/personnages/cartes/yugo.webp","classLabel":"ELIATROPE","groups":["La Confrérie du Tofu","Les Eliatropes","Le Conseil des Six","Famille Sheran Sharm"],"role":"ELIATROPE","keywords":"yugo cœur de la confrérie eliatrope confrérie du tofu, eliatrope primordial wakfu la série","universeLabel":"Wakfu (Jeux)||Wakfu (Livres)||Waven||Wakfu la série","subtitle":"Cœur de la Confrérie"},
-    {"name":"Zabel Sheran Sharm","href":"zabel-sheran-sharm","image":"../../assets/personnages/zabel-sheran-sharm.webp","classLabel":"HUPPERMAGE","groups":["Les Huppermages","Famille Sheran Sharm"],"role":"HUPPERMAGE","keywords":"zabel zabelle sheran sharm reine noire bonta amakna dofus ebene","universeLabel":"Dofus (Jeux)||Welsh & Shedar","subtitle":"La Reine Noire, gardienne du Dofus Ébène"},
-    {"name":"Canelle Sheran Sharm","href":"canelle-sheran-sharm","image":"../../assets/personnages/canelle-sheran-sharm.webp","classLabel":"HUPPERMAGE","groups":["Les Huppermages","Famille Sheran Sharm"],"role":"HUPPERMAGE","keywords":"canelle sheran sharm roi bonta gardien dofus ivoire annette welsh","universeLabel":"Dofus (Jeux)||Welsh & Shedar","subtitle":"Roi de Bonta et gardien du Dofus Ivoire"},
+    {"name":"Zabelle Sheran Sharm","href":"zabel-sheran-sharm","image":"../../assets/personnages/zabel-sheran-sharm.webp","classLabel":"HUPPERMAGE","groups":["Les Huppermages","Famille Sheran Sharm"],"role":"HUPPERMAGE","keywords":"zabel zabelle sheran sharm reine noire bonta amakna dofus ebene","universeLabel":"Dofus (Jeux)||Welsh & Shedar","subtitle":"La Reine Noire, gardienne du Dofus Ébène"},
+    {"name":"Cannelle Sheran Sharm","href":"canelle-sheran-sharm","image":"../../assets/personnages/canelle-sheran-sharm.webp","classLabel":"HUPPERMAGE","groups":["Les Huppermages","Famille Sheran Sharm"],"role":"HUPPERMAGE","keywords":"canelle sheran sharm roi bonta gardien dofus ivoire annette welsh","universeLabel":"Dofus (Jeux)||Welsh & Shedar","subtitle":"Roi de Bonta et gardien du Dofus Ivoire"},
     {"name":"Mou","href":"mou","image":"../../assets/personnages/mou.webp","classLabel":"ÉCAFLIP","groups":["Les Ecaflips","Habitants de Brassica"],"role":"ÉCAFLIP","keywords":"mou chacha chat welsh brassica marmiton","universeLabel":"Welsh & Shedar","subtitle":"Kérubim sous l’apparence du chacha de Welsh"},
     {"name":"Barak Zar","href":"barak-zar","image":"../../assets/personnages/barak-zar.png","classLabel":"OUGINAK","groups":["Les Ouginaks"],"role":"OUGINAK","keywords":"barak zar demi-dieu gardien dofus pourpre","universeLabel":"Welsh & Shedar","subtitle":"Demi-dieu et gardien du Dofus Pourpre"},
     {"name":"Annette Sheran Sharm","href":"annette-sheran-sharm","image":"../../assets/personnages/annette-sheran-sharm.webp","classLabel":"BELLAPHONE","groups":["Les Bellaphones","Famille Sheran Sharm"],"role":"BELLAPHONE","keywords":"annette anette sheran sharm reine bonta bellaphone canelle welsh","universeLabel":"Dofus (Jeux)||Welsh & Shedar","subtitle":"Reine de Bonta et mère de Welsh et Shedar"},
@@ -649,7 +649,7 @@
     {"name":"Blitz","href":"blitz","image":"../../assets/personnages/blitz.jpg","classLabel":"NON PRÉCISÉE","groups":["Milieu du Boufbowl"],"role":"Boufbowleuse","keywords":"Blitz Blitz Tess Kara Khan Karkass Bakara boufbowl Welsh Shedar","universeLabel":"Welsh & Shedar","subtitle":"Boufbowleuse et fille de Khan Karkass"},
     {"name":"Tess","href":"tess","image":"../../assets/personnages/tess.jpg","classLabel":"NON PRÉCISÉE","groups":["Milieu du Boufbowl"],"role":"Boufbowleuse","keywords":"Tess Blitz Tess Kara Khan Karkass Bakara boufbowl Welsh Shedar","universeLabel":"Welsh & Shedar","subtitle":"Boufbowleuse et fille de Khan Karkass"},
     {"name":"Kara","href":"kara","image":"../../assets/personnages/kara.jpg","classLabel":"NON PRÉCISÉE","groups":["Milieu du Boufbowl"],"role":"Boufbowleuse","keywords":"Kara Blitz Tess Kara Khan Karkass Bakara boufbowl Welsh Shedar","universeLabel":"Welsh & Shedar","subtitle":"Boufbowleuse et fille de Khan Karkass"},
-    {"name":"Grivas","href":"grivas","image":"../../assets/personnages/grivas.webp","classLabel":"NON PRÉCISÉE","groups":["Armée de Bonta"],"role":"Général au service de Zabel","keywords":"Grivas Général au service de Zabel Armée de Bonta Welsh Shedar","universeLabel":"Welsh & Shedar","subtitle":"Général au service de Zabel"},
+    {"name":"Grivas","href":"grivas","image":"../../assets/personnages/grivas.webp","classLabel":"NON PRÉCISÉE","groups":["Armée de Bonta"],"role":"Général au service de Zabelle","keywords":"Grivas Général au service de Zabelle Armée de Bonta Welsh Shedar","universeLabel":"Welsh & Shedar","subtitle":"Général au service de Zabelle"},
     {"name":"Chabichou","href":"chabichou","image":"../../assets/personnages/chabichou.webp","classLabel":"NON PRÉCISÉE","groups":["Habitants de Brassica"],"role":"Fromager de Brassica","keywords":"Chabichou Fromager de Brassica Habitants de Brassica Welsh Shedar","universeLabel":"Welsh & Shedar","subtitle":"Fromager de Brassica"},
     {"name":"Capucine","href":"capucine","image":"../../assets/personnages/capucine.webp","classLabel":"BELLAPHONE","groups":["Les Bellaphones"],"role":"BELLAPHONE","keywords":"Capucine Bellaphone Dardondakal Dragon Ivoire guérisseuse guérison Source Welsh Shedar","universeLabel":"Welsh & Shedar","subtitle":"Guérisseuse et envoyée de Dardondakal"},
     {"name":"Béchamel","href":"bechamel","image":"../../assets/personnages/bechamel.png","classLabel":"ÉCAFLIP","groups":["Les Ecaflips","Habitants de Brassica"],"role":"Marchande de Brassica et amie de Welsh","keywords":"Béchamel Marchande de Brassica et amie de Welsh","universeLabel":"Welsh & Shedar","subtitle":"Marchande de Brassica et amie de Welsh"}

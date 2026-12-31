@@ -4539,3 +4539,17 @@ body:is(.character-overview-page, .character-biography-page) .character-affinity
     margin-left: auto;
   }
 }
+
+/* Noms longs sur les écrans de moins de 360 px. */
+@media (max-width: 359px) {
+  body.character-croulaklakoss .character-hero .hero-name,
+  body.character-dardondakal .character-hero .hero-name,
+  body.character-gresgaoulian .character-hero .hero-name,
+  body.character-imagirorukam .character-hero .hero-name,
+  body.character-prysmaradoth .character-hero .hero-name,
+  body.character-terrakourial .character-hero .hero-name {
+    font-size: clamp(22px, 7vw, 25px) !important;
+    letter-spacing: 0 !important;
+    line-height: 1.08 !important;
+  }
+}

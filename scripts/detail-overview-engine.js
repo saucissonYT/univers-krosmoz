@@ -114,7 +114,7 @@
     const biographyLink = document.createElement("a");
     biographyLink.className = "character-biography-link region-biography-link";
     biographyLink.href = biographyHref;
-    biographyLink.textContent = "Lire la biographie complete";
+    biographyLink.textContent = "Lire la biographie complète";
     summary.appendChild(biographyLink);
 
     article.prepend(summary);

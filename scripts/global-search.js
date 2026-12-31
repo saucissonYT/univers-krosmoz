@@ -1194,7 +1194,7 @@
       }
 
       const script = document.createElement("script");
-      script.src = new URL("data/search/search-data.js?v=9e728e1f2a", siteRoot).href;
+      script.src = new URL("data/search/search-data.js?v=a6adcae640", siteRoot).href;
       script.dataset.krosmozSearchData = "true";
       script.addEventListener("load", waitForData, { once: true });
       script.addEventListener("error", resolve, { once: true });
@@ -1234,8 +1234,8 @@
 
   const buildLexiconEntries = async () => {
     const sources = [
-      ["KROSMOZ_LEXICON_ENTRIES", "data/lexique/entries.js?v=8bfcef50c1"],
-      ["KROSMOZ_CHRONICLE_LEXICON_ENTRIES", "data/lexique/chronicle-entries.js?v=5697b60b86"]
+      ["KROSMOZ_LEXICON_ENTRIES", "data/lexique/entries.js?v=47f29f9065"],
+      ["KROSMOZ_CHRONICLE_LEXICON_ENTRIES", "data/lexique/chronicle-entries.js?v=0965137c27"]
     ];
     // Une source indisponible ne doit pas masquer les entrées de l'autre.
     await Promise.allSettled(sources.map(([key, file]) => {

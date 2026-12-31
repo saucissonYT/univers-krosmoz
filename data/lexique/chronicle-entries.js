@@ -869,9 +869,9 @@ window.KROSMOZ_CHRONICLE_LEXICON_ENTRIES = [
     "letter": "Z",
     "category": "personnages",
     "type": "Personnage",
-    "description": "Zabel Sheran Sharm, dite Zabelle, est la sœur de Cannelle et la gardienne du Dofus Ébène. D’abord appréciée pour avoir rétabli l’ordre en Amakna, elle règne aussi sur Bonta et, un temps, sur Sufokia. Aux chapitres 7 à 9 de l’Histoire de Zabelle, Titevile évoque la prospérité de Bonta, la fermeture de ses frontières face à la pestemort et la légende d’un lac aux eaux guérisseuses, baigné par le Feu Blanc. Il ne trouve aucune preuve impliquant la reine ou son dragon Grougalorasalar dans l’épidémie.",
+    "description": "Zabelle Sheran Sharm est la sœur de Cannelle et la gardienne du Dofus Ébène. D’abord appréciée pour avoir rétabli l’ordre en Amakna, elle règne aussi sur Bonta et, un temps, sur Sufokia. Aux chapitres 7 à 9 de l’Histoire de Zabelle, Titevile évoque la prospérité de Bonta, la fermeture de ses frontières face à la pestemort et la légende d’un lac aux eaux guérisseuses, baigné par le Feu Blanc. Il ne trouve aucune preuve impliquant la reine ou son dragon Grougalorasalar dans l’épidémie.",
     "links": {
-      "personnages/zabel-sheran-sharm": "Zabel Sheran Sharm",
+      "personnages/zabel-sheran-sharm": "Zabelle Sheran Sharm",
       "personnages/grougalorasalar": "Grougalorasalar",
       "regions/amakna": "Amakna",
       "regions/bonta": "Bonta",

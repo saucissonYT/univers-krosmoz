@@ -33,7 +33,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     ],
     "category": "personnages",
     "type": "Personnage",
-    "description": "Cuisinier de Zabel dans Welsh & Shedar, August est un ancien commis du général Marmiton devenu chef de la reine. Lorsqu’elle revient au palais avec Welsh et Béchamel, il reconnaît en Welsh l’héritier de ses anciens souverains et accepte de les aider. Il participe à la préparation des madeleines à la cannelle contenant de la poudre de Dofus Ivoire, destinées à priver temporairement Zabel de ses pouvoirs. Cette recette rappelle les anniversaires de la reine, pour lesquels Canelle faisait préparer ces gâteaux. Son rôle est décrit dans la transcription française non officielle de l’épisode 11.",
+    "description": "Cuisinier de Zabelle dans Welsh & Shedar, August est un ancien commis du général Marmiton devenu chef de la reine. Lorsqu’elle revient au palais avec Welsh et Béchamel, il reconnaît en Welsh l’héritier de ses anciens souverains et accepte de les aider. Il participe à la préparation des madeleines à la cannelle contenant de la poudre de Dofus Ivoire, destinées à priver temporairement Zabelle de ses pouvoirs. Cette recette rappelle les anniversaires de la reine, pour lesquels Cannelle faisait préparer ces gâteaux. Son rôle est décrit dans la transcription française non officielle de l’épisode 11.",
     "sources": [
       "https://www.subtitlecat.com/subs/1825/track1-ep11.fre.html",
       "https://www.anime.digital/anime/welsh-shedar"
@@ -2341,7 +2341,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "histoire/dofus-mmo": "DOFUS",
       "regions/amakna": "Amakna",
       "regions/bonta": "Bonta",
-      "personnages/zabel-sheran-sharm": "Zabel Sheran Sharm"
+      "personnages/zabel-sheran-sharm": "Zabelle Sheran Sharm"
     },
     "sources": [
       "https://api.dofusdb.fr/documents/781"
@@ -14174,7 +14174,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "description": "Titevile signe l’Histoire de Zabelle, un récit qui mêle archives et légendes. Les chapitres consacrés à la prospérité de Bonta et à la pestemort en Amakna témoignent de sa méfiance envers la reine. Titevile reconnaît toutefois n’avoir trouvé aucune preuve de la responsabilité de Zabelle ou de son dragon dans l’épidémie.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
-      "personnages/zabel-sheran-sharm": "Zabel Sheran Sharm"
+      "personnages/zabel-sheran-sharm": "Zabelle Sheran Sharm"
     },
     "sources": [
       "https://api.dofusdb.fr/documents/780",

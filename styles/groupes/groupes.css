@@ -406,3 +406,11 @@ body.group-biography-page .region-detail-panel > .back-link {
     font-size: 1.72rem;
   }
 }
+
+@media (max-width: 359px) {
+  body.group-overview-page .region-hero .hero-name.group-title-compact {
+    font-size: clamp(22px, 7vw, 25px) !important;
+    letter-spacing: 0 !important;
+    line-height: 1.08 !important;
+  }
+}

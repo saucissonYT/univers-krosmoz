@@ -125,12 +125,23 @@ for (const slug of regions) {
   const biographyPath = canonicalPath + "-biographie";
   const biography = await request(biographyPath);
   assert.equal(biography.status, 200, biographyPath);
-  assert.ok(biography.body.includes('<link rel="canonical" href="' + origin + canonicalPath + '">'), biographyPath);
+  // Le résumé et le récit complet ont chacun leur adresse de référence.
+  assert.ok(biography.body.includes('<link rel="canonical" href="' + origin + biographyPath + '">'), biographyPath);
+  assert.ok(biography.body.includes('<meta property="og:url" content="' + origin + biographyPath + '">'), biographyPath);
   const destination = await request(canonicalPath);
   assert.equal(destination.status, 200, canonicalPath);
   assert.ok(destination.body.includes('<link rel="canonical" href="' + origin + canonicalPath + '">'), canonicalPath);
   assert.ok(sitemap.includes("<loc>" + origin + canonicalPath + "</loc>"), canonicalPath);
-  assert.ok(!sitemap.includes("<loc>" + origin + biographyPath + "</loc>"), biographyPath);
+  assert.ok(sitemap.includes("<loc>" + origin + biographyPath + "</loc>"), biographyPath);
+}
+
+for (const path of ["/pages/personnages/blair", "/pages/groupes/trepasseurs", "/pages/groupes/trepasseurs-biographie"]) {
+  assert.ok(sitemap.includes("<loc>" + origin + path + "</loc>"), path);
+  assert.equal((await request(path)).status, 200, path);
+}
+for (const path of ["/pages/personnages/brouce-boulgoure", "/pages/groupes/soeurs-dathura", "/pages/groupes/soeurs-dathura-biographie"]) {
+  assert.ok(!sitemap.includes("<loc>" + origin + path + "</loc>"), path);
+  assert.equal((await request(path)).status, 301, path);
 }
 
 // Adresses signalées le 17 novembre et passages effectivement accessibles.
