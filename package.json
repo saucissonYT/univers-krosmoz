@@ -40,10 +40,13 @@
     "test:news-feed": "node tools/test-news-feed.mjs && node tools/test-news-images.mjs"
   },
   "engines": {
-    "node": ">=22.19.0 <23"
+    "node": ">=26.15.1 <27"
+  },
+  "allowScripts": {
+    "better-sqlite3": false
   },
   "dependencies": {
-    "better-sqlite3": "^12.10.0",
+    "better-sqlite3": "^13.2.0",
     "sharp": "^0.35.6"
   }
 }

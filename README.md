@@ -25,7 +25,7 @@ Une suggestion, un bug ou une erreur dans une fiche ? [Écris à l’équipe](ht
 
 ## Démarrer en local
 
-Le site utilise **Node.js 22** à partir de la version **22.19.0**, npm, SQLite et Sharp. Avec nvm, `nvm install` puis `nvm use` sélectionnent la version indiquée dans [`.nvmrc`](.nvmrc).
+Le site utilise **Node.js 26** à partir de la version **26.15.1**, le npm fourni avec Node.js, SQLite et Sharp. Avec nvm, `nvm install` puis `nvm use` sélectionnent la version indiquée dans [`.nvmrc`](.nvmrc).
 
 Depuis la racine du dépôt, lance les commandes suivantes.
 
@@ -35,6 +35,8 @@ npm start
 ```
 
 Ouvre ensuite [localhost:3000](http://localhost:3000). Au démarrage, le serveur initialise les bases SQLite dans `.data/` par défaut. Après un changement de version de Node.js, relance `npm ci` pour réinstaller les modules natifs.
+
+Le projet utilise les binaires précompilés fournis par better-sqlite3. Le réglage `allowScripts` dans `package.json` évite que `npm ci` lance une compilation locale de ce module.
 
 Le formulaire de contact utilise `RESEND_API_KEY`, `RESEND_FROM` et `CONTACT_TO`. Configure ces valeurs dans l’environnement du serveur. Ne publie aucune clé dans le dépôt.
 
