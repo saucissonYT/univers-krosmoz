@@ -46,7 +46,16 @@ console.log(works.length + " métadonnées d'œuvres " + (process.argv.includes(
 
 const sitemapFile = new URL("../sitemap.xml", import.meta.url);
 const sitemap = await readFile(sitemapFile, "utf8");
-const block = "  <!-- Œuvres : début -->\n" + works.map((work) => "  <url>\n    <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=" + encodeURIComponent(work.slug) + "</loc>\n  </url>").join("\n") + "\n  <!-- Œuvres : fin -->";
+const eol = sitemap.match(/\r?\n/)?.[0] ?? "\n";
+const block = [
+  "  <!-- Œuvres : début -->",
+  ...works.flatMap((work) => [
+    "  <url>",
+    "    <loc>https://univers-krosmoz.fr/pages/chronologies/oeuvre-detail?work=" + encodeURIComponent(work.slug) + "</loc>",
+    "  </url>"
+  ]),
+  "  <!-- Œuvres : fin -->"
+].join(eol);
 const pattern = sitemap.includes("<!-- Œuvres : début -->")
   ? /  <!-- Œuvres : début -->[\s\S]*?<!-- Œuvres : fin -->/
   : /  <url>\s*<loc>https:\/\/univers-krosmoz\.fr\/pages\/chronologies\/oeuvre-detail<\/loc>[\s\S]*?<\/url>/;
