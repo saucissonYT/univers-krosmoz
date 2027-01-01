@@ -31,6 +31,7 @@ export default {
   "groupes/sacrieurs": 4,
   "groupes/sadidas": 2,
   "groupes/srams": 2,
+  "groupes/steamers": 1,
   "groupes/voyageurs-dimensionnels": 1,
   "groupes/xelors": 1,
   "groupes/zobals": 1,

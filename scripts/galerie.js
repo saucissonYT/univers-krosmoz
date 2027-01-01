@@ -272,11 +272,14 @@
 
   const syncVisibility = () => {
     const query = normalize(search ? search.value : "");
+    // Accepter aussi « d Ogrest » et « l Ézarélé » sans modifier les noms ni les ancres.
+    const joined = query.replace(/\b([dl]) (?=[a-z])/g, "$1");
     const cards = Array.from(grid.querySelectorAll(".gallery-card"));
     let visible = 0;
 
     cards.forEach((card) => {
-      const matches = !query || card.dataset.search.includes(query);
+      const matches = !query || card.dataset.search.includes(query)
+        || (joined !== query && card.dataset.search.includes(joined));
       card.hidden = !matches;
       card.classList.remove("is-gallery-row-four");
       if (matches) {

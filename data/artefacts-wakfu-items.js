@@ -1,7 +1,7 @@
 window.KROSMOZ_WAKFU_ARTEFACT_ITEMS = [
   {
     name: "Miroir de Calip",
-    type: "b",
+    type: "a",
     lore: [
       "Le Miroir de Calip est une amulette de l’Île des Bellaphones qui porte le nom d’un aventurier et archiviste de renom.",
       "Dans tout le Monde des Douze, on connaissait Calip pour l’étendue de son savoir. Ceux qui l’avaient rencontré se souvenaient aussi de sa sollicitude. L’archiviste prenait volontiers le temps de s’enquérir du sort des aventuriers en difficulté.",
@@ -12,7 +12,7 @@ window.KROSMOZ_WAKFU_ARTEFACT_ITEMS = [
   },
   {
     name: "Ceintush",
-    type: "b",
+    type: "a",
     lore: [
       "La Ceintush est une ceinture de l’Île des Bellaphones qui peut infléchir le destin de l’aventurier qui la porte.",
       "Le premier prodige de cette relique se manifeste dès qu’on la boucle. Quelle que soit la taille de son propriétaire, elle lui va toujours à la perfection.",

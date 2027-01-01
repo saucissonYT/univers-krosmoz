@@ -57,7 +57,8 @@
       cfg.buildGrid(cards);
     }
 
-    const normalizeSearch = (value) => window.KROSMOZ?.helpers?.normalize?.(value) ?? String(value || "");
+    const normalizeSearch = (value) => (window.KROSMOZ?.helpers?.normalize?.(value) ?? String(value || ""))
+      .replace(/[’'\s]+/g, " ").trim();
 
     const refresh = () => {
       const query = normalizeSearch(searchInput.value);

@@ -1261,3 +1261,8 @@ body.regions-index-page .krosmoz-legal-notice {
     display: none !important;
   }
 }
+
+/* Le mode grille mobile doit respecter les résultats du filtre. */
+.regions-index-page .region-card[hidden] {
+  display: none !important;
+}

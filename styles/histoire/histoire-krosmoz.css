@@ -1126,3 +1126,26 @@ body[data-era="waven"] .story-bg-waven {
   opacity: 0.42 !important;
   transform: translate(-50%, -18%) rotate(45deg) scale(0.72) !important;
 }
+
+/* Adapter ces deux titres à la largeur utile du récit. */
+@media (max-width: 480px) {
+  #story-nécromonde-title {
+    font-size: clamp(1.25rem, calc((100vw - 83px) / 9.65), 2rem);
+  }
+
+  #story-reconstruction-title {
+    font-size: clamp(1.2rem, calc((100vw - 83px) / 12.15), 2rem);
+  }
+
+  .story-reading-page .krosmoz-page-actions {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .story-reading-page .krosmoz-page-actions .krosmoz-contribution-link {
+    box-sizing: border-box;
+    max-width: 100%;
+    white-space: normal;
+    flex-wrap: wrap;
+  }
+}

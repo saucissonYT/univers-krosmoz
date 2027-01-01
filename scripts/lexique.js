@@ -236,10 +236,13 @@
   const refreshLexicon = (revealTarget = false) => {
     if (revealTarget === true) clearScope();
     const query = normalizeSearch((searchInput?.value || "").trim());
+    // Accepter aussi « d Ogrest » et « l Ézarélé » sans modifier les noms ni les ancres.
+    const joined = query.replace(/\b([dl]) (?=[a-z])/g, "$1");
 
     entries.forEach((entry) => {
       const matchesFilter = activeCategory === "all" || entry.dataset.category === activeCategory;
-      const matchesSearch = !query || entry.dataset.search.includes(query);
+      const matchesSearch = !query || entry.dataset.search.includes(query)
+        || (joined !== query && entry.dataset.search.includes(joined));
       const matchesPage = !selectedLabel || Object.hasOwn(entriesById.get(entry.id).links || {}, linkedPage);
       entry.hidden = !(matchesPage && matchesFilter && matchesSearch);
       if (!entry.hidden) {

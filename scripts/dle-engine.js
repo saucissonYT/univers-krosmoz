@@ -18,6 +18,10 @@
 
   // Les alias servent uniquement à la saisie. Chaque essai garde le slug de la fiche.
   const searchAliases = new Map([
+    ["gruffon", ["Gruffon"].map(normalize)],
+    ["balthazar", ["Balthazar"].map(normalize)],
+    ["lancedur", ["Lancedur"].map(normalize)],
+    ["uk-not-allag", ["Uk Not Allag"].map(normalize)],
     ["monsieur-m", ["Maryline"].map(normalize)],
     ["canelle-sheran-sharm", ["Canelle", "Canelle Sheran Sharm"].map(normalize)],
     ["zabel-sheran-sharm", ["Zabel", "Zabel Sheran Sharm"].map(normalize)]

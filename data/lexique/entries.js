@@ -562,7 +562,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "image": "/assets/bestiaire/monstres/centoror.webp",
     "category": "monstres",
     "type": "Monstres",
-    "description": "Les Centorors sont des créatures mi-homme mi-cheval autrefois dirigées par le légendaire Menalt. Guerriers fiers et loyaux, ils combattirent sous sa bannière jusqu'à la bataille de l'Aurore Pourpre, un affrontement décisif au cours duquel leur chef trouva la mort."
+    "description": "Les Centorors sont des créatures mi-homme mi-cheval autrefois dirigées par le légendaire Ménalt. Guerriers fiers et loyaux, ils combattirent sous sa bannière jusqu'à la bataille de l'Aurore Pourpre, un affrontement décisif au cours duquel leur chef trouva la mort."
   },
   {
     "letter": "C",
@@ -2845,6 +2845,23 @@ window.KROSMOZ_LEXICON_ENTRIES = [
   },
   {
     "letter": "S",
+    "title": "Stasili",
+    "category": "objets",
+    "type": "Objets",
+    "description": "Le Stasili est un minerai rare et précieux exploité par les Steamers. Sa combustion permet d’obtenir de la Stasis, une énergie utilisée pour alimenter leurs machines et leurs technologies.",
+    "links": {
+      "groupes/steamers": "Steamers"
+    },
+    "related": [
+      "stasis"
+    ],
+    "sources": [
+      "https://dofus.jeuxonline.info/actualite/35637/dossier-savons-nous-steamers",
+      "https://www.dofuspourlesnoobs.com/derive-insectaire.html"
+    ]
+  },
+  {
+    "letter": "S",
     "title": "Stasis",
     "category": "energies",
     "type": "Énergies",
@@ -3211,7 +3228,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Aurore Pourpre",
     "category": "événements",
     "type": "Événements",
-    "description": "Grande bataille au cours de laquelle les armées d’Hyrkul attaquent Bonta. Menalt et les chevaliers du Cœur Vaillant y trouvent la mort. L’intervention de Raval renverse le cours du combat, puis Ulgrude poursuit Hyrkul. Cet affrontement marque durablement la rivalité entre Bonta et Brâkmar.",
+    "description": "Grande bataille au cours de laquelle les armées d’Hyrkul attaquent Bonta. Ménalt et les chevaliers du Cœur Vaillant y trouvent la mort. L’intervention de Raval renverse le cours du combat, puis Ulgrude poursuit Hyrkul. Cet affrontement marque durablement la rivalité entre Bonta et Brâkmar.",
     "sources": [
       "https://dofus.jeuxonline.info/article/7947/background-dofus"
     ]
@@ -11221,7 +11238,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "title": "Narber Rihen Levihawa",
     "category": "personnages",
     "type": "Personnage",
-    "description": "Bibliothécaire de Pandala, Narber Rihen Levihawa cherche à faire taire les Yokais qui troublent le silence des lieux. Il accorde à qui l’en débarrasse une recommandation pour obtenir audience auprès de la Daimya.",
+    "description": "Bibliothécaire de Pandala, Narber Rihen Levihawa cherche à faire taire les Yokai qui troublent le silence des lieux. Il accorde à qui l’en débarrasse une recommandation pour obtenir audience auprès de la Daimya.",
     "links": {
       "histoire/dofus-mmo": "DOFUS",
       "regions/pandala": "Pandala"
