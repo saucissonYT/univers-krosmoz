@@ -1234,7 +1234,7 @@
 
   const buildLexiconEntries = async () => {
     const sources = [
-      ["KROSMOZ_LEXICON_ENTRIES", "data/lexique/entries.js?v=3286cd4fe4"],
+      ["KROSMOZ_LEXICON_ENTRIES", "data/lexique/entries.js?v=ae5b9a6d38"],
       ["KROSMOZ_CHRONICLE_LEXICON_ENTRIES", "data/lexique/chronicle-entries.js?v=0965137c27"]
     ];
     // Une source indisponible ne doit pas masquer les entrées de l'autre.

@@ -2879,7 +2879,7 @@ function createAffinityRelations() {
   // https://welshandshedar-anime.com/#character
   // https://www.ankama-shop.com/fr/1573-welsh-shedar
   familyRelation("MAMA COQUILLETTE", "Enfant élevé", "WELSH", "Mère de cœur");
-  // Révélations de Welsh & Shedar, épisodes 9 à 12 (transcriptions Subtitle Cat).
+  // Révélations de Welsh & Shedar, épisodes 9 à 12.
   parent("ZABELLE SHERAN SHARM", ["SHEDAR"], "Tante et mère adoptive", "Neveu élevé comme son fils");
   parent("CANNELLE", ["WELSH", "SHEDAR"], "Père");
   parent("ANNETTE SHERAN SHARM", ["WELSH", "SHEDAR"], "Mère");

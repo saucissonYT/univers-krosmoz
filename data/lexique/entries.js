@@ -33,9 +33,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     ],
     "category": "personnages",
     "type": "Personnage",
-    "description": "Cuisinier de Zabelle dans Welsh & Shedar, August est un ancien commis du général Marmiton devenu chef de la reine. Lorsqu’elle revient au palais avec Welsh et Béchamel, il reconnaît en Welsh l’héritier de ses anciens souverains et accepte de les aider. Il participe à la préparation des madeleines à la cannelle contenant de la poudre de Dofus Ivoire, destinées à priver temporairement Zabelle de ses pouvoirs. Cette recette rappelle les anniversaires de la reine, pour lesquels Cannelle faisait préparer ces gâteaux. Son rôle est décrit dans la transcription française non officielle de l’épisode 11.",
+    "description": "Cuisinier de Zabelle dans Welsh & Shedar, August est un ancien commis du général Marmiton devenu chef de la reine. Lorsqu’elle revient au palais avec Welsh et Béchamel, il reconnaît en Welsh l’héritier de ses anciens souverains et accepte de les aider. Il participe à la préparation des madeleines à la cannelle contenant de la poudre de Dofus Ivoire, destinées à priver temporairement Zabelle de ses pouvoirs. Cette recette rappelle les anniversaires de la reine, pour lesquels Cannelle faisait préparer ces gâteaux.",
     "sources": [
-      "https://www.subtitlecat.com/subs/1825/track1-ep11.fre.html",
       "https://www.anime.digital/anime/welsh-shedar"
     ]
   },
