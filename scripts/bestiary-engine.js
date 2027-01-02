@@ -783,6 +783,7 @@
           paragraph.textContent = text;
           popupSummary.appendChild(paragraph);
         });
+        cfg.popup.appendRelated?.(popupSummary, entry);
         if (cfg.searchSection === "bestiaire") {
           popupSummary.scrollTop = 0;
           popupCard.scrollTop = 0;

@@ -27,8 +27,7 @@
   };
 
   const IMAGE_PATH_OVERRIDES = {
-    "souvenir de dathura": "objets/dathura-souvenir.webp",
-    "un kama": "objets/un-kama.png"
+    "souvenir de dathura": "objets/dathura-souvenir.webp"
   };
 
   const normalize = (value) => String(value || "")
@@ -130,9 +129,9 @@
       copy.className = "bestiary-copy";
       const kicker = document.createElement("p");
       kicker.className = "bestiary-kicker";
-      kicker.textContent = category === "reliques"
+      kicker.textContent = item.nature || (category === "reliques"
         ? (normalize(item.name).startsWith("dofus") ? "Dofus" : "Relique")
-        : "Objet";
+        : "Objet");
       const title = document.createElement("h2");
       title.id = titleId;
       title.textContent = item.name;
@@ -182,6 +181,25 @@
         category: page.dataset.artifactCategory === "objets" ? "Objet" : "Relique"
       }),
       popup: {
+        appendRelated: (container, entry) => {
+          const forms = [
+            ["dom-de-pin", "Dom de Pin"],
+            ["dofus-sylvestre", "Dofus Sylvestre"],
+            ["dofus-verdoyant", "Dofus Verdoyant"]
+          ];
+          if (!forms.some(([slug]) => slug === entry.urlSlug)) return;
+          const line = document.createElement("p");
+          line.append("Autres formes · ");
+          for (const [slug, title] of forms) {
+            if (slug === entry.urlSlug) continue;
+            const link = document.createElement("a");
+            link.href = "/artefacts/" + slug;
+            link.textContent = title;
+            if (line.childElementCount) line.append(" · ");
+            line.append(link);
+          }
+          container.append(line);
+        },
         eras: null,
         panelTitle: (entry) => (entry.mode === "objets" ? "Fiche objet" : "Fiche relique"),
         fitSummary: false

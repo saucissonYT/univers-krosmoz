@@ -5496,3 +5496,28 @@ body.artefacts-page {
     text-wrap: balance;
   }
 }
+
+/* Fiches liées au cycle de Silvosse. */
+.artefacts-page [data-bestiary-hunter-popup-summary] a {
+  color: #ffda87;
+  text-underline-offset: 0.18em;
+}
+
+.artefacts-page [data-bestiary-hunter-popup-summary] a:hover,
+.artefacts-page [data-bestiary-hunter-popup-summary] a:focus-visible {
+  color: #fff5da;
+}
+
+/* L'icône verticale du Prismatique doit tenir au-dessus du titre. */
+.artefacts-page .bestiary-hunter-medallion img[src*="/reliques/dofus-prismatique.webp"] {
+  aspect-ratio: 1;
+  scale: 0.9;
+  transform-origin: top center;
+}
+
+/* Calypso · coquille transparente et liseré doré */
+body.artefacts-page .bestiary-hunter-medallion img[src*="/reliques/dofus-de-calypso.webp"],
+.artefacts-page .bestiary-hunter-popup-portrait img[data-bestiary-hunter-popup-image][src*="/reliques/dofus-de-calypso.webp"] {
+  clip-path: none;
+  filter: drop-shadow(0 0 1px #fff3cc) drop-shadow(0 0 2px #ffd992a6) drop-shadow(0 0 9px #ffcf7570) !important;
+}
