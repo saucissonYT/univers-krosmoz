@@ -64,7 +64,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "category": "personnages",
     "type": "Personnage",
     "description": "Schredderche dirige les cultistes d’Ogrest retranchés dans leur temple sous Astrub. Il retient le Chevalier d’Astrub prisonnier et prépare une attaque contre la cité, jusqu’à l’intervention de l’aventurier au début de son parcours dans Wakfu.",
-    "sources": ["https://methodwakfu.com/quetes/principales/astrub/"]
+    "sources": ["MethodWakfu, Astrub"]
   },
   {
     "id": "sergent-zlatzom",
@@ -2866,7 +2866,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     "type": "Énergies",
     "description": "Énergie fondamentale du Krosmoz, la Stasis est associée à la destruction et s’oppose au Wakfu, force de création. Ces deux énergies sont complémentaires : leur coexistence participe à l’équilibre de l’univers. La Stasis se manifeste notamment par une lueur violette et peut alimenter des pouvoirs destructeurs.",
     "sources": [
-      "https://methodwakfu.com/artisanat/sources-de-wakfu-et-stasis/",
+      "MethodWakfu, Sources de Wakfu et de Stasis",
       "https://wakfu.jeuxonline.info/article/10544/wakfu-stasis"
     ]
   },
@@ -3667,7 +3667,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
     },
     "sources": [
       "https://www.otakia.com/37149/produit/serie-tv/serie-tv-danimation/wakfu-saison-2-episode-16-ep-43-la-fontaine-maudite-resume-anecdotes/",
-      "https://methodwakfu.com/quetes/principales/ile-des-wabbits/"
+      "MethodWakfu, Île des Wabbits"
     ],
     "references": [
       "WAKFU · content.7.5540, content.48.435, content.75.5894, content.75.5895"
@@ -3811,7 +3811,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/sufokia": "Sufokia"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/sufokia/"
+      "MethodWakfu, Sufokia"
     ],
     "references": [
       "WAKFU · content.7.3830, content.159.6535"
@@ -3879,7 +3879,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/frigost": "Frigost"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/quetes-royaume-chuchoku-mdc/",
+      "MethodWakfu, Quêtes du Royaume Chuchoku, membres de clan",
       "https://krosmoz.fandom.com/fr/wiki/Andr%C3%A9_P%C3%A9chec"
     ],
     "references": [
@@ -4054,7 +4054,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/shukrute": "Shukrute"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-5/",
+      "MethodWakfu, Éliocalypse, chapitre 5",
       "https://krosmoz.fandom.com/fr/wiki/Arh_Kayuh"
     ],
     "references": [
@@ -4079,7 +4079,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/nox": "Nox"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-5/"
+      "MethodWakfu, Éliocalypse, chapitre 5"
     ],
     "references": [
       "WAKFU · content.75.5213, content.75.5215, content.75.6295, content.75.6479, content.75.7029, content.75.7031, content.48.414"
@@ -4277,7 +4277,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/ereboria": "Ereboria"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ereboria/"
+      "MethodWakfu, Ereboria"
     ],
     "references": [
       "WAKFU · content.75.5550, content.75.5552"
@@ -4345,7 +4345,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/bonta": "Bonta"
     },
     "sources": [
-      "https://methodwakfu.com/bien-debuter/les-nations/",
+      "MethodWakfu, Les nations",
       "https://krosmoz.fandom.com/fr/wiki/Baal_Stroud"
     ],
     "references": [
@@ -4680,7 +4680,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/gelaxieme-dimension": "La Gelaxième Dimension"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/bilbyza/",
+      "MethodWakfu, Bilbyza",
       "https://krosmoz.fandom.com/fr/wiki/Bilby_King"
     ],
     "references": [
@@ -4703,7 +4703,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/sufokia": "Sufokia"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/"
+      "MethodWakfu, Comptoirs de mercenaires, Sufokia"
     ],
     "references": [
       "WAKFU · content.7.4831, content.48.363"
@@ -4920,7 +4920,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/ile-moon": "Île de Moon"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/annexes/quete-moon-lhistoire-dunil/",
+      "MethodWakfu, Moon, l’histoire d’Unil",
       "https://krosmoz.fandom.com/fr/wiki/Botan_Ficus"
     ],
     "references": [
@@ -4962,7 +4962,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/amakna": "Amakna"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/amakna/"
+      "MethodWakfu, Amakna"
     ],
     "references": [
       "WAKFU · content.63.2720, content.7.3845"
@@ -5026,7 +5026,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/amakna": "Amakna"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-amakna/"
+      "MethodWakfu, Comptoirs de mercenaires, Amakna"
     ],
     "references": [
       "WAKFU · content.7.4842"
@@ -5049,7 +5049,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "histoire/wakfu-mmo": "WAKFU"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/"
+      "MethodWakfu, Comptoirs de mercenaires, Sufokia"
     ],
     "references": [
       "WAKFU · content.7.2016"
@@ -5106,7 +5106,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/astrub": "Astrub"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-astrub/"
+      "MethodWakfu, Comptoirs de mercenaires, Astrub"
     ],
     "references": [
       "WAKFU · content.63.2137, content.75.2440, content.75.6237"
@@ -5167,7 +5167,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/otomai": "Otomaï"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/zinit-troisieme-partie/",
+      "MethodWakfu, Zinit, troisième partie",
       "https://krosmoz.fandom.com/fr/wiki/Canar"
     ],
     "references": [
@@ -5336,9 +5336,9 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/dieu-sram": "Dieu Sram"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/xelorium-present/",
-      "https://methodwakfu.com/quetes/principales/xelorium-passe/",
-      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-2/"
+      "MethodWakfu, Xélorium présent",
+      "MethodWakfu, Xélorium passé",
+      "MethodWakfu, Éliocalypse, chapitre 2"
     ],
     "references": [
       "WAKFU · content.7.3084, content.75.2666"
@@ -5426,8 +5426,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "groupes/ouginaks": "Les Ouginaks"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/brakmar/",
-      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-2/",
+      "MethodWakfu, Brâkmar",
+      "MethodWakfu, Éliocalypse, chapitre 2",
       "https://krosmoz.fandom.com/fr/wiki/Charles-Aigri_de_La_Vileardente"
     ],
     "references": [
@@ -5500,7 +5500,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/shukrute": "Shukrute"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-5/"
+      "MethodWakfu, Éliocalypse, chapitre 5"
     ],
     "references": [
       "WAKFU · content.7.5320, content.48.417"
@@ -5580,8 +5580,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/astrub": "Astrub"
     },
     "sources": [
-      "https://methodwakfu.com/artisanat/les-metiers/",
-      "https://methodwakfu.com/quetes/quetes-royaume-chuchoku-mdc/"
+      "MethodWakfu, Les métiers",
+      "MethodWakfu, Quêtes du Royaume Chuchoku, membres de clan"
     ],
     "references": [
       "WAKFU · content.7.2775"
@@ -5605,7 +5605,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/saharach": "Saharach"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/saharach/"
+      "MethodWakfu, Saharach"
     ],
     "references": [
       "WAKFU · content.7.2997"
@@ -5674,7 +5674,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/brakmar": "Brâkmar"
     },
     "sources": [
-      "https://methodwakfu.com/bien-debuter/les-nations/",
+      "MethodWakfu, Les nations",
       "https://krosmoz.fandom.com/fr/wiki/Cher_Flesh"
     ],
     "references": [
@@ -5696,8 +5696,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/ogrest": "Ogrest"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/astrub/",
-      "https://methodwakfu.com/bien-debuter/compagnie-et-heros/"
+      "MethodWakfu, Astrub",
+      "MethodWakfu, Compagnie et héros"
     ],
     "references": [
       "DOFUS · PNJ 2274",
@@ -5761,8 +5761,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/royaume-chuchoku": "Royaume Chuchoku"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/royaume-chuchoku/",
-      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-4/"
+      "MethodWakfu, Royaume Chuchoku",
+      "MethodWakfu, Éliocalypse, chapitre 4"
     ],
     "references": [
       "WAKFU · content.7.2077, content.48.183"
@@ -5825,8 +5825,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/lancedur": "Lance Dur"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ereboria/",
-      "https://methodwakfu.com/quetes/annexes/quetes-ereboria-mdc/"
+      "MethodWakfu, Ereboria",
+      "MethodWakfu, Quêtes d’Ereboria, membres de clan"
     ],
     "references": [
       "WAKFU · content.7.5406, content.159.7447, content.75.5599"
@@ -5944,8 +5944,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/astrub": "Astrub"
     },
     "sources": [
-      "https://methodwakfu.com/artisanat/les-metiers/",
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-astrub/"
+      "MethodWakfu, Les métiers",
+      "MethodWakfu, Comptoirs de mercenaires, Astrub"
     ],
     "references": [
       "WAKFU · content.7.2776"
@@ -6167,7 +6167,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/frigost": "Frigost"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ile-sberg/",
+      "MethodWakfu, Île Sberg",
       "https://krosmoz.fandom.com/fr/wiki/David_Croquette"
     ],
     "references": [
@@ -6204,7 +6204,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "histoire/wakfu-mmo": "WAKFU"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-amakna/"
+      "MethodWakfu, Comptoirs de mercenaires, Amakna"
     ],
     "references": [
       "WAKFU · content.7.4792, content.48.342"
@@ -6308,7 +6308,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "histoire/wakfu-mmo": "WAKFU"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/"
+      "MethodWakfu, Comptoirs de mercenaires, Sufokia"
     ],
     "references": [
       "WAKFU · content.7.4861"
@@ -6354,7 +6354,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/bilbyza": "Bilbyza"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/bilbyza/"
+      "MethodWakfu, Bilbyza"
     ],
     "references": [
       "WAKFU · content.7.2502"
@@ -6373,7 +6373,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/wa-wabbit": "Wa Wabbit"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ile-des-wabbits/"
+      "MethodWakfu, Île des Wabbits"
     ],
     "references": [
       "WAKFU · content.7.2637"
@@ -6454,8 +6454,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/astrub": "Astrub"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/evenementielles/fete-du-printemps/",
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-astrub/"
+      "MethodWakfu, Fête du printemps",
+      "MethodWakfu, Comptoirs de mercenaires, Astrub"
     ],
     "references": [
       "WAKFU · content.7.2542, content.48.211"
@@ -6496,7 +6496,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/dieu-osamodas": "Dieu Osamodas"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-3/"
+      "MethodWakfu, Éliocalypse, chapitre 3"
     ],
     "references": [
       "WAKFU · content.7.5212"
@@ -6586,7 +6586,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/brakmar": "Brâkmar"
     },
     "sources": [
-      "https://methodwakfu.com/bien-debuter/les-nations/"
+      "MethodWakfu, Les nations"
     ],
     "references": [
       "WAKFU · content.7.4822, content.48.358"
@@ -6869,7 +6869,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/cire-momore": "Cire Momore (personnage)"
     },
     "sources": [
-      "https://dofuspourlespros.com/sanctuaire-des-jardins-eternels.html"
+      "Dofus pour les Pros, Sanctuaire des Jardins éternels"
     ],
     "related": [
       "gustav-bauer",
@@ -7053,7 +7053,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "histoire/wakfu-mmo": "WAKFU"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/arc-narratif-ouginak/",
+      "MethodWakfu, Arc narratif Ouginak",
       "https://krosmoz.fandom.com/fr/wiki/Ezam"
     ],
     "references": [
@@ -7097,7 +7097,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/sufokia": "Sufokia"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/",
+      "MethodWakfu, Comptoirs de mercenaires, Sufokia",
       "https://krosmoz.fandom.com/fr/wiki/Fafayou"
     ],
     "references": [
@@ -7224,7 +7224,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/sufokia": "Sufokia"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/"
+      "MethodWakfu, Comptoirs de mercenaires, Sufokia"
     ],
     "references": [
       "WAKFU · content.7.4828"
@@ -7310,7 +7310,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/sufokia": "Sufokia"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/"
+      "MethodWakfu, Comptoirs de mercenaires, Sufokia"
     ],
     "references": [
       "WAKFU · content.64.8743"
@@ -7328,7 +7328,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/chene-mou": "Chêne Mou"
     },
     "sources": [
-      "https://methodwakfu.com/bien-debuter/les-nations/"
+      "MethodWakfu, Les nations"
     ],
     "references": [
       "WAKFU · content.7.4811, content.48.360"
@@ -7482,7 +7482,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "histoire/wakfu-mmo": "WAKFU"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/zinit-troisieme-partie/",
+      "MethodWakfu, Zinit, troisième partie",
       "https://krosmoz.fandom.com/fr/wiki/Gargalou"
     ],
     "references": [
@@ -7575,8 +7575,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/bonta": "Bonta"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-2/",
-      "https://methodwakfu.com/bien-debuter/les-nations/",
+      "MethodWakfu, Éliocalypse, chapitre 2",
+      "MethodWakfu, Les nations",
       "https://krosmoz.fandom.com/fr/wiki/G%C3%A9ror_Jugnol"
     ],
     "references": [
@@ -7637,7 +7637,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/amakna": "Amakna"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-amakna/"
+      "MethodWakfu, Comptoirs de mercenaires, Amakna"
     ],
     "references": [
       "WAKFU · content.7.4848"
@@ -7693,7 +7693,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/kelba": "Kelba"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/kelba/",
+      "MethodWakfu, Kelba",
       "https://krosmoz.fandom.com/fr/wiki/Grand_Korbalad"
     ],
     "references": [
@@ -7717,7 +7717,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "groupes/culte-ogrest": "Le Culte d’Ogrest"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/evenementielles/fete-du-printemps/"
+      "MethodWakfu, Fête du printemps"
     ],
     "references": [
       "WAKFU · content.7.2881"
@@ -7879,7 +7879,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "histoire/wakfu-mmo": "WAKFU"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/zinit-troisieme-partie/",
+      "MethodWakfu, Zinit, troisième partie",
       "https://krosmoz.fandom.com/fr/wiki/Gromulet"
     ],
     "references": [
@@ -7982,7 +7982,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/ereboria": "Ereboria"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ereboria/"
+      "MethodWakfu, Ereboria"
     ],
     "references": [
       "WAKFU · content.7.5408, content.48.419"
@@ -8017,7 +8017,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/saharach": "Saharach"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/saharach/",
+      "MethodWakfu, Saharach",
       "https://krosmoz.fandom.com/fr/wiki/Habar_Bar%27Habi"
     ],
     "references": [
@@ -8046,7 +8046,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "groupes/enutrofs": "Les Enutrofs"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/kelba/",
+      "MethodWakfu, Kelba",
       "https://krosmoz.fandom.com/fr/wiki/Hadibal_Toot"
     ],
     "references": [
@@ -8342,7 +8342,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "histoire/wakfu-mmo": "WAKFU"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/"
+      "MethodWakfu, Comptoirs de mercenaires, Sufokia"
     ],
     "references": [
       "WAKFU · content.7.4829, content.48.349"
@@ -8489,7 +8489,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/ile-moon": "Île de Moon"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/annexes/quete-moon-lhistoire-dunil/"
+      "MethodWakfu, Moon, l’histoire d’Unil"
     ],
     "references": [
       "WAKFU · content.7.4017"
@@ -8507,7 +8507,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/royaume-chuchoku": "Royaume Chuchoku"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/quetes-royaume-chuchoku-mdc/",
+      "MethodWakfu, Quêtes du Royaume Chuchoku, membres de clan",
       "https://krosmoz.fandom.com/fr/wiki/Jacqueline"
     ],
     "references": [
@@ -8571,7 +8571,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "groupes/huppermages": "Les Huppermages"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ecole-dhuppermagie/",
+      "MethodWakfu, École d’Huppermagie",
       "https://krosmoz.fandom.com/fr/wiki/Janine_Saule-Haut"
     ],
     "references": [
@@ -8680,8 +8680,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/khan-karkass": "Khan Karkass"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/bonta/",
-      "https://methodwakfu.com/quetes/principales/amakna/",
+      "MethodWakfu, Bonta",
+      "MethodWakfu, Amakna",
       "https://krosmoz.fandom.com/fr/wiki/Jenry_Hones,_Jr."
     ],
     "references": [
@@ -8846,9 +8846,9 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/pandora": "Pandora"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-5/",
-      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-4/",
-      "https://methodwakfu.com/quetes/quetes-royaume-chuchoku-mdc/"
+      "MethodWakfu, Éliocalypse, chapitre 5",
+      "MethodWakfu, Éliocalypse, chapitre 4",
+      "MethodWakfu, Quêtes du Royaume Chuchoku, membres de clan"
     ],
     "references": [
       "WAKFU · content.7.5256, content.159.7439"
@@ -9032,8 +9032,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/astrub": "Astrub"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/evenementielles/halouine/",
-      "https://methodwakfu.com/quetes/evenementielles/fete-du-printemps/"
+      "MethodWakfu, Halouine",
+      "MethodWakfu, Fête du printemps"
     ],
     "references": [
       "WAKFU · content.7.2756"
@@ -9129,7 +9129,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "groupes/huppermages": "Les Huppermages"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ecole-dhuppermagie/"
+      "MethodWakfu, École d’Huppermagie"
     ],
     "references": [
       "WAKFU · content.7.3890"
@@ -9170,9 +9170,9 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "histoire/wakfu-mmo": "WAKFU"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-3/",
-      "https://methodwakfu.com/quetes/principales/srambad/",
-      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-4/"
+      "MethodWakfu, Éliocalypse, chapitre 3",
+      "MethodWakfu, Srambad",
+      "MethodWakfu, Éliocalypse, chapitre 4"
     ],
     "references": [
       "WAKFU · content.7.3105"
@@ -9238,7 +9238,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/sylargh": "Sylargh"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ile-sberg/"
+      "MethodWakfu, Île Sberg"
     ],
     "references": [
       "WAKFU · content.7.2371, content.48.202"
@@ -9278,7 +9278,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "histoire/wakfu-mmo": "WAKFU"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/"
+      "MethodWakfu, Comptoirs de mercenaires, Sufokia"
     ],
     "references": [
       "WAKFU · content.7.4857"
@@ -9381,7 +9381,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/brakmar": "Brâkmar"
     },
     "sources": [
-      "https://methodwakfu.com/bien-debuter/les-nations/"
+      "MethodWakfu, Les nations"
     ],
     "references": [
       "WAKFU · content.7.4821, content.48.357"
@@ -9435,7 +9435,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/srambad": "Srambad"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/xelorium-passe/"
+      "MethodWakfu, Xélorium passé"
     ],
     "references": [
       "DOFUS · PNJ 2335",
@@ -9482,7 +9482,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "groupes/huppermages": "Les Huppermages"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ecole-dhuppermagie/",
+      "MethodWakfu, École d’Huppermagie",
       "https://krosmoz.fandom.com/fr/wiki/L%C3%A6titia_Jocasta_Nuk"
     ],
     "references": [
@@ -9631,8 +9631,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/amakna": "Amakna"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/amakna/",
-      "https://methodwakfu.com/quetes/annexes/quete-tour-minerale/"
+      "MethodWakfu, Amakna",
+      "MethodWakfu, Quête de la Tour Minérale"
     ],
     "references": [
       "WAKFU · content.7.3814, content.48.443, content.159.6554"
@@ -9725,8 +9725,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/brakmar": "Brâkmar"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-brakmar/",
-      "https://methodwakfu.com/bien-debuter/les-nations/"
+      "MethodWakfu, Comptoirs de mercenaires, Brâkmar",
+      "MethodWakfu, Les nations"
     ],
     "references": [
       "WAKFU · content.7.4823, content.48.365"
@@ -9874,8 +9874,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/ile-wabbits": "Île des Wabbits"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ile-des-wabbits/",
-      "https://methodwakfu.com/quetes/annexes/quetes-dofus-primordiaux/"
+      "MethodWakfu, Île des Wabbits",
+      "MethodWakfu, Quêtes des Dofus primordiaux"
     ],
     "references": [
       "WAKFU · content.7.5547"
@@ -9938,8 +9938,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/wa-wabbit": "Wa Wabbit"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ile-des-wabbits/",
-      "https://methodwakfu.com/quetes/principales/retour-comte-harebourg/",
+      "MethodWakfu, Île des Wabbits",
+      "MethodWakfu, Retour du Comte Harebourg",
       "https://krosmoz.fandom.com/fr/wiki/Loi_Lenald"
     ],
     "references": [
@@ -10133,7 +10133,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/otomai": "Otomaï"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/amakna/"
+      "MethodWakfu, Amakna"
     ],
     "references": [
       "WAKFU · content.7.3819"
@@ -10271,8 +10271,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/astrub": "Astrub"
     },
     "sources": [
-      "https://methodwakfu.com/bien-debuter/les-nations/",
-      "https://methodwakfu.com/quetes/principales/plage-zinit/",
+      "MethodWakfu, Les nations",
+      "MethodWakfu, Plage du Zinit",
       "https://krosmoz.fandom.com/fr/wiki/Ma%C3%AEtre_Hiboss"
     ],
     "references": [
@@ -10311,7 +10311,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/brakmar": "Brâkmar"
     },
     "sources": [
-      "https://methodwakfu.com/bien-debuter/les-nations/",
+      "MethodWakfu, Les nations",
       "https://krosmoz.fandom.com/fr/wiki/Ma%C3%AEtre_Hibour"
     ],
     "references": [
@@ -10453,8 +10453,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/sufokia": "Sufokia"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/",
-      "https://methodwakfu.com/quetes/annexes/quetes-pandalousie-par-le-bambou-sacre/"
+      "MethodWakfu, Comptoirs de mercenaires, Sufokia",
+      "MethodWakfu, Pandalousie, par le bambou sacré"
     ],
     "references": [
       "WAKFU · content.7.4826"
@@ -10562,7 +10562,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/mont-zinit": "Mont Zinit"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/plage-zinit/"
+      "MethodWakfu, Plage du Zinit"
     ],
     "references": [
       "WAKFU · content.7.1745"
@@ -10651,8 +10651,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/osamosa": "Osamosa"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-3/",
-      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-4/"
+      "MethodWakfu, Éliocalypse, chapitre 3",
+      "MethodWakfu, Éliocalypse, chapitre 4"
     ],
     "references": [
       "WAKFU · content.7.3106"
@@ -10727,7 +10727,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/ogrest": "Ogrest"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/astrub/"
+      "MethodWakfu, Astrub"
     ],
     "references": [
       "WAKFU · content.7.2622, content.48.273"
@@ -10746,7 +10746,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/goultard": "Goultard"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/astrub/"
+      "MethodWakfu, Astrub"
     ],
     "references": [
       "WAKFU · content.7.3257"
@@ -10816,7 +10816,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/tristepin": "Tristepin de Percedal"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/astrub/"
+      "MethodWakfu, Astrub"
     ],
     "references": [
       "WAKFU · content.64.11511"
@@ -10882,8 +10882,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/sufokia": "Sufokia"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/sufokia/",
-      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-5/"
+      "MethodWakfu, Sufokia",
+      "MethodWakfu, Éliocalypse, chapitre 5"
     ],
     "references": [
       "WAKFU · content.7.3831, content.159.6466"
@@ -10932,9 +10932,9 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "groupes/osamodas": "Les Osamodas"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/amakna/",
-      "https://methodwakfu.com/quetes/principales/bonta/",
-      "https://methodwakfu.com/quetes/principales/sufokia/"
+      "MethodWakfu, Amakna",
+      "MethodWakfu, Bonta",
+      "MethodWakfu, Sufokia"
     ],
     "references": [
       "WAKFU · content.7.3854, content.75.3437"
@@ -11025,7 +11025,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "histoire/wakfu-mmo": "WAKFU"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/repetables/quete-modulox/"
+      "MethodWakfu, Quête Modulox"
     ],
     "references": [
       "WAKFU · content.7.4399"
@@ -11081,7 +11081,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/astrub": "Astrub"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-astrub/"
+      "MethodWakfu, Comptoirs de mercenaires, Astrub"
     ],
     "references": [
       "WAKFU · content.7.3216"
@@ -11222,7 +11222,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/ereboria": "Ereboria"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ereboria/"
+      "MethodWakfu, Ereboria"
     ],
     "references": [
       "WAKFU · content.7.5407, content.48.418"
@@ -11391,7 +11391,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/bonta": "Bonta"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-bonta/"
+      "MethodWakfu, Comptoirs de mercenaires, Bonta"
     ],
     "references": [
       "WAKFU · content.7.4807"
@@ -11488,7 +11488,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/royaume-sadida": "Royaume Sadida"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/annexes/quetes-boss-ultime/",
+      "MethodWakfu, Quêtes des Boss Ultimes",
       "https://krosmoz.fandom.com/fr/wiki/No%C3%A9mie_Neuraie"
     ],
     "references": [
@@ -11897,7 +11897,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/rushu": "Rushu"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-5/"
+      "MethodWakfu, Éliocalypse, chapitre 5"
     ],
     "references": [
       "WAKFU · content.7.5316, content.48.413, content.75.5384"
@@ -12061,7 +12061,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/bordegann": "Bordegann"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ile-des-wabbits/"
+      "MethodWakfu, Île des Wabbits"
     ],
     "references": [
       "WAKFU · content.7.5541, content.48.438, content.159.7433"
@@ -12144,8 +12144,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/astrub": "Astrub"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/plage-zinit/",
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-astrub/"
+      "MethodWakfu, Plage du Zinit",
+      "MethodWakfu, Comptoirs de mercenaires, Astrub"
     ],
     "references": [
       "WAKFU · content.7.1134"
@@ -12196,8 +12196,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/missiz-frizz": "Missiz Frizz"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ile-sberg/",
-      "https://methodwakfu.com/quetes/annexes/quetes-sberg/"
+      "MethodWakfu, Île Sberg",
+      "MethodWakfu, Quêtes de Sberg"
     ],
     "references": [
       "DOFUS · PNJ 1370",
@@ -12236,7 +12236,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/foire-du-trool": "Foire du Trool"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/evenementielles/nowel/"
+      "MethodWakfu, Nowel"
     ],
     "references": [
       "WAKFU · content.7.2202, content.48.195"
@@ -12268,7 +12268,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/amakna": "Amakna"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-amakna/"
+      "MethodWakfu, Comptoirs de mercenaires, Amakna"
     ],
     "references": [
       "WAKFU · content.7.4805, content.48.346"
@@ -12309,7 +12309,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/saharach": "Saharach"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/saharach/"
+      "MethodWakfu, Saharach"
     ],
     "references": [
       "WAKFU · content.7.2993"
@@ -12452,7 +12452,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/ereboria": "Ereboria"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ereboria/"
+      "MethodWakfu, Ereboria"
     ],
     "references": [
       "WAKFU · content.62.5093, content.7.5376"
@@ -12697,7 +12697,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/bonta": "Bonta"
     },
     "sources": [
-      "https://methodwakfu.com/bien-debuter/les-nations/"
+      "MethodWakfu, Les nations"
     ],
     "references": [
       "WAKFU · content.7.4814, content.48.367"
@@ -12721,7 +12721,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/chene-mou": "Chêne Mou"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-bonta/"
+      "MethodWakfu, Comptoirs de mercenaires, Bonta"
     ],
     "references": [
       "WAKFU · content.7.1273"
@@ -12739,7 +12739,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/landes-sidimote": "Landes de Sidimote"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/brakmar/",
+      "MethodWakfu, Brâkmar",
       "https://krosmoz.fandom.com/fr/wiki/Raklur_Tranchemo%C3%ABlle"
     ],
     "references": [
@@ -12902,7 +12902,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/otomai": "Otomaï"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/zinit-troisieme-partie/",
+      "MethodWakfu, Zinit, troisième partie",
       "https://krosmoz.fandom.com/fr/wiki/Renate"
     ],
     "references": [
@@ -12928,8 +12928,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/brakmar": "Brâkmar"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/brakmar/",
-      "https://methodwakfu.com/quetes/principales/amakna/",
+      "MethodWakfu, Brâkmar",
+      "MethodWakfu, Amakna",
       "https://krosmoz.fandom.com/fr/wiki/Ren%C3%A9mille_Lebbocq"
     ],
     "references": [
@@ -12990,7 +12990,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/amakna": "Amakna"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-amakna/"
+      "MethodWakfu, Comptoirs de mercenaires, Amakna"
     ],
     "references": [
       "WAKFU · content.7.4794"
@@ -13260,7 +13260,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/royaume-chuchoku": "Royaume Chuchoku"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/quetes-royaume-chuchoku-mdc/",
+      "MethodWakfu, Quêtes du Royaume Chuchoku, membres de clan",
       "https://krosmoz.fandom.com/fr/wiki/Rykke_Ykky"
     ],
     "references": [
@@ -13284,7 +13284,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "groupes/enutrofs": "Les Enutrofs"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ile-sberg/",
+      "MethodWakfu, Île Sberg",
       "https://krosmoz.fandom.com/fr/wiki/S._Bill_Sberg"
     ],
     "references": [
@@ -13352,7 +13352,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "histoire/wakfu-mmo": "WAKFU"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-brakmar/"
+      "MethodWakfu, Comptoirs de mercenaires, Brâkmar"
     ],
     "references": [
       "WAKFU · content.7.4820, content.48.356"
@@ -13370,7 +13370,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/landes-sidimote": "Landes de Sidimote"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/brakmar/",
+      "MethodWakfu, Brâkmar",
       "https://krosmoz.fandom.com/fr/wiki/Savhanna_la_Soyeuse"
     ],
     "references": [
@@ -13392,7 +13392,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/pandalousie": "Pandalousie"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/annexes/quetes-pandalousie-par-le-bambou-sacre/",
+      "MethodWakfu, Pandalousie, par le bambou sacré",
       "https://krosmoz.fandom.com/fr/wiki/Scott_Chhh"
     ],
     "references": [
@@ -13529,7 +13529,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/amakna": "Amakna"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-amakna/",
+      "MethodWakfu, Comptoirs de mercenaires, Amakna",
       "https://dofus-rp.fandom.com/fr/wiki/Shika_Ingalsse"
     ],
     "references": [
@@ -13634,7 +13634,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/sufokia": "Sufokia"
     },
     "sources": [
-      "https://methodwakfu.com/bien-debuter/les-nations/",
+      "MethodWakfu, Les nations",
       "https://krosmoz.fandom.com/fr/wiki/Siamwa_M%C3%A9kama"
     ],
     "references": [
@@ -13659,8 +13659,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/saharach": "Saharach"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ile-des-wabbits/",
-      "https://methodwakfu.com/quetes/annexes/quetes-dofus-primordiaux/"
+      "MethodWakfu, Île des Wabbits",
+      "MethodWakfu, Quêtes des Dofus primordiaux"
     ],
     "references": [
       "WAKFU · content.7.5546"
@@ -13712,7 +13712,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/sufokia": "Sufokia"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/"
+      "MethodWakfu, Comptoirs de mercenaires, Sufokia"
     ],
     "references": [
       "WAKFU · content.7.4877"
@@ -13795,7 +13795,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/ereboria": "Ereboria"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/annexes/quetes-ereboria-mdc/"
+      "MethodWakfu, Quêtes d’Ereboria, membres de clan"
     ],
     "references": [
       "WAKFU · content.7.5410, content.48.421"
@@ -13858,7 +13858,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/rushu": "Rushu"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-5/",
+      "MethodWakfu, Éliocalypse, chapitre 5",
       "https://krosmoz.fandom.com/fr/wiki/Sthulhu"
     ],
     "references": [
@@ -14025,8 +14025,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/astrub": "Astrub"
     },
     "sources": [
-      "https://methodwakfu.com/artisanat/les-metiers/",
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-astrub/"
+      "MethodWakfu, Les métiers",
+      "MethodWakfu, Comptoirs de mercenaires, Astrub"
     ],
     "references": [
       "WAKFU · content.7.2777"
@@ -14175,7 +14175,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "groupes/huppermages": "Les Huppermages"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ecole-dhuppermagie/"
+      "MethodWakfu, École d’Huppermagie"
     ],
     "references": [
       "WAKFU · content.7.3917"
@@ -14256,7 +14256,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/wa-wabbit": "Wa Wabbit"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ile-des-wabbits/"
+      "MethodWakfu, Île des Wabbits"
     ],
     "references": [
       "WAKFU · content.7.5538, content.48.431, content.159.7434"
@@ -14346,8 +14346,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/ogrest": "Ogrest"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/zinit-deuxieme-partie/",
-      "https://methodwakfu.com/quetes/principales/plage-zinit/",
+      "MethodWakfu, Zinit, deuxième partie",
+      "MethodWakfu, Plage du Zinit",
       "https://wakfu.jeuxonline.info/actualite/35378/mont-zinit-chapitre-2-bientot-disponible"
     ],
     "references": [
@@ -14386,7 +14386,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/saharach": "Saharach"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/arc-narratif-ouginak/"
+      "MethodWakfu, Arc narratif Ouginak"
     ],
     "references": [
       "WAKFU · content.159.7455"
@@ -14422,7 +14422,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/amakna": "Amakna"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-amakna/"
+      "MethodWakfu, Comptoirs de mercenaires, Amakna"
     ],
     "references": [
       "WAKFU · content.7.4771"
@@ -14462,7 +14462,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/landes-sidimote": "Landes de Sidimote"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/brakmar/",
+      "MethodWakfu, Brâkmar",
       "https://krosmoz.fandom.com/fr/wiki/Vilelangue_Labouche"
     ],
     "references": [
@@ -14532,8 +14532,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "personnages/comte-harebourg": "Comte Harebourg"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-2/",
-      "https://methodwakfu.com/bien-debuter/les-nations/",
+      "MethodWakfu, Éliocalypse, chapitre 2",
+      "MethodWakfu, Les nations",
       "https://krosmoz.fandom.com/fr/wiki/Visc%C3%A8re"
     ],
     "references": [
@@ -14692,7 +14692,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/ile-wabbits": "Île des Wabbits"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/principales/ile-des-wabbits/"
+      "MethodWakfu, Île des Wabbits"
     ],
     "references": [
       "WAKFU · content.7.5539, content.48.434"
@@ -14726,7 +14726,7 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "histoire/wakfu-mmo": "WAKFU"
     },
     "sources": [
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-sufokia/"
+      "MethodWakfu, Comptoirs de mercenaires, Sufokia"
     ],
     "references": [
       "WAKFU · content.7.4854"
@@ -15027,8 +15027,8 @@ window.KROSMOZ_LEXICON_ENTRIES = [
       "regions/astrub": "Astrub"
     },
     "sources": [
-      "https://methodwakfu.com/artisanat/les-metiers/",
-      "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-astrub/"
+      "MethodWakfu, Les métiers",
+      "MethodWakfu, Comptoirs de mercenaires, Astrub"
     ],
     "references": [
       "WAKFU · content.7.3272"

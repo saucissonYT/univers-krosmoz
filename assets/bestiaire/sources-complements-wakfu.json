@@ -71,19 +71,19 @@
       "id": 5378,
       "name": "Protopoulpe",
       "reason": "Prototype optionnel de stèle retiré du bestiaire à la demande de l’utilisateur ; ne pas réintégrer.",
-      "source": "https://methodwakfu.com/pvm/donjons/donjon-steamers/"
+      "source": "MethodWakfu, Donjon des Steamers"
     },
     {
       "id": 5384,
       "name": "Protosquelette",
       "reason": "Prototype optionnel de stèle retiré du bestiaire à la demande de l’utilisateur ; ne pas réintégrer.",
-      "source": "https://methodwakfu.com/pvm/donjons/donjon-steamers/"
+      "source": "MethodWakfu, Donjon des Steamers"
     },
     {
       "id": 5390,
       "name": "Protogolem",
       "reason": "Prototype optionnel de stèle retiré du bestiaire à la demande de l’utilisateur ; ne pas réintégrer.",
-      "source": "https://methodwakfu.com/pvm/donjons/donjon-steamers/"
+      "source": "MethodWakfu, Donjon des Steamers"
     },
     {
       "id": 5549,
@@ -767,7 +767,7 @@
       "location": "Saharach, Fungopée",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/noirespore/",
-        "https://methodwakfu.com/bien-debuter/niveau-96-170/"
+        "MethodWakfu, Niveaux 96 à 170"
       ],
       "illustration": {
         "image": "/assets/bestiaire/varietes/wakfu-2974.webp",
@@ -1047,8 +1047,8 @@
       "location": "Royaume Chuchoku, Toundra",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/donjon-plantigardes/",
-        "https://methodwakfu.com/pvm/donjon-plantigardes/",
-        "https://methodwakfu.com/bien-debuter/niveau-171-245/"
+        "MethodWakfu, Donjon des Plantigardes",
+        "MethodWakfu, Niveaux 171 à 245"
       ],
       "illustration": {
         "image": "/assets/bestiaire/varietes/wakfu-5240.webp",
@@ -1115,7 +1115,7 @@
       "location": "Royaume Chuchoku, intérieur de Grampar",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/carapattes/",
-        "https://methodwakfu.com/bien-debuter/niveau-171-245/"
+        "MethodWakfu, Niveaux 171 à 245"
       ],
       "illustration": {
         "image": "/assets/bestiaire/varietes/wakfu-5233.webp",
@@ -1182,7 +1182,7 @@
       "location": "Osamosa, Aile Aride",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/cagnardeurs/",
-        "https://methodwakfu.com/bien-debuter/niveau-171-245/"
+        "MethodWakfu, Niveaux 171 à 245"
       ],
       "illustration": {
         "image": "/assets/bestiaire/varietes/wakfu-5173.webp",
@@ -1249,7 +1249,7 @@
       "location": "Osamosa, Forêt Dorsale",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/donjon-vandalienes/",
-        "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-3/"
+        "MethodWakfu, Éliocalypse, chapitre 3"
       ],
       "illustration": {
         "image": "/assets/bestiaire/varietes/wakfu-5167.webp",
@@ -1316,7 +1316,7 @@
       "location": "Osamosa, Aile Glaciaire",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/toundrasoirs/",
-        "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-3/"
+        "MethodWakfu, Éliocalypse, chapitre 3"
       ],
       "illustration": {
         "image": "/assets/bestiaire/varietes/wakfu-5185.webp",
@@ -1383,7 +1383,7 @@
       "location": "Osamosa, Rivage Caudal",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/donjon-crustargneux/",
-        "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-3/"
+        "MethodWakfu, Éliocalypse, chapitre 3"
       ],
       "illustration": {
         "image": "/assets/bestiaire/varietes/wakfu-5180.webp",
@@ -1450,7 +1450,7 @@
       "location": "Île des brumes, Cosmo Canyon",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/donjon-primassifs/",
-        "https://methodwakfu.com/quetes/annexes/quetes-dofus-primordiaux/"
+        "MethodWakfu, Quêtes des Dofus primordiaux"
       ],
       "illustration": {
         "image": "/assets/bestiaire/varietes/wakfu-5629.webp",
@@ -1584,7 +1584,7 @@
       "location": "Île des brumes, Forêt primaire",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/donjon-ferociraptors/",
-        "https://methodwakfu.com/quetes/annexes/quetes-dofus-primordiaux/"
+        "MethodWakfu, Quêtes des Dofus primordiaux"
       ],
       "illustration": {
         "image": "/assets/bestiaire/varietes/wakfu-5623.webp",
@@ -1770,8 +1770,8 @@
       "location": "Mont Zinit, Haut Flanc",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/taniere-des-blerox/",
-        "https://methodwakfu.com/pvm/taniere-des-blerox/",
-        "https://methodwakfu.com/quetes/principales/zinit-deuxieme-partie/",
+        "MethodWakfu, Tanière des Blérox",
+        "MethodWakfu, Zinit, deuxième partie",
         "https://wakfu.wiki.gg/wiki/Mount_Zinit_-_Chapter_2"
       ],
       "illustration": {
@@ -1839,8 +1839,8 @@
       "location": "Pandalousie, Forêt Calcinée",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/canyon-des-fleopards/",
-        "https://methodwakfu.com/pvm/donjons/canyon-des-fleopards/",
-        "https://methodwakfu.com/quetes/quetes-pandalousie-par-le-bambou-sacre/"
+        "MethodWakfu, Canyon des Fléopards",
+        "MethodWakfu, Pandalousie, par le bambou sacré"
       ],
       "illustration": {
         "image": "/assets/bestiaire/varietes/wakfu-5047.webp",
@@ -1907,7 +1907,7 @@
       "location": "Île de Moon, souterrains",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/donjon-des-kannivores/",
-        "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-moon/"
+        "MethodWakfu, Comptoirs de mercenaires, Moon"
       ],
       "illustration": {
         "image": "/assets/bestiaire/varietes/wakfu-3862.webp",
@@ -1974,7 +1974,7 @@
       "location": "Ereboria, Prison maritime",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/donjon-poisseux-abyssaux/",
-        "https://methodwakfu.com/quetes/annexes/quetes-ereboria-mdc/"
+        "MethodWakfu, Quêtes d’Ereboria, membres de clan"
       ],
       "illustration": {
         "image": "/assets/bestiaire/varietes/wakfu-5392.webp",
@@ -2041,7 +2041,7 @@
       "location": "Île de Moon, Plage de Moon",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/donjon-des-tropikes/",
-        "https://methodwakfu.com/quetes/annexes/quetes-boss-ultime/"
+        "MethodWakfu, Quêtes des Boss Ultimes"
       ],
       "illustration": {
         "image": "/assets/bestiaire/varietes/wakfu-3860.webp",
@@ -2108,8 +2108,8 @@
       "location": "Ereboria, Mine néo-Sufokienne",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/donjon-steamers/",
-        "https://methodwakfu.com/pvm/donjons/donjon-steamers/",
-        "https://methodwakfu.com/quetes/annexes/quetes-ereboria-mdc/"
+        "MethodWakfu, Donjon des Steamers",
+        "MethodWakfu, Quêtes d’Ereboria, membres de clan"
       ],
       "illustration": {
         "image": "/assets/bestiaire/varietes/wakfu-5398.webp",
@@ -2383,7 +2383,7 @@
       "location": "Saharach, Fungopée",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/noirespore/",
-        "https://methodwakfu.com/bien-debuter/niveau-96-170/"
+        "MethodWakfu, Niveaux 96 à 170"
       ],
       "monster": {
         "id": 2977,
@@ -2476,8 +2476,8 @@
       "location": "Royaume Chuchoku, Toundra",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/donjon-plantigardes/",
-        "https://methodwakfu.com/pvm/donjon-plantigardes/",
-        "https://methodwakfu.com/bien-debuter/niveau-171-245/"
+        "MethodWakfu, Donjon des Plantigardes",
+        "MethodWakfu, Niveaux 171 à 245"
       ],
       "monster": {
         "id": 5241,
@@ -2501,7 +2501,7 @@
       "location": "Royaume Chuchoku, intérieur de Grampar",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/carapattes/",
-        "https://methodwakfu.com/bien-debuter/niveau-171-245/"
+        "MethodWakfu, Niveaux 171 à 245"
       ],
       "monster": {
         "id": 5235,
@@ -2525,7 +2525,7 @@
       "location": "Osamosa, Aile Aride",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/cagnardeurs/",
-        "https://methodwakfu.com/bien-debuter/niveau-171-245/"
+        "MethodWakfu, Niveaux 171 à 245"
       ],
       "monster": {
         "id": 5176,
@@ -2549,7 +2549,7 @@
       "location": "Osamosa, Forêt Dorsale",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/donjon-vandalienes/",
-        "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-3/"
+        "MethodWakfu, Éliocalypse, chapitre 3"
       ],
       "monster": {
         "id": 5170,
@@ -2573,7 +2573,7 @@
       "location": "Osamosa, Aile Glaciaire",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/toundrasoirs/",
-        "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-3/"
+        "MethodWakfu, Éliocalypse, chapitre 3"
       ],
       "monster": {
         "id": 5188,
@@ -2597,7 +2597,7 @@
       "location": "Osamosa, Rivage Caudal",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/donjon-crustargneux/",
-        "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-3/"
+        "MethodWakfu, Éliocalypse, chapitre 3"
       ],
       "monster": {
         "id": 5182,
@@ -2621,7 +2621,7 @@
       "location": "Île des brumes, Cosmo Canyon",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/donjon-primassifs/",
-        "https://methodwakfu.com/quetes/annexes/quetes-dofus-primordiaux/"
+        "MethodWakfu, Quêtes des Dofus primordiaux"
       ],
       "monster": {
         "id": 5632,
@@ -2646,7 +2646,7 @@
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/donjon-savanastraux/",
         "https://wakfulabs.com/quests/ile-des-brumes/",
-        "https://methodwakfu.com/quetes/annexes/quetes-dofus-primordiaux/"
+        "MethodWakfu, Quêtes des Dofus primordiaux"
       ],
       "monster": {
         "id": 5638,
@@ -2670,7 +2670,7 @@
       "location": "Île des brumes, Forêt primaire",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/donjon-ferociraptors/",
-        "https://methodwakfu.com/quetes/annexes/quetes-dofus-primordiaux/"
+        "MethodWakfu, Quêtes des Dofus primordiaux"
       ],
       "monster": {
         "id": 5626,
@@ -2742,8 +2742,8 @@
       "location": "Mont Zinit, Haut Flanc",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/taniere-des-blerox/",
-        "https://methodwakfu.com/pvm/taniere-des-blerox/",
-        "https://methodwakfu.com/quetes/principales/zinit-deuxieme-partie/",
+        "MethodWakfu, Tanière des Blérox",
+        "MethodWakfu, Zinit, deuxième partie",
         "https://wakfu.wiki.gg/wiki/Mount_Zinit_-_Chapter_2"
       ],
       "monster": {
@@ -2768,8 +2768,8 @@
       "location": "Pandalousie, Forêt Calcinée",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/canyon-des-fleopards/",
-        "https://methodwakfu.com/pvm/donjons/canyon-des-fleopards/",
-        "https://methodwakfu.com/quetes/quetes-pandalousie-par-le-bambou-sacre/"
+        "MethodWakfu, Canyon des Fléopards",
+        "MethodWakfu, Pandalousie, par le bambou sacré"
       ],
       "monster": {
         "id": 5052,
@@ -2793,7 +2793,7 @@
       "location": "Île de Moon, souterrains",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/donjon-des-kannivores/",
-        "https://methodwakfu.com/quetes/comptoirs/comptoirs-de-mercenaires-moon/"
+        "MethodWakfu, Comptoirs de mercenaires, Moon"
       ],
       "monster": {
         "id": 3866,
@@ -2817,7 +2817,7 @@
       "location": "Ereboria, Prison maritime",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/donjon-poisseux-abyssaux/",
-        "https://methodwakfu.com/quetes/annexes/quetes-ereboria-mdc/"
+        "MethodWakfu, Quêtes d’Ereboria, membres de clan"
       ],
       "monster": {
         "id": 5394,
@@ -2841,8 +2841,8 @@
       "location": "Île de Moon, Plage de Moon",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/donjon-des-tropikes/",
-        "https://methodwakfu.com/quetes/annexes/quetes-boss-ultime/",
-        "https://methodwakfu.com/quetes/principales/eliocalypse-chapitre-4/"
+        "MethodWakfu, Quêtes des Boss Ultimes",
+        "MethodWakfu, Éliocalypse, chapitre 4"
       ],
       "monster": {
         "id": 3865,
@@ -2866,8 +2866,8 @@
       "location": "Ereboria, Mine néo-Sufokienne",
       "narrativeSources": [
         "https://wakfulabs.com/dungeons/donjon-steamers/",
-        "https://methodwakfu.com/pvm/donjons/donjon-steamers/",
-        "https://methodwakfu.com/quetes/annexes/quetes-ereboria-mdc/"
+        "MethodWakfu, Donjon des Steamers",
+        "MethodWakfu, Quêtes d’Ereboria, membres de clan"
       ],
       "monster": {
         "id": 5400,
